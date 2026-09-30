@@ -1,0 +1,21 @@
+class: model
+label: Gazis–Herman–Maradudin dilemma zone model
+description: |
+  The kinematic model from Gazis, Herman and Maradudin's 1960 paper on the amber signal
+  light, which compares the distance a driver needs to stop with the distance the driver can
+  cover during the yellow to locate the zone where neither is possible. [inference] It
+  underlies the common kinematic formula for the yellow change interval. [inference]
+properties:
+  model_family: analytical-procedure
+  formulation: |
+    Minimum stopping distance x_c = v·δ + v² / (2a). Maximum distance from which the driver
+    can clear the intersection during the yellow, x_0 = v·τ − (w + L), where δ is the
+    perception-reaction time, a the deceleration, τ the yellow duration, w the intersection
+    width and L the vehicle length. A dilemma zone exists when x_c > x_0. [inference]
+links:
+  - target: ../mechanism/yellow-interval-dilemma-zone.yml
+    relationship: represents
+  - target: ../human-factor/perception-reaction-time.yml
+    relationship: parameterized-by
+  - target: ../model.ont.yml
+    relationship: instance-of

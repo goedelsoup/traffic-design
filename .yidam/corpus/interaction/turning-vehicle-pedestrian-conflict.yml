@@ -1,0 +1,18 @@
+class: interaction
+label: Turning vehicle–pedestrian conflict
+description: |
+  A turning vehicle and a crossing pedestrian competing for the same crosswalk area at the
+  same time. [inference] It is the dominant pedestrian conflict at signalized intersections,
+  because concurrent phasing puts the two in the crosswalk together by design. [inference]
+  How severe it is depends on the vehicle's speed at the crosswalk, which the corner radius
+  bounds. [inference]
+properties:
+  interaction_type: crossing
+  is_conflict: depends
+links:
+  - target: ../maneuver/turn-across-crosswalk.yml
+    relationship: between
+  - target: ../maneuver/crosswalk-crossing.yml
+    relationship: between
+  - target: ../interaction.ont.yml
+    relationship: instance-of

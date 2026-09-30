@@ -1,0 +1,23 @@
+class: mechanism
+label: Lane narrowing lowers chosen speed
+description: |
+  The proposed pathway from narrower lanes to lower free-flow speeds. [open] Driving simulator
+  and some field studies support it; other field studies find little speed difference across
+  the common urban range of 3.0 to 3.7 m once other roadside cues are controlled for.
+  [inference] It is a central point of dispute between the capacity-oriented and the
+  self-explaining-street traditions, and the corpus holds it unresolved.
+properties:
+  pathway: |
+    A narrower lane reduces the lateral margin between the vehicle and the lane edge or
+    adjacent traffic → the driver needs more steering corrections to stay in lane at a given
+    speed and perceives higher risk → the driver lowers speed until workload and perceived
+    risk return to an acceptable level. [open]
+  direction_of_effect: decreases
+  standing: open
+links:
+  - target: ../design-parameter/lane-width.yml
+    relationship: acts-on
+  - target: ../behavior/speed-choice.yml
+    relationship: produces
+  - target: ../mechanism.ont.yml
+    relationship: instance-of

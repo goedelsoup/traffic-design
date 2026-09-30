@@ -1,0 +1,19 @@
+class: demand-profile
+label: Weekday evening peak hour
+description: |
+  The busiest hour of a weekday evening at an urban intersection, when commuting drivers and
+  pedestrians load the facility together. [inference] Vehicles arrive in platoons released by
+  upstream signals rather than at random, and pedestrian volumes at crosswalks are near their
+  daily high. [inference] The 1,800 vehicles per hour recorded here is an illustrative total
+  for the intersection, not an observation. [inference]
+properties:
+  volume: 1800
+  period: peak-hour
+  arrival_pattern: platooned
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: composed-of
+  - target: ../road-user-type/pedestrian.yml
+    relationship: composed-of
+  - target: ../demand-profile.ont.yml
+    relationship: instance-of

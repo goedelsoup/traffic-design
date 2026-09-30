@@ -1,0 +1,18 @@
+class: design-parameter
+label: Corner radius
+description: |
+  The radius of the kerb return at an intersection corner. [inference] A small radius tightens
+  the turning path, lowers the speed a turning vehicle can take the corner at, and shortens the
+  pedestrian crossing; a large radius lets large vehicles turn without mounting the kerb. It
+  trades pedestrian safety against the swept path of large vehicles. [inference]
+properties:
+  symbol: R_c
+  unit: m
+  quantity_kind: radius
+  typical_min: 1.5
+  typical_max: 15
+links:
+  - target: ../design-element/corner-curb.yml
+    relationship: parameter-of
+  - target: ../design-parameter.ont.yml
+    relationship: instance-of

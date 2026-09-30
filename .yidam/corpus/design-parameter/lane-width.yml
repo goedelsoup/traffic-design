@@ -1,0 +1,17 @@
+class: design-parameter
+label: Lane width
+description: |
+  The lateral width of a travel lane, marking to marking. Urban lanes run from about 2.7 m to
+  3.7 m. [inference] Wider lanes add lateral margin for error and room for large vehicles; the
+  claim that they also raise chosen speeds is contested and is held as an [open] mechanism.
+properties:
+  symbol: w_lane
+  unit: m
+  quantity_kind: width
+  typical_min: 2.7
+  typical_max: 3.7
+links:
+  - target: ../design-element/travel-lane.yml
+    relationship: parameter-of
+  - target: ../design-parameter.ont.yml
+    relationship: instance-of

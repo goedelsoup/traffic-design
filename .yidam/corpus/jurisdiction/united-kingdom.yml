@@ -1,0 +1,16 @@
+class: jurisdiction
+label: United Kingdom
+description: |
+  The United Kingdom, where the Department for Transport's Manual for Streets governs
+  residential and lightly trafficked streets and the Design Manual for Roads and Bridges
+  governs trunk roads. [inference] The two documents assume different driver and speed
+  conditions for the same quantities, which makes the UK an internal case of standards
+  disagreeing. [inference]
+properties:
+  level: national
+  drives_on: left
+links:
+  - target: ../design-standard/manual-for-streets-stopping-sight-distance.yml
+    relationship: adopts
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

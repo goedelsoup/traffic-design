@@ -1,0 +1,16 @@
+class: context
+label: Darkness
+description: |
+  Travel after dark, with or without street lighting. Drivers detect pedestrians at shorter
+  distances at night, especially pedestrians in dark clothing, and pedestrians tend to
+  overestimate how visible they are to drivers. [inference] In the United States a large
+  majority of pedestrian fatalities occur in the dark. [inference]
+properties:
+  context_kind: lighting
+links:
+  - target: ../facility/four-leg-signalized-intersection.yml
+    relationship: conditions
+  - target: ../behavior/driver-yielding.yml
+    relationship: conditions
+  - target: ../context.ont.yml
+    relationship: instance-of

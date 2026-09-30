@@ -1,0 +1,20 @@
+class: human-factor
+label: Perception-reaction time
+description: |
+  The time from a hazard becoming visible to the driver's foot starting to brake. [inference]
+  It is not one number: it depends on whether the event is expected, how conspicuous it is,
+  and the driver's age and load. Typical values run from under 1 s for an expected signal to
+  about 1.5 s for an unexpected obstacle. [inference] Design standards pick different
+  percentiles of this distribution (AASHTO 2.5 s, Manual for Streets 1.5 s), which is
+  most of why their sight distances differ. [inference]
+properties:
+  factor_kind: cognitive
+  unit: s
+  design_value: 1.5
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: constrains
+  - target: ../behavior/stop-go-decision-at-yellow.yml
+    relationship: constrains
+  - target: ../human-factor.ont.yml
+    relationship: instance-of

@@ -1,0 +1,24 @@
+class: maneuver
+label: Maneuver
+foundational_type:
+  ontology: bfo
+  type: process
+  iri: http://purl.obolibrary.org/obo/BFO_0000015
+description: |
+  One elementary movement by one user — a crossing, a right turn, a merge, a stair descent —
+  the smallest unit of behavior that two users' paths can meet in.
+properties:
+  - name: maneuver_kind
+    type: string
+    required: true
+    values: [crossing, left-turn, right-turn, through, merge, diverge, lane-change, overtake, queue-join, stop, ascent, descent]
+    description: The family of movement.
+edges:
+  - relationship: performed-by
+    target: road-user-type
+    direction: out
+    description: The role that performs the movement.
+  - relationship: enabled-by
+    target: design-element
+    direction: out
+    description: The design element that makes the movement possible or channels it.

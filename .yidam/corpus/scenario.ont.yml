@@ -1,0 +1,44 @@
+class: scenario
+label: Scenario
+foundational_type:
+  ontology: bfo
+  type: generically dependent continuant
+  iri: http://purl.obolibrary.org/obo/BFO_0000031
+description: |
+  A concrete configuration whose behavior is predicted — this facility, under this control
+  scheme, with this demand, in this context — the form the corpus's central question takes
+  when asked of a particular design.
+properties:
+  - name: prediction
+    type: text
+    prose: true
+    description: What the corpus predicts the configuration will do, with each claim tagged.
+  - name: basis
+    type: string
+    values: [hypothetical, real-site, benchmark]
+    description: Whether the scenario is invented, observed at a real place, or a standard test case.
+edges:
+  - relationship: configures
+    target: facility
+    direction: out
+    description: The facility in the configuration.
+  - relationship: configures
+    target: control-scheme
+    direction: out
+    description: The control scheme in the configuration.
+  - relationship: loaded-by
+    target: demand-profile
+    direction: out
+    description: The demand loading the configuration.
+  - relationship: under
+    target: context
+    direction: out
+    description: The conditions the configuration operates in.
+  - relationship: predicted-by
+    target: model
+    direction: out
+    description: A model used to predict the configuration's behavior.
+  - relationship: evaluated-by
+    target: performance-measure
+    direction: out
+    description: A measure the prediction is stated in.

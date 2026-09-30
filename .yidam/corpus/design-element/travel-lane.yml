@@ -1,0 +1,16 @@
+class: design-element
+label: Travel lane
+description: |
+  A longitudinal strip of carriageway marked for one file of moving vehicles. [inference] Its
+  width, and the sight distance along it, are the parameters that most directly bound the speed
+  and lateral position drivers choose. [inference]
+properties:
+  element_kind: horizontal-geometry
+  primary_function: carry one file of vehicular traffic
+links:
+  - target: ../design-parameter/lane-width.yml
+    relationship: has-parameter
+  - target: ../design-parameter/stopping-sight-distance.yml
+    relationship: has-parameter
+  - target: ../design-element.ont.yml
+    relationship: instance-of

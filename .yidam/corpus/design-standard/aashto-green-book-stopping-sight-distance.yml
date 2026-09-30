@@ -1,0 +1,23 @@
+class: design-standard
+label: AASHTO Green Book stopping sight distance
+description: |
+  The AASHTO "A Policy on Geometric Design of Highways and Streets" prescription for stopping
+  sight distance: the sum of the distance travelled during a 2.5 s brake reaction time and the
+  braking distance at a deceleration of 3.4 m/s². [inference] The 2.5 s value is chosen to
+  cover most drivers, including older drivers facing a complex situation, rather than the
+  typical driver. [inference] It is conservative relative to the UK Manual for Streets' 1.5 s
+  for urban streets, and whether that conservatism raises the design speed of the street it
+  protects is [open].
+properties:
+  document: AASHTO A Policy on Geometric Design of Highways and Streets, 7th edition (2018)
+  clause: Chapter 3, stopping sight distance
+  force: recommended
+links:
+  - target: ../design-parameter/stopping-sight-distance.yml
+    relationship: prescribes
+  - target: ../human-factor/perception-reaction-time.yml
+    relationship: assumes
+  - target: ../jurisdiction/united-states.yml
+    relationship: applies-in
+  - target: ../design-standard.ont.yml
+    relationship: instance-of

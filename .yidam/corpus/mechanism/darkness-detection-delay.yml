@@ -1,0 +1,23 @@
+class: mechanism
+label: Darkness delays detection of pedestrians
+description: |
+  At night, drivers detect pedestrians later and at shorter distances, which leaves less
+  distance in which to yield or stop. [inference] Street lighting and retroreflective clothing
+  lengthen detection distance. That the gap between how visible pedestrians think they are
+  and how visible they actually are contributes to night-time crashes is [inference].
+properties:
+  pathway: |
+    Low luminance and contrast → the pedestrian is detected later → less of the stopping sight
+    distance remains after detection → yielding is less often possible, and less often
+    chosen. [inference]
+  direction_of_effect: decreases
+  standing: inference
+links:
+  - target: ../context/darkness.yml
+    relationship: acts-on
+  - target: ../behavior/driver-yielding.yml
+    relationship: produces
+  - target: ../human-factor/perception-reaction-time.yml
+    relationship: mediated-by
+  - target: ../mechanism.ont.yml
+    relationship: instance-of

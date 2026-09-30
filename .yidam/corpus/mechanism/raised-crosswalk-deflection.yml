@@ -1,0 +1,25 @@
+class: mechanism
+label: Raised crosswalk deflection slows and yields
+description: |
+  Vertical deflection at a crossing lowers approach speed and raises the rate at which drivers
+  yield. [inference] The speed reduction is well established for humps and tables; the yielding
+  effect is plausibly part speed (a slower driver has more time to see a pedestrian and stop)
+  and part conspicuity, in proportions that are [open].
+properties:
+  pathway: |
+    A raised crossing means vertical acceleration that is uncomfortable at speed → the driver
+    slows before the crossing → at lower speed the stopping distance is shorter and the
+    pedestrian is in view for longer → yielding becomes easier and more likely. [inference]
+  direction_of_effect: decreases
+  standing: inference
+links:
+  - target: ../design-element/raised-crosswalk.yml
+    relationship: acts-on
+  - target: ../design-parameter/hump-height.yml
+    relationship: acts-on
+  - target: ../behavior/speed-choice.yml
+    relationship: produces
+  - target: ../behavior/driver-yielding.yml
+    relationship: produces
+  - target: ../mechanism.ont.yml
+    relationship: instance-of

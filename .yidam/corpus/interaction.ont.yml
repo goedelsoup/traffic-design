@@ -1,0 +1,25 @@
+class: interaction
+label: Interaction
+foundational_type:
+  ontology: bfo
+  type: process
+  iri: http://purl.obolibrary.org/obo/BFO_0000015
+description: |
+  Two or more users' paths meeting in space and time — a turning car and a crossing
+  pedestrian, a merging pair — where safety is decided; a conflict is an interaction whose
+  paths would collide absent evasive action.
+properties:
+  - name: interaction_type
+    type: string
+    required: true
+    values: [crossing, merging, diverging, rear-end, head-on, following, passing]
+    description: The geometry of the meeting.
+  - name: is_conflict
+    type: string
+    values: ["yes", "no", "depends"]
+    description: Whether the interaction is a conflict — paths that would collide without evasive action.
+edges:
+  - relationship: between
+    target: maneuver
+    direction: out
+    description: The maneuvers whose paths meet.

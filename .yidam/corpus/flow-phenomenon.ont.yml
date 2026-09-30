@@ -1,0 +1,31 @@
+class: flow-phenomenon
+label: Flow Phenomenon
+foundational_type:
+  ontology: bfo
+  type: process
+  iri: http://purl.obolibrary.org/obo/BFO_0000015
+description: |
+  An aggregate pattern that emerges from many users and that no single user produces —
+  queueing, shockwaves, platoon dispersion, lane formation in crowds, crowd turbulence.
+properties:
+  - name: scale
+    type: string
+    values: [microscopic, mesoscopic, macroscopic]
+    description: The level of aggregation at which the pattern is visible.
+  - name: medium
+    type: string
+    values: [vehicular, pedestrian, cyclist, mixed]
+    description: The traffic the pattern arises in.
+edges:
+  - relationship: emerges-from
+    target: behavior
+    direction: out
+    description: An individual tendency the pattern arises from.
+  - relationship: emerges-from
+    target: interaction
+    direction: out
+    description: A pairwise interaction the pattern arises from.
+  - relationship: driven-by
+    target: demand-profile
+    direction: out
+    description: The loading that sets the pattern in motion.

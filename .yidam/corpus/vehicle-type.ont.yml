@@ -1,0 +1,28 @@
+class: vehicle-type
+label: Vehicle Type
+foundational_type:
+  ontology: bfo
+  type: object
+  iri: http://purl.obolibrary.org/obo/BFO_0000030
+description: |
+  The physical envelope a user moves in — passenger car, SUV, box truck, bicycle, e-scooter —
+  whose mass, dimensions, swept path and blind zones shape outcomes independently of who
+  is moving.
+properties:
+  - name: mass
+    type: number
+    unit: kg
+    description: Representative curb or laden mass.
+  - name: length
+    type: number
+    unit: m
+    description: Representative overall length.
+  - name: front_height
+    type: number
+    unit: m
+    description: Height of the leading edge of the front end, which governs where a pedestrian is struck.
+edges:
+  - relationship: carries
+    target: road-user-type
+    direction: out
+    description: Inverse of moves-in — a role that moves in this vehicle.

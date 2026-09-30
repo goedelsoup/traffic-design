@@ -1,0 +1,14 @@
+class: design-element
+label: Raised crosswalk
+description: |
+  A marked pedestrian crossing built as a flat-topped hump at footway level, so vehicles
+  climb onto the crossing. [inference] It combines vertical deflection, which lowers approach
+  speed, with making the crossing more conspicuous. [inference]
+properties:
+  element_kind: crossing-treatment
+  primary_function: lower vehicle speed at a pedestrian crossing and mark pedestrian priority
+links:
+  - target: ../design-parameter/hump-height.yml
+    relationship: has-parameter
+  - target: ../design-element.ont.yml
+    relationship: instance-of

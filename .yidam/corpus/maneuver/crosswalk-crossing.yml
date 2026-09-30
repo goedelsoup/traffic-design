@@ -1,0 +1,15 @@
+class: maneuver
+label: Crossing at a crosswalk
+description: |
+  A pedestrian crossing the carriageway within a marked crosswalk, from kerb to kerb.
+  [inference] How long it takes is the crossing width divided by walking speed, which is the
+  quantity signal timing has to accommodate. [inference]
+properties:
+  maneuver_kind: crossing
+links:
+  - target: ../road-user-type/pedestrian.yml
+    relationship: performed-by
+  - target: ../design-element/raised-crosswalk.yml
+    relationship: enabled-by
+  - target: ../maneuver.ont.yml
+    relationship: instance-of

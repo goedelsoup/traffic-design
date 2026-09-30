@@ -1,0 +1,41 @@
+class: design-standard
+label: Design Standard
+foundational_type:
+  ontology: bfo
+  type: generically dependent continuant
+  iri: http://purl.obolibrary.org/obo/BFO_0000031
+description: |
+  One normative prescription from a guidance document — a minimum lane width, an assumed
+  walking speed, a warrant for a signal — held neutrally beside other jurisdictions'
+  prescriptions for the same quantity.
+properties:
+  - name: document
+    type: string
+    required: true
+    retrievable: true
+    description: The guidance document and edition the prescription comes from.
+  - name: clause
+    type: string
+    retrievable: true
+    description: Section or clause reference within the document.
+  - name: force
+    type: string
+    values: [mandatory, recommended, permissive, guidance]
+    description: How binding the prescription is within its document.
+edges:
+  - relationship: prescribes
+    target: design-parameter
+    direction: out
+    description: A quantity the standard sets a value or range for.
+  - relationship: prescribes
+    target: control-scheme
+    direction: out
+    description: A rule the standard requires or permits.
+  - relationship: applies-in
+    target: jurisdiction
+    direction: out
+    description: Where the standard has force.
+  - relationship: assumes
+    target: human-factor
+    direction: out
+    description: A human capacity whose design value the standard builds in.

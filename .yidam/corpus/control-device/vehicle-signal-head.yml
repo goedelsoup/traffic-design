@@ -1,0 +1,15 @@
+class: control-device
+label: Vehicle signal head
+description: |
+  The assembly of red, yellow and green lenses facing an approach that shows drivers the
+  current right-of-way assignment. [inference] It communicates the phasing plan but not its
+  timing; drivers have to infer how much yellow remains, which is where the dilemma zone comes
+  from. [inference]
+properties:
+  device_kind: signal
+  modality: visual
+links:
+  - target: ../control-scheme/fixed-time-signal-control.yml
+    relationship: communicates
+  - target: ../control-device.ont.yml
+    relationship: instance-of

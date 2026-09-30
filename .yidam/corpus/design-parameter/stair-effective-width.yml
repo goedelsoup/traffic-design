@@ -1,0 +1,19 @@
+class: design-parameter
+label: Stair effective width
+description: |
+  The width of a stair actually available to a moving crowd: the clear width less a boundary
+  layer along each wall or handrail that people do not occupy. [inference] Evacuation
+  capacity is usually computed as specific flow times effective width, so this quantity is
+  the design lever for egress time. [inference] Whether capacity grows smoothly with width or
+  in steps as extra lanes of walkers form is the question the bottleneck findings address.
+properties:
+  symbol: W_e
+  unit: m
+  quantity_kind: width
+  typical_min: 1.1
+  typical_max: 4
+links:
+  - target: ../design-element/egress-stair.yml
+    relationship: parameter-of
+  - target: ../design-parameter.ont.yml
+    relationship: instance-of

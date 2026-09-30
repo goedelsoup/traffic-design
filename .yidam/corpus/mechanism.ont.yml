@@ -1,0 +1,47 @@
+class: mechanism
+label: Mechanism
+foundational_type:
+  ontology: bfo
+  type: process
+  iri: http://purl.obolibrary.org/obo/BFO_0000015
+description: |
+  The causal pathway from a design choice or condition to a behavior — lane narrowing to
+  faster optic flow to lower chosen speed — the hub of the corpus, because predicting how a
+  design behaves is tracing which mechanisms fire.
+properties:
+  - name: pathway
+    type: text
+    prose: true
+    description: The causal chain, step by step, from what is acted on to the behavior produced.
+  - name: direction_of_effect
+    type: string
+    values: [increases, decreases, ambiguous]
+    description: The sign of the effect on the produced behavior's intensity.
+  - name: standing
+    type: claim
+    description: The evidence standing of the mechanism as a whole.
+edges:
+  - relationship: acts-on
+    target: design-element
+    direction: out
+    description: A physical component the mechanism starts from.
+  - relationship: acts-on
+    target: design-parameter
+    direction: out
+    description: A quantity whose value the mechanism responds to.
+  - relationship: acts-on
+    target: control-scheme
+    direction: out
+    description: A rule the mechanism starts from.
+  - relationship: acts-on
+    target: context
+    direction: out
+    description: A condition the mechanism starts from.
+  - relationship: produces
+    target: behavior
+    direction: out
+    description: The behavior the mechanism produces or shifts.
+  - relationship: mediated-by
+    target: human-factor
+    direction: out
+    description: The human capacity the pathway runs through.

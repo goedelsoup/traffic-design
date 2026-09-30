@@ -1,0 +1,27 @@
+class: mechanism
+label: Yellow interval creates a dilemma zone
+description: |
+  If the yellow change interval is shorter than the time a driver needs either to stop
+  comfortably or to clear the stop line, there is a band of approach positions from which
+  neither choice is safe. [inference] Drivers caught in that band make split decisions,
+  producing rear-end conflicts when they stop abruptly and right-angle conflicts when they run
+  the red. [inference]
+properties:
+  pathway: |
+    Yellow onset → the driver perceives it after the perception-reaction time → from the
+    driver's remaining distance, stopping needs more than comfortable deceleration and going
+    needs more time than the yellow provides → an inconsistent stop-or-go decision.
+    [inference]
+  direction_of_effect: ambiguous
+  standing: inference
+links:
+  - target: ../design-parameter/yellow-change-interval.yml
+    relationship: acts-on
+  - target: ../control-scheme/fixed-time-signal-control.yml
+    relationship: acts-on
+  - target: ../behavior/stop-go-decision-at-yellow.yml
+    relationship: produces
+  - target: ../human-factor/perception-reaction-time.yml
+    relationship: mediated-by
+  - target: ../mechanism.ont.yml
+    relationship: instance-of

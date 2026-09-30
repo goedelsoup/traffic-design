@@ -1,0 +1,22 @@
+class: mechanism
+label: Speed recovery between calming devices
+description: |
+  Drivers slow at a vertical deflection device and speed up again after passing it, so the
+  speed reduction is local and fades with distance from the device. [inference] It partially
+  offsets any single-point calming measure, and is why speed humps are installed in series at
+  short spacing. [inference] How far speeds recover between devices at a given spacing is
+  [open].
+properties:
+  pathway: |
+    Once past the deflection, the driver no longer anticipates discomfort → the driver
+    accelerates back toward the speed the rest of the street supports → the speed reduction
+    persists only near the device. [inference]
+  direction_of_effect: increases
+  standing: inference
+links:
+  - target: ../design-element/raised-crosswalk.yml
+    relationship: acts-on
+  - target: ../behavior/speed-choice.yml
+    relationship: produces
+  - target: ../mechanism.ont.yml
+    relationship: instance-of

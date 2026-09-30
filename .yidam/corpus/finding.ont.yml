@@ -1,0 +1,45 @@
+class: finding
+label: Finding
+foundational_type:
+  ontology: bfo
+  type: generically dependent continuant
+  iri: http://purl.obolibrary.org/obo/BFO_0000031
+description: |
+  One empirical or simulated result, with its value, uncertainty and conditions — the unit of
+  evidence that supports or contradicts a mechanism.
+properties:
+  - name: method
+    type: string
+    required: true
+    values: [before-after, cross-sectional, naturalistic, controlled-experiment, simulation, meta-analysis]
+    description: How the result was obtained.
+  - name: effect_value
+    type: number
+    description: The headline estimate — a crash modification factor, a speed change, a ratio.
+  - name: effect_unit
+    type: string
+    description: What `effect_value` is expressed in.
+  - name: conditions
+    type: text
+    prose: true
+    description: The setting, sample and limits under which the result holds.
+  - name: standing
+    type: claim
+    description: The evidence standing of the finding.
+edges:
+  - relationship: supports
+    target: mechanism
+    direction: out
+    description: A mechanism the result is evidence for.
+  - relationship: contradicts
+    target: mechanism
+    direction: out
+    description: A mechanism the result is evidence against.
+  - relationship: quantifies
+    target: performance-measure
+    direction: out
+    description: The measure the result is stated in.
+  - relationship: observed-in
+    target: jurisdiction
+    direction: out
+    description: Where the result was obtained.

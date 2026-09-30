@@ -1,0 +1,38 @@
+class: design-parameter
+label: Design Parameter
+foundational_type:
+  ontology: bfo
+  type: quality
+  iri: http://purl.obolibrary.org/obo/BFO_0000019
+description: |
+  A measurable design quantity with a unit — curb radius, lane width, crossing distance, riser
+  height, cycle length — the dial a designer turns and a mechanism responds to.
+properties:
+  - name: symbol
+    type: string
+    retrievable: true
+    description: The conventional symbol or short name, as practitioners write it.
+  - name: unit
+    type: string
+    required: true
+    retrievable: true
+    description: The SI unit the typical range is expressed in.
+  - name: quantity_kind
+    type: string
+    values: [length, width, radius, height, time, speed, angle, grade, ratio, count]
+    description: What sort of quantity this is.
+  - name: typical_min
+    type: number
+    description: Low end of the range commonly found in practice, in `unit`.
+  - name: typical_max
+    type: number
+    description: High end of the range commonly found in practice, in `unit`.
+edges:
+  - relationship: parameter-of
+    target: design-element
+    direction: out
+    description: Inverse of has-parameter — the element this quantity dimensions.
+  - relationship: parameter-of
+    target: control-scheme
+    direction: out
+    description: Inverse of has-parameter — the control scheme this quantity times.

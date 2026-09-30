@@ -1,0 +1,26 @@
+class: demand-profile
+label: Demand Profile
+foundational_type:
+  ontology: bfo
+  type: process
+  iri: http://purl.obolibrary.org/obo/BFO_0000015
+description: |
+  The arrival process loading a facility — how many people arrive, when, by which mode and
+  on which movement — without which no design's behavior can be predicted.
+properties:
+  - name: volume
+    type: number
+    description: Arrivals per hour across all modes in the profiled period.
+  - name: period
+    type: string
+    values: [peak-15-min, peak-hour, daily, event, evacuation]
+    description: The time window the volume describes.
+  - name: arrival_pattern
+    type: string
+    values: [random, platooned, pulsed, surge]
+    description: How arrivals are distributed within the period.
+edges:
+  - relationship: composed-of
+    target: road-user-type
+    direction: out
+    description: The user types that make up the demand.

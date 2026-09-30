@@ -1,0 +1,16 @@
+class: human-factor
+label: Pedestrian impact tolerance
+description: |
+  The collision energy an unprotected human body can absorb without fatal or serious injury.
+  [inference] Safe System practice sets about 30 km/h as the impact speed a pedestrian can be
+  expected to survive, and fatality risk rises steeply above it. [inference] It is the reason
+  vehicle speed at the conflict point, not only conflict frequency, determines outcomes.
+properties:
+  factor_kind: biomechanical
+  unit: km/h
+  design_value: 30
+links:
+  - target: ../road-user-type/pedestrian.yml
+    relationship: constrains
+  - target: ../human-factor.ont.yml
+    relationship: instance-of

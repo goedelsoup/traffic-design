@@ -1,0 +1,27 @@
+class: road-user-type
+label: Road User Type
+foundational_type:
+  ontology: bfo
+  type: role
+  iri: http://purl.obolibrary.org/obo/BFO_0000023
+description: |
+  A role a person plays while moving — pedestrian, wheelchair user, cyclist, driver, transit
+  rider — carrying the behavioral profile and vulnerability that the role brings.
+properties:
+  - name: protection
+    type: string
+    values: [unprotected, partially-protected, enclosed]
+    description: How much physical protection the role affords its occupant in a collision.
+  - name: typical_speed
+    type: number
+    unit: m/s
+    description: Representative free-movement speed in the role.
+edges:
+  - relationship: moves-in
+    target: vehicle-type
+    direction: out
+    description: The physical envelope a person in this role moves in.
+  - relationship: constrained-by
+    target: human-factor
+    direction: out
+    description: The capacities and limits that bound what a person in this role can do.

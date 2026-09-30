@@ -1,0 +1,27 @@
+class: scenario
+label: Station platform evacuation
+description: |
+  The station platform egress route evacuated under a surge load. The question it poses is
+  how long the platform takes to clear, and how that time depends on the effective width of
+  the stair.
+properties:
+  prediction: |
+    Once a queue forms at the stair, clearance time is roughly the load divided by specific
+    flow times effective width: 2,000 persons through 2 m of effective width at 1.9 per metre
+    per second gives about 526 s, or roughly 9 minutes. [inference] On a stair the specific
+    flow is lower than the level-bottleneck value used here, so this is an optimistic lower
+    bound. [inference]
+  basis: hypothetical
+links:
+  - target: ../facility/station-egress-route.yml
+    relationship: configures
+  - target: ../demand-profile/evacuation-surge.yml
+    relationship: loaded-by
+  - target: ../context/emergency-evacuation.yml
+    relationship: under
+  - target: ../model/social-force-model.yml
+    relationship: predicted-by
+  - target: ../performance-measure/specific-flow.yml
+    relationship: evaluated-by
+  - target: ../scenario.ont.yml
+    relationship: instance-of

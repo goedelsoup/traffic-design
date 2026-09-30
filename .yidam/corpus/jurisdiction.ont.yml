@@ -1,0 +1,24 @@
+class: jurisdiction
+label: Jurisdiction
+foundational_type:
+  ontology: bfo
+  type: site
+  iri: http://purl.obolibrary.org/obo/BFO_0000029
+description: |
+  A place under a common body of traffic rules — a country, state or city — where a standard
+  has force or a finding was observed, so evidence and prescription can be compared across
+  places without privileging one.
+properties:
+  - name: level
+    type: string
+    values: [supranational, national, subnational, municipal]
+    description: The tier of government.
+  - name: drives_on
+    type: string
+    values: [left, right]
+    description: Which side of the road traffic keeps to, which mirrors turning conflicts.
+edges:
+  - relationship: adopts
+    target: design-standard
+    direction: out
+    description: Inverse of applies-in — a standard in force here.

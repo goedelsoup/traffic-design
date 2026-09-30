@@ -1,0 +1,16 @@
+class: demand-profile
+label: Platform evacuation surge
+description: |
+  Everyone on a platform — plus the occupants of an arriving train — heading for the exits
+  at the same moment. [inference] It is a surge, not a rate: the whole load is present at
+  once, so how long clearance takes is set by bottleneck capacity rather than by whether
+  capacity exceeds demand, and no hourly volume is recorded. [inference] An illustrative load
+  for one platform is 2,000 persons, which is not an observation. [inference]
+properties:
+  period: evacuation
+  arrival_pattern: surge
+links:
+  - target: ../road-user-type/pedestrian.yml
+    relationship: composed-of
+  - target: ../demand-profile.ont.yml
+    relationship: instance-of

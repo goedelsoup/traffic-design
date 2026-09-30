@@ -1,0 +1,19 @@
+class: human-factor
+label: Walking speed
+description: |
+  The speed a pedestrian walks at when free to choose it. Healthy adults average roughly
+  1.2 to 1.4 m/s; older pedestrians and people with mobility impairments are markedly slower,
+  with 15th-percentile values near 1.0 m/s or below. [inference] Walking speed falls as crowd
+  density rises, which ties this factor to bottleneck flow and to the time it takes to
+  evacuate. [inference]
+properties:
+  factor_kind: motor
+  unit: m/s
+  design_value: 1.07
+links:
+  - target: ../road-user-type/pedestrian.yml
+    relationship: constrains
+  - target: ../behavior/crowd-spacing.yml
+    relationship: constrains
+  - target: ../human-factor.ont.yml
+    relationship: instance-of

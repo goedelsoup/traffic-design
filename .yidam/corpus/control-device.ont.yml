@@ -1,0 +1,25 @@
+class: control-device
+label: Control Device
+foundational_type:
+  ontology: bfo
+  type: object
+  iri: http://purl.obolibrary.org/obo/BFO_0000030
+description: |
+  A sign, signal or marking that communicates a rule to road users — a pedestrian signal head,
+  rectangular rapid-flashing beacon, stop bar, wayfinding sign — the physical carrier of a
+  control scheme.
+properties:
+  - name: device_kind
+    type: string
+    required: true
+    values: [signal, sign, marking, beacon, barrier, wayfinding]
+    description: The family of device.
+  - name: modality
+    type: string
+    values: [visual, auditory, tactile, multimodal]
+    description: The sensory channel the device communicates through.
+edges:
+  - relationship: communicates
+    target: control-scheme
+    direction: out
+    description: Inverse of communicated-by — the rule this device conveys.

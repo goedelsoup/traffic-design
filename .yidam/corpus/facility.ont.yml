@@ -1,0 +1,36 @@
+class: facility
+label: Facility
+foundational_type:
+  ontology: bfo
+  type: material entity
+  iri: http://purl.obolibrary.org/obo/BFO_0000040
+description: |
+  A bounded space that people move through — an intersection, roundabout, street segment,
+  mid-block crossing, plaza, station concourse, stair or egress route — the unit of design
+  whose behavior the corpus predicts, decomposable into design elements.
+properties:
+  - name: facility_type
+    type: string
+    required: true
+    values: [intersection, roundabout, segment, midblock-crossing, interchange, shared-space, plaza, concourse, stair, corridor, egress-route]
+    description: What kind of bounded space this is.
+  - name: setting
+    type: string
+    values: [urban, suburban, rural, indoor]
+    description: The built setting the facility sits in.
+  - name: leg_count
+    type: number
+    description: Number of approaches, for intersections and roundabouts.
+edges:
+  - relationship: composed-of
+    target: design-element
+    direction: out
+    description: The atomic physical components this facility is built from.
+  - relationship: subject-to
+    target: context
+    direction: out
+    description: Operating conditions outside the design that the facility is exposed to.
+  - relationship: governed-by
+    target: control-scheme
+    direction: out
+    description: The rules that govern use of the facility over time.

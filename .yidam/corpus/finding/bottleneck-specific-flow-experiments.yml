@@ -1,0 +1,24 @@
+class: finding
+label: Laboratory bottleneck experiments on specific flow
+description: |
+  Controlled experiments with groups of test subjects walking through bottlenecks of varying
+  width, including the German series reported by Seyfried and colleagues (2009) and by Kretz
+  and colleagues (2006), found flow increasing roughly linearly with width, at specific flows
+  near 1.9 persons per metre per second. [inference] The recorded value is approximate,
+  reported values vary with how motivated the subjects were and how the bottleneck was
+  shaped, and the exact figure should be taken from a catalogued source. [open]
+properties:
+  method: controlled-experiment
+  effect_value: 1.9
+  effect_unit: persons per metre per second
+  conditions: |
+    Laboratory corridors with test subjects walking normally, not in a real emergency; level
+    bottlenecks rather than stairs. [inference]
+  standing: inference
+links:
+  - target: ../mechanism/egress-width-bottleneck.yml
+    relationship: supports
+  - target: ../performance-measure/specific-flow.yml
+    relationship: quantifies
+  - target: ../finding.ont.yml
+    relationship: instance-of

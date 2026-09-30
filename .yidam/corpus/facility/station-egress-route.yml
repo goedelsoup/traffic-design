@@ -1,0 +1,17 @@
+class: facility
+label: Station platform egress route
+description: |
+  The path from an underground rail platform to open air — platform, stair, concourse and
+  exit — along which everyone on the platform must leave in an emergency. [inference] Its
+  evacuation time is set by its narrowest effective width relative to the arriving load,
+  which on most stations is the stair. [inference]
+properties:
+  facility_type: egress-route
+  setting: indoor
+links:
+  - target: ../design-element/egress-stair.yml
+    relationship: composed-of
+  - target: ../context/emergency-evacuation.yml
+    relationship: subject-to
+  - target: ../facility.ont.yml
+    relationship: instance-of

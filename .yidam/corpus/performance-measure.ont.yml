@@ -1,0 +1,34 @@
+class: performance-measure
+label: Performance Measure
+foundational_type:
+  ontology: bfo
+  type: generically dependent continuant
+  iri: http://purl.obolibrary.org/obo/BFO_0000031
+description: |
+  A way design behavior is quantified — control delay, throughput, 85th-percentile speed,
+  time-to-collision, post-encroachment time, crash severity, crowd density — the terms a
+  prediction is stated in.
+properties:
+  - name: measure_family
+    type: string
+    required: true
+    values: [efficiency, safety-surrogate, safety-outcome, speed, comfort, accessibility, density]
+    description: What aspect of performance the measure speaks to.
+  - name: unit
+    type: string
+    required: true
+    retrievable: true
+    description: The unit the measure is reported in.
+  - name: better_when
+    type: string
+    values: [lower, higher, in-range]
+    description: Which direction of the measure is the desirable one.
+edges:
+  - relationship: measures
+    target: flow-phenomenon
+    direction: out
+    description: An aggregate pattern the measure quantifies.
+  - relationship: measures
+    target: interaction
+    direction: out
+    description: An interaction the measure quantifies.

@@ -1,0 +1,15 @@
+class: performance-measure
+label: Impact speed
+description: |
+  The vehicle's speed at the moment it strikes another road user. [inference] It is the
+  single variable that most determines injury severity for an unprotected road user, and in a
+  turning conflict it is bounded by the speed of the turn. [inference]
+properties:
+  measure_family: safety-outcome
+  unit: km/h
+  better_when: lower
+links:
+  - target: ../interaction/turning-vehicle-pedestrian-conflict.yml
+    relationship: measures
+  - target: ../performance-measure.ont.yml
+    relationship: instance-of

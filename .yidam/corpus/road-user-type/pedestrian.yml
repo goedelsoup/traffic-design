@@ -1,0 +1,17 @@
+class: road-user-type
+label: Pedestrian
+description: |
+  A person moving on foot or by wheelchair: unprotected, slow, and able to change direction
+  almost instantly. [inference] Pedestrians are bounded by walking speed and by how much impact
+  the body can tolerate, and in crowds their flow is governed by interpersonal spacing rather
+  than by rules. [inference]
+properties:
+  protection: unprotected
+  typical_speed: 1.3
+links:
+  - target: ../human-factor/walking-speed.yml
+    relationship: constrained-by
+  - target: ../human-factor/pedestrian-impact-tolerance.yml
+    relationship: constrained-by
+  - target: ../road-user-type.ont.yml
+    relationship: instance-of

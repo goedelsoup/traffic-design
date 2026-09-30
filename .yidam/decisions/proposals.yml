@@ -1,0 +1,40 @@
+id: proposals
+summary: All eight implied edges, four connectors and eight calculators approved; statistics is the one prelude domain vendored
+context: |
+  Presented after the 21 class definitions were written. Before the proposals, the report
+  flagged that six classes (design-parameter, control-device, context, vehicle-type,
+  human-factor, jurisdiction) only ever received edges in the confirmed sketch, and each was
+  given the inverse of its incoming relationship (parameter-of, communicates, conditions,
+  carries, constrains, adopts) so their instances can carry an outgoing edge.
+
+  Implied edges:
+    E1 vehicle-type -sets-> design-parameter — the design vehicle sizes radii and widths
+    E2 behavior -realized-in-> maneuver — a tendency is observable only in movements
+    E3 interaction -located-at-> design-element — conflict points sit at specific elements
+    E4 mechanism -counteracts-> mechanism — risk compensation and offsetting effects
+    E5 model -validated-by-> finding — whether a model's predictions were tested
+    E6 finding -observed-at-> facility — the facility type a result came from
+    E7 scenario -checked-against-> design-standard — compliance, distinct from behavior
+    E8 mechanism -drives-> flow-phenomenon — mechanisms that act only in aggregate
+
+  Connectors: cmf-clearinghouse (FHWA CMF Clearinghouse), trajectory-datasets
+  (highD/inD/rounD), ped-dynamics-archive (Jülich pedestrian dynamics data archive),
+  osm-facility (OpenStreetMap).
+
+  Calculators: C1 stopping-sight-distance, C2 clearance-interval, C3 ped-crossing-time,
+  C4 impact-energy, C5 cmf-composition, C6 egress-time, C7 finding-dispersion
+  (statistics domain), C8 surrogate-safety (declared unbuilt).
+decision: |
+  The user confirmed the report as presented, following the agent's recommendation:
+  E1–E8 approved; all four connectors approved as stubs; C1–C7 approved; C8 approved as
+  declared-unbuilt. No item was modified or discarded.
+prelude_domains: [statistics]
+rationale: |
+  E3 and E4 carry the most weight for the central question: E3 is what connects a design
+  element to where people's paths meet, and E4 lets the corpus hold a mechanism and its
+  counter-mechanism side by side without resolving the dispute.
+
+  statistics is vendored because finding-dispersion (C7) calls its mean and variance over the
+  effect values of the findings that support one mechanism. No other calculator calls a
+  prelude domain: the geometric and kinematic calculators are domain formulas, and geodesics
+  was not named because no calculator measures distance on the globe.

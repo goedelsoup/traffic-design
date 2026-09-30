@@ -1,0 +1,24 @@
+class: context
+label: Context
+foundational_type:
+  ontology: bfo
+  type: quality
+  iri: http://purl.obolibrary.org/obo/BFO_0000019
+description: |
+  An operating condition outside the design — darkness, rain, school hours, adjacent land use,
+  an emergency — that alters how the same design behaves.
+properties:
+  - name: context_kind
+    type: string
+    required: true
+    values: [lighting, weather, temporal, land-use, emergency, surface-condition]
+    description: The family of condition.
+edges:
+  - relationship: conditions
+    target: facility
+    direction: out
+    description: Inverse of subject-to — a facility this condition applies to.
+  - relationship: conditions
+    target: behavior
+    direction: out
+    description: Inverse of modulated-by — a behavior this condition shifts.

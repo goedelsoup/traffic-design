@@ -1,0 +1,16 @@
+class: vehicle-type
+label: Passenger car
+description: |
+  The ordinary passenger car: a mass of about 1,500 kg, a length of about 4.5 m and a bonnet
+  leading edge low enough that a struck adult pedestrian is typically thrown onto the bonnet
+  rather than pushed under. [inference] Its kinetic energy at urban speeds far exceeds what an
+  unprotected body tolerates, which is the physical basis of pedestrian injury. [inference]
+properties:
+  mass: 1500
+  length: 4.5
+  front_height: 0.75
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: carries
+  - target: ../vehicle-type.ont.yml
+    relationship: instance-of

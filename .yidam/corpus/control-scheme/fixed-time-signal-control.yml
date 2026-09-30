@@ -1,0 +1,19 @@
+class: control-scheme
+label: Fixed-time signal control
+description: |
+  A signal plan that cycles through the same phases for the same durations whatever the
+  demand. [inference] It is predictable, and it coordinates easily along a corridor; it wastes
+  green when demand fluctuates, and its concurrent phases usually let turning vehicles cross
+  a crosswalk whose pedestrians have a walk indication at the same time. [inference]
+properties:
+  control_type: signal-phasing
+  right_of_way: |
+    Right of way alternates between conflicting approaches by phase. Within a phase, turning
+    vehicles must yield to pedestrians crossing on a concurrent walk indication. [inference]
+links:
+  - target: ../control-device/vehicle-signal-head.yml
+    relationship: communicated-by
+  - target: ../design-parameter/yellow-change-interval.yml
+    relationship: has-parameter
+  - target: ../control-scheme.ont.yml
+    relationship: instance-of

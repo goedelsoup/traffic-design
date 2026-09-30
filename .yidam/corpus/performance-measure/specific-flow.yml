@@ -1,0 +1,15 @@
+class: performance-measure
+label: Specific flow
+description: |
+  Pedestrian flow per unit width of a bottleneck, in persons per metre per second.
+  [inference] Multiplied by effective width it gives capacity, and a load divided by capacity
+  gives the time the bottleneck takes to clear. [inference]
+properties:
+  measure_family: efficiency
+  unit: 1/(m·s)
+  better_when: higher
+links:
+  - target: ../flow-phenomenon/stair-bottleneck-flow.yml
+    relationship: measures
+  - target: ../performance-measure.ont.yml
+    relationship: instance-of

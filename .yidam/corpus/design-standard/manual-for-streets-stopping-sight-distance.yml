@@ -1,0 +1,22 @@
+class: design-standard
+label: Manual for Streets stopping sight distance
+description: |
+  The UK Manual for Streets (2007) prescription for stopping sight distance on streets with
+  speeds up to about 60 km/h: a 1.5 s perception-reaction time and a deceleration of 0.45 g
+  (about 4.41 m/s²). [inference] It replaced the longer trunk-road values then applied to
+  streets, on the argument that street drivers are more alert and that longer visibility
+  encourages higher speeds. [inference] That the shorter sight distances have produced no
+  safety loss is the manual's claim and is [open] here until a finding is catalogued.
+properties:
+  document: Manual for Streets (Department for Transport, 2007)
+  clause: Section 7.5, forward visibility
+  force: guidance
+links:
+  - target: ../design-parameter/stopping-sight-distance.yml
+    relationship: prescribes
+  - target: ../human-factor/perception-reaction-time.yml
+    relationship: assumes
+  - target: ../jurisdiction/united-kingdom.yml
+    relationship: applies-in
+  - target: ../design-standard.ont.yml
+    relationship: instance-of

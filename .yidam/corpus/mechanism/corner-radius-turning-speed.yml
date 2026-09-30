@@ -1,0 +1,23 @@
+class: mechanism
+label: Corner radius bounds turning speed
+description: |
+  A tighter corner radius physically limits how fast a vehicle can take the turn, lowering
+  its speed as it crosses the crosswalk. [inference] The upper bound follows from vehicle
+  dynamics; the speed drivers actually choose sits below it. [inference] Because a
+  pedestrian's fatality risk rises steeply with impact speed, this is one of the strongest
+  levers geometry has on pedestrian injury severity. [inference]
+properties:
+  pathway: |
+    A smaller radius requires more lateral acceleration at a given speed (a = v²/r) → drivers
+    hold lateral acceleration to a comfortable level → the speed of the turn falls roughly as
+    the square root of the radius → the vehicle is slower at the conflict point, so a
+    pedestrian who is struck is struck at a lower impact speed. [inference]
+  direction_of_effect: decreases
+  standing: inference
+links:
+  - target: ../design-parameter/corner-radius.yml
+    relationship: acts-on
+  - target: ../behavior/speed-choice.yml
+    relationship: produces
+  - target: ../mechanism.ont.yml
+    relationship: instance-of

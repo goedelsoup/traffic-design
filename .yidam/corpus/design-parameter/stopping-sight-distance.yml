@@ -1,0 +1,19 @@
+class: design-parameter
+label: Stopping sight distance
+description: |
+  The length of road ahead a driver must be able to see in order to stop before reaching an
+  object in the lane: the distance covered during the perception-reaction time plus the
+  braking distance, d = v·t + v² / (2a). [inference] It depends entirely on the design speed
+  and the two human-factor values assumed, which is why standards that agree on the formula
+  disagree on the result. [inference]
+properties:
+  symbol: SSD
+  unit: m
+  quantity_kind: length
+  typical_min: 20
+  typical_max: 250
+links:
+  - target: ../design-element/travel-lane.yml
+    relationship: parameter-of
+  - target: ../design-parameter.ont.yml
+    relationship: instance-of

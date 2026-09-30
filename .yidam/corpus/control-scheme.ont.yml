@@ -1,0 +1,29 @@
+class: control-scheme
+label: Control Scheme
+foundational_type:
+  ontology: bfo
+  type: generically dependent continuant
+  iri: http://purl.obolibrary.org/obo/BFO_0000031
+description: |
+  A rule governing use of a facility over time — a leading pedestrian interval, protected
+  left turn, all-way stop, one-way egress — the temporal half of a design, as geometry is the
+  spatial half.
+properties:
+  - name: control_type
+    type: string
+    required: true
+    values: [signal-phasing, priority-rule, stop-control, yield-control, access-restriction, speed-limit, flow-direction]
+    description: The family of rule.
+  - name: right_of_way
+    type: text
+    prose: true
+    description: Who may proceed, when, and who must yield under this scheme.
+edges:
+  - relationship: communicated-by
+    target: control-device
+    direction: out
+    description: The devices that convey this rule to users.
+  - relationship: has-parameter
+    target: design-parameter
+    direction: out
+    description: The timing and threshold quantities this scheme is set with.

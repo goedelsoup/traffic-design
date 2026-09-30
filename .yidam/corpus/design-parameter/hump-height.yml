@@ -1,0 +1,18 @@
+class: design-parameter
+label: Hump height
+description: |
+  The rise of a vertical deflection device — speed hump, speed table or raised crosswalk —
+  above the carriageway. [inference] Together with ramp gradient it sets the vertical
+  acceleration a vehicle experiences at a given speed, which is what drivers slow down to
+  avoid. Heights of roughly 75 to 100 mm are common. [inference]
+properties:
+  symbol: h
+  unit: m
+  quantity_kind: height
+  typical_min: 0.075
+  typical_max: 0.15
+links:
+  - target: ../design-element/raised-crosswalk.yml
+    relationship: parameter-of
+  - target: ../design-parameter.ont.yml
+    relationship: instance-of

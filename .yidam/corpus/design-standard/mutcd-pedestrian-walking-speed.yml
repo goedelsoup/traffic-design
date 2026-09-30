@@ -1,0 +1,20 @@
+class: design-standard
+label: MUTCD pedestrian clearance walking speed
+description: |
+  The MUTCD (2009 edition) rule that the pedestrian clearance time at a signalized crossing
+  be computed from a walking speed of 3.5 ft/s (about 1.07 m/s) over the crossing distance.
+  [inference] It lowered the long-standing 4.0 ft/s value to cover slower walkers, and permits
+  a lower speed where slower walkers routinely use the crossing. [inference]
+properties:
+  document: Manual on Uniform Traffic Control Devices, 2009 edition
+  clause: Section 4E.06, pedestrian intervals and signal phases
+  force: mandatory
+links:
+  - target: ../human-factor/walking-speed.yml
+    relationship: assumes
+  - target: ../control-scheme/fixed-time-signal-control.yml
+    relationship: prescribes
+  - target: ../jurisdiction/united-states.yml
+    relationship: applies-in
+  - target: ../design-standard.ont.yml
+    relationship: instance-of

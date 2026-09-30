@@ -1,0 +1,17 @@
+class: behavior
+label: Interpersonal spacing in crowds
+description: |
+  The distance pedestrians keep from the people ahead and beside them, and the way they slow
+  down as that distance shrinks. [inference] It underlies the speed–density relation for
+  pedestrians: walking speed falls as density rises, until flow itself declines. [inference]
+properties:
+  behavior_kind: spacing
+links:
+  - target: ../road-user-type/pedestrian.yml
+    relationship: exhibited-by
+  - target: ../human-factor/walking-speed.yml
+    relationship: shaped-by
+  - target: ../context/emergency-evacuation.yml
+    relationship: modulated-by
+  - target: ../behavior.ont.yml
+    relationship: instance-of

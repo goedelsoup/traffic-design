@@ -1,0 +1,24 @@
+class: mechanism
+label: Effective width caps egress flow
+description: |
+  The flow through a stair or doorway during evacuation is capped by its effective width
+  times a specific flow. [inference] Laboratory bottleneck experiments indicate flow grows
+  roughly linearly with width, not in discrete steps as extra lanes of walkers form, though
+  lanes do form. [inference]
+properties:
+  pathway: |
+    The approaching crowd exceeds what the bottleneck can pass → density rises upstream →
+    spacing shrinks and walking speed falls (the speed–density relation) → outflow saturates at
+    specific flow × effective width → a queue grows by the difference between arrivals and
+    outflow. [inference]
+  direction_of_effect: decreases
+  standing: inference
+links:
+  - target: ../design-parameter/stair-effective-width.yml
+    relationship: acts-on
+  - target: ../behavior/crowd-spacing.yml
+    relationship: produces
+  - target: ../human-factor/walking-speed.yml
+    relationship: mediated-by
+  - target: ../mechanism.ont.yml
+    relationship: instance-of

@@ -1,0 +1,17 @@
+class: context
+label: Emergency evacuation
+description: |
+  A condition in which everyone present must leave a space quickly because of a threat such as
+  fire or smoke. [inference] Demand arrives all at once rather than spread over time, route
+  choice narrows to known and signed exits, and crowd density at bottlenecks can reach levels
+  normal operation never produces. [inference] Whether panic is a real phenomenon or a myth is
+  contested in the evacuation literature and is [open] here.
+properties:
+  context_kind: emergency
+links:
+  - target: ../facility/station-egress-route.yml
+    relationship: conditions
+  - target: ../behavior/crowd-spacing.yml
+    relationship: conditions
+  - target: ../context.ont.yml
+    relationship: instance-of

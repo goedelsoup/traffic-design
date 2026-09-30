@@ -1,0 +1,15 @@
+class: design-element
+label: Egress stair
+description: |
+  A stair forming part of a required exit route from an enclosed space. [inference] Flow per
+  unit width on a stair is lower than on level ground, and descending crowds slow sharply at
+  the transition from the floor to the stair, so the stair is usually the governing bottleneck
+  of an egress route. [inference]
+properties:
+  element_kind: vertical-circulation
+  primary_function: carry evacuating occupants between levels
+links:
+  - target: ../design-parameter/stair-effective-width.yml
+    relationship: has-parameter
+  - target: ../design-element.ont.yml
+    relationship: instance-of

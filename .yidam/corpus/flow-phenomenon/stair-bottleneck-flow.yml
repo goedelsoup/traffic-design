@@ -1,0 +1,17 @@
+class: flow-phenomenon
+label: Bottleneck flow at an egress stair
+description: |
+  The queue that forms upstream of a stair during an evacuation and the capped flow that
+  passes through it. [inference] Once a queue has formed, the outflow is set by the stair's
+  capacity — specific flow times effective width — and not by how many people are waiting,
+  so evacuation time grows linearly with the load. [inference]
+properties:
+  scale: macroscopic
+  medium: pedestrian
+links:
+  - target: ../behavior/crowd-spacing.yml
+    relationship: emerges-from
+  - target: ../demand-profile/evacuation-surge.yml
+    relationship: driven-by
+  - target: ../flow-phenomenon.ont.yml
+    relationship: instance-of

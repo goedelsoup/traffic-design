@@ -1,0 +1,23 @@
+class: model
+label: Social force model
+description: |
+  Helbing and Molnár's 1995 microscopic pedestrian model, in which each pedestrian
+  accelerates toward a desired velocity and is pushed away from other pedestrians and walls by
+  repulsive "social forces". [inference] It reproduces lane formation and clogging at
+  bottlenecks qualitatively; whether its calibrated parameters transfer between sites and
+  between normal and emergency conditions is [open].
+properties:
+  model_family: microscopic-simulation
+  formulation: |
+    m_i dv_i/dt = m_i (v_i⁰ e_i − v_i) / τ_i + Σ_j f_ij + Σ_W f_iW — a relaxation toward the
+    desired velocity v_i⁰ e_i over the time τ_i, plus repulsion from other pedestrians j and
+    walls W. [inference]
+links:
+  - target: ../mechanism/egress-width-bottleneck.yml
+    relationship: represents
+  - target: ../performance-measure/specific-flow.yml
+    relationship: predicts
+  - target: ../human-factor/walking-speed.yml
+    relationship: parameterized-by
+  - target: ../model.ont.yml
+    relationship: instance-of

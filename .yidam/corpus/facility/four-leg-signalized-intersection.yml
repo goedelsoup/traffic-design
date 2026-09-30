@@ -1,0 +1,24 @@
+class: facility
+label: Four-leg signalized intersection
+description: |
+  An urban intersection of two two-way streets under signal control, with marked crosswalks
+  on every leg. [inference] It is the canonical site of the turning-vehicle–pedestrian
+  conflict and of the dilemma zone at the onset of yellow, so its behavior depends on the
+  corner geometry and the signal timing together. [inference]
+properties:
+  facility_type: intersection
+  setting: urban
+  leg_count: 4
+links:
+  - target: ../design-element/travel-lane.yml
+    relationship: composed-of
+  - target: ../design-element/corner-curb.yml
+    relationship: composed-of
+  - target: ../design-element/raised-crosswalk.yml
+    relationship: composed-of
+  - target: ../control-scheme/fixed-time-signal-control.yml
+    relationship: governed-by
+  - target: ../context/darkness.yml
+    relationship: subject-to
+  - target: ../facility.ont.yml
+    relationship: instance-of

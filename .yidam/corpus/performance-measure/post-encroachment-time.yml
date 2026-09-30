@@ -1,0 +1,16 @@
+class: performance-measure
+label: Post-encroachment time
+description: |
+  The time between the first road user leaving a conflict area and the second arriving at
+  it. [inference] A surrogate safety measure: it can be measured from trajectories without
+  waiting for crashes, and values below about 1 to 1.5 s are commonly treated as serious
+  conflicts, a threshold that is [open] and varies by study.
+properties:
+  measure_family: safety-surrogate
+  unit: s
+  better_when: higher
+links:
+  - target: ../interaction/turning-vehicle-pedestrian-conflict.yml
+    relationship: measures
+  - target: ../performance-measure.ont.yml
+    relationship: instance-of

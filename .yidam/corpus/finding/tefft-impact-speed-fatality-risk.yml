@@ -1,0 +1,26 @@
+class: finding
+label: Tefft — pedestrian fatality risk by impact speed
+description: |
+  Tefft's analysis for the AAA Foundation, based on US pedestrian crash data, estimated a
+  struck adult pedestrian's average risk of death at about 10% at an impact speed of 23 mph,
+  25% at 32 mph, 50% at 42 mph, 75% at 50 mph and 90% at 58 mph. [inference] The headline
+  value recorded is the speed at 50% risk, 42 mph (about 68 km/h). [inference] Risk is higher
+  for older pedestrians at every speed. [inference] These figures are from memory, not from a
+  catalogued copy, and should be checked against the source before being relied on. [open]
+properties:
+  method: cross-sectional
+  effect_value: 68
+  effect_unit: km/h impact speed at 50% fatality risk
+  conditions: |
+    US crashes involving pedestrians struck by the front of a car or light truck, drawn from
+    national crash sampling data; average risk across ages. [inference]
+  standing: inference
+links:
+  - target: ../mechanism/corner-radius-turning-speed.yml
+    relationship: supports
+  - target: ../performance-measure/impact-speed.yml
+    relationship: quantifies
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../finding.ont.yml
+    relationship: instance-of

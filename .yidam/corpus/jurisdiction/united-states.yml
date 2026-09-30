@@ -1,0 +1,18 @@
+class: jurisdiction
+label: United States
+description: |
+  The United States, where traffic control devices are standardized nationally by the MUTCD
+  and geometric design is guided by the AASHTO Green Book, adopted in turn by the states.
+  [inference] Much of the quantitative evidence base in road safety — crash modification
+  factors in particular — was produced here, so evidence tagged to this jurisdiction should
+  not be assumed to transfer. [inference]
+properties:
+  level: national
+  drives_on: right
+links:
+  - target: ../design-standard/aashto-green-book-stopping-sight-distance.yml
+    relationship: adopts
+  - target: ../design-standard/mutcd-pedestrian-walking-speed.yml
+    relationship: adopts
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

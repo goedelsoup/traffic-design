@@ -1,0 +1,14 @@
+class: design-element
+label: Corner kerb return
+description: |
+  The curved kerb joining two street edges at an intersection corner. [inference] It sets
+  where turning vehicles travel and how fast they can do so, and it sets the ends of the
+  crosswalk, so it shapes the geometry of the turning-vehicle–pedestrian conflict. [inference]
+properties:
+  element_kind: edge-treatment
+  primary_function: define the turning path and the crossing ends at a corner
+links:
+  - target: ../design-parameter/corner-radius.yml
+    relationship: has-parameter
+  - target: ../design-element.ont.yml
+    relationship: instance-of

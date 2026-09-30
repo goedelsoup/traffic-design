@@ -1,0 +1,32 @@
+class: model
+label: Model
+foundational_type:
+  ontology: bfo
+  type: generically dependent continuant
+  iri: http://purl.obolibrary.org/obo/BFO_0000031
+description: |
+  A computational or analytical method for predicting traffic behavior — the social force
+  model, the Intelligent Driver Model, an HCM procedure — a mechanism made executable.
+properties:
+  - name: model_family
+    type: string
+    required: true
+    values: [microscopic-simulation, macroscopic-flow, cellular-automaton, analytical-procedure, statistical, agent-based]
+    description: The modelling tradition the method belongs to.
+  - name: formulation
+    type: text
+    prose: true
+    description: The model's core equations or rules, in words or notation.
+edges:
+  - relationship: represents
+    target: mechanism
+    direction: out
+    description: A mechanism the model encodes.
+  - relationship: predicts
+    target: performance-measure
+    direction: out
+    description: A measure the model outputs.
+  - relationship: parameterized-by
+    target: human-factor
+    direction: out
+    description: A human capacity that is a model parameter.

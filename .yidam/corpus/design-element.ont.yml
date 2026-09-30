@@ -1,0 +1,23 @@
+class: design-element
+label: Design Element
+foundational_type:
+  ontology: bfo
+  type: material entity
+  iri: http://purl.obolibrary.org/obo/BFO_0000040
+description: |
+  One atomic physical component of a facility — a curb extension, median refuge, raised
+  crosswalk, bike lane buffer, handrail — the smallest unit of design a mechanism can act on.
+properties:
+  - name: element_kind
+    type: string
+    required: true
+    values: [horizontal-geometry, vertical-deflection, separation, crossing-treatment, surface, edge-treatment, vertical-circulation, street-furniture]
+    description: The family of physical intervention this element belongs to.
+  - name: primary_function
+    type: string
+    description: What the element is placed to do, in a short phrase.
+edges:
+  - relationship: has-parameter
+    target: design-parameter
+    direction: out
+    description: The measurable quantities that dimension this element.

@@ -1,0 +1,16 @@
+class: road-user-type
+label: Driver
+description: |
+  A person in the role of controlling a motor vehicle. The same person is a pedestrian a few
+  minutes later; the role, not the person, is what the design addresses. [inference] The
+  vehicle protects the driver while making the driver a source of harm to others, which is why
+  driver behavior dominates outcomes for unprotected users. [inference]
+properties:
+  protection: enclosed
+links:
+  - target: ../vehicle-type/passenger-car.yml
+    relationship: moves-in
+  - target: ../human-factor/perception-reaction-time.yml
+    relationship: constrained-by
+  - target: ../road-user-type.ont.yml
+    relationship: instance-of

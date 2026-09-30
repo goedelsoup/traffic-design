@@ -1,0 +1,17 @@
+class: maneuver
+label: Turn across a crosswalk
+description: |
+  A driver turning from one street into another and crossing the crosswalk on the receiving
+  leg: the near-side turn (right in right-hand traffic, left in left-hand traffic) or the
+  far-side turn across opposing traffic. [inference] The driver's attention is split between
+  the path, oncoming vehicles and the crosswalk, and the corner geometry sets the speed of
+  the turn. [inference]
+properties:
+  maneuver_kind: right-turn
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: performed-by
+  - target: ../design-element/corner-curb.yml
+    relationship: enabled-by
+  - target: ../maneuver.ont.yml
+    relationship: instance-of

@@ -1,0 +1,96 @@
+id: ontology
+summary: Human traffic design — 21 classes spanning design, actors, behavior, emergence, causation, outcome and evidence; BFO-aligned; single elector
+corpus_depth: 42              # 2 per class × 21 classes; user accepted the computed default
+governance: single-elector
+electors: [goedelsoup]
+context: |
+  The domain is every element pertaining to human traffic — people moving through shared space
+  on foot, by wheelchair, bicycle, micromobility, motor vehicle and transit. Scope was set to
+  include both street and road networks and pedestrian spaces (station concourses, plazas,
+  stairs, evacuation routes). The central question is: how will a given traffic design behave?
+
+  The user asked for a rich, low-level class design and deferred class selection to the agent.
+  A first draft of 18 classes was organized as a causal chain — design → perception and
+  behavior → interaction → emergence → performance — with an evidence layer beside it. On the
+  user's answers the corpus is to carry both mechanism-level explanation and quantitative
+  values (parameters, crash modification factors, capacities), and standards are to be held
+  jurisdiction-neutral, each tagged with where it applies.
+
+  The alignment options were explained with sketch nodes: under BFO, design-element and
+  design-parameter as continuants (material entity, quality), human-factor as a disposition,
+  and maneuver, interaction and flow-phenomenon as occurrents; under UFO, road-user-type as a
+  Role (one person is pedestrian, rider and driver in turn) and interaction as a Relator
+  carrying conflict severity and time-to-collision.
+decision: |
+  Classes (21): facility, design-element, design-parameter, control-device, control-scheme,
+  context, demand-profile, road-user-type, vehicle-type, human-factor, maneuver, behavior,
+  interaction, flow-phenomenon, mechanism, performance-measure, model, finding,
+  design-standard, jurisdiction, scenario.
+
+  Edges:
+    facility -composed-of-> design-element
+    facility -subject-to-> context
+    design-element -has-parameter-> design-parameter
+    facility -governed-by-> control-scheme
+    control-scheme -communicated-by-> control-device
+    control-scheme -has-parameter-> design-parameter
+    road-user-type -moves-in-> vehicle-type
+    road-user-type -constrained-by-> human-factor
+    demand-profile -composed-of-> road-user-type
+    maneuver -performed-by-> road-user-type
+    maneuver -enabled-by-> design-element
+    interaction -between-> maneuver
+    behavior -exhibited-by-> road-user-type
+    behavior -shaped-by-> human-factor
+    behavior -modulated-by-> context
+    mechanism -acts-on-> design-element | design-parameter | control-scheme | context
+    mechanism -produces-> behavior
+    mechanism -mediated-by-> human-factor
+    flow-phenomenon -emerges-from-> behavior | interaction
+    flow-phenomenon -driven-by-> demand-profile
+    performance-measure -measures-> flow-phenomenon | interaction
+    model -represents-> mechanism
+    model -predicts-> performance-measure
+    model -parameterized-by-> human-factor
+    finding -supports-> mechanism
+    finding -contradicts-> mechanism
+    finding -quantifies-> performance-measure
+    finding -observed-in-> jurisdiction
+    design-standard -prescribes-> design-parameter | control-scheme
+    design-standard -applies-in-> jurisdiction
+    design-standard -assumes-> human-factor
+    scenario -configures-> facility | control-scheme
+    scenario -loaded-by-> demand-profile
+    scenario -under-> context
+    scenario -predicted-by-> model
+    scenario -evaluated-by-> performance-measure
+
+  Foundational ontology: bfo.
+
+  Governance: single-elector, with goedelsoup as sole elector. The user explored four elector
+  designs before choosing — paradigm electors (mobility/capacity, Safe System, place and
+  self-explaining streets, behavioral adaptation), method electors (empirical vs. model-based),
+  human collaborators, and a single elector holding the schools as corpus content — and
+  proceeded with the single elector.
+rationale: |
+  Mechanism is the hub class: asking how a design will behave is asking which mechanisms fire
+  and how they compose, so design-side classes are decomposed to atomic elements and
+  parameters, and behavior-side classes to maneuvers, tendencies and pairwise interactions.
+  Finding supports/contradicts mechanism lets the corpus hold contested evidence without
+  resolving it prematurely — which is also where the domain's schools of thought disagree.
+
+  Changes from the first draft: geometric-parameter was generalized to design-parameter so
+  signal-timing quantities (cycle length) sit beside geometry; context was added for operating
+  conditions outside the design; demand-profile was added because prediction is impossible
+  without loading; jurisdiction was added so standards and findings can be neutral and tagged.
+  vehicle-type was kept separate from road-user-type because mass, swept path and blind zones
+  drive outcomes independently of who is moving. Conflict was not split from interaction; it
+  is an interaction subtype carried as a property, keeping the class one concept.
+
+  BFO was chosen because the object/process boundary is exactly the line between the design
+  and the behavior the corpus predicts; BFO's role category covers road-user types.
+
+  Single-elector because paradigm or method electors configured by the maintainer would not be
+  independently directed — their divergence would be scripted — and the paradigm conflict is
+  representable as corpus content (contradicting findings, [open] mechanisms, Assessment
+  phases). The sangha remains adoptable when a genuine second elector can be named.

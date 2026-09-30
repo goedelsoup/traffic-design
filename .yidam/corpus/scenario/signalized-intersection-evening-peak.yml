@@ -1,0 +1,30 @@
+class: scenario
+label: Signalized intersection in the evening peak after dark
+description: |
+  The four-leg signalized intersection under fixed-time control, loaded by the weekday
+  evening peak in winter, when the peak falls after dark. The question it poses is how the
+  corner geometry and the raised crosswalks shape the turning-vehicle–pedestrian conflict
+  when detection is degraded.
+properties:
+  prediction: |
+    Darkness lowers yielding and shortens post-encroachment times at the crosswalks.
+    [inference] The raised crosswalks and a small corner radius partly offset this by lowering
+    turning and approach speeds, so conflicts that do occur are at lower impact speeds.
+    [inference] Whether the speed reduction fully compensates for the lost detection distance
+    is [open]: the corpus has no finding that measures the two together.
+  basis: hypothetical
+links:
+  - target: ../facility/four-leg-signalized-intersection.yml
+    relationship: configures
+  - target: ../control-scheme/fixed-time-signal-control.yml
+    relationship: configures
+  - target: ../demand-profile/weekday-pm-peak.yml
+    relationship: loaded-by
+  - target: ../context/darkness.yml
+    relationship: under
+  - target: ../performance-measure/post-encroachment-time.yml
+    relationship: evaluated-by
+  - target: ../performance-measure/impact-speed.yml
+    relationship: evaluated-by
+  - target: ../scenario.ont.yml
+    relationship: instance-of

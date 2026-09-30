@@ -1,0 +1,28 @@
+class: behavior
+label: Behavior
+foundational_type:
+  ontology: bfo
+  type: disposition
+  iri: http://purl.obolibrary.org/obo/BFO_0000016
+description: |
+  A tendency in how users act — speed choice, gap acceptance, yielding, signal compliance,
+  desire-line following — realized in maneuvers and produced or shifted by mechanisms.
+properties:
+  - name: behavior_kind
+    type: string
+    required: true
+    values: [speed-choice, gap-acceptance, yielding, compliance, route-choice, attention, spacing]
+    description: The family of tendency.
+edges:
+  - relationship: exhibited-by
+    target: road-user-type
+    direction: out
+    description: The role that shows this tendency.
+  - relationship: shaped-by
+    target: human-factor
+    direction: out
+    description: The capacity or limit the tendency is bounded by.
+  - relationship: modulated-by
+    target: context
+    direction: out
+    description: A condition that shifts the tendency.

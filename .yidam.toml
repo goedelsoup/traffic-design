@@ -1,0 +1,18 @@
+# Provenance of the yidam template this repository was derived from.
+#
+# Written at clone/overlay time, when the yidam source was still a git
+# repository. Updated by `mise run yidam-vendor-update`.
+#
+# `commit` is the resolvable pin: it is what the re-vendor procedure and CI
+# check out. `template` is the release tag at that commit, or "untagged".
+# `committed` is that commit's date — how old the vendored prelude is.
+# `cli` is the yidam binary in use when this file was written: version (build commit).
+#
+# See .yidam/.vendor/prelude/guidelines/directories.md for the re-vendor procedure.
+
+[yidam]
+origin    = "https://github.com/goedelsoup/yidam.git"
+commit    = "938f4db1a8804a423f50b157b4e1520c1fa6ae17"
+template  = "untagged"
+committed = "2026-09-30"
+cli       = "0.17.0 (f41a1bd)"
