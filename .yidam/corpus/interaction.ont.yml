@@ -23,3 +23,7 @@ edges:
     target: maneuver
     direction: out
     description: The maneuvers whose paths meet.
+  - relationship: located-at
+    target: design-element
+    direction: out
+    description: The element at which the paths meet.

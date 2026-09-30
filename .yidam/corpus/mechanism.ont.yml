@@ -45,3 +45,11 @@ edges:
     target: human-factor
     direction: out
     description: The human capacity the pathway runs through.
+  - relationship: counteracts
+    target: mechanism
+    direction: out
+    description: A mechanism whose effect this one offsets.
+  - relationship: drives
+    target: flow-phenomenon
+    direction: out
+    description: An aggregate pattern the mechanism acts on directly.

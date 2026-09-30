@@ -6,6 +6,7 @@ description: |
   because concurrent phasing puts the two in the crosswalk together by design. [inference]
   How severe it is depends on the vehicle's speed at the crosswalk, which the corner radius
   bounds. [inference]
+  The conflict is located where the turning path crosses the crosswalk: at the kerb return that shapes the turn and at the crossing that the pedestrian occupies. [inference]
 properties:
   interaction_type: crossing
   is_conflict: depends
@@ -14,5 +15,9 @@ links:
     relationship: between
   - target: ../maneuver/crosswalk-crossing.yml
     relationship: between
+  - target: ../design-element/corner-curb.yml
+    relationship: located-at
+  - target: ../design-element/raised-crosswalk.yml
+    relationship: located-at
   - target: ../interaction.ont.yml
     relationship: instance-of

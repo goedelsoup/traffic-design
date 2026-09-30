@@ -5,6 +5,7 @@ description: |
   leading edge low enough that a struck adult pedestrian is typically thrown onto the bonnet
   rather than pushed under. [inference] Its kinetic energy at urban speeds far exceeds what an
   unprotected body tolerates, which is the physical basis of pedestrian injury. [inference]
+  Where the passenger car is the design vehicle, as on residential streets, it sets the smallest corner radius the geometry will allow, because its turning path is what the radius must accommodate. [inference]
 properties:
   mass: 1500
   length: 4.5
@@ -12,5 +13,8 @@ properties:
 links:
   - target: ../road-user-type/driver.yml
     relationship: carries
+  - target: ../design-parameter/corner-radius.yml
+    relationship: sets
+    claim_tag: inference
   - target: ../vehicle-type.ont.yml
     relationship: instance-of

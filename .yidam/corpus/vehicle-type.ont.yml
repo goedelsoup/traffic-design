@@ -26,3 +26,7 @@ edges:
     target: road-user-type
     direction: out
     description: Inverse of moves-in — a role that moves in this vehicle.
+  - relationship: sets
+    target: design-parameter
+    direction: out
+    description: A dimension sized to this vehicle as the design vehicle.

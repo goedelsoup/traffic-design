@@ -43,3 +43,7 @@ edges:
     target: jurisdiction
     direction: out
     description: Where the result was obtained.
+  - relationship: observed-at
+    target: facility
+    direction: out
+    description: The kind of facility the result was obtained at.

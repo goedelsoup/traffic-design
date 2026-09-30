@@ -5,6 +5,7 @@ description: |
   evening peak in winter, when the peak falls after dark. The question it poses is how the
   corner geometry and the raised crosswalks shape the turning-vehicle–pedestrian conflict
   when detection is degraded.
+  The sight distance on its approaches is checked against both the AASHTO and the Manual for Streets rules, because the scenario is jurisdiction-neutral and the two disagree on the perception-reaction time to assume.
 properties:
   prediction: |
     Darkness lowers yielding and shortens post-encroachment times at the crosswalks.
@@ -26,5 +27,9 @@ links:
     relationship: evaluated-by
   - target: ../performance-measure/impact-speed.yml
     relationship: evaluated-by
+  - target: ../design-standard/aashto-green-book-stopping-sight-distance.yml
+    relationship: checked-against
+  - target: ../design-standard/manual-for-streets-stopping-sight-distance.yml
+    relationship: checked-against
   - target: ../scenario.ont.yml
     relationship: instance-of

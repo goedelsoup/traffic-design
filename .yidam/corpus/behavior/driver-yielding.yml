@@ -4,6 +4,7 @@ description: |
   Whether a driver gives way to a pedestrian who is crossing or waiting at a crosswalk.
   [inference] Yielding rates differ widely between sites that have the same legal rule, and
   are higher where approach speeds are low and the crossing is conspicuous. [inference]
+  Yielding is observed in the turn across a crosswalk, where the turning driver meets a pedestrian with a concurrent walk indication. [inference]
 properties:
   behavior_kind: yielding
 links:
@@ -11,5 +12,7 @@ links:
     relationship: exhibited-by
   - target: ../context/darkness.yml
     relationship: modulated-by
+  - target: ../maneuver/turn-across-crosswalk.yml
+    relationship: realized-in
   - target: ../behavior.ont.yml
     relationship: instance-of

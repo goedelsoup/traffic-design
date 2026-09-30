@@ -26,3 +26,7 @@ edges:
     target: context
     direction: out
     description: A condition that shifts the tendency.
+  - relationship: realized-in
+    target: maneuver
+    direction: out
+    description: A movement in which the tendency is observed.

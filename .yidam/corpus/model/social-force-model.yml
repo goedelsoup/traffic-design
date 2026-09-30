@@ -6,6 +6,7 @@ description: |
   repulsive "social forces". [inference] It reproduces lane formation and clogging at
   bottlenecks qualitatively; whether its calibrated parameters transfer between sites and
   between normal and emergency conditions is [open].
+  Laboratory bottleneck experiments are the data its parameters are commonly calibrated and checked against; that this validates it for real emergencies is [open].
 properties:
   model_family: microscopic-simulation
   formulation: |
@@ -19,5 +20,8 @@ links:
     relationship: predicts
   - target: ../human-factor/walking-speed.yml
     relationship: parameterized-by
+  - target: ../finding/bottleneck-specific-flow-experiments.yml
+    relationship: validated-by
+    claim_tag: inference
   - target: ../model.ont.yml
     relationship: instance-of

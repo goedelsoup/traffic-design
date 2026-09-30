@@ -6,6 +6,7 @@ description: |
   offsets any single-point calming measure, and is why speed humps are installed in series at
   short spacing. [inference] How far speeds recover between devices at a given spacing is
   [open].
+  It counteracts the raised crosswalk's deflection effect, confining the speed reduction to the approach to the device. [inference]
 properties:
   pathway: |
     Once past the deflection, the driver no longer anticipates discomfort → the driver
@@ -18,5 +19,7 @@ links:
     relationship: acts-on
   - target: ../behavior/speed-choice.yml
     relationship: produces
+  - target: ../mechanism/raised-crosswalk-deflection.yml
+    relationship: counteracts
   - target: ../mechanism.ont.yml
     relationship: instance-of

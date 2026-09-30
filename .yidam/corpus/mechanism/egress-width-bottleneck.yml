@@ -5,6 +5,7 @@ description: |
   times a specific flow. [inference] Laboratory bottleneck experiments indicate flow grows
   roughly linearly with width, not in discrete steps as extra lanes of walkers form, though
   lanes do form. [inference]
+  It drives the stair bottleneck flow: capping flow at the stair is what the aggregate queue consists of. [inference]
 properties:
   pathway: |
     The approaching crowd exceeds what the bottleneck can pass → density rises upstream →
@@ -20,5 +21,7 @@ links:
     relationship: produces
   - target: ../human-factor/walking-speed.yml
     relationship: mediated-by
+  - target: ../flow-phenomenon/stair-bottleneck-flow.yml
+    relationship: drives
   - target: ../mechanism.ont.yml
     relationship: instance-of

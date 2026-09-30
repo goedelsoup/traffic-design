@@ -30,3 +30,7 @@ edges:
     target: human-factor
     direction: out
     description: A human capacity that is a model parameter.
+  - relationship: validated-by
+    target: finding
+    direction: out
+    description: A result the model's predictions were tested against.

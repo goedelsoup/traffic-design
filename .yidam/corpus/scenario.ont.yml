@@ -42,3 +42,7 @@ edges:
     target: performance-measure
     direction: out
     description: A measure the prediction is stated in.
+  - relationship: checked-against
+    target: design-standard
+    direction: out
+    description: A standard the configuration is checked for compliance with.
