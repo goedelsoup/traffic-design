@@ -1,0 +1,98 @@
+# What may run in this repository. Every entry is declared and not built: none has a `run`,
+# so `yidam run` refuses each by name until one is written. Approved at bootstrap in
+# .yidam/decisions/proposals.yml.
+
+# ── connectors (stubs in crates/) ─────────────────────────────────────────────
+
+# CMF records from the FHWA Clearinghouse → candidate finding nodes, jurisdiction-tagged.
+[capability.cmf-clearinghouse]
+kind   = "connector"
+reads  = ["crates/cmf-clearinghouse/**"]
+writes = [".yidam/corpus/finding/**"]
+verb   = "extract"
+
+# highD / inD / rounD trajectories → per-interaction data for behavior and surrogate safety.
+[capability.trajectory-datasets]
+kind   = "connector"
+reads  = ["crates/trajectory-datasets/**"]
+writes = [".yidam/computed/**"]
+verb   = "extract"
+
+# Jülich pedestrian dynamics experiments → flow, density and specific-flow findings.
+[capability.ped-dynamics-archive]
+kind   = "connector"
+reads  = ["crates/ped-dynamics-archive/**"]
+writes = [".yidam/corpus/finding/**"]
+verb   = "extract"
+
+# OpenStreetMap geometry → candidate facility and design-element nodes for real sites.
+[capability.osm-facility]
+kind   = "connector"
+reads  = ["crates/osm-facility/**"]
+writes = [".yidam/corpus/facility/**", ".yidam/corpus/design-element/**"]
+verb   = "extract"
+
+# ── calculators ───────────────────────────────────────────────────────────────
+
+# Stopping sight distance d = v·t + v²/(2a) for each design standard's assumed reaction time
+# and deceleration. Returns metres per (standard, design speed).
+[capability.stopping-sight-distance]
+kind   = "calculator"
+reads  = [".yidam/corpus/design-standard/**", ".yidam/corpus/human-factor/**", ".yidam/corpus/design-parameter/**"]
+writes = [".yidam/computed/**"]
+verb   = "compute"
+
+# Yellow change interval y = t + v/(2a + 2Gg) plus all-red clearance (w + L)/v.
+# Returns seconds per approach.
+[capability.clearance-interval]
+kind   = "calculator"
+reads  = [".yidam/corpus/human-factor/**", ".yidam/corpus/design-parameter/**", ".yidam/corpus/control-scheme/**"]
+writes = [".yidam/computed/**"]
+verb   = "compute"
+
+# Pedestrian clearance time = crossing width / design walking speed. Returns seconds.
+[capability.ped-crossing-time]
+kind   = "calculator"
+reads  = [".yidam/corpus/human-factor/**", ".yidam/corpus/design-parameter/**", ".yidam/corpus/design-standard/**"]
+writes = [".yidam/computed/**"]
+verb   = "compute"
+
+# Kinetic energy ½mv² of a vehicle type at a given speed. Returns kJ.
+[capability.impact-energy]
+kind   = "calculator"
+reads  = [".yidam/corpus/vehicle-type/**"]
+writes = [".yidam/computed/**"]
+verb   = "compute"
+
+# Product of the CMFs reachable from a scenario (scenario → facility → design-element ←
+# mechanism ← finding), with a warning where two CMFs share a mechanism and are not
+# independent. Returns a factor and warnings per scenario.
+[capability.cmf-composition]
+kind   = "calculator"
+reads  = [".yidam/corpus/**"]
+writes = [".yidam/computed/**"]
+verb   = "compute"
+
+# Egress time = load / (specific flow × effective width) at the governing bottleneck.
+# Returns seconds per egress-route facility.
+[capability.egress-time]
+kind   = "calculator"
+reads  = [".yidam/corpus/facility/**", ".yidam/corpus/design-parameter/**", ".yidam/corpus/finding/**", ".yidam/corpus/demand-profile/**"]
+writes = [".yidam/computed/**"]
+verb   = "compute"
+
+# Mean, variance and count of effect_value over the findings that support each mechanism
+# (statistics domain: mean, variance). Returns one row per mechanism.
+[capability.finding-dispersion]
+kind   = "calculator"
+reads  = [".yidam/corpus/finding/**", ".yidam/corpus/mechanism/**"]
+writes = [".yidam/computed/**"]
+verb   = "compute"
+
+# Post-encroachment time and time-to-collision per interaction from trajectories.
+# Needs trajectory-datasets output. Returns seconds per interaction.
+[capability.surrogate-safety]
+kind   = "calculator"
+reads  = [".yidam/computed/**"]
+writes = [".yidam/computed/**"]
+verb   = "compute"

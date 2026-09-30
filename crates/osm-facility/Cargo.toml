@@ -1,0 +1,8 @@
+[package]
+name = "osm-facility"
+version = "0.0.0"
+edition = "2021"
+publish = false
+description = "Connector stub: OpenStreetMap (Overpass API)"
+
+[dependencies]

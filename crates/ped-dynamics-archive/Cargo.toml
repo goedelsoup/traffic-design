@@ -1,0 +1,8 @@
+[package]
+name = "ped-dynamics-archive"
+version = "0.0.0"
+edition = "2021"
+publish = false
+description = "Connector stub: The Jülich Pedestrian Dynamics Data Archive (ped.fz-juelich.de/da)"
+
+[dependencies]
