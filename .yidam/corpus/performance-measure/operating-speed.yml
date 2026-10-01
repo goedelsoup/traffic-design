@@ -1,0 +1,21 @@
+class: performance-measure
+label: Operating speed (85th-percentile free-flow speed)
+description: |
+  The speed at or below which 85% of free-flowing vehicles travel at a point on a street.
+  [inference] It is the measure the street-design literature most often uses to say how fast
+  a street is driven. The Manual for Streets research reports speed against visibility and
+  carriageway width in this form. [verified] Source:
+  [Manual for Streets](../../catalog/manual-for-streets-2007.md) Figure 7.16.
+  It is a safety and place measure, not an efficiency one: lower is better up to the speed the
+  street is meant to carry. Below that, a further reduction buys little. [inference]
+properties:
+  measure_family: speed
+  unit: km/h
+  better_when: in-range
+links:
+  - target: ../flow-phenomenon/free-flow-speed-distribution.yml
+    relationship: measures
+  - target: ../../catalog/manual-for-streets-2007.md
+    relationship: cites
+  - target: ../performance-measure.ont.yml
+    relationship: instance-of
