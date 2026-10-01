@@ -16,9 +16,17 @@ Sorted by: type, then slug.
 -->
 | Entry | Type | Description | Obtained | Artifacts | Nodes | Elsewhere |
 |---|---|---|---|---|---|---|
+| [aashto-green-book-2018.md](aashto-green-book-2018.md) | standard | AASHTO, A Policy on Geometric Design of Highways and Streets, 7th edition — the US geometric design policy; registered, not obtained (paywalled). | not yet | — | 0 | 0 |
+| [gazis-herman-maradudin-1960.md](gazis-herman-maradudin-1960.md) | paper | The Problem of the Amber Signal Light in Traffic Flow — origin of the dilemma-zone analysis; registered, not obtained (publisher refused the fetch). | not yet | — | 0 | 0 |
+| [helbing-molnar-1995.md](helbing-molnar-1995.md) | paper | The social force model of pedestrian dynamics — model definition, simulation parameters, and simulated lane formation and door oscillations; read in full from arXiv. | yes | — | 1 | 0 |
+| [manual-for-streets-2007.md](manual-for-streets-2007.md) | standard | UK Department for Transport / CLG guidance on residential street design; Sections 7.4–7.5 read, on speed-influencing features and stopping sight distance. | yes | — | 3 | 0 |
+| [mdot-sight-distance-2025.md](mdot-sight-distance-2025.md) | report | Michigan DOT guideline restating the 2018 AASHTO Green Book stopping sight distance formula and assumed values — a secondary source for AASHTO. | yes | — | 2 | 0 |
+| [mutcd-11th-2023.md](mutcd-11th-2023.md) | standard | The current Manual on Uniform Traffic Control Devices, Part 4 (highway traffic signals); Section 4I.06 carries the pedestrian walking speeds forward from the 2009 edition's 4E.06. | yes | — | 1 | 0 |
+| [mutcd-2009.md](mutcd-2009.md) | standard | The 2009 Manual on Uniform Traffic Control Devices, Chapter 4E (pedestrian control features) — pedestrian walking speeds for signal timing; superseded by the 11th edition. | yes | — | 1 | 0 |
 | [seyfried-2009.md](seyfried-2009.md) | paper | Laboratory experiments on unidirectional pedestrian flow through bottlenecks of varying width; flow grows linearly with width, and jams form below fundamental-diagram capacity. | yes | — | 2 | 0 |
 | [tefft-2011.md](tefft-2011.md) | paper | AAA Foundation report estimating a struck pedestrian's risk of severe injury or death by vehicle impact speed, from US crash data. | yes | — | 1 | 0 |
 | [tefft-2013.md](tefft-2013.md) | paper | Journal version of the Tefft impact-speed analysis, Accident Analysis & Prevention 50 (2013) — registered, not yet read. | not yet | — | 0 | 0 |
+| [trl-661.md](trl-661.md) | report | The TRL research behind Manual for Streets on how visibility and carriageway width relate to vehicle speed; registered, not obtained. | not yet | — | 0 | 0 |
 
 **Nodes** counts corpus instances that cite this entry, by a link, an edge `source:` or a quotation's `of:` — the number every gate reads, and what `catalog-uncited` means by *no corpus node draws on this source*. **Elsewhere** counts other files under `.yidam/corpus/` that link here: class definitions and README prose. They are kept apart rather than summed, because a claim resting on a source and a page linking to one are different things. **Artifacts** counts what an entry records having obtained, by content address, and how many of those records name bytes — `1 of 2` is an entry that recorded two and gave a digest for one. It says nothing about whether the bytes are present or correct: that is a fact about the machine asking, and `yidam vault verify` is where it is answered.
 <!-- /REGEN -->
