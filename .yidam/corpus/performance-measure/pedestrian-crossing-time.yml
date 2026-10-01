@@ -11,6 +11,13 @@ description: |
   crosswalk. [inference] It is also what a signal's pedestrian clearance interval must cover,
   which is why it is set from the
   [walking speed](../human-factor/walking-speed.yml) of slow walkers. [inference]
+  At a signal, the time budgeted for the crossing is the walk plus the change interval.
+  [inference] The MUTCD times the change interval at 3.5 ft/s, about 1.07 m/s, from the kerb
+  to the far side. [verified] Source: [MUTCD 11th edition](../../catalog/mutcd-11th-2023.md)
+  §4I.06 ¶07. The [walk interval](../design-parameter/walk-interval-duration.yml) of at least
+  7 s comes before it. [verified] Source: §4I.06 ¶11. So a pedestrian who steps off at the
+  last moment of the walk has the change interval alone. [inference] One who steps off at
+  its start has 7 s more. [inference]
   Shorter is better for exposure, unless it is shortened by hurrying or by skipping the look
   before crossing. [inference]
 properties:
@@ -23,5 +30,9 @@ links:
     claim_tag: inference
   - target: ../../catalog/thompson-2013.md
     relationship: cites
+  - target: ../../catalog/mutcd-11th-2023.md
+    relationship: cites
+  - target: ../design-parameter/walk-interval-duration.yml
+    relationship: related-to
   - target: ../performance-measure.ont.yml
     relationship: instance-of
