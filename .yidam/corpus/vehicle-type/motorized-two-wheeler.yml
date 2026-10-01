@@ -20,11 +20,23 @@ description: |
   No source read gives its mass, length or front height, so all are left unset. [open] Its
   rider is the [motorcyclist](../road-user-type/motorcyclist.yml), not the
   [driver](../road-user-type/driver.yml), whose role is enclosed. [inference]
+  Where [motorized three-wheelers](motorized-three-wheeler.yml) are common, the two share
+  roads and trips. In Rawalpindi in 2019–2021, the rescue service recorded 1,241 crashes in
+  which a three-wheeled rickshaw hit a motorcycle. [verified] Source:
+  [Ur Rehman et al. 2025](../../catalog/ur-rehman-2025-rawalpindi-rickshaw-motorcycle-crashes.md),
+  Table 2. The study counts only the rickshaw driver's injuries, so the motorcyclist's side of
+  those crashes is [open].
 properties: {}
 links:
   - target: ../road-user-type/motorcyclist.yml
     relationship: carries
   - target: ../../catalog/suman-2026.md
+    relationship: cites
+  - target: motorized-three-wheeler.yml
+    relationship: related-to
+    claim_tag: verified
+    source: ur-rehman-2025-rawalpindi-rickshaw-motorcycle-crashes
+  - target: ../../catalog/ur-rehman-2025-rawalpindi-rickshaw-motorcycle-crashes.md
     relationship: cites
   - target: ../vehicle-type.ont.yml
     relationship: instance-of
