@@ -34,7 +34,7 @@ links:
     relationship: quantifies
   - target: ../facility/uncontrolled-pedestrian-crossing.yml
     relationship: observed-at
-    claim_tag: inference
+    claim_tag: open
   - target: ../jurisdiction/united-states.yml
     relationship: observed-in
   - target: ../../catalog/nchrp-841.md
