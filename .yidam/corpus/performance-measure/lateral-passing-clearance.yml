@@ -1,0 +1,23 @@
+class: performance-measure
+label: Lateral passing clearance
+description: |
+  The lateral gap between an overtaking motor vehicle and the cyclist it passes, at the moment
+  of passing. [inference] Studies define the gap differently. Pérez-Zuriaga et al. measured
+  from the bicycle to the vehicle body by laser and subtracted 0.15 m for half the handlebar
+  and 0.12 m for the mirror. [verified] Source: [Pérez-Zuriaga et al. 2021](../../catalog/perez-zuriaga-2021.md) §2.5. The same
+  pass therefore reads about 0.27 m larger as body-to-bicycle spacing than as clearance, so
+  values from different studies, and compliance rates against a legal minimum, cannot be
+  compared without knowing which gap was measured. [inference]
+  More is better up to the point where the driver must cross into oncoming traffic to get it,
+  so the measure is read with lane invasion beside it. [inference]
+properties:
+  measure_family: safety-surrogate
+  unit: m
+  better_when: higher
+links:
+  - target: ../interaction/motor-vehicle-overtaking-cyclist.yml
+    relationship: measures
+  - target: ../../catalog/perez-zuriaga-2021.md
+    relationship: cites
+  - target: ../performance-measure.ont.yml
+    relationship: instance-of
