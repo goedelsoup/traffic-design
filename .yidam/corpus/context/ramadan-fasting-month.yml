@@ -1,0 +1,49 @@
+class: context
+label: Ramadan fasting month
+description: |
+  The ninth month of the lunar calendar, in which Muslims "must refrain from eating,
+  drinking, and smoking during daylight hours", and the fast is broken at sunset. [verified]
+  Source: [Zohrevandi et al. 2025](../../catalog/zohrevandi-2025-ramadan-traffic-crashes-guilan.md)
+  Introduction. Being lunar, it moves through the solar year, so its effect on a road network
+  is not tied to one season. [inference] Two things change at once: people fast, and trips
+  gather before the meal at sunset. [inference] Studies that compare the month with the rest
+  of the year cannot separate them. [inference]
+  In Guilan province, Iran, over three Ramadans, daily crashes ran at 1.141 times (95% CI
+  1.098–1.185) and daily injuries at 1.190 times (1.136–1.246) the rest of the year, holding
+  daily traffic, rainfall and public holidays. [verified] Daily deaths gave 1.133
+  (0.932–1.377), not significant. [verified] Source: Tables 3–5. Mean speed was 76.08 km/h
+  in Ramadan against 74.56 km/h, not a significant difference (p 0.09). [verified] Source:
+  Table 2. That paper reports traffic both ways: its abstract says traffic "increased
+  significantly", but its Table 2 has fewer cars in Ramadan, 19,690 against 21,097 a day.
+  [verified] Its plain Poisson model on a daily series likely understates the uncertainty.
+  [inference]
+  In Saudi Arabia in 2021, 24.47% of road injuries attended by the national ambulance service
+  in Ramadan fell between 17:30 and 19:00, against 21.53% in the rest of the year. [verified]
+  The shift varied by region, from an odds ratio of 2.14 (1.44–3.17) in Northern Borders to
+  0.67 (0.44–0.99) in Bahah. [verified] Source:
+  [Alsofayan et al. 2022](../../catalog/alsofayan-2022-ramadan-sunset-road-injuries.md)
+  Tables 2–3. The window is fixed by the clock all year, while sunset is not, so part of the
+  shift may be the season in which Ramadan fell. [inference]
+  So the month reshapes when crashes occur, much as the
+  [clock change](clock-change-transition.yml) does, and perhaps how many occur. [inference]
+  Whether fasting itself impairs drivers, through low blood sugar or the
+  [sleep loss](../human-factor/driver-sleep-loss.yml) the Guilan authors cite, was not
+  measured in either study. [open] Neither study reports pedestrians separately from vehicle
+  occupants. [verified] Source: the Methods of both.
+properties:
+  context_kind: temporal
+links:
+  - target: ../behavior/speed-choice.yml
+    relationship: conditions
+    claim_tag: inference
+  - target: clock-change-transition.yml
+    relationship: related-to
+  - target: ../human-factor/driver-sleep-loss.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/zohrevandi-2025-ramadan-traffic-crashes-guilan.md
+    relationship: cites
+  - target: ../../catalog/alsofayan-2022-ramadan-sunset-road-injuries.md
+    relationship: cites
+  - target: ../context.ont.yml
+    relationship: instance-of

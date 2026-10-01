@@ -30,6 +30,14 @@ description: |
   results point the same way across the US studies reported. [inference] None of the primary
   studies was read, and all but the Irish one are from the USA. [verified] How much of the
   pedestrian jump is light rather than a change in who walks at that hour is [open].
+  The [Ramadan fasting month](ramadan-fasting-month.yml) runs the experiment the other way:
+  light keeps its solar time while trips move toward sunset, when the fast is broken.
+  [inference] In Saudi Arabia in 2021, 24.47% of Ramadan road injuries attended by the
+  ambulance service fell between 17:30 and 19:00, against 21.53% in the rest of the year.
+  [verified] Source:
+  [Alsofayan et al. 2022](../../catalog/alsofayan-2022-ramadan-sunset-road-injuries.md)
+  Table 2. Set beside the clock change, it suggests that when trips are made counts as well
+  as how dark it is then. [inference]
 properties:
   context_kind: temporal
 links:
@@ -40,6 +48,10 @@ links:
     relationship: conditions
     claim_tag: inference
   - target: ../../catalog/carey-sarma-2017-dst-review.md
+    relationship: cites
+  - target: ramadan-fasting-month.yml
+    relationship: related-to
+  - target: ../../catalog/alsofayan-2022-ramadan-sunset-road-injuries.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
