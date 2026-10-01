@@ -1,0 +1,81 @@
+class: scenario
+label: A Puffin crossing outside a primary school at dismissal
+description: |
+  A nearside signal-controlled crossing of the Puffin type, with kerbside and on-crossing
+  detectors, across a 7 m two-lane street at the gate of a primary school, in the hour after
+  the afternoon bell. The question it poses is whether detector-extended clearance serves the
+  slowest people the school run brings, and what the pulse does to the crossing's operation.
+  The site is supposed and the timings are UK guidance, so the basis is hypothetical.
+  [inference]
+properties:
+  prediction: |
+    **The load.** In England 35% of weekday education trips and 31% of escort education trips
+    start between 15:00 and 15:59, and those two purposes make up 52% of all weekday trips
+    starting then. Among children aged 5–10, 47% of school trips are walked, 45% are made by car
+    or van, and 4% travel alone. [verified] Source:
+    [National Travel Survey](../../catalog/dft-nts-2025-school-trips.md) NTS0502a–b, NTS0613a and
+    c, 2025; see [weekday school run](../demand-profile/weekday-school-run.yml). So the crossing
+    serves groups: young children walking with adults, some with pushchairs, crossing together
+    in a short pulse after the bell. [inference] How many arrive in the busiest minutes is not
+    in the source. [open]
+    **Calls.** Kerbside detection cancels a call when nobody is seen waiting for 2–4 s, but "At
+    sites with high pedestrian demand, kerbside detection may be of limited value as demand is
+    likely to be present for the majority of the time". [verified] Source:
+    [Traffic Signs Manual ch. 6](../../catalog/dft-2019-traffic-signs-manual-chapter-6.md)
+    §11.11.3, §11.11.5. During the pulse the crossing should therefore run a pedestrian stage
+    nearly every cycle, and the vehicle green fall to its minimum, typically 7 s, with longer
+    vehicle greens advised against above 30 s. [inference] The green settings are from Table
+    18-2. [verified] The manual adds that the invitation to cross may need lengthening where
+    there are "schools nearby" and "high proportions of disabled, older or slower moving
+    pedestrians". [verified] Source: §18.6.4.
+    **Clearance.** In consecutive mode the variable all-red maximum across 7 m is
+    (L/s + 3 s) − 3 s: 6 s at a design speed of 1.2 m/s and 7 s at 1.0 m/s, after a 3 s fixed
+    all-red. [verified] Source: §11.10.2. So someone who steps off as the green ends has
+    9 s to cross at the usual design speed, or 10 s at the slower one, while detectors see them.
+    [inference] That needs 0.78 m/s or 0.70 m/s. [inference] Most adults walk faster: US
+    crossers over 60 had a 15th-percentile speed of 0.92 m/s. [verified] Users of a walker
+    averaged 0.63 m/s and above-knee amputees 0.60 m/s, in figures the report reproduces from
+    an earlier study that was not read. [verified] Source:
+    [NCHRP Report 562](../../catalog/nchrp-562.md) Tables 4, 18 and 19; see
+    [walking speed](../human-factor/walking-speed.yml). At 0.63 m/s, 7 m takes 11.1 s, so even
+    at the slower setting such a walker who steps off late is still on the crossing when the
+    extension runs out. [inference] How fast young children cross, alone or held by the hand, is
+    not in any source read. [open] A group moves at the pace of its slowest member, so the
+    child's speed may set the group's. [inference]
+    **What detection buys.** The extension runs only while someone is on the crossing and gaps
+    out when the last person leaves. [verified] Source: Table 18-2; see
+    [detector-extended clearance](../control-scheme/detector-extended-pedestrian-clearance.yml).
+    In the pulse, a stream of late starters keeps the crossing occupied, so the all-red will
+    often run to its maximum. [inference] Outside the pulse it costs traffic almost nothing.
+    [inference] A countdown display cannot be added, because on-crossing detection "cannot be
+    used with pedestrian countdown". [verified] Source: §11.11.2.
+    **The kerb edge.** Being controlled, the crossing takes red blister paving, 1200 mm deep
+    where it lies in the line of travel. [verified] Source:
+    [DfT tactile paving guidance](../../catalog/dft-2021-tactile-paving.md) §2.2, §2.4; see
+    [blister tactile paving](../control-device/blister-tactile-paving.yml). Demand units sit
+    0.5 m from the studs so that people standing on it can reach them. [verified] Source:
+    Traffic Signs Manual ch. 6 §19.1.4. A crowd waiting after the bell stands on that surface
+    and around the unit, which may hide the nearside signal from those behind; the manual
+    offers high-level repeaters where "standard height pedestrian demand units can be masked
+    by waiting pedestrians". [verified] Source: §19.1.8. Whether children see the nearside red
+    figure over adults is [open].
+    No source read evaluates a Puffin crossing at a school, and none measures pedestrians left
+    on the crossing at the end of the all-red. [open]
+  basis: hypothetical
+links:
+  - target: ../control-scheme/detector-extended-pedestrian-clearance.yml
+    relationship: configures
+  - target: ../demand-profile/weekday-school-run.yml
+    relationship: loaded-by
+  - target: ../performance-measure/pedestrian-crossing-time.yml
+    relationship: evaluated-by
+  - target: ../../catalog/dft-nts-2025-school-trips.md
+    relationship: cites
+  - target: ../../catalog/dft-2019-traffic-signs-manual-chapter-6.md
+    relationship: cites
+  - target: ../../catalog/nchrp-562.md
+    relationship: cites
+  - target: ../../catalog/dft-2021-tactile-paving.md
+    relationship: cites
+  - target: ../scenario.ont.yml
+    relationship: instance-of
