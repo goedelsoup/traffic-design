@@ -116,6 +116,7 @@ Sorted by: kind, then alphabetically.
 | [weekend-small-hours-traffic.yml](demand-profile/weekend-small-hours-traffic.yml) | demand-profile | Weekend small-hours motor traffic | 8 | 5v / 7i / 1o | 0v / 5i / 0o | 51 |
 | [advance-yield-line.yml](design-element/advance-yield-line.yml) | design-element | Advance yield or stop line | 2 | 3v / 1i / 0o | — | 21 |
 | [bicycle-box.yml](design-element/bicycle-box.yml) | design-element | Bicycle box (advanced stop line for cyclists) | 7 | 13v / 5i / 2o | — | 64 |
+| [bus-lane.yml](design-element/bus-lane.yml) | design-element | Bus lane | 12 | 12v / 8i / 3o | 2v / 1i / 0o | 80 |
 | [central-island.yml](design-element/central-island.yml) | design-element | Roundabout central island | 2 | 3v / 1i / 1o | — | 20 |
 | [circulatory-roadway.yml](design-element/circulatory-roadway.yml) | design-element | Roundabout circulatory roadway | 2 | 1v / 2i / 0o | — | 17 |
 | [corner-curb.yml](design-element/corner-curb.yml) | design-element | Corner kerb return | 3 | 0v / 2i / 0o | — | 16 |
@@ -433,7 +434,7 @@ Sorted by: kind, then alphabetically.
 | [horse-rider.yml](road-user-type/horse-rider.yml) | road-user-type | Horse rider or handler | 2 | 11v / 5i / 2o | — | 40 |
 | [mobility-scooter-rider.yml](road-user-type/mobility-scooter-rider.yml) | road-user-type | Mobility scooter rider | 8 | 11v / 8i / 1o | 0v / 1i / 0o | 56 |
 | [motorcycle-delivery-rider.yml](road-user-type/motorcycle-delivery-rider.yml) | road-user-type | Motorcycle delivery rider | 4 | 9v / 6i / 3o | 1v / 0i / 0o | 51 |
-| [motorcyclist.yml](road-user-type/motorcyclist.yml) | road-user-type | Motorcyclist (rider of a motorized two-wheeler) | 13 | 10v / 6i / 3o | 0v / 1i / 0o | 79 |
+| [motorcyclist.yml](road-user-type/motorcyclist.yml) | road-user-type | Motorcyclist (rider of a motorized two-wheeler) | 15 | 12v / 7i / 3o | 0v / 1i / 0o | 91 |
 | [older-cyclist.yml](road-user-type/older-cyclist.yml) | road-user-type | Older cyclist | 8 | 9v / 7i / 2o | 0v / 3i / 0o | 56 |
 | [older-driver.yml](road-user-type/older-driver.yml) | road-user-type | Older driver | 14 | 14v / 10i / 1o | 0v / 2i / 0o | 92 |
 | [older-pedestrian.yml](road-user-type/older-pedestrian.yml) | road-user-type | Older pedestrian | 11 | 14v / 9i / 2o | 0v / 1i / 0o | 81 |
