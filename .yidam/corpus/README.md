@@ -45,8 +45,10 @@ Sorted by: kind, then alphabetically.
 | [pedestrian-signal-head.yml](control-device/pedestrian-signal-head.yml) | control-device | Pedestrian signal head | 6 | 5v / 1i / 0o | — | 34 |
 | [rectangular-rapid-flashing-beacon.yml](control-device/rectangular-rapid-flashing-beacon.yml) | control-device | Rectangular rapid flashing beacon (RRFB) | 5 | 4v / 2i / 0o | 0v / 1i / 0o | 38 |
 | [speed-limit-sign.yml](control-device/speed-limit-sign.yml) | control-device | Speed limit sign | 3 | 1v / 3i / 0o | — | 20 |
+| [stop-sign.yml](control-device/stop-sign.yml) | control-device | STOP sign | 3 | 5v / 1i / 1o | — | 30 |
 | [vehicle-signal-head.yml](control-device/vehicle-signal-head.yml) | control-device | Vehicle signal head | 2 | 0v / 2i / 0o | — | 15 |
-| [yield-sign.yml](control-device/yield-sign.yml) | control-device | Yield sign | 3 | 1v / 2i / 0o | — | 19 |
+| [yield-sign.yml](control-device/yield-sign.yml) | control-device | Yield sign | 4 | 4v / 3i / 0o | — | 28 |
+| [all-way-stop-control.yml](control-scheme/all-way-stop-control.yml) | control-scheme | All-way stop control | 3 | 4v / 3i / 3o | — | 35 |
 | [automated-speed-enforcement.yml](control-scheme/automated-speed-enforcement.yml) | control-scheme | Automated speed enforcement | 3 | 7v / 7i / 1o | — | 44 |
 | [exclusive-pedestrian-phase.yml](control-scheme/exclusive-pedestrian-phase.yml) | control-scheme | Exclusive pedestrian phase (scramble) | 6 | 20v / 6i / 1o | — | 80 |
 | [fixed-time-signal-control.yml](control-scheme/fixed-time-signal-control.yml) | control-scheme | Fixed-time signal control | 3 | 0v / 3i / 0o | — | 19 |
@@ -88,6 +90,7 @@ Sorted by: kind, then alphabetically.
 | [yellow-change-interval.yml](design-parameter/yellow-change-interval.yml) | design-parameter | Yellow change interval | 2 | 0v / 2i / 0o | — | 18 |
 | [aashto-green-book-stopping-sight-distance.yml](design-standard/aashto-green-book-stopping-sight-distance.yml) | design-standard | AASHTO Green Book stopping sight distance | 5 | 2v / 1i / 1o | — | 28 |
 | [manual-for-streets-stopping-sight-distance.yml](design-standard/manual-for-streets-stopping-sight-distance.yml) | design-standard | Manual for Streets stopping sight distance | 5 | 5v / 0i / 1o | — | 35 |
+| [mutcd-2009-multi-way-stop.yml](design-standard/mutcd-2009-multi-way-stop.yml) | design-standard | MUTCD 2009 multi-way stop criteria | 4 | 6v / 1i / 2o | — | 35 |
 | [mutcd-2009-no-turn-on-red.yml](design-standard/mutcd-2009-no-turn-on-red.yml) | design-standard | MUTCD 2009 turn-on-red rule and No Turn on Red sign conditions | 6 | 11v / 7i / 2o | — | 57 |
 | [mutcd-2009-pedestrian-hybrid-beacon.yml](design-standard/mutcd-2009-pedestrian-hybrid-beacon.yml) | design-standard | MUTCD 2009 pedestrian hybrid beacon | 7 | 8v / 2i / 1o | 0v / 1i / 0o | 49 |
 | [mutcd-leading-pedestrian-interval.yml](design-standard/mutcd-leading-pedestrian-interval.yml) | design-standard | MUTCD leading pedestrian interval | 6 | 1v / 1i / 0o | 0v / 1i / 0o | 33 |

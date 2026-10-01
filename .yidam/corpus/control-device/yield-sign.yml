@@ -7,6 +7,13 @@ description: |
   Source: [NCHRP Research Report 1043](../../catalog/nchrp-1043.md) §12.2.1.
   The sign states the rule. The entry geometry is what slows the driver enough to obey it.
   [inference]
+  In the US manual, where "a full stop is not necessary at all times", a YIELD sign should be
+  considered before a [STOP sign](stop-sign.yml). [verified] Source: [MUTCD 2009](../../catalog/mutcd-2009.md)
+  §2B.06 ¶01. A driver at a YIELD sign must "slow down to a speed that is reasonable for the
+  existing conditions or stop when necessary". [verified] Source: §2B.08 ¶02. Apart from
+  roundabouts, YIELD signs "shall not be placed on all of the approaches to an intersection".
+  [verified] Source: §2B.09 ¶03. So there is no all-way yield to match
+  [all-way stop control](../control-scheme/all-way-stop-control.yml). [inference]
 properties:
   device_kind: sign
   modality: visual
@@ -14,6 +21,8 @@ links:
   - target: ../control-scheme/yield-on-entry.yml
     relationship: communicates
   - target: ../../catalog/nchrp-1043.md
+    relationship: cites
+  - target: ../../catalog/mutcd-2009.md
     relationship: cites
   - target: ../control-device.ont.yml
     relationship: instance-of

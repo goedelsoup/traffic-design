@@ -1,0 +1,35 @@
+class: control-scheme
+label: All-way stop control
+description: |
+  Every approach to an unsignalized intersection must stop, and drivers then take turns.
+  [inference] In the US manual it is "multi-way stop control", marked by a STOP sign with an
+  ALL WAY plaque on each approach. [verified] Source:
+  [MUTCD 2009](../../catalog/mutcd-2009.md) §2B.05 ¶04–05, §2B.07. It sits between two-way
+  stop control and a signal. Every vehicle is delayed, but no stream has priority, so no driver
+  has to judge a gap in a stream that does not stop. [inference]
+  The manual says it is "used where the volume of traffic on the intersecting roads is
+  approximately equal". It names pedestrians and cyclists among its "safety concerns", along
+  with "all road users expecting other road users to stop". [verified] Source: §2B.07 ¶01.
+  That last risk is particular to the scheme. A pedestrian or cyclist may step out because
+  every approach has a sign, and a driver who rolls the stop then meets them. [inference]
+  The manual may also use it as an interim measure "while arrangements are being made" for a
+  signal. [verified] Source: §2B.07 ¶04.
+  How drivers behave under it is not established here. How many come to a full stop, what
+  queueing delay it adds, and how it compares with a roundabout or a signal for pedestrians are
+  [open]. No observational study of all-way stops has been read.
+properties:
+  control_type: stop-control
+  right_of_way: |
+    Each driver must stop at the line. With no sign, the base rule is that a driver yields to
+    anyone already in the intersection, and the driver on the left yields to the one on the
+    right. [verified] Source: MUTCD 2009 §2B.04 ¶01. The manual does not set out an order of
+    departure among drivers who have all stopped. That is left to state law, which was not read.
+    [open] Whether turning drivers must yield to pedestrians in the crosswalks at an all-way
+    stop is likewise state law and not read. [open]
+links:
+  - target: ../control-device/stop-sign.yml
+    relationship: communicated-by
+  - target: ../../catalog/mutcd-2009.md
+    relationship: cites
+  - target: ../control-scheme.ont.yml
+    relationship: instance-of
