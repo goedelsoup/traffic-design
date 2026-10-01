@@ -347,7 +347,7 @@ Sorted by: kind, then alphabetically.
 | [lateral-passing-clearance.yml](performance-measure/lateral-passing-clearance.yml) | performance-measure | Lateral passing clearance | 4 | 7v / 6i / 0o | — | 39 |
 | [ninety-fifth-percentile-queue.yml](performance-measure/ninety-fifth-percentile-queue.yml) | performance-measure | 95th-percentile queue | 4 | 3v / 0i / 0o | — | 22 |
 | [operating-speed.yml](performance-measure/operating-speed.yml) | performance-measure | Operating speed (85th-percentile free-flow speed) | 5 | 2v / 3i / 0o | — | 32 |
-| [pedestrian-casualty-rate-per-vehicle-mile.yml](performance-measure/pedestrian-casualty-rate-per-vehicle-mile.yml) | performance-measure | Pedestrian casualty rate per vehicle-mile | 3 | 4v / 6i / 0o | — | 37 |
+| [pedestrian-casualty-rate-per-vehicle-mile.yml](performance-measure/pedestrian-casualty-rate-per-vehicle-mile.yml) | performance-measure | Pedestrian casualty rate per vehicle-mile | 6 | 4v / 11i / 0o | — | 55 |
 | [pedestrian-crossing-time.yml](performance-measure/pedestrian-crossing-time.yml) | performance-measure | Pedestrian crossing time | 5 | 3v / 6i / 0o | 0v / 1i / 0o | 38 |
 | [pedestrian-density.yml](performance-measure/pedestrian-density.yml) | performance-measure | Pedestrian density | 4 | 2v / 1i / 0o | 0v / 1i / 0o | 25 |
 | [pedestrian-fatality-risk.yml](performance-measure/pedestrian-fatality-risk.yml) | performance-measure | Pedestrian fatality risk given a crash | 7 | 4v / 4i / 0o | 0v / 1i / 0o | 45 |
@@ -395,6 +395,7 @@ Sorted by: kind, then alphabetically.
 | [conventional-bicycle.yml](vehicle-type/conventional-bicycle.yml) | vehicle-type | Conventional bicycle | 4 | 5v / 6i / 2o | — | 46 |
 | [electric-kick-scooter.yml](vehicle-type/electric-kick-scooter.yml) | vehicle-type | Electric kick scooter | 3 | 9v / 5i / 1o | — | 39 |
 | [full-size-pickup.yml](vehicle-type/full-size-pickup.yml) | vehicle-type | Full-size pickup truck | 5 | 4v / 1i / 1o | — | 34 |
+| [light-goods-vehicle.yml](vehicle-type/light-goods-vehicle.yml) | vehicle-type | Light goods vehicle (van) | 8 | 4v / 8i / 3o | — | 50 |
 | [mobility-scooter.yml](vehicle-type/mobility-scooter.yml) | vehicle-type | Mobility scooter | 4 | 8v / 3i / 1o | — | 34 |
 | [motorized-two-wheeler.yml](vehicle-type/motorized-two-wheeler.yml) | vehicle-type | Motorized two-wheeler (motorcycle, scooter, moped) | 3 | 5v / 5i / 2o | — | 30 |
 | [passenger-car.yml](vehicle-type/passenger-car.yml) | vehicle-type | Passenger car | 6 | 3v / 4i / 0o | 0v / 1i / 0o | 40 |

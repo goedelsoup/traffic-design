@@ -14,6 +14,18 @@ description: |
   location-adjusted. [inference]
   In Great Britain in 2019–2023, combustion-engine cars injured 58.88 pedestrians per billion
   vehicle-miles. [verified] Source: Table 1.
+  Public tables give a similar figure. Dividing 2021–2025 STATS19 pedestrian casualties struck
+  by a car or taxi by DfT car-and-taxi mileage gives about 58.8 per billion vehicle-miles.
+  [inference] Sources:
+  [STATS19, pedestrians by vehicle type](../../catalog/dft-stats19-2021-2025-pedestrians-by-vehicle-type.md);
+  [TRA0101 and TRA0104](../../catalog/dft-tra0101-tra0104-vehicle-miles.md). The years, and
+  the inclusion of taxis and electric cars, differ from Wadud's, so the match is approximate.
+  [inference]
+  Location moves the rate more than vehicle type does. On urban roads alone the car-and-taxi
+  rate is about 140 per billion vehicle-miles, over twice the all-roads figure. [inference]
+  [Vans](../vehicle-type/light-goods-vehicle.yml) give about 24.8 on all roads and 68 on urban
+  roads. [inference] Their ratio to cars is about 0.42 on all roads and 0.49 on urban roads,
+  so part of the van–car gap is where vans are driven. [inference]
   The choice of distance changes the answer. A Montreal study divided pedestrian injuries by
   passenger-kilometres instead, and found car travel injured 4.1 times as many pedestrians
   per passenger-kilometre as [city bus](../vehicle-type/city-bus.yml) travel on the same ten
@@ -33,5 +45,11 @@ links:
     relationship: cites
   - target: ../../catalog/morency-2018-bus-vs-car-injury.md
     relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-pedestrians-by-vehicle-type.md
+    relationship: cites
+  - target: ../../catalog/dft-tra0101-tra0104-vehicle-miles.md
+    relationship: cites
+  - target: ../vehicle-type/light-goods-vehicle.yml
+    relationship: related-to
   - target: ../performance-measure.ont.yml
     relationship: instance-of

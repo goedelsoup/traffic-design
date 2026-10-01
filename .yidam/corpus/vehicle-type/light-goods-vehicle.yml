@@ -1,0 +1,50 @@
+class: vehicle-type
+label: Light goods vehicle (van)
+description: |
+  A van or other goods vehicle of no more than 3,500 kg gross vehicle weight. [verified]
+  Source: [TRA0101 and TRA0104](../../catalog/dft-tra0101-tra0104-vehicle-miles.md), note 1.
+  In Great Britain such vehicles drove 287.0 billion miles in 2021–2025, against 1,235.2
+  billion for cars and taxis. [verified] Source: TRA0101, summed. Of that van mileage, 84.5
+  billion was on urban roads. [verified] Source: TRA0104, summed.
+  Per mile, vans struck fewer pedestrians than cars did. Over the same years police recorded
+  7,109 pedestrian casualties struck by a van, against 72,583 struck by a car or taxi.
+  [verified] Source:
+  [STATS19, pedestrians by vehicle type](../../catalog/dft-stats19-2021-2025-pedestrians-by-vehicle-type.md).
+  That is about 24.8 casualties per billion van-miles against 58.8 per billion car- and
+  taxi-miles, a ratio of about 0.42. [inference] On urban roads alone it is about 68 against
+  140, a ratio of about 0.49. [inference] The urban figure assumes the police urban code and
+  the population-based urban roads of TRA0104 match. [inference]
+  Given a crash, vans were more often fatal. On urban roads, 2.3% of pedestrians struck by a
+  van died, against 1.4% struck by a car or taxi. [inference] Per urban mile vans still
+  killed fewer: about 1.6 pedestrians per billion van-miles against 1.9 per billion car-miles.
+  [inference] Why the van case is more often fatal is not shown by these data. Front-end
+  height, as for [pickups](full-size-pickup.yml), is one candidate, but no van front-end
+  measurement has been read. [open]
+  How vans strike pedestrians differs too. A reversing vehicle struck 12.5% of van-struck
+  pedestrians, against 6.1% of car-struck ones, and 18.0% were on a footway or verge, against
+  10.4%. [inference] Source: STATS19 counts above. Kerbside loading puts vans
+  [reversing](../maneuver/reversing.yml) near people on foot, which fits that pattern but is
+  not measured here. [inference]
+  The lower per-mile rate does not show that a van is safer to be near. It mixes the vehicle
+  with where, when and by whom it is driven. [inference] The data cannot separate those.
+  [open] See [pedestrian casualty rate per vehicle-mile](../performance-measure/pedestrian-casualty-rate-per-vehicle-mile.yml).
+  No representative mass, length or front height has been read, so they are left unset.
+  [open]
+properties: {}
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: carries
+  - target: passenger-car.yml
+    relationship: related-to
+  - target: full-size-pickup.yml
+    relationship: related-to
+  - target: ../maneuver/reversing.yml
+    relationship: related-to
+  - target: ../performance-measure/pedestrian-casualty-rate-per-vehicle-mile.yml
+    relationship: related-to
+  - target: ../../catalog/dft-tra0101-tra0104-vehicle-miles.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-pedestrians-by-vehicle-type.md
+    relationship: cites
+  - target: ../vehicle-type.ont.yml
+    relationship: instance-of
