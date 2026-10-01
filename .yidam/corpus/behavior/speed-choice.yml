@@ -13,6 +13,12 @@ description: |
   the limit at the camera. [inference] It says nothing about mean speed, or about speed away
   from the camera, neither of which was measured. [open]
   At a corner, speed choice shows up as the speed of the turn across the crosswalk. [inference]
+  Speed choice rests partly on perceived speed, and what the eye sees can bias it. In a
+  simulator, drivers holding a target speed drove 70.9 km/h in dense [fog](../context/fog.yml)
+  and 101.3 km/h behind an even contrast loss, against 85.1 km/h in clear conditions.
+  [verified] Source: [Pretto et al. 2012](../../catalog/pretto-2012-fog-speed-perception.md)
+  Results, experiment 2. So a driver who holds a speed by feel is steered by where in the
+  scene contrast falls, not only by the road's layout. [inference]
 properties:
   behavior_kind: speed-choice
 links:
@@ -23,6 +29,8 @@ links:
   - target: ../maneuver/turn-across-crosswalk.yml
     relationship: realized-in
   - target: ../../catalog/stagoff-belfort-2025.md
+    relationship: cites
+  - target: ../../catalog/pretto-2012-fog-speed-perception.md
     relationship: cites
   - target: ../behavior.ont.yml
     relationship: instance-of
