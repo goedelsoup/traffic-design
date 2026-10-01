@@ -1,0 +1,57 @@
+class: control-device
+label: Countdown pedestrian signal
+description: |
+  A numeric display beside the pedestrian signal head that counts down the seconds left in
+  the flashing DON'T WALK interval. In the 2009 MUTCD it is required wherever that interval
+  is more than 7 s, and optional below. [verified] Source:
+  [MUTCD 2009](../../catalog/mutcd-2009.md) §4E.07 ¶01–02 (Standard and Option). It counts
+  only the pedestrian change interval, never the WALK interval or the vehicle red clearance,
+  and then goes dark. [verified] Source: §4E.07 ¶05–06. So it tells pedestrians how long
+  they have to finish crossing, and it is equally visible to drivers. [inference]
+
+  **What it did to collisions.** Toronto fitted countdown signals at every signalised
+  intersection in the late 2000s, which made the roll-out a natural experiment. [inference]
+  The same data from 1,965 intersections and 9,262 police-reported pedestrian collisions
+  have been analysed twice, with opposite readings:
+  - The first analysis treated 2000–2006 as "before" and found no change: RR 1.014
+    (95% CI 0.958–1.073). [verified] Source:
+    [Camden et al. 2012](../../catalog/camden-2012.md) Table 1. The authors later corrected
+    it: it "did not account for temporal trends ... nor the effects of seasonality", so "the
+    results may be biased in magnitude or direction". [verified] Source: correction.
+  - The reanalysis compared before and after within 2007–2009, adjusting for year, season and
+    each intersection's 2000–2006 baseline. Pedestrian collisions rose 26% (IRR 1.26,
+    95% CI 1.11–1.42). [verified] Source:
+    [Richmond et al. 2014](../../catalog/richmond-2014.md) Table 1. The rise was in adults
+    16–59 (1.34) and in fatal or major injuries (1.51), and it was largest where a vehicle
+    went straight through while the pedestrian had right of way (1.70). Children showed no
+    change (0.96, 0.69–1.33). [verified] Source: Table 2.
+  The reanalysis is the better design, and its own authors prefer it. [inference] But it has
+  unresolved defects: more intersection-months than the roll-out window allows, and crude
+  rates (about 24 and 59 per 1,000 intersection-months) far from the adjusted 1.26. [inference]
+  See the catalog entry. So a harm of the order of a quarter is the best available reading,
+  held loosely. [inference]
+
+  **Why it could raise collisions.** That straight-through collisions with pedestrians who had
+  right of way rose most, and turning ones did not, fits drivers reading the countdown and
+  hurrying to beat the change. [inference] The authors offer driver or pedestrian "hurrying"
+  but measured neither speed nor behaviour. [verified] Source: Discussion. The display is
+  meant for pedestrians, yet it gives drivers the time to the end of the green. [inference]
+  Whether it also changes when pedestrians start crossing is [open] in the sources read.
+  Whether a countdown visible only to pedestrians would avoid the harm is [open].
+  For design, the 2009 MUTCD made the device a Standard wherever the flashing interval
+  exceeds 7 s, while the one large collision study, on reanalysis, found harm. [inference] The two have not been reconciled in
+  any source read. [open]
+properties:
+  device_kind: signal
+  modality: visual
+links:
+  - target: ../control-scheme/fixed-time-signal-control.yml
+    relationship: communicates
+  - target: ../../catalog/mutcd-2009.md
+    relationship: cites
+  - target: ../../catalog/camden-2012.md
+    relationship: cites
+  - target: ../../catalog/richmond-2014.md
+    relationship: cites
+  - target: ../control-device.ont.yml
+    relationship: instance-of

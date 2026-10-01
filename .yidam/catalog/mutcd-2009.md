@@ -1,13 +1,13 @@
 ---
 name: MUTCD 2009 edition, Chapters 4E and 4F, with Sections 2B.54 and 4D.04
-description: The 2009 Manual on Uniform Traffic Control Devices, Chapter 4E (pedestrian control features) — pedestrian walking speeds for signal timing and accessible pedestrian signals — Chapter 4F (pedestrian hybrid beacons), and the turn-on-red provisions of Sections 2B.54 and 4D.04; superseded by the 11th edition.
+description: The 2009 Manual on Uniform Traffic Control Devices, Chapter 4E (pedestrian control features) — pedestrian walking speeds for signal timing, countdown pedestrian signals and accessible pedestrian signals — Chapter 4F (pedestrian hybrid beacons), and the turn-on-red provisions of Sections 2B.54 and 4D.04; superseded by the 11th edition.
 type: standard
 obtained: true
 retrieved: 2026-09-30
 location:
   - kind: url
     value: https://mutcd.fhwa.dot.gov/htm/2009/part4/part4e.htm
-    description: FHWA HTML of Chapter 4E (§4E.06 read 2026-09-30; §4E.09–4E.13 read 2026-10-01)
+    description: FHWA HTML of Chapter 4E (§4E.06 read 2026-09-30; §4E.07 and §4E.09–4E.13 read 2026-10-01)
   - kind: url
     value: https://mutcd.fhwa.dot.gov/htm/2009/part4/part4f.htm
     description: FHWA HTML of Chapter 4F (read 2026-10-01; Figures 4F-1 to 4F-3 are images and were not read)
@@ -65,6 +65,19 @@ established by this text.
 What a driver must do on alternating flashing red is not stated in Chapter 4F; it is set out
 elsewhere in the manual, which was not read for this purpose.
 
+
+**Section 4E.07, countdown pedestrian signals (read 2026-10-01, ¶01–10):**
+- ¶01 (Standard): all pedestrian signal heads at crosswalks "where the pedestrian change
+  interval is more than 7 seconds shall include a pedestrian change interval countdown
+  display". ¶02 (Option): at 7 s or less a countdown may be included.
+- ¶03, ¶05–06 (Standard): the countdown is shown only with the flashing UPRAISED HAND,
+  begins at the start of the pedestrian change interval, counts to its end, then goes dark;
+  it "shall not be used during the walk interval or during the red clearance interval of a
+  concurrent vehicular phase". ¶04: Portland orange numbers at least 6 in high.
+- ¶07 (Guidance): with no concurrent vehicular phase, the flashing interval should be about
+  4 s less than the required crossing time, followed by a steady UPRAISED HAND clearance.
+- ¶08 (Guidance): numbers at least 9 in high where pedestrians enter more than 100 ft from
+  the display. ¶10 (Guidance): go dark at once on a preemption transition.
 
 **Sections 4E.09–4E.13, accessible pedestrian signals (read 2026-10-01; 4E.13 read to ¶07):**
 - 4E.09 ¶02 (Support): pedestrians with visual disabilities mainly start crossing "when they hear
