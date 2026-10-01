@@ -12,6 +12,9 @@ description: |
   They also saw no "distinct possibility of an accident" in any observed case. [verified]
   Source: [Gazis, Herman and Maradudin 1960](../../catalog/gazis-herman-maradudin-1960.md),
   read from a third-party scan.
+  Even assuming ½ g and a 0.75 s lag, "only four out of the 16 typical intersections of
+  Table I yield a dilemma zone smaller than one car-length". [verified] The 1.14 s mean lag is
+  close to the 1.00 s mean that NCHRP 731 measured half a century later. [inference]
   It supports the Type I dilemma-zone mechanism as far as red-light entry. It gives no direct
   evidence of the conflicts or crashes the mechanism is said to cause. [inference]
 properties:
@@ -20,8 +23,12 @@ properties:
   effect_unit: cars per 1,000 in the middle of the intersection at the start of red
   conditions: |
     Intersections within about fifteen miles of the GM Technical Center, with some in the
-    Washington DC area and Los Angeles; 1950s US traffic and signal practice. [verified] The
-    sampling of drivers and the amber durations at each site were not recorded here. [open]
+    Washington DC area and Los Angeles; 1950s US traffic and signal practice. [verified]
+    Table I samples 16 Detroit-area intersections with speed limits of 25–50 mph and ambers
+    of 2.7–6.8 s, mostly 3.4–4.5 s. The authors say the data were not meant to be exhaustive.
+    Reaction delay is from 87 cars the observer chose "arbitrarily". Red running was counted at
+    seven approaches in the 4:30–6:00 pm rush. [verified] This is a convenience sample.
+    [inference]
   standing: verified
 links:
   - target: ../mechanism/yellow-interval-dilemma-zone.yml
