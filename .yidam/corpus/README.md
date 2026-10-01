@@ -110,7 +110,7 @@ Sorted by: kind, then alphabetically.
 | [central-island.yml](design-element/central-island.yml) | design-element | Roundabout central island | 2 | 3v / 1i / 1o | — | 20 |
 | [circulatory-roadway.yml](design-element/circulatory-roadway.yml) | design-element | Roundabout circulatory roadway | 2 | 1v / 2i / 0o | — | 17 |
 | [corner-curb.yml](design-element/corner-curb.yml) | design-element | Corner kerb return | 3 | 0v / 2i / 0o | — | 16 |
-| [cycle-track.yml](design-element/cycle-track.yml) | design-element | Cycle track | 5 | 6v / 4i / 2o | — | 43 |
+| [cycle-track.yml](design-element/cycle-track.yml) | design-element | Cycle track | 7 | 8v / 4i / 2o | — | 53 |
 | [egress-stair.yml](design-element/egress-stair.yml) | design-element | Egress stair | 4 | 4v / 4i / 1o | — | 31 |
 | [footway.yml](design-element/footway.yml) | design-element | Footway (sidewalk) | 7 | 5v / 5i / 0o | — | 46 |
 | [marked-crosswalk.yml](design-element/marked-crosswalk.yml) | design-element | Marked crosswalk | 6 | 9v / 5i / 0o | — | 50 |
@@ -142,6 +142,7 @@ Sorted by: kind, then alphabetically.
 | [aashto-green-book-stopping-sight-distance.yml](design-standard/aashto-green-book-stopping-sight-distance.yml) | design-standard | AASHTO Green Book stopping sight distance | 5 | 2v / 1i / 1o | — | 28 |
 | [adb-volume-2-escape-route-and-exit-width.yml](design-standard/adb-volume-2-escape-route-and-exit-width.yml) | design-standard | Approved Document B, width and number of escape routes and exits | 6 | 11v / 4i / 1o | — | 48 |
 | [inclusive-mobility-2021-dropped-kerb.yml](design-standard/inclusive-mobility-2021-dropped-kerb.yml) | design-standard | Inclusive Mobility dropped kerb | 4 | 6v / 2i / 1o | — | 34 |
+| [ltn-1-20-cycle-track-buffer-separation.yml](design-standard/ltn-1-20-cycle-track-buffer-separation.yml) | design-standard | LTN 1/20 separation between a cycle track and the carriageway, by speed limit | 11 | 7v / 6i / 2o | — | 63 |
 | [ltn-1-20-cycle-track-width.yml](design-standard/ltn-1-20-cycle-track-width.yml) | design-standard | LTN 1/20 cycle lane and track widths | 5 | 9v / 4i / 1o | 0v / 1i / 0o | 45 |
 | [manual-for-streets-stopping-sight-distance.yml](design-standard/manual-for-streets-stopping-sight-distance.yml) | design-standard | Manual for Streets stopping sight distance | 5 | 5v / 0i / 1o | — | 35 |
 | [mutcd-2009-advance-warning-sign-placement.yml](design-standard/mutcd-2009-advance-warning-sign-placement.yml) | design-standard | MUTCD 2009 — advance placement of warning signs (Table 2C-4) | 5 | 6v / 1i / 1o | 2v / 0i / 0o | 37 |

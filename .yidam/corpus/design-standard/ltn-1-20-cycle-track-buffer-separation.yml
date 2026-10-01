@@ -1,0 +1,63 @@
+class: design-standard
+label: LTN 1/20 separation between a cycle track and the carriageway, by speed limit
+description: |
+  How far a kerbed cycle track should sit from the edge of the motor carriageway, set by the
+  road's speed limit in England's cycle infrastructure guidance. [inference]
+
+  **What it says.** Table 6-1 gives a desirable and an absolute minimum horizontal
+  separation: 0.5 m and 0 at 30 mph, 1.0 m and 0.5 m at 40 mph, 2.0 m and 1.5 m at 50 mph,
+  2.5 m and 2.0 m at 60 mph, and 3.5 m and 3.0 m at 70 mph. [verified] Source:
+  [LTN 1/20](../../catalog/dft-2020-ltn-1-20-cycle-infrastructure-design.md) Table 6-1, p. 54.
+  The strip should be at least 0.5 m alongside kerbside parking and 1.5 m "where wheelchair
+  access is required". [verified] Source: Table 6-1 footnote. The guidance names two
+  purposes: protecting cyclists "from the air turbulence created by passing motor traffic
+  and from debris", and, if hard-surfaced and wide enough, giving "a place for pedestrians to wait to
+  cross". [verified] Source: §6.2.10–6.2.11.
+  Its force is guidance: local authorities set their own standards, and give it "due
+  consideration". [verified] Source: §1.1.1.
+
+  **Reading it.** At 30 mph the absolute minimum is a kerb with no buffer at all. [inference]
+  The desirable separation grows sevenfold from 30 to 70 mph, while the speed grows by a
+  factor of 2.3. [inference] So it rises faster than speed and faster even than its square,
+  5.4, and the guidance does not say why. [inference]
+  The 2021 edition of Inclusive Mobility says a wheelchair user and a walker side by side
+  "need 1500mm width". [verified] Source:
+  [Inclusive Mobility](../../catalog/dft-2021-inclusive-mobility.md). LTN 1/20 cites the 2002
+  edition for its 1.5 m. [verified] Source: §6.2.10, footnote 27. So the 1.5 m buffer is wide
+  enough for a wheelchair user to wait beside a companion, not for two wheelchairs.
+  [inference]
+
+  **What it rests on.** No source, measurement or method is given for any value in the
+  table. [verified] Source: the catalog entry's defects. How much turbulence or debris a
+  given separation removes, and whether wider buffers mean fewer cyclist injuries, is
+  [open] in this corpus. The buffer also matters for the
+  [overtaking clearance](../performance-measure/lateral-passing-clearance.yml) a cyclist
+  feels. [inference] Whether a cyclist on a track 0.5 m from a 30 mph lane feels the same
+  as one passed on the carriageway at the same lateral distance is [open].
+properties:
+  document: Cycle Infrastructure Design, Local Transport Note 1/20 (Department for Transport, 2020)
+  clause: Section 6.2, Table 6-1
+  force: guidance
+links:
+  - target: ../jurisdiction/england.yml
+    relationship: applies-in
+  - target: ../design-element/cycle-track.yml
+    relationship: related-to
+  - target: ltn-1-20-cycle-track-width.yml
+    relationship: related-to
+  - target: ../performance-measure/lateral-passing-clearance.yml
+    relationship: related-to
+  - target: ../context/high-winds.yml
+    relationship: related-to
+  - target: ../design-element/on-street-parking-lane.yml
+    relationship: related-to
+  - target: ../road-user-type/wheelchair-user.yml
+    relationship: related-to
+  - target: ../facility/bus-stop-bypass.yml
+    relationship: related-to
+  - target: ../../catalog/dft-2020-ltn-1-20-cycle-infrastructure-design.md
+    relationship: cites
+  - target: ../../catalog/dft-2021-inclusive-mobility.md
+    relationship: cites
+  - target: ../design-standard.ont.yml
+    relationship: instance-of

@@ -27,6 +27,12 @@ description: |
   The barrier protects only while the track is clear. When a vehicle or garbage blocked a
   Manhattan protected lane, 88% of riders went round it through the traffic lane. [verified]
   See the [finding](../finding/basch-2023-bike-lane-obstruction.yml).
+  How far the barrier sits from the traffic is a design choice of its own. England's guidance
+  recommends a buffer of 0.5 m beside a 30 mph road, rising to 3.5 m beside a 70 mph one, and
+  allows none at 30 mph as an absolute minimum. [verified] Source:
+  [LTN 1/20](../../catalog/dft-2020-ltn-1-20-cycle-infrastructure-design.md) Table 6-1. It
+  gives no evidence for the values. [verified] See the
+  [buffer standard](../design-standard/ltn-1-20-cycle-track-buffer-separation.yml).
 properties:
   element_kind: separation
   primary_function: carry cyclists alongside a major street behind a physical barrier
@@ -39,5 +45,9 @@ links:
     relationship: cites
   - target: ../../catalog/fonseca-cabrera-2021-micromobility-meeting.md
     relationship: cites
+  - target: ../../catalog/dft-2020-ltn-1-20-cycle-infrastructure-design.md
+    relationship: cites
+  - target: ../design-standard/ltn-1-20-cycle-track-buffer-separation.yml
+    relationship: related-to
   - target: ../design-element.ont.yml
     relationship: instance-of
