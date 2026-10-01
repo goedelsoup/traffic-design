@@ -43,6 +43,16 @@ description: |
   [verified] So head-on walkers can sort into narrower bands than walkers crossing at an
   angle. [inference] How that bears on the capacity loss above is not measured; that study
   reports no flows. [open]
+  Lanes are easy to reproduce. The [social force model](../model/social-force-model.yml)
+  forms them, and so does the
+  [collision-free speed model](../model/collision-free-speed-model.yml), which has only a
+  gap-keeping speed rule and sideways repulsion. [verified] Source:
+  [Tordeux, Chraibi and Seyfried 2015](../../catalog/tordeux-2015-collision-free-speed-model.md)
+  §3.1. In that model, random speed noise of 0.1 m/s broke the lanes from 2 persons/m² up.
+  [verified] So a simulation that shows lanes has not thereby been validated for counterflow.
+  [inference] The test that matters for design is whether it reproduces the drop from about
+  2.0 to 1.5 persons/(m·s) above. [inference] The 2015 paper does not make that test.
+  [verified]
 properties:
   scale: macroscopic
   medium: pedestrian
@@ -53,6 +63,8 @@ links:
   - target: ../../catalog/zhang-2012.md
     relationship: cites
   - target: ../../catalog/mullick-2022-crossing-flow-stripes.md
+    relationship: cites
+  - target: ../../catalog/tordeux-2015-collision-free-speed-model.md
     relationship: cites
   - target: ../flow-phenomenon.ont.yml
     relationship: instance-of
