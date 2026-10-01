@@ -1,0 +1,77 @@
+---
+name: "Department for Transport 2020 — Cycle Infrastructure Design (LTN 1/20)"
+description: "National guidance for England and Northern Ireland on cycle infrastructure design; read for its basis (§1.1–1.3), when to protect cyclists from motor traffic (§4.4.1–4.4.6) and cycle lane and track widths (§5.5, Tables 5-2 and 5-3)."
+type: standard
+obtained: true
+retrieved: 2026-10-01
+location:
+  - kind: url
+    value: https://assets.publishing.service.gov.uk/media/5ffa1f96d3bf7f65d9e35825/cycle-infrastructure-design-ltn-1-20.pdf
+    description: full PDF from GOV.UK, 188 pages, Open Government Licence v3.0
+  - kind: url
+    value: https://www.gov.uk/government/publications/cycle-infrastructure-design-ltn-120
+    description: gov.uk publication page (first published 27 July 2020; change history "First published.")
+---
+
+Department for Transport, *Cycle Infrastructure Design*, Local Transport Note 1/20. London: TSO,
+July 2020. ISBN 978 0 11 553713 4. Title, date and ISBN are from the title page; first-publication
+date from the gov.uk content record. Led by WSP and Phil Jones Associates with a DfT-led expert
+steering group, per the title page verso.
+
+## What was read
+
+Chapter 1 (§1.1–1.5), §4.3–4.4 and §5.4.3–5.5.4 with Tables 5-2 and 5-3. Page numbers are the
+printed ones.
+
+- **Force, §1.1.1 (p. 6).** "Local authorities are responsible for setting design standards for
+  their roads. This national guidance provides a recommended basis for those standards". Local
+  authorities are expected to "demonstrate that they have given due consideration to this
+  guidance", in particular when applying for Government funding.
+- **Funding threshold, §1.1.2.** "Only schemes with a minimum score of 70% under the CLoS, no
+  critical fails and under the JAT no red-scored turning movements will generally be considered
+  for funding."
+- **Scope, §1.2.1–1.3.1.** Replaces LTN 2/08 and LTN 1/12. "The guidance covers England and
+  Northern Ireland." Scotland and Wales have separate guidance.
+- **When to protect, §4.4.1 (p. 32).** "The need to provide protected space for cycling on
+  highways generally depends on the speed and volume of motor traffic." In quiet residential
+  streets "most people will be comfortable cycling on the carriageway".
+- **Figure 4.1 (p. 33).** "Appropriate protection from motor traffic on highways". The figure is
+  an image; its speed and flow bands were not extractable as text and were not read.
+- **§4.4.4.** Stepped cycle tracks and light segregation "are not generally considered suitable
+  for roads with speed limits above 40mph in urban areas", but "may be appropriate on some
+  suburban and interurban roads with 40mph speed limits where HGV traffic is limited and traffic
+  flows are less than 6,000 PCU per day." Cycle lanes "do not provide any physical protection
+  from motor vehicles and so do not adequately meet the needs of most people on busier and
+  faster roads."
+- **Basis, §4.4.5 (p. 34).** The Figure 4.1 values "are derived from" CROW Record 28 (2016)
+  Tables 5.2 and 5.3, London Cycling Design Standards Chapter 2 (TfL 2016) and the NACTO Urban
+  Bikeway Design Guide (2012). "The numbers are based on the frequency of interactions between
+  opposing vehicles at different speed/flow permutations and user satisfaction surveys".
+- **Widths, §5.5.1–5.5.2 (p. 42).** Table 5-2 "sets out the recommended absolute and desirable
+  minimum widths". "The absolute minimum width should only be used for sections where there is a
+  physical constraint on an existing road." Drainage gullies reduce effective width "as cyclists
+  will avoid overrunning gully gratings".
+- **Table 5-2 (p. 43), "Cycle lane and track widths".** Peak hour cycle flow; desirable minimum
+  width (m); absolute minimum at constraints (m):
+  - protected space, 1 way: <200, 2.0, 1.5; 200-800, 2.2, 2.0; >800, 2.5, 2.0;
+  - protected space, 2 way: <300, 3.0, 2.0; >300-1000, 3.0, 2.5; >1000, 4.0, 3.0;
+  - cycle lane, 1 way: "All – cyclists able to use carriageway to overtake", 2.0, 1.5.
+  - Footnote: "*based on a saturation flow of 1 cyclist per second per metre of space. For user
+    comfort a lower density is generally desirable."
+- **Table 5-3 (p. 43), "Additional width at fixed objects".** Kerbs up to 60 mm, none; kerbs
+  61–150 mm, 200 mm; vertical feature 151–600 mm, 250 mm; above 600 mm, 500 mm. §5.5.4: people
+  "will naturally be wary of riding immediately next to walls and kerbs."
+
+## Defects noticed
+
+- **Widths are not derived in the document.** Table 5-2 gives no source or method beyond the
+  saturation-flow footnote, and that footnote does not explain the steps: at 1 cyclist per second
+  per metre, even a 1.5 m track carries 5,400 cyclists an hour, far above every flow band. This
+  is the reader's arithmetic. The widths therefore rest on comfort and passing, not on capacity.
+- **A gap between two-way bands.** "<300" and ">300-1000" leave a two-way flow of exactly 300
+  in neither band.
+- **Figure 4.1 not read.** Its thresholds are in an image; only the §4.4.4 text was read.
+- **Borrowed thresholds.** The protection thresholds come from CROW, TfL and NACTO guidance and
+  from satisfaction surveys, not from crash outcomes, per §4.4.5. None of those sources was read.
+- **Guidance, not law.** §1.1.1 makes local authorities the standard setters; the document's
+  force is through funding (§1.1.2) and "due consideration".
