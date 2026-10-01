@@ -29,6 +29,9 @@ description: |
   than the study's findings; see
   [that guidance](../design-standard/mutcd-2009-marked-crosswalk-at-uncontrolled-location.yml).
   [inference]
+  The same section advises a crosswalk "not less than 6 feet wide". [verified] Source: §3B.18
+  ¶05. That is about 1.8 m, against a 2.4 m minimum at British crossings; see
+  [crossing width](../design-parameter/crossing-width.yml). [inference]
 properties:
   element_kind: crossing-treatment
   primary_function: delineate the pedestrian crossing path
@@ -40,6 +43,8 @@ links:
   - target: ../../catalog/dft-2009-ltn-2-09-pedestrian-guardrailing.md
     relationship: cites
   - target: ../behavior/crossing-location-choice.yml
+    relationship: related-to
+  - target: ../design-parameter/crossing-width.yml
     relationship: related-to
   - target: ../design-element.ont.yml
     relationship: instance-of

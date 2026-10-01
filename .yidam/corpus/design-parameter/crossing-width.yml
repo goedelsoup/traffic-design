@@ -1,0 +1,67 @@
+class: design-parameter
+label: Pedestrian crossing width
+description: |
+  The width of a marked pedestrian crossing, measured along the kerb, between the stud lines,
+  stripe ends or transverse lines that bound it. [inference] It sets how many people can step
+  off the kerb side by side, and how much of the carriageway a driver must treat as crossing.
+  [inference]
+
+  **What the standards give.** The British manual sets a minimum of 2.4 m for Zebra and
+  Puffin crossings and a maximum of 10 m. [verified] Source:
+  [Traffic Signs Manual Chapter 6](../../catalog/dft-2019-traffic-signs-manual-chapter-6.md)
+  §11.5.1, §15.6.1, §16.2.1, §19.1.1. Crossings of 2.4 to 5 m are typical. [verified]
+  Source: §11.5.1. The regulations draw the signal-crossing studs at 3000 mm and let them be
+  reduced to 2400 mm, except at a Toucan crossing. [verified] Source:
+  [TSRGD 2016 Schedule 14](../../catalog/tsrgd-2016-schedule-14-pedestrian-crossings.md)
+  items 55–56, note 4. A refuge should be as wide as the crossing, for the sake of visually
+  impaired people. [verified] Source: §15.6.3. The 2009 US manual advises a crosswalk "not
+  less than 6 feet wide", about 1.8 m, and sets no maximum or flow rule in that section.
+  [verified] Source: [MUTCD 2009](../../catalog/mutcd-2009.md) §3B.18 ¶05. So the British
+  floor is about 0.6 m wider than the US one. [inference]
+
+  **The flow rule.** "An extra 0.5 m should be added to the minimum width of 2.4 m for each
+  125 pedestrians per hour above 600 averaged over the four peak hours". [verified] Source:
+  §15.7.5. That is 250 pedestrians an hour per metre, the same ratio as 600 over 2.4 m, so the
+  rule keeps hourly flow per metre of width constant. [inference] It reaches 10 m at about
+  2,500 pedestrians an hour. [inference] At a signal crossing on an assumed 90 s cycle, 250
+  an hour per metre is about 6 people per metre waiting each cycle. [inference] At the
+  roughly 1.5 persons per metre per second peak flow measured in laboratory corridors, they
+  would step off in about 4 s, inside the 4 to 9 s invitation to cross. [inference] Source for
+  the peak: [Zhang et al. 2012](../../catalog/zhang-2012.md) pp. 8–10, a corridor, not a
+  crossing; for the invitation, TSM Table 18-2. Whether a kerbside crowd really discharges at
+  that rate is [open] here.
+
+  **The 10 m cap.** Wider crossings "can lead drivers to have difficulty seeing the other
+  side, or being unaware they are still on a crossing once they have passed the stop line".
+  [verified] Source: §15.6.2. The manual cites no evidence for the cap or for the flow rule.
+  [verified] Source: the catalog entry's defects. Whether width changes how many people
+  cross outside the markings, or how often they are struck, is [open] in this corpus.
+properties:
+  symbol: W_c
+  unit: m
+  quantity_kind: width
+  typical_min: 1.8
+  typical_max: 10
+links:
+  - target: ../design-element/marked-crosswalk.yml
+    relationship: parameter-of
+  - target: ../facility/signal-controlled-midblock-crossing.yml
+    relationship: related-to
+  - target: ../facility/uncontrolled-pedestrian-crossing.yml
+    relationship: related-to
+  - target: ../design-element/median-refuge-island.yml
+    relationship: related-to
+  - target: footway-clear-width.yml
+    relationship: related-to
+  - target: ../behavior/crossing-location-choice.yml
+    relationship: related-to
+  - target: ../../catalog/dft-2019-traffic-signs-manual-chapter-6.md
+    relationship: cites
+  - target: ../../catalog/tsrgd-2016-schedule-14-pedestrian-crossings.md
+    relationship: cites
+  - target: ../../catalog/mutcd-2009.md
+    relationship: cites
+  - target: ../../catalog/zhang-2012.md
+    relationship: cites
+  - target: ../design-parameter.ont.yml
+    relationship: instance-of
