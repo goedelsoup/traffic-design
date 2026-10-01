@@ -1,0 +1,56 @@
+class: design-parameter
+label: Walk interval duration
+description: |
+  How long the WALK indication is shown, before the flashing pedestrian change interval
+  begins. [inference] The MUTCD's guidance is at least 7 s. [verified] Source:
+  [MUTCD 11th edition](../../catalog/mutcd-11th-2023.md) §4I.06 ¶11, with the same value in the
+  [2009 edition](../../catalog/mutcd-2009.md) §4E.06 ¶11. FHWA's timing manual reports that
+  the MUTCD allows "as low as 4 seconds" where pedestrian volumes are low. [verified] Source:
+  [FHWA Signal Timing Manual](../../catalog/fhwa-hop-08-024-signal-timing-manual.md)
+  pp.5-14 to 5-15. Its Table 5-8 gives:
+  - 10 to 15 s in high pedestrian volume areas;
+  - 7 to 10 s for typical volume and a longer cycle;
+  - 7 s for typical volume and a shorter cycle;
+  - 4 s for negligible volume. [verified]
+  Where older pedestrians are present, the table sets the walk to the distance to the centre
+  of the road at 3.0 ft/s. [verified] Source: Table 5-8.
+  The 7 s floor usually governs. [inference] The change interval is timed at 3.5 ft/s from the kerb. A
+  second check asks that walk plus change carry a 3 ft/s walker from 6 ft behind the kerb to
+  the far side. [verified] Source: MUTCD 11th edition §4I.06 ¶07, ¶14. The walk that second
+  check needs is about 4.3 s on a 15 m crossing and 5.9 s on 25 m. [inference] It exceeds 7 s
+  only beyond about 32 m. [inference] The older-pedestrian rule is longer: about 8.2 s on 15 m
+  and 13.7 s on 25 m. [inference]
+  The 3.0 ft/s figure is about 0.91 m/s. [inference] That is close to the 15th-percentile speed
+  of 0.92 m/s measured for pedestrians over 60. [inference] So roughly the slowest 15% of
+  those pedestrians would not reach the centre line by the end of the walk. [inference] Source:
+  [walking speed](../human-factor/walking-speed.yml).
+  The walk is also a floor on the cycle. Every second added to it lengthens the phase that
+  serves the crossing, and with it the wait of everyone who arrives on red. [inference] See
+  [Webster optimum cycle length](../model/webster-optimum-cycle-length.yml). Whether a longer
+  walk changes how many pedestrians start on red or flashing has not been measured in the
+  evidence read. [open]
+properties:
+  symbol: PW
+  unit: s
+  quantity_kind: time
+  typical_min: 4
+  typical_max: 15
+links:
+  - target: ../control-scheme/fixed-time-signal-control.yml
+    relationship: parameter-of
+  - target: ../design-parameter/leading-pedestrian-interval-duration.yml
+    relationship: related-to
+  - target: ../human-factor/walking-speed.yml
+    relationship: related-to
+  - target: ../model/webster-optimum-cycle-length.yml
+    relationship: related-to
+  - target: ../performance-measure/pedestrian-crossing-time.yml
+    relationship: related-to
+  - target: ../../catalog/mutcd-11th-2023.md
+    relationship: cites
+  - target: ../../catalog/mutcd-2009.md
+    relationship: cites
+  - target: ../../catalog/fhwa-hop-08-024-signal-timing-manual.md
+    relationship: cites
+  - target: ../design-parameter.ont.yml
+    relationship: instance-of
