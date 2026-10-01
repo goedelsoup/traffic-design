@@ -35,6 +35,14 @@ description: |
   Decisions, gap judgement and interaction with other road users were not measured.
   [verified] Source: Jongen 2018 §4. How alcohol changes those, and what it does to
   pedestrians and cyclists who have been drinking, is [open] here.
+  Sleep loss moves the same measure. After a night without sleep, SDLP on a real motorway rose
+  from 15.1 to 18.2 cm in 24 drivers. [verified] Source:
+  [Sprajcer et al. 2023](../../catalog/sprajcer-2023-prior-sleep-driving.md) Table 1, citing
+  Jongen et al. 2015, which was not read. That 3.1 cm rise is of the same order as the 2.5 cm
+  pooled for alcohol here. [inference] The two come from different drivers, roads and
+  protocols, so they are not a calibrated equivalence. [inference] After a shorter cut, to
+  4–5 h in bed, four of six studies found no main effect on SDLP; see
+  [driver sleep loss](driver-sleep-loss.yml). [verified] Source: Table 1.
 properties:
   factor_kind: motor
   unit: cm of standard deviation of lateral position
@@ -46,6 +54,8 @@ links:
   - target: ../../catalog/jongen-2017-sdlp-pooled.md
     relationship: cites
   - target: ../../catalog/jongen-2018-novice-alcohol.md
+    relationship: cites
+  - target: ../../catalog/sprajcer-2023-prior-sleep-driving.md
     relationship: cites
   - target: ../human-factor.ont.yml
     relationship: instance-of
