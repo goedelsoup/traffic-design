@@ -1,0 +1,33 @@
+class: finding
+label: Manual for Streets — visibility and carriageway width correlate with speed
+description: |
+  The research done for the UK Manual for Streets found that improved forward visibility and
+  increased carriageway width each correlate with higher vehicle speeds. More width at a given
+  visibility, or more visibility at a given width, raised speed. The same relationship held at
+  junctions as on links. [verified] Source:
+  [Manual for Streets](../../catalog/manual-for-streets-2007.md) §7.4 and Figure 7.16. The
+  manual names TRL Report 661 as the full account; the corpus has registered that report but
+  not obtained it.
+  The finding is about carriageway width, not lane width, and it is a correlation across
+  sites, not a before–after change. It is evidence that wider streets carry faster traffic,
+  not that narrowing a given street will slow it. [inference]
+  The correlation is consistent with the lane-narrowing mechanism's direction of effect. It
+  says nothing about the mechanism's pathway (steering workload and perceived risk).
+  [inference] The figure's values have not been read, so no effect size is recorded. [open]
+properties:
+  method: cross-sectional
+  conditions: |
+    UK streets and junctions studied for the Manual for Streets (published 2007). Vehicle speed
+    was reported as 85th-percentile speed in mph and related to forward visibility and
+    carriageway width. [verified] The sample size, speed range and controls are unread. [open]
+  standing: inference
+links:
+  - target: ../mechanism/lane-narrowing-speed-reduction.yml
+    relationship: supports
+    claim_tag: open
+  - target: ../jurisdiction/united-kingdom.yml
+    relationship: observed-in
+  - target: ../../catalog/manual-for-streets-2007.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
