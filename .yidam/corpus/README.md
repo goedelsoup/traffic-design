@@ -167,7 +167,8 @@ Sorted by: kind, then alphabetically.
 | [zegeer-2005-raised-median-crash-rate.yml](finding/zegeer-2005-raised-median-crash-rate.yml) | finding | Zegeer et al. — a raised median went with lower pedestrian crash rates at marked crosswalks | 5 | 4v / 1i / 0o | 0v / 2i / 0o | 31 |
 | [bottleneck-capacity-drop.yml](flow-phenomenon/bottleneck-capacity-drop.yml) | flow-phenomenon | Bottleneck capacity drop | 4 | 4v / 2i / 1o | 0v / 1i / 0o | 34 |
 | [free-flow-speed-distribution.yml](flow-phenomenon/free-flow-speed-distribution.yml) | flow-phenomenon | Free-flow speed distribution on a street | 2 | 0v / 2i / 1o | — | 17 |
-| [pedestrian-speed-density-relation.yml](flow-phenomenon/pedestrian-speed-density-relation.yml) | flow-phenomenon | Pedestrian fundamental diagram | 5 | 2v / 1i / 1o | 0v / 1i / 0o | 30 |
+| [pedestrian-counterflow-lanes.yml](flow-phenomenon/pedestrian-counterflow-lanes.yml) | flow-phenomenon | Lane formation and capacity loss in pedestrian counterflow | 3 | 9v / 4i / 2o | 0v / 1i / 0o | 46 |
+| [pedestrian-speed-density-relation.yml](flow-phenomenon/pedestrian-speed-density-relation.yml) | flow-phenomenon | Pedestrian fundamental diagram | 6 | 4v / 2i / 1o | 0v / 1i / 0o | 40 |
 | [roundabout-entry-queue.yml](flow-phenomenon/roundabout-entry-queue.yml) | flow-phenomenon | Roundabout entry queue | 5 | 3v / 1i / 0o | — | 28 |
 | [stair-bottleneck-flow.yml](flow-phenomenon/stair-bottleneck-flow.yml) | flow-phenomenon | Bottleneck flow at an egress stair | 4 | 2v / 4i / 2o | — | 29 |
 | [stop-and-go-wave.yml](flow-phenomenon/stop-and-go-wave.yml) | flow-phenomenon | Stop-and-go wave (phantom jam) | 6 | 8v / 3i / 1o | — | 49 |
