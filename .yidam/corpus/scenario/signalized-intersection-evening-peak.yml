@@ -13,6 +13,14 @@ properties:
     turning and approach speeds, so conflicts that do occur are at lower impact speeds.
     [inference] Whether the speed reduction fully compensates for the lost detection distance
     is [open]: the corpus has no finding that measures the two together.
+    The approaches also discharge more slowly. In Kentucky counts, saturation flow at one
+    site was 6% lower in darkness. Where pedestrians crossed every cycle, it was about 5%
+    lower than where they were few. [verified] Source:
+    [Agent & Crabtree 1982](../../catalog/agent-crabtree-1982-saturation-flow.md) pp. 4, 9,
+    Table 1. See [queue discharge at a signal](../flow-phenomenon/signal-queue-discharge.yml).
+    If both apply together, an approach near capacity in daylight would be over it after dark
+    by roughly a tenth. [inference] The two effects come from different sites, and nobody has
+    shown that they add. [open]
   basis: hypothetical
 links:
   - target: ../facility/four-leg-signalized-intersection.yml
@@ -31,5 +39,7 @@ links:
     relationship: checked-against
   - target: ../design-standard/manual-for-streets-stopping-sight-distance.yml
     relationship: checked-against
+  - target: ../../catalog/agent-crabtree-1982-saturation-flow.md
+    relationship: cites
   - target: ../scenario.ont.yml
     relationship: instance-of
