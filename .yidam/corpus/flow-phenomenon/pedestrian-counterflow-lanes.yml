@@ -33,6 +33,16 @@ description: |
   participants were young, paid and walking on instruction in a hall. [verified] How the loss
   scales with the share walking against the main flow, as at a station entrance during an
   outflow, is [open].
+  Lanes are the head-on case of a wider pattern: groups crossing at any angle form
+  [stripes](crossing-flow-stripe-formation.yml), and at 180° the stripes are lanes.
+  [verified] Source:
+  [Mullick et al. 2022](../../catalog/mullick-2022-crossing-flow-stripes.md) pp. 1–2. In
+  that experiment the lanes packed tighter than the stripes. Lane centres were about 0.6 m
+  apart, against 0.8–1.1 m between neighbouring stripes at other angles. [verified] Source:
+  p. 19. The authors read 0.6 m as close to the minimum that still avoids collision.
+  [verified] So head-on walkers can sort into narrower bands than walkers crossing at an
+  angle. [inference] How that bears on the capacity loss above is not measured; that study
+  reports no flows. [open]
 properties:
   scale: macroscopic
   medium: pedestrian
@@ -41,6 +51,8 @@ links:
     relationship: emerges-from
     claim_tag: inference
   - target: ../../catalog/zhang-2012.md
+    relationship: cites
+  - target: ../../catalog/mullick-2022-crossing-flow-stripes.md
     relationship: cites
   - target: ../flow-phenomenon.ont.yml
     relationship: instance-of

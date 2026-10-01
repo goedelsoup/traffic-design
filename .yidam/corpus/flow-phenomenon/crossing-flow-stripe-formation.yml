@@ -1,0 +1,36 @@
+class: flow-phenomenon
+label: Stripe formation in crossing pedestrian flows
+description: |
+  When two groups of pedestrians walk through each other at an angle, each group breaks into
+  bands that the other group passes between. [verified] Source:
+  [Mullick et al. 2022](../../catalog/mullick-2022-crossing-flow-stripes.md) pp. 1–3. Head-on,
+  at 180°, the bands are the lanes of
+  [counterflow](pedestrian-counterflow-lanes.yml); at other angles they lie diagonally.
+  [verified] Source: pp. 1–2.
+  In a Rennes laboratory, two groups of 18–19 walkers crossed at angles from about 26° to
+  180°, in 116 trials in all. At every angle the stripes lay perpendicular to the bisector of
+  the crossing angle, with median deviations under 3°. [verified] Source: pp. 8, 20. So the
+  stripe direction can be predicted from the two walking directions alone. [inference]
+  Other properties changed with angle. Same-group stripes were about 2 m apart at most angles
+  and 1.3 m apart in counterflow. [verified] Source: p. 11. As the angle grew, crossing took
+  less time, and each group split into fewer, larger stripes. [verified] Source: pp. 12, 27.
+  A group of about 20 split into 4 to 7 stripes. [verified] Source: p. 13. The abstract
+  states the reverse for stripe number and size, against the paper's own results.
+  [verified] Source: pp. 1, 12.
+  The experiment reports no densities or walking speeds. [verified] So it does not say
+  whether stripes keep walking speed up, as the authors cite earlier work for. [inference]
+  Where it applies in street design is where crowds cross at an angle: at an
+  [exclusive pedestrian phase](../control-scheme/exclusive-pedestrian-phase.yml), crowds
+  leaving several corners at once meet at a range of angles. [inference] Whether stripes form
+  there, in a continuous stream rather than two groups crossing once, is [open].
+properties:
+  scale: mesoscopic
+  medium: pedestrian
+links:
+  - target: ../behavior/crowd-spacing.yml
+    relationship: emerges-from
+    claim_tag: inference
+  - target: ../../catalog/mullick-2022-crossing-flow-stripes.md
+    relationship: cites
+  - target: ../flow-phenomenon.ont.yml
+    relationship: instance-of

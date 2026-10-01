@@ -191,9 +191,10 @@ Sorted by: kind, then alphabetically.
 | [zegeer-2005-multiple-threat-share.yml](finding/zegeer-2005-multiple-threat-share.yml) | finding | Zegeer et al. — multiple-threat crashes were 17.6% of crashes at marked crosswalks and none at unmarked ones | 5 | 3v / 1i / 0o | — | 28 |
 | [zegeer-2005-raised-median-crash-rate.yml](finding/zegeer-2005-raised-median-crash-rate.yml) | finding | Zegeer et al. — a raised median went with lower pedestrian crash rates at marked crosswalks | 5 | 4v / 1i / 0o | 0v / 2i / 0o | 31 |
 | [bottleneck-capacity-drop.yml](flow-phenomenon/bottleneck-capacity-drop.yml) | flow-phenomenon | Bottleneck capacity drop | 4 | 4v / 2i / 1o | 0v / 1i / 0o | 34 |
+| [crossing-flow-stripe-formation.yml](flow-phenomenon/crossing-flow-stripe-formation.yml) | flow-phenomenon | Stripe formation in crossing pedestrian flows | 3 | 8v / 3i / 1o | 0v / 1i / 0o | 36 |
 | [crowd-turbulence.yml](flow-phenomenon/crowd-turbulence.yml) | flow-phenomenon | Crowd turbulence | 3 | 12v / 4i / 1o | 0v / 1i / 0o | 42 |
 | [free-flow-speed-distribution.yml](flow-phenomenon/free-flow-speed-distribution.yml) | flow-phenomenon | Free-flow speed distribution on a street | 2 | 0v / 2i / 1o | — | 17 |
-| [pedestrian-counterflow-lanes.yml](flow-phenomenon/pedestrian-counterflow-lanes.yml) | flow-phenomenon | Lane formation and capacity loss in pedestrian counterflow | 3 | 9v / 4i / 2o | 0v / 1i / 0o | 46 |
+| [pedestrian-counterflow-lanes.yml](flow-phenomenon/pedestrian-counterflow-lanes.yml) | flow-phenomenon | Lane formation and capacity loss in pedestrian counterflow | 4 | 12v / 5i / 3o | 0v / 1i / 0o | 58 |
 | [pedestrian-speed-density-relation.yml](flow-phenomenon/pedestrian-speed-density-relation.yml) | flow-phenomenon | Pedestrian fundamental diagram | 7 | 8v / 4i / 1o | 0v / 1i / 0o | 53 |
 | [roundabout-entry-queue.yml](flow-phenomenon/roundabout-entry-queue.yml) | flow-phenomenon | Roundabout entry queue | 5 | 3v / 1i / 0o | — | 28 |
 | [signal-queue-discharge.yml](flow-phenomenon/signal-queue-discharge.yml) | flow-phenomenon | Queue discharge at a signal | 3 | 16v / 6i / 1o | 0v / 1i / 0o | 51 |
