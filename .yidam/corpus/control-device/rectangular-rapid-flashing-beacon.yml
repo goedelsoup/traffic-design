@@ -9,6 +9,10 @@ description: |
   particularly when AADT is high". [verified] Its pedestrian crash estimate rests on 130
   treatment site-years, about three-quarters of them in St. Petersburg, Florida. [verified]
   Source: [NCHRP Research Report 841](../../catalog/nchrp-841.md) pp.49, 51 and Table 4-12.
+  Where it was installed on multilane roads in St. Petersburg, Florida, driver yielding rose
+  from under 1.7% to 79% within a week and stood at 85% two years on; adding beacons on the
+  median island raised it further, from 82% to 89% in a reversal test. [verified] Source:
+  [Shurbutt and Van Houten 2010](../../catalog/shurbutt-van-houten-2010.md) pp. 9–10, 21.
   At night it does not make the pedestrian easier to see. In a closed-road test, an RRFB or a
   flashing sign without lighting gave the shortest detection distances of any midblock
   treatment; "Both pedestrian crossing treatments do not illuminate the pedestrian in any
@@ -27,6 +31,8 @@ links:
   - target: ../../catalog/nchrp-841.md
     relationship: cites
   - target: ../../catalog/bhagavathula-2021-ict.md
+    relationship: cites
+  - target: ../../catalog/shurbutt-van-houten-2010.md
     relationship: cites
   - target: ../control-device.ont.yml
     relationship: instance-of
