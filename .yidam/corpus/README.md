@@ -41,7 +41,7 @@ Sorted by: kind, then alphabetically.
 | [extreme-heat.yml](context/extreme-heat.yml) | context | Extreme heat | 5 | 10v / 4i / 1o | 0v / 3i / 0o | 43 |
 | [fog.yml](context/fog.yml) | context | Fog | 4 | 6v / 6i / 1o | 1v / 0i / 1o | 39 |
 | [low-sun-glare.yml](context/low-sun-glare.yml) | context | Low-sun glare | 4 | 6v / 6i / 1o | 0v / 2i / 0o | 39 |
-| [mass-public-event.yml](context/mass-public-event.yml) | context | Mass public event | 3 | 13v / 6i / 1o | 0v / 1i / 0o | 56 |
+| [mass-public-event.yml](context/mass-public-event.yml) | context | Mass public event | 4 | 14v / 7i / 1o | 0v / 1i / 0o | 65 |
 | [pandemic-movement-restriction.yml](context/pandemic-movement-restriction.yml) | context | Pandemic movement restriction | 3 | 2v / 4i / 2o | — | 30 |
 | [precipitation.yml](context/precipitation.yml) | context | Precipitation (rain and snow) | 7 | 3v / 6i / 0o | 0v / 4i / 0o | 48 |
 | [snow-and-ice-on-footways.yml](context/snow-and-ice-on-footways.yml) | context | Snow and ice on footways | 5 | 10v / 5i / 3o | 1v / 0i / 0o | 52 |
@@ -130,6 +130,7 @@ Sorted by: kind, then alphabetically.
 | [freeway-lane-drop.yml](facility/freeway-lane-drop.yml) | facility | Freeway lane drop | 3 | 1v / 3i / 0o | — | 23 |
 | [kerbside-bus-stop.yml](facility/kerbside-bus-stop.yml) | facility | Kerbside bus stop | 2 | 9v / 3i / 1o | — | 40 |
 | [local-street-traffic-circle.yml](facility/local-street-traffic-circle.yml) | facility | Local-street traffic circle | 3 | 7v / 3i / 1o | 0v / 1i / 0o | 38 |
+| [pedestrian-footbridge.yml](facility/pedestrian-footbridge.yml) | facility | Pedestrian footbridge | 5 | 11v / 5i / 1o | 0v / 1i / 0o | 59 |
 | [railway-level-crossing.yml](facility/railway-level-crossing.yml) | facility | Railway level crossing | 3 | 8v / 6i / 1o | 0v / 1i / 0o | 42 |
 | [school-street.yml](facility/school-street.yml) | facility | School street (timed motor-vehicle restriction outside a school) | 3 | 7v / 3i / 1o | 0v / 1i / 0o | 36 |
 | [shared-space-street.yml](facility/shared-space-street.yml) | facility | Shared-space street | 4 | 8v / 4i / 1o | 1v / 1i / 0o | 44 |
