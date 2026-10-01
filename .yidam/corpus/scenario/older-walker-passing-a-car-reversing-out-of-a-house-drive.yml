@@ -1,0 +1,60 @@
+class: scenario
+label: Older walker passing a car reversing out of a house drive
+description: |
+  A residential street with house drives opening across the footway. A driver starts to
+  reverse out of a drive towards the road just as a walker over 75 reaches it along the
+  footway. The question is whether the walker notices in time to stop short of the car's
+  path, and how often this meeting ends in injury. [inference]
+properties:
+  prediction: |
+    The meeting is a known, recurring injury case, not a freak. In Great Britain in 2021–2025,
+    police recorded 1,879 pedestrian casualties in collisions at a private drive or entrance.
+    628 of them were on the footway or verge, and 108 of those were struck by a vehicle
+    reversing out towards the road. [verified] Source:
+    [STATS19 pedestrians at a private drive](../../catalog/dft-stats19-2021-2025-private-drive-pedestrians.md).
+    People over 75 were 239 of the 1,846 of known age at drives, against 6,072 of 90,324
+    elsewhere. [verified] That is 13% against 7%, so this walker is over-represented at
+    drives. [inference]
+    Noticing is slow. In a seated video simulator, older adults took 2.62 s on average to
+    respond to a car shifting into reverse shown by its lights alone, and 1.45 s when an arrow
+    was also projected on the ground behind it. [verified] Source:
+    [Mason et al. 2022](../../catalog/mason-2022-reversing-vehicle-light-projection-older-pedestrians.md)
+    §5. Over-60s crossing at US sites had a 15th-percentile walking speed of 0.92 m/s.
+    [verified] Source: [NCHRP Report 562](../../catalog/nchrp-562.md) Table 18, p.44. A walker at
+    that speed covers about 2.4 m in 2.62 s and 1.3 m in 1.45 s. [inference] So by the time
+    a slow older walker has noticed the reversing lights, they can be more than 2 m past where
+    they were when the lights came on, which may put them behind the car. [inference] A ground projection would roughly halve that distance, if
+    the simulator result carries over to walking with sound and motion. [inference]
+    How badly they are hurt is not worse than elsewhere. 35 of the 1,879 at drives were
+    killed, against 1,889 of the 92,519 elsewhere. [verified] That is 1.9% against 2.0%.
+    [inference] But 11 of the 35 deaths were people over 75. [verified]
+    What would change the outcome is [open] in this corpus. The data hold no count of drives,
+    reversing movements or walkers, so the risk per pass cannot be computed. [verified] No
+    source read tested reversing in versus out, a rear camera, a wider verge or a projected
+    warning against injuries at drives. [open] The 2.4 m figure assumes the walker keeps
+    walking until they notice; one who hears the engine first may stop sooner. [inference]
+  basis: hypothetical
+links:
+  - target: ../facility/urban-footway.yml
+    relationship: configures
+  - target: ../performance-measure/pedestrian-vehicle-crash-frequency.yml
+    relationship: evaluated-by
+    claim_tag: inference
+  - target: ../interaction/private-drive-vehicle-pedestrian-conflict.yml
+    relationship: related-to
+  - target: ../human-factor/reversing-vehicle-detection.yml
+    relationship: related-to
+  - target: ../human-factor/walking-speed.yml
+    relationship: related-to
+  - target: ../road-user-type/older-pedestrian.yml
+    relationship: related-to
+  - target: ../maneuver/reversing.yml
+    relationship: related-to
+  - target: ../../catalog/dft-stats19-2021-2025-private-drive-pedestrians.md
+    relationship: cites
+  - target: ../../catalog/mason-2022-reversing-vehicle-light-projection-older-pedestrians.md
+    relationship: cites
+  - target: ../../catalog/nchrp-562.md
+    relationship: cites
+  - target: ../scenario.ont.yml
+    relationship: instance-of

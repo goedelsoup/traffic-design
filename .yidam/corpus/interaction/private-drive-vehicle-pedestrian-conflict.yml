@@ -39,6 +39,10 @@ description: |
   Nothing counts drives, movements across them or walkers past them, so these are shares,
   not risks. [verified] Whether a continuous footway across the drive, a set-back gate, a
   wider verge or a rear camera changes them was not tested in any source read. [open]
+  How late an older walker may notice the car backing out is worked through in the
+  [house drive scenario](../scenario/older-walker-passing-a-car-reversing-out-of-a-house-drive.yml),
+  using [detection of a reversing vehicle](../human-factor/reversing-vehicle-detection.yml).
+  [inference]
 properties:
   interaction_type: crossing
   is_conflict: "yes"
@@ -54,6 +58,10 @@ links:
   - target: ../road-user-type/child-pedestrian.yml
     relationship: related-to
   - target: ../vehicle-type/light-goods-vehicle.yml
+    relationship: related-to
+  - target: ../scenario/older-walker-passing-a-car-reversing-out-of-a-house-drive.yml
+    relationship: related-to
+  - target: ../human-factor/reversing-vehicle-detection.yml
     relationship: related-to
   - target: ../../catalog/dft-stats19-2021-2025-private-drive-pedestrians.md
     relationship: cites

@@ -286,7 +286,7 @@ Sorted by: kind, then alphabetically.
 | [entry-circulating-merge-conflict.yml](interaction/entry-circulating-merge-conflict.yml) | interaction | Entry–circulating merge conflict | 6 | 3v / 2i / 1o | — | 29 |
 | [motor-vehicle-overtaking-cyclist.yml](interaction/motor-vehicle-overtaking-cyclist.yml) | interaction | Motor vehicle overtaking a cyclist | 5 | 5v / 2i / 1o | — | 35 |
 | [multiple-threat-conflict.yml](interaction/multiple-threat-conflict.yml) | interaction | Multiple-threat conflict | 4 | 1v / 2i / 0o | — | 24 |
-| [private-drive-vehicle-pedestrian-conflict.yml](interaction/private-drive-vehicle-pedestrian-conflict.yml) | interaction | Private drive vehicle–pedestrian conflict | 8 | 10v / 12i / 1o | — | 61 |
+| [private-drive-vehicle-pedestrian-conflict.yml](interaction/private-drive-vehicle-pedestrian-conflict.yml) | interaction | Private drive vehicle–pedestrian conflict | 10 | 10v / 13i / 1o | — | 69 |
 | [right-turning-truck-vulnerable-user-conflict.yml](interaction/right-turning-truck-vulnerable-user-conflict.yml) | interaction | Right-turning truck–pedestrian or two-wheeler conflict | 6 | 8v / 5i / 1o | 3v / 1i / 0o | 55 |
 | [same-direction-far-side-turn-cyclist-car-conflict.yml](interaction/same-direction-far-side-turn-cyclist-car-conflict.yml) | interaction | Cyclist and car both making the far-side turn at a signal | 8 | 12v / 7i / 2o | — | 64 |
 | [stop-go-rear-end-conflict.yml](interaction/stop-go-rear-end-conflict.yml) | interaction | Rear-end conflict between a stopping and a proceeding driver at yellow | 9 | 6v / 2i / 1o | — | 51 |
@@ -417,6 +417,7 @@ Sorted by: kind, then alphabetically.
 | [multilane-rrfb-crossing-at-night.yml](scenario/multilane-rrfb-crossing-at-night.yml) | scenario | Multilane uncontrolled crosswalk with an RRFB, after dark | 8 | 5v / 4i / 1o | — | 51 |
 | [near-side-truck-turn-at-signal.yml](scenario/near-side-truck-turn-at-signal.yml) | scenario | Large truck making the near-side turn at a signalized intersection in the peak | 5 | 6v / 6i / 1o | — | 44 |
 | [older-day-centre-group-leaving-by-one-door.yml](scenario/older-day-centre-group-leaving-by-one-door.yml) | scenario | Sixty older adults leaving a day-centre room by one 750 mm door | 11 | 8v / 11i / 2o | 0v / 2i / 0o | 72 |
+| [older-walker-passing-a-car-reversing-out-of-a-house-drive.yml](scenario/older-walker-passing-a-car-reversing-out-of-a-house-drive.yml) | scenario | Older walker passing a car reversing out of a house drive | 11 | 7v / 7i / 2o | 0v / 1i / 0o | 60 |
 | [patna-midblock-mixed-traffic-crossing.yml](scenario/patna-midblock-mixed-traffic-crossing.yml) | scenario | Unsignalized mid-block crossing of a six-lane arterial in Indian mixed traffic | 6 | 6v / 11i / 2o | 0v / 1i / 0o | 59 |
 | [puffin-crossing-at-school-dismissal.yml](scenario/puffin-crossing-at-school-dismissal.yml) | scenario | A Puffin crossing outside a primary school at dismissal | 9 | 13v / 10i / 4o | — | 91 |
 | [quiet-electric-car-in-a-low-traffic-neighbourhood.yml](scenario/quiet-electric-car-in-a-low-traffic-neighbourhood.yml) | scenario | Quiet electric car in a low-traffic neighbourhood | 9 | 5v / 7i / 1o | 0v / 2i / 0o | 57 |
