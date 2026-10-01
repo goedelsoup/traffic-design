@@ -29,6 +29,12 @@ description: |
   [Feng et al. 2023](../../catalog/feng-2023-left-turn-non-motorized-expansion-conflicts.md)
   §4.1. See the
   [same-direction turning conflict](../interaction/same-direction-far-side-turn-cyclist-car-conflict.yml).
+  Between walkers, TTC is not only a score but what they steer by. In 1,500 trajectories, how
+  often two walkers were found on a given collision course depended on their TTC and not on
+  their distance or closing speed, and no avoidance was seen beyond about 2.4 s outdoors or
+  1.4 s in dense bottlenecks. [verified] Source:
+  [Karamouzas et al. 2014](../../catalog/karamouzas-2014-pedestrian-time-to-collision-power-law.md)
+  Fig. 1–2. See the [power-law model](../model/time-to-collision-power-law.yml).
 properties:
   measure_family: safety-surrogate
   unit: s
@@ -47,5 +53,9 @@ links:
     relationship: cites
   - target: ../../catalog/zhu-2025-nanjing-right-turn-trucks.md
     relationship: cites
+  - target: ../../catalog/karamouzas-2014-pedestrian-time-to-collision-power-law.md
+    relationship: cites
+  - target: ../model/time-to-collision-power-law.yml
+    relationship: related-to
   - target: ../performance-measure.ont.yml
     relationship: instance-of
