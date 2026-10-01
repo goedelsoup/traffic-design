@@ -1,0 +1,46 @@
+class: maneuver
+label: Far-side turn across oncoming traffic
+description: |
+  A driver turning across the opposing lanes: left in right-hand traffic, right in left-hand
+  traffic. Where the turn is permissive, the driver must choose either to go before an oncoming
+  vehicle or to wait until it has passed. That choice is a gap acceptance. [inference] The
+  schema's maneuver_kind names this turn by its right-hand-traffic side. [inference]
+  In a driving simulator, 16 drivers aged 22 to 34 stopped at a stop line. One oncoming car
+  then appeared 90, 120 or 150 m away, 4, 5 or 6 s from arriving. The drivers went first in
+  47% of 1,878 turns. [verified] Source:
+  [Zgonnikov et al. 2024](../../catalog/zgonnikov-2024-left-turn-gap.md) Method, Results.
+  The probability of going rose both with the time gap and with the distance gap. [verified]
+  Source: Table 2. Distance and time were crossed, so at a given time gap a farther car was
+  also a faster one. [verified] Source: Table 1. So at the same 4 s, drivers went more often
+  in front of a car doing 37.5 m/s than one doing 22.5 m/s. [inference] Had the drivers
+  judged by [time to arrival](../human-factor/time-to-arrival-judgement.yml) alone, distance
+  would not have mattered. Leaning on distance as well favours going in front of the faster
+  car, the one with less margin for error. [inference] How large the effect is cannot be read
+  from the paper, because the coding of its predictors is not given. [open]
+  Among drivers who went, the time to press the accelerator grew with the time gap. It did
+  not change detectably with distance (p = 0.16). [verified] Source: Table 3. A short gap
+  thus made those who went decide sooner. [inference] At 4 s and 90 m, only 11 of the
+  turns were "go" decisions with a usable response time, across all 16 drivers. [verified]
+  Source: Modeling Results.
+  The authors modelled the choice as noisy evidence building on a weighted sum of time and
+  distance gap, ending when it reached a bound that shrinks as the car nears. Fitted to each
+  driver, the model reproduced their choices and response times. Leaving one condition out,
+  it still predicted that condition, though less well. [verified] Source: Equations 1–4,
+  Modeling Results.
+  The study tested young drivers at a standing start, each facing one car that appeared
+  suddenly. [verified] Source: Method. It cannot say how older drivers, rolling turns or
+  a stream of oncoming vehicles would change the share of gaps accepted. [open]
+properties:
+  maneuver_kind: left-turn
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: performed-by
+    claim_tag: verified
+    source: zgonnikov-2024-left-turn-gap
+  - target: ../design-element/travel-lane.yml
+    relationship: enabled-by
+    claim_tag: inference
+  - target: ../../catalog/zgonnikov-2024-left-turn-gap.md
+    relationship: cites
+  - target: ../maneuver.ont.yml
+    relationship: instance-of
