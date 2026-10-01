@@ -218,7 +218,7 @@ Sorted by: kind, then alphabetically.
 | [pedestrian-impact-tolerance.yml](human-factor/pedestrian-impact-tolerance.yml) | human-factor | Pedestrian impact tolerance | 2 | 0v / 2i / 0o | — | 16 |
 | [perception-reaction-time.yml](human-factor/perception-reaction-time.yml) | human-factor | Perception-reaction time | 9 | 5v / 6i / 1o | — | 62 |
 | [time-to-arrival-judgement.yml](human-factor/time-to-arrival-judgement.yml) | human-factor | Time-to-arrival judgement | 5 | 20v / 6i / 1o | — | 63 |
-| [walking-speed.yml](human-factor/walking-speed.yml) | human-factor | Walking speed | 7 | 9v / 6i / 1o | — | 61 |
+| [walking-speed.yml](human-factor/walking-speed.yml) | human-factor | Walking speed | 8 | 10v / 9i / 1o | — | 74 |
 | [cyclist-pedestrian-zebra-conflict.yml](interaction/cyclist-pedestrian-zebra-conflict.yml) | interaction | Cyclist–pedestrian conflict at a zebra crossing | 5 | 6v / 7i / 1o | — | 46 |
 | [door-opening-into-cyclist.yml](interaction/door-opening-into-cyclist.yml) | interaction | Vehicle door opening into a cyclist's path | 5 | 11v / 7i / 1o | 0v / 1i / 0o | 48 |
 | [e-scooter-pedestrian-sidewalk-passing.yml](interaction/e-scooter-pedestrian-sidewalk-passing.yml) | interaction | E-scooter passing a pedestrian on a footway | 2 | 11v / 5i / 2o | — | 42 |
@@ -331,6 +331,7 @@ Sorted by: kind, then alphabetically.
 | [near-side-truck-turn-at-signal.yml](scenario/near-side-truck-turn-at-signal.yml) | scenario | Large truck making the near-side turn at a signalized intersection in the peak | 5 | 6v / 6i / 1o | — | 44 |
 | [patna-midblock-mixed-traffic-crossing.yml](scenario/patna-midblock-mixed-traffic-crossing.yml) | scenario | Unsignalized mid-block crossing of a six-lane arterial in Indian mixed traffic | 6 | 6v / 11i / 2o | 0v / 1i / 0o | 59 |
 | [school-zone-camera-crossing.yml](scenario/school-zone-camera-crossing.yml) | scenario | Uncontrolled crossing on a school-zone street with a speed camera | 7 | 6v / 7i / 3o | — | 55 |
+| [signalised-crossing-outside-a-hospital.yml](scenario/signalised-crossing-outside-a-hospital.yml) | scenario | A four-lane signalised crossing outside a hospital | 9 | 4v / 14i / 2o | — | 72 |
 | [signalized-intersection-evening-peak.yml](scenario/signalized-intersection-evening-peak.yml) | scenario | Signalized intersection in the evening peak after dark | 10 | 1v / 3i / 2o | — | 45 |
 | [snowy-commuter-footway.yml](scenario/snowy-commuter-footway.yml) | scenario | A city-centre footway through a Nordic winter | 6 | 10v / 6i / 3o | — | 54 |
 | [station-platform-evacuation.yml](scenario/station-platform-evacuation.yml) | scenario | Station platform evacuation | 9 | 1v / 5i / 2o | — | 47 |
