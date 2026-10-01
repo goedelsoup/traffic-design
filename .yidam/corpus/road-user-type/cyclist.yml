@@ -32,6 +32,16 @@ description: |
   Table 1. That is a trip average on another network, so it does not measure how much the
   motor adds. [inference]
 
+  **Exposure moves with policy.** Under London's congestion charge, cyclist casualty crashes
+  rose 13.3% in the first year. [verified] One study found more bicycle crashes but a lower
+  crash rate per mile ridden immediately after the charge, and bike-miles rose 66% over the
+  following six years. [verified] Source:
+  [Singichetti et al. 2021](../../catalog/singichetti-2021-congestion-pricing-safety-review.md)
+  Table 2 and Results. So a scheme that pushes trips onto bicycles can raise cyclist crash
+  counts while each kilometre ridden becomes safer, and counts alone cannot tell the two
+  apart. [inference] See the
+  [cordon congestion charge](../control-scheme/cordon-congestion-charge.yml).
+
   **Reaction.** Bicyclists told that a STOP sign might appear somewhere on the course began
   braking 0.9 s after it appeared on average, 1.3 s at the 85th percentile. [verified] Source:
   FHWA-HRT-04-103 Table 14, p. 76. See
@@ -51,6 +61,8 @@ links:
   - target: ../../catalog/schleinitz-2017-icsc.md
     relationship: cites
   - target: ../../catalog/riiser-2026.md
+    relationship: cites
+  - target: ../../catalog/singichetti-2021-congestion-pricing-safety-review.md
     relationship: cites
   - target: ../road-user-type.ont.yml
     relationship: instance-of
