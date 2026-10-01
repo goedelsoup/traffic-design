@@ -35,7 +35,8 @@ Sorted by: kind, then alphabetically.
 | [emergency-evacuation.yml](context/emergency-evacuation.yml) | context | Emergency evacuation | 3 | 0v / 2i / 1o | — | 17 |
 | [extreme-heat.yml](context/extreme-heat.yml) | context | Extreme heat | 5 | 10v / 4i / 1o | 0v / 3i / 0o | 43 |
 | [low-sun-glare.yml](context/low-sun-glare.yml) | context | Low-sun glare | 4 | 6v / 6i / 1o | 0v / 2i / 0o | 39 |
-| [precipitation.yml](context/precipitation.yml) | context | Precipitation (rain and snow) | 5 | 2v / 4i / 0o | 0v / 3i / 0o | 35 |
+| [precipitation.yml](context/precipitation.yml) | context | Precipitation (rain and snow) | 7 | 3v / 6i / 0o | 0v / 4i / 0o | 48 |
+| [snow-and-ice-on-footways.yml](context/snow-and-ice-on-footways.yml) | context | Snow and ice on footways | 5 | 10v / 5i / 3o | 1v / 0i / 0o | 52 |
 | [wet-surface.yml](context/wet-surface.yml) | context | Wet riding surface | 4 | 3v / 1i / 2o | — | 27 |
 | [accessible-pedestrian-signal.yml](control-device/accessible-pedestrian-signal.yml) | control-device | Accessible pedestrian signal | 5 | 11v / 4i / 2o | 0v / 1i / 0o | 56 |
 | [countdown-pedestrian-signal.yml](control-device/countdown-pedestrian-signal.yml) | control-device | Countdown pedestrian signal | 5 | 7v / 8i / 3o | — | 57 |
@@ -98,6 +99,7 @@ Sorted by: kind, then alphabetically.
 | [station-egress-route.yml](facility/station-egress-route.yml) | facility | Station platform egress route | 3 | 0v / 2i / 0o | — | 17 |
 | [two-lane-rural-road.yml](facility/two-lane-rural-road.yml) | facility | Two-lane rural road | 3 | 1v / 2i / 0o | — | 22 |
 | [uncontrolled-pedestrian-crossing.yml](facility/uncontrolled-pedestrian-crossing.yml) | facility | Uncontrolled pedestrian crossing | 8 | 3v / 2i / 0o | — | 38 |
+| [urban-footway.yml](facility/urban-footway.yml) | facility | Urban footway (sidewalk) | 5 | 6v / 5i / 1o | 1v / 0i / 0o | 41 |
 | [barbosa-1995-speed-between-measures.yml](finding/barbosa-1995-speed-between-measures.yml) | finding | Barbosa 1995 — speed between calming measures follows the crossing speed of the one before | 5 | 5v / 1i / 0o | 0v / 1i / 0o | 35 |
 | [basch-2023-bike-lane-obstruction.yml](finding/basch-2023-bike-lane-obstruction.yml) | finding | Basch et al. 2023 — when a parked vehicle or garbage blocked a Manhattan protected bike lane, 88% of riders went round it through the traffic lane | 3 | 6v / 3i / 0o | — | 34 |
 | [bhagavathula-2021-crosswalk-lighting-plateau.yml](finding/bhagavathula-2021-crosswalk-lighting-plateau.yml) | finding | Bhagavathula et al. 2021 — night detection of a crossing mannequin stops improving above about 10 lux vertical at midblock and 14 lux horizontal at intersections, and older drivers detect about 60 m closer | 4 | 7v / 2i / 1o | 0v / 1i / 0o | 42 |
