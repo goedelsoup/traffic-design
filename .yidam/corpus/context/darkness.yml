@@ -16,6 +16,13 @@ description: |
   and darkness together. [inference]
   Neither sheet separates lit from unlit roads, and neither has an exposure measure, so the
   share alone does not show how much riskier a dark crossing is. [inference]
+  Police records from the Northern Territory of Australia do separate them. Against daylight,
+  the odds that a pedestrian crash was fatal were 10.99 (95% CI 2.95–40.94) in darkness
+  without street lights and 1.17 (0.34–3.97) in darkness with them. [verified] Source:
+  [Clifford et al. 2026](../../catalog/clifford-2026-northern-territory-pedestrian-crashes.md)
+  Table 6. So within that dataset the excess severity of darkness sat mostly on unlit roads.
+  [inference] That is severity given a crash, not crash risk, and lighting was not assigned;
+  see [street lighting](../design-element/street-lighting.yml). [inference]
   The [clock change](clock-change-transition.yml) gives a partial answer, because it moves
   darkness while trips keep their clock times. In US fatal-crash data there were 4.1 times as
   many pedestrian deaths in darkness as in daylight around the change, and 1.3 times as many
@@ -54,6 +61,10 @@ links:
   - target: ../../catalog/carey-sarma-2017-dst-review.md
     relationship: cites
   - target: ../../catalog/hwang-2018-headlight-glare-cataract.md
+    relationship: cites
+  - target: ../design-element/street-lighting.yml
+    relationship: related-to
+  - target: ../../catalog/clifford-2026-northern-territory-pedestrian-crashes.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of

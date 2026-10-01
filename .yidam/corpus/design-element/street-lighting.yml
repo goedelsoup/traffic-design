@@ -1,0 +1,40 @@
+class: design-element
+label: Street lighting
+description: |
+  Fixed luminaires that light a road and the people on it after dark. [inference] Whether a
+  dark road is lit is the difference a designer controls within
+  [darkness](../context/darkness.yml); the hour of a walk is not. [inference]
+  In police records of pedestrian crashes in the Northern Territory of Australia, 2013 to 2023,
+  the odds that a crash was fatal, against daylight, were 10.99 (95% CI 2.95–40.94) in
+  darkness without street lights and 1.17 (0.34–3.97, p 0.806) in darkness with them.
+  [verified] For a fatal or hospital-admitted outcome, the same ratios were 2.68 (1.41–5.11)
+  and 1.58 (1.06–2.36). [verified] The model also held the speed limit, alcohol and drug
+  involvement, traffic density, road geometry and rural location. [verified] Source:
+  [Clifford et al. 2026](../../catalog/clifford-2026-northern-territory-pedestrian-crashes.md)
+  Table 6. In raw counts, 37 of 103 crashes in unlit darkness were fatal, against 31 of 289 in
+  lit darkness and 8 of 286 in daylight. [verified] Source: Table 3. That is about 36%, 11%
+  and 3%. [inference]
+  The paper has no count of people walking in each light condition. [verified] Source: §2.4
+  and Tables 3 and 6. So these are odds of death given a crash, not crash risk. [inference]
+  Lighting was not assigned, so roads left unlit may differ from lit ones in ways the speed
+  limit does not capture, such as actual vehicle speed or distance from help. [inference]
+  Whether lighting an unlit road would bring its fatal share down to that of lit roads was not
+  tested. [open]
+  The authors recommend that lighting "on roads with speed limits ≥ 70 km/h should be
+  prioritised, or speed limits reduced where lighting upgrades are not feasible". [verified]
+  Source: Abstract. The fatal ratio for the speed limit was 1.03 per km/h (1.01–1.05).
+  [verified] Source: Table 6. So lighting and a lower limit are offered as alternatives on the
+  same roads. [inference]
+properties:
+  element_kind: street-furniture
+  primary_function: light the road and the people on it after dark
+links:
+  - target: ../context/darkness.yml
+    relationship: related-to
+  - target: ../mechanism/darkness-detection-delay.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/clifford-2026-northern-territory-pedestrian-crashes.md
+    relationship: cites
+  - target: ../design-element.ont.yml
+    relationship: instance-of
