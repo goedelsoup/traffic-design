@@ -1,0 +1,64 @@
+class: behavior
+label: Driver head scanning on the approach to an intersection
+description: |
+  Turning the head left and right while approaching a junction, to look along the cross road
+  before entering it. [inference] A stop or yield sign, and the clear sight triangle kept
+  behind it, are only of use if the driver looks across that triangle. [inference] The look
+  can be missed altogether, or made too small to reach its far edge. [inference]
+
+  **How often drivers skip a side.** In a driving simulator, 49 drivers approached 32
+  T-intersections with stop or yield signs on 30 mph city routes, with no instruction about
+  scanning. [verified] Source:
+  [Bowers et al. 2019](../../catalog/bowers-2019-head-scanning-at-intersections.md) Methods.
+  They made no head scan towards an incoming road on the left at 12% of such approaches, and
+  towards one on the right at 27%. [verified] Drivers with central field loss skipped a side
+  more often, 26% against 16% for normal vision, but the older drivers did not skip more often
+  than the middle-aged, 18% against 21%. [verified] Source: Results. Why the right side was
+  skipped more is not explained, and it may depend on which side of the road traffic keeps to,
+  so it may not transfer. [inference]
+
+  **How far they look.** Scans averaged 21.5° more than 15 m from the junction and 37.1°
+  within 15 m. [verified] The authors write that "a large scanning movement (e.g., 60°)" is
+  needed to see the extremes of the clear-sight triangle. [verified] Source: Introduction,
+  citing others. So the typical scan near the line is a little over half of that. [inference]
+
+  **What a short scan misses.** A stationary pedestrian figure stood 40 m along the footway to
+  the far left, about 85° from the heading, and could be seen only by turning the head.
+  [verified] Older drivers with normal vision missed it 58% of the time, against 18% for
+  middle-aged drivers with normal vision. It was never seen without a head scan towards it.
+  When it was seen, the largest scan was about 15° bigger than when it was missed. [verified]
+  Source: Results. So older drivers did look that way, but not far enough. [inference] A
+  vehicle on the cross road 40 m out at 30 mph, about 13.4 m/s, is about 3 s from the
+  junction. [inference] That is the part of the triangle the short scan leaves unseen.
+  [inference]
+
+  **Limits.** It was a simulator, with small groups of 14 to 15 normal-vision drivers, and no
+  eye tracker, so a small head turn with a large eye movement counts as a small scan.
+  [verified] Source: the catalog entry's defects. The target was a standing figure, not a
+  moving vehicle. [verified] How often drivers skip a side on real roads, at signals or at
+  uncontrolled junctions, is [open] in this corpus.
+properties:
+  behavior_kind: attention
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: exhibited-by
+  - target: ../road-user-type/older-driver.yml
+    relationship: exhibited-by
+  - target: ../human-factor/hazard-perception.yml
+    relationship: shaped-by
+    claim_tag: inference
+  - target: ../maneuver/far-side-turn-across-oncoming.yml
+    relationship: realized-in
+    claim_tag: inference
+  - target: ../control-device/stop-sign.yml
+    relationship: related-to
+  - target: ../control-device/yield-sign.yml
+    relationship: related-to
+  - target: pedestrian-scanning-before-crossing.yml
+    relationship: related-to
+  - target: ../interaction/turning-vehicle-pedestrian-conflict.yml
+    relationship: related-to
+  - target: ../../catalog/bowers-2019-head-scanning-at-intersections.md
+    relationship: cites
+  - target: ../behavior.ont.yml
+    relationship: instance-of

@@ -49,6 +49,14 @@ description: |
   [night-time pedestrian recognition](../human-factor/night-pedestrian-recognition.yml).
   How large either effect is at a given junction is [open]. The same person later walks as an
   [older pedestrian](older-pedestrian.yml), so one design serves both roles. [inference]
+  At junctions, the shortfall can be in how far the head turns. In a simulator with stop- and
+  yield-controlled T-intersections, older drivers with normal vision missed a pedestrian figure
+  at the far left, about 85° from the heading, 58% of the time, against 18% for middle-aged
+  drivers. [verified] Source:
+  [Bowers et al. 2019](../../catalog/bowers-2019-head-scanning-at-intersections.md) Results.
+  They skipped a side no more often than middle-aged drivers did. [verified] So the gap lay in
+  scans too small, not in scans left out. [inference] See
+  [driver head scanning at intersections](../behavior/driver-scanning-at-intersections.yml).
 properties:
   protection: enclosed
 links:
@@ -76,5 +84,9 @@ links:
     relationship: related-to
   - target: ../../catalog/wood-2014-seeing-pedestrians-at-night.md
     relationship: cites
+  - target: ../../catalog/bowers-2019-head-scanning-at-intersections.md
+    relationship: cites
+  - target: ../behavior/driver-scanning-at-intersections.yml
+    relationship: related-to
   - target: ../road-user-type.ont.yml
     relationship: instance-of
