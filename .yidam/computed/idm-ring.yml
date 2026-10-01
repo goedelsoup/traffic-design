@@ -1,0 +1,96 @@
+format_version: 1
+method:
+  calculator: .yidam/capabilities/idm-ring.py
+  rule: |
+    Intelligent Driver Model, Treiber, Hennecke and Helbing 2000 Table I parameters
+    (v0 120 km/h, T 1.6 s, a 0.73 m/s², b 1.67 m/s², δ 4, s0 2.0 m, s1 0, length 5.0 m),
+    on a single-lane ring of 230 m with 22 or 23 cars (Sugiyama et al. 2008).
+    Each car starts at the model's uniform equilibrium speed for the ring's spacing, displaced
+    by up to ±0.1 m (seed 1). Ballistic update, step 0.05 s, for 1200 s.
+    Over the final 300 s: mean speed, the mean across samples of the speed standard
+    deviation across cars, the lowest speed of any car, and the ground-frame speed of the
+    first Fourier mode of speed around the ring (negative is upstream). Onset is the first
+    sample in which any car is below half the equilibrium speed; it depends on the
+    perturbation, which the source does not give.
+signals:
+  - node: model/intelligent-driver-model
+    idm_ring_equilibrium_speed_kmh: 7.8
+    idm_ring_onset_s: 569.5
+    idm_ring_mean_speed_kmh: 7.1
+    idm_ring_speed_sd_kmh: 3.7
+    idm_ring_min_speed_kmh: 2.1
+    idm_ring_wave_speed_kmh: -12.7
+table_i_runs:
+  - cars: 22
+    vehicle_length_m: 5.0
+    perturbation_m: 0.1
+    equilibrium_speed_kmh: 7.8
+    onset_s: 569.5
+    mean_speed_kmh: 7.1
+    speed_sd_kmh: 3.7
+    min_speed_kmh: 2.1
+    wave_speed_kmh: -12.7
+  - cars: 23
+    vehicle_length_m: 5.0
+    perturbation_m: 0.1
+    equilibrium_speed_kmh: 6.7
+    onset_s: 545.5
+    mean_speed_kmh: 6.1
+    speed_sd_kmh: 3.6
+    min_speed_kmh: 1.2
+    wave_speed_kmh: -13.0
+sensitivity_runs:
+  - cars: 22
+    vehicle_length_m: 5.0
+    perturbation_m: 1.0
+    equilibrium_speed_kmh: 7.8
+    onset_s: 308.5
+    mean_speed_kmh: 7.1
+    speed_sd_kmh: 3.7
+    min_speed_kmh: 2.0
+    wave_speed_kmh: -13.7
+  - cars: 23
+    vehicle_length_m: 5.0
+    perturbation_m: 1.0
+    equilibrium_speed_kmh: 6.7
+    onset_s: 290.5
+    mean_speed_kmh: 6.1
+    speed_sd_kmh: 3.6
+    min_speed_kmh: 1.2
+    wave_speed_kmh: -13.1
+  - cars: 22
+    vehicle_length_m: 4.5
+    perturbation_m: 0.1
+    equilibrium_speed_kmh: 8.9
+    onset_s: 597.5
+    mean_speed_kmh: 8.1
+    speed_sd_kmh: 3.9
+    min_speed_kmh: 2.7
+    wave_speed_kmh: -12.4
+  - cars: 23
+    vehicle_length_m: 4.5
+    perturbation_m: 0.1
+    equilibrium_speed_kmh: 7.9
+    onset_s: 555.5
+    mean_speed_kmh: 7.1
+    speed_sd_kmh: 4.0
+    min_speed_kmh: 1.7
+    wave_speed_kmh: -11.8
+  - cars: 22
+    vehicle_length_m: 4.0
+    perturbation_m: 0.1
+    equilibrium_speed_kmh: 10.0
+    onset_s: 629.0
+    mean_speed_kmh: 9.1
+    speed_sd_kmh: 4.1
+    min_speed_kmh: 3.2
+    wave_speed_kmh: -11.2
+  - cars: 23
+    vehicle_length_m: 4.0
+    perturbation_m: 0.1
+    equilibrium_speed_kmh: 9.0
+    onset_s: 563.5
+    mean_speed_kmh: 8.1
+    speed_sd_kmh: 4.3
+    min_speed_kmh: 2.1
+    wave_speed_kmh: -11.6
