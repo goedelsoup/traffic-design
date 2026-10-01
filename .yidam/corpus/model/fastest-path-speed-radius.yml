@@ -7,8 +7,15 @@ description: |
   relation, not a fit to measured speeds. The guide warns that it may overpredict entry and
   exit speeds on large radii, because it ignores acceleration and deceleration. [verified]
   Source: [NCHRP Report 672](../../catalog/nchrp-672.md) §6.7.1.2 and Appendix D.
-  It was developed for roundabouts. Using it for a corner turn assumes drivers trade speed
-  against lateral friction in the same way. The TTI right-turn study advises against using
+  It was developed for roundabouts, where it turns the entry path radius R1 into a design
+  entering speed. Whether NCHRP 1043's R1 values come from these same equations was not
+  checked. [inference] [NCHRP Research Report 1043](../../catalog/nchrp-1043.md), which supersedes
+  Report 672, says fastest-path speeds "are higher than the average speeds exhibited at a
+  roundabout". It reports that NCHRP Report 572 found they "can reasonably represent
+  anticipated 85th-percentile speeds for free-flowing vehicles". [verified] Report 572 was not
+  read, so that validation is [inference] here.
+  Using it for a corner turn assumes drivers trade speed against lateral friction in the same
+  way. The TTI right-turn study advises against using
   horizontal-curve equations for right turns. [verified] Source:
   [TTI 0-4365-4](../../catalog/tti-0-4365-4.md).
   At four of that study's sites, the corpus checked Eq. 6-1 against measured 85th-percentile
@@ -30,6 +37,9 @@ links:
   - target: ../mechanism/corner-radius-turning-speed.yml
     relationship: represents
     claim_tag: inference
+  - target: ../mechanism/roundabout-geometric-speed-control.yml
+    relationship: represents
+    claim_tag: inference
   - target: ../performance-measure/operating-speed.yml
     relationship: predicts
   - target: ../finding/tti-0-4365-4-turn-speed-radius.yml
@@ -38,6 +48,8 @@ links:
   - target: ../../catalog/nchrp-672.md
     relationship: cites
   - target: ../../catalog/tti-0-4365-4.md
+    relationship: cites
+  - target: ../../catalog/nchrp-1043.md
     relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of
