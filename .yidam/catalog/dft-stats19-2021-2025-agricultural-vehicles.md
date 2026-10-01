@@ -91,6 +91,33 @@ in those 144: offside 105, front 18, did not impact 10, back 10, nearside 2. Spe
 mph 104, 50 mph 22, 40 mph 9, 30 mph 8, 20 mph 1. Those 144 collisions had 190 casualties, 9
 killed; 55 were motorcyclists, 8 of them killed.
 
+## Turning right while a motorcycle overtook (read later)
+
+Counted from the same files. A collision is counted if any vehicle had `vehicle_manoeuvre` 9
+(turning right) and a motorcycle (`vehicle_type` 2, 3, 4, 5, 23 or 97) had manoeuvre 13
+(overtaking a moving vehicle on its offside). `day_of_week` 1 is "Sunday" and 7 "Saturday".
+
+| | All such collisions | 60 mph limit | Agricultural vehicle turning |
+|---|---:|---:|---:|
+| Collisions | 2,571 | 391 | 52 |
+| Fatal | 57 | 32 | 8 |
+| Casualties | 2,881 | 459 | 57 |
+| Killed | 57 | 32 | 8 |
+| Motorcyclist casualties | 2,618 | 415 | 55 |
+| Motorcyclists killed | 56 | 32 | 8 |
+
+Rural 811 of the 2,571. Of the 52 with an agricultural vehicle turning, 36 were at 60 mph,
+and all 8 fatal ones were; the 36 had 39 casualties, 8 killed, 38 of them motorcyclists. The
+turning vehicles in the 391 at 60 mph: car 281, van or goods up to 3.5 t 52, agricultural
+vehicle 36, goods 7.5 t and over 6, pedal cycle 4, goods 3.5–7.5 t 4 (vehicles, not
+collisions).
+
+The 52 by month, January to December: 1, 4, 4, 9, 7, 4, 7, 5, 7, 2, 0, 2. By day, Sunday to
+Saturday: 6, 7, 5, 7, 10, 12, 5. Speed limit: 60 mph 36, 50 mph 9, 40 mph 3, 30 mph 3,
+20 mph 1. Light conditions for the 144 turn-and-overtake collisions of any overtaker:
+daylight 130, darkness with no lighting 11, darkness with lights lit 2, darkness with lights
+unlit 1. The 144 by month: 3, 11, 12, 17, 14, 14, 20, 17, 15, 11, 4, 6.
+
 ## Casualties
 
 2,473 casualties in collisions involving an agricultural vehicle, 94 killed.
