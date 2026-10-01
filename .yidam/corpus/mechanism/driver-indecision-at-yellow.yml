@@ -13,7 +13,13 @@ description: |
   [verified]
   A longer yellow can remove a Type I zone but not this one. [inference] That indecision in
   this band produces rear-end and right-angle conflicts is the stated reason for detector-
-  based dilemma-zone protection. No conflict or crash data for it has been read. [open]
+  based dilemma-zone protection. [verified] Re-timing yellow and all-red to the kinematic
+  formula left rear-end crashes unchanged (odds ratio 1.12, not significant). [verified]
+  Source: [Retting, Chapline and Williams](../../catalog/retting-chapline-williams-2002.md).
+  That fits a Type II zone the interval cannot remove. [inference] PET between following
+  vehicles falls to 0.8 s at the end of yellow. [verified] Source:
+  [Islam et al. 2023](../finding/islam-2023-pet-at-yellow-end.yml). No crash data separating
+  Type II-zone rear-end crashes from others has been read. [open]
 properties:
   pathway: |
     Yellow onset → each driver judges, from their own speed, distance, deceleration tolerance
@@ -32,6 +38,10 @@ links:
   - target: ../../catalog/olson-rothery-hrb330.md
     relationship: cites
   - target: ../../catalog/nchrp-731.md
+    relationship: cites
+  - target: ../../catalog/retting-chapline-williams-2002.md
+    relationship: cites
+  - target: ../../catalog/islam-2023-signal-timing-near-misses.md
     relationship: cites
   - target: ../mechanism.ont.yml
     relationship: instance-of

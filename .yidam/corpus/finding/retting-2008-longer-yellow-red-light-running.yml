@@ -1,0 +1,30 @@
+class: finding
+label: Retting, Ferguson and Farmer 2008 — a yellow about 1 s longer cut the odds of red light running by 36%
+description: |
+  At six Philadelphia approaches, yellow went from 3.0 to 4.1 s and from 4.0 to 4.9 s, beyond
+  the ITE values of 3.6 and 4.6 s. Against comparison sites in New Jersey, the odds of a
+  vehicle entering 0.5 s or more into red fell 36% (95% CI 6% to 57%). The fall ranged from 21%
+  to 63% by site, and every site fell. [verified] Source:
+  [Retting, Ferguson and Farmer](../../catalog/retting-ferguson-farmer-2008.md).
+  Fewer drivers caught past the stop line at red is what removing a Type I dilemma zone
+  predicts. [inference] Measurement came six weeks after the change, so it cannot test the
+  claim that drivers adapt to a longer yellow over time. No crashes were counted. [verified]
+properties:
+  method: before-after
+  effect_value: 0.64
+  effect_unit: odds ratio of a red light violation after lengthening yellow, against comparison sites
+  conditions: |
+    Two Philadelphia intersections (six approaches, including Roosevelt Boulevard), three
+    comparison intersections in Atlantic County, New Jersey. Baseline 8 to 251 violations per
+    10,000 vehicles. Cameras were added only after the yellow-only phase was measured.
+    [verified]
+  standing: verified
+links:
+  - target: ../mechanism/yellow-interval-dilemma-zone.yml
+    relationship: supports
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/retting-ferguson-farmer-2008.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

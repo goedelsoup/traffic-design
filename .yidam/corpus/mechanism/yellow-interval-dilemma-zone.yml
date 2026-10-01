@@ -10,12 +10,23 @@ description: |
   [driver indecision at yellow](driver-indecision-at-yellow.yml), the Type II zone. [verified]
   Source: [NCHRP Report 731](../../catalog/nchrp-731.md).
   Drivers caught in the Type I zone enter on red. Gazis et al. saw about 11 in 1,000 cars mid-
-  intersection at red, but no distinct possibility of a crash. [verified] That the zone
-  produces rear-end and right-angle conflicts is [inference]; no conflict or crash data for it
-  has been read. [open]
+  intersection at red, but no distinct possibility of a crash. [verified]
+  Field tests of lengthening the interval:
+  - Yellow about 1 s longer cut the odds of red light running by 36% at six Philadelphia
+    approaches. [verified] Source:
+    [Retting, Ferguson and Farmer](../finding/retting-2008-longer-yellow-red-light-running.yml).
+  - Re-timing yellow and all-red to the kinematic formula cut injury crashes 12% and
+    pedestrian/bicyclist crashes 37%. Right-angle and rear-end crashes did not change
+    significantly. [verified] Source:
+    [Retting, Chapline and Williams](../finding/retting-2002-change-interval-retiming.yml).
+
+  Both fit the mechanism. Neither isolates it: the 2002 study changed all-red as well, and the
+  2008 study counted violations, not crashes. [inference] That the zone produces right-angle
+  crashes in particular is not shown; the 2002 right-angle odds ratio was 0.96. [open]
   The claim that a longer yellow invites drivers to treat it as green is not supported by
   Olson and Rothery, who found that "driver behavior does not seem to change as a function of
-  different amber phase durations". [verified] Source:
+  different amber phase durations". [verified] Six weeks after a longer yellow, red light
+  running was still lower. [verified] Longer-term adaptation is untested. [open] Source:
   [Olson and Rothery](../../catalog/olson-rothery-hrb330.md).
 properties:
   pathway: |
@@ -39,6 +50,10 @@ links:
   - target: ../../catalog/nchrp-731.md
     relationship: cites
   - target: ../../catalog/olson-rothery-hrb330.md
+    relationship: cites
+  - target: ../../catalog/retting-chapline-williams-2002.md
+    relationship: cites
+  - target: ../../catalog/retting-ferguson-farmer-2008.md
     relationship: cites
   - target: ../mechanism.ont.yml
     relationship: instance-of

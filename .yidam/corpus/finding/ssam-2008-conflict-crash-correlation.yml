@@ -1,0 +1,35 @@
+class: finding
+label: FHWA SSAM 2008 — simulated conflicts rank intersections by crashes less well than traffic volume does
+description: |
+  FHWA simulated 83 four-leg signalized intersections in British Columbia in VISSIM and
+  counted conflicts at TTC of 1.5 s or less and PET of 5.0 s or less. Ranked against crash
+  records:
+  - all conflicts gave a Spearman ρ of 0.463, against 0.788 for traffic volume;
+  - rear-end conflicts gave 0.473, against 0.798 for volume;
+  - a crash model on conflicts reached R² 0.41, against 0.68 on volumes.
+
+  Too few crossing conflicts were recorded to test them, and the authors judged PET "may be
+  inappropriate for screening out conflict events". [verified] Source:
+  [FHWA-HRT-08-051](../../catalog/fhwa-hrt-08-051.md).
+  Simulated rear-end conflicts (53.1 per hour) far outnumbered crossing ones (0.1), and
+  rear-end crashes were 67.5% of the total. [verified] Simulated conflicts track crashes
+  only loosely. Since VISSIM needed extra rules for yellow and red clearance, this test says
+  little about conflicts at the change interval. [inference]
+properties:
+  method: simulation
+  effect_value: 0.463
+  effect_unit: Spearman rank correlation, simulated conflicts against recorded crashes (83 sites)
+  conditions: |
+    British Columbia; insurance crash records; VISSIM, five one-hour runs per site at AM peak
+    volumes; SSAM defaults TTC 1.5 s and PET 5.0 s. [verified] No observed-in edge: the
+    corpus has no node for Canada.
+  standing: verified
+links:
+  - target: ../performance-measure/time-to-collision.yml
+    relationship: quantifies
+  - target: ../performance-measure/post-encroachment-time.yml
+    relationship: quantifies
+  - target: ../../catalog/fhwa-hrt-08-051.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

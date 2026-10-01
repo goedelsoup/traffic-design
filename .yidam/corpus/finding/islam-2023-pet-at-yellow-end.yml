@@ -1,0 +1,31 @@
+class: finding
+label: Islam et al. 2023 — post-encroachment time drops to 0.8 s as yellow turns red
+description: |
+  At one intersection, filmed by drone for one weekday peak hour (4,871 vehicles), post-
+  encroachment time between successive vehicles fell toward the end of yellow, reaching
+  0.8 s "as drivers try to clear the intersection". [verified] Source:
+  [Islam et al. 2023](../../catalog/islam-2023-signal-timing-near-misses.md).
+  The signal variable was time remaining in the current yellow, not its set length. The paper
+  states the direction of the yellow–PET relation both ways. [verified] Its claim that a 1 s
+  longer yellow raises PET by 10% does not follow from a countdown variable. [inference] What the finding does show is
+  that the closest following happens where the stop–go split leaves a going driver behind,
+  or just after, a leader at the stop line. [inference]
+properties:
+  method: cross-sectional
+  effect_value: 0.8
+  effect_unit: minimum post-encroachment time observed at the yellow-to-red transition, s
+  conditions: |
+    One signalized intersection, one weekday afternoon peak hour, UAV video; PET under 5 s
+    recorded. [verified] In Florida, according to the authors' affiliation; the paper's
+    site description was not read. [open]
+  standing: verified
+links:
+  - target: ../performance-measure/post-encroachment-time.yml
+    relationship: quantifies
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+    claim_tag: inference
+  - target: ../../catalog/islam-2023-signal-timing-near-misses.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
