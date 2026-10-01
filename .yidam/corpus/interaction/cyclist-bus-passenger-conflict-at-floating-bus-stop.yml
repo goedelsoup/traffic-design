@@ -1,0 +1,50 @@
+class: interaction
+label: Cyclist–bus passenger conflict at a floating bus stop
+description: |
+  Where a cycle track runs past a bus stop, people walking to, from or onto the bus must cross
+  the stream of cyclists. [inference] Taking the track past the stop keeps cyclists out of the
+  path of stopping buses, but moves the crossing conflict from bus and cyclist to cyclist and
+  passenger. [inference]
+  One national guidance names three layouts. In a bus stop bypass the track runs behind an
+  island holding the shelter. In a cycle track with bus boarding island the track runs in
+  front of the shelter, with a strip of footway at the kerb to board from. In a shared use
+  bus boarder passengers board or alight directly from or into the cycle track. [verified]
+  Source: [Floating bus stops provision and design](../../catalog/dft-2026-floating-bus-stops.md),
+  Definitions. The last has been paused for new installations, and the guidance holds that
+  "No bus passenger should be expected to board or alight a bus directly into a cycle
+  track". [verified] Source: Pause on new installations; Design process. In the other two,
+  the conflict is concentrated at a marked crossing of the track, for which the guidance
+  recommends a zebra, a level difference of 125 mm desired and 50 mm minimum between track
+  and footway, and horizontal and vertical deflection to slow cyclists. [verified] Source:
+  Bus stop bypass layout.
+  The evidence behind the guidance is about how safe the layout feels, not how often people
+  are hit. Vision impaired people "are less able to detect cyclists at floating bus stops",
+  and some avoid bus services as a result. [verified] Source: Research outcomes. Cyclists
+  failing to slow on the approach or to give way at the zebra were named as part of the
+  problem. [verified] Source: Behaviour change. No conflict or collision rate is given.
+  [verified]
+  Whether cyclists yield at such a crossing cannot be assumed from the rule. At one zebra
+  crossing in a carriageway, 41% of cyclists meeting a pedestrian did not yield; see the
+  [cyclist–pedestrian conflict at a zebra crossing](cyclist-pedestrian-zebra-conflict.yml).
+  [verified] Source: [Nassereddine 2025](../../catalog/nassereddine-2025.md) Table 3. A bus stop crossing adds a surge of alighting passengers, who leave the bus
+  together and may not look before stepping onto the track. [inference] How often cyclists
+  yield at floating bus stop crossings, and whether the conflict produces more injuries than
+  the bus–cyclist conflict it replaces, are [open] in the sources read.
+properties:
+  interaction_type: crossing
+  is_conflict: depends
+links:
+  - target: ../maneuver/ride-through-pedestrian-crossing.yml
+    relationship: between
+  - target: ../maneuver/crosswalk-crossing.yml
+    relationship: between
+  - target: ../design-element/cycle-track.yml
+    relationship: located-at
+  - target: cyclist-pedestrian-zebra-conflict.yml
+    relationship: related-to
+  - target: ../../catalog/dft-2026-floating-bus-stops.md
+    relationship: cites
+  - target: ../../catalog/nassereddine-2025.md
+    relationship: cites
+  - target: ../interaction.ont.yml
+    relationship: instance-of
