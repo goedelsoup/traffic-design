@@ -1,0 +1,27 @@
+class: design-parameter
+label: Calming device spacing
+description: |
+  The distance between successive vertical deflection devices along a street: speed humps,
+  speed tables and raised crosswalks. It sets how far drivers can accelerate between devices,
+  and so the speed reached midway between them. [verified] Source:
+  [Ewing 1999](../../catalog/ewing-1999.md), who writes that "spacing determines the extent to
+  which motorists speed up between slow points".
+  The FHWA Traffic Calming ePrimer quotes ITE's guideline of 260 to 500 ft (about 79 to 152 m)
+  "to keep 85th percentile operating speed between 25 and 30 mph". [verified] Source:
+  [FHWA ePrimer](../../catalog/fhwa-traffic-calming-eprimer.md). The streets in Ewing's
+  appendix range from 218 to 1,410 ft (about 66 to 430 m). [verified]
+properties:
+  symbol: s
+  unit: m
+  quantity_kind: length
+  typical_min: 79
+  typical_max: 152
+links:
+  - target: ../design-element/raised-crosswalk.yml
+    relationship: parameter-of
+  - target: ../../catalog/ewing-1999.md
+    relationship: cites
+  - target: ../../catalog/fhwa-traffic-calming-eprimer.md
+    relationship: cites
+  - target: ../design-parameter.ont.yml
+    relationship: instance-of
