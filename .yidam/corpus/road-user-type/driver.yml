@@ -13,6 +13,11 @@ description: |
   [Jongen et al. 2018](../../catalog/jongen-2018-novice-alcohol.md) §3.2. See
   [alcohol impairment](../human-factor/alcohol-impairment.yml). A design that assumes a sober
   driver's lane keeping assumes the best case of the role. [inference]
+  Age changes the role's capacities more slowly but for good. Among drivers aged 70 and over,
+  far peripheral field loss in both eyes went with a 74% higher crash rate per mile, while
+  acuity did not predict crashes. [verified] Source:
+  [Huisingh et al. 2017](../../catalog/huisingh-2017-older-driver-vision-naturalistic-crashes.md);
+  see [older driver](older-driver.yml).
 properties:
   protection: enclosed
 links:
@@ -27,6 +32,10 @@ links:
   - target: ../../catalog/jongen-2017-sdlp-pooled.md
     relationship: cites
   - target: ../../catalog/jongen-2018-novice-alcohol.md
+    relationship: cites
+  - target: older-driver.yml
+    relationship: related-to
+  - target: ../../catalog/huisingh-2017-older-driver-vision-naturalistic-crashes.md
     relationship: cites
   - target: ../road-user-type.ont.yml
     relationship: instance-of

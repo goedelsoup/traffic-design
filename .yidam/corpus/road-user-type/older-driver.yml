@@ -1,0 +1,44 @@
+class: road-user-type
+label: Older driver
+description: |
+  A [driver](driver.yml) aged 70 or over. The role is the same; what changes is the vision
+  and processing the role relies on. [inference]
+  In the SHRP2 naturalistic study, 659 drivers aged 70 and over drove 4.8 million instrumented
+  miles in their own cars. About a quarter had at least one crash, at 5.3 crashes per 100,000
+  miles; most were minor or tyre strikes. Crashes severe enough to be reported to the police
+  ran at 0.73 per 100,000 miles. [verified] Source:
+  [Huisingh et al. 2017](../../catalog/huisingh-2017-older-driver-vision-naturalistic-crashes.md),
+  Results and Discussion. The study had no younger group, so these rates do not say whether
+  older drivers crash more per mile than others. [verified]
+  The functions that predicted crashes are not the ones a licence test checks. Visual acuity
+  worse than 20/40 was not associated with any crash outcome. [verified] Contrast-sensitivity
+  loss in the worse eye raised the adjusted crash rate by 38% (RR 1.38, 95% CI 1.05–1.81).
+  Loss of far peripheral vision, at 70° or 85° from straight ahead, in both eyes raised it by
+  74% (RR 1.74, 1.18–2.56); for major crashes the RR was 2.32. [verified] Source: Results. In
+  this sample 37% had the contrast loss and 10% the two-eyed field loss. [verified]
+  Two design readings follow. Neither is tested in the source. [inference]
+  - Far peripheral loss matters most where conflicting traffic arrives from the side at a wide
+    angle, as at a junction approached at a skew or a crossing seen late. A layout that brings
+    conflicts nearer the line of sight asks less of this function. [inference]
+  - Contrast loss matters most where a pedestrian or kerb differs little in brightness from
+    its background, as at night or against glare; see
+    [disability glare](../human-factor/disability-glare.yml). [inference]
+  How large either effect is at a given junction is [open]. The same person later walks as an
+  [older pedestrian](older-pedestrian.yml), so one design serves both roles. [inference]
+properties:
+  protection: enclosed
+links:
+  - target: ../vehicle-type/passenger-car.yml
+    relationship: moves-in
+  - target: driver.yml
+    relationship: related-to
+  - target: older-pedestrian.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../human-factor/disability-glare.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/huisingh-2017-older-driver-vision-naturalistic-crashes.md
+    relationship: cites
+  - target: ../road-user-type.ont.yml
+    relationship: instance-of
