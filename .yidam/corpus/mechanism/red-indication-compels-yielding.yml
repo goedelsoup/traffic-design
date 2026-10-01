@@ -1,0 +1,36 @@
+class: mechanism
+label: A red indication compels drivers to stop where a yield rule does not
+description: |
+  At an uncontrolled crossing, drivers yield to pedestrians at rates that vary widely from site
+  to site, falling with more lanes and higher speed limits. A red indication shown to drivers
+  removes that dependence. In NCHRP 562's staged crossings:
+  - the three red devices averaged 97–99% yielding;
+  - "A compliance rate above 94 percent exists, regardless of the number of lanes";
+  - "the number of lanes crossed was a statistically significant variable" for yielding at
+    the treatments generally;
+  - non-red devices fell with the speed limit. "On a 35-mph (55-km/h) roadway, the best
+    compliance rate observed for a treatment not showing a red indication to the motorist is
+    about 63 percent", and some were as low as 8%.
+  [verified] Source: [NCHRP Report 562](../../catalog/nchrp-562.md) Tables 21–22 and pp.49–53.
+  The authors attribute this to "a clear regulatory message (a red signal means 'Stop')".
+  [verified] The red devices were mostly "on busy, high-speed arterial streets", the conditions
+  where other treatments did worst. That they still did best argues against site selection as
+  the explanation. [inference] The comparison is between sites, not before and after, and has
+  only 13 red sites. [inference]
+properties:
+  pathway: |
+    Pedestrian call → drivers shown a red indication → stopping becomes a legal requirement
+    signalled the same way as at any traffic signal, not a judgement about whether a pedestrian
+    is waiting → drivers in every lane stop. [inference] The high yielding across 2 to 6
+    lanes is stated. [verified]
+  direction_of_effect: increases
+  standing: inference
+links:
+  - target: ../control-scheme/pedestrian-actuated-red-indication.yml
+    relationship: acts-on
+  - target: ../behavior/driver-yielding.yml
+    relationship: produces
+  - target: ../../catalog/nchrp-562.md
+    relationship: cites
+  - target: ../mechanism.ont.yml
+    relationship: instance-of

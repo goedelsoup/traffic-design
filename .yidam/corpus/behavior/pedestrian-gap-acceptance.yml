@@ -1,0 +1,33 @@
+class: behavior
+label: Pedestrian gap acceptance at an uncontrolled crossing
+description: |
+  A pedestrian at an uncontrolled crossing waits for a gap in traffic long enough to cross,
+  unless a driver yields first. [inference] Across the NCHRP 562 sites, logistic fits to 512
+  pedestrians gave a median accepted gap of 6.6 s and an 85th percentile of 8.4 s. Single
+  approaches ranged from 4.8 to 8.2 s and from 5.0 to 9.4 s. [verified] "the accepted gap
+  increased as crossing distance increased". [verified] Source:
+  [NCHRP Report 562](../../catalog/nchrp-562.md) Table 23 and p.55.
+  The 85th-percentile gaps were shorter than the critical gap the HCM computes at 3.5 ft/s
+  (1.1 m/s), so pedestrians "were not consistently accepting gaps exceeding the calculated
+  critical gap". [verified] One reason is the "rolling gap". On busy multilane roads
+  pedestrians start when the near lane clears and expect the next lane to clear as they reach
+  it. At one four-lane site, 60% of accepted gaps were rolling gaps. [verified] Source:
+  pp.53–54.
+  A rolling gap is a bet on the far lane. [inference] It is the gap-acceptance counterpart of
+  the multiple-threat conflict, where the far lane's driver does not see the pedestrian.
+  [inference]
+  Under the HCM, as average pedestrian delay grows, so does the "Likelihood of acceptance of
+  short gaps". [verified] Source: Table 12, reproducing HCM Exhibit 18-13.
+properties:
+  behavior_kind: gap-acceptance
+links:
+  - target: ../road-user-type/pedestrian.yml
+    relationship: exhibited-by
+  - target: ../human-factor/walking-speed.yml
+    relationship: shaped-by
+  - target: ../maneuver/crosswalk-crossing.yml
+    relationship: realized-in
+  - target: ../../catalog/nchrp-562.md
+    relationship: cites
+  - target: ../behavior.ont.yml
+    relationship: instance-of

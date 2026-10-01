@@ -1,0 +1,20 @@
+class: control-scheme
+label: Pedestrian-actuated red indication
+description: |
+  A crossing control that shows drivers a red indication only when a pedestrian calls it. NCHRP
+  562 groups three devices here as "red signal or beacon": the midblock signal, the half
+  signal and the HAWK signal beacon. Their yielding rates were statistically similar, all
+  above 97% on average. [verified] Source: [NCHRP Report 562](../../catalog/nchrp-562.md) Table 21 and p.49.
+  It turns a yielding decision into a stop at a red light. [inference]
+properties:
+  control_type: signal-phasing
+  right_of_way: |
+    On a pedestrian call, drivers are shown red and must stop; pedestrians then cross.
+    [inference]
+links:
+  - target: ../control-device/pedestrian-hybrid-beacon.yml
+    relationship: communicated-by
+  - target: ../../catalog/nchrp-562.md
+    relationship: cites
+  - target: ../control-scheme.ont.yml
+    relationship: instance-of

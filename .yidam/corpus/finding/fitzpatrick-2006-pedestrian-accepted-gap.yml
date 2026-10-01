@@ -1,0 +1,31 @@
+class: finding
+label: NCHRP 562 — pedestrians' 85th-percentile accepted gap was 8.4 s, below the HCM critical gap
+description: |
+  Logistic fits of accepted and rejected gaps, for approaches with more than 20 pedestrians,
+  gave a 50th-percentile gap of 6.6 s and an 85th-percentile gap of 8.4 s over 512 pedestrians.
+  [verified] The observed 85th-percentile gaps were "less than the calculated critical gap for
+  a walking speed of 3.5 ft/s (1.1 m/s)". [verified] Source:
+  [NCHRP Report 562](../../catalog/nchrp-562.md) Table 23 and pp.55–56.
+  Some fits did not converge because accepted and rejected gaps did not overlap, so those
+  approaches carry less confidence. In heavy traffic, accepted gaps were "skewed lower".
+  [verified]
+  So the HCM critical gap overstates what pedestrians accept, which makes delay computed from
+  it conservative. [inference]
+properties:
+  method: naturalistic
+  effect_value: 8.4
+  effect_unit: s, 85th-percentile accepted gap, all sites and approaches pooled
+  conditions: |
+    Video of general-population pedestrians at US unsignalized crossings. Gaps were timed from
+    vehicles entering the crosswalk, so a rolling gap across two lanes is counted as a short
+    gap. [verified]
+  standing: verified
+links:
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../facility/uncontrolled-pedestrian-crossing.yml
+    relationship: observed-at
+  - target: ../../catalog/nchrp-562.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
