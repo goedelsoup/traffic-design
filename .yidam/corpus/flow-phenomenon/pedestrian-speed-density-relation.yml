@@ -11,8 +11,15 @@ description: |
 
   [verified] Source: [Seyfried et al. 2009](../../catalog/seyfried-2009.md). Weidmann's
   combination mixes uni- and bidirectional data. [verified] Source:
-  [Seyfried et al. 2005](../../catalog/seyfried-2005.md). Which shape governs a unidirectional
-  egress, and so what capacity a width delivers, is [open].
+  [Seyfried et al. 2005](../../catalog/seyfried-2005.md). Weidmann's own report puts the
+  maximum at 1.75 P/m² and about 1.23 persons/(m·s), and calls that flow low against the 1.4
+  to 1.5 that several earlier authors give. [verified] Source:
+  [Weidmann 1993](../../catalog/weidmann-1993-transporttechnik-der-fussganger.md) pp. 63–64.
+  His curve is a literature synthesis, not a measurement, and it applies to walkers under no
+  external compulsion. [verified] Source: §3.25.1; p. 64. See
+  [Weidmann's speed–density function](../model/weidmann-speed-density-function.yml).
+  Which shape governs a unidirectional egress, and so what capacity a width delivers, is
+  [open].
   Two-way data differ in shape as well as height. In laboratory corridors, the same
   participants reached about 2.0 persons/(m·s) walking one way and about 1.5 walking both ways,
   and the two-way flow barely rose with density above about 1.0 person/m². [verified] Source:
@@ -75,5 +82,9 @@ links:
     relationship: cites
   - target: ../../catalog/zhang-2011-corridor-t-junction-fundamental-diagrams.md
     relationship: cites
+  - target: ../../catalog/weidmann-1993-transporttechnik-der-fussganger.md
+    relationship: cites
+  - target: ../model/weidmann-speed-density-function.yml
+    relationship: related-to
   - target: ../flow-phenomenon.ont.yml
     relationship: instance-of

@@ -1,0 +1,57 @@
+class: model
+label: Weidmann's speed–density function
+description: |
+  The formula most often meant by "Weidmann's diagram": mean walking speed as a function of
+  crowd density on level ground, taken from a road-traffic form attributed to Kladek and
+  calibrated to pooled literature data. [verified] Source:
+  [Weidmann 1993](../../catalog/weidmann-1993-transporttechnik-der-fussganger.md) §4.31.1,
+  p. 62. Its three parameters are a free speed of 1.34 m/s, the mean of 52 published walking
+  speeds, a jam density of 5.4 P/m², and a shape constant of 1.913 P/m² fitted to a mean
+  curve from 25 sources. [verified] Source: §3.1, p. 43; §3.25.1, p. 52; p. 62.
+
+  **What it gives a design.** Multiplying by density gives specific flow, which peaks at
+  about 1.23 persons per metre per second at 1.75 P/m² and 0.70 m/s. [verified] Source:
+  pp. 63–64; Abb. 59. Weidmann calls this "rather low" against the literature, where several
+  authors give 1.4 to 1.5. [verified] Source: p. 64. Above the peak both speed and flow fall,
+  so queues form. [verified] A width sized at the peak therefore has no margin, and one sized
+  with the higher literature values would be about 12–18% too narrow by this curve.
+  [inference]
+
+  **Where it is weak.**
+  - The fit does not track its own data everywhere. At 1.5 P/m², the formula gives about
+    0.81 m/s, 60% of free speed. [inference] The pooled mean curve falls to "nearly half"
+    there. [verified] Source: §3.25.1, p. 52.
+  - It describes walkers "under no external compulsion". [verified] Under instruction or
+    physical pressure Oeding's experiments reached 2.25 to 4.33 P/(m·s). [verified] Source:
+    p. 64. So it is no bound on what a pushed crowd does. [inference]
+  - Weidmann wrote that the formula "does not yet represent the presumed shape fully
+    satisfactorily, especially on stairs". [verified] Source: §5.2, p. 91.
+  - The sources it pools mix one-way and two-way streams. [verified] Source:
+    [Seyfried et al. 2005](../../catalog/seyfried-2005.md). That mix is one reason the curve's
+    peak sits at lower density than in one-way laboratory data; see the
+    [pedestrian fundamental diagram](../flow-phenomenon/pedestrian-speed-density-relation.yml).
+    [inference]
+properties:
+  model_family: macroscopic-flow
+  formulation: |
+    v(D) = v_f·[1 − exp(−γ·(1/D − 1/D_max))], with v_f = 1.34 m/s, γ = 1.913 P/m² and
+    D_max = 5.4 P/m² (Weidmann Eqs. 15–16). [verified] Specific flow L_s = v(D)·D
+    (Eq. 18). [verified] Its maximum, 1.225 P/(m·s) at D = 1.75 P/m² and v = 0.70 m/s,
+    is reproduced numerically from Eq. 18. [inference]
+links:
+  - target: ../mechanism/density-limits-walking-speed.yml
+    relationship: represents
+  - target: ../performance-measure/specific-flow.yml
+    relationship: predicts
+  - target: ../human-factor/walking-speed.yml
+    relationship: parameterized-by
+  - target: ../flow-phenomenon/pedestrian-speed-density-relation.yml
+    relationship: related-to
+  - target: ../model/single-file-required-length.yml
+    relationship: related-to
+  - target: ../../catalog/weidmann-1993-transporttechnik-der-fussganger.md
+    relationship: cites
+  - target: ../../catalog/seyfried-2005.md
+    relationship: cites
+  - target: ../model.ont.yml
+    relationship: instance-of
