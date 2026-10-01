@@ -1,6 +1,6 @@
 ---
 name: "Mullick et al. 2022 — Stripe formation in crossing flows of pedestrians at seven crossing angles"
-description: "Two groups of 18–19 participants walked through each other at crossing angles from 0° to 180° in a 15 m × 20 m tracked area, 116 trials; stripes formed perpendicular to the bisector of the crossing angle at every angle, while stripe spacing, stripe size and crossing time fell as the angle grew. Read in full from the arXiv preprint."
+description: "Two groups of 18–19 participants walked through each other at crossing angles from 0° to 180° in a 15 m × 20 m tracked area, 116 trials; stripes formed perpendicular to the bisector of the crossing angle at every angle, while the number of stripes and the crossing time fell and stripe size rose as the angle grew, and stripe spacing, near 2 m at most angles, dropped to 1.3 m in counterflow. Read in full from the arXiv preprint."
 type: paper
 obtained: true
 retrieved: 2026-10-01
