@@ -1,0 +1,57 @@
+---
+name: "City of Melbourne — Pedestrian Counting System (counts per hour), 2025 extract for two sensors"
+description: "Hourly pedestrian counts from the City of Melbourne open data portal for Southern Cross Station (location 9) and Bourke Street Mall (North) (location 1), all of calendar 2025, downloaded as CSV and summarised locally."
+type: dataset
+obtained: true
+retrieved: 2026-10-01
+location:
+  - kind: url
+    value: "https://data.melbourne.vic.gov.au/api/explore/v2.1/catalog/datasets/pedestrian-counting-system-monthly-counts-per-hour/exports/csv?select=location_id,sensing_date,hourday,pedestriancount&where=location_id in (1,9) and sensing_date>=date'2025-01-01' and sensing_date<date'2026-01-01'"
+    description: CSV export as downloaded (query parameters URL-encoded in the request)
+  - kind: url
+    value: https://data.melbourne.vic.gov.au/explore/dataset/pedestrian-counting-system-monthly-counts-per-hour/
+    description: dataset page
+  - kind: url
+    value: https://data.melbourne.vic.gov.au/explore/dataset/pedestrian-counting-system-sensor-locations/
+    description: sensor locations dataset, used to name locations 1 and 9
+---
+
+City of Melbourne, *Pedestrian Counting System (counts per hour)*, open dataset published
+on data.melbourne.vic.gov.au, owner "City of Melbourne Open Data Team", 1,623,914 records,
+data processed 30 September 2026. Title, owner, record count and processing date are from
+the portal's dataset metadata.
+
+**What was read:**
+- **Dataset description** (portal metadata): "hourly pedestrian counts since 2009 from
+  pedestrian sensor devices located across the city"; "Where no pedestrians have passed
+  underneath a sensor during an hour, a count of zero will be shown"; "Directional readings
+  are not included". Each row is the "Total hourly sensor count of pedestrians".
+- **Sensor locations** (sensor locations dataset): location 9 is "Southern Cross Station",
+  sensor Col700_T, installed 2009-03-23, outdoor, status A, directions East and West;
+  location 1 is "Bourke Street Mall (North)", sensor Bou292_T, installed 2009-03-24,
+  outdoor, status A, directions East and West.
+- **Extract**: 16,254 data rows. Southern Cross has rows on all 365 days of 2025, 342 of
+  them with all 24 hours; Bourke Street Mall has rows on 314 days, 311 complete.
+- **Local summary of complete days** (computed here; every figure is arithmetic on the
+  counts, so the corpus tags it [inference]):
+  - Southern Cross, 240 weekdays: mean daily total 16,581, median 17,851. Mean hourly share
+    peaks at 8:00 (16.1%, mean 2,666), then 17:00 (14.2%), 16:00 (12.3%), 9:00 (9.9%);
+    12:00 carries 6.9%. Mean daily total by weekday: Monday 14,255, Tuesday 19,406,
+    Wednesday 18,334, Thursday 19,416, Friday 11,585.
+  - Southern Cross, 102 weekend days: mean 2,460, median 2,086; Saturday 2,841, Sunday
+    2,079. The highest hourly share is 7.4% at 18:00.
+  - Bourke Street Mall, 223 weekdays: mean 22,704. Peak share 13:00 (11.4%, mean 2,583),
+    12:00 (10.7%), 17:00 (10.4%).
+  - Bourke Street Mall, 88 weekend days: mean 25,647; Saturday 28,713, Sunday 22,439.
+    Peak share 15:00 (11.7%, mean 3,010). Weekday means: Monday 20,199, Tuesday 20,963,
+    Wednesday 21,724, Thursday 24,477, Friday 26,065.
+
+**Defects noticed:**
+- Public holidays are not flagged and are counted here with their weekday; the largest
+  Southern Cross weekday hour, 4,513, falls on 1 January 2025.
+- Counts are summed over both directions, so the share of arrivals against departures at
+  the station cannot be separated.
+- The portal states no detection method or accuracy; the Liddle et al. 2025 paper calls it
+  "likely" Doppler radar.
+- Bourke Street Mall has no rows from 11 November to 31 December 2025 (51 days), so the
+  extract misses its pre-Christmas trading season.

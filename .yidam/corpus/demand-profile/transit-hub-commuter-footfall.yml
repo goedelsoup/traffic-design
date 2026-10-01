@@ -1,0 +1,52 @@
+class: demand-profile
+label: Pedestrian footfall outside a city rail terminal on a weekday morning
+description: |
+  The pedestrians passing a footway beside a major railway station through the working day.
+  Its defining feature is that commuting sets both the hour and the size of the peak, so the
+  morning and evening rushes dominate and weekends nearly empty. [inference]
+  In a principal component analysis of hourly counts from Melbourne's city sensors over 2018
+  and 2019, three components carried 95% of the daily variation: overall busyness, a commuter
+  rush of early-morning and late-afternoon peaks, and a suppression of footfall around noon.
+  [verified] Source: [Liddle et al. 2025](../../catalog/liddle-2025-melbourne-footfall-pca.md)
+  PCA for the footfall data; Labelling the principal components. Southern Cross Station, "a
+  major transportation hub", showed two strong peaks of equal strength in the morning and
+  afternoon, a small noon peak, and a large drop at weekends. [verified] On a busier day only
+  the size of its profile changed, not its shape. [verified] Source: Four case study
+  locations; Relationships between component loadings.
+  The paper tabulates no hourly figures, so the shares below come from the city's own
+  hourly counts at that station for 2025, summarised here. [inference] Source:
+  [Melbourne Pedestrian Counting System, 2025 extract](../../catalog/melbourne-pedestrian-counting-system-2025.md).
+  On 240 complete weekdays the mean daily total was 16,581. [inference] The 8:00 hour carried
+  16.1% of it, a mean of 2,666 past the sensor, and 17:00 carried 14.2%. [inference] The noon
+  hour carried 6.9%, so the morning peak was about 2.3 times the midday hour. [inference] On
+  102 complete weekend days the mean was 2,460, about one-seventh of the weekday mean, and no
+  hour carried more than 7.4%. [inference]
+  The working week was not even. The Friday mean was 11,585 and the Monday mean 14,255,
+  against 18,334 to 19,416 from Tuesday to Thursday. [inference] Friday is thus about 40%
+  below the midweek days. [inference] That fits the authors' suggestion that the station's
+  post-pandemic shortfall "may reflect" working from home, but neither the paper nor the
+  dataset tests that cause. [open]
+  For a design check this means a footway or concourse by a commuter station should be sized
+  from a Tuesday-to-Thursday morning count. [inference] A count taken on a Friday or Monday
+  would understate it by roughly a quarter to two-fifths. [inference] The arrivals are taken
+  as pulsed, released by train arrivals, but hourly counts cannot show the pulses, so the
+  peak-15-minute or per-train surge is not known here. [open] The counts sum both
+  directions and give no footway width, so a flow per metre for the
+  [pedestrian level of service](../flow-phenomenon/pedestrian-speed-density-relation.yml)
+  cannot be derived. [open] Unlike a
+  [shopping street](high-street-retail-footfall.yml), whose peak falls at midday and on
+  Saturday, the station's busiest hour is the first of the working day. [inference]
+properties:
+  volume: 2666
+  period: peak-hour
+  arrival_pattern: pulsed
+links:
+  - target: ../road-user-type/pedestrian.yml
+    relationship: composed-of
+    claim_tag: inference
+  - target: ../../catalog/liddle-2025-melbourne-footfall-pca.md
+    relationship: cites
+  - target: ../../catalog/melbourne-pedestrian-counting-system-2025.md
+    relationship: cites
+  - target: ../demand-profile.ont.yml
+    relationship: instance-of

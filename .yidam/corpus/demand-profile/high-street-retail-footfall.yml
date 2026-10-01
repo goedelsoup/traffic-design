@@ -31,6 +31,17 @@ description: |
   function sets: midday or Saturday afternoon on a shopping street, the evening commute in an
   office district. [inference] How far a count at the wrong hour falls short is not given,
   since the paper tabulates only maxima and means. [open]
+  A pedestrian mall in central Melbourne showed the shopping-street shape in counts from fixed
+  sensors rather than phone probes. [inference] On 223 complete weekdays of 2025 its busiest hours were
+  13:00 and 12:00, with 11.4% and 10.7% of a mean daily 22,704. [inference] Saturday averaged
+  28,713, the most of any day. [inference] Source:
+  [Melbourne Pedestrian Counting System, 2025 extract](../../catalog/melbourne-pedestrian-counting-system-2025.md).
+  Its Sunday mean of 22,439 was about 5% below the other days' mean, against 26–32% in the
+  British centres. [inference] So the Sunday dip is not a general property of shopping streets
+  and may depend on local trading hours, which neither source records. [open] A
+  [commuter station footway](transit-hub-commuter-footfall.yml) in the same city peaked at
+  8:00 instead and nearly emptied at weekends, which supports the rule that the street's
+  function sets the design hour. [inference]
 properties:
   period: daily
 links:
@@ -38,6 +49,8 @@ links:
     relationship: composed-of
     claim_tag: inference
   - target: ../../catalog/philp-2022-footfall-archetypes.md
+    relationship: cites
+  - target: ../../catalog/melbourne-pedestrian-counting-system-2025.md
     relationship: cites
   - target: ../demand-profile.ont.yml
     relationship: instance-of
