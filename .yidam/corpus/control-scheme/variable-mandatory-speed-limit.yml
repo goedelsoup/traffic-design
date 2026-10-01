@@ -1,0 +1,68 @@
+class: control-scheme
+label: Variable mandatory speed limit (controlled motorway)
+description: |
+  A speed limit on a motorway that changes with traffic. Detectors in the road watch speed
+  and flow. When a queue forms or traffic thickens, signs over each lane lower the limit
+  upstream, and the lowered limit is enforceable. [inference] It has two aims. One is to warn
+  drivers of a queue ahead and slow them before they reach it. The other is to slow the whole
+  stream a little, so gaps open and flow holds together. [inference]
+
+  **What one operator says it does.** In England the detection system "automatically sets
+  speed limits displayed on the signs and signals at the roadside and overhead on gantries".
+  It aims to "reduce the risk of secondary collisions in queuing traffic" and, on these roads,
+  to "smooth traffic flow and throughput by reducing traffic speed". [verified] Source:
+  [National Highways 2023](../../catalog/national-highways-2023-smart-motorway-before-after.md)
+  p. 25. On a "controlled motorway" the hard shoulder is kept. Other types add the hard
+  shoulder as a running lane at peak times, or for good. [verified] Source: p. 3. The most
+  common collision on all these schemes was one vehicle running into the back of another.
+  [verified] Source: p. 20. That is the collision a queue warning is meant to prevent.
+  [inference]
+
+  **Injury collisions before and after.** The operator compared 15 controlled-motorway schemes
+  with the five years before each was built. It also estimated what each rate would have been
+  had it followed regional motorway trends. [verified] Source: pp. 3, 41. Eleven schemes had
+  fewer injury collisions per mile driven afterwards. Seven of those also beat the regional
+  trend. Four had more on both counts. [verified] Source: p. 13. The report's Table 4 shows
+  four of the fifteen were widened as well. All four fell below the trend, each with
+  p reported as 0.000. [verified] Source: Table 4 and Table 7. On the eleven marked as not widened,
+  the picture is mixed. Two fell significantly below the regional trend, four rose
+  significantly above it, and five showed no clear difference. [inference] That count is ours,
+  taken from Tables 4 and 7. So in this data the large gains come with the extra lane. The
+  variable limit alone shows no consistent gain in injury collisions against the trend.
+  [inference]
+
+  **What this evidence cannot settle.** The report says it "does not explain what has caused
+  the safety changes". [verified] Source: p. 6. Each scheme bundled the variable limit with
+  queue detection, cameras and sometimes junction works. Schemes opened from 1995 to 2018, so
+  their before and after periods fall in very different decades. [verified] Source: the
+  catalog entry's defects. The report does not say how schemes were chosen. If they were put
+  where collisions were high, rates would tend to fall anyway. [inference] Whether a variable
+  limit raises throughput or delays a breakdown, and by how much, is [open] in this corpus.
+  So is how well drivers keep to a lowered limit when no queue is in sight.
+
+  **The hard shoulder.** Across smart motorways, collisions among
+  moving vehicles mostly fell. More than half of schemes saw more collisions with a stopped
+  vehicle. That risk is "greater on ALR and DHS motorways", which lack a permanent hard
+  shoulder. [verified] Source: pp. 20–21. Controlled motorways keep it. The lower fatal and
+  serious rates in collisions with a stopped vehicle were "predominantly on controlled
+  motorway schemes". [verified] Source: p. 21.
+properties:
+  control_type: speed-limit
+  right_of_way: |
+    No change to who goes first. The scheme sets the lawful maximum speed per lane and
+    section, changed by the operator or by detectors, and can close a lane to traffic.
+    [inference]
+links:
+  - target: ../control-device/speed-limit-sign.yml
+    relationship: communicated-by
+    claim_tag: inference
+  - target: ramp-metering.yml
+    relationship: related-to
+  - target: ../flow-phenomenon/stop-and-go-wave.yml
+    relationship: related-to
+  - target: ../jurisdiction/england.yml
+    relationship: related-to
+  - target: ../../catalog/national-highways-2023-smart-motorway-before-after.md
+    relationship: cites
+  - target: ../control-scheme.ont.yml
+    relationship: instance-of
