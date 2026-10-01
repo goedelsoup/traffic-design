@@ -1,6 +1,6 @@
 ---
 name: "Department for Transport 2021 — Inclusive Mobility: a guide to best practice on access to pedestrian and transport infrastructure"
-description: "UK Department for Transport best-practice guide (December 2021, published 10 January 2022) on accessible pedestrian and transport infrastructure; §4.3 (footway gradients and crossfall) and §4.11 (dropped kerbs and raised crossings) read in full from the gov.uk PDF, later §3.2, §4.2 and the street works passages of §4.9 on widths, and §3.4 and §4.5 on walking distances and seating."
+description: "UK Department for Transport best-practice guide (December 2021, published 10 January 2022) on accessible pedestrian and transport infrastructure; §4.3 (footway gradients and crossfall) and §4.11 (dropped kerbs and raised crossings) read in full from the gov.uk PDF, later §3.2, §4.2 and the street works passages of §4.9 on widths, and §3.4 and §4.5 on walking distances and seating, and the refuge-island passage of §4.10."
 type: standard
 obtained: true
 retrieved: 2026-10-01
@@ -22,8 +22,8 @@ content record.
 (pp. 29–30); §4.11 Dropped kerbs and raised crossings (pp. 43–44); the §6.1 blister-surface
 purpose statement. A later reading added §3.2 (p. 19), the opening of §4 (p. 27), §4.2
 Width and height clearance (p. 28) and the street works passages of §4.9 (pp. 38–39).
-A third reading added §3.4 Walking distances (p. 26) and §4.5 Seating (p. 31). Other
-sections were not read.
+A third reading added §3.4 Walking distances (p. 26) and §4.5 Seating (p. 31). A fourth
+added the refuge-island paragraph of §4.10 (p. 43). Other sections were not read.
 
 - Status: "This document is a guide to best practice on access to pedestrian and transport
   infrastructure" (§1.1). It "supersedes Inclusive Mobility first published by the Department
@@ -71,6 +71,11 @@ sections were not read.
   of 1200mm, and an absolute minimum width, unobstructed by, for example, barrier bases or
   feet, of 1000mm." Beside scaffolding, and around temporary obstructions, the footway
   minimum is 1200 mm "in lightly populated areas" and 1500 mm "in busier areas".
+- §4.10 (p. 43), road crossings: "Where centre refuge islands are provided at a crossing,
+  they must be a minimum of 1500mm in width to be able to cater for wheelchair users, but
+  preferably 2000mm in width. If the island is at the centre of a staggered crossing, the
+  clear space between guardrails must be a minimum of 2000mm". The guide does not say in
+  which direction "width" is measured.
 - §6.1: blister paving warns vision impaired people "who, in the absence of a kerb upstand
   greater than 25mm high, may otherwise find it difficult to differentiate between where the
   footway ends and the carriageway begins."

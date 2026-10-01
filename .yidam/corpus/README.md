@@ -122,7 +122,7 @@ Sorted by: kind, then alphabetically.
 | [egress-stair.yml](design-element/egress-stair.yml) | design-element | Egress stair | 4 | 4v / 4i / 1o | — | 31 |
 | [footway.yml](design-element/footway.yml) | design-element | Footway (sidewalk) | 9 | 7v / 5i / 0o | — | 56 |
 | [marked-crosswalk.yml](design-element/marked-crosswalk.yml) | design-element | Marked crosswalk | 6 | 9v / 5i / 0o | — | 50 |
-| [median-refuge-island.yml](design-element/median-refuge-island.yml) | design-element | Median refuge island | 4 | 3v / 3i / 0o | — | 30 |
+| [median-refuge-island.yml](design-element/median-refuge-island.yml) | design-element | Median refuge island | 7 | 4v / 4i / 0o | — | 42 |
 | [on-street-parking-lane.yml](design-element/on-street-parking-lane.yml) | design-element | On-street parking lane | 2 | 3v / 4i / 1o | — | 24 |
 | [raised-crosswalk.yml](design-element/raised-crosswalk.yml) | design-element | Raised crosswalk | 2 | 0v / 2i / 0o | — | 14 |
 | [roundabout-entry.yml](design-element/roundabout-entry.yml) | design-element | Roundabout entry | 3 | 2v / 1i / 0o | — | 21 |
@@ -144,6 +144,7 @@ Sorted by: kind, then alphabetically.
 | [kerb-height.yml](design-parameter/kerb-height.yml) | design-parameter | Kerb height | 6 | 6v / 7i / 2o | — | 55 |
 | [lane-width.yml](design-parameter/lane-width.yml) | design-parameter | Lane width | 2 | 0v / 1i / 1o | — | 17 |
 | [leading-pedestrian-interval-duration.yml](design-parameter/leading-pedestrian-interval-duration.yml) | design-parameter | Leading pedestrian interval duration | 6 | 3v / 0i / 1o | — | 32 |
+| [refuge-island-depth.yml](design-parameter/refuge-island-depth.yml) | design-parameter | Refuge island depth (along the line of crossing) | 9 | 6v / 7i / 1o | 0v / 1i / 0o | 60 |
 | [stair-effective-width.yml](design-parameter/stair-effective-width.yml) | design-parameter | Stair effective width | 3 | 3v / 3i / 1o | — | 30 |
 | [stopping-sight-distance.yml](design-parameter/stopping-sight-distance.yml) | design-parameter | Stopping sight distance | 7 | 5v / 4i / 0o | — | 52 |
 | [walk-interval-duration.yml](design-parameter/walk-interval-duration.yml) | design-parameter | Walk interval duration | 9 | 5v / 9i / 1o | — | 56 |
