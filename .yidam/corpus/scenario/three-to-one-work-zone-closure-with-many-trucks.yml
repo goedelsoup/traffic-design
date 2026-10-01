@@ -1,0 +1,85 @@
+class: scenario
+label: Freeway work zone closing three lanes to one, with 30% trucks, under late merge signing
+description: |
+  A three-lane freeway approach to a work zone where two lanes are closed, loaded by a weekday
+  evening peak of 1,500 veh/h in each lane, 30% of them heavy vehicles, and signed for the late
+  merge instead of the conventional early merge. The question is how much more the open lane
+  discharges under the late merge, and whether that changes what the queue does. The
+  configuration is invented, so the basis is hypothetical. [inference]
+properties:
+  prediction: |
+    **Discharge.** In VISSIM simulations of 3-to-1 closures averaged over demands of 500 to
+    2,000 veh/h per lane and two free-flow speeds, mean throughput at 30% heavy vehicles was
+    1,006.59 vph under conventional signing and 1,098.62 vph under the late merge. [verified]
+    Source: [Beacher et al. 2004](../../catalog/beacher-2004-late-merge-work-zone.md)
+    Table A-3, p. 60; Table B-3, p. 64. That is about 92 vph, or 9%, more. [inference]
+    With no heavy vehicles the same closures carried 1,289.33 and 1,457.43 vph. [verified]
+    Source: same tables. So at 3-to-1 the late merge's gain shrinks as trucks increase, from
+    about 13% to 9%. [inference] At 2-to-1 the pattern runs the other way, with the late merge
+    behind at 0% heavy vehicles and ahead at 30%. [verified] Source: p. 32 and Fig. 7, p. 33.
+    The trucks matter more than the signing in absolute terms. Going from 0 to 30% heavy
+    vehicles cost the late merge about 359 vph at 3-to-1, four times its gain over conventional
+    signing. [inference]
+
+    **How far to trust the 92 vph.** Even the lowest simulated demand, 500 veh/h in each of
+    three lanes, exceeds what one open lane carried, so most 3-to-1 runs were probably queued
+    and the means are close to discharge under a queue. [inference] But the simulations set
+    turn-taking so that "compliance with the late merge traffic control was close to 100
+    percent under congested conditions, which may or may not replicate what could be
+    realistically seen in the field." [verified] Source: pp. 3–5. At the one field site,
+    "turn-taking behavior was not adopted as readily by motorists as had been hoped", and
+    lane straddling "was still prevalent, especially by trucks". [verified] Source: p. 45.
+    So the 9% is best read as what full compliance could give, not what drivers will deliver.
+    [inference] No field evaluation of a 3-to-1 late merge exists in the report: "there are
+    no documented evaluations of the deployment of the late merge in this configuration".
+    [verified] Source: p. 54.
+
+    **The queue.** Three lanes at 1,500 veh/h bring 4,500 veh/h to a single lane that
+    discharges about 1,000 to 1,100. [inference] The queue therefore grows by about 3,400 to
+    3,500 veh/h under either signing, and the late merge slows that growth by roughly 3%.
+    [inference] Where the late merge does change things is the queue's length on the road: it
+    stores the queue in all three lanes. If under conventional signing drivers queue in one or
+    two lanes, the late merge queue reaches back about a third to a half as far. [inference]
+    That shorter queue, not the extra throughput, is the likelier benefit at this demand.
+    [inference] How long the queue actually is at a 3-to-1 closure under either signing is
+    [open]: no source read measures it.
+
+    **What a designer can take from this.** At this demand the closure fails under any
+    signing; the closure needs to move to hours when demand per lane is near what one lane
+    carries, or traffic needs to divert. [inference] The late merge is then a second-order
+    choice, worth most for keeping the back of the queue short. [inference] The report's
+    guidelines do not cover 3-to-1 closures with the late merge, for want of field data.
+    [verified] Source: p. 54. For signs such as Merge and Right Lane Ends, the MUTCD's advance
+    placement gives the driver a perception-response time of 14.0 to 14.5 s, less 180 ft of
+    legibility, which at 65 mph puts the sign 1,200 ft ahead. [verified] Source:
+    [MUTCD 2009](../../catalog/mutcd-2009.md) Table 2C-4, note 2; see the
+    [advance warning sign placement](../design-standard/mutcd-2009-advance-warning-sign-placement.yml)
+    standard. Whether the late merge, by telling drivers not to change lane early,
+    changes the distance those signs need is [open].
+  basis: hypothetical
+links:
+  - target: ../facility/freeway-lane-drop.yml
+    relationship: configures
+    claim_tag: inference
+  - target: ../demand-profile/freeway-weekday-pm-peak.yml
+    relationship: loaded-by
+  - target: ../context/active-work-zone.yml
+    relationship: under
+  - target: ../performance-measure/lane-throughput.yml
+    relationship: evaluated-by
+  - target: ../design-standard/mutcd-2009-advance-warning-sign-placement.yml
+    relationship: checked-against
+    claim_tag: inference
+  - target: ../maneuver/late-merge-at-lane-closure.yml
+    relationship: related-to
+    claim_tag: verified
+    source: beacher-2004-late-merge-work-zone
+  - target: ../vehicle-type/tractor-semitrailer.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/beacher-2004-late-merge-work-zone.md
+    relationship: cites
+  - target: ../../catalog/mutcd-2009.md
+    relationship: cites
+  - target: ../scenario.ont.yml
+    relationship: instance-of

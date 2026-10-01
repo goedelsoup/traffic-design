@@ -22,8 +22,13 @@ description: |
   [verified] Source: Tables 28–31. For 2-to-1 closures, throughput was lower with the late
   merge when trucks were few and higher when they were many. [verified] Source: p. 32. The
   authors' reading is that cars fill the gaps that open in front of slowly accelerating
-  trucks. [verified] Source: p. 53. So the gain depends on the vehicle mix, and on how many
-  lanes close, more than on the signing itself. [inference]
+  trucks. [verified] Source: p. 53. At 3-to-1 the trend reverses: averaged over all demands,
+  the late merge carried 1,457 against 1,289 vph with no trucks and 1,099 against 1,007 vph
+  with 30% trucks. [verified] Source: Table A-3, p. 60; Table B-3, p. 64. That is a gain of
+  about 13% falling to 9%. [inference] So the gain depends on the vehicle mix, and on how many
+  lanes close, more than on the signing itself. [inference] For what that gain does to a
+  peak-hour queue, see the
+  [three-to-one work zone scenario](../scenario/three-to-one-work-zone-closure-with-many-trucks.yml).
 
   **What drivers did in the field.** At one Virginia arterial closure in 2003, the share of
   vehicles in the closed lane rose from 33.7% under conventional signs to 38.8% under late
@@ -76,6 +81,9 @@ links:
     relationship: related-to
     claim_tag: inference
   - target: freeway-lane-change.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../scenario/three-to-one-work-zone-closure-with-many-trucks.yml
     relationship: related-to
     claim_tag: inference
   - target: ../../catalog/beacher-2004-late-merge-work-zone.md

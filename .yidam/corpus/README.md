@@ -358,7 +358,7 @@ Sorted by: kind, then alphabetically.
 | [filtering-past-stationary-traffic.yml](maneuver/filtering-past-stationary-traffic.yml) | maneuver | Filtering past stationary traffic | 12 | 13v / 8i / 2o | 2v / 3i / 0o | 83 |
 | [freeway-lane-change.yml](maneuver/freeway-lane-change.yml) | maneuver | Freeway lane change | 7 | 9v / 6i / 2o | 2v / 1i / 0o | 60 |
 | [going-ahead-on-a-bend.yml](maneuver/going-ahead-on-a-bend.yml) | maneuver | Going ahead on a bend | 9 | 13v / 17i / 2o | 0v / 1i / 0o | 84 |
-| [late-merge-at-lane-closure.yml](maneuver/late-merge-at-lane-closure.yml) | maneuver | Late merge (zipper merge) at a lane closure | 9 | 17v / 8i / 1o | 2v / 5i / 0o | 84 |
+| [late-merge-at-lane-closure.yml](maneuver/late-merge-at-lane-closure.yml) | maneuver | Late merge (zipper merge) at a lane closure | 10 | 18v / 9i / 1o | 2v / 6i / 0o | 92 |
 | [moving-off-from-rest.yml](maneuver/moving-off-from-rest.yml) | maneuver | Moving off from rest | 13 | 10v / 13i / 2o | 1v / 1i / 0o | 77 |
 | [overtake-cyclist.yml](maneuver/overtake-cyclist.yml) | maneuver | Overtake a cyclist | 4 | 3v / 1i / 0o | — | 21 |
 | [proceed-through-on-yellow.yml](maneuver/proceed-through-on-yellow.yml) | maneuver | Proceeding through on yellow | 6 | 2v / 1i / 0o | — | 24 |
@@ -476,6 +476,7 @@ Sorted by: kind, then alphabetically.
 | [signalized-intersection-evening-peak.yml](scenario/signalized-intersection-evening-peak.yml) | scenario | Signalized intersection in the evening peak after dark | 10 | 1v / 3i / 2o | — | 45 |
 | [snowy-commuter-footway.yml](scenario/snowy-commuter-footway.yml) | scenario | A city-centre footway through a Nordic winter | 6 | 10v / 6i / 3o | — | 54 |
 | [station-platform-evacuation.yml](scenario/station-platform-evacuation.yml) | scenario | Station platform evacuation | 9 | 1v / 5i / 2o | — | 47 |
+| [three-to-one-work-zone-closure-with-many-trucks.yml](scenario/three-to-one-work-zone-closure-with-many-trucks.yml) | scenario | Freeway work zone closing three lanes to one, with 30% trucks, under late merge signing | 10 | 8v / 12i / 2o | 1v / 3i / 0o | 85 |
 | [tractor-turning-off-as-a-motorcyclist-overtakes-its-queue.yml](scenario/tractor-turning-off-as-a-motorcyclist-overtakes-its-queue.yml) | scenario | Tractor turning off a 60 mph rural road as a motorcyclist overtakes its queue | 9 | 9v / 13i / 2o | 0v / 1i / 0o | 75 |
 | [zebra-crossing-on-a-lit-street-after-dark.yml](scenario/zebra-crossing-on-a-lit-street-after-dark.yml) | scenario | Zebra crossing on a lit 20 or 30 mph street, after dark | 9 | 6v / 8i / 1o | — | 58 |
 | [agricultural-vehicle.yml](vehicle-type/agricultural-vehicle.yml) | vehicle-type | Agricultural vehicle (tractor and farm machinery on the public road) | 9 | 13v / 11i / 2o | — | 69 |
