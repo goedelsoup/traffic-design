@@ -74,7 +74,7 @@ Sorted by: kind, then alphabetically.
 | [corner-curb.yml](design-element/corner-curb.yml) | design-element | Corner kerb return | 2 | 0v / 2i / 0o | — | 14 |
 | [cycle-track.yml](design-element/cycle-track.yml) | design-element | Cycle track | 4 | 5v / 2i / 1o | — | 32 |
 | [egress-stair.yml](design-element/egress-stair.yml) | design-element | Egress stair | 4 | 4v / 4i / 1o | — | 31 |
-| [marked-crosswalk.yml](design-element/marked-crosswalk.yml) | design-element | Marked crosswalk | 2 | 3v / 1i / 0o | — | 21 |
+| [marked-crosswalk.yml](design-element/marked-crosswalk.yml) | design-element | Marked crosswalk | 3 | 5v / 2i / 0o | — | 30 |
 | [median-refuge-island.yml](design-element/median-refuge-island.yml) | design-element | Median refuge island | 4 | 3v / 3i / 0o | — | 30 |
 | [on-street-parking-lane.yml](design-element/on-street-parking-lane.yml) | design-element | On-street parking lane | 2 | 3v / 4i / 1o | — | 24 |
 | [raised-crosswalk.yml](design-element/raised-crosswalk.yml) | design-element | Raised crosswalk | 2 | 0v / 2i / 0o | — | 14 |
@@ -94,6 +94,7 @@ Sorted by: kind, then alphabetically.
 | [yellow-change-interval.yml](design-parameter/yellow-change-interval.yml) | design-parameter | Yellow change interval | 2 | 0v / 2i / 0o | — | 18 |
 | [aashto-green-book-stopping-sight-distance.yml](design-standard/aashto-green-book-stopping-sight-distance.yml) | design-standard | AASHTO Green Book stopping sight distance | 5 | 2v / 1i / 1o | — | 28 |
 | [manual-for-streets-stopping-sight-distance.yml](design-standard/manual-for-streets-stopping-sight-distance.yml) | design-standard | Manual for Streets stopping sight distance | 5 | 5v / 0i / 1o | — | 35 |
+| [mutcd-2009-marked-crosswalk-at-uncontrolled-location.yml](design-standard/mutcd-2009-marked-crosswalk-at-uncontrolled-location.yml) | design-standard | MUTCD 2009 — when a marked crosswalk alone should not be installed at an uncontrolled location | 5 | 9v / 3i / 1o | — | 47 |
 | [mutcd-2009-multi-way-stop.yml](design-standard/mutcd-2009-multi-way-stop.yml) | design-standard | MUTCD 2009 multi-way stop criteria | 4 | 6v / 1i / 2o | — | 35 |
 | [mutcd-2009-no-turn-on-red.yml](design-standard/mutcd-2009-no-turn-on-red.yml) | design-standard | MUTCD 2009 turn-on-red rule and No Turn on Red sign conditions | 6 | 11v / 7i / 2o | — | 57 |
 | [mutcd-2009-pedestrian-hybrid-beacon.yml](design-standard/mutcd-2009-pedestrian-hybrid-beacon.yml) | design-standard | MUTCD 2009 pedestrian hybrid beacon | 7 | 8v / 2i / 1o | 0v / 1i / 0o | 49 |
