@@ -1,24 +1,28 @@
 class: finding
-label: Laboratory bottleneck experiments on specific flow
+label: Seyfried et al. — bottleneck flow grows linearly with width
 description: |
-  Controlled experiments with groups of test subjects walking through bottlenecks of varying
-  width, including the German series reported by Seyfried and colleagues (2009) and by Kretz
-  and colleagues (2006), found flow increasing roughly linearly with width, at specific flows
-  near 1.9 persons per metre per second. [inference] The recorded value is approximate,
-  reported values vary with how motivated the subjects were and how the bottleneck was
-  shaped, and the exact figure should be taken from a catalogued source. [open]
+  Seyfried and colleagues ran laboratory experiments on unidirectional pedestrian flow through
+  bottlenecks of different widths and found flow growing linearly with width, against earlier
+  experimental data that had suggested it grew in steps. [verified] Their main result is that
+  a jam forms even when the incoming flow does not exceed the capacity given by the maximum of
+  the fundamental diagram, contrary to most planning guidelines. [verified] Source:
+  [Seyfried et al. 2009](../../catalog/seyfried-2009.md).
+  The recorded specific flow of about 1.9 persons per metre per second is recalled, not taken
+  from the paper, whose body is unread. [open]
 properties:
   method: controlled-experiment
   effect_value: 1.9
   effect_unit: persons per metre per second
   conditions: |
-    Laboratory corridors with test subjects walking normally, not in a real emergency; level
-    bottlenecks rather than stairs. [inference]
+    Laboratory bottlenecks with unidirectional flow; test subjects, not a real emergency.
+    [verified] Level bottlenecks rather than stairs. [inference]
   standing: inference
 links:
   - target: ../mechanism/egress-width-bottleneck.yml
     relationship: supports
   - target: ../performance-measure/specific-flow.yml
     relationship: quantifies
+  - target: ../../catalog/seyfried-2009.md
+    relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of

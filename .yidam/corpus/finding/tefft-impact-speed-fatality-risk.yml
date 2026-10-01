@@ -1,20 +1,26 @@
 class: finding
 label: Tefft — pedestrian fatality risk by impact speed
 description: |
-  Tefft's analysis for the AAA Foundation, based on US pedestrian crash data, estimated a
-  struck adult pedestrian's average risk of death at about 10% at an impact speed of 23 mph,
-  25% at 32 mph, 50% at 42 mph, 75% at 50 mph and 90% at 58 mph. [inference] The headline
-  value recorded is the speed at 50% risk, 42 mph (about 68 km/h). [inference] Risk is higher
-  for older pedestrians at every speed. [inference] These figures are from memory, not from a
-  catalogued copy, and should be checked against the source before being relied on. [open]
+  Tefft's AAA Foundation report estimated the average risk of death for a struck pedestrian at
+  10% at an impact speed of 23 mph, 25% at 32 mph, 50% at 42 mph, 75% at 50 mph and 90% at
+  58 mph, and the risk of severe injury at 50% already by 31 mph. [verified] The data are US
+  crashes from 1994–1998 involving forward-moving cars, light trucks, vans and SUVs, with risks
+  standardized to the US 2007–2009 population of struck pedestrians. [verified] Risk varies
+  significantly with age: a 70-year-old struck at 25 mph faces about the same risk of severe
+  injury or death as a 30-year-old struck at 35 mph. [verified] Source:
+  [Tefft 2011](../../catalog/tefft-2011.md).
+  The headline value recorded is the 50% death-risk speed, 42 mph, which is about 68 km/h.
+  [inference] The 2013 journal version is reported to give lower thresholds (40.6 mph at 50%);
+  which version the corpus should rest on is [open] until it is read.
 properties:
   method: cross-sectional
   effect_value: 68
   effect_unit: km/h impact speed at 50% fatality risk
   conditions: |
-    US crashes involving pedestrians struck by the front of a car or light truck, drawn from
-    national crash sampling data; average risk across ages. [inference]
-  standing: inference
+    US crashes, 1994–1998, in which a forward-moving car, light truck, van or SUV struck a
+    pedestrian; weighted for oversampling of severe cases; logistic regression standardized to
+    the 2007–2009 population of struck pedestrians; averaged across ages. [verified]
+  standing: verified
 links:
   - target: ../mechanism/corner-radius-turning-speed.yml
     relationship: supports
@@ -22,5 +28,7 @@ links:
     relationship: quantifies
   - target: ../jurisdiction/united-states.yml
     relationship: observed-in
+  - target: ../../catalog/tefft-2011.md
+    relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of
