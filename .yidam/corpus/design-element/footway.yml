@@ -12,6 +12,11 @@ description: |
   [clear width](../design-parameter/footway-clear-width.yml), which sets who can pass whom
   and, at high flow, how much the stream can carry. [inference] Its kerb is a separate
   element, dimensioned by [kerb height](../design-parameter/kerb-height.yml). [inference]
+  Its slope is a third dial; see [footway gradient](../design-parameter/footway-gradient.yml).
+  UK guidance asks for no gradient over 1 in 60 where possible, at most 1 in 20 otherwise, and
+  crossfall no steeper than 1 in 40. [verified] Source: §4.3, pp. 28–29. On a hillside street
+  the slope is set by the ground, so it is often the one dial the designer cannot turn.
+  [inference]
   Its length matters as well as its width. Many people with an impairment cannot walk more
   than 50 to 150 m without a rest, so the same guide asks for seats no more than 50 m apart
   in commonly used pedestrian areas. [verified] Source: §3.4, p. 26; §4.5, p. 31. See
@@ -37,6 +42,8 @@ properties:
   primary_function: keep people walking apart from vehicle traffic along a street
 links:
   - target: ../design-parameter/footway-clear-width.yml
+    relationship: has-parameter
+  - target: ../design-parameter/footway-gradient.yml
     relationship: has-parameter
   - target: ../facility/urban-footway.yml
     relationship: related-to
