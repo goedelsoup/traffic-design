@@ -35,6 +35,14 @@ description: |
     failures to yield, and the video conflicts dropped a season later. [verified] Source:
     [Fyhri et al. 2017](../finding/fyhri-2017-seasonal-cyclist-overlooks.yml). This is
     self-reported, cyclists only, one city, and is not tested for walkers. [verified]
+  The walking volume itself is usually an estimate. At signalised intersections it is
+  typically an 8-hour count expanded to a daily figure, and in Ontario that missed a year of
+  continuous counts by a mean of 19–31% even with the region's own factors. [verified] Source:
+  [Sobreira & Hellinga 2025](../../catalog/sobreira-hellinga-2025.md), Tables 2 and 7.
+  Random error in a regressor biases its fitted coefficient towards zero. [inference] Noisy
+  volumes would therefore pull the exponent below its true value and make safety in numbers
+  look stronger than it is. [inference] How the pooled studies measured volume, and how much
+  this matters, is not in the sources read. [open]
   Only Jacobsen's abstract has been read; its body is a scanned PDF that could not be
   obtained. [verified]
   Teschke et al. invoke the effect to argue that preferred, safer routes may set up "a
@@ -59,6 +67,8 @@ links:
   - target: ../../catalog/elvik-goel-2019.md
     relationship: cites
   - target: ../../catalog/fyhri-2017.md
+    relationship: cites
+  - target: ../../catalog/sobreira-hellinga-2025.md
     relationship: cites
   - target: ../mechanism.ont.yml
     relationship: instance-of
