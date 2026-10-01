@@ -1,0 +1,49 @@
+class: behavior
+label: Crossing-location choice
+description: |
+  Where a pedestrian crosses: at the crossing provided, or somewhere else along the street.
+  [inference] It is compliance in space, where
+  [red-light crossing](pedestrian-red-light-crossing.yml) is compliance in time. [inference]
+  A crossing draws only part of the crossing flow. At UK Zebra crossings without railings, 56%
+  of pedestrians crossed within the striped area. [verified] Source:
+  [LTN 2/09](../../catalog/dft-2009-ltn-2-09-pedestrian-guardrailing.md) §3.3.4. Painting a
+  [marked crosswalk](../design-element/marked-crosswalk.yml) alone is the unrailed case.
+  [inference]
+  Physical design moves the share. Across 78 UK sites,
+  [guardrailing](../control-device/pedestrian-guardrail.yml) went with a higher share
+  crossing in the designated area at every site type, for example 89% against 56% at Zebra
+  crossings. [verified] Source: LTN 2/09 §3.3.4. At Malaysian zebra crossings, a stepwise
+  regression gave guardrailing a coefficient of 6.85 on the share using the zebra, road or
+  crossing width 3.398 per metre, and lane count 3.233 per lane. [verified] Source:
+  [Al Bargi et al. 2023](../../catalog/al-bargi-2023-zebra-crossing-utilization.md) Table 2.
+  The authors read the width effect as "the wider the road, the riskier it is to cross
+  without zebra crossings". [verified] Source: §6.1.
+  The two guardrail estimates differ about fivefold, 33 points against 6.85. [inference] Both
+  are cross-sectional, so either could carry the reason the railing was installed. [inference]
+  The Malaysian model rests on about nine observations, and its per-site shares are only in a
+  figure. [verified] Source: Al Bargi catalog entry, Defects.
+  For prediction, then: a crossing on a narrow, two-lane street without railings should
+  expect a large minority to cross elsewhere. [inference] Wider streets and railings raise
+  the share at the crossing. [inference] How far a pedestrian will divert to reach the
+  crossing, as a function of distance, is not given by either source. [open]
+properties:
+  behavior_kind: compliance
+links:
+  - target: ../road-user-type/pedestrian.yml
+    relationship: exhibited-by
+    claim_tag: verified
+  - target: ../maneuver/crosswalk-crossing.yml
+    relationship: realized-in
+    claim_tag: verified
+  - target: ../control-device/pedestrian-guardrail.yml
+    relationship: related-to
+  - target: ../design-element/marked-crosswalk.yml
+    relationship: related-to
+  - target: pedestrian-red-light-crossing.yml
+    relationship: related-to
+  - target: ../../catalog/dft-2009-ltn-2-09-pedestrian-guardrailing.md
+    relationship: cites
+  - target: ../../catalog/al-bargi-2023-zebra-crossing-utilization.md
+    relationship: cites
+  - target: ../behavior.ont.yml
+    relationship: instance-of
