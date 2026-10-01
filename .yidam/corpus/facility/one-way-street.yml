@@ -31,6 +31,19 @@ description: |
   so no risk can be computed. [verified] Source: the catalog entry's defects. Whether making a
   street one-way changes its injuries, for better or worse, is [open] in this corpus.
 
+  **Speeding.** In October 2023 GPS data from goods vehicles in 13 British city regions,
+  "Dual-directional roads are linked to lower speeding rates and fewer speeding incidents".
+  [verified] The incidence rate ratio was 0.570 per GPS point and 0.328 per link, after
+  adjusting for speed limit, width, calming features and network measures. [verified] The
+  authors read it as "single-direction roads substantially contribute to an increase in
+  speeding behaviour". [verified] Source:
+  [Chen & Manley 2026](../../catalog/chen-manley-2026-goods-vehicle-speeding-british-cities.md)
+  Results. That is the share of points over the limit, not speed, and a one-month
+  cross-section, not a conversion of streets. [verified] Source: the catalog entry's defects.
+  It does point the other way from the injury mix above: on these data a one-way street is
+  where goods vehicles more often exceed the limit. [inference] Whether that comes from the
+  single direction, or from the kind of road made one-way, is [open].
+
   **Where pedestrians were.** Crossing the carriageway away from a crossing was 32.6% of
   pedestrian casualties on one-way streets, against 39.5%. In the carriageway but not
   crossing was 14.3% against 8.7%. [inference] Walking along the carriageway facing traffic
@@ -63,6 +76,8 @@ links:
   - target: ../jurisdiction/united-kingdom.yml
     relationship: related-to
   - target: ../../catalog/dft-stats19-2021-2025-urban-one-way-streets.md
+    relationship: cites
+  - target: ../../catalog/chen-manley-2026-goods-vehicle-speeding-british-cities.md
     relationship: cites
   - target: ../facility.ont.yml
     relationship: instance-of
