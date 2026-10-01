@@ -127,7 +127,7 @@ Sorted by: kind, then alphabetically.
 | [corner-radius.yml](design-parameter/corner-radius.yml) | design-parameter | Corner radius | 4 | 2v / 2i / 0o | — | 28 |
 | [cycle-lane-width.yml](design-parameter/cycle-lane-width.yml) | design-parameter | Cycle lane width | 5 | 6v / 5i / 2o | 0v / 1i / 0o | 50 |
 | [entry-path-radius.yml](design-parameter/entry-path-radius.yml) | design-parameter | Roundabout entry path radius (R1) | 3 | 2v / 2i / 0o | — | 23 |
-| [footway-clear-width.yml](design-parameter/footway-clear-width.yml) | design-parameter | Footway clear width | 7 | 9v / 4i / 3o | — | 59 |
+| [footway-clear-width.yml](design-parameter/footway-clear-width.yml) | design-parameter | Footway clear width | 9 | 10v / 5i / 3o | — | 70 |
 | [horizontal-curve-radius.yml](design-parameter/horizontal-curve-radius.yml) | design-parameter | Horizontal curve radius | 5 | 6v / 5i / 1o | 0v / 1i / 0o | 43 |
 | [hump-height.yml](design-parameter/hump-height.yml) | design-parameter | Hump height | 2 | 0v / 2i / 0o | — | 18 |
 | [kerb-height.yml](design-parameter/kerb-height.yml) | design-parameter | Kerb height | 6 | 6v / 7i / 2o | — | 55 |
@@ -303,6 +303,7 @@ Sorted by: kind, then alphabetically.
 | [netherlands.yml](jurisdiction/netherlands.yml) | jurisdiction | Netherlands | 3 | 2v / 1i / 0o | — | 21 |
 | [new-york-city.yml](jurisdiction/new-york-city.yml) | jurisdiction | New York City | 10 | 4v / 4i / 1o | 0v / 1i / 0o | 51 |
 | [norway.yml](jurisdiction/norway.yml) | jurisdiction | Norway | 2 | 2v / 1i / 0o | — | 16 |
+| [scotland.yml](jurisdiction/scotland.yml) | jurisdiction | Scotland | 9 | 9v / 4i / 2o | — | 53 |
 | [south-australia.yml](jurisdiction/south-australia.yml) | jurisdiction | South Australia | 3 | 2v / 0i / 0o | — | 20 |
 | [south-korea.yml](jurisdiction/south-korea.yml) | jurisdiction | South Korea | 2 | 2v / 2i / 0o | — | 21 |
 | [spain.yml](jurisdiction/spain.yml) | jurisdiction | Spain | 2 | 2v / 1i / 0o | — | 17 |
