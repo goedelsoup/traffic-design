@@ -1,0 +1,36 @@
+class: facility
+label: School street (timed motor-vehicle restriction outside a school)
+description: |
+  The street directly outside a school, closed to most motor vehicles at the start and end
+  of the school day and open at other times. [inference] In the British schemes studied,
+  exemptions "often include local residents, people with disabilities, delivery drivers and
+  emergency services". The closure is held by signs with or without cameras, or by volunteers
+  who put out "bollards, planters or ropes". [verified] Source:
+  [Patterson et al. 2025](../../catalog/patterson-2025-school-streets.md) Methods. So the
+  facility is a short segment whose use changes by the clock, not by its geometry.
+  [inference]
+  At 166 primary schools in England and Scotland, active travel to school rose 5.9 percentage
+  points relative to 332 matched control schools, from a baseline of about 70%. Travel by
+  private motor vehicle fell 24.79% in relative terms. [verified] Source: Results, Table 1,
+  Table 2. The largest part of the rise was park-and-stride, with 122 of the 166 schools
+  improving. [verified] Source: Results. The authors read this as families still driving but
+  stopping at the boundary. [verified] Source: Discussion. So the closure moves where the
+  school-run car stops more than whether it is used. [inference] Camera and non-camera
+  enforcement did not differ significantly. [verified] Source: Results.
+  The study measured travel mode from children's hands-up surveys. It did not count traffic,
+  measure speed or record injuries. Whether risk moved to the streets at the boundary was not
+  examined. [verified] Source: Discussion. So what a school street does to conflicts outside
+  the gate, and on the street where parents now park, is [open]. Schools that adopted schemes
+  may already have been rising in active travel, which the authors call possible "confounding
+  by indication". [verified] Source: Discussion.
+properties:
+  facility_type: segment
+  setting: urban
+links:
+  - target: ../context/child-protection-zone.yml
+    relationship: subject-to
+    claim_tag: inference
+  - target: ../../catalog/patterson-2025-school-streets.md
+    relationship: cites
+  - target: ../facility.ont.yml
+    relationship: instance-of
