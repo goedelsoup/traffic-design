@@ -133,6 +133,7 @@ Sorted by: kind, then alphabetically.
 | [walk-interval-duration.yml](design-parameter/walk-interval-duration.yml) | design-parameter | Walk interval duration | 9 | 5v / 9i / 1o | — | 56 |
 | [yellow-change-interval.yml](design-parameter/yellow-change-interval.yml) | design-parameter | Yellow change interval | 3 | 2v / 3i / 1o | — | 30 |
 | [aashto-green-book-stopping-sight-distance.yml](design-standard/aashto-green-book-stopping-sight-distance.yml) | design-standard | AASHTO Green Book stopping sight distance | 5 | 2v / 1i / 1o | — | 28 |
+| [adb-volume-2-escape-route-and-exit-width.yml](design-standard/adb-volume-2-escape-route-and-exit-width.yml) | design-standard | Approved Document B, width and number of escape routes and exits | 6 | 11v / 4i / 1o | — | 48 |
 | [inclusive-mobility-2021-dropped-kerb.yml](design-standard/inclusive-mobility-2021-dropped-kerb.yml) | design-standard | Inclusive Mobility dropped kerb | 4 | 6v / 2i / 1o | — | 34 |
 | [ltn-1-20-cycle-track-width.yml](design-standard/ltn-1-20-cycle-track-width.yml) | design-standard | LTN 1/20 cycle lane and track widths | 5 | 9v / 4i / 1o | 0v / 1i / 0o | 45 |
 | [manual-for-streets-stopping-sight-distance.yml](design-standard/manual-for-streets-stopping-sight-distance.yml) | design-standard | Manual for Streets stopping sight distance | 5 | 5v / 0i / 1o | — | 35 |
@@ -288,6 +289,7 @@ Sorted by: kind, then alphabetically.
 | [vehicle-meets-pedestrian-crossing-elsewhere.yml](interaction/vehicle-meets-pedestrian-crossing-elsewhere.yml) | interaction | Vehicle meets a pedestrian crossing away from a crossing | 6 | 8v / 11i / 1o | — | 49 |
 | [australia.yml](jurisdiction/australia.yml) | jurisdiction | Australia | 2 | 2v / 1i / 0o | — | 17 |
 | [canada.yml](jurisdiction/canada.yml) | jurisdiction | Canada | 2 | 2v / 1i / 0o | — | 16 |
+| [england.yml](jurisdiction/england.yml) | jurisdiction | England | 6 | 3v / 4i / 0o | 1v / 0i / 0o | 36 |
 | [germany.yml](jurisdiction/germany.yml) | jurisdiction | Germany | 4 | 4v / 2i / 0o | — | 28 |
 | [hungary.yml](jurisdiction/hungary.yml) | jurisdiction | Hungary | 2 | 1v / 1i / 0o | — | 15 |
 | [india.yml](jurisdiction/india.yml) | jurisdiction | India | 2 | 2v / 4i / 0o | — | 22 |
@@ -324,7 +326,7 @@ Sorted by: kind, then alphabetically.
 | [darkness-detection-delay.yml](mechanism/darkness-detection-delay.yml) | mechanism | Darkness delays detection of pedestrians | 7 | 4v / 5i / 1o | — | 45 |
 | [density-limits-walking-speed.yml](mechanism/density-limits-walking-speed.yml) | mechanism | Crowding forces walkers to slow down | 7 | 5v / 5i / 1o | 0v / 1i / 0o | 44 |
 | [driver-indecision-at-yellow.yml](mechanism/driver-indecision-at-yellow.yml) | mechanism | Drivers differ in when they stop at yellow (Type II dilemma zone) | 8 | 5v / 3i / 1o | — | 47 |
-| [egress-width-bottleneck.yml](mechanism/egress-width-bottleneck.yml) | mechanism | Effective width caps egress flow | 7 | 9v / 3i / 3o | — | 49 |
+| [egress-width-bottleneck.yml](mechanism/egress-width-bottleneck.yml) | mechanism | Effective width caps egress flow | 9 | 10v / 4i / 4o | — | 61 |
 | [lane-narrowing-speed-reduction.yml](mechanism/lane-narrowing-speed-reduction.yml) | mechanism | Lane narrowing lowers chosen speed | 6 | 3v / 1i / 2o | — | 39 |
 | [marked-crosswalk-multiple-threat.yml](mechanism/marked-crosswalk-multiple-threat.yml) | mechanism | Marking alone on a multilane road sets up multiple-threat crashes | 6 | 4v / 4i / 0o | 0v / 3i / 0o | 44 |
 | [oncoming-traffic-compresses-passing-clearance.yml](mechanism/oncoming-traffic-compresses-passing-clearance.yml) | mechanism | Oncoming traffic and a narrow half-carriageway compress the clearance drivers leave cyclists | 5 | 3v / 4i / 1o | — | 42 |
@@ -402,6 +404,7 @@ Sorted by: kind, then alphabetically.
 | [greenway-trail-crossing-of-a-35-mph-street.yml](scenario/greenway-trail-crossing-of-a-35-mph-street.yml) | scenario | Greenway trail crossing a multilane 35 mph street, push-button beacon | 9 | 11v / 9i / 3o | — | 74 |
 | [multilane-rrfb-crossing-at-night.yml](scenario/multilane-rrfb-crossing-at-night.yml) | scenario | Multilane uncontrolled crosswalk with an RRFB, after dark | 8 | 5v / 4i / 1o | — | 51 |
 | [near-side-truck-turn-at-signal.yml](scenario/near-side-truck-turn-at-signal.yml) | scenario | Large truck making the near-side turn at a signalized intersection in the peak | 5 | 6v / 6i / 1o | — | 44 |
+| [older-day-centre-group-leaving-by-one-door.yml](scenario/older-day-centre-group-leaving-by-one-door.yml) | scenario | Sixty older adults leaving a day-centre room by one 750 mm door | 11 | 8v / 11i / 2o | 0v / 2i / 0o | 72 |
 | [patna-midblock-mixed-traffic-crossing.yml](scenario/patna-midblock-mixed-traffic-crossing.yml) | scenario | Unsignalized mid-block crossing of a six-lane arterial in Indian mixed traffic | 6 | 6v / 11i / 2o | 0v / 1i / 0o | 59 |
 | [puffin-crossing-at-school-dismissal.yml](scenario/puffin-crossing-at-school-dismissal.yml) | scenario | A Puffin crossing outside a primary school at dismissal | 9 | 13v / 10i / 4o | — | 91 |
 | [quiet-electric-car-in-a-low-traffic-neighbourhood.yml](scenario/quiet-electric-car-in-a-low-traffic-neighbourhood.yml) | scenario | Quiet electric car in a low-traffic neighbourhood | 9 | 5v / 7i / 1o | 0v / 2i / 0o | 57 |

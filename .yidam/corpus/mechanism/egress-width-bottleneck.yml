@@ -21,6 +21,14 @@ description: |
   [verified] Source: [Helbing et al. 2000](../../catalog/helbing-farkas-vicsek-2000.md). The
   effect weakens as exits widen. [verified] Whether real crowds show it is untested in the
   sources held. [open]
+  Building guidance sizes exits in steps instead. England's sets 750 mm for up to 60 people,
+  850 mm for up to 110 and 1050 mm for up to 220, and forbids interpolating below 1050 mm.
+  [verified] Source:
+  [Approved Document B volume 2](../../catalog/mhclg-approved-document-b-volume-2-2019-2026.md)
+  Table 2.3. If flow grows smoothly with width, those steps buy capacity in uneven amounts:
+  100 mm more for 50 more people, then 200 mm more for 110 more. [inference] The guidance gives
+  no flow rate behind its door widths, so whether the steps track a flow line is [open]. See
+  [the width standard](../design-standard/adb-volume-2-escape-route-and-exit-width.yml).
 properties:
   pathway: |
     The approaching crowd reaches the bottleneck → density rises at the entrance, even when
@@ -45,5 +53,9 @@ links:
     relationship: cites
   - target: ../../catalog/helbing-farkas-vicsek-2000.md
     relationship: cites
+  - target: ../../catalog/mhclg-approved-document-b-volume-2-2019-2026.md
+    relationship: cites
+  - target: ../design-standard/adb-volume-2-escape-route-and-exit-width.yml
+    relationship: related-to
   - target: ../mechanism.ont.yml
     relationship: instance-of
