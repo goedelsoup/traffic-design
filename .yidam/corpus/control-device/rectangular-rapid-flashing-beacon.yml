@@ -9,6 +9,14 @@ description: |
   particularly when AADT is high". [verified] Its pedestrian crash estimate rests on 130
   treatment site-years, about three-quarters of them in St. Petersburg, Florida. [verified]
   Source: [NCHRP Research Report 841](../../catalog/nchrp-841.md) pp.49, 51 and Table 4-12.
+  At night it does not make the pedestrian easier to see. In a closed-road test, an RRFB or a
+  flashing sign without lighting gave the shortest detection distances of any midblock
+  treatment; "Both pedestrian crossing treatments do not illuminate the pedestrian in any
+  way." Even with overhead lighting, "the flashing lights seemed to draw attention away from
+  the crosswalk". [verified] Source:
+  [Bhagavathula et al. 2021](../../catalog/bhagavathula-2021-ict.md) p. 42.
+  So its conspicuity is the device's, not the pedestrian's, and at night it needs lighting
+  beside it. [inference]
 properties:
   device_kind: beacon
   modality: visual
@@ -17,6 +25,8 @@ links:
     relationship: communicates
     claim_tag: inference
   - target: ../../catalog/nchrp-841.md
+    relationship: cites
+  - target: ../../catalog/bhagavathula-2021-ict.md
     relationship: cites
   - target: ../control-device.ont.yml
     relationship: instance-of

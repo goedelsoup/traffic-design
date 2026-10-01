@@ -27,12 +27,12 @@ Sorted by: kind, then alphabetically.
 | [pedestrian-gap-acceptance.yml](behavior/pedestrian-gap-acceptance.yml) | behavior | Pedestrian gap acceptance at an uncontrolled crossing | 5 | 5v / 3i / 0o | — | 33 |
 | [speed-choice.yml](behavior/speed-choice.yml) | behavior | Driver speed choice | 4 | 0v / 3i / 1o | — | 19 |
 | [stop-go-decision-at-yellow.yml](behavior/stop-go-decision-at-yellow.yml) | behavior | Stop-or-go decision at yellow onset | 3 | 0v / 2i / 0o | — | 16 |
-| [darkness.yml](context/darkness.yml) | context | Darkness | 3 | 0v / 2i / 0o | — | 16 |
+| [darkness.yml](context/darkness.yml) | context | Darkness | 5 | 2v / 3i / 0o | — | 31 |
 | [emergency-evacuation.yml](context/emergency-evacuation.yml) | context | Emergency evacuation | 3 | 0v / 2i / 1o | — | 17 |
 | [wet-surface.yml](context/wet-surface.yml) | context | Wet riding surface | 3 | 2v / 1i / 1o | — | 20 |
 | [pedestrian-hybrid-beacon.yml](control-device/pedestrian-hybrid-beacon.yml) | control-device | Pedestrian hybrid beacon (HAWK) | 4 | 3v / 1i / 0o | — | 24 |
 | [pedestrian-signal-head.yml](control-device/pedestrian-signal-head.yml) | control-device | Pedestrian signal head | 4 | 2v / 0i / 0o | — | 23 |
-| [rectangular-rapid-flashing-beacon.yml](control-device/rectangular-rapid-flashing-beacon.yml) | control-device | Rectangular rapid flashing beacon (RRFB) | 3 | 2v / 1i / 0o | 0v / 1i / 0o | 22 |
+| [rectangular-rapid-flashing-beacon.yml](control-device/rectangular-rapid-flashing-beacon.yml) | control-device | Rectangular rapid flashing beacon (RRFB) | 4 | 3v / 2i / 0o | 0v / 1i / 0o | 32 |
 | [vehicle-signal-head.yml](control-device/vehicle-signal-head.yml) | control-device | Vehicle signal head | 2 | 0v / 2i / 0o | — | 15 |
 | [yield-sign.yml](control-device/yield-sign.yml) | control-device | Yield sign | 3 | 1v / 2i / 0o | — | 19 |
 | [fixed-time-signal-control.yml](control-scheme/fixed-time-signal-control.yml) | control-scheme | Fixed-time signal control | 3 | 0v / 3i / 0o | — | 19 |
@@ -75,6 +75,7 @@ Sorted by: kind, then alphabetically.
 | [station-egress-route.yml](facility/station-egress-route.yml) | facility | Station platform egress route | 3 | 0v / 2i / 0o | — | 17 |
 | [uncontrolled-pedestrian-crossing.yml](facility/uncontrolled-pedestrian-crossing.yml) | facility | Uncontrolled pedestrian crossing | 8 | 3v / 2i / 0o | — | 38 |
 | [barbosa-1995-speed-between-measures.yml](finding/barbosa-1995-speed-between-measures.yml) | finding | Barbosa 1995 — speed between calming measures follows the crossing speed of the one before | 5 | 5v / 1i / 0o | 0v / 1i / 0o | 35 |
+| [bhagavathula-2021-crosswalk-lighting-plateau.yml](finding/bhagavathula-2021-crosswalk-lighting-plateau.yml) | finding | Bhagavathula et al. 2021 — night detection of a crossing mannequin stops improving above about 10 lux vertical at midblock and 14 lux horizontal at intersections, and older drivers detect about 60 m closer | 4 | 7v / 2i / 1o | 0v / 1i / 0o | 42 |
 | [bhuiyan-2023-melbourne-tram-incidents.yml](finding/bhuiyan-2023-melbourne-tram-incidents.yml) | finding | Bhuiyan et al. 2023 — Melbourne riders mostly skid on tram track, but hospitals mostly see wedged wheels | 5 | 9v / 1i / 0o | 0v / 2i / 0o | 41 |
 | [bottleneck-specific-flow-experiments.yml](finding/bottleneck-specific-flow-experiments.yml) | finding | Seyfried et al. — bottleneck flow grows linearly with width | 6 | 11v / 3i / 0o | — | 48 |
 | [elvik-bjornskau-2017-sin-meta-analysis.yml](finding/elvik-bjornskau-2017-sin-meta-analysis.yml) | finding | Elvik & Bjørnskau 2017 — accidents rise with about the square root of walking and cycling volume | 4 | 10v / 2i / 0o | 0v / 1i / 1o | 42 |
@@ -165,7 +166,7 @@ Sorted by: kind, then alphabetically.
 | [car-following-instability.yml](mechanism/car-following-instability.yml) | mechanism | Above a critical density, car following amplifies small speed fluctuations into a jam | 6 | 3v / 4i / 1o | 0v / 1i / 0o | 44 |
 | [conflicting-flow-limits-entry-capacity.yml](mechanism/conflicting-flow-limits-entry-capacity.yml) | mechanism | Circulating flow limits roundabout entry capacity | 8 | 10v / 3i / 0o | — | 59 |
 | [corner-radius-turning-speed.yml](mechanism/corner-radius-turning-speed.yml) | mechanism | Corner radius bounds turning speed | 6 | 3v / 3i / 2o | — | 42 |
-| [darkness-detection-delay.yml](mechanism/darkness-detection-delay.yml) | mechanism | Darkness delays detection of pedestrians | 6 | 3v / 4i / 1o | — | 36 |
+| [darkness-detection-delay.yml](mechanism/darkness-detection-delay.yml) | mechanism | Darkness delays detection of pedestrians | 7 | 4v / 5i / 1o | — | 45 |
 | [density-limits-walking-speed.yml](mechanism/density-limits-walking-speed.yml) | mechanism | Crowding forces walkers to slow down | 7 | 5v / 5i / 1o | 0v / 1i / 0o | 44 |
 | [driver-indecision-at-yellow.yml](mechanism/driver-indecision-at-yellow.yml) | mechanism | Drivers differ in when they stop at yellow (Type II dilemma zone) | 8 | 5v / 3i / 1o | — | 47 |
 | [egress-width-bottleneck.yml](mechanism/egress-width-bottleneck.yml) | mechanism | Effective width caps egress flow | 7 | 9v / 3i / 3o | — | 49 |
