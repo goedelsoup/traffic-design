@@ -15,6 +15,9 @@ description: |
   Two clusters separated the meetings. In one (n = 37) 11% yielded, 65% of meetings were
   far, and the mean entry speed was 5.67 m/s. In the other (n = 70) 90% yielded, 3% were far,
   and the mean entry speed was 4.96 m/s. [verified] Source: clustering table.
+  Against the site's load of about 282 cyclists and 151 pedestrians an hour, the 107 kept
+  meetings come to about 27 an hour; see
+  [the scenario](../scenario/cyclists-at-german-zebra-crossing.yml). [inference]
   So non-yielding was mostly passing ahead of a pedestrian who was still some way from the
   conflict point, at higher speed. [inference] This mirrors gap acceptance: the cyclist
   treats the pedestrian's time to arrive as a gap to use. [inference] Even so, about 20 of the
