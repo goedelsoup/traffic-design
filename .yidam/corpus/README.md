@@ -352,7 +352,7 @@ Sorted by: kind, then alphabetically.
 | [stair-descent.yml](maneuver/stair-descent.yml) | maneuver | Descending a stair | 8 | 9v / 7i / 1o | — | 57 |
 | [stop-at-signal.yml](maneuver/stop-at-signal.yml) | maneuver | Stopping at a signal | 4 | 1v / 1i / 0o | — | 18 |
 | [turn-across-crosswalk.yml](maneuver/turn-across-crosswalk.yml) | maneuver | Turn across a crosswalk | 5 | 2v / 4i / 1o | — | 34 |
-| [u-turn.yml](maneuver/u-turn.yml) | maneuver | U-turn | 6 | 8v / 5i / 3o | 2v / 2i / 0o | 50 |
+| [u-turn.yml](maneuver/u-turn.yml) | maneuver | U-turn | 8 | 8v / 6i / 3o | 2v / 2i / 0o | 58 |
 | [advance-yield-line-clears-sightline.yml](mechanism/advance-yield-line-clears-sightline.yml) | mechanism | An advance yield line moves the yielding car back so it does not hide the pedestrian | 5 | 3v / 4i / 2o | 0v / 2i / 0o | 40 |
 | [car-following-instability.yml](mechanism/car-following-instability.yml) | mechanism | Above a critical density, car following amplifies small speed fluctuations into a jam | 8 | 5v / 5i / 2o | 0v / 1i / 0o | 56 |
 | [conflicting-flow-limits-entry-capacity.yml](mechanism/conflicting-flow-limits-entry-capacity.yml) | mechanism | Circulating flow limits roundabout entry capacity | 8 | 10v / 3i / 0o | — | 59 |
@@ -472,6 +472,7 @@ Sorted by: kind, then alphabetically.
 | [school-bus.yml](vehicle-type/school-bus.yml) | vehicle-type | School bus | 6 | 13v / 10i / 2o | — | 59 |
 | [sidewalk-service-robot.yml](vehicle-type/sidewalk-service-robot.yml) | vehicle-type | Sidewalk service robot | 8 | 12v / 6i / 1o | — | 61 |
 | [sport-utility-vehicle.yml](vehicle-type/sport-utility-vehicle.yml) | vehicle-type | Sport utility vehicle | 7 | 10v / 3i / 2o | 0v / 1i / 0o | 55 |
+| [taxi-or-private-hire-car.yml](vehicle-type/taxi-or-private-hire-car.yml) | vehicle-type | Taxi or private hire car | 8 | 8v / 14i / 1o | — | 62 |
 | [tractor-semitrailer.yml](vehicle-type/tractor-semitrailer.yml) | vehicle-type | Tractor-semitrailer (combination truck) | 6 | 13v / 8i / 1o | 0v / 1i / 0o | 63 |
 | [tram.yml](vehicle-type/tram.yml) | vehicle-type | Tram | 3 | 12v / 5i / 1o | 0v / 1i / 0o | 44 |
 <!-- /REGEN -->
