@@ -1,0 +1,30 @@
+class: finding
+label: Roudsari et al. 2004 — light trucks kill struck pedestrians at about 3.4 times the rate of cars
+description: |
+  In NHTSA's Pedestrian Crash Data Study (six US cities, 1994–1998), 25% of pedestrians struck
+  by light trucks died, against 12% of those struck by passenger cars. Adjusted for pedestrian
+  age and impact speed, the odds of death were 3.4 times higher (95% CI 1.45 to 7.81). Adding
+  curb weight raised the odds ratio to 4.0, and weight itself had no significant effect.
+  [verified] Source: [Roudsari et al. 2004](../../catalog/roudsari-2004.md).
+  Unlike the IIHS study, this one adjusts for measured impact speed. The light-truck excess
+  survives that adjustment and does not run through mass, which points to front-end geometry.
+  [inference] The confidence interval is wide, and the vehicle fleet is from the 1990s.
+  [verified]
+properties:
+  method: cross-sectional
+  effect_value: 3.4
+  effect_unit: adjusted odds ratio of pedestrian death, light truck against passenger car
+  conditions: |
+    542 investigated cases, of which 451 entered the regression. Vehicles were model year
+    1990 or later, with the pedestrian struck forward of the A-pillar; deaths counted within
+    30 days. [verified]
+  standing: verified
+links:
+  - target: ../performance-measure/pedestrian-fatality-risk.yml
+    relationship: quantifies
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/roudsari-2004.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

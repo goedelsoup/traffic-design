@@ -1,0 +1,34 @@
+class: vehicle-type
+label: Full-size pickup truck
+description: |
+  A full-size pickup, represented here by the 2015 Ford F-150 SuperCrew with the short box:
+  - overall length 231.9 in (5.89 m), from Ford's specifications;
+  - curb weight 2,130 kg, from a secondary database.
+
+  [verified] Source: [Ford 2015 F-150 specifications](../../catalog/ford-f150-2015-specs.md).
+  IIHS uses this model as its example of a tall, blunt front end, with a hood leading edge
+  above 40 in (1.02 m). 68.5% of the pickups IIHS measured were tall and blunt, against no
+  cars. [verified] Source:
+  [Hu, Monfort and Cicchino](../../catalog/hu-monfort-cicchino-2023.md).
+  A tall, blunt front strikes an adult pedestrian at or above the hip, not below it. Against a
+  low, sloped front it was associated with about 44% higher fatality risk in IIHS's crash
+  data. [verified] A light truck's excess risk does not appear to come from its mass:
+  adjusting for curb weight left it in place. [verified] Source:
+  [Roudsari et al. 2004](../../catalog/roudsari-2004.md). Front-end geometry is therefore the
+  likelier pathway. [inference]
+  No measured hood leading-edge height for this model has been read, so `front_height` is
+  left unset. [open]
+properties:
+  mass: 2130
+  length: 5.89
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: carries
+  - target: ../../catalog/ford-f150-2015-specs.md
+    relationship: cites
+  - target: ../../catalog/hu-monfort-cicchino-2023.md
+    relationship: cites
+  - target: ../../catalog/roudsari-2004.md
+    relationship: cites
+  - target: ../vehicle-type.ont.yml
+    relationship: instance-of
