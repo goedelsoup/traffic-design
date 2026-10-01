@@ -29,8 +29,9 @@ Sorted by: kind, then alphabetically.
 | [stop-go-decision-at-yellow.yml](behavior/stop-go-decision-at-yellow.yml) | behavior | Stop-or-go decision at yellow onset | 3 | 0v / 2i / 0o | — | 16 |
 | [darkness.yml](context/darkness.yml) | context | Darkness | 3 | 0v / 2i / 0o | — | 16 |
 | [emergency-evacuation.yml](context/emergency-evacuation.yml) | context | Emergency evacuation | 3 | 0v / 2i / 1o | — | 17 |
-| [pedestrian-hybrid-beacon.yml](control-device/pedestrian-hybrid-beacon.yml) | control-device | Pedestrian hybrid beacon (HAWK) | 3 | 1v / 1i / 0o | — | 17 |
+| [pedestrian-hybrid-beacon.yml](control-device/pedestrian-hybrid-beacon.yml) | control-device | Pedestrian hybrid beacon (HAWK) | 4 | 3v / 1i / 0o | — | 24 |
 | [pedestrian-signal-head.yml](control-device/pedestrian-signal-head.yml) | control-device | Pedestrian signal head | 4 | 2v / 0i / 0o | — | 23 |
+| [rectangular-rapid-flashing-beacon.yml](control-device/rectangular-rapid-flashing-beacon.yml) | control-device | Rectangular rapid flashing beacon (RRFB) | 3 | 2v / 1i / 0o | 0v / 1i / 0o | 22 |
 | [vehicle-signal-head.yml](control-device/vehicle-signal-head.yml) | control-device | Vehicle signal head | 2 | 0v / 2i / 0o | — | 15 |
 | [yield-sign.yml](control-device/yield-sign.yml) | control-device | Yield sign | 3 | 1v / 2i / 0o | — | 19 |
 | [fixed-time-signal-control.yml](control-scheme/fixed-time-signal-control.yml) | control-scheme | Fixed-time signal control | 3 | 0v / 3i / 0o | — | 19 |
@@ -40,13 +41,14 @@ Sorted by: kind, then alphabetically.
 | [yield-on-entry.yml](control-scheme/yield-on-entry.yml) | control-scheme | Yield on entry | 3 | 3v / 1i / 0o | — | 23 |
 | [evacuation-surge.yml](demand-profile/evacuation-surge.yml) | demand-profile | Platform evacuation surge | 2 | 0v / 3i / 0o | — | 16 |
 | [weekday-pm-peak.yml](demand-profile/weekday-pm-peak.yml) | demand-profile | Weekday evening peak hour | 5 | 0v / 4i / 0o | 0v / 1i / 0o | 27 |
+| [advance-yield-line.yml](design-element/advance-yield-line.yml) | design-element | Advance yield or stop line | 2 | 3v / 1i / 0o | — | 21 |
 | [central-island.yml](design-element/central-island.yml) | design-element | Roundabout central island | 2 | 3v / 1i / 1o | — | 20 |
 | [circulatory-roadway.yml](design-element/circulatory-roadway.yml) | design-element | Roundabout circulatory roadway | 2 | 1v / 2i / 0o | — | 17 |
 | [corner-curb.yml](design-element/corner-curb.yml) | design-element | Corner kerb return | 2 | 0v / 2i / 0o | — | 14 |
 | [cycle-track.yml](design-element/cycle-track.yml) | design-element | Cycle track | 2 | 2v / 1i / 1o | — | 18 |
 | [egress-stair.yml](design-element/egress-stair.yml) | design-element | Egress stair | 2 | 0v / 2i / 0o | — | 15 |
 | [marked-crosswalk.yml](design-element/marked-crosswalk.yml) | design-element | Marked crosswalk | 2 | 3v / 1i / 0o | — | 21 |
-| [median-refuge-island.yml](design-element/median-refuge-island.yml) | design-element | Median refuge island | 3 | 2v / 3i / 0o | — | 23 |
+| [median-refuge-island.yml](design-element/median-refuge-island.yml) | design-element | Median refuge island | 4 | 3v / 3i / 0o | — | 30 |
 | [raised-crosswalk.yml](design-element/raised-crosswalk.yml) | design-element | Raised crosswalk | 2 | 0v / 2i / 0o | — | 14 |
 | [roundabout-entry.yml](design-element/roundabout-entry.yml) | design-element | Roundabout entry | 3 | 2v / 1i / 0o | — | 21 |
 | [streetcar-track.yml](design-element/streetcar-track.yml) | design-element | Streetcar or train track in the riding surface | 2 | 1v / 1i / 0o | — | 17 |
@@ -68,7 +70,7 @@ Sorted by: kind, then alphabetically.
 | [four-leg-signalized-intersection.yml](facility/four-leg-signalized-intersection.yml) | facility | Four-leg signalized intersection | 6 | 0v / 2i / 0o | — | 24 |
 | [single-lane-roundabout.yml](facility/single-lane-roundabout.yml) | facility | Single-lane four-leg roundabout | 6 | 4v / 2i / 0o | — | 32 |
 | [station-egress-route.yml](facility/station-egress-route.yml) | facility | Station platform egress route | 3 | 0v / 2i / 0o | — | 17 |
-| [uncontrolled-pedestrian-crossing.yml](facility/uncontrolled-pedestrian-crossing.yml) | facility | Uncontrolled pedestrian crossing | 6 | 2v / 2i / 0o | — | 31 |
+| [uncontrolled-pedestrian-crossing.yml](facility/uncontrolled-pedestrian-crossing.yml) | facility | Uncontrolled pedestrian crossing | 8 | 3v / 2i / 0o | — | 38 |
 | [bottleneck-specific-flow-experiments.yml](finding/bottleneck-specific-flow-experiments.yml) | finding | Seyfried et al. — bottleneck flow grows linearly with width | 6 | 11v / 3i / 0o | — | 48 |
 | [ewing-1999-hump-spacing-recovery.yml](finding/ewing-1999-hump-spacing-recovery.yml) | finding | Ewing 1999 — speeds between humps rise with spacing but stay below pre-calming levels | 6 | 3v / 3i / 0o | 0v / 1i / 0o | 41 |
 | [fayish-gross-2010-lpi-crash-reduction.yml](finding/fayish-gross-2010-lpi-crash-reduction.yml) | finding | Fayish and Gross 2010 — LPIs cut pedestrian crashes by about 59% in State College | 6 | 5v / 1i / 0o | 0v / 2i / 0o | 37 |
@@ -89,6 +91,10 @@ Sorted by: kind, then alphabetically.
 | [nchrp-504-no-lane-width-relationship.yml](finding/nchrp-504-no-lane-width-relationship.yml) | finding | NCHRP 504 — no apparent relationship between lane width and free-flow speed | 5 | 4v / 1i / 0o | 0v / 0i / 1o | 36 |
 | [nchrp-731-brake-response-deceleration.yml](finding/nchrp-731-brake-response-deceleration.yml) | finding | NCHRP 731 — drivers stopping at yellow brake after 1.00 s and decelerate at 10.08 ft/s² on average | 4 | 4v / 2i / 0o | 0v / 1i / 0o | 36 |
 | [nchrp-731-stopping-probability-band.yml](finding/nchrp-731-stopping-probability-band.yml) | finding | NCHRP 731 — drivers 2.5 to 5.2 s from the stop line split between stopping and going | 5 | 3v / 2i / 0o | 0v / 2i / 0o | 36 |
+| [nchrp-841-advance-yield-line-crashes.yml](finding/nchrp-841-advance-yield-line-crashes.yml) | finding | NCHRP 841 — advance yield or stop lines with signs went with fewer pedestrian crashes before-after (CMF 0.636), less clearly across sites | 6 | 6v / 2i / 0o | 0v / 2i / 0o | 45 |
+| [nchrp-841-phb-pedestrian-crashes.yml](finding/nchrp-841-phb-pedestrian-crashes.yml) | finding | NCHRP 841 — pedestrian hybrid beacons with advance markings went with about a quarter of the expected pedestrian crashes | 6 | 11v / 3i / 0o | 0v / 2i / 0o | 53 |
+| [nchrp-841-refuge-island-crashes.yml](finding/nchrp-841-refuge-island-crashes.yml) | finding | NCHRP 841 — a refuge island went with about 30% fewer pedestrian crashes in two designs, and about 26% fewer total crashes | 6 | 8v / 3i / 0o | 0v / 2i / 0o | 52 |
+| [nchrp-841-rrfb-pedestrian-crashes.yml](finding/nchrp-841-rrfb-pedestrian-crashes.yml) | finding | NCHRP 841 — the RRFB's pedestrian-crash CMF of 0.526 is a cross-sectional estimate with p 0.34 | 5 | 8v / 2i / 1o | 0v / 0i / 1o | 43 |
 | [nhtsa-2022-pedestrian-deaths-in-dark.yml](finding/nhtsa-2022-pedestrian-deaths-in-dark.yml) | finding | NHTSA 2022 — 78% of US pedestrian deaths occur in the dark | 4 | 4v / 2i / 0o | 0v / 1i / 0o | 29 |
 | [olson-rothery-amber-response.yml](finding/olson-rothery-amber-response.yml) | finding | Olson and Rothery — stopping probability rises with distance and ignores amber length | 6 | 4v / 1i / 0o | 0v / 3i / 0o | 40 |
 | [retting-2002-change-interval-retiming.yml](finding/retting-2002-change-interval-retiming.yml) | finding | Retting, Chapline and Williams 2002 — re-timing yellow and all-red to ITE cut injury crashes 12% and pedestrian/bicyclist crashes 37% | 5 | 2v / 2i / 0o | 0v / 1i / 0o | 39 |
@@ -132,6 +138,7 @@ Sorted by: kind, then alphabetically.
 | [roundabout-entry-merge.yml](maneuver/roundabout-entry-merge.yml) | maneuver | Roundabout entry merge | 4 | 1v / 2i / 0o | — | 19 |
 | [stop-at-signal.yml](maneuver/stop-at-signal.yml) | maneuver | Stopping at a signal | 4 | 1v / 1i / 0o | — | 18 |
 | [turn-across-crosswalk.yml](maneuver/turn-across-crosswalk.yml) | maneuver | Turn across a crosswalk | 3 | 0v / 2i / 0o | — | 17 |
+| [advance-yield-line-clears-sightline.yml](mechanism/advance-yield-line-clears-sightline.yml) | mechanism | An advance yield line moves the yielding car back so it does not hide the pedestrian | 5 | 3v / 4i / 2o | 0v / 2i / 0o | 40 |
 | [car-following-instability.yml](mechanism/car-following-instability.yml) | mechanism | Above a critical density, car following amplifies small speed fluctuations into a jam | 6 | 3v / 4i / 1o | 0v / 1i / 0o | 44 |
 | [conflicting-flow-limits-entry-capacity.yml](mechanism/conflicting-flow-limits-entry-capacity.yml) | mechanism | Circulating flow limits roundabout entry capacity | 7 | 8v / 1i / 0o | — | 44 |
 | [corner-radius-turning-speed.yml](mechanism/corner-radius-turning-speed.yml) | mechanism | Corner radius bounds turning speed | 6 | 3v / 3i / 2o | — | 42 |
@@ -145,8 +152,8 @@ Sorted by: kind, then alphabetically.
 | [physical-separation-lowers-cyclist-injury.yml](mechanism/physical-separation-lowers-cyclist-injury.yml) | mechanism | A physical barrier between cyclists and motor traffic lowers cyclist injury risk | 3 | 4v / 4i / 1o | — | 38 |
 | [rail-groove-wheel-capture.yml](mechanism/rail-groove-wheel-capture.yml) | mechanism | Rail grooves in the riding surface catch bicycle wheels | 3 | 1v / 2i / 2o | — | 26 |
 | [raised-crosswalk-deflection.yml](mechanism/raised-crosswalk-deflection.yml) | mechanism | Raised crosswalk deflection slows and yields | 8 | 2v / 1i / 3o | — | 40 |
-| [red-indication-compels-yielding.yml](mechanism/red-indication-compels-yielding.yml) | mechanism | A red indication compels drivers to stop where a yield rule does not | 4 | 3v / 3i / 0o | — | 36 |
-| [refuge-island-two-stage-crossing.yml](mechanism/refuge-island-two-stage-crossing.yml) | mechanism | A refuge island halves the gap a pedestrian needs | 7 | 2v / 5i / 0o | 0v / 1i / 0o | 38 |
+| [red-indication-compels-yielding.yml](mechanism/red-indication-compels-yielding.yml) | mechanism | A red indication compels drivers to stop where a yield rule does not | 5 | 4v / 4i / 0o | — | 44 |
+| [refuge-island-two-stage-crossing.yml](mechanism/refuge-island-two-stage-crossing.yml) | mechanism | A refuge island halves the gap a pedestrian needs | 8 | 3v / 6i / 0o | 0v / 1i / 0o | 45 |
 | [roundabout-conflict-point-reduction.yml](mechanism/roundabout-conflict-point-reduction.yml) | mechanism | The central island removes high-speed-difference conflicts | 4 | 5v / 3i / 0o | — | 33 |
 | [roundabout-geometric-speed-control.yml](mechanism/roundabout-geometric-speed-control.yml) | mechanism | Entry geometry holds roundabout speeds down | 4 | 4v / 4i / 0o | — | 39 |
 | [safety-in-numbers.yml](mechanism/safety-in-numbers.yml) | mechanism | Safety in numbers — more walking and cycling, lower risk per walker or cyclist | 4 | 4v / 0i / 2o | 0v / 0i / 1o | 37 |

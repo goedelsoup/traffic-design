@@ -1,0 +1,21 @@
+class: design-element
+label: Advance yield or stop line
+description: |
+  A line of yield or stop markings set back from an uncontrolled crosswalk, with a "YIELD HERE
+  TO PEDESTRIANS" or "STOP HERE FOR PEDESTRIANS" sign beside it, marking where drivers are to
+  yield. [verified] NCHRP Research Report 841 says it "is designed to decrease the risk of a
+  multiple-threat crash". It reports that it "worked well when placed 30 to 50 feet in advance
+  of the crosswalk", and that the MUTCD sets 20 to 50 feet on multilane approaches. [verified]
+  Source: [NCHRP Research Report 841](../../catalog/nchrp-841.md) pp.50–52. Those statements
+  restate references 59–61 and the MUTCD, which were not read. [verified]
+  It is grouped with design elements, like the marked crosswalk, because it sets where a
+  yielding vehicle stands rather than conveying a new rule. The rule is still pedestrian
+  priority. [inference]
+properties:
+  element_kind: crossing-treatment
+  primary_function: move the point where drivers yield back from the crosswalk
+links:
+  - target: ../../catalog/nchrp-841.md
+    relationship: cites
+  - target: ../design-element.ont.yml
+    relationship: instance-of

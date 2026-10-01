@@ -1,0 +1,52 @@
+class: finding
+label: NCHRP 841 — a refuge island went with about 30% fewer pedestrian crashes in two designs, and about 26% fewer total crashes
+description: |
+  NCHRP Research Report 841 estimated the refuge island's effect by two designs, and they
+  agree. [verified]
+  - Cross-sectional, over 1,154 treatment and 3,867 reference site-years: a pedestrian-crash
+    CMF of 0.699 (S.E. 0.152, p 0.0965).
+  - EB before-after at 68 sites: 0.671 (S.E. 0.215, p 0.126), from 6 pedestrian crashes
+    before and 13 after.
+  The recommended CMF, 0.685 (S.E. 0.183), is the average of the two. [verified]
+  The cross-sectional models also gave lower rates for other crash types:
+  - total 0.742, p 0.0018;
+  - injury 0.714, p 0.0033;
+  - rear-end and sideswipe 0.741, p 0.0171;
+  - injury rear-end and sideswipe 0.722, p 0.0258.
+  [verified] Source: [NCHRP Research Report 841](../../catalog/nchrp-841.md) Tables 4-4, 4-15,
+  4-22 and 4-23.
+  Neither pedestrian estimate is significant at the 5% level. [verified] Their agreement
+  across two designs with different weaknesses is the stronger evidence. [inference]
+  The result is close to Zegeer et al. 2005's raised-median rate ratio of about 0.56, from a
+  different sample and period. [inference] See
+  [that finding](zegeer-2005-raised-median-crash-rate.yml).
+  The vehicle-crash reductions are not explained by the two-stage crossing. A median also
+  separates opposing traffic and changes turning. [inference]
+properties:
+  method: cross-sectional
+  effect_value: 0.699
+  effect_unit: crash modification factor, pedestrian crashes, refuge island present (cross-sectional GEE Poisson model)
+  conditions: |
+    US uncontrolled crossings in 14 cities, at intersections (70.5% of treatment site-years)
+    and midblock. The mean was 3.6 lanes at treatment sites and 4.0 at reference sites.
+    [verified] 57.4% of treatment site-years also had a median on the road. The authors
+    could not separate a continuous median from a short island: "the results were
+    inconclusive". [verified] The models control for vehicle and pedestrian AADT, city and
+    area type. Pedestrian AADT was extrapolated from 1- or 2-hour counts. [verified]
+    Datasets exclude sites with advance markings, PHBs or RRFBs. [verified]
+  standing: verified
+links:
+  - target: ../mechanism/refuge-island-two-stage-crossing.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../performance-measure/pedestrian-vehicle-crash-frequency.yml
+    relationship: quantifies
+  - target: ../facility/uncontrolled-pedestrian-crossing.yml
+    relationship: observed-at
+    claim_tag: inference
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/nchrp-841.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

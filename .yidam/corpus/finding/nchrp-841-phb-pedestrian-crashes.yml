@@ -1,0 +1,53 @@
+class: finding
+label: NCHRP 841 — pedestrian hybrid beacons with advance markings went with about a quarter of the expected pedestrian crashes
+description: |
+  In an EB before-after study of 27 sites, a pedestrian hybrid beacon with advance YIELD or
+  STOP markings and signs gave a pedestrian-crash CMF of 0.244 (S.E. 0.128, p <0.001).
+  Pedestrian crashes went from 10 before to 4 after. [verified] The authors call it "quite
+  consistent with the 69 percent reduction reported by Fitzpatrick and Park" for Tucson,
+  which was not read. [verified] Source:
+  [NCHRP Research Report 841](../../catalog/nchrp-841.md) Table 4-4 and p.30.
+  Total crashes at the same sites gave a CMF of 0.820 (p 0.021). Rear-end and sideswipe
+  crashes gave 0.876, with p 0.264. [verified] So the beacon did not trade pedestrian crashes
+  for a measurable rise in rear-end crashes. [inference]
+  The other estimates are weaker:
+  - The cross-sectional model gave the beacon alone a CMF of 0.675 (S.E. 0.206, p 0.1921),
+    with advance markings as an offset. [verified] Source: Tables 4-18 and 4-19.
+  - Its before-after value for the beacon alone, 0.38, was not estimated. It was derived as
+    0.244/0.636, by dividing out the advance-marking CMF and assuming the two multiply.
+    [verified] Source: Table 4-22, note.
+  The recommended CMF of 0.453 for the beacon alone is the mean of 0.526 and 0.38. [verified]
+  Source: Tables 4-22 and 4-23. But 0.526 is not the beacon's cross-sectional estimate. That
+  is 0.675 in Table 4-19, and exp(−0.3930) from Table 4-18 gives 0.675. 0.526 equals the
+  RRFB's estimate, exp(−0.6427). [verified] Table 4-22 therefore appears to carry the RRFB
+  value into the PHB row. With 0.675 the mean would be about 0.53. [inference] This
+  arithmetic is done here; the report does not discuss it.
+  About 90% of the beacons studied were in Tucson. [verified] Source: p.49.
+properties:
+  method: before-after
+  effect_value: 0.244
+  effect_unit: crash modification factor, pedestrian crashes, PHB with advance YIELD or STOP markings and signs (EB)
+  conditions: |
+    27 US treatment sites with a PHB and advance markings and signs. There were 10 pedestrian
+    crashes before and 4 after, against an EB expectation of 15.6 after. [verified] Crashes
+    are counted within each city's influence area, up to 350 ft from the crossing. [verified]
+    The PHB sites are mostly intersections on multilane roads: 94.3% intersections and a
+    mean of 3.9 lanes in the cross-sectional dataset. [verified]
+    The 4 after-period crashes make the estimate fragile. One crash more or less moves it by
+    about a quarter. [inference]
+  standing: verified
+links:
+  - target: ../mechanism/red-indication-compels-yielding.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../performance-measure/pedestrian-vehicle-crash-frequency.yml
+    relationship: quantifies
+  - target: ../facility/uncontrolled-pedestrian-crossing.yml
+    relationship: observed-at
+    claim_tag: inference
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/nchrp-841.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

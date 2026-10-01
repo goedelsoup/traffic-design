@@ -1,0 +1,40 @@
+class: mechanism
+label: An advance yield line moves the yielding car back so it does not hide the pedestrian
+description: |
+  In a multiple-threat crash, a car stopped in one lane hides the pedestrian from the driver
+  in the next lane. [inference] Source: see
+  [the multiple-threat mechanism](marked-crosswalk-multiple-threat.yml). NCHRP Research Report
+  841 says the advance yield or stop line "is designed to decrease the risk of a
+  multiple-threat crash". [verified] Source:
+  [NCHRP Research Report 841](../../catalog/nchrp-841.md) p.50.
+  The likely route is geometric. A car that yields 30 to 50 ft before the crosswalk leaves a
+  wider sightline between the pedestrian and the next lane's driver than one stopped at the
+  crosswalk line. That driver then sees the pedestrian earlier. [inference] The report cites
+  conflict studies for this (its references 59–61). They were not read, and no source here
+  measures the sightline or the conflicts. [open]
+  In crash data, the line with its sign went with fewer pedestrian crashes in an EB
+  before-after study: CMF 0.636, p 0.031. The cross-sectional estimate, 0.863 with p 0.66,
+  was weaker. [verified] Source: Tables 4-4 and 4-17. Neither tells which crash types fell.
+  [inference]
+properties:
+  pathway: |
+    Yield line and sign set back from the crosswalk → a yielding driver stops further back →
+    the stopped car blocks less of the view between the pedestrian and the adjacent lane →
+    the adjacent driver sees the pedestrian sooner, and the pedestrian sees that driver →
+    fewer multiple-threat crashes. [inference] The intent is stated. [verified]
+    No source read here measures the steps. [open]
+  direction_of_effect: decreases
+  standing: inference
+links:
+  - target: ../design-element/advance-yield-line.yml
+    relationship: acts-on
+  - target: ../behavior/driver-yielding.yml
+    relationship: produces
+    claim_tag: inference
+  - target: ../mechanism/marked-crosswalk-multiple-threat.yml
+    relationship: counteracts
+    claim_tag: inference
+  - target: ../../catalog/nchrp-841.md
+    relationship: cites
+  - target: ../mechanism.ont.yml
+    relationship: instance-of
