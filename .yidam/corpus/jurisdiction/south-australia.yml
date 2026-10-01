@@ -1,0 +1,20 @@
+class: jurisdiction
+label: South Australia
+description: |
+  The Australian state whose Department of Planning, Transport and Infrastructure issues
+  operational instructions for traffic signals on roads it or local councils manage. Its
+  instruction on scramble crossings applies to "all such traffic signal operations on public
+  roads under the responsibility of DPTI or Council". [verified] Source:
+  [DPTI Operational Instruction 14.1](../../catalog/dpti-2019-scramble.md) §1. It is one
+  state within [Australia](australia.yml); the national standards it cites were not read.
+  [verified]
+properties:
+  level: subnational
+  drives_on: left
+links:
+  - target: ../design-standard/sa-dpti-scramble-crossing.yml
+    relationship: adopts
+  - target: ../../catalog/dpti-2019-scramble.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of
