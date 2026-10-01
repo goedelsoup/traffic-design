@@ -1,0 +1,21 @@
+class: road-user-type
+label: Cyclist
+description: |
+  A person riding a bicycle: unprotected like a pedestrian, but moving at speeds closer to
+  slow motor traffic, and balanced on two narrow wheels, so the riding surface can unseat them
+  as well as a collision can. [inference] In a hospital-recruited sample of injured urban
+  cyclists, only 33.5% of injury events were collisions with motor vehicles. The rest included
+  falls and collisions with other objects or road users. [verified] Source:
+  [Teschke et al. 2012](../../catalog/teschke-2012.md). A design for cyclists must therefore
+  address the surface and the edges of the route as well as separation from motor traffic.
+  [inference] No source for a representative cycling speed has been read, so `typical_speed`
+  is left unset. [open]
+properties:
+  protection: unprotected
+links:
+  - target: ../vehicle-type/conventional-bicycle.yml
+    relationship: moves-in
+  - target: ../../catalog/teschke-2012.md
+    relationship: cites
+  - target: ../road-user-type.ont.yml
+    relationship: instance-of

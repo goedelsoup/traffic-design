@@ -1,0 +1,17 @@
+class: design-element
+label: Streetcar or train track in the riding surface
+description: |
+  Rails set into the carriageway or crossing a cycling route, with the groove beside each
+  rail that the vehicle's flange runs in. [inference] In Toronto and Vancouver, injured cyclists'
+  injury sites had streetcar or train tracks more often than control sites on the same trips:
+  adjusted OR 3.04 (95% CI 1.80, 5.11). The authors say this "does not appear to have been
+  reported elsewhere". [verified] Source:
+  [Teschke et al. 2012](../../catalog/teschke-2012.md).
+properties:
+  element_kind: surface
+  primary_function: guide rail vehicles along or across the street
+links:
+  - target: ../../catalog/teschke-2012.md
+    relationship: cites
+  - target: ../design-element.ont.yml
+    relationship: instance-of

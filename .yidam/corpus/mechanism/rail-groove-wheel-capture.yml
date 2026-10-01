@@ -1,0 +1,26 @@
+class: mechanism
+label: Rail grooves in the riding surface catch bicycle wheels
+description: |
+  A bicycle's narrow tyre can drop into the flangeway beside a rail when it crosses at a
+  shallow angle. Steering is then lost and the rider falls, with no other road user involved.
+  [inference] The association is measured: streetcar or train tracks raised the adjusted odds
+  of injury about threefold (OR 3.04, 95% CI 1.80, 5.11). [verified] Source:
+  [Teschke et al. 2012](../../catalog/teschke-2012.md).
+  The pathway is not. Teschke et al. did not record how the injuries at tracks happened, so
+  whether they were wheel-capture falls, slips on wet rail, or collisions with motor vehicles
+  sharing the track lane is [open]. The crossing angle and groove width that would make
+  tracks safe are also [open].
+properties:
+  pathway: |
+    Rail with an open flangeway in the riding surface → cyclist crosses at a shallow angle or
+    rides alongside → the front wheel enters the groove → loss of steering and a fall.
+    [inference]
+  direction_of_effect: increases
+  standing: open
+links:
+  - target: ../design-element/streetcar-track.yml
+    relationship: acts-on
+  - target: ../../catalog/teschke-2012.md
+    relationship: cites
+  - target: ../mechanism.ont.yml
+    relationship: instance-of

@@ -1,0 +1,38 @@
+class: mechanism
+label: A physical barrier between cyclists and motor traffic lowers cyclist injury risk
+description: |
+  A barrier along the street keeps cyclists out of the space that moving and parking motor
+  vehicles use. That removes overtaking, door-opening and lane-entry conflicts along the
+  link, and lowers injury risk. [inference]
+  Across Toronto and Vancouver, risk falls in steps as cyclists are separated further.
+  Taking a major street with parked cars and no bike infrastructure as the reference:
+  - removing the parked cars gave an adjusted OR of 0.63;
+  - adding a painted bike lane without parked cars gave 0.54 (95% CI 0.29, 1.01, not
+    significant);
+  - a cycle track behind a curb or bollards gave 0.11 (0.02, 0.54).
+  [verified] Source: [Teschke et al. 2012](../../catalog/teschke-2012.md).
+  The step pattern is consistent with separation doing the work. [inference] Two things weaken
+  the case:
+  - The cycle-track estimate rests on 2 injury sites and 10 control sites. [verified]
+  - Only a third of injuries in the sample involved a motor vehicle, so a ninefold reduction
+    cannot run through motor-vehicle conflicts alone. The track's surface and the absence of
+    parked cars presumably share in it. [inference]
+  The other cycle-track estimates Teschke et al. cite range from 0.72 in Montreal to 1.10
+  against expected injury rates in Copenhagen. [verified] Whether those differences come from
+  design, comparison or method is [open].
+  Separation at intersections, where the track meets turning traffic, is not covered here.
+  Teschke et al. found no significant effect of being at an intersection (OR 0.96). [verified]
+properties:
+  pathway: |
+    Physical barrier along the street → cyclists and motor vehicles no longer share link
+    space → fewer overtaking, door and lane-entry conflicts along the link → lower injury
+    risk per site passed. [inference]
+  direction_of_effect: decreases
+  standing: inference
+links:
+  - target: ../design-element/cycle-track.yml
+    relationship: acts-on
+  - target: ../../catalog/teschke-2012.md
+    relationship: cites
+  - target: ../mechanism.ont.yml
+    relationship: instance-of

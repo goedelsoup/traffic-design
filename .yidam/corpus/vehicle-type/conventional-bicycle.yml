@@ -1,0 +1,14 @@
+class: vehicle-type
+label: Conventional bicycle
+description: |
+  A human-powered two-wheeled bicycle without electric assist. [inference] Unlike a motor
+  vehicle, it protects nobody, neither its rider nor anyone it strikes. Its narrow tyres are
+  what make longitudinal grooves in the surface, such as rail flangeways, hazardous to its
+  rider. [inference] No source giving its mass, length or dimensions has been read, so its
+  properties are left unset. [open]
+properties: {}
+links:
+  - target: ../road-user-type/cyclist.yml
+    relationship: carries
+  - target: ../vehicle-type.ont.yml
+    relationship: instance-of
