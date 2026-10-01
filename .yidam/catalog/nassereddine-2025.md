@@ -60,6 +60,10 @@ crossing in Germany using drone video." *Scientific Reports* 15 (2025) 38500.
 - The odds-ratio intervals do not follow from the printed estimates and standard errors.
   For example, the intercept row has estimate 1.01 and SE 0.25 but prints an interval of
   1.68–4.52. [inference]
+- Table 1's two sessions last 135.16 and 104.40 min, which sum to 239.56 min, not the 242.6
+  min stated twice in the text. Its counts do sum: 335 + 269 = 604 pedestrians, 620 + 505 =
+  1,125 cyclists and 54 + 53 = 107 interactions. The drones flew 16:00–19:15 on day 1 and
+  16:00–18:00 on day 2 (Data collection). [verified]
 - One Table 3 row is garbled ("No | 1 | 16%" under a "Yes 63, 59%" row). The text also has
   "Cases 2 and 2" for a pair of mirror-image cases. [verified]
 - The direction of "deceleration" in Table 5 is ambiguous. Deceleration is recorded as

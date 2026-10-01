@@ -1,0 +1,35 @@
+class: demand-profile
+label: Weekday late-afternoon cyclists and pedestrians at a German zebra crossing
+description: |
+  The pedestrians and cyclists who use a zebra crossing at a two-lane urban intersection on a
+  summer weekday from 16:00 into the evening. Its defining feature is that cyclists passing
+  through outnumber the pedestrians crossing, by almost two to one. [inference]
+  At Bismarck Str./Schloss Str. in Germany, drones recorded on a Tuesday and a Wednesday in
+  July 2019. On day 1 they counted 335 crossing pedestrians and 620 cyclists passing through
+  in 135.16 min. On day 2 they counted 269 and 505 in 104.40 min. [verified] Source:
+  [Nassereddine 2025](../../catalog/nassereddine-2025.md) Table 1. That is about 149 and 155
+  pedestrians an hour, and 275 and 290 cyclists an hour. Over both days it is about 151
+  pedestrians and 282 cyclists an hour. [inference] The two days agree within about 6%.
+  [inference]
+  The flights ran from 16:00 to 19:15 and from 16:00 to 18:00, in sunny weather before
+  sunset. [verified] Source: Data collection. So the rates cover the late-afternoon to
+  early-evening period, not a defined peak hour. [inference] 107 of the meetings between a
+  leading cyclist and a pedestrian were free of other traffic and were kept for analysis.
+  [verified] Source: Table 1; Data collection. Meetings involving following cyclists or
+  motor vehicles were excluded. [verified] So 107 is a floor on how often the two met, not
+  a count. [inference]
+  The motor-vehicle flow is not reported. Nor is how arrivals were spread within the
+  sessions, or whether cyclists came in platoons. [open] The pedestrians walked at a mean
+  1.57 m/s and 25% of the meetings involved a group. [verified] Source: Tables 2–3.
+  The study's 242.6 min total does not match its table, which sums to 239.56 min; the rates
+  above use the table. [inference]
+properties: {}
+links:
+  - target: ../road-user-type/pedestrian.yml
+    relationship: composed-of
+  - target: ../road-user-type/cyclist.yml
+    relationship: composed-of
+  - target: ../../catalog/nassereddine-2025.md
+    relationship: cites
+  - target: ../demand-profile.ont.yml
+    relationship: instance-of

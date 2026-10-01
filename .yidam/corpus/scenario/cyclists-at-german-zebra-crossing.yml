@@ -1,0 +1,46 @@
+class: scenario
+label: Cyclists meeting pedestrians at a zebra crossing on a two-lane German street
+description: |
+  An unsignalized zebra crossing on a two-way street with one lane each way and a 50 km/h
+  limit, where cyclists ride through in the carriageway. The weekday late-afternoon load is
+  about 151 pedestrians and 282 cyclists an hour. The question it poses is how often a cyclist
+  goes through ahead of a pedestrian who has priority, and what would change that. It is the
+  Bismarck Str./Schloss Str. site that Nassereddine studied, so the basis is real-site.
+  [inference]
+properties:
+  prediction: |
+    In about 4 h of drone video the study kept 107 meetings between a leading cyclist and a
+    pedestrian with no other traffic involved. 63 cyclists (59%) yielded and 44 (41%) did
+    not. [verified] Source: [Nassereddine 2025](../../catalog/nassereddine-2025.md) Tables 1
+    and 3. That is about 27 such meetings an hour, about 11 of them without yielding.
+    [inference] 45% of the non-yielders passed in a close interaction, about 20 meetings or
+    5 an hour. [inference] The excluded meetings, with following cyclists or nearby vehicles,
+    add an unknown number. [open]
+    The non-yielders were mostly cyclists who went ahead of a pedestrian who was still some
+    way from the conflict point, at higher speed. In the low-yielding cluster (n = 37) the
+    mean entry speed was 5.67 m/s and 65% of meetings were far. In the high-yielding cluster
+    (n = 70) it was 4.96 m/s and 3% were far. [verified] Source: clustering table; see
+    [the interaction](../interaction/cyclist-pedestrian-zebra-conflict.yml).
+    So the configuration behaves like an uncontrolled crossing for drivers: priority is
+    written, and compliance is a behavior that varies with speed and gap. [inference]
+    The lever it exposes is the cyclist's speed on entry. Lower entry speed and slowing went
+    with yielding. [verified] Source: Results. The source's model sizes are not usable.
+    [inference] So how many more cyclists would yield at a given speed cut is [open]. A treatment that
+    slows cyclists at the crossing, such as a
+    [raised crosswalk](../design-element/raised-crosswalk.yml), would be expected to raise
+    yielding. [inference] No source read tests that for cyclists. [open]
+    Whether the 59% holds at other sites, at other hours or for following cyclists is
+    [open]. The study had one site, two days and no crash data. [verified] Source: Data
+    collection; Limitations. How often these meetings end in a collision, and how badly, is [open].
+  basis: real-site
+links:
+  - target: ../facility/uncontrolled-pedestrian-crossing.yml
+    relationship: configures
+  - target: ../control-scheme/pedestrian-priority-at-uncontrolled-crosswalk.yml
+    relationship: configures
+  - target: ../demand-profile/weekday-evening-zebra-crossing-cyclists.yml
+    relationship: loaded-by
+  - target: ../../catalog/nassereddine-2025.md
+    relationship: cites
+  - target: ../scenario.ont.yml
+    relationship: instance-of
