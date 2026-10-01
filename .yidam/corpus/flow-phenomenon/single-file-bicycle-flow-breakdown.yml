@@ -1,0 +1,52 @@
+class: flow-phenomenon
+label: Single-file bicycle flow breakdown
+description: |
+  The point at which a line of cyclists who cannot overtake stops flowing freely and starts
+  to slow, then to stop and go. It is the bicycle case of a pattern that pedestrians and cars
+  also show. [inference]
+  On an 86 m ring in Germany, 5 to 33 cyclists of all ages rode in single file without
+  overtaking. Below 0.3 cyclists per metre the stream flowed freely. "At ρ = 0.3 m⁻¹ the
+  specific flow drops sharply from 1.0 s⁻¹ to 0.4 s⁻¹", and with 33 riders stop-and-go waves
+  appeared. [verified] Source:
+  [Zhang et al. 2014](../../catalog/zhang-2014-single-file.md) Fig. 4 text.
+  So free flow ends at a spacing of about 3.3 m, front to front, at a flow of about one
+  cyclist a second, roughly 3,600 an hour in one file, moving at about 3.3 m/s. [inference]
+  Above that density, adding riders lowers throughput. [inference]
+
+  **The same shape across modes.** The paper rescales density by agent length (0.4 m for a
+  walker, 1.73 m for a bicycle, 3.9 m for a car) and speed by desired speed (1.4, 5.5 and
+  11.1 m/s). "In all cases the free flow regimes ends at approximately ρ · L0 = 0.5", that
+  is "when nearly 50% of the available space is occupied". For pedestrians and bicycles,
+  stop-and-go waves begin at an occupation of 0.7. [verified] Source: Results; Fig. 5. The
+  authors conclude that volume exclusion, not inertia, shapes the relation. [verified]
+  Source: Discussion.
+  If v/v0 = 1 − ρ/ρ0 holds, single-file capacity is about a quarter of desired speed over
+  agent length. [verified] Source: Discussion. That gives about 0.8 cyclists a second, near
+  the 1.0 s⁻¹ observed. [inference] It also means a faster or shorter road user has a higher
+  single-file capacity, in proportion. [inference]
+
+  **For design.** The relation applies where cyclists cannot pass: a narrow path, a queue
+  at a signal, a single-file lane. [inference] It says such a facility breaks down when about
+  half its length is occupied, which for 1.73 m bicycles is about one per 3.3–3.5 m.
+  [inference] Wider paths let riders overtake and ride abreast, which the ring did not
+  allow, so this is a floor on what a real path carries. [inference] Field capacity of
+  bicycle paths is not in the sources read. [open]
+  The 5.5 m/s desired speed sits above the 4.7 m/s typical
+  [cyclist](../road-user-type/cyclist.yml) speed on US paths, and the paper attributes it
+  only to "special measurements". [verified] Source: Results. So the scaling inherits that
+  uncertainty. [inference] The ring riders were not on pedelecs, as far as the paper says; how
+  [e-bike riders](../road-user-type/e-bike-rider.yml) mixed with cyclists change the
+  relation is [open].
+  The waves are the bicycle form of the [stop-and-go wave](stop-and-go-wave.yml).
+  [inference]
+properties:
+  scale: macroscopic
+  medium: cyclist
+links:
+  - target: ../behavior/car-following.yml
+    relationship: emerges-from
+    claim_tag: inference
+  - target: ../../catalog/zhang-2014-single-file.md
+    relationship: cites
+  - target: ../flow-phenomenon.ont.yml
+    relationship: instance-of
