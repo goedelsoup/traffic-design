@@ -1,0 +1,38 @@
+class: design-standard
+label: Wales 20 mph default limit on restricted roads
+description: |
+  A national default, not a signed zone. The 1984 Act fixes a general speed limit for
+  restricted roads, which was 30 mph. [verified] A restricted road is, in
+  the main, one with street lamps "placed not more than 200 yards apart". [verified] The
+  Welsh Order reduced that rate: "The rate of speed fixed by section 81(1) of the Road Traffic
+  Regulation Act 1984 (general speed limit for restricted roads) is reduced to 20 miles per
+  hour." [verified] It came into force on 17 September 2023. [verified] Source:
+  [WSI 2022/800](../../catalog/wsi-2022-800-restricted-roads-20mph-wales.md), preamble and
+  articles 1–2.
+  Tying the limit to street lighting makes it follow the built-up street network without
+  each street being named. [inference] So the default reaches every lit street at once, where
+  a city-by-city [signed low limit](../control-scheme/signed-area-wide-low-speed-limit.yml)
+  is designated area by area. [inference] Which roads keep 30 mph turns on sections 82 and
+  84(3) of the Act, which were not read. [open]
+  The rule took hold in the police records. Casualties in Wales on 30 mph roads fell from
+  2,102 in 2022 to 484 in 2024, and those on 20 mph roads rose from 239 to 1,305. [verified]
+  Source: [STATS19, Wales and England](../../catalog/dft-stats19-2021-2025-wales-england-casualties.md).
+  Most collisions formerly on 30 mph roads were by 2024 on roads coded 20 mph. [inference]
+  For outcomes, see [Wales](../jurisdiction/wales.yml).
+properties:
+  document: The Restricted Roads (20 mph Speed Limit) (Wales) Order 2022, WSI 2022 No. 800 (W. 177)
+  clause: article 2(1)
+  force: mandatory
+links:
+  - target: ../control-scheme/signed-area-wide-low-speed-limit.yml
+    relationship: prescribes
+    claim_tag: inference
+  - target: ../jurisdiction/wales.yml
+    relationship: applies-in
+    claim_tag: verified
+  - target: ../../catalog/wsi-2022-800-restricted-roads-20mph-wales.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-wales-england-casualties.md
+    relationship: cites
+  - target: ../design-standard.ont.yml
+    relationship: instance-of
