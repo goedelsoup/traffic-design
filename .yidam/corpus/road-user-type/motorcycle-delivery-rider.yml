@@ -1,0 +1,42 @@
+class: road-user-type
+label: Motorcycle delivery rider
+description: |
+  A [motorcyclist](motorcyclist.yml) at work, carrying food or parcels for an app-based
+  delivery service. The vehicle is the same; what differs is that the trip is paid work under
+  time pressure. The study read describes the riders as working under "high demand for online
+  orders and delivery time constraints". [verified] Source:
+  [Malik et al. 2023](../../catalog/malik-2023-delivery-riders.md) Abstract. Whether that
+  makes them ride differently from other motorcyclists is the question the role exists to
+  hold open. [inference]
+  At four signalized intersections in Subang Jaya, Malaysia, hidden observers counted 19,803
+  delivery-rider passages over seven hours on each of four days in October 2022. [verified]
+  Source: Methodology, Results. That is about 180 an intersection-hour. [inference] All were
+  men. 44.1% stopped beyond the stop line and 10.7% ran the red light. 2.8% used a phone, 1.0%
+  changed lane abruptly, and 0.4% had an unfastened helmet. [verified] Source: Results.
+  The 10.7% is a share of all passages, including riders who arrived on green. [inference]
+  So among riders who actually met a red, the share who ran it was higher, by an amount the
+  paper does not give. [open]
+  Red-light running was more likely at T-junctions (OR 1.33) and at weekends (OR 1.13), and
+  less likely in rain (OR 0.83) and from a minor road (OR 0.77). Stopping beyond the line was
+  less likely at T-junctions (OR 0.46). [verified] Source: Results. The red-light model's
+  pseudo-R² values are 0.3% and 0.6%. [verified] So the site and the hour say
+  little about which rider runs the light. [inference]
+  The study has no comparison group of other motorcyclists at the same sites. [verified]
+  Source: Methodology. So it cannot show that delivery riders run more red lights than other
+  riders, and what the role adds to the motorcyclist is [open]. Nor does it say how the
+  observers told delivery riders from others, or whether one rider was counted on several
+  passes. [verified] The 44.1% overrunning the stop line suggests a queue that spills past it,
+  which an advance stop line for two-wheelers is meant to absorb. [inference] The paper cites
+  a study where one cut motorcycles stopped outside the stop space from 46.2% to 11.4%; that
+  study was not read. [verified] Source: Discussion.
+properties:
+  protection: unprotected
+links:
+  - target: ../vehicle-type/motorized-two-wheeler.yml
+    relationship: moves-in
+    claim_tag: verified
+    source: malik-2023-delivery-riders
+  - target: ../../catalog/malik-2023-delivery-riders.md
+    relationship: cites
+  - target: ../road-user-type.ont.yml
+    relationship: instance-of
