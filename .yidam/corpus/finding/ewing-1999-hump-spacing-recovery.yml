@@ -1,0 +1,41 @@
+class: finding
+label: Ewing 1999 — speeds between humps rise with spacing but stay below pre-calming levels
+description: |
+  Ewing reports that before-and-after data from 58 US streets show midpoint speeds rising
+  "approximately 0.5 to 1.0 mph for every 100 feet of separation for hump spacing up to 1,000
+  feet". Speeds "do not rise all the way to pre-calming levels". In Portland, 85th-percentile
+  speeds were about 21 mph at the hump, 26 mph 100 ft upstream and 25 mph 100 ft downstream.
+  [verified] Source: [Ewing 1999](../../catalog/ewing-1999.md).
+  Ewing warns that before-and-after summaries rarely say where speed was measured and are "at
+  best, ballpark estimates". [verified]
+  The corpus's own straight-line fit to the 57 parseable rows of Ewing's Appendix B gives a
+  weaker slope: 0.37 mph per 100 ft overall (R² 0.12), or 0.45 mph per 100 ft at or below
+  1,000 ft (R² 0.10). Every midpoint speed is at least 3 mph below its before speed, averaging
+  36.5 mph before and 28.9 mph after. [inference]
+  The FHWA Traffic Calming ePrimer repeats the 0.5 to 1 mph figure. It is restated from this
+  source, not independent of it. [inference] Source:
+  [FHWA ePrimer](../../catalog/fhwa-traffic-calming-eprimer.md).
+properties:
+  method: before-after
+  effect_value: 0.37
+  effect_unit: mph of 85th-percentile midpoint speed per 100 ft of hump spacing (corpus fit to Appendix B)
+  conditions: |
+    US residential streets calmed with 12-ft and 14-ft humps and 22-ft tables, spaced 218 to
+    1,410 ft apart, in eleven jurisdictions. [verified] Spacing explains about a tenth of the
+    variation in midpoint speed. Hump height and street context vary across the rows, and one
+    street changed hump height. [inference]
+  standing: inference
+links:
+  - target: ../mechanism/speed-recovery-between-devices.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../performance-measure/operating-speed.yml
+    relationship: quantifies
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/ewing-1999.md
+    relationship: cites
+  - target: ../../catalog/fhwa-traffic-calming-eprimer.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

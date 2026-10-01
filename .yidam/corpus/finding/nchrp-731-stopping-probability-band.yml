@@ -1,0 +1,30 @@
+class: finding
+label: NCHRP 731 — drivers 2.5 to 5.2 s from the stop line split between stopping and going
+description: |
+  In NCHRP 731's field study of 7,482 vehicle records at 83 sites in four regions, the travel
+  times to the stop line at which 10% and 90% of drivers stopped were about 2.5 s and 5.2 s.
+  The authors note this agrees with the 2.5 to 5.5 s band of earlier studies. [verified]
+  Source: [NCHRP Report 731](../../catalog/nchrp-731.md).
+  It locates the Type II indecision band and supports the mechanism that produces it.
+  [inference]
+properties:
+  method: naturalistic
+  effect_value: 2.7
+  effect_unit: s of travel time between 10% and 90% stopping probability
+  conditions: |
+    83 US signalized intersection approaches in four regions. [verified] Speeds, yellow
+    durations and site selection are unread. [open]
+  standing: verified
+links:
+  - target: ../mechanism/driver-indecision-at-yellow.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../facility/four-leg-signalized-intersection.yml
+    relationship: observed-at
+    claim_tag: inference
+  - target: ../../catalog/nchrp-731.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

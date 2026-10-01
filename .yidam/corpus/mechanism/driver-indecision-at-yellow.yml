@@ -1,0 +1,37 @@
+class: mechanism
+label: Drivers differ in when they stop at yellow (Type II dilemma zone)
+description: |
+  Drivers at the same distance from the stop line at yellow onset do not all make the same
+  choice. Stopping probability rises with distance, from near zero close to the line to near
+  one far from it. [verified] Sources: [Olson and Rothery](../../catalog/olson-rothery-hrb330.md)
+  and [NCHRP Report 731](../../catalog/nchrp-731.md).
+  NCHRP 731 calls the band of indecision between those extremes the Type II dilemma zone, to
+  separate it from the Type I kinematic zone of
+  [the yellow-interval mechanism](yellow-interval-dilemma-zone.yml). Most time-based studies
+  put its bounds at 2.5 to 5.5 s of travel time from the stop line. It "will continue to exist
+  at the onset of every yellow indication, regardless of change interval durations".
+  [verified]
+  A longer yellow can remove a Type I zone but not this one. [inference] That indecision in
+  this band produces rear-end and right-angle conflicts is the stated reason for detector-
+  based dilemma-zone protection. No conflict or crash data for it has been read. [open]
+properties:
+  pathway: |
+    Yellow onset → each driver judges, from their own speed, distance, deceleration tolerance
+    and reading of the signal, whether to stop → identical positions yield different choices →
+    within the band, a stopping driver may be followed closely by a driver who goes.
+    [inference]
+  direction_of_effect: ambiguous
+  standing: inference
+links:
+  - target: ../control-scheme/fixed-time-signal-control.yml
+    relationship: acts-on
+  - target: ../behavior/stop-go-decision-at-yellow.yml
+    relationship: produces
+  - target: ../human-factor/perception-reaction-time.yml
+    relationship: mediated-by
+  - target: ../../catalog/olson-rothery-hrb330.md
+    relationship: cites
+  - target: ../../catalog/nchrp-731.md
+    relationship: cites
+  - target: ../mechanism.ont.yml
+    relationship: instance-of

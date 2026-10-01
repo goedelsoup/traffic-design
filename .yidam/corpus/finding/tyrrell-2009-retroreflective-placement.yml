@@ -1,0 +1,38 @@
+class: finding
+label: Tyrrell et al. 2009 — reflective markings on the limbs, not a vest, extend night detection
+description: |
+  Drivers on an unlit closed circuit at night pressed a button when they first saw a pedestrian
+  at the road edge. Mean response distance (SD) by what the pedestrian wore:
+  - black clothing: 2.6 m (6.3);
+  - retroreflective vest: 9.1 m (22.6);
+  - retroreflective bands at the ankles: 139.3 m (114.1);
+  - bands at the ankles and wrists: 212.7 m (117.7);
+  - full biomotion configuration: 181.0 m (103.7).
+
+  The vest did not differ significantly from black clothing. Only material on the extremities
+  gave "a substantial conspicuity benefit". [verified] Younger drivers responded at 152.9 m on
+  average, older drivers at 65.0 m. [verified] Source:
+  [Tyrrell et al. 2009](../../catalog/tyrrell-2009.md).
+  The result supports the detection side of the darkness mechanism: in the dark, a pedestrian
+  in ordinary clothing is detected too late to stop for. It corrects the claim that
+  retroreflective clothing as such lengthens detection; placement decides it. [inference]
+  The study had no daylight condition and no street lighting, so it does not measure darkness
+  against light. [verified]
+properties:
+  method: controlled-experiment
+  effect_value: 210.1
+  effect_unit: m of mean response distance gained, ankles and wrists against black clothing
+  conditions: |
+    The Mount Cotton closed road circuit, Queensland, at night with no street lighting.
+    12 younger (21–34) and 12 older (61–78) drivers, with pedestrians standing still at the
+    road edge facing the car. [verified] The drivers knew they were looking for pedestrians,
+    which likely lengthens distances against real driving. [inference]
+  standing: verified
+links:
+  - target: ../mechanism/darkness-detection-delay.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../../catalog/tyrrell-2009.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

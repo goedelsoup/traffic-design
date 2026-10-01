@@ -1,11 +1,21 @@
 class: mechanism
 label: Lane narrowing lowers chosen speed
 description: |
-  The proposed pathway from narrower lanes to lower free-flow speeds. [open] Driving simulator
-  and some field studies support it; other field studies find little speed difference across
-  the common urban range of 3.0 to 3.7 m once other roadside cues are controlled for.
-  [inference] It is a central point of dispute between the capacity-oriented and the
-  self-explaining-street traditions, and the corpus holds it unresolved.
+  The proposed pathway from narrower lanes to lower free-flow speeds. [open] The field
+  evidence read is split.
+  - On 36 Texas suburban arterial sections, lane width predicted 85th-percentile speed at about
+    15 km/h per metre. That held only when posted speed limit was left out; with it in, posted
+    speed was the only significant variable. [verified] Source:
+    [TTI report 1769-3](../../catalog/tti-1769-3.md).
+  - At 78 US sites, NCHRP 504 found "no relationship was apparent between lane width and
+    speed". [verified] Source: [NCHRP Report 504](../../catalog/nchrp-504.md).
+  - The Manual for Streets research found carriageway width correlated with speed in the UK.
+    [verified] Source: [Manual for Streets](../../catalog/manual-for-streets-2007.md).
+
+  All three are comparisons across sites. Wide lanes come with higher limits and more
+  important roads, so none separates width from those. No before–after study of narrowing has
+  been read. [inference] It is a central point of dispute between the capacity-oriented and
+  the self-explaining-street traditions, and the corpus holds it unresolved.
 properties:
   pathway: |
     A narrower lane reduces the lateral margin between the vehicle and the lane edge or
@@ -19,5 +29,11 @@ links:
     relationship: acts-on
   - target: ../behavior/speed-choice.yml
     relationship: produces
+  - target: ../../catalog/tti-1769-3.md
+    relationship: cites
+  - target: ../../catalog/nchrp-504.md
+    relationship: cites
+  - target: ../../catalog/manual-for-streets-2007.md
+    relationship: cites
   - target: ../mechanism.ont.yml
     relationship: instance-of

@@ -3,19 +3,29 @@ label: Gazis–Herman–Maradudin dilemma zone model
 description: |
   The kinematic model from Gazis, Herman and Maradudin's 1960 paper on the amber signal
   light, which compares the distance a driver needs to stop with the distance the driver can
-  cover during the yellow to locate the zone where neither is possible. [inference] It
-  underlies the common kinematic formula for the yellow change interval. [inference]
+  cover during the yellow to locate the zone where neither is possible. [verified] Source:
+  [Gazis, Herman and Maradudin 1960](../../catalog/gazis-herman-maradudin-1960.md).
+  The paper's minimum amber, τ_min = δ + v/(2a) + (w + L)/v, has the same form as the change-
+  period formula in NCHRP 731, whose perception–reaction time is "usually 1 s". [verified]
+  Source: [NCHRP Report 731](../../catalog/nchrp-731.md). That the modern formula descends
+  from this paper is [inference].
 properties:
   model_family: analytical-procedure
   formulation: |
-    Minimum stopping distance x_c = v·δ + v² / (2a). Maximum distance from which the driver
-    can clear the intersection during the yellow, x_0 = v·τ − (w + L), where δ is the
-    perception-reaction time, a the deceleration, τ the yellow duration, w the intersection
-    width and L the vehicle length. A dilemma zone exists when x_c > x_0. [inference]
+    Minimum stopping distance x_c = v·δ + v² / (2a) (eq. 4). Maximum distance from which the
+    driver can clear the intersection during the yellow without accelerating,
+    x_0 = v·τ − (w + L) (eq. 7). δ is the perception–reaction time, a the maximum
+    deceleration, τ the yellow duration, w the intersection width and L the vehicle length.
+    The region x_0 < x < x_c is the dilemma zone. It vanishes when
+    τ ≥ δ + v/(2a) + (w + L)/v (eq. 9). [verified]
 links:
   - target: ../mechanism/yellow-interval-dilemma-zone.yml
     relationship: represents
   - target: ../human-factor/perception-reaction-time.yml
     relationship: parameterized-by
+  - target: ../../catalog/gazis-herman-maradudin-1960.md
+    relationship: cites
+  - target: ../../catalog/nchrp-731.md
+    relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of

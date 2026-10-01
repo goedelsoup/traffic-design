@@ -1,0 +1,17 @@
+class: flow-phenomenon
+label: Free-flow speed distribution on a street
+description: |
+  The spread of speeds drivers adopt on a link when traffic is light enough that no one is
+  held back by the vehicle ahead. [inference] No single driver produces it. It is the aggregate
+  of many speed choices, each responding to the same street. That is why it, and not any one
+  driver's speed, is what street geometry can be said to set. [inference]
+  Whether a street's geometry shifts the whole distribution or mainly trims its upper tail
+  is [open]. The corpus's one finding on width and visibility reports only the 85th percentile.
+properties:
+  scale: macroscopic
+  medium: vehicular
+links:
+  - target: ../behavior/speed-choice.yml
+    relationship: emerges-from
+  - target: ../flow-phenomenon.ont.yml
+    relationship: instance-of

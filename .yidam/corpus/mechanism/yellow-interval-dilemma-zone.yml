@@ -1,11 +1,22 @@
 class: mechanism
 label: Yellow interval creates a dilemma zone
 description: |
-  If the yellow change interval is shorter than the time a driver needs either to stop
-  comfortably or to clear the stop line, there is a band of approach positions from which
-  neither choice is safe. [inference] Drivers caught in that band make split decisions,
-  producing rear-end conflicts when they stop abruptly and right-angle conflicts when they run
-  the red. [inference]
+  The Type I, or kinematic, dilemma zone. If the yellow change interval is shorter than the
+  time a driver needs either to stop at a tolerable deceleration or to clear the intersection,
+  there is a band of approach positions from which neither is possible. [verified] Source:
+  [Gazis, Herman and Maradudin 1960](../../catalog/gazis-herman-maradudin-1960.md).
+  Lengthening the yellow to the kinematic minimum removes this zone. [verified] It does not
+  remove the separate band in which drivers differ in their choice; that is
+  [driver indecision at yellow](driver-indecision-at-yellow.yml), the Type II zone. [verified]
+  Source: [NCHRP Report 731](../../catalog/nchrp-731.md).
+  Drivers caught in the Type I zone enter on red. Gazis et al. saw about 11 in 1,000 cars mid-
+  intersection at red, but no distinct possibility of a crash. [verified] That the zone
+  produces rear-end and right-angle conflicts is [inference]; no conflict or crash data for it
+  has been read. [open]
+  The claim that a longer yellow invites drivers to treat it as green is not supported by
+  Olson and Rothery, who found that "driver behavior does not seem to change as a function of
+  different amber phase durations". [verified] Source:
+  [Olson and Rothery](../../catalog/olson-rothery-hrb330.md).
 properties:
   pathway: |
     Yellow onset → the driver perceives it after the perception-reaction time → from the
@@ -23,5 +34,11 @@ links:
     relationship: produces
   - target: ../human-factor/perception-reaction-time.yml
     relationship: mediated-by
+  - target: ../../catalog/gazis-herman-maradudin-1960.md
+    relationship: cites
+  - target: ../../catalog/nchrp-731.md
+    relationship: cites
+  - target: ../../catalog/olson-rothery-hrb330.md
+    relationship: cites
   - target: ../mechanism.ont.yml
     relationship: instance-of

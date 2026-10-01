@@ -2,9 +2,18 @@ class: mechanism
 label: Darkness delays detection of pedestrians
 description: |
   At night, drivers detect pedestrians later and at shorter distances, which leaves less
-  distance in which to yield or stop. [inference] Street lighting and retroreflective clothing
-  lengthen detection distance. That the gap between how visible pedestrians think they are
-  and how visible they actually are contributes to night-time crashes is [inference].
+  distance in which to yield or stop. [inference] On an unlit closed road, drivers responded
+  to a pedestrian in black at a mean of 2.6 m. [verified] Source:
+  [Tyrrell et al. 2009](../../catalog/tyrrell-2009.md).
+  Retroreflective clothing does not by itself lengthen detection. A vest did no better than
+  black clothing, while the same material at the ankles and wrists raised mean response
+  distance to about 213 m. Placement on the moving limbs is what matters. [verified]
+  Pedestrians overestimate how visible they are. [verified] Source:
+  [Tyrrell et al. 2004](../../catalog/tyrrell-2004.md). That this gap contributes to
+  night-time crashes is [inference].
+  The evidence read has no daylight or street-lit comparison. The effect of street lighting on
+  detection is [open]. 78% of US pedestrian deaths in 2022 occurred in the dark, but that
+  share carries no exposure measure. [inference]
 properties:
   pathway: |
     Low luminance and contrast → the pedestrian is detected later → less of the stopping sight
@@ -19,5 +28,9 @@ links:
     relationship: produces
   - target: ../human-factor/perception-reaction-time.yml
     relationship: mediated-by
+  - target: ../../catalog/tyrrell-2009.md
+    relationship: cites
+  - target: ../../catalog/tyrrell-2004.md
+    relationship: cites
   - target: ../mechanism.ont.yml
     relationship: instance-of

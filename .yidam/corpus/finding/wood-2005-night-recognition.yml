@@ -1,0 +1,28 @@
+class: finding
+label: Wood et al. 2005 — drivers recognize few pedestrians in black at night
+description: |
+  On a closed road circuit at night, drivers recognized only 5% of pedestrians in the hardest
+  condition: low beams, black clothing and glare. They recognized all of the pedestrians who
+  wore retroreflective biomotion markings, without glare. Without glare, mean recognition
+  distance ranged from 0.0 m (older drivers, low beam, black clothing) to 220 m (younger
+  drivers, high beam, biomotion). [verified] Source:
+  [Wood et al. 2005](../../catalog/wood-2005.md); only the abstract was read.
+  It supports the darkness mechanism's detection step. Its range is consistent with Tyrrell
+  et al. 2009's, by largely the same authors, so the two are not independent. [inference]
+properties:
+  method: controlled-experiment
+  effect_value: 5
+  effect_unit: percent of pedestrians recognized (low beam, black clothing, glare)
+  conditions: |
+    10 young and 10 older drivers on a closed circuit at night, with four clothing and two
+    beam conditions and glare varied. [verified] Lighting and the per-condition values are
+    unread. [open]
+  standing: verified
+links:
+  - target: ../mechanism/darkness-detection-delay.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../../catalog/wood-2005.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

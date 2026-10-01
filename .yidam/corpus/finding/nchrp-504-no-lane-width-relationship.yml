@@ -1,0 +1,30 @@
+class: finding
+label: NCHRP 504 — no apparent relationship between lane width and free-flow speed
+description: |
+  Free-flow speeds were measured on tangent sections at 78 sites in four functional classes.
+  The report found "Lane width: No relationship was apparent between lane width and speed."
+  In regression, posted speed limit was the explanatory variable, and no other roadway variable
+  was significant even at about a 20% alpha level. [verified] Source:
+  [NCHRP Report 504](../../catalog/nchrp-504.md).
+  It counts against the lane-narrowing mechanism. Small samples per class and a narrow range
+  of lane widths would hide a modest effect, so it is weak evidence of no effect rather than
+  strong evidence against one. [inference]
+properties:
+  method: cross-sectional
+  conditions: |
+    78 US sites: suburban and urban arterials, collectors and locals, and rural arterials.
+    Vehicles at headways under 5 s were excluded. [verified] The lane-width range and per-class
+    sample sizes were not checked. [open]
+  standing: verified
+links:
+  - target: ../mechanism/lane-narrowing-speed-reduction.yml
+    relationship: contradicts
+    claim_tag: open
+  - target: ../performance-measure/operating-speed.yml
+    relationship: quantifies
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/nchrp-504.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
