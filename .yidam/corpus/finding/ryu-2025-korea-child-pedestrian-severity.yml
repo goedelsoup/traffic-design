@@ -1,0 +1,40 @@
+class: finding
+label: Ryu et al. 2025 — after Korea's 2020 child-protection-zone amendment, child pedestrians reaching emergency departments were less often severely injured
+description: |
+  In 23 Korean emergency departments, 63.1% of 1,480 child pedestrians (under 13, struck by a
+  car or motorcycle on a public road) had an Injury Severity Score of 15 or more from 2018 to
+  February 2020, against 53.6% of 1,085 from March 2021 to 2023. [verified] Adjusted for sex,
+  age and time of day, the odds of a severe injury were 0.616 times as high after the
+  amendment (95% CI 0.522–0.728). [verified] Source:
+  [Ryu et al. 2025](../../catalog/ryu-2025.md) Tables 1 and 3.
+  The study does not show that the zones did this. The authors state that their data "did not
+  clearly differentiate between accidents occurring strictly within child protection zones
+  and those occurring on general roads". [verified] Source: Limitations. So the comparison
+  is of all child pedestrians before and after a date. [inference] Anything else that changed
+  between the periods would show up in it. COVID-19 is the plainest case: it cut traffic and
+  school travel, and the after period begins only a year into it. [inference]
+  The paper's own numbers disagree. Table 1 gives P = 0.085 for the change in the severe
+  share, yet its counts give χ² of about 23 and the same odds ratio, 0.676, that Table 2 calls
+  significant at P < 0.001. [inference] Deaths in the ED rose from 3 to 9. [verified] Source:
+  Table 1. Most patients, about 76% in both periods, went home from the ED. [verified] For a
+  group said to be 54–63% major trauma that is hard to credit, which puts in doubt how ISS
+  was scored. [inference]
+  The finding is severity among children who reached hospital, not how often children are hit.
+  [inference] It is consistent with lower vehicle speeds near children, but it neither
+  measured speed nor isolated the zones. [inference]
+properties:
+  method: before-after
+  effect_value: 0.616
+  effect_unit: adjusted odds ratio of ISS ≥ 15 among child pedestrian ED patients, after against before the March 2020 amendment
+  conditions: South Korea; 23 EDs (EDIIS); children under 13 struck while walking by a car or motorcycle on a public road; 2018–Feb 2020 against Mar 2021–2023; crash location relative to the zones not known
+  standing: verified
+links:
+  - target: ../performance-measure/pedestrian-fatality-risk.yml
+    relationship: quantifies
+    claim_tag: inference
+  - target: ../jurisdiction/south-korea.yml
+    relationship: observed-in
+  - target: ../../catalog/ryu-2025.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
