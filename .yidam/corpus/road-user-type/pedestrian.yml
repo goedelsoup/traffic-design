@@ -1,14 +1,19 @@
 class: road-user-type
 label: Pedestrian
 description: |
-  A person moving on foot or by wheelchair: unprotected, slow, and able to change direction
-  almost instantly. [inference] Pedestrians are bounded by walking speed and by how much impact
-  the body can tolerate, and in crowds their flow is governed by interpersonal spacing rather
+  A person moving on foot: unprotected, slow, and able to change direction almost instantly.
+  [inference] US crash data count a person in a wheelchair as a pedestrian, and that group's
+  death rate in pedestrian crashes is above the whole population's. [verified] Source:
+  [Kraemer and Benton 2015](../../catalog/kraemer-benton-2015.md) Methods and Table 1. So a
+  [wheelchair user](wheelchair-user.yml) is modelled here as a role of its own. [inference]
+  Pedestrians are bounded by walking speed and by how much impact the body can tolerate, and in crowds their flow is governed by interpersonal spacing rather
   than by rules. [inference]
 properties:
   protection: unprotected
   typical_speed: 1.3
 links:
+  - target: ../../catalog/kraemer-benton-2015.md
+    relationship: cites
   - target: ../human-factor/walking-speed.yml
     relationship: constrained-by
   - target: ../human-factor/pedestrian-impact-tolerance.yml
