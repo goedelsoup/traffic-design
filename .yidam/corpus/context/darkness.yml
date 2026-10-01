@@ -14,6 +14,13 @@ description: |
   share (30%) fell from 9 to 11:59 p.m. [verified] Source: NHTSA 2021 data p. 6. So the
   evening commute falls in darkness for part of the year, which puts peak pedestrian demand
   and darkness together. [inference]
+  On a dining and bar street, a weekend peak sits in darkness all year. At a Melbourne
+  Chinatown sensor in 2025, the median Saturday midnight hour carried 723 pedestrians, against
+  36 on Mondays. [inference] Source:
+  [Melbourne counts, Chinatown extract](../../catalog/melbourne-pedestrian-counting-system-chinatown-night-2025.md);
+  see [weekend late-night footfall](../demand-profile/weekend-late-night-footfall.yml). So
+  night-time exposure is not spread evenly. It is concentrated on particular streets and
+  nights, which a citywide share of deaths in the dark cannot show. [inference]
   Neither sheet separates lit from unlit roads, and neither has an exposure measure, so the
   share alone does not show how much riskier a dark crossing is. [inference]
   Police records from the Northern Territory of Australia do separate them. Against daylight,
@@ -66,5 +73,9 @@ links:
     relationship: related-to
   - target: ../../catalog/clifford-2026-northern-territory-pedestrian-crashes.md
     relationship: cites
+  - target: ../../catalog/melbourne-pedestrian-counting-system-chinatown-night-2025.md
+    relationship: cites
+  - target: ../demand-profile/weekend-late-night-footfall.yml
+    relationship: related-to
   - target: ../context.ont.yml
     relationship: instance-of
