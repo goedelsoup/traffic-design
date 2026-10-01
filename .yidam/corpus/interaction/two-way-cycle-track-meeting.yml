@@ -1,0 +1,40 @@
+class: interaction
+label: Meeting an oncoming rider on a two-way cycle track
+description: |
+  Two riders travelling in opposite directions on a two-way cycle track pass each other, each
+  in their own half of the track. [verified] Source:
+  [Fonseca-Cabrera et al. 2021](../../catalog/fonseca-cabrera-2021-micromobility-meeting.md)
+  §1. Meetings, not overtakings, are the common event: 728 of 779 manoeuvres recorded on seven
+  Valencia tracks. [verified] Source: Table 2. It is a head-on encounter that is normally
+  resolved by the lane split, so whether it is a conflict depends on how much room is left.
+  [inference]
+  On 2 m wide tracks, an instrumented e-scooter riding the centre of its half measured mean
+  clearances to oncoming riders of 0.76–0.84 m where the track had a kerb or vegetated edge,
+  and 1.01–1.10 m where it had none. [verified] Source: Table 3. The difference was
+  significant; oncoming bikes and e-scooters did not differ. [verified] Source: Tables 5–6.
+  Clearances above 1.5 m are taken to mean the oncoming rider had left the track. [verified]
+  Source: §3.1. So an edge element keeps riders on the track at the price of passing closer.
+  [inference]
+  Riders rated the protected track, which gave the smallest clearances, as low-risk. [verified]
+  Source: §4. So perceived risk here followed separation from motor traffic more than room
+  between riders. [inference] Whether a smaller meeting clearance raises the rate of
+  rider-to-rider crashes is [open]: the study recorded no crashes. Edge type was confounded with
+  surface, demand and street, with one or two segments per type, and one rider did all the
+  measuring. [verified] Source: Table 1; §2.2. How clearance changes with track width is
+  [open] from this study, which held width at 2 m. Not every track studied fits the
+  [cycle track](../design-element/cycle-track.yml) definition: two types are sidepaths with no
+  edge element at all. [verified] Source: §2.1.
+properties:
+  interaction_type: head-on
+  is_conflict: depends
+links:
+  - target: ../maneuver/ride-along-segment.yml
+    relationship: between
+    claim_tag: inference
+  - target: ../design-element/cycle-track.yml
+    relationship: located-at
+    claim_tag: inference
+  - target: ../../catalog/fonseca-cabrera-2021-micromobility-meeting.md
+    relationship: cites
+  - target: ../interaction.ont.yml
+    relationship: instance-of

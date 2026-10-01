@@ -8,6 +8,15 @@ description: |
   alongside-the-street position is what distinguishes it from an off-street bike path.
   [inference] Teschke et al. did not separate one-way from two-way cycle tracks, and they name
   that as a limitation. [verified] Whether the two behave alike is [open].
+  A two-way track adds a head-on meeting that a one-way track does not have. [inference] On
+  2 m two-way tracks in Valencia, riders met with a mean clearance of 0.76–0.84 m where a kerb
+  or vegetated edge bounded the track, against 1.01–1.10 m with no edge element, where some
+  oncoming riders left the track to pass. [verified] Source:
+  [Fonseca-Cabrera et al. 2021](../../catalog/fonseca-cabrera-2021-micromobility-meeting.md)
+  Table 3; §3.1. So the barrier that defines a cycle track also narrows the room riders give
+  each other. [inference] See
+  [meeting on a two-way track](../interaction/two-way-cycle-track-meeting.yml). What width a
+  two-way track needs for a given clearance is [open].
   Its users are not only cyclists. In Manhattan's protected bike lanes, 40% of the vehicles
   counted were motorized, mostly e-bikes, with some e-scooters, mopeds and motorcycles.
   [verified] Source: [Basch et al. 2023](../../catalog/basch-2023.md) Table 1. Shared e-scooter
@@ -27,6 +36,8 @@ links:
   - target: ../../catalog/basch-2023.md
     relationship: cites
   - target: ../../catalog/schumann-2025.md
+    relationship: cites
+  - target: ../../catalog/fonseca-cabrera-2021-micromobility-meeting.md
     relationship: cites
   - target: ../design-element.ont.yml
     relationship: instance-of
