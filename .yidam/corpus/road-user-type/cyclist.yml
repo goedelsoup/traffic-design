@@ -26,6 +26,15 @@ description: |
   does not say whether stops count in the average. [verified] So the gap between 17 and about
   11 km/h may reflect stops, age or the street network, and the two sources cannot say which.
   [open]
+  Commuters ride faster than either figure when nothing slows them. 57 commuters in Linköping
+  and Wuppertal, about 75% men and all on non-electric bicycles, had a modelled baseline speed
+  of about 6.1 m/s on flat, straight sections in low wind. The spread between riders was
+  about ±1 m/s. [verified] Source:
+  [Pérez Castro et al. 2026](../../catalog/perez-castro-2026-bicycle-free-riding-speed-simulation.md)
+  Table 1, §4. That is about 22 km/h, near the 85th percentile of the US path sample, not its
+  mean. [inference] Hills, bends, junctions and wind then pull speed below it point by point;
+  see the [power-based free-riding model](../model/bicycle-free-riding-power-model.yml). So a
+  single `typical_speed` stands for a distribution that the route itself shifts. [inference]
   Riders of a [pedelec](../vehicle-type/pedelec.yml) are treated as a separate role, the
   [e-bike rider](e-bike-rider.yml). 19 Norwegian e-bike commuters averaged 21.5 km/h on one
   ordinary ride. [verified] Source: [Riiser et al. 2026](../../catalog/riiser-2026.md)
@@ -61,6 +70,10 @@ links:
   - target: ../../catalog/schleinitz-2017-icsc.md
     relationship: cites
   - target: ../../catalog/riiser-2026.md
+    relationship: cites
+  - target: ../model/bicycle-free-riding-power-model.yml
+    relationship: related-to
+  - target: ../../catalog/perez-castro-2026-bicycle-free-riding-speed-simulation.md
     relationship: cites
   - target: ../../catalog/singichetti-2021-congestion-pricing-safety-review.md
     relationship: cites
