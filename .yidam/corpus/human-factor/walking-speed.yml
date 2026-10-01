@@ -38,6 +38,17 @@ description: |
   [pedestrian distraction](pedestrian-distraction.yml). The speed a clearance interval must
   serve therefore depends on how distracted the crowd is, as well as how old it is.
   [inference]
+  An over-60 band hides a steep fall after 80. On a level walkway in a Swiss city, 61 adults
+  aged 80 to 96 averaged 0.94 m/s at preferred speed and 1.00 m/s walking as fast as they
+  could while doing a mental task; 59 aged 70 to 79 averaged 1.19 and 1.28 m/s. [inference]
+  Source: [Eggenberger et al. 2017](../../catalog/eggenberger-2017-older-adults-walking-speed-lights.md)
+  S1 Dataset, summarised. A mental task cut fast walking speed by 17.0% to 22.8% across the
+  four age-and-sex groups. [verified] Source: Table 2. Of the over-80s, 57.4% stayed below
+  1.07 m/s even when hurrying with a task, against 20.3% of the 70–79s. [inference] So the
+  US field figure for over-60s understates how many of the oldest fall below the design
+  speed, though walkway speeds may not equal crossing speeds and the sample was partly
+  drawn from geriatric patients. [inference] See
+  [a crossing outside a hospital](../scenario/signalised-crossing-outside-a-hospital.yml).
   Walking speed falls as crowd density rises, which ties this factor to bottleneck flow and to
   the time it takes to evacuate. [inference]
 properties:
@@ -56,6 +67,8 @@ links:
   - target: ../../catalog/helbing-molnar-1995.md
     relationship: cites
   - target: ../../catalog/thompson-2013.md
+    relationship: cites
+  - target: ../../catalog/eggenberger-2017-older-adults-walking-speed-lights.md
     relationship: cites
   - target: ../human-factor.ont.yml
     relationship: instance-of
