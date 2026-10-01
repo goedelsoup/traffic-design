@@ -285,6 +285,7 @@ Sorted by: kind, then alphabetically.
 | [entry-circulating-merge-conflict.yml](interaction/entry-circulating-merge-conflict.yml) | interaction | Entry–circulating merge conflict | 6 | 3v / 2i / 1o | — | 29 |
 | [motor-vehicle-overtaking-cyclist.yml](interaction/motor-vehicle-overtaking-cyclist.yml) | interaction | Motor vehicle overtaking a cyclist | 5 | 5v / 2i / 1o | — | 35 |
 | [multiple-threat-conflict.yml](interaction/multiple-threat-conflict.yml) | interaction | Multiple-threat conflict | 4 | 1v / 2i / 0o | — | 24 |
+| [private-drive-vehicle-pedestrian-conflict.yml](interaction/private-drive-vehicle-pedestrian-conflict.yml) | interaction | Private drive vehicle–pedestrian conflict | 8 | 10v / 12i / 1o | — | 61 |
 | [right-turning-truck-vulnerable-user-conflict.yml](interaction/right-turning-truck-vulnerable-user-conflict.yml) | interaction | Right-turning truck–pedestrian or two-wheeler conflict | 6 | 8v / 5i / 1o | 3v / 1i / 0o | 55 |
 | [same-direction-far-side-turn-cyclist-car-conflict.yml](interaction/same-direction-far-side-turn-cyclist-car-conflict.yml) | interaction | Cyclist and car both making the far-side turn at a signal | 8 | 12v / 7i / 2o | — | 64 |
 | [stop-go-rear-end-conflict.yml](interaction/stop-go-rear-end-conflict.yml) | interaction | Rear-end conflict between a stopping and a proceeding driver at yellow | 9 | 6v / 2i / 1o | — | 51 |
@@ -318,7 +319,7 @@ Sorted by: kind, then alphabetically.
 | [freeway-lane-change.yml](maneuver/freeway-lane-change.yml) | maneuver | Freeway lane change | 5 | 7v / 6i / 2o | 2v / 1i / 0o | 47 |
 | [overtake-cyclist.yml](maneuver/overtake-cyclist.yml) | maneuver | Overtake a cyclist | 4 | 3v / 1i / 0o | — | 21 |
 | [proceed-through-on-yellow.yml](maneuver/proceed-through-on-yellow.yml) | maneuver | Proceeding through on yellow | 6 | 2v / 1i / 0o | — | 24 |
-| [reversing.yml](maneuver/reversing.yml) | maneuver | Reversing | 8 | 7v / 9i / 1o | 0v / 3i / 0o | 54 |
+| [reversing.yml](maneuver/reversing.yml) | maneuver | Reversing | 10 | 8v / 10i / 1o | 0v / 3i / 0o | 64 |
 | [ride-along-segment.yml](maneuver/ride-along-segment.yml) | maneuver | Ride along a road segment | 5 | 2v / 2i / 0o | — | 25 |
 | [ride-through-pedestrian-crossing.yml](maneuver/ride-through-pedestrian-crossing.yml) | maneuver | Ride through a pedestrian crossing | 4 | 2v / 3i / 0o | 0v / 1i / 0o | 25 |
 | [roundabout-circulation.yml](maneuver/roundabout-circulation.yml) | maneuver | Roundabout circulation | 4 | 1v / 1i / 0o | — | 19 |
