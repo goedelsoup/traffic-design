@@ -38,6 +38,13 @@ description: |
   Source: Procedure. Whether today's fleet and drivers discharge at the same rate is [open].
   So is whether queues of cyclists or mixed traffic follow the same start-up pattern. Single
   sites behind the darkness and rain figures mean those two are weak. [inference]
+
+  **Downstream.** The discharge leaves as a dense platoon at about the saturation headway,
+  and it does not stay dense. It spreads out on the way to the next signal, which is
+  [platoon dispersion](platoon-dispersion.yml). [inference] On one Kunming street with heavy
+  non-motor traffic, the spread departed from the TRANSYT defaults. [verified] Source:
+  [Cheng & Chen 2023](../../catalog/cheng-2023-platoon-dispersion-mixed-traffic.md)
+  Conclusions.
 properties:
   scale: mesoscopic
   medium: vehicular
@@ -47,5 +54,9 @@ links:
     claim_tag: inference
   - target: ../../catalog/agent-crabtree-1982-saturation-flow.md
     relationship: cites
+  - target: ../../catalog/cheng-2023-platoon-dispersion-mixed-traffic.md
+    relationship: cites
+  - target: platoon-dispersion.yml
+    relationship: related-to
   - target: ../flow-phenomenon.ont.yml
     relationship: instance-of
