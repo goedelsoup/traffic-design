@@ -25,6 +25,13 @@ description: |
     (0.57 m/s²) and one with 400 lb/hp 0.71 ft/s² (0.22 m/s²). [verified] Table 29, from
     1970 data; the metric values are [inference]. In this study, the 85th-percentile ratio
     on freeways was 169–207 lb/hp across three states. [verified] Table 31.
+  - **Wind.** In GB police data for 2021–2025, goods vehicles of 7.5 tonnes and over
+    overturned in 45 of 354 involvements in high winds (12.7%), against 532 of 12,368 without
+    wind (4.3%). [verified] Source:
+    [STATS19, high winds](../../catalog/dft-stats19-2021-2025-high-winds.md). The class is
+    defined by weight alone, so it is not a semitrailer figure. [inference] A tall, empty trailer
+    has the most side area for its weight, so it is the likeliest member of the class to be
+    blown over. [inference] See [high winds](../context/high-winds.yml).
   So in a queue discharging from a bottleneck, a truck both gains speed more slowly and
   occupies several car lengths, which is why capacity analyses count it as more than one car.
   [inference] No passenger-car equivalent has been read here. [open]
@@ -46,6 +53,11 @@ links:
   - target: ../../catalog/nchrp-505.md
     relationship: cites
   - target: ../../catalog/sallam-2026-transverse-rumble-strip-noise.md
+    relationship: cites
+  - target: ../context/high-winds.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/dft-stats19-2021-2025-high-winds.md
     relationship: cites
   - target: ../vehicle-type.ont.yml
     relationship: instance-of

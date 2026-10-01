@@ -1,0 +1,47 @@
+class: context
+label: High winds
+description: |
+  Strong wind at the time of a crash, as judged by the police officer reporting it. Wind
+  pushes sideways on a vehicle in proportion to its side area, so a tall, light-bodied vehicle
+  and a rider on two wheels feel it most. [inference]
+  In Great Britain in 2021–2025, 4,472 injury collisions were recorded as fine with high winds
+  and 5,173 as raining with high winds, against 413,632 fine and 55,834 raining without.
+  [verified] Source:
+  [STATS19, high winds](../../catalog/dft-stats19-2021-2025-high-winds.md). So about 2% of
+  collisions with a recorded weather were in high winds. [inference]
+  Wind changes what kind of crash happens. Goods vehicles over 3.5 tonnes overturned in
+  10.28% of their fine-weather, high-wind involvements and 9.72% of the wet ones, against
+  3.46% and 3.34% without wind. [verified] For goods vehicles of 7.5 tonnes and over, it was
+  45 of 354 (12.7%) against 532 of 12,368 (4.3%). On 60 and 70 mph roads it was 13.6% against
+  4.8%. [verified] Source: as above. So in wind, a heavy goods vehicle in a crash is about three
+  times as likely to have overturned. [inference] The share also rose for vans and cars,
+  though less, while pedal cycles showed no clear rise. [verified] Single-vehicle collisions made
+  up 36.2% of fine, windy crashes against 28.3% of calm ones. [verified] Both fit a vehicle
+  pushed off its line rather than one meeting another. [inference]
+  Wind crashes are also more severe. The fatal share was 1.75% against 0.83% in urban areas,
+  and 3.41% against 2.87% in rural ones. [verified] More of them are rural, at 41.1% against
+  32.9% for fine weather. [verified] The stratified figures show the higher fatal share is not
+  only that rural shift. [inference]
+  The share of casualties who were cyclists fell from 12.4% to 9.1% in fine weather when it
+  was windy. [verified] That most likely reflects fewer people cycling in wind rather than
+  safer cycling. [inference]
+  None of this gives a crash rate, because the files record no miles driven in wind.
+  [inference] Whether wind raises the number of crashes per mile, and at
+  what wind speed exposed sections such as bridges and embankments start to matter, is [open].
+properties:
+  context_kind: weather
+links:
+  - target: ../facility/two-lane-rural-road.yml
+    relationship: conditions
+    claim_tag: inference
+  - target: ../vehicle-type/tractor-semitrailer.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../vehicle-type/light-goods-vehicle.yml
+    relationship: related-to
+  - target: precipitation.yml
+    relationship: related-to
+  - target: ../../catalog/dft-stats19-2021-2025-high-winds.md
+    relationship: cites
+  - target: ../context.ont.yml
+    relationship: instance-of
