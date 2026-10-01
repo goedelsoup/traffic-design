@@ -5,7 +5,7 @@ description: |
   demand. [inference] It is predictable, and it coordinates easily along a corridor; it wastes
   green when demand fluctuates, and its concurrent phases usually let turning vehicles cross
   a crosswalk whose pedestrians have a walk indication at the same time. [inference]
-  Its main setting is the cycle length. The classic rule,
+  Its main setting is the cycle length. [inference] The classic rule,
   [Webster's](../model/webster-optimum-cycle-length.yml), picks the cycle that minimises
   vehicle delay. [verified] Source:
   [FHWA Signal Timing Manual](../../catalog/fhwa-hop-08-024-signal-timing-manual.md) p.6-32.
