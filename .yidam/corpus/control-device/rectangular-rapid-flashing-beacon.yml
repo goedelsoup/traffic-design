@@ -21,6 +21,18 @@ description: |
   [Bhagavathula et al. 2021](../../catalog/bhagavathula-2021-ict.md) p. 42.
   So its conspicuity is the device's, not the pedestrian's, and at night it needs lighting
   beside it. [inference]
+  Its effect depends on being pressed. At nine
+  [trail crossings](../interaction/trail-user-street-crossing.yml) of 35 mph streets on a New
+  Orleans greenway, cyclists pressed it in 10.5% and 15.5% of crossings on the two observation
+  days, and pedestrians in 22.8% and 22.2%. [verified] With the beacon on, the odds that some
+  vehicle in a lane failed to stop were 1.04 times those with it off for pedestrians
+  (0.37–2.91), and 5.12 times for cyclists (2.86–9.16). [verified] Source:
+  [Anderson et al. 2019](../../catalog/anderson-2019-greenway-crossings.md) §3, Table 4. The
+  authors read the cyclist figure as self-selection: cyclists press only when traffic is heavy.
+  [verified] Source: §4. There were no data from before installation. [verified] So this does
+  not contradict the St. Petersburg rise, which compared the same crossings before and after.
+  [inference] Whether yielding there stays high where the beacon is pressed this rarely is
+  [open].
 properties:
   device_kind: beacon
   modality: visual
@@ -33,6 +45,8 @@ links:
   - target: ../../catalog/bhagavathula-2021-ict.md
     relationship: cites
   - target: ../../catalog/shurbutt-van-houten-2010.md
+    relationship: cites
+  - target: ../../catalog/anderson-2019-greenway-crossings.md
     relationship: cites
   - target: ../control-device.ont.yml
     relationship: instance-of
