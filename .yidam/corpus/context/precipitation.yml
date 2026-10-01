@@ -1,0 +1,35 @@
+class: context
+label: Precipitation (rain and snow)
+description: |
+  Rain or snow falling on a road in use. It is distinct from a
+  [wet surface](wet-surface.yml), which can persist after the rain stops. [inference]
+  On freeways in the Twin Cities, Seattle and Baltimore, precipitation lowered free-flow speed,
+  the speed at capacity and capacity, but not jam density. [verified] Source:
+  [FHWA-HOP-07-073](../../catalog/fhwa-hop-07-073.md) pp. 5-17 to 5-18. Some effects grew with
+  intensity and some did not [verified]:
+  - Free-flow speed fell by 2–3.6% in light rain and 6–9% in rain of about 1.6 cm/h.
+  - Capacity fell by 10–11% in any rain, whatever the intensity, and by 12–20% in snow.
+
+  See [the finding](../finding/fhwa-2006-weather-freeway-parameters.yml).
+  So the first drops of rain cost most of the capacity loss, while speed keeps falling as the
+  rain grows heavier. [inference] Jam density did not change, so the loss is in moving
+  traffic, not in how closely vehicles pack when stopped. [inference]
+  Snow effects differed by city: free-flow speed and speed at capacity fell by up to 19% in
+  the Twin Cities but 5% in Baltimore. The authors suggest that drivers who know snow respect
+  it more. [verified] That is the authors' conjecture, not a tested result. [inference]
+properties:
+  context_kind: weather
+links:
+  - target: ../behavior/car-following.yml
+    relationship: conditions
+    claim_tag: inference
+  - target: ../behavior/speed-choice.yml
+    relationship: conditions
+    claim_tag: inference
+  - target: ../facility/freeway-lane-drop.yml
+    relationship: conditions
+    claim_tag: inference
+  - target: ../../catalog/fhwa-hop-07-073.md
+    relationship: cites
+  - target: ../context.ont.yml
+    relationship: instance-of
