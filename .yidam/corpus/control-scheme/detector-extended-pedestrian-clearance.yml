@@ -1,0 +1,58 @@
+class: control-scheme
+label: Detector-extended pedestrian clearance
+description: |
+  A signal crossing rule in which the clearance period after the pedestrian green is not fixed
+  but held open by detectors that see people still on the crossing, and a pedestrian call is
+  dropped if detectors see nobody waiting. [inference] UK practice names two detectors:
+  "kerbside call/cancel detectors, which cancel pedestrian demands that are no longer
+  required" and "on-crossing detectors, which extend the all-red time". Both were "Developed
+  originally for Puffin crossings" and may now be used at any signal-controlled crossing.
+  [verified] Source: [Traffic Signs Manual ch. 6](../../catalog/dft-2019-traffic-signs-manual-chapter-6.md)
+  §11.11.1–11.11.2, §18.7.1–18.7.2.
+  At a nearside crossing the sequence after the invitation to cross (4–9 s) is a fixed all-red
+  of 1–5 s, 3 s recommended, then a variable all-red of 0–30 s at a Puffin crossing and 0–22 s
+  at a Toucan crossing. The variable period lasts 0 s "if there are no pedestrians on the
+  crossing", runs to its maximum while pedestrians are present, and gaps out between minimum
+  and maximum when they leave. [verified] Source: Table 18-2. Its maximum comes from the
+  crossing length, a design walking speed and a pedestrian comfort factor of 3 s; across a 7 m
+  carriageway in consecutive mode that is 6 s at 1.2 m/s and 7 s at 1.0 m/s. [verified] Source:
+  §11.10.2. A kerbside call is cancelled if nobody is detected waiting for 2–4 s. [verified]
+  Source: §11.11.5.
+  So the rule moves the design walking speed from a fixed cost to a ceiling. A fixed clearance
+  must be long enough for the slow walker every cycle; here the slow walker who is detected
+  gets the time and an empty crossing costs traffic nothing. [inference] The manual says as
+  much of the walking speed choice: "The use of on-crossing detection will also help by
+  automatically extending crossing times where needed." [verified] Source: §18.6.2. For an
+  [older pedestrian](../road-user-type/older-pedestrian.yml) walking below the design speed
+  that is the case it is for. [inference] But the extension stops at the pre-set maximum, so a
+  pedestrian slower than the speed used to set it is still left on the crossing when traffic
+  starts. [inference]
+  It cannot be combined with a [countdown](../control-device/countdown-pedestrian-signal.yml):
+  "on-crossing detection cannot be used with pedestrian countdown as this requires a fixed
+  blackout period." [verified] Source: §11.11.2. So a design must choose between telling
+  pedestrians how long is left and stretching that time to fit them. [inference]
+  Detection must cover the crossing; above 4 m wide two sets of parallel detectors are needed.
+  [verified] Source: §11.11.6. If a detector stops responding, the controller treats it as a
+  fault and runs every clearance to the maximum. [verified] Source: §11.11.8. So a failed
+  detector fails towards pedestrians and costs traffic time. [inference]
+  The manual reports no evaluation: no detection error rates, no count of pedestrians left on
+  the crossing, no collision outcomes. Whether it reduces conflicts at the end of the crossing
+  is [open] in this corpus.
+properties:
+  control_type: signal-phasing
+  right_of_way: |
+    Pedestrians hold the crossing during the invitation to cross; traffic is then held on red
+    through a fixed all-red and a variable all-red that runs while on-crossing detectors see
+    pedestrians, up to a pre-set maximum. [verified] Source: Table 18-2. As described, the
+    extension serves whoever is detected on the crossing, not only those who started during
+    the green. [inference]
+links:
+  - target: ../control-device/pedestrian-signal-head.yml
+    relationship: communicated-by
+    claim_tag: inference
+  - target: ../design-parameter/carriageway-width.yml
+    relationship: has-parameter
+  - target: ../../catalog/dft-2019-traffic-signs-manual-chapter-6.md
+    relationship: cites
+  - target: ../control-scheme.ont.yml
+    relationship: instance-of
