@@ -1,0 +1,35 @@
+class: finding
+label: Barbosa 1995 — speed between calming measures follows the crossing speed of the one before
+description: |
+  Unimpeded cars and vans were tracked at 16 points along calmed links in York. The maximum speed
+  reached between two measures was about 60% of the speed at the previous measure plus
+  14–17 km/h (for example, V = 15.29 + 0.65·V_measure, R² = 0.66, on Foxwood Lane East). That
+  maximum came after the midpoint, at 55–64% of the separation. [verified] With cushions about
+  80 m apart, the maximum between them averaged about 33 km/h. [verified] Measures in sequence
+  showed no additive effect, and drivers did not speed up after leaving the calmed area.
+  [verified] Source: [Barbosa 1995](../../catalog/barbosa-1995.md).
+  Recovery between devices therefore depends on how slowly the previous device was crossed as
+  well as on spacing. A gentler device, such as a cushion, lets drivers both cross and recover
+  faster. [inference]
+properties:
+  method: cross-sectional
+  effect_value: 0.65
+  effect_unit: slope of maximum speed between measures on speed at the preceding measure (km/h per km/h), Foxwood Lane East first pair
+  conditions: |
+    Six residential streets in York, UK, three for calibration and three for validation. Humps,
+    tables, cushions and chicanes, after installation only. Spacing within a link was not varied,
+    so the separate effect of distance could not be isolated within sites. [verified] Read from
+    OCR text of a scanned thesis. [verified]
+  standing: verified
+links:
+  - target: ../mechanism/speed-recovery-between-devices.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../performance-measure/operating-speed.yml
+    relationship: quantifies
+  - target: ../jurisdiction/united-kingdom.yml
+    relationship: observed-in
+  - target: ../../catalog/barbosa-1995.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

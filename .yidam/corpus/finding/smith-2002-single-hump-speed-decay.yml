@@ -1,0 +1,36 @@
+class: finding
+label: Smith et al. 2002 — a single temporary hump's speed reduction was gone 300–400 ft downstream
+description: |
+  On Redwood Drive in Atlantic, Iowa, a temporary 25 mph rubber hump lowered mean speed from
+  25.9 to 17.7 mph at the device (−8.2 mph). It lowered it from 25.8 to 22.4 mph 100–300 ft
+  downstream (−3.4 mph). Only 25.7 to 24.2 mph remained at 300–400 ft (−1.5 mph, not
+  significant, p = 0.15). [verified] Upstream speeds were mostly unaffected. [verified] From
+  laser-gun speed profiles, drivers regained 25 mph about 160–205 ft past the hump, after
+  braking over the last 60–80 ft before it. [verified] Source:
+  [Smith et al. 2002](../../catalog/smith-2002-iowa.md).
+  This is the recovery half of the profile seen directly: a single device's effect is mostly
+  spent within about 100 m. [inference]
+properties:
+  method: before-after
+  effect_value: -1.5
+  effect_unit: mph change in mean speed 300–400 ft downstream of a single hump, before vs with the hump (not significant)
+  conditions: |
+    Small-town local or collector streets with no serious speeding problem before installation.
+    One device at a time, at least two weeks in place, mean speeds of about 26 mph before.
+    Samples are small (27 vehicles in each period at 300–400 ft). Laser-gun tracking was lost
+    more often at greater distances. [verified] The 220–285 ft spacing the authors recommend
+    assumes drivers would treat each hump in a series as they did the single one. It was not
+    tested. [verified]
+  standing: verified
+links:
+  - target: ../mechanism/speed-recovery-between-devices.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../performance-measure/operating-speed.yml
+    relationship: quantifies
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/smith-2002-iowa.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

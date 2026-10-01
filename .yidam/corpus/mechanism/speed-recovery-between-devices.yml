@@ -13,15 +13,34 @@ description: |
   data gives about 0.4 mph per 100 ft, with spacing explaining about a tenth of the variation.
   The size of the effect is therefore weaker and noisier than the stated range. [inference]
   It counteracts the raised crosswalk's deflection effect, confining the speed reduction to the approach to the device. [inference]
+  The recovery has been seen directly. Past a single temporary hump in Iowa, the mean-speed cut
+  fell from 8.2 mph at the device to 3.4 mph at 100–300 ft and to a non-significant 1.5 mph at
+  300–400 ft. Drivers were back at 25 mph about 160–205 ft past it. [verified] Source:
+  [Smith et al. 2002](../../catalog/smith-2002-iowa.md).
+  Between devices in series, the speed peaks after the midpoint, at 55–64% of the separation. The
+  peak depends on how slowly the previous device was crossed: about 60% of the crossing speed
+  plus 14–17 km/h. Measures in sequence did not add up, and drivers did not speed up after
+  leaving the calmed area. [verified] Source: [Barbosa 1995](../../catalog/barbosa-1995.md).
+  UK relations reported there for flat-topped humps (Webster 1993, not read directly) rise about
+  0.107 mph per metre of separation, roughly 3 mph per 100 ft. The worked examples there need 60–110 m
+  separations for a 20 mph midway speed. [verified]
+  That slope is far steeper than Ewing's 0.5–1.0 mph per 100 ft up to 1,000 ft. Recovery is
+  therefore steep over the first hundred metres or so and flattens at wider spacing,
+  as an acceleration-limited speed profile would predict. Spacing guidance should be read as
+  non-linear. [inference]
 properties:
   pathway: |
     Once past the deflection, the driver no longer anticipates discomfort → the driver
-    accelerates back toward the speed the rest of the street supports → the speed reduction
-    persists only near the device. [inference]
+    accelerates from the crossing speed back toward the speed the rest of the street supports →
+    braking for the next device begins after about 55–64% of the gap, so the peak between devices
+    is set by the crossing speed, the acceleration rate and the spacing → the speed reduction
+    persists only near each device. [inference]
   direction_of_effect: increases
   standing: inference
 links:
   - target: ../design-element/raised-crosswalk.yml
+    relationship: acts-on
+  - target: ../design-element/speed-hump.yml
     relationship: acts-on
   - target: ../behavior/speed-choice.yml
     relationship: produces
@@ -30,6 +49,10 @@ links:
   - target: ../design-parameter/calming-device-spacing.yml
     relationship: acts-on
   - target: ../../catalog/ewing-1999.md
+    relationship: cites
+  - target: ../../catalog/smith-2002-iowa.md
+    relationship: cites
+  - target: ../../catalog/barbosa-1995.md
     relationship: cites
   - target: ../mechanism.ont.yml
     relationship: instance-of
