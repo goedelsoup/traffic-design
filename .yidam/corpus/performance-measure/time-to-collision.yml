@@ -13,6 +13,16 @@ description: |
   In simulated four-leg signalized intersections, rear-end events dominated conflicts at every
   TTC threshold tested (0.5, 1.0 and 1.5 s). [verified] Source:
   [FHWA-HRT-08-051](../../catalog/fhwa-hrt-08-051.md).
+  Pedestrian conflict methods use it differently. One grades TTC as it stands "at the time
+  of initialisation of the evasive action", not its minimum, in three classes: over 2 s,
+  0.5–2 s, and 0.5 s or less. [verified] Source:
+  [Kaparias et al. 2013](../../catalog/kaparias-2013-exhibition-road-conflicts.md) §3.2,
+  Table 1. A Nanjing study of right-turning trucks took the minimum instead and let a
+  clustering set the cut-off for a serious conflict. That cut-off came out at 0.57 s in one
+  group of sites and 0.30 s in the other. [verified] Source:
+  [Zhu 2025](../../catalog/zhu-2025-nanjing-right-turn-trucks.md) §2.2.1, Table 4. So a TTC
+  from one study cannot be read against another's threshold without knowing which moment
+  was measured. [inference]
 properties:
   measure_family: safety-surrogate
   unit: s
@@ -22,6 +32,10 @@ links:
     relationship: measures
     claim_tag: inference
   - target: ../../catalog/fhwa-hrt-08-051.md
+    relationship: cites
+  - target: ../../catalog/kaparias-2013-exhibition-road-conflicts.md
+    relationship: cites
+  - target: ../../catalog/zhu-2025-nanjing-right-turn-trucks.md
     relationship: cites
   - target: ../performance-measure.ont.yml
     relationship: instance-of
