@@ -356,13 +356,14 @@ Sorted by: kind, then alphabetically.
 | [velocity-standard-deviation.yml](performance-measure/velocity-standard-deviation.yml) | performance-measure | Velocity standard deviation across vehicles | 3 | 2v / 1i / 0o | — | 21 |
 | [volume-to-capacity-ratio.yml](performance-measure/volume-to-capacity-ratio.yml) | performance-measure | Volume-to-capacity ratio | 3 | 3v / 1i / 0o | 0v / 1i / 0o | 23 |
 | [child-pedestrian.yml](road-user-type/child-pedestrian.yml) | road-user-type | Child pedestrian | 9 | 11v / 6i / 2o | 0v / 1i / 0o | 72 |
-| [cyclist.yml](road-user-type/cyclist.yml) | road-user-type | Cyclist | 10 | 9v / 8i / 1o | — | 81 |
+| [cyclist.yml](road-user-type/cyclist.yml) | road-user-type | Cyclist | 12 | 10v / 9i / 1o | — | 91 |
 | [driver.yml](road-user-type/driver.yml) | road-user-type | Driver | 10 | 5v / 4i / 0o | 1v / 0i / 0o | 53 |
 | [e-bike-rider.yml](road-user-type/e-bike-rider.yml) | road-user-type | E-bike rider | 5 | 12v / 9i / 6o | — | 70 |
 | [e-scooter-rider.yml](road-user-type/e-scooter-rider.yml) | road-user-type | E-scooter rider | 5 | 6v / 5i / 2o | — | 47 |
 | [horse-rider.yml](road-user-type/horse-rider.yml) | road-user-type | Horse rider or handler | 2 | 11v / 5i / 2o | — | 40 |
 | [motorcycle-delivery-rider.yml](road-user-type/motorcycle-delivery-rider.yml) | road-user-type | Motorcycle delivery rider | 4 | 9v / 6i / 3o | 1v / 0i / 0o | 51 |
 | [motorcyclist.yml](road-user-type/motorcyclist.yml) | road-user-type | Motorcyclist (rider of a motorized two-wheeler) | 5 | 4v / 4i / 3o | 0v / 1i / 0o | 37 |
+| [older-cyclist.yml](road-user-type/older-cyclist.yml) | road-user-type | Older cyclist | 6 | 7v / 7i / 1o | 0v / 3i / 0o | 44 |
 | [older-driver.yml](road-user-type/older-driver.yml) | road-user-type | Older driver | 6 | 5v / 5i / 1o | 0v / 2i / 0o | 44 |
 | [older-pedestrian.yml](road-user-type/older-pedestrian.yml) | road-user-type | Older pedestrian | 7 | 11v / 9i / 1o | 0v / 1i / 0o | 62 |
 | [pedestrian-with-low-vision.yml](road-user-type/pedestrian-with-low-vision.yml) | road-user-type | Pedestrian with low vision | 4 | 12v / 4i / 3o | 1v / 1i / 0o | 48 |
