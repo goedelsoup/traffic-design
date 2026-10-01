@@ -26,6 +26,9 @@ location:
   - kind: url
     value: https://mutcd.fhwa.dot.gov/htm/2009/part4/part4c.htm
     description: FHWA HTML of Chapter 4C (Section 4C.05, Warrant 4, read 2026-10-01, with the long descriptions of Figures 4C-5 and 4C-7 at fig4c_05_longdesc.htm and fig4c_07_longdesc.htm; Figures 4C-6 and 4C-8 were not read)
+  - kind: url
+    value: https://mutcd.fhwa.dot.gov/htm/2009/part9/part9c.htm
+    description: FHWA HTML of Chapter 9C (only Section 9C.07, Shared Lane Marking, read 2026-10-01; Figure 9C-9 was not seen)
 ---
 
 Federal Highway Administration, *Manual on Uniform Traffic Control Devices*, 2009 edition,
@@ -301,3 +304,27 @@ No study of whether accessible signals change crossing outcomes is in this chapt
   driving distractions, especially in urban areas." No distance is given for "too far".
 - Table note 1 says Condition B distances are adjusted for a 250 ft legibility distance, while
   note 3 gives 180 ft for the 0 mph column; the table does not reconcile the two.
+
+**Shared Lane Marking: Section 9C.07 (read 2026-10-01, ¶01–07):**
+
+- ¶01 (Option): the marking "may be used to" do five things. It may "Assist bicyclists with
+  lateral positioning in a shared lane with on-street parallel parking in order to reduce the
+  chance of a bicyclist's impacting the open door of a parked vehicle". It may "Assist
+  bicyclists with lateral positioning in lanes that are too narrow for a motor vehicle and a
+  bicycle to travel side by side within the same traffic lane". It may "Alert road users of
+  the lateral location bicyclists are likely to occupy within the traveled way". It may
+  "Encourage safe passing of bicyclists by motorists". It may "Reduce the incidence of
+  wrong-way bicycling."
+- ¶02 (Guidance): "The Shared Lane Marking should not be placed on roadways that have a speed
+  limit above 35 mph."
+- ¶03 (Standard): "Shared Lane Markings shall not be used on shoulders or in designated bicycle
+  lanes."
+- ¶04 (Guidance): with on-street parallel parking, "the centers of the markings are at least 11
+  feet from the face of the curb, or from the edge of the pavement where there is no curb."
+- ¶05 (Guidance): without parking and with an outside lane "less than 14 feet wide", centers
+  "at least 4 feet from the face of the curb".
+- ¶06 (Guidance): "placed immediately after an intersection and spaced at intervals not greater
+  than 250 feet thereafter."
+- ¶07 (Option): a "Bicycles May Use Full Lane sign" (Section 9B.06) "may be used in addition to
+  or instead of the Shared Lane Marking".
+- The section cites no evaluation behind any of the five purposes.
