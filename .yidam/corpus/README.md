@@ -20,6 +20,7 @@ Sorted by: kind, then alphabetically.
 -->
 | Instance | Class | Label | Links out | Claims | Edges | Lines |
 |---|---|---|---|---|---|---|
+| [car-following.yml](behavior/car-following.yml) | behavior | Car following | 6 | 4v / 2i / 1o | 0v / 1i / 0o | 35 |
 | [crowd-spacing.yml](behavior/crowd-spacing.yml) | behavior | Interpersonal spacing in crowds | 5 | 2v / 2i / 0o | — | 23 |
 | [driver-yielding.yml](behavior/driver-yielding.yml) | behavior | Driver yielding to pedestrians | 4 | 0v / 3i / 0o | — | 18 |
 | [speed-choice.yml](behavior/speed-choice.yml) | behavior | Driver speed choice | 4 | 0v / 3i / 1o | — | 19 |
@@ -73,6 +74,8 @@ Sorted by: kind, then alphabetically.
 | [roudsari-2004-ltv-pedestrian-mortality.yml](finding/roudsari-2004-ltv-pedestrian-mortality.yml) | finding | Roudsari et al. 2004 — light trucks kill struck pedestrians at about 3.4 times the rate of cars | 4 | 3v / 1i / 0o | — | 30 |
 | [seyfried-2005-single-file-speed-density.yml](finding/seyfried-2005-single-file-speed-density.yml) | finding | Seyfried et al. 2005 — single-file walkers need 0.36 m plus 1.06 s of speed | 5 | 5v / 1i / 0o | — | 34 |
 | [ssam-2008-conflict-crash-correlation.yml](finding/ssam-2008-conflict-crash-correlation.yml) | finding | FHWA SSAM 2008 — simulated conflicts rank intersections by crashes less well than traffic volume does | 4 | 3v / 1i / 0o | — | 35 |
+| [stern-2018-single-vehicle-wave-damping.yml](finding/stern-2018-single-vehicle-wave-damping.yml) | finding | Stern et al. 2018 — controlling one car of 21–22 on a ring cut velocity variability by 50–81% | 6 | 4v / 2i / 0o | 0v / 2i / 0o | 38 |
+| [sugiyama-2008-jam-without-bottleneck.yml](finding/sugiyama-2008-jam-without-bottleneck.yml) | finding | Sugiyama et al. 2008 — 22 cars on a 230 m ring formed a jam with no bottleneck, travelling backward at about 20 km/h | 5 | 5v / 1i / 0o | 0v / 2i / 0o | 34 |
 | [tefft-impact-speed-fatality-risk.yml](finding/tefft-impact-speed-fatality-risk.yml) | finding | Tefft — pedestrian fatality risk by impact speed | 6 | 5v / 2i / 1o | 0v / 1i / 0o | 47 |
 | [teschke-2012-cycle-track-injury-risk.yml](finding/teschke-2012-cycle-track-injury-risk.yml) | finding | Teschke et al. 2012 — cycle tracks carried about one ninth the injury risk of major streets with parked cars | 5 | 6v / 2i / 0o | 0v / 1i / 0o | 44 |
 | [teschke-2012-streetcar-track-injury-risk.yml](finding/teschke-2012-streetcar-track-injury-risk.yml) | finding | Teschke et al. 2012 — streetcar or train tracks tripled the odds of cyclist injury | 5 | 4v / 1i / 2o | 0v / 0i / 1o | 37 |
@@ -84,6 +87,7 @@ Sorted by: kind, then alphabetically.
 | [free-flow-speed-distribution.yml](flow-phenomenon/free-flow-speed-distribution.yml) | flow-phenomenon | Free-flow speed distribution on a street | 2 | 0v / 2i / 1o | — | 17 |
 | [pedestrian-speed-density-relation.yml](flow-phenomenon/pedestrian-speed-density-relation.yml) | flow-phenomenon | Pedestrian fundamental diagram | 5 | 2v / 1i / 1o | 0v / 1i / 0o | 30 |
 | [stair-bottleneck-flow.yml](flow-phenomenon/stair-bottleneck-flow.yml) | flow-phenomenon | Bottleneck flow at an egress stair | 3 | 0v / 2i / 0o | — | 17 |
+| [stop-and-go-wave.yml](flow-phenomenon/stop-and-go-wave.yml) | flow-phenomenon | Stop-and-go wave (phantom jam) | 5 | 6v / 1i / 1o | — | 37 |
 | [pedestrian-impact-tolerance.yml](human-factor/pedestrian-impact-tolerance.yml) | human-factor | Pedestrian impact tolerance | 2 | 0v / 2i / 0o | — | 16 |
 | [perception-reaction-time.yml](human-factor/perception-reaction-time.yml) | human-factor | Perception-reaction time | 6 | 2v / 4i / 0o | — | 41 |
 | [walking-speed.yml](human-factor/walking-speed.yml) | human-factor | Walking speed | 3 | 0v / 2i / 0o | — | 19 |
@@ -91,12 +95,14 @@ Sorted by: kind, then alphabetically.
 | [turning-vehicle-pedestrian-conflict.yml](interaction/turning-vehicle-pedestrian-conflict.yml) | interaction | Turning vehicle–pedestrian conflict | 5 | 0v / 4i / 0o | — | 23 |
 | [canada.yml](jurisdiction/canada.yml) | jurisdiction | Canada | 2 | 2v / 1i / 0o | — | 16 |
 | [germany.yml](jurisdiction/germany.yml) | jurisdiction | Germany | 2 | 1v / 1i / 0o | — | 15 |
+| [japan.yml](jurisdiction/japan.yml) | jurisdiction | Japan | 2 | 1v / 1i / 0o | — | 15 |
 | [united-kingdom.yml](jurisdiction/united-kingdom.yml) | jurisdiction | United Kingdom | 2 | 0v / 2i / 0o | — | 16 |
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 3 | 0v / 2i / 0o | — | 18 |
 | [crosswalk-crossing.yml](maneuver/crosswalk-crossing.yml) | maneuver | Crossing at a crosswalk | 3 | 0v / 2i / 0o | — | 15 |
 | [proceed-through-on-yellow.yml](maneuver/proceed-through-on-yellow.yml) | maneuver | Proceeding through on yellow | 6 | 2v / 1i / 0o | — | 24 |
 | [stop-at-signal.yml](maneuver/stop-at-signal.yml) | maneuver | Stopping at a signal | 4 | 1v / 1i / 0o | — | 18 |
 | [turn-across-crosswalk.yml](maneuver/turn-across-crosswalk.yml) | maneuver | Turn across a crosswalk | 3 | 0v / 2i / 0o | — | 17 |
+| [car-following-instability.yml](mechanism/car-following-instability.yml) | mechanism | Above a critical density, car following amplifies small speed fluctuations into a jam | 6 | 3v / 4i / 1o | 0v / 1i / 0o | 44 |
 | [corner-radius-turning-speed.yml](mechanism/corner-radius-turning-speed.yml) | mechanism | Corner radius bounds turning speed | 6 | 3v / 3i / 2o | — | 42 |
 | [darkness-detection-delay.yml](mechanism/darkness-detection-delay.yml) | mechanism | Darkness delays detection of pedestrians | 6 | 3v / 4i / 1o | — | 36 |
 | [density-limits-walking-speed.yml](mechanism/density-limits-walking-speed.yml) | mechanism | Crowding forces walkers to slow down | 6 | 4v / 4i / 1o | 0v / 1i / 0o | 39 |
@@ -108,14 +114,17 @@ Sorted by: kind, then alphabetically.
 | [rail-groove-wheel-capture.yml](mechanism/rail-groove-wheel-capture.yml) | mechanism | Rail grooves in the riding surface catch bicycle wheels | 3 | 1v / 2i / 2o | — | 26 |
 | [raised-crosswalk-deflection.yml](mechanism/raised-crosswalk-deflection.yml) | mechanism | Raised crosswalk deflection slows and yields | 8 | 2v / 1i / 3o | — | 40 |
 | [safety-in-numbers.yml](mechanism/safety-in-numbers.yml) | mechanism | Safety in numbers — more walking and cycling, lower risk per walker or cyclist | 4 | 4v / 0i / 2o | 0v / 0i / 1o | 37 |
+| [single-vehicle-wave-damping.yml](mechanism/single-vehicle-wave-damping.yml) | mechanism | One vehicle holding a steady speed damps stop-and-go waves behind it | 5 | 5v / 2i / 1o | — | 35 |
 | [speed-recovery-between-devices.yml](mechanism/speed-recovery-between-devices.yml) | mechanism | Speed recovery between calming devices | 6 | 2v / 4i / 0o | — | 35 |
 | [yellow-interval-dilemma-zone.yml](mechanism/yellow-interval-dilemma-zone.yml) | mechanism | Yellow interval creates a dilemma zone | 10 | 8v / 2i / 2o | — | 59 |
 | [fastest-path-speed-radius.yml](model/fastest-path-speed-radius.yml) | model | Fastest-path speed–radius relation | 6 | 3v / 1i / 0o | 0v / 2i / 0o | 43 |
 | [gazis-herman-maradudin-dilemma-zone.yml](model/gazis-herman-maradudin-dilemma-zone.yml) | model | Gazis–Herman–Maradudin dilemma zone model | 6 | 5v / 4i / 0o | 0v / 1i / 0o | 45 |
+| [intelligent-driver-model.yml](model/intelligent-driver-model.yml) | model | Intelligent Driver Model (IDM) | 5 | 9v / 0i / 1o | 0v / 0i / 1o | 43 |
 | [single-file-required-length.yml](model/single-file-required-length.yml) | model | Single-file required-length relation | 6 | 4v / 2i / 0o | 0v / 2i / 0o | 33 |
 | [social-force-model.yml](model/social-force-model.yml) | model | Social force model | 8 | 7v / 1i / 4o | 0v / 2i / 1o | 60 |
 | [cyclist-injury-risk.yml](performance-measure/cyclist-injury-risk.yml) | performance-measure | Cyclist injury risk by route type | 2 | 2v / 1i / 0o | — | 22 |
 | [impact-speed.yml](performance-measure/impact-speed.yml) | performance-measure | Impact speed | 2 | 0v / 2i / 0o | — | 15 |
+| [lane-throughput.yml](performance-measure/lane-throughput.yml) | performance-measure | Lane throughput (flow rate) | 4 | 4v / 0i / 0o | — | 25 |
 | [operating-speed.yml](performance-measure/operating-speed.yml) | performance-measure | Operating speed (85th-percentile free-flow speed) | 3 | 1v / 2i / 0o | — | 21 |
 | [pedestrian-density.yml](performance-measure/pedestrian-density.yml) | performance-measure | Pedestrian density | 4 | 2v / 1i / 0o | 0v / 1i / 0o | 25 |
 | [pedestrian-fatality-risk.yml](performance-measure/pedestrian-fatality-risk.yml) | performance-measure | Pedestrian fatality risk given a crash | 5 | 1v / 1i / 0o | 0v / 1i / 0o | 26 |
@@ -123,6 +132,7 @@ Sorted by: kind, then alphabetically.
 | [post-encroachment-time.yml](performance-measure/post-encroachment-time.yml) | performance-measure | Post-encroachment time | 4 | 3v / 2i / 1o | 0v / 1i / 0o | 32 |
 | [specific-flow.yml](performance-measure/specific-flow.yml) | performance-measure | Specific flow | 2 | 0v / 2i / 0o | — | 15 |
 | [time-to-collision.yml](performance-measure/time-to-collision.yml) | performance-measure | Time-to-collision | 3 | 3v / 1i / 0o | 0v / 1i / 0o | 27 |
+| [velocity-standard-deviation.yml](performance-measure/velocity-standard-deviation.yml) | performance-measure | Velocity standard deviation across vehicles | 3 | 2v / 1i / 0o | — | 21 |
 | [cyclist.yml](road-user-type/cyclist.yml) | road-user-type | Cyclist | 3 | 1v / 2i / 1o | — | 21 |
 | [driver.yml](road-user-type/driver.yml) | road-user-type | Driver | 3 | 0v / 2i / 0o | — | 16 |
 | [pedestrian.yml](road-user-type/pedestrian.yml) | road-user-type | Pedestrian | 3 | 0v / 2i / 0o | — | 17 |
