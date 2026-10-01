@@ -1,0 +1,74 @@
+class: control-device
+label: Longitudinal pavement marking (lane, centre and edge lines)
+description: |
+  Lines painted or laid along the road: lines between lanes, lines between opposing
+  directions, and lines at the edge of the carriageway. [inference] By day they mostly tell a
+  driver where a lane is and whether crossing it is allowed. At night on an unlit road they are
+  often the main sign of where the road goes, and they are seen only by the headlight they
+  send back. [inference] Two properties then decide how far ahead a driver can read them:
+  how wide the line is, and how much light it returns, its retroreflectivity, in
+  mcd/m²/lx. [inference]
+
+  **What one standard asks for.** The US manual sets a normal line at "4 to 6 inches wide",
+  and a wide line at "at least twice the width of a normal line". [verified] Source:
+  [MUTCD Part 3](../../catalog/mutcd-11th-2023-part-3-markings.md) §3A.04. That is about 10 to
+  15 cm. [inference] On roads with a speed limit of 35 mph or more, agencies must use a method
+  meant to keep longitudinal markings at or above 50 mcd/m²/lx when dry. At 70 mph or more the
+  guidance is 100. [verified] Source: §3A.05. Markings that ambient light keeps visible, roads under
+  6,000 vehicles a day and shared-use path markings may be left out. [verified] The manual says wider edge lines "can be a
+  beneficial countermeasure on all facility types". It gives no effect size in the sections
+  read. [verified] Source: §3B.09, and the catalog entry's defects.
+
+  **How far a driver sees a line at night.** In one test, 24 drivers aged 26 to 50 crept at
+  0 to 5 km/h towards white marking samples on an unlit road under LED high beams. Each
+  stopped as soon as a sample first appeared. The samples were 5 to 30 cm wide and returned 33
+  to 420 mcd/m²/lx. [verified] Source:
+  [Guan et al. 2024](../../catalog/guan-2024-night-visibility-pavement-markings.md) §3.
+  Wider and brighter lines were both seen further away, with diminishing returns. Width
+  helped most for dim lines, and above 250 mcd/m²/lx extra brightness added little.
+  [verified] Source: §4.1–§4.2. The authors fitted the mean distances as
+  D = 2.80 + 0.63·RL + 2.53·W − 7×10⁻⁴·RL² − 0.03·W². [verified] Source: equation (1). The
+  units are not stated with it. Reading W in cm and D in m fits the table of samples.
+  [inference] On that reading, a 10 cm line at the US minimum of 50 is first seen at about
+  55 m, and a 15 cm line at about 64 m. At 100 the two give about 81 m and 90 m. A dim
+  33 mcd/m²/lx line 10 cm wide gives about 45 m. [inference]
+
+  **Against the time a driver needs.** The paper takes a minimum preview of 3.65 s, from
+  Schnell et al., which was not read here. [verified] At 35 mph (about 15.6 m/s) that is about
+  57 m. At 70 mph (about 31.3 m/s) it is about 114 m. [inference] So on the model a line kept
+  just at the US minimum gives roughly enough preview at 35 mph. At 70 mph, even a 15 cm line
+  at 100 falls about 24 m short, and would need about 150 mcd/m²/lx to reach 114 m.
+  [inference] Real driving uses low beams more often, at speed, with a task to do. All three
+  probably shorten the distance below the test's, so these figures are likely upper bounds.
+  [inference]
+
+  **What is not settled here.** No crash study was read for this node. The paper cites crash
+  studies that tie retroreflectivity below 200 mcd/m²/lx to more night crashes, that set a
+  150 mcd/m²/lx minimum, and that find wider lines with fewer crashes. [verified] Source: Guan et al. Introduction.
+  Their size and design are [open] in this corpus. Wet roads, worn markings, oncoming glare
+  and older drivers were all outside the test. [verified] Source: the catalog entry's defects.
+  The US manual also says edge lines should not be placed where a study finds they are
+  "likely to decrease safety for all road users". [verified] Source: §3B.10. It does not say
+  when that happens. Whether marking a narrow road's edges raises speeds is [open] here.
+properties:
+  device_kind: marking
+  modality: visual
+links:
+  - target: ../context/darkness.yml
+    relationship: related-to
+  - target: ../context/wet-surface.yml
+    relationship: related-to
+  - target: ../design-element/travel-lane.yml
+    relationship: related-to
+  - target: ../facility/two-lane-rural-road.yml
+    relationship: related-to
+  - target: ../human-factor/disability-glare.yml
+    relationship: related-to
+  - target: ../road-user-type/older-driver.yml
+    relationship: related-to
+  - target: ../../catalog/guan-2024-night-visibility-pavement-markings.md
+    relationship: cites
+  - target: ../../catalog/mutcd-11th-2023-part-3-markings.md
+    relationship: cites
+  - target: ../control-device.ont.yml
+    relationship: instance-of

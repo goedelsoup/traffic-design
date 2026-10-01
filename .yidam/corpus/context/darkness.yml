@@ -65,6 +65,15 @@ description: |
   [STATS19 crossing type and darkness](../../catalog/dft-stats19-2021-2025-crossing-type-darkness.md).
   So a marked crossing does not remove the darkness penalty in severity, though at Zebras it
   is smaller. [inference] See [Belisha beacon](../control-device/belisha-beacon.yml).
+  On an unlit road, how far ahead a driver can read the road's lines depends on their width
+  and retroreflectivity. In one static test under LED high beams, white lines 5 to 30 cm wide
+  were first seen at distances that rose with both, with diminishing returns above
+  250 mcd/m²/lx. [verified] Source:
+  [Guan et al. 2024](../../catalog/guan-2024-night-visibility-pavement-markings.md) §4. On the
+  authors' fitted model, a line at the US dry minimum of 50 mcd/m²/lx is seen at roughly 55 to
+  64 m. [inference] The minimum is from
+  [MUTCD Part 3](../../catalog/mutcd-11th-2023-part-3-markings.md) §3A.05. [verified] That is less than 3.65 s of travel at 70 mph. [inference] See
+  [longitudinal pavement marking](../control-device/longitudinal-pavement-marking.yml).
 properties:
   context_kind: lighting
 links:
@@ -95,6 +104,12 @@ links:
   - target: ../control-device/belisha-beacon.yml
     relationship: related-to
   - target: ../../catalog/dft-stats19-2021-2025-collisions-per-traffic-by-hour.md
+    relationship: cites
+  - target: ../../catalog/guan-2024-night-visibility-pavement-markings.md
+    relationship: cites
+  - target: ../control-device/longitudinal-pavement-marking.yml
+    relationship: related-to
+  - target: ../../catalog/mutcd-11th-2023-part-3-markings.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
