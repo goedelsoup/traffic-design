@@ -7,7 +7,12 @@ description: |
   intersection or an adjacent crosswalk". [verified] Source:
   [NHTSA report to Congress](../../catalog/nhtsa-1995-rtor.md) Introduction. Since 1980
   every US state has permitted it by default, except in New York City. [verified] Source:
-  Executive Summary. It turns a red light into a stop-and-yield on the near-side turn. That
+  Executive Summary. In the 2009 MUTCD it is a Standard, and a NO TURN ON RED sign is
+  the exception, to be considered under six conditions. Two of those conditions concern
+  pedestrians: an exclusive pedestrian phase, and an "unacceptable number" of conflicts with
+  them. [verified] Source: [MUTCD 2009](../../catalog/mutcd-2009.md) §4D.04 ¶03, §2B.54 ¶03;
+  see [the standard](../design-standard/mutcd-2009-no-turn-on-red.yml).
+  It turns a red light into a stop-and-yield on the near-side turn. That
   makes a [turn across a crosswalk](../maneuver/turn-across-crosswalk.yml) depend on the
   driver giving way at a moment when the signal is not stopping them. [inference] It is
   framed here for right-hand traffic. [inference]
