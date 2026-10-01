@@ -1,0 +1,41 @@
+class: jurisdiction
+label: France
+description: |
+  France, where Paris and Lyon counted cyclists with automatic counters while they built out
+  their cycle networks, which let one study test whether a new lane raised cycling on its
+  street. [verified] Source:
+  [Xiao et al. 2022](../../catalog/xiao-2022-paris-lyon-cycle-infrastructure-its.md) Methods.
+  No French design standard or traffic rule is held. Tagging a result with France records
+  where it was observed, not a rule that applies there. [inference]
+
+  **The two cities.** Both had "low cycling mode shares of approximately 3% before
+  interventions were introduced". [verified] Paris planned to grow its cycle lanes "from 730
+  to 1400 km" and Lyon "from 520 to 920 km". [verified] Paris also ran car-free days and low
+  emission zones. [verified] Source: Methods, Intervention. So a change on one Paris street
+  came with other city-wide pressures on driving. [inference]
+
+  **What the counts showed.** On the improved streets, mean daily counts rose by 694 (34.5%)
+  in Paris and 327 (24.5%) in Lyon. On the matched control streets they rose by 338 (14.7%)
+  and 92 (8.2%). [verified] Source: Results. With the pre-existing trends allowed for, the
+  pooled immediate change was 218 counts a day in Paris (95% CI −189 to 626) and 34 in Lyon
+  (−65 to 133). [verified] Source: Results. Neither interval excludes no effect. [inference]
+  The authors conclude that new lanes "may be necessary but not sufficient". [verified]
+  Source: Conclusions. Follow-up was six months, cut short by the confinement that began on
+  16 March 2020. [verified] Source: Methods, Data collection. Cycling was rising on control
+  streets too. A network-wide rise could hide a street-level effect, especially if riders on
+  the control streets used the new lanes for part of their trip. [inference] See
+  [cycle track](../design-element/cycle-track.yml).
+properties:
+  level: national
+  drives_on: right
+links:
+  - target: ../design-element/cycle-track.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../mechanism/separated-network-draws-micromobility-routes.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/xiao-2022-paris-lyon-cycle-infrastructure-its.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of
