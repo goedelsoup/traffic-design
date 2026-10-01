@@ -1,0 +1,40 @@
+class: finding
+label: Extreme heat and severe pedestrian crashes in California (Hsu et al. 2026)
+description: |
+  On days at the 99th percentile of local temperature, fatal and severe crashes in which a
+  pedestrian was struck were 1.43 times as likely as at the minimum-risk temperature (95% CI
+  1.18–1.74), across 177 California cities from 2012 to 2023 excluding 2020. [verified] For
+  cyclists the ratio was 2.31 (1.59–3.38), and for crashes between motor vehicles on the same
+  roadway 1.23 (1.06–1.43). [verified] Pedestrian crashes of all severities rose less, 1.17
+  (1.06–1.28). [verified] Source: [Hsu et al. 2026](../../catalog/hsu-2026.md) Table 1.
+  So heat is tied more to how badly pedestrians are hurt than to how often they are struck.
+  [inference]
+  Fatal and severe crashes at intersections rose 1.49 times (1.25–1.77), against 1.25
+  (1.11–1.41) elsewhere. [verified] The authors read this as heat bearing hardest where
+  attention and quick decisions are needed. [verified] That reading is plausible but untested;
+  no behavior was measured. [inference]
+  Extreme-heat days are rare, so the attributable share is small: about 0.2% of fatal and
+  severe pedestrian crashes, with a confidence interval of 0.05–0.33%. [verified] Source:
+  Table 1.
+properties:
+  method: cross-sectional
+  effect_value: 1.43
+  effect_unit: relative risk of a fatal or severe pedestrian-struck crash on a 99th-percentile-temperature day versus the minimum-risk temperature
+  conditions: |
+    177 California cities over 50,000 people; police-reported injury crashes (SWITRS), with
+    severity, fault and violation as coded by officers; daily mean temperature from PRISM at
+    800 m, weighted by population; two-day lag; precipitation adjusted; no traffic or
+    pedestrian volumes. The design is a time-stratified case-crossover, recorded here as
+    cross-sectional because the schema has no closer value. [inference] Pedestrian
+    involvement is the first object struck. [verified]
+  standing: verified
+links:
+  - target: ../performance-measure/pedestrian-vehicle-crash-frequency.yml
+    relationship: quantifies
+    claim_tag: inference
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/hsu-2026.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
