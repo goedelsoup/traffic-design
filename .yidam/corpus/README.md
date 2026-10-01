@@ -221,7 +221,7 @@ Sorted by: kind, then alphabetically.
 | [free-flow-speed-distribution.yml](flow-phenomenon/free-flow-speed-distribution.yml) | flow-phenomenon | Free-flow speed distribution on a street | 2 | 0v / 2i / 1o | — | 17 |
 | [pedestrian-counterflow-lanes.yml](flow-phenomenon/pedestrian-counterflow-lanes.yml) | flow-phenomenon | Lane formation and capacity loss in pedestrian counterflow | 5 | 15v / 7i / 3o | 0v / 1i / 0o | 70 |
 | [pedestrian-merge-congestion.yml](flow-phenomenon/pedestrian-merge-congestion.yml) | flow-phenomenon | Congestion before a pedestrian merge | 4 | 11v / 7i / 2o | 0v / 1i / 0o | 53 |
-| [pedestrian-speed-density-relation.yml](flow-phenomenon/pedestrian-speed-density-relation.yml) | flow-phenomenon | Pedestrian fundamental diagram | 9 | 13v / 7i / 2o | 0v / 1i / 0o | 79 |
+| [pedestrian-speed-density-relation.yml](flow-phenomenon/pedestrian-speed-density-relation.yml) | flow-phenomenon | Pedestrian fundamental diagram | 11 | 15v / 7i / 2o | 0v / 1i / 0o | 90 |
 | [roundabout-entry-queue.yml](flow-phenomenon/roundabout-entry-queue.yml) | flow-phenomenon | Roundabout entry queue | 5 | 3v / 1i / 0o | — | 28 |
 | [signal-queue-discharge.yml](flow-phenomenon/signal-queue-discharge.yml) | flow-phenomenon | Queue discharge at a signal | 3 | 16v / 6i / 1o | 0v / 1i / 0o | 51 |
 | [single-file-bicycle-flow-breakdown.yml](flow-phenomenon/single-file-bicycle-flow-breakdown.yml) | flow-phenomenon | Single-file bicycle flow breakdown | 4 | 6v / 11i / 3o | 0v / 1i / 0o | 61 |
@@ -316,6 +316,7 @@ Sorted by: kind, then alphabetically.
 | [pouw-2024-stair-speed-mixture.yml](model/pouw-2024-stair-speed-mixture.yml) | model | Pouw et al. two-Gaussian stair speed distribution | 6 | 3v / 1i / 1o | 0v / 3i / 0o | 35 |
 | [single-file-required-length.yml](model/single-file-required-length.yml) | model | Single-file required-length relation | 6 | 4v / 2i / 0o | 0v / 2i / 0o | 33 |
 | [social-force-model.yml](model/social-force-model.yml) | model | Social force model | 11 | 15v / 3i / 6o | 0v / 3i / 1o | 95 |
+| [weidmann-speed-density-function.yml](model/weidmann-speed-density-function.yml) | model | Weidmann's speed–density function | 8 | 12v / 5i / 0o | — | 57 |
 | [control-delay.yml](performance-measure/control-delay.yml) | performance-measure | Control delay | 5 | 5v / 2i / 1o | — | 37 |
 | [cyclist-injury-risk.yml](performance-measure/cyclist-injury-risk.yml) | performance-measure | Cyclist injury risk by route type | 2 | 2v / 1i / 0o | — | 22 |
 | [driver-yielding-rate.yml](performance-measure/driver-yielding-rate.yml) | performance-measure | Driver yielding rate | 3 | 2v / 1i / 0o | 0v / 1i / 0o | 23 |
