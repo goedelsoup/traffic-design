@@ -1,0 +1,33 @@
+class: design-standard
+label: MUTCD leading pedestrian interval
+description: |
+  The MUTCD allows a leading pedestrian interval at intersections with high pedestrian and
+  high conflicting turning volumes (Option). Guidance:
+  - it should be at least 3 s and timed so pedestrians can establish themselves ahead of
+    turning traffic;
+  - turns across the crosswalk during the interval should be considered for prohibition;
+  - the WALK minimum becomes the interval plus 7 s.
+
+  Pedestrian signal heads are mandatory (Standard) where the interval is used with all
+  conflicting movements stopped. [verified] Source:
+  [MUTCD 11th edition](../../catalog/mutcd-11th-2023.md) §4I.06 ¶19–24 and §4D.02.
+  The Option and Guidance parts are not mandatory; force is recorded as permissive because
+  the scheme itself may be used, not must. [inference]
+properties:
+  document: Manual on Uniform Traffic Control Devices, 11th edition (2023)
+  clause: Section 4I.06 ¶19–24; Section 4D.02 ¶02B
+  force: permissive
+links:
+  - target: ../control-scheme/leading-pedestrian-interval.yml
+    relationship: prescribes
+  - target: ../design-parameter/leading-pedestrian-interval-duration.yml
+    relationship: prescribes
+  - target: ../human-factor/walking-speed.yml
+    relationship: assumes
+    claim_tag: inference
+  - target: ../jurisdiction/united-states.yml
+    relationship: applies-in
+  - target: ../../catalog/mutcd-11th-2023.md
+    relationship: cites
+  - target: ../design-standard.ont.yml
+    relationship: instance-of

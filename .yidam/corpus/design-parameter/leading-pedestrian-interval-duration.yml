@@ -1,0 +1,32 @@
+class: design-parameter
+label: Leading pedestrian interval duration
+description: |
+  How long WALK is shown before conflicting vehicles get green. The MUTCD's guidance is at
+  least 3 s, and long enough to cross at least one lane or, at a large corner radius, to get
+  ahead of the turning traffic. It sets no maximum. [verified] Source:
+  [MUTCD 11th edition](../../catalog/mutcd-11th-2023.md) §4I.06 ¶22.
+  FHWA cites 3 to 7 s. [verified] Source: [FHWA PSC](../../catalog/fhwa-psc-lpi.md).
+  In practice, State College used 3 s ([Fayish and Gross](../../catalog/fayish-gross-2010.md))
+  and New York City "typically provides 7 s"
+  ([FHWA-HRT-18-044](../../catalog/fhwa-hrt-18-044.md)). [verified]
+  Whether a longer interval reduces crashes more has not been shown in the evidence read.
+  [open]
+properties:
+  symbol: LPI
+  unit: s
+  quantity_kind: time
+  typical_min: 3
+  typical_max: 7
+links:
+  - target: ../control-scheme/leading-pedestrian-interval.yml
+    relationship: parameter-of
+  - target: ../../catalog/mutcd-11th-2023.md
+    relationship: cites
+  - target: ../../catalog/fhwa-psc-lpi.md
+    relationship: cites
+  - target: ../../catalog/fayish-gross-2010.md
+    relationship: cites
+  - target: ../../catalog/fhwa-hrt-18-044.md
+    relationship: cites
+  - target: ../design-parameter.ont.yml
+    relationship: instance-of
