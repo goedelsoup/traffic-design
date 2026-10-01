@@ -14,6 +14,12 @@ description: |
   limit. [verified] Source: [FHWA-HOP-07-073](../../catalog/fhwa-hop-07-073.md) p. 6-1. How
   much of rain's 10–11% capacity loss is due to the wet surface, and how much to falling rain
   and lower visibility, is therefore [open]. See [precipitation](precipitation.yml).
+  In British injury collisions, 2021–2025, 11.0% of vehicles on a wet or damp surface skidded,
+  against 5.7% on a dry one. [verified] Source:
+  [STATS19 flooded surface](../../catalog/dft-stats19-2021-2025-flooded-surface.md). One vehicle
+  was involved in 33.2% of wet-surface collisions and 27.8% of dry ones. [verified] Standing
+  water is held as its own condition, the [flooded carriageway](flooded-carriageway.yml), where
+  42.9% skidded. [verified]
 properties:
   context_kind: surface-condition
 links:
@@ -22,6 +28,8 @@ links:
   - target: ../../catalog/teschke-2016.md
     relationship: cites
   - target: ../../catalog/fhwa-hop-07-073.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-flooded-surface.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
