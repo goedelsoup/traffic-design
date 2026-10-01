@@ -1,0 +1,69 @@
+---
+name: "Kesting, Treiber & Helbing 2007 — MOBIL: general lane-changing model for car-following models"
+description: "Defines lane-change incentive and safety criteria in terms of the accelerations a car-following model computes for the changing vehicle and its old and new followers, weighted by a politeness factor; simulated with the IDM on a two-lane road with an on-ramp. No empirical calibration. Read in full from the authors' preprint."
+type: paper
+obtained: true
+retrieved: 2026-10-01
+location:
+  - kind: url
+    value: https://mtreiber.de/publications/MOBIL_TRB.pdf
+    description: author-hosted preprint, revision dated 15 November 2006, as read (17 pages)
+  - kind: url
+    value: https://doi.org/10.3141/1999-10
+    description: publisher DOI of the published version, not read
+---
+
+A. Kesting, M. Treiber and D. Helbing, "General Lane-Changing Model MOBIL for Car-Following
+Models." *Transportation Research Record: Journal of the Transportation Research Board* 1999
+(2007) 86–94. Authors, title, journal, volume and pages are from Crossref. The text read is
+the authors' preprint, "Revision date: November 15, 2006" (title page); page numbers below
+are the preprint's.
+
+## What was read
+
+The whole preprint, pp. 1–17.
+
+- **Scope.** The model "describes the rational decision to change lanes and, therefore, only
+  deals with the operational decision process" (p. 3). "MOBIL is meant to represent only the
+  last 'operational' decision whether to immediately perform a lane change or not" (p. 16).
+- **Safety criterion.** After the change, the new follower's acceleration must satisfy
+  ã_n ≥ −b_safe (Eq. 2, p. 5). b_safe "should be well below the maximum possible
+  deceleration b_max, which is about 9 m/s² on dry road surfaces" (p. 6).
+- **Incentive criterion, symmetric rules.** ã_c − a_c + p(ã_n − a_n + ã_o − a_o) > Δa_th
+  (Eq. 3, p. 6), where c is the changing vehicle and n and o its new and old followers.
+  "The value of p can be interpreted as the degree of altruism" (p. 7). With p = 1 and
+  Δa_th = 0, a change happens only if it raises the summed accelerations of the three
+  vehicles — "'Minimizing Overall Braking Induced by Lane Changes' (MOBIL)" (pp. 4, 7).
+- **Asymmetric ('European') rules.** A keep-right bias Δa_bias is added, passing on the
+  right is barred unless speeds are below v_crit, "e.g., v_crit = 60 km/h" (pp. 7–8, Eqs.
+  5–7).
+- **Parameters (Table 1, p. 10).** Politeness factor p "0 ...1"; changing threshold
+  Δa_th 0.1 m/s²; maximum safe deceleration b_safe 4 m/s²; bias Δa_bias 0.3 m/s².
+- **Simulation (pp. 9–13).** IDM with T = 1.2 s, a = 1.5 m/s², b = 2 m/s², s0 = 2 m; cars
+  v0 = 120 km/h and trucks 80 km/h, each ±20%; 20% trucks. Two-lane road 10 km long, inflow
+  1000 vehicles/h/lane, on-ramp at 7.5 km with 500 vehicles/h and a 300 m merging length.
+  "If a lane change is favorable and safe, the lane change is performed immediately and the
+  transition from the present lane to the target lane is neglected" (p. 9).
+- **Results.** Within about 500 m of the on-ramp, changes to the left lane rose "by
+  approximately a factor of 4" (p. 10). The peak lane-changing rate lies at 10–15
+  vehicles/km/lane; "For p = 0, the maximum lane-changing rate is about 1100/h/km (1400/h/km)
+  for symmetric (asymmetric) rules. For p = 1, the maximum lane-changing rate is only 600
+  (450) vehicles/h/km approximately" (pp. 12–13). At high density "There are still about
+  100–200 lane changes per hour and kilometer. This agrees with the findings in Sparmann
+  (1978)" (p. 13). Under symmetric rules, p = 1 "increases the mean speed of both lanes for
+  traffic densities of about ρ ≤ 20 /km/lane" (p. 14). Raising Δa_th from 0.1 to 0.3 m/s²
+  cut the peak by about 100/h/km; b_safe had negligible influence (p. 13).
+- **Validation.** "research into empirical justification and model calibration and
+  validation is the next step using highly resolved trajectory data" (p. 15).
+
+## Defects noticed
+
+- This is the preprint, not the published version; differences between the two are not
+  known.
+- Several equation cross-references print as "(??)" (pp. 6, 7, 8).
+- "1 km/lane < ρ < 10/km/lane" (p. 12) has a unit slip; 1/km/lane is meant.
+- The lane-change rates are simulation outputs of one parameter set on one road layout; no
+  observed rate is compared except the one-line agreement with Sparmann (1978), which was
+  not read.
+- The change is instantaneous, so the model says nothing about lane-change duration or the
+  lateral movement. (Reader's inference, from p. 9.)

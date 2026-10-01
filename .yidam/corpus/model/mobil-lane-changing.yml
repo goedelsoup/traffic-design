@@ -1,0 +1,52 @@
+class: model
+label: MOBIL lane-changing model
+description: |
+  Kesting, Treiber and Helbing's rule for when a simulated vehicle changes lane. It sits on
+  top of any car-following model and only decides "whether to immediately perform a lane
+  change or not"; route-driven and preparatory behaviour are outside it. [verified] Source:
+  [Kesting, Treiber & Helbing 2007](../../catalog/kesting-treiber-helbing-2007-mobil.md)
+  pp. 3, 16. It is the lane-change counterpart of the
+  [Intelligent Driver Model](intelligent-driver-model.yml), which was the car-following
+  model in its own simulations. [verified] Source: p. 9.
+  Its distinctive term is the politeness factor p, which weighs the braking a change forces
+  on the followers against the changer's own gain. [verified] Source: pp. 6–7. In the
+  authors' two-lane simulation with an on-ramp, the peak lane-changing rate was about
+  1,100 per hour-km at p = 0 and about 600 at p = 1, under symmetric rules. [verified]
+  Source: pp. 12–13. Under the same rules, p = 1 raised mean speed in both lanes up to about
+  20 vehicles/km/lane. [verified] Source: p. 14. So in the model, with symmetric
+  rules, fewer and more considerate lane changes move traffic faster. [inference] Whether real drivers' politeness is near 0,
+  near 1, or spread across that range is [open]; the authors call calibration against
+  trajectory data "the next step". [verified] Source: p. 15.
+  The change itself is instantaneous: "the transition from the present lane to the target
+  lane is neglected". [verified] Source: p. 9. So the model cannot represent how long a
+  [freeway lane change](../maneuver/freeway-lane-change.yml) occupies two lanes. [inference]
+  On a section with ramps in Milan, 51.9% of vehicles changed lane and 27.1% more than once.
+  [verified] Source:
+  [Chaudhari, Treiber & Okhrin 2025](../../catalog/chaudhari-treiber-okhrin-2025-mitra.md)
+  Descriptive Aspects. The simulation reports changes per hour-km, not shares of vehicles.
+  [verified] So the two cannot be set against each other without the trajectory files.
+  [inference]
+properties:
+  model_family: microscopic-simulation
+  formulation: |
+    A vehicle c considers the adjacent lane, with n its new follower there and o its old
+    follower in the present lane. All accelerations come from the underlying car-following
+    model; a tilde marks the value after the prospective change.
+    Safety: ã_n ≥ −b_safe.
+    Incentive (symmetric rules): ã_c − a_c + p (ã_n − a_n + ã_o − a_o) > Δa_th.
+    With asymmetric (keep-right) rules, a bias Δa_bias is subtracted from the threshold for
+    changes to the right lane and added for changes to the left, and the follower in the
+    right lane is ignored.
+    Values used with the IDM: p from 0 to 1, Δa_th = 0.1 m/s², b_safe = 4 m/s²,
+    Δa_bias = 0.3 m/s² (Table 1).
+links:
+  - target: ../performance-measure/operating-speed.yml
+    relationship: predicts
+    claim_tag: verified
+    source: kesting-treiber-helbing-2007-mobil
+  - target: ../../catalog/kesting-treiber-helbing-2007-mobil.md
+    relationship: cites
+  - target: ../../catalog/chaudhari-treiber-okhrin-2025-mitra.md
+    relationship: cites
+  - target: ../model.ont.yml
+    relationship: instance-of
