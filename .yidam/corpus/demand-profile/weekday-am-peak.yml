@@ -1,0 +1,28 @@
+class: demand-profile
+label: Weekday morning peak hour
+description: |
+  The busiest hour of a weekday morning at an urban intersection. Its traffic is mostly
+  commuting, and it is peakier within the hour than the evening peak. [verified] Across 726
+  morning counts at US intersections, mostly weekday counts from 2005–2006, the peak hour
+  factor had a median of 0.87 and a mean of 0.85. The evening peak's were 0.92 and 0.90.
+  The authors report that "The a.m. peak period has a greater spread and a lower peak PHF than
+  the p.m. peak period", and attribute this to "commuter trips" in the morning against a
+  wider trip mix in the evening. [verified] Source:
+  [NCHRP Report 599](../../catalog/nchrp-599.md) Table 19, pp.49–50.
+  A median of 0.87 means the busiest quarter hour carries about 29% of the hour's volume,
+  against about 27% in the evening. [inference] So an hourly volume that a signal handles in
+  the evening can still overload it for one quarter hour in the morning. [inference] The
+  report keeps 0.92 as the single default for entering volumes above 1,000 vehicles and only
+  notes that morning factors are likely lower. [verified] The pages read give no typical
+  morning volume, so none is recorded here. [verified] Arrivals are recorded as platooned, as
+  for the evening peak, on the assumption that upstream signals release them. [inference]
+properties:
+  period: peak-hour
+  arrival_pattern: platooned
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: composed-of
+  - target: ../../catalog/nchrp-599.md
+    relationship: cites
+  - target: ../demand-profile.ont.yml
+    relationship: instance-of
