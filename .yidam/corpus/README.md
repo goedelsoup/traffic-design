@@ -438,8 +438,9 @@ Sorted by: kind, then alphabetically.
 | [signalized-intersection-evening-peak.yml](scenario/signalized-intersection-evening-peak.yml) | scenario | Signalized intersection in the evening peak after dark | 10 | 1v / 3i / 2o | — | 45 |
 | [snowy-commuter-footway.yml](scenario/snowy-commuter-footway.yml) | scenario | A city-centre footway through a Nordic winter | 6 | 10v / 6i / 3o | — | 54 |
 | [station-platform-evacuation.yml](scenario/station-platform-evacuation.yml) | scenario | Station platform evacuation | 9 | 1v / 5i / 2o | — | 47 |
+| [tractor-turning-off-as-a-motorcyclist-overtakes-its-queue.yml](scenario/tractor-turning-off-as-a-motorcyclist-overtakes-its-queue.yml) | scenario | Tractor turning off a 60 mph rural road as a motorcyclist overtakes its queue | 9 | 9v / 13i / 2o | 0v / 1i / 0o | 75 |
 | [zebra-crossing-on-a-lit-street-after-dark.yml](scenario/zebra-crossing-on-a-lit-street-after-dark.yml) | scenario | Zebra crossing on a lit 20 or 30 mph street, after dark | 9 | 6v / 8i / 1o | — | 58 |
-| [agricultural-vehicle.yml](vehicle-type/agricultural-vehicle.yml) | vehicle-type | Agricultural vehicle (tractor and farm machinery on the public road) | 8 | 12v / 10i / 2o | — | 62 |
+| [agricultural-vehicle.yml](vehicle-type/agricultural-vehicle.yml) | vehicle-type | Agricultural vehicle (tractor and farm machinery on the public road) | 9 | 13v / 11i / 2o | — | 69 |
 | [automated-driving-system-vehicle.yml](vehicle-type/automated-driving-system-vehicle.yml) | vehicle-type | Automated driving system vehicle | 5 | 8v / 6i / 1o | 0v / 2i / 0o | 44 |
 | [battery-electric-car.yml](vehicle-type/battery-electric-car.yml) | vehicle-type | Battery electric car | 5 | 11v / 3i / 1o | — | 44 |
 | [cargo-bicycle.yml](vehicle-type/cargo-bicycle.yml) | vehicle-type | Cargo bicycle | 3 | 12v / 7i / 2o | 0v / 1i / 0o | 51 |

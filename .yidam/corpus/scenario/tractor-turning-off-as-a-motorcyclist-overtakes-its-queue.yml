@@ -1,0 +1,75 @@
+class: scenario
+label: Tractor turning off a 60 mph rural road as a motorcyclist overtakes its queue
+description: |
+  A spring or summer daytime on a two-lane rural road with a 60 mph limit. A tractor with
+  cars queued behind it slows to turn right into a field entrance. A motorcyclist comes up
+  behind the queue and overtakes it on the offside. The tractor starts its turn across the
+  rider's path. [inference] The case is built from British police data, where the turn is
+  coded right and the overtaking offside. Its geometry is the vehicle turning towards the side
+  the overtakers pass on. [inference]
+properties:
+  prediction: |
+    **It is a recurring fatal case, not a freak.** In Great Britain in 2021–2025, police
+    recorded 391 collisions on 60 mph roads in which one vehicle was turning right while a
+    motorcycle was overtaking a moving vehicle on its offside. An agricultural vehicle was the
+    one turning in 36 of them. [verified] Source:
+    [STATS19 agricultural vehicles](../../catalog/dft-stats19-2021-2025-agricultural-vehicles.md),
+    the section on turning while a motorcycle overtook. That is about 9% of the collisions.
+    [inference] Yet 8 of the 32 fatal ones had an agricultural vehicle turning. Those 8
+    killed 8 people, all motorcyclists. [verified] So a death occurred in 22% of the collisions where the
+    turner was a farm vehicle, against 7% (24 of 355) for the rest. [inference] Eight deaths
+    over five years are few, and the gap could shrink or grow with another five. [inference]
+    In the wider set of 144 collisions where an agricultural vehicle turned right as any vehicle
+    overtook, the farm vehicle was first struck on its offside in 105. [verified] Source: the
+    same catalog entry. So the overtaker usually hits the side the tractor is turning towards,
+    not its rear. [inference]
+
+    **Why the outcome is worse is not shown by these data.** The records hold no speeds, no
+    vehicle sizes and no indicator use. [verified] Source: the catalog entry's defects. Two
+    readings fit. A rider overtaking a slow queue is travelling much faster than a rider
+    overtaking a car, so closing speed is high. [inference] A tractor or trailer side is
+    high and rigid, so a rider strikes it rather than glancing off. [inference] Neither is
+    tested in this corpus, so the cause of the higher fatal share is [open]. See
+    [overtaking on a two-lane road](../interaction/two-lane-overtaking.yml) and the
+    [agricultural vehicle](../vehicle-type/agricultural-vehicle.yml).
+
+    **The season follows the riders more than the harvest.** Of the 52 collisions in which an
+    agricultural vehicle turned while a motorcycle overtook, 39 fell between April and
+    September. [verified] Source: the same catalog entry. That is 75%. [inference] On rural
+    roads, April to September hold 69% of the sum of monthly motorcycle traffic indices.
+    [inference] Source:
+    [TRA0305 traffic by month](../../catalog/dft-tra0305-traffic-by-month.md), whose rural
+    motorcycle index runs from 41.8 in January to 158 in June. [verified] The two shares
+    are close, so the 52 roughly track how much riding there is. [inference] They do not
+    peak in August as farm collisions as a whole do (242 against 94 in January). [verified]
+    Source: the agricultural catalog entry's month row. With 52 events, though, the
+    monthly shape is noisy. [inference] See the
+    [motorcycle riding season](../demand-profile/motorcycle-riding-season.yml).
+    130 of the 144 turn-and-overtake collisions happened in daylight. [verified] So this is a
+    daytime case. Nothing in it calls for lighting or night conspicuity. [inference]
+
+    **What would change it is [open] in this corpus.** No source read tested a ban on
+    overtaking at field entrances, a farm-access warning sign, an escort vehicle, or a
+    tractor-mounted turn signal. Nothing counts farm turns or overtakes, so the risk per
+    turn cannot be computed. [verified] Source: the catalog entry's defects.
+  basis: hypothetical
+links:
+  - target: ../facility/two-lane-rural-road.yml
+    relationship: configures
+  - target: ../demand-profile/motorcycle-riding-season.yml
+    relationship: loaded-by
+    claim_tag: inference
+  - target: ../vehicle-type/agricultural-vehicle.yml
+    relationship: related-to
+  - target: ../road-user-type/motorcyclist.yml
+    relationship: related-to
+  - target: ../interaction/two-lane-overtaking.yml
+    relationship: related-to
+  - target: ../maneuver/far-side-turn-across-oncoming.yml
+    relationship: related-to
+  - target: ../../catalog/dft-stats19-2021-2025-agricultural-vehicles.md
+    relationship: cites
+  - target: ../../catalog/dft-tra0305-traffic-by-month.md
+    relationship: cites
+  - target: ../scenario.ont.yml
+    relationship: instance-of

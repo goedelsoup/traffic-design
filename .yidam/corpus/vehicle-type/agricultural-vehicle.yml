@@ -36,6 +36,11 @@ description: |
   signalled or seen. [verified] Source: the catalog entry's defects. See
   [overtaking on a two-lane road](../interaction/two-lane-overtaking.yml) and the
   [turn across oncoming traffic](../maneuver/far-side-turn-across-oncoming.yml).
+  On 60 mph roads, 391 collisions had one vehicle turning right while a motorcycle overtook a
+  moving vehicle. An agricultural vehicle was the one turning in 36 of them, but in 8 of the
+  32 fatal ones. [verified] Source: the catalog entry's section on motorcycle overtakers.
+  That is 22% fatal against 7% for other turning vehicles, on eight deaths. [inference] See
+  [the scenario](../scenario/tractor-turning-off-as-a-motorcyclist-overtakes-its-queue.yml).
 
   **What these data cannot show.** No mass, length, width or speed is recorded, and the guide
   does not define the class, so the vehicle's dimensions are [open] here. [verified] Source:
@@ -58,5 +63,7 @@ links:
     relationship: related-to
   - target: ../../catalog/dft-stats19-2021-2025-agricultural-vehicles.md
     relationship: cites
+  - target: ../scenario/tractor-turning-off-as-a-motorcyclist-overtakes-its-queue.yml
+    relationship: related-to
   - target: ../vehicle-type.ont.yml
     relationship: instance-of
