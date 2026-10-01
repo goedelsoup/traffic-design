@@ -30,6 +30,16 @@ description: |
   The data cover passenger cars only, by day, on freeways. [verified] Source: §6, §7. The study
   did not observe pedestrians or cyclists. [verified] How urban work zones change how they
   move is [open].
+  A lane closure also changes where drivers merge. Under late merge signing, drivers keep to
+  the closing lane up to the taper and take turns there; see
+  [late merge at a lane closure](../maneuver/late-merge-at-lane-closure.yml). In simulation it
+  raised throughput through a 3-to-1 closure from 1,154 to 1,285 vph. [verified] At the one
+  field site, a 2-to-1 arterial closure with about 6.4% heavy vehicles, throughput did not
+  change significantly, and turn-taking "was not adopted as readily by motorists as had been
+  hoped". [verified] Source:
+  [Beacher et al. 2004](../../catalog/beacher-2004-late-merge-work-zone.md) Tables 30 and 38,
+  pp. 41, 45. So which merge rule suits a closure depends on how many lanes close and how
+  many trucks use it. [inference]
   For pedestrians the corpus has guidance but no observation. Inclusive Mobility asks that a
   walkway put in the carriageway during works be at least 1200 mm wide, and never under
   1000 mm clear of barrier feet, and that footways beside scaffolding keep 1200 mm in lightly
@@ -60,6 +70,12 @@ links:
   - target: ../design-standard/mutcd-temporary-pedestrian-route.yml
     relationship: related-to
   - target: ../../catalog/mathew-2022-work-zone-speed-enforcement.md
+    relationship: cites
+  - target: ../maneuver/late-merge-at-lane-closure.yml
+    relationship: related-to
+    claim_tag: verified
+    source: beacher-2004-late-merge-work-zone
+  - target: ../../catalog/beacher-2004-late-merge-work-zone.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of

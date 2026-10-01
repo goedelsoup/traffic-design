@@ -1,0 +1,84 @@
+class: maneuver
+label: Late merge (zipper merge) at a lane closure
+description: |
+  Where a lane is closed, drivers in the closing lane stay in it up to the merge point and
+  then take turns with the open lane. The usual alternative is to leave the closing lane as
+  soon as the closure is signed. [inference] In one report's words, "drivers are instructed to
+  use all lanes to the merge point and then take turns proceeding through the work zone".
+  [verified] Source:
+  [Beacher et al. 2004](../../catalog/beacher-2004-late-merge-work-zone.md) Abstract.
+
+  **Why it is proposed.** Under conventional signing, the very nature of lane closures "tends
+  to separate drivers into two camps": those who leave the closed lane early and those who
+  stay in it to pass the queue. [verified] Some truck drivers answer by straddling both lanes,
+  which "may actually reduce the throughput at the merge point". [verified] Source: p. 12. The
+  late merge turns the second camp's behavior into the rule, so the closed lane stores queue
+  instead of standing empty. [inference]
+
+  **What happens to throughput.** In VISSIM simulations with turn-taking set to near-full
+  compliance, a 3-to-1 closure carried 1,285 vph under the late merge against 1,154 vph under
+  conventional signing. [verified] That is about 11% more. [inference] A 2-to-1 closure
+  carried 1,274 against 1,269 vph, a difference that was not significant (Sig. 0.48).
+  [verified] Source: Tables 28–31. For 2-to-1 closures, throughput was lower with the late
+  merge when trucks were few and higher when they were many. [verified] Source: p. 32. The
+  authors' reading is that cars fill the gaps that open in front of slowly accelerating
+  trucks. [verified] Source: p. 53. So the gain depends on the vehicle mix, and on how many
+  lanes close, more than on the signing itself. [inference]
+
+  **What drivers did in the field.** At one Virginia arterial closure in 2003, the share of
+  vehicles in the closed lane rose from 33.7% under conventional signs to 38.8% under late
+  merge signs, a significant change. [verified] Source: Tables 36–37. But "turn-taking
+  behavior was not adopted as readily by motorists as had been hoped", and "lane straddling
+  was still prevalent, especially by trucks". [verified] Source: p. 45. Throughput did not
+  change significantly (Sig. 0.54), and time in queue did not differ significantly between
+  the two treatments. [verified] Source: Tables 38–39, p. 50. The site had about 6.4% heavy
+  vehicles, three traffic signals and access points in the queue. [verified] Source: p. 41.
+  So the one field test is a poor stand-in for a freeway, and it fits the simulations'
+  finding that few trucks means little gain. [inference]
+
+  **Safety.** In the advance warning area there were two crashes in 35 days under
+  conventional signs and two in 51 days under the late merge. [verified] Source: p. 52. That
+  is too few to compare. [inference] Whether the late merge reduces merge conflicts or crashes
+  is [open]; the authors could not run the planned conflict study. [verified] Source: p. 52.
+
+  **What the earlier studies claim.** As the report summarises it, a Nebraska study of a
+  2-to-1 closure found 75% fewer forced merges and 1,730 against 1,460 pcph of throughput.
+  [verified] Source: p. 16. Those studies were not read here, and the report itself finds "A
+  superior method is not readily apparent". [verified] Source: p. 17.
+
+  **What a designer can take from this.** The late merge is most likely to help where
+  several lanes close to one, or trucks are many, and congestion is regular. [inference] The
+  report's guidelines limit it in 2-to-1 and 3-to-2 closures to more than 20% heavy vehicles.
+  [verified] Source: p. 54. Its Conclusions give 10% instead; see the catalog's defects.
+  [verified] Whether drivers take turns as the simulations assume is the open question, and
+  the one field site suggests they often do not. [inference]
+properties:
+  maneuver_kind: merge
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: performed-by
+    claim_tag: verified
+    source: beacher-2004-late-merge-work-zone
+  - target: ../design-element/travel-lane.yml
+    relationship: enabled-by
+    claim_tag: inference
+  - target: ../context/active-work-zone.yml
+    relationship: related-to
+    claim_tag: verified
+    source: beacher-2004-late-merge-work-zone
+  - target: ../facility/freeway-lane-drop.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../flow-phenomenon/bottleneck-capacity-drop.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../vehicle-type/tractor-semitrailer.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: freeway-lane-change.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/beacher-2004-late-merge-work-zone.md
+    relationship: cites
+  - target: ../maneuver.ont.yml
+    relationship: instance-of

@@ -40,7 +40,7 @@ Sorted by: kind, then alphabetically.
 | [speed-choice.yml](behavior/speed-choice.yml) | behavior | Driver speed choice | 7 | 4v / 7i / 2o | — | 47 |
 | [stop-go-decision-at-yellow.yml](behavior/stop-go-decision-at-yellow.yml) | behavior | Stop-or-go decision at yellow onset | 3 | 0v / 2i / 0o | — | 16 |
 | [walking-direction-along-carriageway.yml](behavior/walking-direction-along-carriageway.yml) | behavior | Which way a pedestrian faces when walking along the carriageway | 10 | 12v / 13i / 1o | 1v / 3i / 0o | 80 |
-| [active-work-zone.yml](context/active-work-zone.yml) | context | Active road work zone | 6 | 13v / 5i / 2o | 1v / 0i / 0o | 65 |
+| [active-work-zone.yml](context/active-work-zone.yml) | context | Active road work zone | 8 | 15v / 6i / 2o | 2v / 0i / 0o | 81 |
 | [child-protection-zone.yml](context/child-protection-zone.yml) | context | Child protection zone (school zone) | 7 | 7v / 9i / 1o | 0v / 3i / 0o | 63 |
 | [clock-change-transition.yml](context/clock-change-transition.yml) | context | Clock change between standard and daylight saving time | 6 | 11v / 6i / 1o | 0v / 2i / 0o | 57 |
 | [darkness.yml](context/darkness.yml) | context | Darkness | 18 | 11v / 14i / 1o | — | 115 |
@@ -357,6 +357,7 @@ Sorted by: kind, then alphabetically.
 | [filtering-past-stationary-traffic.yml](maneuver/filtering-past-stationary-traffic.yml) | maneuver | Filtering past stationary traffic | 12 | 13v / 8i / 2o | 2v / 3i / 0o | 83 |
 | [freeway-lane-change.yml](maneuver/freeway-lane-change.yml) | maneuver | Freeway lane change | 7 | 9v / 6i / 2o | 2v / 1i / 0o | 60 |
 | [going-ahead-on-a-bend.yml](maneuver/going-ahead-on-a-bend.yml) | maneuver | Going ahead on a bend | 9 | 13v / 17i / 2o | 0v / 1i / 0o | 84 |
+| [late-merge-at-lane-closure.yml](maneuver/late-merge-at-lane-closure.yml) | maneuver | Late merge (zipper merge) at a lane closure | 9 | 17v / 8i / 1o | 2v / 5i / 0o | 84 |
 | [moving-off-from-rest.yml](maneuver/moving-off-from-rest.yml) | maneuver | Moving off from rest | 13 | 10v / 13i / 2o | 1v / 1i / 0o | 77 |
 | [overtake-cyclist.yml](maneuver/overtake-cyclist.yml) | maneuver | Overtake a cyclist | 4 | 3v / 1i / 0o | — | 21 |
 | [proceed-through-on-yellow.yml](maneuver/proceed-through-on-yellow.yml) | maneuver | Proceeding through on yellow | 6 | 2v / 1i / 0o | — | 24 |
