@@ -1,0 +1,72 @@
+class: scenario
+label: Sixty older adults leaving a day-centre room by one 750 mm door
+description: |
+  A common room at a non-residential day centre holds 60 older adults. Under England's building
+  guidance that needs one exit at least 750 mm clear. The alarm sounds and everyone leaves by
+  that door. The question is how long the door holds them up, and whether the guidance width
+  is tight for an older crowd. [inference]
+properties:
+  prediction: |
+    **What the guidance gives.** A day centre falls in purpose group 5, assembly and
+    recreation. A common room is counted at 1.0 m² per person, so a 60 m² room holds 60.
+    [verified] Up to 60 people need one exit, at least 750 mm clear when the door is open.
+    [verified] Source:
+    [Approved Document B volume 2](../../catalog/mhclg-approved-document-b-volume-2-2019-2026.md),
+    Tables 2.2, 2.3 and D1, and D4. See
+    [the width standard](../design-standard/adb-volume-2-escape-route-and-exit-width.yml).
+
+    **Flow through the door.** Older volunteers aged 52–81 passing openings narrower than
+    1.2 m gave a fitted flow of J = 2.18b − 0.30 people a second. [verified] Source:
+    [Ren et al. 2019](../../catalog/ren-2019-elderly-pedestrians-bottlenecks.md) §3.4. At
+    0.75 m that is about 1.34 a second, so 60 people pass in about 45 s once they are queued.
+    [inference] At 850 mm it is about 39 s, and at 1050 mm about 30 s. [inference] Widening
+    the door from 750 to 1050 mm thus saves about 15 s of door time. [inference]
+    At 0.7 and 0.8 m, older walkers took 0.19 and 0.13 s longer per passage than a young group.
+    [verified] Source: §3.2. Over 60 people that is roughly 8–12 s, so a young crowd would clear
+    the same door in about 35 s. [inference] The age cost is real but small beside the
+    building guidance's own 2.5-minute stair yardstick. [inference]
+
+    **Where it can go wrong.** 750 mm sits just above the 0.7 m at which the older volunteers
+    showed a separate waiting phase, each moving only when the one ahead did. [verified] Source:
+    §3.5. Narrower openings also had longer clogs. [verified] Source: §3.4, Table 2. A door
+    whose clear width falls short of 750 mm, from ironmongery or a leaf that will not open
+    fully, would push the group into that regime. [inference]
+    The fitted line comes from one run per width. [verified] Source: Ren catalog, Defects.
+    Whether any of the volunteers used walking aids is not recorded in what was read. [open] A day
+    centre will include people with frames, sticks and wheelchairs, and staff helping them.
+    [inference] For them the time to reach the door and to get through it is not measured by
+    any source held. [open] So 45 s is a lower bound for the door, not an evacuation time.
+    [inference] Approved Document B says widths may need to be increased to meet Approved
+    Document M, which has not been read. [verified]
+
+    **What a designer can take from it.** For a mobile older group, 750 mm is not the limit on
+    getting out. [inference] The risks are a door that is narrower in use than on the drawing,
+    and occupants whose movement the bottleneck data do not include. [inference] See
+    [lane formation in a bottleneck](../flow-phenomenon/bottleneck-lane-formation.yml) and
+    [egress width as a bottleneck](../mechanism/egress-width-bottleneck.yml).
+  basis: hypothetical
+links:
+  - target: ../demand-profile/evacuation-surge.yml
+    relationship: loaded-by
+  - target: ../context/emergency-evacuation.yml
+    relationship: under
+  - target: ../performance-measure/specific-flow.yml
+    relationship: evaluated-by
+    claim_tag: inference
+  - target: ../design-standard/adb-volume-2-escape-route-and-exit-width.yml
+    relationship: checked-against
+  - target: ../road-user-type/older-pedestrian.yml
+    relationship: related-to
+  - target: ../flow-phenomenon/bottleneck-lane-formation.yml
+    relationship: related-to
+  - target: ../mechanism/egress-width-bottleneck.yml
+    relationship: related-to
+  - target: ../road-user-type/wheelchair-user.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/mhclg-approved-document-b-volume-2-2019-2026.md
+    relationship: cites
+  - target: ../../catalog/ren-2019-elderly-pedestrians-bottlenecks.md
+    relationship: cites
+  - target: ../scenario.ont.yml
+    relationship: instance-of
