@@ -1,0 +1,46 @@
+class: human-factor
+label: Hazard perception
+description: |
+  A driver's ability to spot, early, a road user who is about to come into conflict with
+  them. It comes before [perception-reaction time](perception-reaction-time.yml): that clock
+  starts when a hazard is recognised, while hazard perception sets when recognition happens.
+  [inference] It is measured with video clips filmed from the driver's seat, timing a tap from
+  "the first point the road user involved in the conflict could be identified" to the
+  response. [verified] Source:
+  [Wood et al. 2021](../../catalog/wood-2021-hazard-perception-eye-disease.md) Methods.
+  It slows with eye disease. Among 217 Australian drivers aged 65 and over, those with eye
+  disease responded in 6.61 s on average against 5.88 s for those with normal vision, a
+  0.73 s difference that held after adjusting for age (P = 0.012). [verified] Drivers with
+  glaucoma were slowest, at 7.07 s, and the only subgroup significantly slower than controls;
+  those with cataract (6.39 s) and AMD (6.32 s) were slower, but not
+  significantly. [verified] Source: Results and
+  Table 2.
+  Motion sensitivity predicted response time best, more than visual acuity or the visual
+  field. [verified] Source: Results. So a test of acuity alone would miss much of the
+  deficit. [inference] Together, motion sensitivity, age and
+  visual field explained only 17% of the variance. [verified] Source: Results.
+  The authors convert the 0.73 s into "an estimated 16-meter longer stopping distance for a
+  driver traveling at 80 km/hr". [verified] Source: Discussion. That is just 0.73 s times
+  22.2 m/s, so it assumes the delay passes straight into braking. [inference] At 30 mph
+  (13.4 m/s) the same delay is about 10 m. [inference]
+  An [older driver](../road-user-type/older-driver.yml) with glaucoma is the case this bears
+  on most. [inference] The test is not a crash measure: the
+  clips were dimmer than daylight, the screen narrower than the windscreen, and no crashes
+  were recorded in the sample. [verified] Source: Discussion. Whether a faster hazard
+  response lowers crashes in older drivers, and whether training holds on the road, is
+  [open].
+properties:
+  factor_kind: cognitive
+  unit: s
+links:
+  - target: ../road-user-type/older-driver.yml
+    relationship: constrains
+    claim_tag: inference
+  - target: ../../catalog/wood-2021-hazard-perception-eye-disease.md
+    relationship: cites
+  - target: perception-reaction-time.yml
+    relationship: related-to
+  - target: disability-glare.yml
+    relationship: related-to
+  - target: ../human-factor.ont.yml
+    relationship: instance-of
