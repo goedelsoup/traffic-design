@@ -67,6 +67,14 @@ PMC PDF route returned an HTML challenge page, as for Jacobsen 2003, and neither
 - **Fatal crashes** (§7.3.1, p.7-14). The source is a review of the 46 US roundabout fatal
   crashes from 2005 to 2013: "Eighty-five (85) percent of fatal crashes at roundabouts
   involved a vehicle striking a fixed object (76 percent were vehicles hitting the curb)."
+  Exhibit 7.13 (p.7-15) gives "Percent of Fatal Crashes" at roundabouts in 2005–2013 against
+  other intersections in 2012:
+  - single-vehicle 83 against 33;
+  - struck fixed object 85 against 11;
+  - motorcycle involved 46 against 23;
+  - speed cited 57 against 20;
+  - impaired driving cited 52 against 21;
+  - pedestrian involved 0 against 16.
 - **Pedestrians and bicyclists** (§7.3.2 and Exhibit 7.14, p.7-15). The prose and the
   exhibit disagree.
   - The prose says the shares are "0.4 percent for bicyclists and 1.1 percent for
