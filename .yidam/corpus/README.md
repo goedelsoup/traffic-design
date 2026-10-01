@@ -138,7 +138,7 @@ Sorted by: kind, then alphabetically.
 | [cycle-lane-width.yml](design-parameter/cycle-lane-width.yml) | design-parameter | Cycle lane width | 5 | 6v / 5i / 2o | 0v / 1i / 0o | 50 |
 | [entry-path-radius.yml](design-parameter/entry-path-radius.yml) | design-parameter | Roundabout entry path radius (R1) | 3 | 2v / 2i / 0o | — | 23 |
 | [footway-clear-width.yml](design-parameter/footway-clear-width.yml) | design-parameter | Footway clear width | 9 | 10v / 5i / 3o | — | 70 |
-| [horizontal-curve-radius.yml](design-parameter/horizontal-curve-radius.yml) | design-parameter | Horizontal curve radius | 5 | 6v / 5i / 1o | 0v / 1i / 0o | 43 |
+| [horizontal-curve-radius.yml](design-parameter/horizontal-curve-radius.yml) | design-parameter | Horizontal curve radius | 7 | 6v / 7i / 1o | 0v / 1i / 0o | 54 |
 | [hump-height.yml](design-parameter/hump-height.yml) | design-parameter | Hump height | 2 | 0v / 2i / 0o | — | 18 |
 | [intersection-sight-distance.yml](design-parameter/intersection-sight-distance.yml) | design-parameter | Intersection sight distance (junction visibility splay) | 14 | 13v / 11i / 2o | — | 99 |
 | [kerb-height.yml](design-parameter/kerb-height.yml) | design-parameter | Kerb height | 6 | 6v / 7i / 2o | — | 55 |
@@ -340,6 +340,7 @@ Sorted by: kind, then alphabetically.
 | [far-side-turn-across-oncoming.yml](maneuver/far-side-turn-across-oncoming.yml) | maneuver | Far-side turn across oncoming traffic | 6 | 8v / 6i / 2o | 1v / 1i / 0o | 58 |
 | [filtering-past-stationary-traffic.yml](maneuver/filtering-past-stationary-traffic.yml) | maneuver | Filtering past stationary traffic | 12 | 13v / 8i / 2o | 2v / 3i / 0o | 83 |
 | [freeway-lane-change.yml](maneuver/freeway-lane-change.yml) | maneuver | Freeway lane change | 7 | 9v / 6i / 2o | 2v / 1i / 0o | 60 |
+| [going-ahead-on-a-bend.yml](maneuver/going-ahead-on-a-bend.yml) | maneuver | Going ahead on a bend | 9 | 13v / 17i / 2o | 0v / 1i / 0o | 84 |
 | [moving-off-from-rest.yml](maneuver/moving-off-from-rest.yml) | maneuver | Moving off from rest | 13 | 10v / 13i / 2o | 1v / 1i / 0o | 77 |
 | [overtake-cyclist.yml](maneuver/overtake-cyclist.yml) | maneuver | Overtake a cyclist | 4 | 3v / 1i / 0o | — | 21 |
 | [proceed-through-on-yellow.yml](maneuver/proceed-through-on-yellow.yml) | maneuver | Proceeding through on yellow | 6 | 2v / 1i / 0o | — | 24 |

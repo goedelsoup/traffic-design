@@ -1,0 +1,84 @@
+class: maneuver
+label: Going ahead on a bend
+description: |
+  Following the road through a horizontal curve without turning off it. The vehicle must
+  slow to a speed the bend's radius allows and hold its lane while it turns. If it is too
+  fast, it drifts to the outside of the curve. [inference] On a bend towards the driver's own
+  side of the road (a left-hand bend where traffic keeps left), the outside is the opposing
+  lane. On a bend the other way, the outside is the verge. [inference] See
+  [horizontal curve radius](../design-parameter/horizontal-curve-radius.yml).
+
+  **How often it ends in a crash, in one country's data.** British police coded 14,863
+  vehicles in injury collisions as going ahead on a left-hand bend in 2021–2023, and 16,910
+  on a right-hand bend. 262,385 were going ahead otherwise. [verified] Source:
+  [STATS19 vehicles on bends](../../catalog/dft-stats19-2021-2023-vehicles-going-ahead-on-bends.md).
+  Great Britain keeps left. [verified] Source: the catalog entry's defects. Of the vehicles
+  on bends, 546 and 612 were in fatal collisions. [verified] That is 3.7% and 3.6%, against
+  1.9% for other going-ahead vehicles. [inference] The killed-or-serious shares were 35.2%,
+  34.0% and 25.1%. [inference] Bend vehicles were twice as often in a single-vehicle
+  collision: 33.2% on left-hand bends, 37.0% on right-hand bends, 18.4% otherwise.
+  [inference] Two-thirds of bend vehicles crashed on rural roads, against 37.1% of the rest.
+  [inference] Nothing counts vehicles through bends, so these are mixes of crashes, not risks.
+  [verified] Source: the catalog entry's defects.
+
+  **They leave the road on the outside of the curve.** Of vehicles that left the carriageway
+  on a left-hand bend, 2,651 went off to the offside and 2,133 to the nearside. On a
+  right-hand bend it was 4,601 nearside and 1,462 offside. [verified] So 55% of left-hand bend
+  run-offs went to the offside, and 76% of right-hand bend run-offs to the nearside.
+  [inference] With traffic keeping left, both are the outside of the curve. [inference]
+  Of the offside run-offs on left-hand bends, 140 of 2,651 were in fatal collisions.
+  [verified] That is 5.3%, the highest of the four groups. [inference] Nearside run-offs on right-hand bends were close,
+  at 228 of 4,601. [verified] Skidding was coded for 26.2% of vehicles
+  on left-hand bends and 23.6% on right-hand bends, against 8.9% otherwise. [inference] Trees
+  were hit 754 and 1,039 times. [verified]
+
+  **Running wide meets oncoming traffic.** In two-vehicle collisions, both vehicles were
+  first struck at the front for 41.6% of left-hand bend vehicles and 39.7% of right-hand bend
+  vehicles. Elsewhere it was 21.2%. [inference] Of those front-to-front collisions on
+  left-hand bends, 185 of 3,482 were fatal. [verified] That is 5.3%, against 2.7% for other
+  going-ahead front-to-front collisions. [inference] Front-to-front is a proxy for head-on,
+  and the other vehicle's direction was not checked. [verified] Source: the catalog entry's
+  defects.
+
+  **Motorcyclists on the bend towards their own side.** Motorcycles were 14.4% of
+  left-hand bend vehicles and 11.2% of right-hand ones, against 9.6% elsewhere. [inference]
+  On left-hand bends 878 of 2,139 motorcycles were in single-vehicle collisions (41%). On
+  right-hand bends it was 1,039 of 1,897 (55%). [verified] So on the left-hand bend, where the
+  outside is the opposing lane, a rider's crash more often involved another vehicle.
+  [inference] Of motorcycles on left-hand bends, 146 were in fatal collisions (6.8%), against
+  2.6% elsewhere. [inference] Whether riders run wide over the centre line, or oncoming
+  drivers cut the corner, the data do not say. [open] See
+  [motorcyclist](../road-user-type/motorcyclist.yml).
+
+  **Conditions.** Wet or damp surfaces were recorded for 30.9% and 32.1% of bend vehicles,
+  against 23.9% elsewhere. Darkness without lit street lights was recorded for 14.8% and
+  16.3%, against 6.4%. [inference] Rural roads are less often lit, so darkness and bend share
+  a cause. [inference] See [wet surface](../context/wet-surface.yml) and
+  [darkness](../context/darkness.yml).
+
+  **What is not known here.** No radius, superelevation, sight distance or chevron sign is
+  recorded with these crashes. [verified] Source: the catalog entry's defects. So how much a
+  tighter bend, a warning sign or a centre-line rumble strip changes them is [open] in this
+  corpus. The 2024 coding no longer separates bends from other going ahead. [verified]
+properties:
+  maneuver_kind: through
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: performed-by
+  - target: ../road-user-type/motorcyclist.yml
+    relationship: performed-by
+  - target: ../design-element/travel-lane.yml
+    relationship: enabled-by
+    claim_tag: inference
+  - target: ../design-parameter/horizontal-curve-radius.yml
+    relationship: related-to
+  - target: ../facility/two-lane-rural-road.yml
+    relationship: related-to
+  - target: ../context/wet-surface.yml
+    relationship: related-to
+  - target: ../context/darkness.yml
+    relationship: related-to
+  - target: ../../catalog/dft-stats19-2021-2023-vehicles-going-ahead-on-bends.md
+    relationship: cites
+  - target: ../maneuver.ont.yml
+    relationship: instance-of
