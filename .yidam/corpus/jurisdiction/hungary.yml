@@ -1,0 +1,15 @@
+class: jurisdiction
+label: Hungary
+description: |
+  Hungary, where a shopping-mall video used to calibrate the social force model was recorded,
+  in Budapest. [verified] Source: [Johansson et al. 2007](../../catalog/johansson-helbing-shukla-2007.md)
+  p.3. No Hungarian design standard is held. Tagging a result with Hungary records where the
+  walkers were filmed, not a rule that applies there. [inference]
+properties:
+  level: national
+  drives_on: right
+links:
+  - target: ../../catalog/johansson-helbing-shukla-2007.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

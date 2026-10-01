@@ -1,0 +1,48 @@
+class: finding
+label: Johansson et al. 2007 — social force parameters fitted to video trajectories are poorly identified
+description: |
+  Johansson, Helbing and Shukla fitted social force interaction parameters to tracked
+  pedestrians. The videos showed an escalator entrance and exit, a shopping mall in Budapest,
+  and a crossing experiment with students. [verified] Each tracked walker was simulated for
+  1.5 s among the others and scored by the relative error of its position. 0 would be a perfect
+  match. [verified] The best specification scored −0.39. With no social forces, assuming
+  constant velocity, the score was −0.66. [verified] Source:
+  [Johansson et al. 2007](../../catalog/johansson-helbing-shukla-2007.md) pp.5–6, 10.
+  Three results limit what the fit settles [verified]:
+  - "a broad range of parameter combinations of A and B ... performed almost equally well",
+    while the anisotropy λ was pinned at 0.11 ± 0.07 (p.10);
+  - the remaining error is "mainly caused by the heterogeneity of pedestrian behaviors", and
+    extra speed-dependent parameters helped little (p.10);
+  - walkers responded only to what lay within about 180° in front (p.11).
+
+  The authors call simulations useful for planning "if properly calibrated", and say
+  calibration results transfer between places "only with care", because maximum flow and
+  density depend on the body-size distribution. [verified] pp.16–17.
+  The fit is in-sample: the same videos set and score the parameters. [inference] The model
+  fitted leaves out contact forces, so it says nothing about crush or clogging. [inference]
+  The 180° range and λ near 0.1 sit close to the 1995 values of 200° and a weight of 0.5
+  outside it, but the two parameterisations differ. Treating them as the same is [inference].
+properties:
+  method: naturalistic
+  effect_value: -0.39
+  effect_unit: fitness, mean relative position error over 1.5 s (0 = perfect; −0.66 with no social forces)
+  conditions: |
+    Three videos from Budapest and Stuttgart: an escalator entrance and exit, a shopping mall,
+    and a student crossing experiment. In at least the first two, walkers did not know they
+    were recorded. [verified] The interaction strength fitted from trajectories decays
+    exponentially with distance (A = 0.53, B = 1.0). [verified] The parameters were also
+    fitted to Weidmann's fundamental diagram, without contact forces. [verified] The
+    arXiv preprint was read, not the published version. [verified]
+  standing: verified
+links:
+  - target: ../mechanism/density-limits-walking-speed.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../../catalog/johansson-helbing-shukla-2007.md
+    relationship: cites
+  - target: ../jurisdiction/hungary.yml
+    relationship: observed-in
+  - target: ../jurisdiction/germany.yml
+    relationship: observed-in
+  - target: ../finding.ont.yml
+    relationship: instance-of
