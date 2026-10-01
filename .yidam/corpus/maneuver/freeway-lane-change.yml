@@ -31,7 +31,7 @@ description: |
   **When it goes wrong.** In Great Britain, 2021–2025, police recorded 6,216 injury
   collisions between exactly two vehicles in which one was changing lane and the other going
   ahead from the same direction. Motorways held 1,429 of them, and in 557 of those the
-  changer was a goods vehicle over 3.5 tonnes. [verified] Source:
+  changer was a goods vehicle over 3.5 tonnes or of unknown weight. [verified] Source:
   [STATS19, lane-change collisions](../../catalog/dft-stats19-2021-2025-lane-change-collisions.md).
   See [lane changer meets a vehicle going ahead](../interaction/lane-change-sideswipe-conflict.yml).
   The data count crashes, not lane changes, so they say nothing of risk per lane change.
