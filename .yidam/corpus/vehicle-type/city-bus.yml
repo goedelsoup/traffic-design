@@ -1,0 +1,36 @@
+class: vehicle-type
+label: City bus
+description: |
+  A bus run on fixed urban routes by a transit operator, stopping often along arterial
+  streets. Intercity and school buses are other vehicles in this sense, since their routes,
+  loads and stops differ. [inference]
+  On ten Montreal arterial bus routes, police-reported injuries in 2001–2010 were set against
+  passenger-kilometres by city bus and by car. Per 100 million passenger-kilometres, car
+  travel injured 22.4 pedestrians and 7.4 cyclists, and city bus travel 5.4 pedestrians and
+  1.4 cyclists. [verified] Source:
+  [Morency et al. 2018](../../catalog/morency-2018-bus-vs-car-injury.md) Table 1. The car to
+  bus rate ratio was 4.1 (95% CI 3.5–4.9) for pedestrians, 5.3 (3.8–7.6) for cyclists and
+  3.7 (3.4–4.0) for vehicle occupants. [verified] Source: Results. For severe or fatal
+  pedestrian injuries it was 3.9 (2.3–6.99). [verified]
+  That is a comparison per person carried, not per vehicle. [inference] Car occupancy was
+  taken as 1.23, so a car-kilometre carried about 28 pedestrian injuries per 100 million.
+  [inference] At 5.4 per 100 million passenger-kilometres, a bus-kilometre would match that
+  with about five people aboard, and would exceed it with more. [inference] The paper gives no
+  bus vehicle-kilometres or average loads. [verified] So whether a bus, kilometre for
+  kilometre, is more or less dangerous to the people around it than a car is [open]. What
+  the study does show is that moving a trip from car to bus lowered the expected injuries to
+  pedestrians and cyclists on these routes. [inference]
+  The routes were chosen for having the most bus injuries, and bus and car injury rates moved
+  together across them (r = 0.89). [verified] Source: Methods; Results. The authors read the
+  correlation as shared street factors such as lanes, speed and intersection density.
+  [verified] Source: Discussion. Which features of a corridor set the rate is [open].
+  A city bus is driven by a professional [driver](../road-user-type/driver.yml) and carries
+  standing passengers. [inference]
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: carries
+    claim_tag: inference
+  - target: ../../catalog/morency-2018-bus-vs-car-injury.md
+    relationship: cites
+  - target: ../vehicle-type.ont.yml
+    relationship: instance-of
