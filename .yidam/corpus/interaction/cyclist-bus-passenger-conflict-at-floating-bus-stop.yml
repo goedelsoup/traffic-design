@@ -27,9 +27,16 @@ description: |
   crossing in a carriageway, 41% of cyclists meeting a pedestrian did not yield; see the
   [cyclist–pedestrian conflict at a zebra crossing](cyclist-pedestrian-zebra-conflict.yml).
   [verified] Source: [Nassereddine 2025](../../catalog/nassereddine-2025.md) Table 3. A bus stop crossing adds a surge of alighting passengers, who leave the bus
-  together and may not look before stepping onto the track. [inference] How often cyclists
-  yield at floating bus stop crossings, and whether the conflict produces more injuries than
-  the bus–cyclist conflict it replaces, are [open] in the sources read.
+  together and may not look before stepping onto the track. [inference]
+  Video at six London bus stop bypasses gives a first measure. At the crossing, cyclists gave
+  way in 33% of interactions with an unmarked raised crossing and 40% with a zebra, by a loose
+  definition that counts any slowing or swerve. [verified] Source:
+  [TRL PPR854](../../catalog/trl-2018-ppr854-bus-stop-bypass-video.md) §2.4. Over both
+  phases there were 30 near misses or worse, one of them a collision. [verified] Source:
+  Table 2. That is among 7,056 sampled cyclists, 588 per site in each phase. [inference] Inattention, companions, a cyclist approaching from
+  behind and a crowd at the flag were the factors judged. [verified] Source: Table 3. See the
+  [bus stop bypass](../facility/bus-stop-bypass.yml). Whether the conflict produces more
+  injuries than the bus–cyclist conflict it replaces is still [open] in the sources read.
 properties:
   interaction_type: crossing
   is_conflict: depends
@@ -46,5 +53,9 @@ links:
     relationship: cites
   - target: ../../catalog/nassereddine-2025.md
     relationship: cites
+  - target: ../../catalog/trl-2018-ppr854-bus-stop-bypass-video.md
+    relationship: cites
+  - target: ../facility/bus-stop-bypass.yml
+    relationship: related-to
   - target: ../interaction.ont.yml
     relationship: instance-of
