@@ -93,6 +93,7 @@ Sorted by: kind, then alphabetically.
 | [freeway-weekday-pm-peak.yml](demand-profile/freeway-weekday-pm-peak.yml) | demand-profile | Freeway weekday evening peak hour | 3 | 7v / 8i / 1o | — | 40 |
 | [high-street-retail-footfall.yml](demand-profile/high-street-retail-footfall.yml) | demand-profile | Pedestrian footfall on a city-centre high street, by hour and day of week | 6 | 8v / 11i / 3o | 0v / 1i / 0o | 66 |
 | [indian-arterial-mixed-traffic.yml](demand-profile/indian-arterial-mixed-traffic.yml) | demand-profile | Mixed motor traffic on an Indian urban arterial, weekday daytime | 5 | 6v / 3i / 1o | — | 33 |
+| [motorcycle-riding-season.yml](demand-profile/motorcycle-riding-season.yml) | demand-profile | Motorcycle riding season (summer peak, winter trough) | 7 | 8v / 13i / 2o | 1v / 0i / 0o | 62 |
 | [new-years-eve-midnight-dispersal.yml](demand-profile/new-years-eve-midnight-dispersal.yml) | demand-profile | Pedestrian dispersal after midnight on New Year's Eve, at a city riverfront | 6 | 1v / 17i / 3o | — | 71 |
 | [recreational-path-cycling-season.yml](demand-profile/recreational-path-cycling-season.yml) | demand-profile | Recreational path cycling across the week and season | 3 | 13v / 5i / 2o | 1v / 0i / 0o | 48 |
 | [saturday-midday-peak.yml](demand-profile/saturday-midday-peak.yml) | demand-profile | Saturday midday peak | 6 | 6v / 7i / 1o | 0v / 1i / 0o | 45 |
@@ -411,7 +412,7 @@ Sorted by: kind, then alphabetically.
 | [horse-rider.yml](road-user-type/horse-rider.yml) | road-user-type | Horse rider or handler | 2 | 11v / 5i / 2o | — | 40 |
 | [mobility-scooter-rider.yml](road-user-type/mobility-scooter-rider.yml) | road-user-type | Mobility scooter rider | 8 | 11v / 8i / 1o | 0v / 1i / 0o | 56 |
 | [motorcycle-delivery-rider.yml](road-user-type/motorcycle-delivery-rider.yml) | road-user-type | Motorcycle delivery rider | 4 | 9v / 6i / 3o | 1v / 0i / 0o | 51 |
-| [motorcyclist.yml](road-user-type/motorcyclist.yml) | road-user-type | Motorcyclist (rider of a motorized two-wheeler) | 8 | 8v / 5i / 3o | 0v / 1i / 0o | 57 |
+| [motorcyclist.yml](road-user-type/motorcyclist.yml) | road-user-type | Motorcyclist (rider of a motorized two-wheeler) | 11 | 9v / 6i / 3o | 0v / 1i / 0o | 70 |
 | [older-cyclist.yml](road-user-type/older-cyclist.yml) | road-user-type | Older cyclist | 6 | 7v / 7i / 1o | 0v / 3i / 0o | 44 |
 | [older-driver.yml](road-user-type/older-driver.yml) | road-user-type | Older driver | 12 | 12v / 9i / 1o | 0v / 2i / 0o | 80 |
 | [older-pedestrian.yml](road-user-type/older-pedestrian.yml) | road-user-type | Older pedestrian | 11 | 14v / 9i / 2o | 0v / 1i / 0o | 81 |

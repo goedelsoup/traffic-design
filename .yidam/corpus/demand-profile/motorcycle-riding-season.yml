@@ -1,0 +1,62 @@
+class: demand-profile
+label: Motorcycle riding season (summer peak, winter trough)
+description: |
+  Motorcycle traffic through the year, in a climate where riding is seasonal. [inference]
+  Most traffic changes little from month to month, but motorcycles nearly vanish in winter and
+  crowd the roads in summer, most of all on rural roads. [inference] A design checked against
+  annual average traffic misses that swing. [inference]
+
+  **The traffic.** On Great Britain's rural roads in 2021 to 2025, average daily motorcycle
+  traffic was at index 41.8 in January and 158 in June, where 100 is the 5-year average for
+  motorcycles on rural roads. Cars and taxis on the same roads ran from 84.4 to 106.6.
+  [verified] Source:
+  [DfT TRA0305](../../catalog/dft-tra0305-traffic-by-month.md), 2021 to 2025 rows. That is a
+  3.8-fold swing for motorcycles against 1.26-fold for cars. [inference] On urban roads the
+  motorcycle index ran from 67 in January to 130.2 in June, and on motorways from 44.4 to
+  165.3. [verified] So a June design day on a rural road carries about 1.6 times the
+  motorcycles that the annual average implies. [inference] The table gives indices only, so
+  how many motorcycles that is cannot be read from it. [verified] Source: the catalog entry's
+  defects.
+
+  **Casualties follow the traffic.** In British police data for the same years, motorcyclist
+  casualties in rural collisions ran from 1,028 in December and 1,050 in January to 3,159 in
+  August and 3,097 in June. [verified] Source:
+  [STATS19 motorcyclists by month](../../catalog/dft-stats19-2021-2025-motorcyclists-by-month.md).
+  Dividing each month's share of casualties by its share of motorcycle traffic, weighted by
+  days in the month, gives 0.93 to 1.19 on rural roads. [inference] So on rural roads the
+  casualty count rises and falls almost in step with the riding, and most of the seasonal
+  swing in casualties is a swing in exposure. [inference] The rate is a little higher in
+  winter and lower in May and July. [inference] On all roads it runs from 0.86 in July to 1.30
+  in November. [inference]
+
+  **Deaths do not follow as closely.** Motorcyclist deaths on all roads, set against motorcycle
+  traffic the same way, run from 0.59 in February to 1.30 in August. [inference] They came to
+  57 in January and 249 in August. [verified] So in summer, deaths rise faster than riding,
+  while injuries rise a little slower. [inference] Why is [open] here: faster leisure riding on
+  rural roads, different riders, or both, would fit. [inference] 1,233 of the 1,701
+  motorcyclists killed were in rural collisions. [verified] That is 72%. [inference]
+
+  **Limits.** The traffic table's urban and rural split follows the ONS classification, and
+  STATS19 may draw the line differently. [verified] Source: the catalog entries' defects.
+  Month carries weather, daylight and holidays together, and these data do not separate them.
+  [verified] Nothing here counts riders, so whether the summer rider is a different person from
+  the winter rider is [open].
+properties:
+  period: daily
+links:
+  - target: ../road-user-type/motorcyclist.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: dft-tra0305-traffic-by-month
+  - target: ../vehicle-type/motorized-two-wheeler.yml
+    relationship: related-to
+  - target: ../facility/two-lane-rural-road.yml
+    relationship: related-to
+  - target: recreational-path-cycling-season.yml
+    relationship: related-to
+  - target: ../../catalog/dft-tra0305-traffic-by-month.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-motorcyclists-by-month.md
+    relationship: cites
+  - target: ../demand-profile.ont.yml
+    relationship: instance-of

@@ -35,6 +35,13 @@ description: |
   [STATS19 motorcycles overtaking stationary vehicles](../../catalog/dft-stats19-2021-2025-motorcycle-overtaking-stationary.md).
   Those collisions were less often killed-or-serious than when the rider was going ahead:
   30.1% against 38.8%. [verified]
+  Riding is seasonal. On Great Britain's rural roads in 2021 to 2025, motorcycle traffic ran
+  from index 41.8 in January to 158 in June, and motorcyclist casualties in rural collisions
+  from 1,050 to 3,097. [verified] Sources:
+  [DfT TRA0305](../../catalog/dft-tra0305-traffic-by-month.md);
+  [STATS19 motorcyclists by month](../../catalog/dft-stats19-2021-2025-motorcyclists-by-month.md).
+  So injuries track the riding, while deaths run ahead of it in summer. [inference] See the
+  [motorcycle riding season](../demand-profile/motorcycle-riding-season.yml).
 properties:
   protection: unprotected
 links:
@@ -53,5 +60,11 @@ links:
     relationship: related-to
   - target: ../../catalog/dft-stats19-2021-2025-motorcycle-overtaking-stationary.md
     relationship: cites
+  - target: ../../catalog/dft-tra0305-traffic-by-month.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-motorcyclists-by-month.md
+    relationship: cites
+  - target: ../demand-profile/motorcycle-riding-season.yml
+    relationship: related-to
   - target: ../road-user-type.ont.yml
     relationship: instance-of
