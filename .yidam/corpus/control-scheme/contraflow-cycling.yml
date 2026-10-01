@@ -59,6 +59,13 @@ description: |
   The authors' claim that contraflow is safe rests on their 2023 study, which was not
   obtained. [verified] Whether contraflow lowers or raises risk per kilometre ridden is [open]
   here.
+  National crash records do not help yet. On urban one-way streets in Great Britain,
+  2021–2025, cyclists were 2,673 of 12,551 casualties. [verified] Source:
+  [STATS19, urban one-way streets](../../catalog/dft-stats19-2021-2025-urban-one-way-streets.md).
+  That is 21.3%, against 16.1% on urban single carriageways. [inference] The records do not
+  say whether a rider was going with or against the flow, nor whether the street allowed
+  contraflow cycling. [verified] Source: the catalog entry's defects. See
+  [urban one-way street](../facility/one-way-street.yml).
 properties:
   control_type: flow-direction
   right_of_way: |
@@ -77,6 +84,10 @@ links:
   - target: ../../catalog/tait-2024-contraflow-cycling-volumes-london.md
     relationship: cites
   - target: ../../catalog/dft-2020-ltn-1-20-cycle-infrastructure-design.md
+    relationship: cites
+  - target: ../facility/one-way-street.yml
+    relationship: related-to
+  - target: ../../catalog/dft-stats19-2021-2025-urban-one-way-streets.md
     relationship: cites
   - target: ../control-scheme.ont.yml
     relationship: instance-of
