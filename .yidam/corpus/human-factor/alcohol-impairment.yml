@@ -33,8 +33,15 @@ description: |
   the 2.4 cm criterion on a 1987 calibration and on older crash studies that were not read.
   [verified] Source: Jongen 2017, Introduction. The test covers only "automated driving".
   Decisions, gap judgement and interaction with other road users were not measured.
-  [verified] Source: Jongen 2018 §4. How alcohol changes those, and what it does to
-  pedestrians and cyclists who have been drinking, is [open] here.
+  [verified] Source: Jongen 2018 §4. How alcohol changes those is [open] here.
+  On the pedestrian side the corpus holds counts, not effects. In 30% of US crashes that
+  killed a pedestrian in 2023, the pedestrian killed was at .08 g/dL or more, against 16% with
+  a driver at that level. [verified] Source:
+  [NHTSA 813 727](../../catalog/nhtsa-813727.md) Table 4. See the
+  [alcohol-impaired pedestrian](../road-user-type/alcohol-impaired-pedestrian.yml). Those are
+  shares of deaths with no exposure, so they do not measure impairment. [inference] What
+  alcohol does to a walker's gap judgement or balance, and to cyclists who have been
+  drinking, is [open] here.
   Sleep loss moves the same measure. After a night without sleep, SDLP on a real motorway rose
   from 15.1 to 18.2 cm in 24 drivers. [verified] Source:
   [Sprajcer et al. 2023](../../catalog/sprajcer-2023-prior-sleep-driving.md) Table 1, citing
@@ -65,5 +72,9 @@ links:
     relationship: cites
   - target: ../../catalog/le-foll-2026-cannabis-edibles-driving.md
     relationship: cites
+  - target: ../../catalog/nhtsa-813727.md
+    relationship: cites
+  - target: ../road-user-type/alcohol-impaired-pedestrian.yml
+    relationship: related-to
   - target: ../human-factor.ont.yml
     relationship: instance-of
