@@ -56,6 +56,12 @@ description: |
   Results and Table 2. So a school crossing placed on the road network's direct line may miss
   the footpath the children actually use. [inference] See
   [child school route choice](../behavior/child-school-route-choice.yml).
+  On the footway, several wheeled robots "could reach all body parts" of a small child, where
+  in an adult the hull strikes the lower leg. [verified] In crash tests a 60 kg service robot
+  at 3.1 m/s gave a 15 kg child dummy a 32.4% probability of serious chest injury, against no
+  significant risk at 1.5 m/s. [verified] Source:
+  [Paez-Granados and Billard 2022](../../catalog/paez-granados-2022-service-robot-crash-tests.md)
+  Results; Methods. See [sidewalk service robot](../vehicle-type/sidewalk-service-robot.yml).
 properties:
   protection: unprotected
 links:
@@ -79,6 +85,10 @@ links:
   - target: ../vehicle-type/school-bus.yml
     relationship: related-to
   - target: ../../catalog/nhtsa-813819.md
+    relationship: cites
+  - target: ../vehicle-type/sidewalk-service-robot.yml
+    relationship: related-to
+  - target: ../../catalog/paez-granados-2022-service-robot-crash-tests.md
     relationship: cites
   - target: ../road-user-type.ont.yml
     relationship: instance-of
