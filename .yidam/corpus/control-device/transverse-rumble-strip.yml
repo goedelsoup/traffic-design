@@ -1,0 +1,45 @@
+class: control-device
+label: Transverse rumble strip
+description: |
+  A panel of shallow grooves milled across a travel lane, or raised strips laid across it,
+  which a vehicle's tyres strike to produce noise and vibration in the cab. It warns a driver
+  who may be inattentive, drowsy or speeding of a stop, a work zone or a sharp curve ahead.
+  [verified] Source:
+  [Sallam et al. 2026](../../catalog/sallam-2026-transverse-rumble-strip-noise.md) Background.
+  Unlike a sign, it reaches a driver who is not looking, through touch and hearing rather
+  than sight. [inference] Its target is therefore a lapse of attention, the state described
+  under [driver sleep loss](../human-factor/driver-sleep-loss.yml), rather than a gap in
+  knowledge of the rule. [inference]
+
+  **What it does to the cab.** The working criterion is an in-vehicle noise increase of 3 to
+  15 dBA above ambient, recommended by NCHRP. [verified] On US-45 in Illinois, 13 vehicles
+  struck five milled designs at 50 mph (80.5 km/h). Mean in-cab increases were 11.9 dBA for the
+  traditional design, 9.8 for a shorter panel, 11.6 for angled strips, 10.3 for staggered
+  strips and 7.9 for a sinusoidal profile. [verified] Source: Sallam et al. 2026, Table 1. The
+  signal depends strongly on the vehicle. Under the traditional design a compact sedan rose
+  by 18.4 dBA, above the criterion, and a medium box truck by only 4.8. [verified] Table 1. So
+  a device tuned to alert a heavy-vehicle driver will be loud in a small car, and one tuned
+  for a small car may barely register in a large truck. [inference]
+
+  **What it does to the roadside.** The same strikes raised noise 7.62 m from the lane by a
+  mean of 9.9 dBA under the traditional design and 2.3 dBA under the sinusoidal one. The
+  shorter, angled and staggered designs fell between, at 7.5–8.2 dBA. [verified] Source:
+  Table 2. The sinusoidal design's smooth profile removes the impact of tyre on groove edge.
+  But it gave the medium box truck 2.2 dBA and the semi-trailer 2.7 dBA in the cab, below the
+  3 dBA minimum, and the authors do not recommend it where heavy trucks are common.
+  [verified] Source: Table 1 and Discussion. Noise outside and alerting inside therefore trade
+  against each other through the same groove geometry. [inference]
+
+  **What it does to behaviour.** The speed reductions of 1–5 mph and crash-rate reductions of
+  20–30% before intersections that the paper cites were not measured in it. [verified]
+  Source: Background. Whether a quieter design keeps the speed and crash effect of the
+  traditional one is [open]. So is whether drivers habituate to strips they cross every day.
+  [open]
+properties:
+  device_kind: marking
+  modality: multimodal
+links:
+  - target: ../../catalog/sallam-2026-transverse-rumble-strip-noise.md
+    relationship: cites
+  - target: ../control-device.ont.yml
+    relationship: instance-of
