@@ -27,6 +27,13 @@ description: |
   2.5 s adequate. [verified] That added second is carried over from a driver study, not
   measured on cyclists, so the unexpected-hazard value for cyclists is still unmeasured.
   [inference]
+  Phone use lengthens it. Young drivers expecting a lead car to stop braked after 0.88 s
+  driving only, and after 1.14–1.18 s while texting or reading posts. [verified] Source:
+  [McNabb and Gray 2016](../../catalog/mcnabb-gray-2016-smartphone-driving.md) Results; see
+  [smartphone distraction](driver-phone-distraction.yml). So a distracted driver facing an
+  expected event already sits near the 1.33 s 85th percentile measured at yellow onset.
+  [inference] Whether the design values cover a distracted driver facing an unexpected hazard
+  is [open].
   The standards also differ in assumed deceleration (0.25 g, 0.45 g, 11.2 ft/s²). The
   reaction time accounts for most, but not all, of the difference in their sight distances.
   [inference]
@@ -48,6 +55,8 @@ links:
   - target: ../../catalog/nchrp-731.md
     relationship: cites
   - target: ../../catalog/fhwa-hrt-04-103.md
+    relationship: cites
+  - target: ../../catalog/mcnabb-gray-2016-smartphone-driving.md
     relationship: cites
   - target: ../human-factor.ont.yml
     relationship: instance-of

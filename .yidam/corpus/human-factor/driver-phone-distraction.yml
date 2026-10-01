@@ -1,0 +1,42 @@
+class: human-factor
+label: Driver distraction by smartphone use
+description: |
+  The slowing of a driver's response to the road while they read or write on a phone. It is
+  attention given to the phone, so it is not only eyes off the road. [inference] It adds to
+  [perception-reaction time](perception-reaction-time.yml) rather than replacing it.
+  [inference]
+  In a car-following simulator task, 18 drivers aged 18–22 followed a lead car at 55–65 mph
+  that made unpredictable full stops. Their mean brake reaction time was 0.88 s driving only,
+  1.14 s while texting and 1.18 s while reading text-only Facebook posts. [verified] Source:
+  [McNabb and Gray 2016](../../catalog/mcnabb-gray-2016-smartphone-driving.md) Methods;
+  Results, BRT. That is 0.26–0.30 s more. [inference] At 60 mph a driver covers about 7–8 m
+  in that time before braking. [inference] Headway also varied more, 0.26 against 0.23.
+  [verified] Source: Results, TH variability.
+  Scrolling images on Instagram (0.89 s) or exchanging Snapchat images (0.95 s) did not
+  significantly lengthen it. Total glance time on the phone was similar in all four tasks,
+  122–146 s per track. [verified] Source: Results. Each track took 6–7 minutes, so drivers
+  looked at the phone for about 30–40% of the drive in every task. [inference] So the
+  slowing tracked what the driver was reading, not how long they looked away. [inference]
+  Whether image tasks are actually safe is [open]: the sample was 18 people, and a
+  non-significant difference is not evidence of none.
+  The figures are a floor. The drivers knew the lead car would stop, and the authors expect
+  slower responses in real driving. [verified] Source: Discussion. The baseline was always
+  driven first, so practice and fatigue are mixed into the comparison. [verified] Source:
+  Procedure. The paper cites a meta-analysis of 33 studies giving a mean 0.25 s increase for
+  phone conversation; that review was not read. [verified] Source: Introduction.
+properties:
+  factor_kind: cognitive
+  unit: s
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: constrains
+    claim_tag: verified
+    source: mcnabb-gray-2016-smartphone-driving
+  - target: ../behavior/car-following.yml
+    relationship: constrains
+    claim_tag: verified
+    source: mcnabb-gray-2016-smartphone-driving
+  - target: ../../catalog/mcnabb-gray-2016-smartphone-driving.md
+    relationship: cites
+  - target: ../human-factor.ont.yml
+    relationship: instance-of
