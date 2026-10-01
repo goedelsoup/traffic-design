@@ -1,0 +1,46 @@
+class: human-factor
+label: Cannabis impairment of lane keeping
+description: |
+  How THC degrades a driver's control of where the vehicle sits in the lane, measured, as for
+  [alcohol](alcohol-impairment.yml), by the standard deviation of lateral position (SDLP).
+  [inference]
+  In a double-blind, placebo-controlled crossover trial, 40 adults who used cannabis at least
+  weekly ate gummies with 0, 2, 10 or 20 mg of THC and drove a rural road in a simulator 2
+  and 5 hours later. [verified] Source:
+  [Le Foll et al. 2026](../../catalog/le-foll-2026-cannabis-edibles-driving.md) Methods,
+  Results. Against placebo, SDLP rose by 3.3 cm (95% CI 2.4–4.3) at 20 mg and 2.0 cm
+  (1.0–2.9) at 10 mg. At 2 mg the rise of 0.7 cm was not significant (P = .16). [verified]
+  Source: Primary Outcome. The effect did not differ between 2 and 5 hours. [verified]
+  The authors cite 2.4 cm as the SDLP change equivalent to a blood alcohol concentration of
+  0.05%. [verified] Source: Discussion, citing a study not read. So 20 mg sat above that
+  criterion and 10 mg below it. [inference] The alcohol figure comes from on-road driving and
+  this one from a simulator, so the comparison is a scale, not an equivalence. [inference]
+  Mean speed did not change. Speed variability rose at 20 mg by 0.47 km/h, and reaction time
+  to a stop sign rose by 0.034 s at 20 mg. [verified] Source: Secondary Driving Simulator
+  Outcomes. A 0.034 s delay at 50 km/h adds under half a metre to the stopping distance.
+  [inference] So for this dose range the hazard shown is weaving more than slowed braking.
+  [inference] By the next day, only maximum speed differed. [verified] Source: Residual
+  Effects.
+  Blood THC is a poor marker after eating it. Mean whole-blood THC peaked at 1.6 ng/mL after
+  10 mg and 3.4 ng/mL after 20 mg, and only 8 of 294 samples exceeded 5 ng/mL. [verified]
+  Source: Blood Cannabinoids. Many laws set limits of 2 or 5 ng/mL. [verified] Source:
+  Introduction. The same team's smoked-cannabis study found a 4.1 cm rise at a peak of
+  30.3 ng/mL. [verified] Source: Discussion. So a similar impairment came with blood levels
+  about nine times lower when eaten. [inference] Drivers knew they were impaired: willingness
+  to drive and rated ability fell with every dose. [verified] Source: Self-Reported Driving
+  Measures. Whether that makes them choose not to drive is [open].
+  The sample was regular users aged 19 to 45, on a rural road with few distractions, and
+  SDLP is not a crash rate. [verified] Source: Limitations. What THC does to gap judgement,
+  hazard perception or following distance is [open] here.
+properties:
+  factor_kind: motor
+  unit: cm of standard deviation of lateral position
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: constrains
+    claim_tag: verified
+    source: le-foll-2026-cannabis-edibles-driving
+  - target: ../../catalog/le-foll-2026-cannabis-edibles-driving.md
+    relationship: cites
+  - target: ../human-factor.ont.yml
+    relationship: instance-of
