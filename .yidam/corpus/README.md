@@ -268,8 +268,9 @@ Sorted by: kind, then alphabetically.
 | [time-to-collision.yml](performance-measure/time-to-collision.yml) | performance-measure | Time-to-collision | 3 | 3v / 1i / 0o | 0v / 1i / 0o | 27 |
 | [velocity-standard-deviation.yml](performance-measure/velocity-standard-deviation.yml) | performance-measure | Velocity standard deviation across vehicles | 3 | 2v / 1i / 0o | — | 21 |
 | [volume-to-capacity-ratio.yml](performance-measure/volume-to-capacity-ratio.yml) | performance-measure | Volume-to-capacity ratio | 3 | 3v / 1i / 0o | 0v / 1i / 0o | 23 |
-| [cyclist.yml](road-user-type/cyclist.yml) | road-user-type | Cyclist | 6 | 5v / 4i / 1o | — | 49 |
+| [cyclist.yml](road-user-type/cyclist.yml) | road-user-type | Cyclist | 7 | 6v / 5i / 1o | — | 56 |
 | [driver.yml](road-user-type/driver.yml) | road-user-type | Driver | 3 | 0v / 2i / 0o | — | 16 |
+| [e-bike-rider.yml](road-user-type/e-bike-rider.yml) | road-user-type | E-bike rider | 4 | 9v / 8i / 5o | — | 54 |
 | [e-scooter-rider.yml](road-user-type/e-scooter-rider.yml) | road-user-type | E-scooter rider | 4 | 5v / 4i / 1o | — | 37 |
 | [motorcyclist.yml](road-user-type/motorcyclist.yml) | road-user-type | Motorcyclist (rider of a motorized two-wheeler) | 4 | 3v / 3i / 2o | 0v / 1i / 0o | 29 |
 | [pedestrian.yml](road-user-type/pedestrian.yml) | road-user-type | Pedestrian | 5 | 1v / 3i / 0o | — | 24 |
@@ -287,6 +288,7 @@ Sorted by: kind, then alphabetically.
 | [full-size-pickup.yml](vehicle-type/full-size-pickup.yml) | vehicle-type | Full-size pickup truck | 5 | 4v / 1i / 1o | — | 34 |
 | [motorized-two-wheeler.yml](vehicle-type/motorized-two-wheeler.yml) | vehicle-type | Motorized two-wheeler (motorcycle, scooter, moped) | 3 | 5v / 5i / 2o | — | 30 |
 | [passenger-car.yml](vehicle-type/passenger-car.yml) | vehicle-type | Passenger car | 6 | 3v / 4i / 0o | 0v / 1i / 0o | 40 |
+| [pedelec.yml](vehicle-type/pedelec.yml) | vehicle-type | Pedelec (pedal-assist e-bike) | 3 | 1v / 5i / 1o | — | 23 |
 | [tractor-semitrailer.yml](vehicle-type/tractor-semitrailer.yml) | vehicle-type | Tractor-semitrailer (combination truck) | 3 | 10v / 5i / 1o | — | 40 |
 <!-- /REGEN -->
 
