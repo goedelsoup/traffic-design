@@ -4,7 +4,17 @@ description: |
   The duration of the yellow indication that ends a green. The widely used kinematic formula
   sets it to perception-reaction time plus approach speed over twice the comfortable
   deceleration, adjusted for grade: y = t + v / (2a + 2Gg), with t = 1 s and
-  a = 3.05 m/s² as common inputs. [inference] Typical values are 3 to 6 s. [inference]
+  a = 3.05 m/s² as common inputs. [inference] No source read states the formula; the US
+  manual leaves the method to two ITE handbooks that were not read. [verified] Source:
+  [MUTCD 2009](../../catalog/mutcd-2009.md) §4D.26 ¶07.
+  The 3 to 6 s range is US guidance: the interval "should have a minimum duration of 3
+  seconds and a maximum duration of 6 seconds", with "The longer intervals ... reserved for
+  use on approaches with higher speeds". [verified] Source: §4D.26 ¶14; see
+  [the MUTCD 2009 rule](../design-standard/mutcd-2009-yellow-change-interval.yml). With
+  t = 1 s and a = 3.05 m/s² on the level, the formula reaches 6 s at about 30 m/s
+  (110 km/h) and gives 3 s at about 12 m/s (44 km/h). [inference] So the 3 s floor binds on
+  slower urban approaches, where the formula alone would give less. [inference] Other
+  jurisdictions' values are not in the sources read. [open]
 properties:
   symbol: y
   unit: s
@@ -14,5 +24,7 @@ properties:
 links:
   - target: ../control-scheme/fixed-time-signal-control.yml
     relationship: parameter-of
+  - target: ../../catalog/mutcd-2009.md
+    relationship: cites
   - target: ../design-parameter.ont.yml
     relationship: instance-of
