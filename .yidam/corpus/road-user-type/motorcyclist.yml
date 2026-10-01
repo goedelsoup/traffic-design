@@ -28,6 +28,13 @@ description: |
   overtaking. [verified] Source:
   [STATS19 U-turn collisions](../../catalog/dft-stats19-2021-2025-u-turn-collisions.md). A
   rider passing a vehicle that pulls round from the kerb has little warning. [inference]
+  The same pattern runs through [filtering past stationary traffic](../maneuver/filtering-past-stationary-traffic.yml).
+  When a motorcycle was coded as overtaking stationary vehicles on their offside, the other
+  vehicle was turning right in 45.0% of two-vehicle collisions and making a U-turn in 11.9%.
+  [verified] Source:
+  [STATS19 motorcycles overtaking stationary vehicles](../../catalog/dft-stats19-2021-2025-motorcycle-overtaking-stationary.md).
+  Those collisions were less often killed-or-serious than when the rider was going ahead:
+  30.1% against 38.8%. [verified]
 properties:
   protection: unprotected
 links:
@@ -41,6 +48,10 @@ links:
   - target: ../../catalog/malik-2023-delivery-riders.md
     relationship: cites
   - target: ../../catalog/dft-stats19-2021-2025-u-turn-collisions.md
+    relationship: cites
+  - target: ../maneuver/filtering-past-stationary-traffic.yml
+    relationship: related-to
+  - target: ../../catalog/dft-stats19-2021-2025-motorcycle-overtaking-stationary.md
     relationship: cites
   - target: ../road-user-type.ont.yml
     relationship: instance-of
