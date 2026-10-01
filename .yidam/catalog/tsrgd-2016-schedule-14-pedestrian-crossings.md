@@ -47,6 +47,31 @@ The whole schedule as text, for the yellow globe and the provisions that refer t
   conveying the warning that drivers of vehicles are approaching a street refuge"; "the globe
   is white" and "has a diameter of not less than 275 mm nor more than 335 mm".
 
+Read later, for the zig-zag lines:
+
+- **Part 6, general direction 41(1).** "Zig-zag lines must be placed on the approaches to each
+  side of a relevant crossing facility so as to form controlled areas." Under 41(2) the
+  facilities are signal-controlled crossings not at a signalled junction, Puffin and Parallel
+  crossings, and "a Zebra crossing except in the circumstances described in paragraph 25A(2)".
+- **Part 5, para 3.** "Subject to paragraph 4, the driver of a vehicle must not cause it, or
+  any part of it, to stop in a section 25 crossing controlled area." Para 4 exempts "a pedal
+  cycle", stops to give way at the crossing or obey a signal, emergency vehicles, local buses
+  "having proceeded past the crossing", and a vehicle "stopped for the purpose of making a left
+  or right turn".
+- **Part 5, para 6(1).** "Whilst any motor vehicle (“the approaching vehicle”) or any part of
+  it is within the limits of a section 25 crossing controlled area and is proceeding towards
+  the crossing to which the controlled area relates, the driver of the vehicle must not cause
+  it or any part of it to pass ahead of the foremost part of— a any other motor vehicle
+  proceeding in the same direction b a vehicle which is stationary for the purpose of
+  complying with paragraph 5 or 7."
+- **Part 2 sign table, items 51 and 52** (diagrams 1001.3 and 1001.4). "1. Subject to entry 4,
+  each zig-zag line may contain more than 8 marks but not more than 18 marks"; "4. Where the
+  traffic authority is satisfied that the layout or character of the road means it is not
+  practical to lay 8 marks, the number of marks can be reduced to not less than 2"; "7.The
+  zig-zag lines may to be placed up to 2 metres from the edge of the carriageway to allow
+  cyclists and drivers of electric scooters being used in a trial to ride on the nearside of
+  the lines".
+
 ## Defects noticed
 
 - **No general requirement located.** The schedule's text, as read, nowhere says in one place
