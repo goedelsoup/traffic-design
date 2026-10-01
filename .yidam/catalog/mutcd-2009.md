@@ -1,6 +1,6 @@
 ---
-name: MUTCD 2009 edition, Chapters 4E and 4F, with Sections 2B.04–2B.09, 2B.54, 3B.18, 4C.05, 4D.04 and 4D.26
-description: The 2009 Manual on Uniform Traffic Control Devices, Chapter 4E (pedestrian control features) — pedestrian walking speeds for signal timing, countdown pedestrian signals and accessible pedestrian signals — Chapter 4F (pedestrian hybrid beacons), the turn-on-red provisions of Sections 2B.54 and 4D.04, the yellow change and red clearance provisions of Section 4D.26, the crosswalk-marking provisions of Section 3B.18, and the pedestrian volume signal warrant of Section 4C.05; superseded by the 11th edition.
+name: MUTCD 2009 edition, Chapters 4E and 4F, with Sections 2B.04–2B.09, 2B.54, 2C.05, 3B.18, 4C.05, 4D.04 and 4D.26
+description: The 2009 Manual on Uniform Traffic Control Devices, Chapter 4E (pedestrian control features) — pedestrian walking speeds for signal timing, countdown pedestrian signals and accessible pedestrian signals — Chapter 4F (pedestrian hybrid beacons), the turn-on-red provisions of Sections 2B.54 and 4D.04, the yellow change and red clearance provisions of Section 4D.26, the crosswalk-marking provisions of Section 3B.18, the pedestrian volume signal warrant of Section 4C.05, and the advance placement of warning signs in Section 2C.05; superseded by the 11th edition.
 type: standard
 obtained: true
 retrieved: 2026-09-30
@@ -20,6 +20,9 @@ location:
   - kind: url
     value: https://mutcd.fhwa.dot.gov/htm/2009/part3/part3b.htm
     description: FHWA HTML of Chapter 3B (only Section 3B.18, crosswalk markings, read 2026-10-01; Figures 3B-17, 3B-19 and 3B-20 are images and were not read)
+  - kind: url
+    value: https://mutcd.fhwa.dot.gov/htm/2009/part2/part2c.htm
+    description: FHWA HTML of Chapter 2C (only Section 2C.05 and Table 2C-4, placement of warning signs, read 2026-10-01)
   - kind: url
     value: https://mutcd.fhwa.dot.gov/htm/2009/part4/part4c.htm
     description: FHWA HTML of Chapter 4C (Section 4C.05, Warrant 4, read 2026-10-01, with the long descriptions of Figures 4C-5 and 4C-7 at fig4c_05_longdesc.htm and fig4c_07_longdesc.htm; Figures 4C-6 and 4C-8 were not read)
@@ -265,3 +268,36 @@ No study of whether accessible signals change crossing outcomes is in this chapt
   provide gaps of adequate length for pedestrians to cross the street."
 - The section cites no study for the curves, and the long description of Figure 4C-7 heads
   its table "Pedestrian Four-Hour Volume" although the figure is the peak-hour curve.
+
+**Placement of warning signs: Section 2C.05 and Table 2C-4 (read 2026-10-01, ¶01–06):**
+- ¶02 (Support): "The time needed for detection, recognition, decision, and reaction is called
+  the Perception-Response Time (PRT). Table 2C-4 is provided as an aid for determining warning
+  sign location."
+- Table 2C-4, "Guidelines for Advance Placement of Warning Signs", by posted or 85th-percentile
+  speed. Condition A, "Speed reduction and lane changing in heavy traffic": 225 ft at 20 mph,
+  325 ft at 25, 460 ft at 30, 565 ft at 35, 670 ft at 40, 775 ft at 45, 885 ft at 50, 990 ft at
+  55, 1,100 ft at 60, 1,200 ft at 65, 1,250 ft at 70, 1,350 ft at 75. Condition B,
+  deceleration to an advisory speed of 0 mph: 100 ft from 20 to 35 mph, then 125 ft at 40,
+  175 ft at 45, 250 ft at 50, 325 ft at 55, 400 ft at 60, 475 ft at 65, 550 ft at 70 and
+  650 ft at 75.
+- Table note 2 (Condition A): "Typical signs are Merge and Right Lane Ends. The distances are
+  determined by providing the driver a PRT of 14.0 to 14.5 seconds for vehicle maneuvers
+  (2005 AASHTO Policy, Exhibit 3-3, Decision Sight Distance, Avoidance Maneuver E) minus the
+  legibility distance of 180 feet for the appropriate sign."
+- Table note 3 (Condition B, 0 mph): "Typical signs are Stop Ahead, Yield Ahead, Signal Ahead,
+  and Intersection Warning signs. The distances are based on the 2005 AASHTO Policy, Exhibit
+  3-1, Stopping Sight Distance, providing a PRT of 2.5 seconds, a deceleration rate of 11.2
+  feet/second2, minus the sign legibility distance of 180 feet."
+- Table note 4 (Condition B, advisory speeds 10–70 mph): "Typical signs are Turn, Curve,
+  Reverse Turn, or Reverse Curve. The distance is determined by providing a 2.5 second PRT, a
+  vehicle deceleration rate of 10 feet/second2, minus the sign legibility distance of 250
+  feet."
+- Table note 6: "The minimum advance placement distance is listed as 100 feet to provide
+  adequate spacing between signs." Table note 1: for signs "with less than 6-inch legend or
+  more than four words, a minimum of 100 feet should be added".
+- ¶03 (Guidance): "The distances contained in Table 2C-4 are for guidance purposes and should
+  be applied with engineering judgment. Warning signs should not be placed too far in advance
+  of the condition, such that drivers might tend to forget the warning because of other
+  driving distractions, especially in urban areas." No distance is given for "too far".
+- Table note 1 says Condition B distances are adjusted for a 250 ft legibility distance, while
+  note 3 gives 180 ft for the 0 mph column; the table does not reconcile the two.

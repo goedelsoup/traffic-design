@@ -16,6 +16,12 @@ description: |
   [the tractor-semitrailer](../vehicle-type/tractor-semitrailer.yml). That judgement rests on
   a model of braking, not on measured truck stops, and on a fleet expected to fit antilock
   brakes to its trailers within a decade of 2003. [inference]
+  Where a driver cannot see a STOP sign or signal from that distance, the 2009 MUTCD's warning
+  sign table builds on the same figure. Its stop distances use a 2.5 s response and
+  11.2 ft/s² braking, less 180 ft at which the warning sign can be read. [verified] Source:
+  [MUTCD 2009](../../catalog/mutcd-2009.md) Table 2C-4 note 3. The sign thus moves the start
+  of the stopping sight distance forward to the point where it can be read. [inference] See
+  [advance warning sign distance](advance-warning-sign-distance.yml).
 properties:
   symbol: SSD
   unit: m
@@ -26,6 +32,8 @@ links:
   - target: ../design-element/travel-lane.yml
     relationship: parameter-of
   - target: ../../catalog/nchrp-505.md
+    relationship: cites
+  - target: ../../catalog/mutcd-2009.md
     relationship: cites
   - target: ../design-parameter.ont.yml
     relationship: instance-of
