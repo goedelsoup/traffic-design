@@ -43,6 +43,12 @@ description: |
   protocols, so they are not a calibrated equivalence. [inference] After a shorter cut, to
   4–5 h in bed, four of six studies found no main effect on SDLP; see
   [driver sleep loss](driver-sleep-loss.yml). [verified] Source: Table 1.
+  Cannabis moves it too. In a simulator, 20 mg of edible THC raised SDLP by 3.3 cm and 10 mg
+  by 2.0 cm, against the 2.4 cm criterion; see [cannabis impairment](cannabis-impairment.yml).
+  [verified] Source: [Le Foll et al. 2026](../../catalog/le-foll-2026-cannabis-edibles-driving.md)
+  Primary Outcome, Discussion. That makes SDLP the common scale on which the corpus compares
+  alcohol, sleep loss and cannabis. [inference] It also means all three comparisons inherit
+  the criterion's untested link to crashes. [inference]
 properties:
   factor_kind: motor
   unit: cm of standard deviation of lateral position
@@ -56,6 +62,8 @@ links:
   - target: ../../catalog/jongen-2018-novice-alcohol.md
     relationship: cites
   - target: ../../catalog/sprajcer-2023-prior-sleep-driving.md
+    relationship: cites
+  - target: ../../catalog/le-foll-2026-cannabis-edibles-driving.md
     relationship: cites
   - target: ../human-factor.ont.yml
     relationship: instance-of
