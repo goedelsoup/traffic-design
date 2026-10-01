@@ -1,15 +1,26 @@
 class: design-standard
 label: Manual for Streets stopping sight distance
 description: |
-  The UK Manual for Streets (2007) prescription for stopping sight distance on streets with
-  speeds up to about 60 km/h: a 1.5 s perception-reaction time and a deceleration of 0.45 g
-  (about 4.41 m/s²). [inference] It replaced the longer trunk-road values then applied to
-  streets, on the argument that street drivers are more alert and that longer visibility
-  encourages higher speeds. [inference] That the shorter sight distances have produced no
-  safety loss is the manual's claim and is [open] here until a finding is catalogued.
+  The UK Manual for Streets (2007) guidance on stopping sight distance, for streets with
+  85th-percentile speeds up to 60 km/h. It computes SSD = vt + v²/2d with a 1.5 s
+  perception–reaction time and 0.45 g (4.41 m/s²) on a level road. It recommends adding 2.4 m
+  for the distance from the driver to the vehicle front. [verified]
+  It replaces, for streets, the Design Manual for Roads and Bridges values that Design Bulletin
+  32 had adopted: 2 s and 0.25 g. [verified] It gives four grounds [verified]:
+  - practice abroad is less conservative;
+  - the 90th-percentile reaction time to a side-road hazard in a simulator is 0.9 s (TRL 332);
+  - wet surfaces normally develop at least 0.45 g, while 0.25 g is more typical of snow;
+  - at the sites studied for the manual, no relationship was found between SSD and
+    casualties, whether or not the sites met Design Bulletin 32.
+
+  Source: [Manual for Streets](../../catalog/manual-for-streets-2007.md) §7.5.
+  The manual also says that below about 20 m, shorter SSDs alone will not achieve low speeds.
+  [verified] The §7.5 grounds do not include a claim that street drivers are more alert, which
+  the corpus had wrongly given as the manual's reason. [verified] Whether the no-relationship result holds beyond the manual's study sites is
+  [open].
 properties:
   document: Manual for Streets (Department for Transport, 2007)
-  clause: Section 7.5, forward visibility
+  clause: Section 7.5, stopping sight distance
   force: guidance
 links:
   - target: ../design-parameter/stopping-sight-distance.yml
@@ -18,5 +29,7 @@ links:
     relationship: assumes
   - target: ../jurisdiction/united-kingdom.yml
     relationship: applies-in
+  - target: ../../catalog/manual-for-streets-2007.md
+    relationship: cites
   - target: ../design-standard.ont.yml
     relationship: instance-of

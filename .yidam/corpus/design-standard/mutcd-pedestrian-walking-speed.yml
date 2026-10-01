@@ -1,14 +1,25 @@
 class: design-standard
 label: MUTCD pedestrian clearance walking speed
 description: |
-  The MUTCD (2009 edition) rule that the pedestrian clearance time at a signalized crossing
-  be computed from a walking speed of 3.5 ft/s (about 1.07 m/s) over the crossing distance.
-  [inference] It lowered the long-standing 4.0 ft/s value to cover slower walkers, and permits
-  a lower speed where slower walkers routinely use the crossing. [inference]
+  The MUTCD guidance on pedestrian signal timing. The pedestrian clearance time should let a
+  pedestrian who leaves the curb at the end of WALK reach the far side, or a median wide enough
+  to wait in, at 3.5 ft/s (about 1.07 m/s). Where slower pedestrians or wheelchair users
+  routinely cross, a lower speed should be considered. Up to 4 ft/s may be used where an
+  extended push-button press gives slower pedestrians a longer clearance time. [verified]
+  A second check covers the whole crossing: walk plus clearance time should let a pedestrian
+  who leaves from 6 ft behind the curb at the start of WALK cross at 3 ft/s. [verified]
+  All of these values are Guidance ("should") or Option, not Standard ("shall"). The 11th
+  edition (2023) carries them over unchanged from the 2009 edition's Section 4E.06.
+  [verified] Sources: [MUTCD 11th edition](../../catalog/mutcd-11th-2023.md),
+  [MUTCD 2009](../../catalog/mutcd-2009.md).
+  Two checks at different speeds and start points mean that on a long crossing the 3 ft/s
+  check, not the 3.5 ft/s one, can set the walk interval. [inference] Whether the 2009 edition
+  lowered an earlier 4.0 ft/s value is [open]: it was recalled, and no earlier edition has
+  been read.
 properties:
-  document: Manual on Uniform Traffic Control Devices, 2009 edition
-  clause: Section 4E.06, pedestrian intervals and signal phases
-  force: mandatory
+  document: Manual on Uniform Traffic Control Devices, 11th edition (2023)
+  clause: Section 4I.06, pedestrian intervals and signal phases (Section 4E.06 in the 2009 edition)
+  force: guidance
 links:
   - target: ../human-factor/walking-speed.yml
     relationship: assumes
@@ -16,5 +27,9 @@ links:
     relationship: prescribes
   - target: ../jurisdiction/united-states.yml
     relationship: applies-in
+  - target: ../../catalog/mutcd-11th-2023.md
+    relationship: cites
+  - target: ../../catalog/mutcd-2009.md
+    relationship: cites
   - target: ../design-standard.ont.yml
     relationship: instance-of
