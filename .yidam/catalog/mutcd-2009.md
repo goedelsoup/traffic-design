@@ -1,6 +1,6 @@
 ---
-name: MUTCD 2009 edition, Chapters 4E and 4F, with Sections 2B.04–2B.09, 2B.54, 3B.18 and 4D.04
-description: The 2009 Manual on Uniform Traffic Control Devices, Chapter 4E (pedestrian control features) — pedestrian walking speeds for signal timing, countdown pedestrian signals and accessible pedestrian signals — Chapter 4F (pedestrian hybrid beacons), the turn-on-red provisions of Sections 2B.54 and 4D.04, and the crosswalk-marking provisions of Section 3B.18; superseded by the 11th edition.
+name: MUTCD 2009 edition, Chapters 4E and 4F, with Sections 2B.04–2B.09, 2B.54, 3B.18, 4D.04 and 4D.26
+description: The 2009 Manual on Uniform Traffic Control Devices, Chapter 4E (pedestrian control features) — pedestrian walking speeds for signal timing, countdown pedestrian signals and accessible pedestrian signals — Chapter 4F (pedestrian hybrid beacons), the turn-on-red provisions of Sections 2B.54 and 4D.04, the yellow change and red clearance provisions of Section 4D.26, and the crosswalk-marking provisions of Section 3B.18; superseded by the 11th edition.
 type: standard
 obtained: true
 retrieved: 2026-09-30
@@ -16,7 +16,7 @@ location:
     description: FHWA HTML of Chapter 2B (Section 2B.54 read 2026-10-01; Sections 2B.04–2B.09 read 2026-10-01; Figures 2B-1 and 2B-27 are images and were not read)
   - kind: url
     value: https://mutcd.fhwa.dot.gov/htm/2009/part4/part4d.htm
-    description: FHWA HTML of Chapter 4D (only Section 4D.04 ¶03, the meanings of steady red indications, read 2026-10-01)
+    description: FHWA HTML of Chapter 4D (Section 4D.04 ¶03, the meanings of steady red indications, and Section 4D.26 ¶01–17, yellow change and red clearance intervals, read 2026-10-01)
   - kind: url
     value: https://mutcd.fhwa.dot.gov/htm/2009/part3/part3b.htm
     description: FHWA HTML of Chapter 3B (only Section 3B.18, crosswalk markings, read 2026-10-01; Figures 3B-17, 3B-19 and 3B-20 are images and were not read)
@@ -136,6 +136,33 @@ No study of whether accessible signals change crossing outcomes is in this chapt
   right-turn lane, and a RIGHT (LEFT) ON RED ARROW AFTER STOP sign where turns on a red arrow
   are permitted.
 - The section gives no threshold for "unacceptable" pedestrian conflicts.
+
+**Yellow change and red clearance: Section 4D.26 (read 2026-10-01, ¶01–17):**
+- ¶01 (Standard): a steady yellow "shall be displayed following every CIRCULAR GREEN or GREEN
+  ARROW signal indication", except where a green or flashing arrow is followed at once by a
+  GREEN ARROW.
+- ¶02–03 (Standard): "The exclusive function of the yellow change interval shall be to warn
+  traffic of an impending change in the right-of-way assignment." Its duration "shall be
+  determined using engineering practices".
+- ¶05 (Guidance): where engineering practice indicates, a red clearance interval should
+  follow "to provide additional time before conflicting traffic movements, including
+  pedestrians, are released". ¶06 (Standard): its duration by engineering practices.
+- ¶07 (Support): those practices "can be found in ITE's 'Traffic Control Devices Handbook' and
+  in ITE's 'Manual of Traffic Signal Design'". Neither was read.
+- ¶09 (Standard): yellow "shall not vary on a cycle-by-cycle basis within the same signal
+  timing plan". ¶10 (Standard): red clearance shall not be shortened or omitted cycle by cycle,
+  except for skipped lagging left turns (¶12, Option). ¶11 (Option): red clearance "may be
+  extended ... based upon the detection of a vehicle that is predicted to violate the red".
+- ¶14 (Guidance): "A yellow change interval should have a minimum duration of 3 seconds and a
+  maximum duration of 6 seconds. The longer intervals should be reserved for use on approaches
+  with higher speeds." ¶15 (Guidance): red clearance should not exceed 6 s, except on one-lane
+  two-way facilities or exceptionally wide intersections.
+- ¶16 (Standard): "pre-yellow warning" displays, "such as flashing green signal indications,
+  vehicular countdown displays", "shall not be used at a signalized location", except warning
+  beacons on advance warning signs. ¶17 (Support): such displays "have been found by research
+  to increase the frequency of crashes". The research is not cited in the section.
+- The section gives no formula for the yellow duration and no speed at which the longer
+  intervals begin.
 
 **STOP and YIELD control: Sections 2B.04–2B.09 (read 2026-10-01):**
 - 2B.04 ¶01 (Support): with no signs, the Uniform Vehicle Code rule is that a driver "must
