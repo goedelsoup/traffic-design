@@ -1,0 +1,62 @@
+class: control-scheme
+label: Cordon congestion charge
+description: |
+  A toll charged to motor vehicles for entering, or driving within, a defined central zone,
+  usually varying by vehicle type and time of day. Its aim is to reduce congestion by pricing
+  some trips off the road, onto other times or onto other modes. [inference] The rule removes
+  no right of way. It attaches a price to a vehicle's presence in the zone, so its effect on
+  safety runs through how much traffic remains, how fast it moves and who switches to walking
+  or cycling. [inference]
+
+  **New York, first six months.** New York City began charging on 4 January 2025 for "all
+  local streets and avenues in Manhattan south of 60th Street", about 8 square miles, at
+  "between $1.05 and $21.60 depending on the type of vehicle and time of day". [verified]
+  Against the rest of Manhattan as control, police-reported crashes in the zone fell by an
+  incidence rate ratio of 0.92 (95% CI 0.87–0.97). The fall was driven by crashes without
+  injury (0.89, 0.81–0.98). [verified] Crashes with injury (0.96), with serious injury or
+  death (0.94), with pedestrian injury (0.96) and with cyclist injury (0.98) all had
+  intervals spanning 1. [verified] Source:
+  [Itzkowitz et al. 2026](../../catalog/itzkowitz-2026-nyc-congestion-relief-zone-crashes.md)
+  Table 1. So the evidence in that window supports fewer crashes overall but not yet fewer
+  harmful ones. [inference] The serious-or-fatal stratum held only about 17 crashes a month
+  in the zone (102 in six months), too few to resolve a change of a few percent. [inference]
+  The authors suggest that faster traffic and less "cushioning" by dense traffic may offset
+  the gain, but they measured neither speed nor density. [verified] Source: Itzkowitz et al.
+  2026, Discussion. Whether harmful crashes fall with longer follow-up is [open].
+
+  **London, Stockholm and Milan.** A scoping review found 18 publications, eight on London.
+  16 reported reduced harm for at least one outcome or scenario. [verified] Reported falls in
+  charging-zone crashes include 3.6% a year in Stockholm, 18.8% in Milan (where the fall in
+  deaths was not significant), and 35% a month and 46.3% in two London studies. [verified] Source:
+  [Singichetti et al. 2021](../../catalog/singichetti-2021-congestion-pricing-safety-review.md)
+  Results and Table 2. Those figures come from different designs, outcomes and periods, and
+  the review did not pool them. [verified] They show the direction more firmly than the size.
+  [inference] One London study also found significant falls in crashes in uncharged areas
+  next to the zone. [verified] A Spanish area-wide charge saw injury crashes rise where
+  traffic shifted onto untolled roads. [verified] Source: Singichetti et al. 2021, Results.
+  So the boundary matters as much as the zone: a charge can export risk as well as reduce it.
+  [inference]
+
+  **Who carries the change.** London's cordon was followed in its first year by a 13.3% rise
+  in cyclist casualty crashes and a 5.7% rise in motorcyclist casualty crashes, attributed to
+  mode shift and more riding. The review reads many such early effects as reversing later,
+  except pedestrian injuries, which rose two to three years after implementation. [verified]
+  That pedestrian finding rests on a share of crashes and one simulation, not on counts with
+  a comparison area. [verified] Source: Singichetti et
+  al. 2021, Results and Discussion. The charge's safety effect is therefore not the same for
+  every road user, and it depends on how many people it moves onto bicycles or onto foot; see
+  [cyclist](../road-user-type/cyclist.yml). [inference] How large a charge must be before the
+  mode shift outweighs the drop in traffic is [open].
+properties:
+  control_type: access-restriction
+  right_of_way: |
+    The scheme does not change who yields to whom. It charges motor vehicles for entering or
+    using the zone, by vehicle type and time of day, and leaves right of way to the ordinary
+    rules and devices inside it. [inference]
+links:
+  - target: ../../catalog/itzkowitz-2026-nyc-congestion-relief-zone-crashes.md
+    relationship: cites
+  - target: ../../catalog/singichetti-2021-congestion-pricing-safety-review.md
+    relationship: cites
+  - target: ../control-scheme.ont.yml
+    relationship: instance-of
