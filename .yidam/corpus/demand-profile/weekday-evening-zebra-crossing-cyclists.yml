@@ -23,6 +23,14 @@ description: |
   1.57 m/s and 25% of the meetings involved a group. [verified] Source: Tables 2–3.
   The study's 242.6 min total does not match its table, which sums to 239.56 min; the rates
   above use the table. [inference]
+  Both counts were midweek. On Winnipeg commuter trails, daily cycling fell 22% from Monday
+  to Friday in summer. [verified] Source:
+  [Fast et al. 2025](../../catalog/fast-2025-fresh-start.md) Results; see
+  [the commuter-trail profile](summer-weekday-commuter-trail-cycling.yml). If this crossing's
+  cyclists are mostly commuters, a midweek rate would sit between the two ends of that
+  drop, so a Monday could run about a tenth higher and a Friday about a tenth lower.
+  [inference] Whether they are commuters is [open], since the
+  study does not say what trips they were making.
 properties: {}
 links:
   - target: ../road-user-type/pedestrian.yml
@@ -30,6 +38,8 @@ links:
   - target: ../road-user-type/cyclist.yml
     relationship: composed-of
   - target: ../../catalog/nassereddine-2025.md
+    relationship: cites
+  - target: ../../catalog/fast-2025-fresh-start.md
     relationship: cites
   - target: ../demand-profile.ont.yml
     relationship: instance-of
