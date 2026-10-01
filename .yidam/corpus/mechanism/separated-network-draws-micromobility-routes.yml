@@ -1,0 +1,39 @@
+class: mechanism
+label: Separated bicycle infrastructure draws micromobility riders onto longer routes
+description: |
+  A cycle lane or cycle track lowers the felt cost of each metre ridden on it, so riders
+  accept a detour to stay on it. Micromobility flow therefore concentrates on the separated
+  network rather than spreading along the shortest paths. [inference]
+  Among 14,029 shared e-scooter trips in Mannheim/Ludwigshafen, cycle lanes cut the perceived
+  length of a route by 51% to 134% of the distance ridden on them, and cycle tracks by 70% to
+  126%. [verified] Source: [Schumann et al. 2025](../../catalog/schumann-2025.md) Table 5.
+  An attribute the paper calls "shared lane", which its methods do not define, ranged from 27%
+  to 208%, and pedestrian space from a 22% cut to a 28% penalty. [verified] The cycle-lane and cycle-track effects held in every time period, while the
+  pedestrian-space effect changed sign between periods. [verified]
+  Why separation is valued is not shown by these data. The authors' reading is that riders
+  avoid motor traffic. [verified] The models omit motor-traffic volume, slope and surface, so
+  separated links may also be quieter, flatter or smoother. [inference] The mechanism is
+  therefore recorded as an inference.
+  Its consequence for design is that flows on a separated link include riders diverted from
+  parallel streets. A count on a new cycle track therefore overstates the new riding it
+  created. [inference] This matters for exposure-based safety comparisons such as
+  [Lusk et al. 2011](../../catalog/lusk-2011.md), where 2.5 times as many cyclists used the
+  tracks as the parallel streets. [inference]
+properties:
+  pathway: |
+    Cycle lane or cycle track on a link → each metre on it is felt as shorter, or as a gain →
+    riders choose routes that use it even when they are longer → micromobility volume
+    concentrates on the separated network. [inference]
+  direction_of_effect: increases
+  standing: inference
+links:
+  - target: ../design-element/cycle-track.yml
+    relationship: acts-on
+  - target: ../behavior/micromobility-route-choice.yml
+    relationship: produces
+  - target: ../../catalog/schumann-2025.md
+    relationship: cites
+  - target: ../../catalog/lusk-2011.md
+    relationship: cites
+  - target: ../mechanism.ont.yml
+    relationship: instance-of

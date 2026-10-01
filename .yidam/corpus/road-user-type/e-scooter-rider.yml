@@ -1,0 +1,29 @@
+class: road-user-type
+label: E-scooter rider
+description: |
+  A person standing on a small electric scooter. Like a cyclist, the rider is unprotected and
+  moves faster than a pedestrian; unlike a cyclist, the motor removes most of the effort that
+  makes distance and hills costly. [inference] Where e-scooters may use the bicycle network,
+  the rider shares cycle lanes and cycle tracks with cyclists. [inference]
+  In Mannheim/Ludwigshafen in summer 2021, shared-e-scooter riders chose routes with cycle
+  lanes and cycle tracks over shorter routes without them, used one-way streets against the
+  flow, and rode through pedestrian areas where that was illegal. [verified] Source:
+  [Schumann et al. 2025](../../catalog/schumann-2025.md); see
+  [micromobility route choice](../behavior/micromobility-route-choice.yml).
+  In Manhattan's protected bike lanes, stand-up e-scooters were 26 of 988 vehicles counted
+  (2.6%). Electric bikes were 32% of the count, and all motorized vehicles 40%. [verified]
+  Source: [Basch et al. 2023](../../catalog/basch-2023.md) Table 1. So an e-scooter rider in
+  such a lane rides mostly among cyclists and e-bike riders, not among other e-scooters.
+  [inference]
+  No typical speed is recorded. Schumann et al. drop trips averaging over 6 m/s, which they
+  call the legal speed limit, but report no speeds of their own. [verified] How fast riders
+  travel in practice is [open].
+properties:
+  protection: unprotected
+links:
+  - target: ../../catalog/schumann-2025.md
+    relationship: cites
+  - target: ../../catalog/basch-2023.md
+    relationship: cites
+  - target: ../road-user-type.ont.yml
+    relationship: instance-of

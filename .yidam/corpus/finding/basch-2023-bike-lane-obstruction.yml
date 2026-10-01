@@ -1,0 +1,34 @@
+class: finding
+label: Basch et al. 2023 — when a parked vehicle or garbage blocked a Manhattan protected bike lane, 88% of riders went round it through the traffic lane
+description: |
+  In ten Manhattan zones, an observer stood for 15 minutes beside one obstruction in a
+  protected bike lane and recorded how riders reacted. Of 232 riders who met an obstruction,
+  204 (87.9%) rode into the traffic lane. 20 (8.6%) squeezed past within the bike lane, 7
+  (3.0%) rode onto the sidewalk and 1 stopped to wait. [verified] 191 of the 232 obstructions
+  were "a car/vehicle", the rest garbage. [verified] Reactions did not differ between motorized
+  and non-motorized riders (p = 0.10) or between Citi Bike and other riders (p = 0.39).
+  [verified] Source: [Basch et al. 2023](../../catalog/basch-2023.md) Results and Table 2.
+  A blocked protected lane therefore returns most riders to the space its barrier was meant to
+  keep them out of, at the point where they must merge with moving traffic. [inference] The
+  separation that lowers injury risk along a clear track holds only while the track is clear.
+  [inference] See [physical separation](../mechanism/physical-separation-lowers-cyclist-injury.yml).
+properties:
+  method: cross-sectional
+  effect_value: 87.9
+  effect_unit: percent of riders meeting an obstruction in a protected bike lane who went round it through the motor-traffic lane
+  conditions: |
+    Manhattan, New York City; protected bike lanes only; one obstruction per zone in each of
+    ten zones, observed for 15 minutes; 232 riders. Dates, time of day and lane widths are not
+    reported, and statistics are descriptive. [verified] With one obstruction per zone, the
+    232 riders are clustered in ten sites, so the riders are not independent observations.
+    [inference] Whether riders could see the obstruction from far enough to merge early, and
+    how heavy the adjacent traffic was, are not reported. [verified] Riders' vehicles were 40%
+    motorized, mostly e-bikes. [verified]
+  standing: verified
+links:
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/basch-2023.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
