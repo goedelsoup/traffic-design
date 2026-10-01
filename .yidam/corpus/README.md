@@ -61,6 +61,7 @@ Sorted by: kind, then alphabetically.
 | [hu-2023-front-end-height-fatality.yml](finding/hu-2023-front-end-height-fatality.yml) | finding | Hu, Monfort and Cicchino — tall front ends raise pedestrian fatality risk by about 45% | 4 | 3v / 2i / 0o | — | 35 |
 | [huang-cynecki-raised-crosswalk-speed.yml](finding/huang-cynecki-raised-crosswalk-speed.yml) | finding | Huang and Cynecki — vehicles are slower at raised crosswalks than at matched control sites | 5 | 3v / 1i / 0o | 0v / 1i / 0o | 35 |
 | [huang-cynecki-raised-crosswalk-yielding.yml](finding/huang-cynecki-raised-crosswalk-yielding.yml) | finding | Huang and Cynecki — a raised crosswalk alone did not raise yielding | 4 | 4v / 1i / 0o | 0v / 1i / 0o | 31 |
+| [idm-ring-table-i-simulation.yml](finding/idm-ring-table-i-simulation.yml) | finding | The IDM with Table I freeway parameters on Sugiyama's 230 m ring forms a backward wave at 11–14 km/h, but at about 8 km/h and without stopping cars | 5 | 5v / 4i / 0o | 0v / 1i / 0o | 54 |
 | [islam-2023-pet-at-yellow-end.yml](finding/islam-2023-pet-at-yellow-end.yml) | finding | Islam et al. 2023 — post-encroachment time drops to 0.8 s as yellow turns red | 4 | 3v / 3i / 0o | 0v / 1i / 0o | 33 |
 | [jacobsen-2003-safety-in-numbers.yml](finding/jacobsen-2003-safety-in-numbers.yml) | finding | Jacobsen 2003 — risk per walker or cyclist falls as walking and cycling increase | 3 | 3v / 1i / 0o | 0v / 0i / 1o | 26 |
 | [mfs-visibility-width-speed-correlation.yml](finding/mfs-visibility-width-speed-correlation.yml) | finding | Manual for Streets — visibility and carriageway width correlate with speed | 5 | 4v / 3i / 2o | 0v / 0i / 1o | 45 |
@@ -87,7 +88,7 @@ Sorted by: kind, then alphabetically.
 | [free-flow-speed-distribution.yml](flow-phenomenon/free-flow-speed-distribution.yml) | flow-phenomenon | Free-flow speed distribution on a street | 2 | 0v / 2i / 1o | — | 17 |
 | [pedestrian-speed-density-relation.yml](flow-phenomenon/pedestrian-speed-density-relation.yml) | flow-phenomenon | Pedestrian fundamental diagram | 5 | 2v / 1i / 1o | 0v / 1i / 0o | 30 |
 | [stair-bottleneck-flow.yml](flow-phenomenon/stair-bottleneck-flow.yml) | flow-phenomenon | Bottleneck flow at an egress stair | 3 | 0v / 2i / 0o | — | 17 |
-| [stop-and-go-wave.yml](flow-phenomenon/stop-and-go-wave.yml) | flow-phenomenon | Stop-and-go wave (phantom jam) | 5 | 6v / 1i / 1o | — | 37 |
+| [stop-and-go-wave.yml](flow-phenomenon/stop-and-go-wave.yml) | flow-phenomenon | Stop-and-go wave (phantom jam) | 5 | 7v / 2i / 1o | — | 41 |
 | [pedestrian-impact-tolerance.yml](human-factor/pedestrian-impact-tolerance.yml) | human-factor | Pedestrian impact tolerance | 2 | 0v / 2i / 0o | — | 16 |
 | [perception-reaction-time.yml](human-factor/perception-reaction-time.yml) | human-factor | Perception-reaction time | 6 | 2v / 4i / 0o | — | 41 |
 | [walking-speed.yml](human-factor/walking-speed.yml) | human-factor | Walking speed | 3 | 0v / 2i / 0o | — | 19 |
@@ -119,7 +120,7 @@ Sorted by: kind, then alphabetically.
 | [yellow-interval-dilemma-zone.yml](mechanism/yellow-interval-dilemma-zone.yml) | mechanism | Yellow interval creates a dilemma zone | 10 | 8v / 2i / 2o | — | 59 |
 | [fastest-path-speed-radius.yml](model/fastest-path-speed-radius.yml) | model | Fastest-path speed–radius relation | 6 | 3v / 1i / 0o | 0v / 2i / 0o | 43 |
 | [gazis-herman-maradudin-dilemma-zone.yml](model/gazis-herman-maradudin-dilemma-zone.yml) | model | Gazis–Herman–Maradudin dilemma zone model | 6 | 5v / 4i / 0o | 0v / 1i / 0o | 45 |
-| [intelligent-driver-model.yml](model/intelligent-driver-model.yml) | model | Intelligent Driver Model (IDM) | 5 | 9v / 0i / 1o | 0v / 0i / 1o | 43 |
+| [intelligent-driver-model.yml](model/intelligent-driver-model.yml) | model | Intelligent Driver Model (IDM) | 5 | 10v / 1i / 1o | 0v / 1i / 0o | 47 |
 | [single-file-required-length.yml](model/single-file-required-length.yml) | model | Single-file required-length relation | 6 | 4v / 2i / 0o | 0v / 2i / 0o | 33 |
 | [social-force-model.yml](model/social-force-model.yml) | model | Social force model | 8 | 7v / 1i / 4o | 0v / 2i / 1o | 60 |
 | [cyclist-injury-risk.yml](performance-measure/cyclist-injury-risk.yml) | performance-measure | Cyclist injury risk by route type | 2 | 2v / 1i / 0o | — | 22 |

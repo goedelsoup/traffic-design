@@ -16,8 +16,12 @@ description: |
   - Treiber et al. give "about 15 km/h" empirically, and about −15 km/h for the IDM.
     [verified] Source:
     [Treiber, Hennecke and Helbing](../../catalog/treiber-hennecke-helbing-2000.md).
-  Whether this is one constant measured on different roads, or varies with the driving
-  population, is [open].
+  The IDM's 15 km/h is not a constant of the model. With the same Table I parameters on
+  Sugiyama's ring, its wave moved at 11–14 km/h. [verified] Source:
+  [the idm-ring simulation](../finding/idm-ring-table-i-simulation.yml). In the model, the
+  speed depends on density and on the vehicle length. [inference] Whether the 15 and 20 km/h
+  values are one constant measured on different roads, or vary with the driving population,
+  is [open].
   On real roads, bottlenecks, lane changes and grades start most of these waves. The ring
   experiments show that the trigger is not their origin: in dense enough traffic, ordinary
   fluctuation suffices. [inference]
