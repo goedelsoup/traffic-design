@@ -1,0 +1,56 @@
+class: control-device
+label: Accessible pedestrian signal
+description: |
+  A pedestrian signal that also gives the WALK in non-visual form: a ticking tone or speech
+  message, and a vibrating arrow on the pushbutton. It is usually built into the pushbutton
+  housing, with a repeating locator tone so that the button can be found. [verified] Source:
+  [MUTCD 2009](../../catalog/mutcd-2009.md) §4E.09 ¶01, ¶10; §4E.12 ¶02–03.
+  It exists because the usual cue fails. Pedestrians with visual disabilities mainly start
+  crossing when they hear the traffic in front of them stop and the traffic beside them move
+  off. The manual names quiet cars, right turn on red, continuous right turns, complex
+  phasing, traffic circles and wide streets as things that defeat that cue, along with low
+  traffic volumes. [verified] Source: §4E.09 ¶02, ¶04.
+  A [leading pedestrian interval](../control-scheme/leading-pedestrian-interval.yml) is one
+  such case. Its WALK begins while the parallel traffic is still held, so a pedestrian
+  listening for traffic would start late, when the turning vehicles start. [inference] Quieter
+  vehicles such as a [battery-electric car](../vehicle-type/battery-electric-car.yml) weaken
+  the cue in the same way. [inference]
+  At pretimed signals a pushbutton may be used to activate the accessible indication.
+  [verified] Source: §4E.09 ¶09. Locator tones must be switched off while a signal flashes,
+  but not at a [pedestrian hybrid beacon](../control-scheme/pedestrian-actuated-red-indication.yml)
+  that pedestrians bring out of dark mode. [verified] Source: §4E.12 ¶05. So the manual
+  expects the device at such beacons, though it does not say so directly. [inference]
+  The rules make the device say which crossing it serves. Where two devices stand at least
+  10 ft apart, the walk indication is a percussive tone of 8–10 ticks per second with a
+  dominant component at 880 Hz. Closer than that, or on one pole, it must be a speech message
+  naming the street. [verified] Source: §4E.11 ¶07–08, ¶17–18. Each needs a tactile arrow
+  aligned with the crosswalk. [verified] Source: §4E.12 ¶01. The walk indication sounds only
+  during the walk interval, and the locator tone resumes during the change interval. [verified]
+  Source: §4E.11 ¶04, ¶25. The volume should be at most 5 dBA above ambient sound, adjusting
+  automatically up to 100 dBA. [verified] Source: §4E.11 ¶09–10. The locator tone should be
+  audible 6–12 ft from the button. [verified] Source: §4E.12 ¶06.
+  The device can carry more than the WALK. A press of one second or more can add crossing time,
+  a speech message naming the street, or audible beaconing from the far side of the crossing.
+  Beaconing is advised only after a study, for example at crosswalks longer than 70 ft.
+  [verified] Source: §4E.13 ¶01–02, ¶06.
+  Speech messages should not tell pedestrians it is "safe to cross". [verified] Source: §4E.11
+  ¶21. The device reports the signal, not the traffic, so a vehicle turning on red or failing
+  to yield remains the pedestrian's problem. [inference]
+  The manual cites no evaluation of the device. Whether it raises crossing success or reduces
+  conflicts for blind pedestrians is [open] in this corpus. These rules are the 2009 edition's.
+  Whether the 11th edition changed the numbers is [open].
+properties:
+  device_kind: signal
+  modality: multimodal
+links:
+  - target: ../control-scheme/leading-pedestrian-interval.yml
+    relationship: communicates
+  - target: ../control-scheme/fixed-time-signal-control.yml
+    relationship: communicates
+  - target: ../control-scheme/pedestrian-actuated-red-indication.yml
+    relationship: communicates
+    claim_tag: inference
+  - target: ../../catalog/mutcd-2009.md
+    relationship: cites
+  - target: ../control-device.ont.yml
+    relationship: instance-of

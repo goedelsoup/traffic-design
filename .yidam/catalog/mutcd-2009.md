@@ -1,13 +1,13 @@
 ---
 name: MUTCD 2009 edition, Chapters 4E and 4F
-description: The 2009 Manual on Uniform Traffic Control Devices, Chapter 4E (pedestrian control features) — pedestrian walking speeds for signal timing — and Chapter 4F (pedestrian hybrid beacons); superseded by the 11th edition.
+description: The 2009 Manual on Uniform Traffic Control Devices, Chapter 4E (pedestrian control features) — pedestrian walking speeds for signal timing and accessible pedestrian signals — and Chapter 4F (pedestrian hybrid beacons); superseded by the 11th edition.
 type: standard
 obtained: true
 retrieved: 2026-09-30
 location:
   - kind: url
     value: https://mutcd.fhwa.dot.gov/htm/2009/part4/part4e.htm
-    description: FHWA HTML of Chapter 4E (read)
+    description: FHWA HTML of Chapter 4E (§4E.06 read 2026-09-30; §4E.09–4E.13 read 2026-10-01)
   - kind: url
     value: https://mutcd.fhwa.dot.gov/htm/2009/part4/part4f.htm
     description: FHWA HTML of Chapter 4F (read 2026-10-01; Figures 4F-1 to 4F-3 are images and were not read)
@@ -59,3 +59,35 @@ established by this text.
 What a driver must do on alternating flashing red is not stated in Chapter 4F; it is set out
 elsewhere in the manual, which was not read for this purpose.
 
+
+**Sections 4E.09–4E.13, accessible pedestrian signals (read 2026-10-01; 4E.13 read to ¶07):**
+- 4E.09 ¶02 (Support): pedestrians with visual disabilities mainly start crossing "when they hear
+  the traffic in front of them stop and the traffic alongside them begin to move, which often
+  corresponds to the onset of the green interval."
+- 4E.09 ¶03 (Guidance): an engineering study should weigh demand, requests, traffic volumes
+  "including periods of low traffic volumes or high turn-on-red volumes", phasing complexity
+  ("split phases, protected turn phases, leading pedestrian intervals, and exclusive pedestrian
+  phases") and geometry.
+- 4E.09 ¶04 (Support): difficulties include "increasingly quiet cars, right turn on red (which
+  masks the beginning of the through phase), continuous right-turn movements, complex signal
+  operations, traffic circles, and wide streets."
+- 4E.09 ¶06–07, ¶13 (Standard): used "in combination with pedestrian signal timing"; must
+  indicate which crossing each device serves; not limited by time of day; each pushbutton
+  activates both the walk interval and the accessible signal.
+- 4E.10 ¶03 (Standard): pushbuttons under 10 ft apart or on one pole need a locator tone, a
+  tactile arrow, a speech walk message and a speech pushbutton information message.
+- 4E.11 ¶02–05, ¶07–08 (Standard): both audible and vibrotactile walk indications, during the
+  walk interval only; a percussive tone where devices are at least 10 ft apart, otherwise
+  speech; tones "repeat at eight to ten ticks per second" with "a dominant component at 880 Hz".
+- 4E.11 ¶09 (Guidance) and ¶10 (Standard): volume at most 5 dBA above ambient; automatic
+  adjustment "up to a maximum volume of 100 dBA".
+- 4E.11 ¶21 (Guidance): speech messages should not say it is "safe to cross".
+- 4E.12 ¶04, ¶06 (Standard): locator tones last 0.15 s or less, repeat at 1-s intervals and are
+  audible "6 to 12 feet from the pushbutton, or to the building line, whichever is less." ¶05
+  exempts pedestrian hybrid beacons from deactivation in flashing mode.
+- 4E.13 ¶02 (Standard): a press under one second actuates only the pedestrian timing; one
+  second or more also actuates extra features. ¶06 (Guidance): audible beaconing only after a
+  study, at crosswalks longer than 70 ft (unless split by a median with its own device), skewed
+  crosswalks, irregular geometry, or on request.
+
+No study of whether accessible signals change crossing outcomes is in this chapter.

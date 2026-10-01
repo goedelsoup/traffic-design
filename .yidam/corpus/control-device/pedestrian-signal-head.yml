@@ -7,8 +7,10 @@ description: |
   [MUTCD 11th edition](../../catalog/mutcd-11th-2023.md) §4D.02.
   A purely visual head does not tell pedestrians with vision disabilities that a leading
   interval has begun. They may start crossing when the vehicles start moving, when drivers do
-  not expect them, which is why the MUTCD pairs leading intervals with accessible pedestrian
-  signals. [verified]
+  not expect them, which is why the MUTCD pairs leading intervals with
+  [accessible pedestrian signals](accessible-pedestrian-signal.yml). [verified]
+  The 2009 edition lists leading intervals among the phasings that should prompt a study of
+  accessible signals. [verified] Source: [MUTCD 2009](../../catalog/mutcd-2009.md) §4E.09 ¶03.
 properties:
   device_kind: signal
   modality: visual
@@ -18,6 +20,8 @@ links:
   - target: ../control-scheme/fixed-time-signal-control.yml
     relationship: communicates
   - target: ../../catalog/mutcd-11th-2023.md
+    relationship: cites
+  - target: ../../catalog/mutcd-2009.md
     relationship: cites
   - target: ../control-device.ont.yml
     relationship: instance-of
