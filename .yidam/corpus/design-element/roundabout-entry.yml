@@ -1,0 +1,21 @@
+class: design-element
+label: Roundabout entry
+description: |
+  The approach lane where it meets the circulatory roadway: the yield line, the curb that
+  bounds the lane, and the splitter island that separates it from the exit. [inference] The
+  splitter island "forms part of the geometry to slow entering traffic". [verified] Source:
+  [NCHRP Research Report 1043](../../catalog/nchrp-1043.md) Exhibit 2.2.
+  The entry's geometry sets the entry path radius, R1, and so the entering speed. Where a
+  design misses its target speed, the guide names "roundabout size, location, or approach
+  alignment and entry geometry (lane width, outside radius, and entry angle)" as the primary
+  influences. [verified] Source: §9.4.
+properties:
+  element_kind: horizontal-geometry
+  primary_function: bring approaching traffic to the circulatory roadway on a curved path, at low speed, to a yield line
+links:
+  - target: ../design-parameter/entry-path-radius.yml
+    relationship: has-parameter
+  - target: ../../catalog/nchrp-1043.md
+    relationship: cites
+  - target: ../design-element.ont.yml
+    relationship: instance-of

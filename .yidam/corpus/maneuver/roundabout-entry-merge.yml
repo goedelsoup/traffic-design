@@ -1,0 +1,19 @@
+class: maneuver
+label: Roundabout entry merge
+description: |
+  A driver at a roundabout entry yields, accepts a gap in circulating traffic, and joins the
+  circulatory roadway. [inference] The driver yields to "any circulating traffic coming from
+  the left". [verified] Source:
+  [NCHRP Research Report 1043](../../catalog/nchrp-1043.md) Exhibit 2.2. So the gap search
+  is in one direction only, unlike at a two-way stop. [inference]
+properties:
+  maneuver_kind: merge
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: performed-by
+  - target: ../design-element/roundabout-entry.yml
+    relationship: enabled-by
+  - target: ../../catalog/nchrp-1043.md
+    relationship: cites
+  - target: ../maneuver.ont.yml
+    relationship: instance-of

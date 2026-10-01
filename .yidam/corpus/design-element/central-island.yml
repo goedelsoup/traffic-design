@@ -1,0 +1,20 @@
+class: design-element
+label: Roundabout central island
+description: |
+  "The central island is the center of a roundabout around which traffic circulates." It may
+  include a traversable truck apron and a non-traversable portion. [verified] Source:
+  [NCHRP Research Report 1043](../../catalog/nchrp-1043.md) Exhibit 2.2.
+  It is what removes the crossing conflicts: "the central island eliminates the more severe
+  crossing conflicts for left-turning vehicles". [verified] Left-turning traffic goes around
+  it rather than across opposing flow. [inference]
+  Its raised edge is also a fixed object. In 85% of the US roundabout fatal crashes reviewed
+  for 2005–2013, a vehicle struck a fixed object, and in 76% it struck the curb. [verified]
+  Which curb, central island or approach, the guide does not say. [open]
+properties:
+  element_kind: horizontal-geometry
+  primary_function: deflect circulating traffic around the centre of the intersection, so that no path crosses it
+links:
+  - target: ../../catalog/nchrp-1043.md
+    relationship: cites
+  - target: ../design-element.ont.yml
+    relationship: instance-of

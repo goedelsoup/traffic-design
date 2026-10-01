@@ -1,0 +1,17 @@
+class: design-element
+label: Roundabout circulatory roadway
+description: |
+  The ring of carriageway around the central island. Entering vehicles must yield to "any
+  circulating traffic coming from the left" on it. [verified] Source:
+  [NCHRP Research Report 1043](../../catalog/nchrp-1043.md) Exhibit 2.2. Traffic therefore
+  circulates counterclockwise, as the guide's right-hand-traffic setting implies. [inference]
+  It is where an entering vehicle merges with circulating traffic, the conflict that remains
+  once the central island removes the crossing conflicts. [inference]
+properties:
+  element_kind: horizontal-geometry
+  primary_function: carry circulating traffic around the central island, from each entry to each exit
+links:
+  - target: ../../catalog/nchrp-1043.md
+    relationship: cites
+  - target: ../design-element.ont.yml
+    relationship: instance-of

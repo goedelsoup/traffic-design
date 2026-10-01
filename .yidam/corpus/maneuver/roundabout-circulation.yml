@@ -1,0 +1,19 @@
+class: maneuver
+label: Roundabout circulation
+description: |
+  A vehicle travelling around the central island from its entry toward its exit, with priority
+  over entering traffic. [verified] Source:
+  [NCHRP Research Report 1043](../../catalog/nchrp-1043.md) Exhibit 2.2.
+  Every movement, including the left turn, is made this way, so left turns never cross
+  opposing traffic. [inference]
+properties:
+  maneuver_kind: through
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: performed-by
+  - target: ../design-element/circulatory-roadway.yml
+    relationship: enabled-by
+  - target: ../../catalog/nchrp-1043.md
+    relationship: cites
+  - target: ../maneuver.ont.yml
+    relationship: instance-of
