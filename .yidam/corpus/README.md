@@ -176,8 +176,9 @@ Sorted by: kind, then alphabetically.
 | [pedestrian-counterflow-lanes.yml](flow-phenomenon/pedestrian-counterflow-lanes.yml) | flow-phenomenon | Lane formation and capacity loss in pedestrian counterflow | 3 | 9v / 4i / 2o | 0v / 1i / 0o | 46 |
 | [pedestrian-speed-density-relation.yml](flow-phenomenon/pedestrian-speed-density-relation.yml) | flow-phenomenon | Pedestrian fundamental diagram | 6 | 4v / 2i / 1o | 0v / 1i / 0o | 40 |
 | [roundabout-entry-queue.yml](flow-phenomenon/roundabout-entry-queue.yml) | flow-phenomenon | Roundabout entry queue | 5 | 3v / 1i / 0o | — | 28 |
+| [single-file-bicycle-flow-breakdown.yml](flow-phenomenon/single-file-bicycle-flow-breakdown.yml) | flow-phenomenon | Single-file bicycle flow breakdown | 3 | 5v / 10i / 2o | 0v / 1i / 0o | 52 |
 | [stair-bottleneck-flow.yml](flow-phenomenon/stair-bottleneck-flow.yml) | flow-phenomenon | Bottleneck flow at an egress stair | 4 | 2v / 4i / 2o | — | 29 |
-| [stop-and-go-wave.yml](flow-phenomenon/stop-and-go-wave.yml) | flow-phenomenon | Stop-and-go wave (phantom jam) | 6 | 8v / 3i / 1o | — | 49 |
+| [stop-and-go-wave.yml](flow-phenomenon/stop-and-go-wave.yml) | flow-phenomenon | Stop-and-go wave (phantom jam) | 7 | 10v / 3i / 2o | — | 58 |
 | [child-pedestrian-crossing-skill.yml](human-factor/child-pedestrian-crossing-skill.yml) | human-factor | Child pedestrian road-crossing skill | 6 | 10v / 7i / 2o | — | 62 |
 | [driver-attention-to-cyclists.yml](human-factor/driver-attention-to-cyclists.yml) | human-factor | Driver attention to cyclists | 5 | 14v / 9i / 1o | 0v / 1i / 0o | 61 |
 | [pedestrian-distraction.yml](human-factor/pedestrian-distraction.yml) | human-factor | Pedestrian distraction (mobile device, music, conversation) | 4 | 6v / 2i / 0o | — | 35 |
