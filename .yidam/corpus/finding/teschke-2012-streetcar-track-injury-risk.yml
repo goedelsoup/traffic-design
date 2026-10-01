@@ -8,9 +8,11 @@ description: |
   The same model put downhill grades at 2.32 (1.72, 3.13) and construction at 1.93 (1.27,
   2.94). [verified] The authors note renewed interest in streetcars, and say the result
   "deserves consideration in broader transportation planning". [verified]
-  The study did not record how injuries at tracks happened, so the finding cannot tell
-  wheel capture apart from other pathways. [verified] Its evidence for any particular
-  pathway is therefore [open].
+  The study did not record how injuries at tracks happened, so the finding alone cannot tell
+  wheel capture apart from other pathways. [verified] A later analysis of the Toronto cases
+  found 85 % of track crashes were tyres caught in the flangeway, so the excess risk is mostly
+  wheel capture. [inference] Source:
+  [Teschke et al. 2016](teschke-2016-track-crash-circumstances.yml).
 properties:
   method: cross-sectional
   effect_value: 3.04
@@ -26,12 +28,14 @@ properties:
 links:
   - target: ../mechanism/rail-groove-wheel-capture.yml
     relationship: supports
-    claim_tag: open
+    claim_tag: inference
   - target: ../performance-measure/cyclist-injury-risk.yml
     relationship: quantifies
   - target: ../jurisdiction/canada.yml
     relationship: observed-in
   - target: ../../catalog/teschke-2012.md
+    relationship: cites
+  - target: ../../catalog/teschke-2016.md
     relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of

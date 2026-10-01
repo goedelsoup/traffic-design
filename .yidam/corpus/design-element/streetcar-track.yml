@@ -7,11 +7,22 @@ description: |
   adjusted OR 3.04 (95% CI 1.80, 5.11). The authors say this "does not appear to have been
   reported elsewhere". [verified] Source:
   [Teschke et al. 2012](../../catalog/teschke-2012.md).
+  Toronto girder-rail flangeways are 37.5 mm wide at the top and 34.5 mm just below; tee-rail
+  flangeways vary, and US guidelines give 38 to 50 mm. [verified] Over half of commonly sold
+  bike tyres are narrower than 34.5 mm. [verified] Source:
+  [Teschke et al. 2016](../../catalog/teschke-2016.md). It brings cyclists down in two ways:
+  [the groove catches the wheel](../mechanism/rail-groove-wheel-capture.yml), and
+  [the tyre slips on the rail head](../mechanism/rail-surface-slip.yml). [inference]
+  Where the track has its own right of way, no Toronto track crash between intersections was
+  recorded; at the intersections of those lines, where track and riders meet, some were.
+  [verified]
 properties:
   element_kind: surface
   primary_function: guide rail vehicles along or across the street
 links:
   - target: ../../catalog/teschke-2012.md
+    relationship: cites
+  - target: ../../catalog/teschke-2016.md
     relationship: cites
   - target: ../design-element.ont.yml
     relationship: instance-of

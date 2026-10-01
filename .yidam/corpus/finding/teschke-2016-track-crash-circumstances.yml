@@ -35,7 +35,7 @@ properties:
 links:
   - target: ../mechanism/rail-groove-wheel-capture.yml
     relationship: supports
-    claim_tag: open
+    claim_tag: inference
   - target: ../mechanism/rail-surface-slip.yml
     relationship: supports
     claim_tag: inference
