@@ -46,7 +46,7 @@ Sorted by: kind, then alphabetically.
 | [darkness.yml](context/darkness.yml) | context | Darkness | 18 | 11v / 14i / 1o | — | 115 |
 | [defective-road-surface.yml](context/defective-road-surface.yml) | context | Poor or defective carriageway surface | 10 | 8v / 12i / 1o | 0v / 1i / 1o | 58 |
 | [emergency-evacuation.yml](context/emergency-evacuation.yml) | context | Emergency evacuation | 3 | 0v / 2i / 1o | — | 17 |
-| [extreme-heat.yml](context/extreme-heat.yml) | context | Extreme heat | 5 | 10v / 4i / 1o | 0v / 3i / 0o | 43 |
+| [extreme-heat.yml](context/extreme-heat.yml) | context | Extreme heat | 7 | 11v / 5i / 1o | 0v / 4i / 0o | 55 |
 | [flooded-carriageway.yml](context/flooded-carriageway.yml) | context | Flooded carriageway | 6 | 8v / 5i / 2o | 1v / 3i / 0o | 44 |
 | [fog.yml](context/fog.yml) | context | Fog | 4 | 6v / 6i / 1o | 1v / 0i / 1o | 39 |
 | [high-winds.yml](context/high-winds.yml) | context | High winds | 6 | 8v / 7i / 1o | 0v / 2i / 0o | 47 |
@@ -298,6 +298,7 @@ Sorted by: kind, then alphabetically.
 | [driver-phone-distraction.yml](human-factor/driver-phone-distraction.yml) | human-factor | Driver distraction by smartphone use | 5 | 8v / 7i / 1o | 2v / 0i / 0o | 52 |
 | [driver-sleep-loss.yml](human-factor/driver-sleep-loss.yml) | human-factor | Driver sleep loss | 3 | 10v / 3i / 1o | 1v / 0i / 0o | 44 |
 | [hazard-perception.yml](human-factor/hazard-perception.yml) | human-factor | Hazard perception | 5 | 7v / 5i / 1o | 0v / 1i / 0o | 46 |
+| [heat-load-tolerance-while-walking.yml](human-factor/heat-load-tolerance-while-walking.yml) | human-factor | Heat load tolerance while walking | 8 | 11v / 7i / 1o | 1v / 5i / 0o | 65 |
 | [low-speed-bicycle-balance.yml](human-factor/low-speed-bicycle-balance.yml) | human-factor | Low-speed bicycle balance control | 7 | 15v / 11i / 1o | 0v / 1i / 0o | 75 |
 | [night-pedestrian-recognition.yml](human-factor/night-pedestrian-recognition.yml) | human-factor | Night-time recognition of pedestrians by drivers | 12 | 18v / 9i / 1o | 2v / 0i / 0o | 89 |
 | [pedestrian-distraction.yml](human-factor/pedestrian-distraction.yml) | human-factor | Pedestrian distraction (mobile device, music, conversation) | 4 | 6v / 2i / 0o | — | 35 |
