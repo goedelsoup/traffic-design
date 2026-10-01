@@ -10,8 +10,23 @@ description: |
   protection. It is also H.J. Klar's argument that an over-long amber, which some drivers ride
   and others stop at, raises "rear-end collision potential". [verified] Source: Klar's
   discussion in [Olson and Rothery](../../catalog/olson-rothery-hrb330.md). It is an argument
-  there, not a measurement; no conflict or crash rate for this interaction has been read.
-  [open]
+  there, not a measurement. [verified]
+  Evidence since:
+  - Re-timing yellow and all-red to the ITE formula at 40 New York intersections did not
+    reduce rear-end crashes (odds ratio 1.12, not significant), while injury crashes fell
+    12%. [verified] Source:
+    [Retting, Chapline and Williams](../../catalog/retting-chapline-williams-2002.md).
+    A longer yellow does not reduce rear-end crashes. Neither study shows whether it raises
+    them. [inference]
+  - Following gaps shrink at the end of yellow: post-encroachment time reached 0.8 s at the
+    yellow-to-red transition at one drone-filmed intersection. [verified] Source:
+    [Islam et al. 2023](../../catalog/islam-2023-signal-timing-near-misses.md).
+  - Rear-end events dominate both simulated conflicts and recorded crashes at signalized
+    intersections. [verified] Source: [FHWA-HRT-08-051](../../catalog/fhwa-hrt-08-051.md).
+    That evidence covers all rear-end conflicts, not only those at yellow onset.
+
+  A conflict or crash rate for this specific interaction, separated from other rear-end
+  events, has still not been read. [open]
 properties:
   interaction_type: rear-end
   is_conflict: depends
@@ -25,6 +40,12 @@ links:
   - target: ../../catalog/nchrp-731.md
     relationship: cites
   - target: ../../catalog/olson-rothery-hrb330.md
+    relationship: cites
+  - target: ../../catalog/retting-chapline-williams-2002.md
+    relationship: cites
+  - target: ../../catalog/islam-2023-signal-timing-near-misses.md
+    relationship: cites
+  - target: ../../catalog/fhwa-hrt-08-051.md
     relationship: cites
   - target: ../interaction.ont.yml
     relationship: instance-of

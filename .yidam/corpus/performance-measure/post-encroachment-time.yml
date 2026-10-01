@@ -1,10 +1,21 @@
 class: performance-measure
 label: Post-encroachment time
 description: |
-  The time between the first road user leaving a conflict area and the second arriving at
-  it. [inference] A surrogate safety measure: it can be measured from trajectories without
-  waiting for crashes, and values below about 1 to 1.5 s are commonly treated as serious
-  conflicts, a threshold that is [open] and varies by study.
+  "the time between when the first vehicle last occupied a position and the time when the
+  second vehicle subsequently arrived to the same position. A value of zero indicates a
+  collision." A conflict is scored by its minimum PET. [verified] Source:
+  [FHWA-HRT-08-051](../../catalog/fhwa-hrt-08-051.md).
+  It is a surrogate safety measure, read from trajectories without waiting for crashes.
+  [inference] It does not need the two users to be on a collision course, unlike
+  [time-to-collision](time-to-collision.yml). [inference]
+  There is no settled threshold. FHWA's SSAM screens at 5.0 s and attributes the use of a PET
+  threshold to Hydén. In its 83-site validation, too few crossing conflicts passed to test,
+  and the authors judged PET "may be inappropriate for screening out conflict events".
+  [verified] Source: [FHWA SSAM validation](../finding/ssam-2008-conflict-crash-correlation.yml).
+  A drone study recorded values under 5 s and saw minima of 0.8 s at the end of yellow.
+  [verified] Source: [Islam et al. 2023](../finding/islam-2023-pet-at-yellow-end.yml).
+  Which PET value separates a serious conflict from ordinary close following is still
+  [open].
 properties:
   measure_family: safety-surrogate
   unit: s
@@ -12,5 +23,10 @@ properties:
 links:
   - target: ../interaction/turning-vehicle-pedestrian-conflict.yml
     relationship: measures
+  - target: ../interaction/stop-go-rear-end-conflict.yml
+    relationship: measures
+    claim_tag: inference
+  - target: ../../catalog/fhwa-hrt-08-051.md
+    relationship: cites
   - target: ../performance-measure.ont.yml
     relationship: instance-of
