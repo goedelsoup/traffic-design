@@ -1,0 +1,72 @@
+class: human-factor
+label: Low-speed bicycle balance control
+description: |
+  A rider's ability to keep a bicycle upright and on line when it is moving too slowly to
+  steady itself. [inference] Below a certain speed, holding a bicycle upright is entirely the
+  rider's job. Some of that work is constant small steering, and some is letting the bicycle
+  roll under a still upper body. [inference] It matters wherever a design makes cyclists slow
+  down, look behind, or ride close to an edge or to each other. [inference]
+
+  **Why slow is unstable.** In the benchmark model of one bicycle with a rigid rider, the
+  uncontrolled bicycle is laterally unstable from 1 to 10 m/s except between about 4.3 and
+  6 m/s, where it steadies itself. Below 4.3 m/s its weave mode grows. [verified] Source:
+  [Alizadehsaravi & Moore 2023](../../catalog/alizadehsaravi-2023-bicycle-balance-assist.md)
+  Methods. 4.3 m/s is about 15 km/h. [inference] The same paper reports, from another study,
+  that the unstable motion can double in as little as 0.3 s. [verified] Neither number was
+  measured on riders here, and the speeds belong to one model bicycle. [verified] Source: the
+  catalog entry's defects.
+
+  **What riders did.** 18 riders aged about 67 and 14 aged about 23 rode a 30 m straight line
+  marked with 5 cm tape, at a self-chosen steady 2 to 5 m/s. [verified] Riding straight
+  ahead, the older group rolled the bicycle faster on average. The age effect on roll rate was
+  significant (p = 0.015, Cohen's d = 0.457). Its effect on steering rate was not
+  (p = 0.163). [verified] Source: Table 1 and Results. A short look back over the shoulder,
+  with one hand lifted, raised both steering rate (p < 0.001) and roll rate (p < 0.001,
+  d = 0.708). The rise did not differ by age. [verified] Source: Table 3. Five of the 18 older
+  riders, all men, failed the first shoulder-check trial at least once. A stiff neck that made
+  some older riders turn the torso to look back was common. [verified] Source: Limitations. A
+  1.2 Nm push on the handlebar, standing in for a bump or a gust, raised both rates too. A
+  1 s push during the shoulder check had the largest effects measured (d = 1.997 on steering).
+  [verified] Source: Results. Upper-body lean rate did not change with any of these.
+  [verified]
+
+  **What it means for a design check.** The places that ask a cyclist to look back while
+  riding slowly combine the two loads this study added. Merges, lane changes and turns from a
+  cycle track are examples. [inference] Those are where a rider's wobble is likely to be
+  largest, and largest of all for older riders. [inference] A rough surface or a gust at the
+  same spot adds the third load. [inference] Narrow paths, slow uphill sections and the
+  approach to a stop line are where riders spend time below the self-stable speed.
+  [inference] The study measured rates, not sideways distance, so it gives no width a slow
+  rider needs. [verified] How much lateral room a slow or looking-back rider sweeps is [open]
+  in this corpus. So is whether a mirror, a wider path or a layout that removes the look back
+  cuts single-bicycle falls.
+
+  **Why it may matter for crashes.** The paper cites a Dutch report that 70% of cycling
+  crashes in the Netherlands in 2020 were single-actor, with "slippery surfaces and loss of
+  balance as the main causes". [verified] That report was not read here. [verified] Older
+  riders' crashes are more often fatal, as on the
+  [older cyclist](../road-user-type/older-cyclist.yml) node, so a balance loss that a young
+  rider survives may not be survived by an older one. [inference]
+
+  **Limits.** The two age groups rode at different sites, on asphalt and on brick paving, so
+  the age effect is mixed with surface. The authors say so. [verified] Source: Limitations.
+  The sample is 32 healthy volunteers on one prototype e-bike, on a straight line in a car
+  park. [verified] The steer-motor assist reduced both rates in every condition. [verified]
+  It is a device, not a road design. [inference]
+properties:
+  factor_kind: motor
+  unit: m/s
+links:
+  - target: ../road-user-type/cyclist.yml
+    relationship: constrains
+  - target: ../road-user-type/older-cyclist.yml
+    relationship: constrains
+  - target: ../road-user-type/e-bike-rider.yml
+    relationship: constrains
+    claim_tag: inference
+  - target: ../design-element/cycle-track.yml
+    relationship: related-to
+  - target: ../../catalog/alizadehsaravi-2023-bicycle-balance-assist.md
+    relationship: cites
+  - target: ../human-factor.ont.yml
+    relationship: instance-of
