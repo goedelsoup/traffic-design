@@ -36,7 +36,7 @@ Sorted by: kind, then alphabetically.
 | [active-work-zone.yml](context/active-work-zone.yml) | context | Active road work zone | 5 | 10v / 5i / 1o | 1v / 0i / 0o | 55 |
 | [child-protection-zone.yml](context/child-protection-zone.yml) | context | Child protection zone (school zone) | 7 | 7v / 9i / 1o | 0v / 3i / 0o | 63 |
 | [clock-change-transition.yml](context/clock-change-transition.yml) | context | Clock change between standard and daylight saving time | 4 | 10v / 4i / 1o | 0v / 2i / 0o | 45 |
-| [darkness.yml](context/darkness.yml) | context | Darkness | 8 | 6v / 6i / 1o | — | 59 |
+| [darkness.yml](context/darkness.yml) | context | Darkness | 10 | 7v / 8i / 1o | — | 70 |
 | [emergency-evacuation.yml](context/emergency-evacuation.yml) | context | Emergency evacuation | 3 | 0v / 2i / 1o | — | 17 |
 | [extreme-heat.yml](context/extreme-heat.yml) | context | Extreme heat | 5 | 10v / 4i / 1o | 0v / 3i / 0o | 43 |
 | [fog.yml](context/fog.yml) | context | Fog | 4 | 6v / 6i / 1o | 1v / 0i / 1o | 39 |
@@ -99,6 +99,7 @@ Sorted by: kind, then alphabetically.
 | [raised-crosswalk.yml](design-element/raised-crosswalk.yml) | design-element | Raised crosswalk | 2 | 0v / 2i / 0o | — | 14 |
 | [roundabout-entry.yml](design-element/roundabout-entry.yml) | design-element | Roundabout entry | 3 | 2v / 1i / 0o | — | 21 |
 | [speed-hump.yml](design-element/speed-hump.yml) | design-element | Speed hump | 5 | 2v / 1i / 0o | — | 26 |
+| [street-lighting.yml](design-element/street-lighting.yml) | design-element | Street lighting | 4 | 7v / 6i / 1o | 0v / 1i / 0o | 40 |
 | [streetcar-track.yml](design-element/streetcar-track.yml) | design-element | Streetcar or train track in the riding surface | 3 | 4v / 2i / 0o | — | 28 |
 | [travel-lane.yml](design-element/travel-lane.yml) | design-element | Travel lane | 3 | 0v / 2i / 0o | — | 16 |
 | [calming-device-spacing.yml](design-parameter/calming-device-spacing.yml) | design-parameter | Calming device spacing | 7 | 5v / 0i / 0o | — | 38 |
