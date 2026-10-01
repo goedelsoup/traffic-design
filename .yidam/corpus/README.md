@@ -78,7 +78,7 @@ Sorted by: kind, then alphabetically.
 | [indian-arterial-mixed-traffic.yml](demand-profile/indian-arterial-mixed-traffic.yml) | demand-profile | Mixed motor traffic on an Indian urban arterial, weekday daytime | 5 | 6v / 3i / 1o | — | 33 |
 | [new-years-eve-midnight-dispersal.yml](demand-profile/new-years-eve-midnight-dispersal.yml) | demand-profile | Pedestrian dispersal after midnight on New Year's Eve, at a city riverfront | 4 | 0v / 16i / 3o | — | 60 |
 | [recreational-path-cycling-season.yml](demand-profile/recreational-path-cycling-season.yml) | demand-profile | Recreational path cycling across the week and season | 3 | 13v / 5i / 2o | 1v / 0i / 0o | 48 |
-| [signalised-intersection-daily-pedestrians.yml](demand-profile/signalised-intersection-daily-pedestrians.yml) | demand-profile | Daily pedestrian demand at a signalised intersection | 3 | 10v / 3i / 0o | — | 39 |
+| [signalised-intersection-daily-pedestrians.yml](demand-profile/signalised-intersection-daily-pedestrians.yml) | demand-profile | Daily pedestrian demand at a signalised intersection | 5 | 11v / 4i / 0o | — | 50 |
 | [summer-weekday-commuter-trail-cycling.yml](demand-profile/summer-weekday-commuter-trail-cycling.yml) | demand-profile | Summer weekday cycling on a commuter trail, Monday to Friday | 4 | 11v / 9i / 4o | 1v / 0i / 0o | 57 |
 | [transit-hub-commuter-footfall.yml](demand-profile/transit-hub-commuter-footfall.yml) | demand-profile | Pedestrian footfall outside a city rail terminal on a weekday morning | 4 | 3v / 11i / 3o | 0v / 1i / 0o | 52 |
 | [weekday-am-peak.yml](demand-profile/weekday-am-peak.yml) | demand-profile | Weekday morning peak hour | 3 | 4v / 3i / 0o | — | 28 |
@@ -120,6 +120,7 @@ Sorted by: kind, then alphabetically.
 | [mutcd-2009-multi-way-stop.yml](design-standard/mutcd-2009-multi-way-stop.yml) | design-standard | MUTCD 2009 multi-way stop criteria | 4 | 6v / 1i / 2o | — | 35 |
 | [mutcd-2009-no-turn-on-red.yml](design-standard/mutcd-2009-no-turn-on-red.yml) | design-standard | MUTCD 2009 turn-on-red rule and No Turn on Red sign conditions | 6 | 11v / 7i / 2o | — | 57 |
 | [mutcd-2009-pedestrian-hybrid-beacon.yml](design-standard/mutcd-2009-pedestrian-hybrid-beacon.yml) | design-standard | MUTCD 2009 pedestrian hybrid beacon | 7 | 8v / 2i / 1o | 0v / 1i / 0o | 49 |
+| [mutcd-2009-pedestrian-volume-signal-warrant.yml](design-standard/mutcd-2009-pedestrian-volume-signal-warrant.yml) | design-standard | MUTCD 2009 pedestrian volume signal warrant (Warrant 4) | 6 | 12v / 5i / 1o | 1v / 0i / 0o | 57 |
 | [mutcd-2009-yellow-change-interval.yml](design-standard/mutcd-2009-yellow-change-interval.yml) | design-standard | MUTCD 2009 — yellow change and red clearance intervals | 4 | 11v / 2i / 1o | 1v / 0i / 0o | 45 |
 | [mutcd-leading-pedestrian-interval.yml](design-standard/mutcd-leading-pedestrian-interval.yml) | design-standard | MUTCD leading pedestrian interval | 6 | 1v / 1i / 0o | 0v / 1i / 0o | 33 |
 | [mutcd-pedestrian-walking-speed.yml](design-standard/mutcd-pedestrian-walking-speed.yml) | design-standard | MUTCD pedestrian clearance walking speed | 7 | 5v / 2i / 0o | — | 43 |
