@@ -1,0 +1,42 @@
+class: facility
+label: Railway level crossing
+description: |
+  A place where a road and a railway cross at grade. While a train passes, road traffic and
+  pedestrians are held by lights and, where fitted, barriers. [inference] The closure works
+  like a long red phase whose length is set by the train, not by the road. [inference]
+  At a gated crossing beside a village rail stop near Wrocław, three measured closures lasted
+  172, 163 and 143 s, and the train reached the crossing 144, 125 and 115 s after the red
+  signal came on. [verified] Source:
+  [Zawodny et al. 2023](../../catalog/zawodny-2023-level-crossing-closure.md) Table 2. So
+  about two minutes of each closure passed before the train arrived, and about 28–38 s after.
+  [inference] The authors trace the early closing to fixed-point detection set for the line's
+  top speed, which closes the crossing "when the train is standing next to the platform".
+  [verified] Source: §1.
+  Their own clearance arithmetic needs far less. A pedestrian at 1.4 m/s crosses the 11.5 m
+  between barriers in 8.21 s; with reaction and gate times they reach "18 s in total". [verified]
+  Source: §3. In a Vissim model of the three road approaches, cutting the closure from 172 s
+  to 54 s cut mean vehicle [delay](../performance-measure/control-delay.yml) from 44.2,
+  12.9 and 20.2 s/veh to 5.4, 2.8 and 2.0 s/veh.
+  [verified] Source: Table 3. Against the 143 s closure the cuts were 63.6–86.8%, below the
+  "not less than 75%" the conclusions state. [verified] Source: Table 5; §5.
+  Delay fell faster than the closure. [inference] That fits delay at a red phase, which grows
+  with the square of the red time: (54/172)² is about 0.10, a cut of about 90%, close to the
+  78–90% simulated against that closure. [inference] So at a level crossing, minutes of
+  closure cost far more delay than a signal's red of similar total time split into short
+  phases. [inference]
+  The study is one site, simulated, with vehicles only; how pedestrians behave during a long
+  closure is not measured. [verified] The authors say long delays may lead "impatient drivers
+  [to] break traffic rules", citing studies not read. [verified] Source: §1. Whether
+  shorter closures reduce barrier violations by drivers or pedestrians is [open], and so is
+  whether the 54 s design is safe, since no safety measure was computed. [verified]
+properties:
+  facility_type: intersection
+  setting: suburban
+links:
+  - target: ../design-element/travel-lane.yml
+    relationship: composed-of
+    claim_tag: inference
+  - target: ../../catalog/zawodny-2023-level-crossing-closure.md
+    relationship: cites
+  - target: ../facility.ont.yml
+    relationship: instance-of
