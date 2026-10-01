@@ -9,12 +9,19 @@ description: |
   [Teschke et al. 2016](../../catalog/teschke-2016.md), Results.
   Neither study measured how often riders cross track when it is wet, so the risk of a skid per
   wet crossing is not known. [open]
+  The freeway weather studies measure the reverse: falling precipitation, taken from airport
+  stations, not the state of the road. The FHWA study names the missing surface data as a
+  limit. [verified] Source: [FHWA-HOP-07-073](../../catalog/fhwa-hop-07-073.md) p. 6-1. How
+  much of rain's 10–11% capacity loss is due to the wet surface, and how much to falling rain
+  and lower visibility, is therefore [open]. See [precipitation](precipitation.yml).
 properties:
   context_kind: surface-condition
 links:
   - target: ../../catalog/bhuiyan-2023-atrf.md
     relationship: cites
   - target: ../../catalog/teschke-2016.md
+    relationship: cites
+  - target: ../../catalog/fhwa-hop-07-073.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of

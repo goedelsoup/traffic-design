@@ -1,0 +1,42 @@
+class: finding
+label: FHWA 2006 — on three US metropolitan freeway networks, rain cut capacity by 10–11% at any intensity and snow by 12–20%, while jam density did not change
+description: |
+  Detector data from 12 freeway stations in the Twin Cities, Seattle and Baltimore, over two
+  years in each city, were matched to precipitation and visibility at the nearest airport. A
+  speed–flow–density model was fitted for each weather condition. [verified] Source:
+  [FHWA-HOP-07-073](../../catalog/fhwa-hop-07-073.md) pp. 4-1 to 4-6 and ES-5.
+  Ranges across the three cities [verified] (Table ES.2, p. ES-6):
+
+  | | Light rain | Rain ~1.6 cm/h | Light snow | Snow ~0.3 cm/h |
+  |---|---|---|---|---|
+  | Free-flow speed | −2 to −3.6% | −6 to −9% | −5 to −16% | −5 to −19% |
+  | Speed at capacity | −8 to −10% | −8 to −14% | −5 to −16% | −5 to −19% |
+  | Capacity | −10 to −11% | −10 to −11% | −12 to −20% | — |
+
+  Capacity reductions "are not affected by the rain intensity" over 0–1.7 cm/h, nor by snow
+  intensity, and "Traffic stream jam density is not impacted by weather conditions".
+  [verified] P. 5-17.
+  Visibility falling from 4.8 km to zero gave reductions of about 10%, larger in snow.
+  [verified] P. 5-18.
+properties:
+  method: cross-sectional
+  effect_value: -10.5
+  effect_unit: percent change in freeway capacity under rain of any intensity up to 1.7 cm/h, midpoint of the reported −10% to −11% range
+  conditions: |
+    Twin Cities (2002, 2004; four loop-detector stations), Seattle (2003, 2004; five) and
+    Baltimore (2002, 2003; three radar stations), all freeways. Weather comes from airport
+    stations 3.2–25 km from the detectors, and no road-surface condition was recorded.
+    [verified] So a station may be logged as dry while the road is wet, or the reverse, which
+    would bias the estimated effects towards zero. [inference] Cross-sectional: conditions
+    were compared as they occurred, with no intervention. [inference] The midpoint used for
+    `effect_value` is [inference].
+  standing: verified
+links:
+  - target: ../performance-measure/lane-throughput.yml
+    relationship: quantifies
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/fhwa-hop-07-073.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
