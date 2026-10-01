@@ -1,0 +1,99 @@
+class: design-parameter
+label: Intersection sight distance (junction visibility splay)
+description: |
+  How far a driver waiting on a minor road can see along the major road in each direction. It
+  is the length of a sight line drawn from a point some way back from the major road's edge.
+  [inference] Two numbers fix it: how far back the driver's eye sits, and how far along the
+  major road the view must reach. [inference] Standards agree on that geometry but size both
+  numbers very differently, because they ask different questions of the gap. [inference]
+
+  **A splay sized to stopping.** Manual for Streets calls the setback the X distance and the
+  reach the Y distance. "An X distance of 2.4 m should normally be used in most built-up
+  situations", a reasonable maximum from the front of a car to the driver's eye, and "The Y
+  distance should be based on values for SSD (Table 7.1)". [verified] Source:
+  [Manual for Streets](../../catalog/manual-for-streets-2007.md) §7.7.6, §7.7.10. At 48 km/h
+  that table gives 40 m, or 43 m with the bonnet allowance. [verified] Source: Table 7.1. So
+  the view need only reach as far as a major-road driver needs to stop for a car that has
+  pulled out. [inference]
+
+  **A sight line sized to a gap.** The US method restated by Michigan DOT multiplies the
+  major-road design speed by a time gap. The gaps "have been developed empirically" from
+  "observed driver behaviors". [verified] For a passenger car turning left from a stop onto a
+  two-lane road the gap is 7.5 s. For a right turn or a crossing it is 6.5 s. Single-unit and
+  combination trucks get 9.5 s and 11.5 s, or 8.5 s and 10.5 s. [verified] Source:
+  [MDOT sight distance guidelines](../../catalog/mdot-sight-distance-2025.md) pp. 39–43. At
+  30 mph the design values are 335 ft for the left turn and 290 ft for the right turn or
+  crossing, against a stopping sight distance of 200 ft. [verified] Source: pp. 42 and 44.
+  That is about 102 m and 88 m, against 61 m. [inference] The driver's eye is placed 18 ft
+  back from the edge of the major road's outside through lane, or 14.5 ft where sight is
+  restricted. [verified] Source: p. 45. That is 4.4 to 5.5 m, against Manual for Streets'
+  2.4 m. [inference] MDOT restates the 2018 AASHTO policy, which was not obtained here.
+  [verified] Source: the catalog entry.
+
+  **What the difference means.** At about 30 mph, the US left-turn sight line is about two and
+  a half times the UK splay. [inference] Two things make that comparison approximate. The UK
+  table is keyed to 85th-percentile speed, the US one to design speed. The two setbacks are
+  also measured from slightly different lines. [inference] The US text says that sight distance
+  equal to stopping sight distance is enough "to anticipate and avoid collisions". Longer
+  distances are "desirable" so that major-road drivers need not "stop or slow" for an
+  entering car. [verified] Source: p. 39. So the extra length buys gap acceptance without
+  disturbing the major stream. The text does not claim it buys safety. [inference]
+
+  **Why more is not simply better.** Manual for Streets argues the reverse for the setback.
+  Longer X distances "enable drivers to look for gaps as they approach the junction". That
+  raises minor-arm capacity, but "also increases the possibility that drivers on the minor
+  approach will fail to take account of other road users, particularly pedestrians and
+  cyclists", and may bring "more shunt accidents on the minor arm". [verified] Source: §7.7.9.
+  It cites TRL Report 184 as finding "that accident risk increased with greater minor-road
+  sight distance". [verified] That report was not read here, so the size of the effect and
+  what else it controlled for are [open]. A driver who can judge the gap while still rolling
+  is looking along the major road just as they cross the footway and any crossing on the
+  minor arm. That fits [driver scanning at intersections](../behavior/driver-scanning-at-intersections.yml),
+  where scans grew larger near the junction. [inference] The same manual also judges that
+  narrow splays at private driveways "will encourage drivers to emerge more cautiously". It
+  says parking in splays "does not appear to create significant problems in practice". [verified]
+  Source: §7.8.3, §7.8.5. Neither passage gives data. [verified] Source: the catalog entry.
+
+  **At signals.** The US guidance still asks for intersection sight distance at signals, for
+  malfunctions, violations, flashing operation and turns on red. Where it is short, "right
+  turns on red should be prohibited". [verified] Source: p. 45.
+
+  **For a design check.** Two questions decide which sizing to use. Must the waiting driver be
+  able to enter without slowing major-road traffic, or only be seen in time for it to stop?
+  And how many walkers and cyclists cross the minor arm where the driver is looking for a
+  gap? [inference] No source read here compares collisions at junctions built to the two
+  sizings. Whether the UK splay or the US sight line has fewer casualties is [open] in this
+  corpus.
+properties:
+  symbol: ISD; X and Y distances
+  unit: m
+  quantity_kind: length
+links:
+  - target: stopping-sight-distance.yml
+    relationship: related-to
+  - target: ../behavior/gap-acceptance.yml
+    relationship: related-to
+  - target: ../behavior/driver-scanning-at-intersections.yml
+    relationship: related-to
+  - target: ../control-device/stop-sign.yml
+    relationship: related-to
+  - target: ../control-device/yield-sign.yml
+    relationship: related-to
+  - target: ../maneuver/far-side-turn-across-oncoming.yml
+    relationship: related-to
+  - target: ../interaction/private-drive-vehicle-pedestrian-conflict.yml
+    relationship: related-to
+  - target: ../interaction/turning-vehicle-pedestrian-conflict.yml
+    relationship: related-to
+  - target: ../design-element/on-street-parking-lane.yml
+    relationship: related-to
+  - target: ../control-scheme/right-turn-on-red.yml
+    relationship: related-to
+  - target: ../finding/mfs-visibility-width-speed-correlation.yml
+    relationship: related-to
+  - target: ../../catalog/manual-for-streets-2007.md
+    relationship: cites
+  - target: ../../catalog/mdot-sight-distance-2025.md
+    relationship: cites
+  - target: ../design-parameter.ont.yml
+    relationship: instance-of
