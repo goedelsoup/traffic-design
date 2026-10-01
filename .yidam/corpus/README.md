@@ -27,7 +27,7 @@ Sorted by: kind, then alphabetically.
 | [micromobility-route-choice.yml](behavior/micromobility-route-choice.yml) | behavior | Micromobility route choice | 4 | 6v / 3i / 1o | 0v / 1i / 0o | 34 |
 | [passing-clearance-choice.yml](behavior/passing-clearance-choice.yml) | behavior | Passing-clearance choice | 4 | 2v / 2i / 0o | — | 22 |
 | [pedestrian-gap-acceptance.yml](behavior/pedestrian-gap-acceptance.yml) | behavior | Pedestrian gap acceptance at an uncontrolled crossing | 8 | 8v / 6i / 0o | — | 56 |
-| [pedestrian-scanning-before-crossing.yml](behavior/pedestrian-scanning-before-crossing.yml) | behavior | Pedestrian scanning before crossing (looking left and right) | 5 | 5v / 1i / 1o | — | 33 |
+| [pedestrian-scanning-before-crossing.yml](behavior/pedestrian-scanning-before-crossing.yml) | behavior | Pedestrian scanning before crossing (looking left and right) | 7 | 7v / 2i / 1o | — | 43 |
 | [speed-choice.yml](behavior/speed-choice.yml) | behavior | Driver speed choice | 5 | 2v / 4i / 2o | — | 28 |
 | [stop-go-decision-at-yellow.yml](behavior/stop-go-decision-at-yellow.yml) | behavior | Stop-or-go decision at yellow onset | 3 | 0v / 2i / 0o | — | 16 |
 | [child-protection-zone.yml](context/child-protection-zone.yml) | context | Child protection zone (school zone) | 5 | 6v / 7i / 1o | 0v / 2i / 0o | 51 |
@@ -177,6 +177,7 @@ Sorted by: kind, then alphabetically.
 | [roundabout-entry-queue.yml](flow-phenomenon/roundabout-entry-queue.yml) | flow-phenomenon | Roundabout entry queue | 5 | 3v / 1i / 0o | — | 28 |
 | [stair-bottleneck-flow.yml](flow-phenomenon/stair-bottleneck-flow.yml) | flow-phenomenon | Bottleneck flow at an egress stair | 4 | 2v / 4i / 2o | — | 29 |
 | [stop-and-go-wave.yml](flow-phenomenon/stop-and-go-wave.yml) | flow-phenomenon | Stop-and-go wave (phantom jam) | 6 | 8v / 3i / 1o | — | 49 |
+| [child-pedestrian-crossing-skill.yml](human-factor/child-pedestrian-crossing-skill.yml) | human-factor | Child pedestrian road-crossing skill | 6 | 10v / 7i / 2o | — | 62 |
 | [driver-attention-to-cyclists.yml](human-factor/driver-attention-to-cyclists.yml) | human-factor | Driver attention to cyclists | 5 | 14v / 9i / 1o | 0v / 1i / 0o | 61 |
 | [pedestrian-distraction.yml](human-factor/pedestrian-distraction.yml) | human-factor | Pedestrian distraction (mobile device, music, conversation) | 4 | 6v / 2i / 0o | — | 35 |
 | [pedestrian-impact-tolerance.yml](human-factor/pedestrian-impact-tolerance.yml) | human-factor | Pedestrian impact tolerance | 2 | 0v / 2i / 0o | — | 16 |
