@@ -122,7 +122,7 @@ Sorted by: kind, then alphabetically.
 | [egress-stair.yml](design-element/egress-stair.yml) | design-element | Egress stair | 4 | 4v / 4i / 1o | — | 31 |
 | [footway.yml](design-element/footway.yml) | design-element | Footway (sidewalk) | 9 | 7v / 5i / 0o | — | 56 |
 | [marked-crosswalk.yml](design-element/marked-crosswalk.yml) | design-element | Marked crosswalk | 6 | 9v / 5i / 0o | — | 50 |
-| [median-refuge-island.yml](design-element/median-refuge-island.yml) | design-element | Median refuge island | 7 | 4v / 4i / 0o | — | 42 |
+| [median-refuge-island.yml](design-element/median-refuge-island.yml) | design-element | Median refuge island | 8 | 5v / 5i / 0o | — | 51 |
 | [on-street-parking-lane.yml](design-element/on-street-parking-lane.yml) | design-element | On-street parking lane | 2 | 3v / 4i / 1o | — | 24 |
 | [raised-crosswalk.yml](design-element/raised-crosswalk.yml) | design-element | Raised crosswalk | 2 | 0v / 2i / 0o | — | 14 |
 | [roundabout-entry.yml](design-element/roundabout-entry.yml) | design-element | Roundabout entry | 3 | 2v / 1i / 0o | — | 21 |
@@ -443,6 +443,7 @@ Sorted by: kind, then alphabetically.
 | [multilane-rrfb-crossing-at-night.yml](scenario/multilane-rrfb-crossing-at-night.yml) | scenario | Multilane uncontrolled crosswalk with an RRFB, after dark | 8 | 5v / 4i / 1o | — | 51 |
 | [near-side-truck-turn-at-signal.yml](scenario/near-side-truck-turn-at-signal.yml) | scenario | Large truck making the near-side turn at a signalized intersection in the peak | 5 | 6v / 6i / 1o | — | 44 |
 | [older-day-centre-group-leaving-by-one-door.yml](scenario/older-day-centre-group-leaving-by-one-door.yml) | scenario | Sixty older adults leaving a day-centre room by one 750 mm door | 11 | 8v / 11i / 2o | 0v / 2i / 0o | 72 |
+| [older-walker-crossing-a-30-mph-road-by-a-central-refuge.yml](scenario/older-walker-crossing-a-30-mph-road-by-a-central-refuge.yml) | scenario | Older walker crossing a 30 mph road by an uncontrolled central refuge | 8 | 10v / 14i / 5o | — | 76 |
 | [older-walker-passing-a-car-reversing-out-of-a-house-drive.yml](scenario/older-walker-passing-a-car-reversing-out-of-a-house-drive.yml) | scenario | Older walker passing a car reversing out of a house drive | 11 | 7v / 7i / 2o | 0v / 1i / 0o | 60 |
 | [patna-midblock-mixed-traffic-crossing.yml](scenario/patna-midblock-mixed-traffic-crossing.yml) | scenario | Unsignalized mid-block crossing of a six-lane arterial in Indian mixed traffic | 6 | 6v / 11i / 2o | 0v / 1i / 0o | 59 |
 | [puffin-crossing-at-school-dismissal.yml](scenario/puffin-crossing-at-school-dismissal.yml) | scenario | A Puffin crossing outside a primary school at dismissal | 9 | 13v / 10i / 4o | — | 91 |
