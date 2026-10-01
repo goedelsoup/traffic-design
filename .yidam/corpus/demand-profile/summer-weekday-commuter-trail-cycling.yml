@@ -28,9 +28,19 @@ description: |
   [inference]
   For a design check this means a cycle count taken on one weekday describes that weekday.
   [inference] A Monday count on a commuter route may overstate a Friday by about a fifth, and
-  a Friday count may understate a Monday by about the same. [inference] Whether the pattern
-  holds outside a northern Canadian summer, and what weekends and winter look like, is
-  [open]. The authors say only that cycling falls "by ~ 90% during winter months in Winnipeg",
+  a Friday count may understate a Monday by about the same. [inference]
+  Another study does not show the Monday peak. Across utilitarian bicycle sites in five
+  North American cities, counted April to November 2008–2011, the representative profile
+  ran 1.05 times the average day on Monday, 1.21 on Wednesday and 1.06 on Friday, and 0.71
+  and 0.66 on Saturday and Sunday. [verified] Source:
+  [Miranda-Moreno et al. 2013](../../catalog/miranda-moreno-2013-bicycle-patterns.md)
+  Table 3. So on those sites midweek was busiest and Monday and Friday about level.
+  [inference] That profile is a pooled average over cities and the whole season, while the
+  Winnipeg figure is a modelled summer contrast, so they need not disagree. [inference]
+  Whether a Monday peak holds outside a northern Canadian summer is [open]. Weekends on
+  those sites ran about a third below the average day; see also the
+  [recreational path profile](recreational-path-cycling-season.yml), where the weekend is
+  the busier part. [inference] What winter looks like is [open]. The authors say only that cycling falls "by ~ 90% during winter months in Winnipeg",
   citing a source not read. [verified] Source: Methods.
 properties:
   period: daily
@@ -40,6 +50,8 @@ links:
     claim_tag: verified
     source: fast-2025-fresh-start
   - target: ../../catalog/fast-2025-fresh-start.md
+    relationship: cites
+  - target: ../../catalog/miranda-moreno-2013-bicycle-patterns.md
     relationship: cites
   - target: ../demand-profile.ont.yml
     relationship: instance-of
