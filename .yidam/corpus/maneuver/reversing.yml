@@ -1,0 +1,54 @@
+class: maneuver
+label: Reversing
+description: |
+  A driver moving a vehicle backwards, out of or into a parking space, a driveway or a turn.
+  [inference] The driver's view behind is narrower than ahead and the speed is low, so the
+  person most exposed is one who is near the vehicle and slow to move out of its path.
+  [inference]
+  In Great Britain in 2021–2025, police recorded 94,398 pedestrian casualties on public roads,
+  and 5,597 of them were struck by a vehicle whose manoeuvre was recorded as reversing.
+  [verified] Source:
+  [DfT road safety open data](../../catalog/dft-stats19-2021-2025-reversing-pedestrians.md),
+  vehicle and casualty files joined by the reader. That is about 6% of pedestrian
+  casualties, and the manoeuvre was unknown or missing for a further 9%. [inference]
+  Those struck were old more than young. 1,144 of the 5,597 were over 75, against 5,167 of
+  the 88,801 pedestrians struck by vehicles doing anything else. [verified] That is 20% of
+  reversing casualties against 6% of the rest. [inference] Of the 85 pedestrians killed by a
+  reversing vehicle, 44 were over 75, against 408 of 1,839 deaths otherwise. [verified] So
+  over-75s were about half of reversing deaths and a fifth of other pedestrian deaths.
+  [inference] Children aged 0–5 were 186 of the reversing casualties and 2 of the deaths.
+  [verified] 1,305 of the reversing casualties were on a footway or verge, against 10,930 of
+  the rest. [verified] That is 23% against 12%. [inference] Cars struck 4,220 and small vans
+  890. [verified] Source: as above.
+  The data cover only personal injury collisions on public roads reported to the police.
+  [verified] Source: the page's scope statement, quoted in the catalog entry. So back-overs on
+  private driveways and in off-street car parks are not counted, and the low count for small
+  children may reflect where they are struck rather than how often. [inference] There is no count of reversing manoeuvres or of walkers by age,
+  so these are shares of casualties, not risks. [inference] The older pedestrian's slower
+  [walking speed](../human-factor/walking-speed.yml) and lower
+  [impact tolerance](../human-factor/pedestrian-impact-tolerance.yml) would fit the excess,
+  but the data cannot separate them from how often older people walk behind parked cars.
+  [inference] Whether rear cameras, rear automatic braking or kerbside parking layout
+  changes these numbers was not tested in any source read. [open]
+properties:
+  maneuver_kind: reverse
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: performed-by
+  - target: ../design-element/travel-lane.yml
+    relationship: enabled-by
+    claim_tag: inference
+  - target: ../road-user-type/older-pedestrian.yml
+    relationship: related-to
+  - target: ../road-user-type/child-pedestrian.yml
+    relationship: related-to
+  - target: ../human-factor/walking-speed.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../human-factor/pedestrian-impact-tolerance.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/dft-stats19-2021-2025-reversing-pedestrians.md
+    relationship: cites
+  - target: ../maneuver.ont.yml
+    relationship: instance-of

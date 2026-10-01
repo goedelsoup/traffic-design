@@ -11,7 +11,7 @@ properties:
   - name: maneuver_kind
     type: string
     required: true
-    values: [crossing, left-turn, right-turn, through, merge, diverge, lane-change, overtake, queue-join, stop, ascent, descent]
+    values: [crossing, left-turn, right-turn, through, merge, diverge, lane-change, overtake, queue-join, stop, reverse, ascent, descent]
     description: The family of movement.
 edges:
   - relationship: performed-by
