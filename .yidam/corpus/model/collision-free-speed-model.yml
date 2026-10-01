@@ -1,0 +1,66 @@
+class: model
+label: Collision-free speed model
+description: |
+  Tordeux, Chraibi and Seyfried's first-order pedestrian model. Each agent moves at a speed
+  set only by the clear distance to the nearest person ahead, in a direction set by its goal
+  and pushed aside by its neighbours. [verified] Source:
+  [Tordeux, Chraibi and Seyfried 2015](../../catalog/tordeux-2015-collision-free-speed-model.md)
+  §2.1. Speed drops to zero once the gap closes to one body width, so agents cannot overlap
+  at any density. [verified] Source: §2.2. The [social force model](social-force-model.yml)
+  instead pushes bodies apart with forces, which do not rule out overlap. [verified] Source:
+  §1.
+  It is the same rule as an optimal-velocity car-following model, applied to the person
+  ahead. [verified] Source: §2.1. In design terms it says a walker keeps a time gap T behind
+  whoever is in front, up to their desired speed. [inference] That is the spacing behaviour
+  of [crowd spacing](../behavior/crowd-spacing.yml) written as one line. [inference]
+
+  **What it reproduces.** With one set of five parameters, simulated counterflows sort into
+  [lanes by direction](../flow-phenomenon/pedestrian-counterflow-lanes.yml), and opposing
+  flows through a 0.6 m opening take turns. [verified] Source: §§3.1–3.2. Adding random
+  noise of 0.1 m/s to each walker's speed breaks the lanes from 2 persons/m² up. [verified]
+  Source: §3.1. The authors say it cannot produce stop-and-go waves. [verified] Source: §4.
+  So for a design question where [stop-and-go waves](../flow-phenomenon/stop-and-go-wave.yml)
+  matter, such as a dense queue on an approach, it will understate how unsteady the flow is.
+  [inference]
+  The 2015 paper compares no measured flow, speed or density. [verified] Its evidence is
+  that the right patterns appear. [inference]
+  Laboratory single-file walking does fit the speed rule's form. There, the length each
+  person occupied grew linearly with speed, d = 0.36 + 1.06v. [verified] Source:
+  [Seyfried et al. 2005](../../catalog/seyfried-2005.md), via
+  [crowding slows walkers](../mechanism/density-limits-walking-speed.yml). Below the desired
+  speed, V(s) is the same line solved for speed, s = ℓ + T·v, so that fit corresponds to
+  ℓ ≈ 0.36 m and T ≈ 1.06 s, close to the 2015 defaults of 0.3 m and 1 s. [inference] One later application fitted T to observed
+  peak flows on escalators and found T of about 0.15–0.30 s, against the 2015 default of
+  1 s. [verified] Source:
+  [Gnendiger, Chraibi and Tordeux 2023](../../catalog/gnendiger-2023-escalator-capacity.md)
+  Escalator capacity. See [boarding an escalator](../maneuver/escalator-boarding.yml). So T
+  is about 1 s when following someone in a moving line, but far shorter at a congested
+  boarding point. It is a property of the setting, not a constant of walking, and must be
+  calibrated for each design question. [inference] What T a free corridor or a stair needs is [open] in the
+  sources read.
+properties:
+  model_family: microscopic-simulation
+  formulation: |
+    ẋᵢ = V(sᵢ) · eᵢ, where [verified]:
+    - sᵢ = min over neighbours j ahead of i (within a strip of width ℓ) of |xᵢ − xⱼ|;
+    - V(s) = min{v₀, max{0, (s − ℓ)/T}}, the optimal-velocity function;
+    - eᵢ = (e₀ + Σⱼ R(sᵢⱼ) eᵢⱼ)/N, with R(s) = a·exp((ℓ − s)/D) and N normalising |eᵢ| to 1.
+    2015 values [verified]: ℓ = 0.3 m, v₀ = 1.2 m/s, T = 1 s, a = 5, D = 0.1 m; explicit Euler
+    with dt = 0.01 s.
+    Collision-free because V(s) = 0 for all s ≤ ℓ and V ≥ 0 everywhere. [verified]
+links:
+  - target: ../mechanism/density-limits-walking-speed.yml
+    relationship: represents
+    claim_tag: inference
+  - target: ../performance-measure/specific-flow.yml
+    relationship: predicts
+  - target: ../human-factor/walking-speed.yml
+    relationship: parameterized-by
+  - target: ../../catalog/tordeux-2015-collision-free-speed-model.md
+    relationship: cites
+  - target: ../../catalog/gnendiger-2023-escalator-capacity.md
+    relationship: cites
+  - target: ../../catalog/seyfried-2005.md
+    relationship: cites
+  - target: ../model.ont.yml
+    relationship: instance-of
