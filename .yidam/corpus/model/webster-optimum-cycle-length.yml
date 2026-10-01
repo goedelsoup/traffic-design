@@ -1,0 +1,52 @@
+class: model
+label: Webster optimum cycle length
+description: |
+  A closed-form rule for the signal cycle length that minimises vehicle delay at an isolated,
+  undersaturated intersection. The manual describes it as "intended to minimize delays when
+  arrivals are random". [verified] Source:
+  [FHWA Signal Timing Manual](../../catalog/fhwa-hop-08-024-signal-timing-manual.md) p.6-32.
+  It is "based on the assumption that vehicular delay is most important". [verified] Source:
+  p.6-32. Pedestrians enter it only through the lost time and the minimum phase lengths their
+  crossings impose. [inference]
+  The cycle grows steeply as the intersection fills. With 12 s of lost time, C is about 66 s
+  at Y = 0.65, 92 s at 0.75, 153 s at 0.85 and 460 s at 0.95. [inference] So the last tenth
+  of capacity triples the cycle. [inference] The manual's own plot stops at 180 s.
+  [verified] Source: Figure 6-19, p.6-33. "If Y = 1, the intersection is saturated and the
+  equation is no longer applicable." [verified] Source: p.6-34.
+  The cost of a long cycle falls on pedestrians. Suppose a pedestrian arrives at random and
+  gets a 7 s walk each cycle, the Table 5-8 value for typical volume and a shorter cycle. Then
+  the mean wait is (C − 7)² / 2C. [inference] That is about 23 s at a 60 s cycle, 38 s at 90 s,
+  53 s at 120 s and 68 s at 150 s. [inference] The manual warns that long cycles "increase the
+  delay for pedestrians, which may reduce the compliance of pedestrians or increase mid-block
+  crossings". [verified] Source: p.2-6. It gives no data for that warning. [verified] Source:
+  catalog entry, Defects.
+  For prediction: a cycle tuned by this rule to a busy peak can push mean pedestrian waits
+  past a minute. [inference] If the manual's warning holds, that raises both
+  [red-light crossing](../behavior/pedestrian-red-light-crossing.yml) and
+  [crossing elsewhere](../behavior/crossing-location-choice.yml). [inference] The manual lists
+  "Shorter cycle lengths to reduce wait times" as the first strategy for pedestrian-focused
+  settings. [verified] Source: Table 2-1, p.2-4. How waiting time maps to violation rates
+  is not quantified here. [open]
+properties:
+  model_family: analytical-procedure
+  formulation: |
+    C = (1.5 L + 5) / (1.0 − Y), where C is the optimum cycle length (s), L the lost time per
+    cycle (s), and Y the sum over phases of critical lane volume divided by saturation flow.
+    [verified] Source: Equation 6-1, p.6-32. Valid for Y below 1 and for undersaturated
+    conditions only. [verified] Source: p.6-34.
+links:
+  - target: ../performance-measure/control-delay.yml
+    relationship: predicts
+    claim_tag: inference
+  - target: ../control-scheme/fixed-time-signal-control.yml
+    relationship: related-to
+  - target: ../performance-measure/volume-to-capacity-ratio.yml
+    relationship: related-to
+  - target: ../behavior/pedestrian-red-light-crossing.yml
+    relationship: related-to
+  - target: ../behavior/crossing-location-choice.yml
+    relationship: related-to
+  - target: ../../catalog/fhwa-hop-08-024-signal-timing-manual.md
+    relationship: cites
+  - target: ../model.ont.yml
+    relationship: instance-of
