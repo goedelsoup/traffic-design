@@ -9,6 +9,19 @@ description: |
   where cycling is a small share of trips, 1.7–3.7% in Toronto and Vancouver, they are a
   minor part of the volume while being a major part of the unprotected users. [inference]
   Source for the mode shares: [Teschke et al. 2012](../../catalog/teschke-2012.md).
+  Within the hour, demand is not flat. The peak hour factor is the hourly volume divided by
+  four times the busiest 15-minute count. Across about 2,500 weekday counts at US
+  intersections, mostly from 2005–2006, the evening-peak median was 0.92 (mean 0.90, 1,362
+  counts). The morning peak was peakier, with a median of 0.87. At total volumes of
+  1,501–2,000 the median was also 0.92. [verified] The authors attribute the flatter evening
+  peak to its mix of shopping, school and other trips alongside commuting. [verified] Source:
+  [NCHRP Report 599](../../catalog/nchrp-599.md) Table 19, pp.49–50.
+  At 0.92, the 1,800 veh/h here would arrive at about 1,960 veh/h during the busiest quarter
+  hour, which is the rate the HCM analyses use. [inference] Factors are computed on the whole
+  intersection, because separate approaches rarely peak in the same quarter hour; summing
+  approach-level peaks overstates the total. [verified] Source: NCHRP 599 p.47. 78% of the
+  counts came from the northwest US. [verified] Values in other regions and countries may
+  differ. [inference]
 properties:
   volume: 1800
   period: peak-hour
@@ -22,6 +35,8 @@ links:
     relationship: composed-of
     claim_tag: inference
   - target: ../../catalog/teschke-2012.md
+    relationship: cites
+  - target: ../../catalog/nchrp-599.md
     relationship: cites
   - target: ../demand-profile.ont.yml
     relationship: instance-of
