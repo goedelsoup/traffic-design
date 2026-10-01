@@ -16,6 +16,11 @@ description: |
   and darkness together. [inference]
   Neither sheet separates lit from unlit roads, and neither has an exposure measure, so the
   share alone does not show how much riskier a dark crossing is. [inference]
+  Daylight has its own visibility hazard near sunrise and sunset. In Taiwan, pedestrians in
+  daytime crashes classed as glare-related died more often than those in other daytime crashes
+  (2.46% against 1.83%). [verified] Source: [Ma et al. 2019](../../catalog/ma-2019.md)
+  Table 1. See [low-sun glare](low-sun-glare.yml). So "daylight" as the comparison for
+  darkness is itself not uniform. [inference]
 properties:
   context_kind: lighting
 links:
@@ -26,6 +31,8 @@ links:
   - target: ../../catalog/nhtsa-813458.md
     relationship: cites
   - target: ../../catalog/nhtsa-813590.md
+    relationship: cites
+  - target: ../../catalog/ma-2019.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
