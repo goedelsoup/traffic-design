@@ -1,0 +1,39 @@
+class: vehicle-type
+label: Electric kick scooter
+description: |
+  A small electric scooter ridden standing, with handlebars and two small wheels. [inference]
+  Its limits are set by national rules, which differ. Across the European countries
+  compiled, the speed cap is 20 km/h in Denmark, Germany, Italy, Norway and Spain and 25 km/h
+  in about twenty others, including France, the Netherlands and the UK. [verified] Mass caps
+  are 25 kg (Denmark, Spain, Ireland) or 55 kg (Germany, UK), and width caps are 600–850 mm.
+  [verified] Source: [Gulino et al. 2025](../../catalog/gulino-2025.md) Appendix Table 2,
+  the authors' compilation of the legal texts, which were not read here.
+  Germany requires two independent brakes, each reaching at least 3.5 m/s². [verified]
+  Source: §3. That minimum is close to the 3.4 m/s² that
+  [AASHTO stopping sight distance](../design-standard/aashto-green-book-stopping-sight-distance.yml)
+  assumes for drivers. At that rate a scooter at 20 km/h stops in about 4.4 m once the brakes
+  act. [inference]
+  The crash samples cover personal light electric vehicles (PLEVs) as a group, which the
+  source defines to include powered bicycles and boards; how many were kick scooters is not
+  stated. [verified] Source: §1, §4.
+  Of 36 German in-depth (GIDAS) PLEV crashes of known type, 23 were loss of control; 24 of 40 happened between 20:00 and 07:59; and 17 of
+  40 riders with a blood-alcohol result were over 0.5. [verified] Source: §4.2. Of 78 injured
+  riders treated at Dresden hospitals, about 72% had crashed alone, and 2 wore a helmet.
+  [verified] Source: §4.3. Riders surveyed named riding over kerb edges as their main source
+  of insecurity. [verified] Source: §5.
+  If kick scooters crash like the group, the vehicle's own handling dominates, and the design
+  questions are kerb edges, surface defects and pavement transitions, more than conflicts
+  with motor traffic. [inference] The samples are small and from one country. [inference]
+  The authors note there is no exposure measure, so no crash rate is given. [verified]
+  Source: §4. Whether larger pneumatic wheels reduce loss of control, as the authors propose,
+  is [open]: no test is reported.
+  `mass` and `length` are left unset because only legal maxima, not representative values,
+  were read. [verified] `front_height` does not apply as it does to a car. [inference]
+properties: {}
+links:
+  - target: ../road-user-type/e-scooter-rider.yml
+    relationship: carries
+  - target: ../../catalog/gulino-2025.md
+    relationship: cites
+  - target: ../vehicle-type.ont.yml
+    relationship: instance-of
