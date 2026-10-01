@@ -1,0 +1,42 @@
+class: interaction
+label: E-scooter passing a pedestrian on a footway
+description: |
+  An [e-scooter rider](../road-user-type/e-scooter-rider.yml) and a pedestrian meeting
+  head-on, or the rider overtaking from behind, on a footway they share. Neither path need
+  cross the other, so the risk lies in how close and how fast the pass is. [inference]
+  In motion-capture trials, the measure was the minimum projected time-to-collision, Tp:
+  distance divided by the closing speed along the line of sight. [verified] Source:
+  [Jafari & Liu 2024](../../catalog/jafari-liu-2024-escooter-pedestrian-pttc.md) Methods,
+  Eq. 2. Facing a pedestrian, mean Tp was 0.37 s within lines 1.3 m apart, 0.32 s at
+  1.6 m, 0.42 s at 2.0 m, 0.49 s at 2.4 m and 0.53 s at 3.0 m. [verified] Source: Table 3.
+  So the worst width was not the narrowest. [inference] The authors attribute this to riders
+  slowing hard at 1.3 m and riding fast at 1.6 m on space they overestimate. [verified]
+  Source: Results. Mean closing speed was 4.66 m/s at 1.3 m and 5.93 m/s at 1.6 m, which
+  fits that account. [inference] Between 2.4 and 3.0 m, Tp did not differ significantly.
+  [verified] Source: Results.
+  Overtaking at 3.0 m gave a mean Tp of 1.26 s, against 0.53 s facing, because the closing
+  speed was 2.18 m/s rather than 5.10. [verified] Source: Table 3. But pedestrians reported
+  about the same discomfort either way: 1.47 facing and 1.57 overtaken on a 0–6 scale
+  (p = 0.57). [verified] Facing discomfort followed Tp closely (R² 0.82, exponential fit),
+  while overtaken discomfort did not (R² ≤ 0.29). [verified] Source: Table 1, Results. So a
+  pass from behind is objectively wider in time and subjectively no better, plausibly
+  because the pedestrian cannot see it coming. [inference] With five pedestrians in the
+  space, Tp no longer differed between 2.0 and 3.0 m. [verified] Source: Results. So extra
+  width helps only while the footway is empty enough for the rider to use it. [inference]
+  Two scooters facing each other gave a mean Tp of 0.24–0.29 s at every width. [verified]
+  Source: Table 3.
+  The trials ran in a hallway with painted lines, not kerbs, with novice riders whose
+  scooter was capped at 5 m/s, and no one was hit. [verified] Source: Methods, Limitations.
+  The danger and alarm bands the authors draw at 0.4 and 0.7 s for facing encounters are
+  shaded from a cited braking response time, and they call them "not verified limits".
+  [verified] Source: Results. So whether a Tp below 0.4 s marks a real collision risk, or
+  only discomfort, is [open], as is whether the 1.6 m minimum holds with kerbs, experienced
+  riders or faster scooters. [open]
+properties:
+  interaction_type: passing
+  is_conflict: depends
+links:
+  - target: ../../catalog/jafari-liu-2024-escooter-pedestrian-pttc.md
+    relationship: cites
+  - target: ../interaction.ont.yml
+    relationship: instance-of
