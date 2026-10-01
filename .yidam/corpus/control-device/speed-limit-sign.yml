@@ -22,6 +22,13 @@ description: |
   Table 6. That evidence is about a single hazard, not a speed limit across an area, so it
   does not show how feedback signs would compare with signs, cameras or physical measures on
   residential streets. [inference]
+  A variable sign changes the limit itself as traffic changes. On motorways in England,
+  overhead signs lower an enforceable limit when detectors find a queue. See the
+  [variable mandatory speed limit](../control-scheme/variable-mandatory-speed-limit.yml).
+  [inference] In the operator's own before-and-after data, unwidened schemes of this kind
+  gave a mixed record on injury collisions against regional trends. [inference] Source:
+  [National Highways 2023](../../catalog/national-highways-2023-smart-motorway-before-after.md)
+  Tables 4 and 7.
 properties:
   device_kind: sign
   modality: visual
@@ -37,6 +44,11 @@ links:
   - target: dynamic-speed-feedback-sign.yml
     relationship: related-to
   - target: ../../catalog/hallmark-2015-dsfs-rural-curves.md
+    relationship: cites
+  - target: ../control-scheme/variable-mandatory-speed-limit.yml
+    relationship: communicates
+    claim_tag: inference
+  - target: ../../catalog/national-highways-2023-smart-motorway-before-after.md
     relationship: cites
   - target: ../control-device.ont.yml
     relationship: instance-of
