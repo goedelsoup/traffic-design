@@ -17,6 +17,14 @@ description: |
   Snow effects differed by city: free-flow speed and speed at capacity fell by up to 19% in
   the Twin Cities but 5% in Baltimore. The authors suggest that drivers who know snow respect
   it more. [verified] That is the authors' conjecture, not a tested result. [inference]
+  For people on foot, what matters is the surface the precipitation leaves behind. [inference]
+  On Finnish peak days for commuter slip injuries, at least 0.3 mm fell on 50.7–72.3% of
+  days, and the temperature crossed zero on 38.0–65.3%. [verified] Source:
+  [Hippi & Kangas 2022](../../catalog/hippi-2022.md) §§3.4–3.5. Precipitation is common on
+  those days but not universal, and the freezing and thawing of what has fallen also counts.
+  So on a footway the condition to measure is the surface, which the freeway studies' falling
+  precipitation does not capture. [inference] See
+  [snow and ice on footways](snow-and-ice-on-footways.yml).
 properties:
   context_kind: weather
 links:
@@ -29,7 +37,12 @@ links:
   - target: ../facility/freeway-lane-drop.yml
     relationship: conditions
     claim_tag: inference
+  - target: ../facility/urban-footway.yml
+    relationship: conditions
+    claim_tag: inference
   - target: ../../catalog/fhwa-hop-07-073.md
+    relationship: cites
+  - target: ../../catalog/hippi-2022.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
