@@ -24,6 +24,14 @@ description: |
   settled by the source held. [open] The death and casualty counts also come from different
   registries. Deaths per casualty may therefore be biased, in a direction the source does
   not show. [inference]
+  Control at low speed is one candidate cause of falls. In one test of 18 riders aged about
+  67 and 14 aged about 23 riding a straight line at 2 to 5 m/s, the older group rolled the
+  bicycle more (p = 0.015). A look back over the shoulder raised roll and steering rates at
+  both ages, and five of the older riders failed it at least once. [verified] Source:
+  [Alizadehsaravi & Moore 2023](../../catalog/alizadehsaravi-2023-bicycle-balance-assist.md)
+  Tables 1 and 3, Limitations. The groups rode on different surfaces, so the age gap is not
+  clean. [verified] See [low-speed bicycle balance](../human-factor/low-speed-bicycle-balance.yml).
+  Whether this explains any share of older riders' crashes is [open].
 properties:
   protection: unprotected
 links:
@@ -40,5 +48,9 @@ links:
     claim_tag: inference
   - target: ../../catalog/tanaka-2025-japan-bicycle-mortality-by-age.md
     relationship: cites
+  - target: ../../catalog/alizadehsaravi-2023-bicycle-balance-assist.md
+    relationship: cites
+  - target: ../human-factor/low-speed-bicycle-balance.yml
+    relationship: related-to
   - target: ../road-user-type.ont.yml
     relationship: instance-of
