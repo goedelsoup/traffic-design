@@ -34,10 +34,20 @@ description: |
   [pedestrian fatality risk given a crash](../performance-measure/pedestrian-fatality-risk.yml).
   [inference] Whether Korean drivers keep to 30 km/h in the zones is not in any source read.
   [open]
+  A [school street](../facility/school-street.yml) treats the same land use by time rather than
+  speed: motor vehicles are kept out of the street outside the school at drop-off and pick-up.
+  [inference] At British primary schools that did so, active travel rose 5.9 percentage points
+  against matched controls, mostly as park-and-stride. [verified] Source:
+  [Patterson et al. 2025](../../catalog/patterson-2025-school-streets.md) Results. A speed
+  limit changes how fast the school-run car moves near the school; a closure changes where it
+  stops. [inference]
 properties:
   context_kind: land-use
 links:
   - target: ../facility/uncontrolled-pedestrian-crossing.yml
+    relationship: conditions
+    claim_tag: inference
+  - target: ../facility/school-street.yml
     relationship: conditions
     claim_tag: inference
   - target: ../behavior/speed-choice.yml
@@ -46,6 +56,8 @@ links:
   - target: ../../catalog/ryu-2025.md
     relationship: cites
   - target: ../../catalog/stagoff-belfort-2025.md
+    relationship: cites
+  - target: ../../catalog/patterson-2025-school-streets.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
