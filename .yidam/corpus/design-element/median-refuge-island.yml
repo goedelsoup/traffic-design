@@ -16,10 +16,22 @@ description: |
   two designs agree. [verified] Source:
   [NCHRP Research Report 841](../../catalog/nchrp-841.md) Tables 4-15, 4-22 and 4-23. See
   [that finding](../finding/nchrp-841-refuge-island-crashes.yml).
+  British guidance asks for a deeper island than the US floor: at least 1500 mm across "to be
+  able to cater for wheelchair users", and 3.0 m where cycles cross. [verified] Source:
+  [Inclusive Mobility](../../catalog/dft-2021-inclusive-mobility.md) §4.10;
+  [LTN 1/20](../../catalog/dft-2020-ltn-1-20-cycle-infrastructure-design.md) §10.4.7. See
+  [refuge island depth](../design-parameter/refuge-island-depth.yml). The crash evidence
+  above is for having an island, at whatever depth the study sites had. [inference]
 properties:
   element_kind: crossing-treatment
   primary_function: let pedestrians cross one direction of traffic at a time
 links:
+  - target: ../design-parameter/refuge-island-depth.yml
+    relationship: has-parameter
+  - target: ../../catalog/dft-2021-inclusive-mobility.md
+    relationship: cites
+  - target: ../../catalog/dft-2020-ltn-1-20-cycle-infrastructure-design.md
+    relationship: cites
   - target: ../../catalog/zegeer-2005.md
     relationship: cites
   - target: ../../catalog/nchrp-562.md
