@@ -1,0 +1,68 @@
+class: facility
+label: Urban one-way street
+description: |
+  A street on which motor traffic may travel in one direction only. [inference] Every vehicle
+  comes from the same side, so a pedestrian crossing needs to look only one way for motor
+  traffic, and no driver turns across oncoming lanes. [inference] Cycling against the flow may
+  be allowed or not; see [contraflow cycling](../control-scheme/contraflow-cycling.yml).
+
+  **Who is hurt on them, in one country.** On urban roads in Great Britain, 2021–2025, police
+  recorded 11,165 injury collisions on one-way streets and 252,685 on single carriageways.
+  [verified] Source:
+  [STATS19, urban one-way streets](../../catalog/dft-stats19-2021-2025-urban-one-way-streets.md).
+  Pedestrians were 3,937 of the 12,551 casualties on one-way streets, and cyclists 2,673.
+  [verified] That is 31.4% and 21.3%, against 22.0% and 16.1% on single carriageways. Car
+  occupants were 24.6% against 41.6%. [inference] So the one-way street's injuries fall more on
+  people outside vehicles. [inference]
+
+  **How badly.** Of the one-way street collisions, 40 were fatal; of the single-carriageway
+  ones, 2,069. [verified] That is 0.36% against 0.82%. [inference] For pedestrians alone, 29 of
+  3,937 were killed on one-way streets and 947 of 66,407 on single carriageways. [verified]
+  At 20 mph, the figures were 11 of 2,296 and 171 of 17,072. At 30 mph, 18 of 1,624 and 720 of
+  48,168. [verified] So the pedestrian death share was lower on one-way streets at both
+  limits: 0.48% against 1.00%, and 1.11% against 1.49%. [inference] The one-way counts are
+  small. [inference]
+
+  **Why that may not be the street.** 58% of one-way street collisions were at a 20 mph limit,
+  against 24% on single carriageways. 68% were in the two London police forces, against 26%.
+  [inference] Source: same catalog entry. Most one-way streets in this data are in
+  London. [inference] Dense, slow, walking-heavy places would give the same mix
+  whatever the direction of traffic. [inference] The data hold no traffic or street length,
+  so no risk can be computed. [verified] Source: the catalog entry's defects. Whether making a
+  street one-way changes its injuries, for better or worse, is [open] in this corpus.
+
+  **Where pedestrians were.** Crossing the carriageway away from a crossing was 32.6% of
+  pedestrian casualties on one-way streets, against 39.5%. In the carriageway but not
+  crossing was 14.3% against 8.7%. [inference] Walking along the carriageway facing traffic
+  was 235 of 3,937, against 1,584 of 66,407. [verified] That is 6.0% against 2.4%.
+  [inference] People walking in a one-way street's carriageway may face the oncoming flow
+  without having chosen to; see
+  [walking direction along the carriageway](../behavior/walking-direction-along-carriageway.yml).
+  [inference] The ratio of crossings from the driver's nearside to the offside was the same,
+  1.56, on both kinds of street. [inference] So the single direction of traffic did not
+  change from which side struck crossers came. [inference] Whether crossers on a one-way
+  street look the wrong way first is [open].
+properties:
+  facility_type: segment
+  setting: urban
+links:
+  - target: ../control-scheme/contraflow-cycling.yml
+    relationship: governed-by
+    claim_tag: inference
+  - target: ../design-element/travel-lane.yml
+    relationship: composed-of
+    claim_tag: inference
+  - target: ../behavior/walking-direction-along-carriageway.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../interaction/vehicle-meets-pedestrian-crossing-elsewhere.yml
+    relationship: related-to
+  - target: ../control-scheme/signed-area-wide-low-speed-limit.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../jurisdiction/united-kingdom.yml
+    relationship: related-to
+  - target: ../../catalog/dft-stats19-2021-2025-urban-one-way-streets.md
+    relationship: cites
+  - target: ../facility.ont.yml
+    relationship: instance-of
