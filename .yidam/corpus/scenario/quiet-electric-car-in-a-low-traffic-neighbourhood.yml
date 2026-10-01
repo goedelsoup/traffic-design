@@ -1,0 +1,57 @@
+class: scenario
+label: Quiet electric car in a low-traffic neighbourhood
+description: |
+  A battery electric car drives at low speed along a residential street inside a low-traffic
+  neighbourhood, and a pedestrian about to step out has their back to it. The question is
+  whether a quieter street makes its acoustic alert easier to hear, and how much that
+  matters beside the fall in traffic. [inference]
+properties:
+  prediction: |
+    Of 72 London low-traffic neighbourhoods, 14 had motor traffic monitored inside, and it fell
+    by a median 42% (range 20–75%). [verified] Pedestrian injuries inside fell from a mean of 30 to 3, a
+    ratio of 0.15 relative to the rest of London. [verified] Source:
+    [Goodman et al. 2021](../../catalog/goodman-2021-london-ltn-injuries.md) §3 and Table 1.
+    In a listening test, a warning sound at the Chinese regulatory minimum was detected 13% of
+    the time against traffic noise at 50 dBA, and 6.78% at 70 dBA. [verified] Detection was
+    below 20% in every condition. [verified] Source:
+    [Hsieh et al. 2021](../../catalog/hsieh-2021-ev-warning-sound-detectability.md) §3.1 and
+    §4.3.
+    The two do not add up to an audible car. If the street's noise comes from many similar
+    vehicles, its level scales with ten times the log of their number. A 42% cut then lowers it
+    by about 2.4 dB, a quarter of one 10 dB step in the test. [inference] Noise from boundary
+    roads would shrink that further. [inference] So the alert should stay hard to hear inside
+    the neighbourhood, and the pedestrian safety gain comes from fewer cars, not from hearing
+    them better. [inference]
+    At national scale, quietness has not shown up in pedestrian casualties. Per vehicle-mile in
+    Britain in 2019–2023, battery electric cars injured pedestrians at about the rate of
+    combustion cars (ratio 0.99, 95% CI 0.91–1.08). [verified] Source:
+    [Wadud 2025](../../catalog/wadud-2025.md) Table 1. Those miles are mostly on ordinary
+    roads, not on filtered streets. [inference]
+    What remains open is the quietest case. On a filtered street with almost no through
+    traffic, the electric car may be among the few vehicles a pedestrian meets. [inference]
+    Whether people who rely on hearing, such as those with low vision, are then at more risk
+    from it is not measured by any source held. [open] The listening test used young adults
+    and a loudspeaker, so older pedestrians, whose high-frequency hearing declines first, may
+    hear the alert less. [inference]
+  basis: hypothetical
+links:
+  - target: ../control-scheme/low-traffic-neighbourhood.yml
+    relationship: configures
+  - target: ../performance-measure/pedestrian-vehicle-crash-frequency.yml
+    relationship: evaluated-by
+    claim_tag: inference
+  - target: ../human-factor/auditory-detection-of-quiet-vehicles.yml
+    relationship: related-to
+  - target: ../vehicle-type/battery-electric-car.yml
+    relationship: related-to
+  - target: ../road-user-type/pedestrian-with-low-vision.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/goodman-2021-london-ltn-injuries.md
+    relationship: cites
+  - target: ../../catalog/hsieh-2021-ev-warning-sound-detectability.md
+    relationship: cites
+  - target: ../../catalog/wadud-2025.md
+    relationship: cites
+  - target: ../scenario.ont.yml
+    relationship: instance-of
