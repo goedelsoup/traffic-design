@@ -5,6 +5,11 @@ description: |
   indication. [inference] NCHRP 562 calls it the "HAWK signal beacon". At five sites drivers
   yielded to staged pedestrians 94–100% of the time, 97% on average, on four- and six-lane
   roads. [verified] Source: [NCHRP Report 562](../../catalog/nchrp-562.md) Table 21 and p.50.
+  In crash data, 27 sites with the beacon plus advance markings and signs had 4 pedestrian
+  crashes after installation, against 15.6 expected: a CMF of 0.244. [verified] The estimate
+  rests on a handful of crashes, and about 90% of the sites studied were in Tucson.
+  [verified] Source: [NCHRP Research Report 841](../../catalog/nchrp-841.md) Table 4-4 and
+  p.49. See [that finding](../finding/nchrp-841-phb-pedestrian-crashes.yml).
 properties:
   device_kind: beacon
   modality: visual
@@ -12,6 +17,8 @@ links:
   - target: ../control-scheme/pedestrian-actuated-red-indication.yml
     relationship: communicates
   - target: ../../catalog/nchrp-562.md
+    relationship: cites
+  - target: ../../catalog/nchrp-841.md
     relationship: cites
   - target: ../control-device.ont.yml
     relationship: instance-of

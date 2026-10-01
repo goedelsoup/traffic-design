@@ -11,6 +11,9 @@ description: |
   treatments are enough. Zegeer et al. grade marking alone as insufficient on multilane roads
   without a raised median above 12,000 vehicles a day, and wherever the speed limit exceeds
   40 mi/h. [verified] Source: Table 11.
+  An advance YIELD or STOP line, set back from the crosswalk, is one of the treatments that
+  NCHRP 841 gives a crash modification factor for. [verified] Source:
+  [NCHRP Research Report 841](../../catalog/nchrp-841.md) Table 4-23.
   The setting is urban because the study sites were in US cities, such as Milwaukee, Cleveland
   and Cambridge. [inference]
 properties:
@@ -21,11 +24,15 @@ links:
     relationship: composed-of
   - target: ../design-element/median-refuge-island.yml
     relationship: composed-of
+  - target: ../design-element/advance-yield-line.yml
+    relationship: composed-of
   - target: ../control-scheme/pedestrian-priority-at-uncontrolled-crosswalk.yml
     relationship: governed-by
   - target: ../../catalog/zegeer-2005.md
     relationship: cites
   - target: ../../catalog/nchrp-562.md
+    relationship: cites
+  - target: ../../catalog/nchrp-841.md
     relationship: cites
   - target: ../facility.ont.yml
     relationship: instance-of

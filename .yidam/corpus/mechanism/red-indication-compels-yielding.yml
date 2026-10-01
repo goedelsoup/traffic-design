@@ -17,6 +17,12 @@ description: |
   where other treatments did worst. That they still did best argues against site selection as
   the explanation. [inference] The comparison is between sites, not before and after, and has
   only 13 red sites. [inference]
+  Crash data point the same way. In an EB before-after study of 27 sites, a pedestrian hybrid
+  beacon with advance markings gave a pedestrian-crash CMF of 0.244: 4 crashes after, against
+  15.6 expected. [verified] Source: [NCHRP Research Report 841](../../catalog/nchrp-841.md)
+  Table 4-4. The study measured crashes, not yielding. It also cannot separate the red
+  indication from the advance markings installed with it. So it fits this pathway without
+  testing it. [inference]
 properties:
   pathway: |
     Pedestrian call → drivers shown a red indication → stopping becomes a legal requirement
@@ -31,6 +37,8 @@ links:
   - target: ../behavior/driver-yielding.yml
     relationship: produces
   - target: ../../catalog/nchrp-562.md
+    relationship: cites
+  - target: ../../catalog/nchrp-841.md
     relationship: cites
   - target: ../mechanism.ont.yml
     relationship: instance-of

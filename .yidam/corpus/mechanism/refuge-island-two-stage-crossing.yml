@@ -13,6 +13,11 @@ description: |
   [verified] Source: [Zegeer et al. 2005](../../catalog/zegeer-2005.md) Table 3.
   A raised median also changes left turns and lane use, so the association need not be due to
   the refuge alone. [inference]
+  NCHRP 841, in a different sample, found pedestrian-crash CMFs of 0.699 cross-sectional and
+  0.671 before-after for a refuge island. [verified] Source:
+  [NCHRP Research Report 841](../../catalog/nchrp-841.md) Tables 4-4 and 4-15. The same
+  model also gave total crashes 0.742, and the two-stage pathway does not explain that
+  reduction. [inference]
 properties:
   pathway: |
     Refuge island → the crossing splits into one stage per direction → each stage is shorter,
@@ -33,6 +38,8 @@ links:
   - target: ../../catalog/zegeer-2005.md
     relationship: cites
   - target: ../../catalog/nchrp-562.md
+    relationship: cites
+  - target: ../../catalog/nchrp-841.md
     relationship: cites
   - target: ../mechanism.ont.yml
     relationship: instance-of

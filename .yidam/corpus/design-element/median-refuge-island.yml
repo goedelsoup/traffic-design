@@ -11,6 +11,11 @@ description: |
   lower at higher speed limits. [verified] Source: [NCHRP Report 562](../../catalog/nchrp-562.md) Table 22 and p.53.
   The island helps by shortening the gap a pedestrian needs, not by making drivers stop.
   [inference]
+  NCHRP 841 recommends a pedestrian-crash CMF of 0.685 for a refuge island. It is the mean of
+  a cross-sectional 0.699 and a before-after 0.671. Neither is significant at 5%, but the
+  two designs agree. [verified] Source:
+  [NCHRP Research Report 841](../../catalog/nchrp-841.md) Tables 4-15, 4-22 and 4-23. See
+  [that finding](../finding/nchrp-841-refuge-island-crashes.yml).
 properties:
   element_kind: crossing-treatment
   primary_function: let pedestrians cross one direction of traffic at a time
@@ -18,6 +23,8 @@ links:
   - target: ../../catalog/zegeer-2005.md
     relationship: cites
   - target: ../../catalog/nchrp-562.md
+    relationship: cites
+  - target: ../../catalog/nchrp-841.md
     relationship: cites
   - target: ../design-element.ont.yml
     relationship: instance-of
