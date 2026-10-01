@@ -1,0 +1,45 @@
+class: control-scheme
+label: Ramp metering
+description: |
+  A signal on a freeway on-ramp that releases entering vehicles one or a few at a time, so
+  they join the mainline spread out rather than in platoons. [inference] It trades a wait on
+  the ramp for steadier flow on the freeway. [inference]
+  The clearest test is a natural experiment in reverse. In autumn 2000 the Twin Cities
+  switched off all of about 430 meters from 16 October to 8 December, leaving them on
+  flashing yellow. Four corridors were measured for five weeks with the meters on and five
+  weeks with them off. [verified] Source:
+  [Cambridge Systematics 2001](../../catalog/cambridge-systematics-2001-twin-cities-ramp-meter-evaluation.md) pp. ES-1 to ES-4.
+  With the meters off:
+  - **Volume:** freeway volume fell by an average 9%, with no significant change on the
+    parallel arterials studied. [verified] Source: p. ES-5.
+  - **Throughput:** peak-period freeway throughput fell by an average 14%. [verified]
+  - **Speed and time:** peak-period freeway speeds fell by about 7 mph, and freeway travel
+    time rose 22%, about 2.5 minutes on segments of about nine miles. The 2.3-minute average
+    ramp wait was gone. [verified] Source: pp. ES-6 to ES-7.
+  - **Reliability:** freeway travel-time variability rose 91%. [verified] Source: p. ES-9.
+  - **Crashes:** peak crashes on metered freeways went from 261 to 476. Against 377 expected
+    from seasonal history, that is 26.2% more. [verified] Source: p. ES-10.
+  On one corridor, mean speed fell from 54.1 to 42.7 mph and the speed range widened from
+  ±8.9 to ±16.3 mph. [verified] Source: Figure ES.4. So metering held the freeway on the
+  fast side of breakdown, and its removal let more traffic in and less traffic through.
+  [inference] That fits [bottleneck capacity drop](../flow-phenomenon/bottleneck-capacity-drop.yml):
+  a merge that breaks down discharges less than one that does not. [inference]
+  The design is weaker than a trial. The two periods were consecutive and differed in season,
+  the crash figure rests on a seasonal adjustment, and there was no control corridor.
+  [verified] Source: pp. ES-3, ES-10. The study was mandated after public objection to the
+  meters, and only 54% of peak travellers routinely met an operating meter. [verified]
+  Source: pp. ES-1, ES-7. Where the 9% of freeway traffic went is [open]; the report suggests
+  other times and unobserved local streets. [verified] Source: p. ES-5.
+properties:
+  control_type: access-restriction
+  right_of_way: |
+    A ramp signal shows red and green to vehicles on the on-ramp, releasing them at a set rate;
+    mainline traffic is not controlled. [inference]
+links:
+  - target: ../control-device/vehicle-signal-head.yml
+    relationship: communicated-by
+    claim_tag: inference
+  - target: ../../catalog/cambridge-systematics-2001-twin-cities-ramp-meter-evaluation.md
+    relationship: cites
+  - target: ../control-scheme.ont.yml
+    relationship: instance-of
