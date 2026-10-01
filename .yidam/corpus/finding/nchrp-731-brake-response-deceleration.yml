@@ -1,0 +1,36 @@
+class: finding
+label: NCHRP 731 — drivers stopping at yellow brake after 1.00 s and decelerate at 10.08 ft/s² on average
+description: |
+  NCHRP 731 coded video of signalized approaches in five US states. For each lane, the
+  first vehicle to stop after yellow onset had a mean brake-response time of 1.00 s
+  (SD 0.37; 15th to 85th percentile 0.68 to 1.33 s; n 2,422). The mean deceleration was
+  10.08 ft/s² (3.07 m/s²; SD 2.83; 15th to 85th percentile 7.32 to 12.89 ft/s²; n 2,458). Both
+  match the 1.0 s and 10 ft/s² that ITE's kinematic change-interval formula assumes.
+  [verified] Source: [NCHRP Report 731](../../catalog/nchrp-731.md).
+  Drivers who decelerated harder also took longer to brake, and faster drivers braked sooner.
+  [verified] A slow reaction and a gentle stop therefore seldom fall on the same driver. A
+  yellow timed on the means protects more drivers than the two separate 85th percentiles
+  suggest. [inference]
+  Only drivers who chose to stop were measured, and anyone already braking at yellow onset was
+  excluded. These values describe drivers who stop, not those who went or would have needed
+  to stop harder. [verified] As evidence on the dilemma zone, then, the finding is biased
+  toward drivers comfortable with stopping. [inference]
+properties:
+  method: cross-sectional
+  effect_value: 1.00
+  effect_unit: mean brake-response time at yellow onset, s (deceleration reported alongside)
+  conditions: |
+    Over 80 approaches in Michigan, Florida, California, Virginia and Maryland. Dry daylight
+    for most of the more than 328 hours of video. Through vehicles only, first-to-stop per
+    lane, approaching at 15 mph or more, with no queue. [verified]
+  standing: verified
+links:
+  - target: ../mechanism/yellow-interval-dilemma-zone.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/nchrp-731.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
