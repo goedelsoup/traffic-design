@@ -1,0 +1,51 @@
+class: scenario
+label: Multilane uncontrolled crosswalk with an RRFB, after dark
+description: |
+  A marked crosswalk across four lanes of a 35 mi/h road with a median island, no signal, and
+  a [rectangular rapid flashing beacon](../control-device/rectangular-rapid-flashing-beacon.yml)
+  on each side and on the island, used after dark. The question it poses is how much of the
+  beacon's daytime effect on yielding survives at night, and whether drivers who would yield
+  can see the pedestrian in time to do so.
+properties:
+  prediction: |
+    With the beacon activated, most drivers able to stop will yield. At the one night site
+    measured, yielding rose from 5% to 85% with two beacons and to 100% with four, and was 97%
+    over 60 night crossings a year later. [verified] Source:
+    [Shurbutt and Van Houten 2010](../../catalog/shurbutt-van-houten-2010.md) pp. 9–10.
+    One site is thin evidence, so the night prediction is a daytime result that one night probe
+    did not contradict. [inference]
+    Without activation the crossing reverts to near-zero yielding: switching the beacons off
+    returned sites to their baseline. [verified] Source: Table 1, p. 10. So the design's night
+    behaviour depends on whether pedestrians press the button, which the study did not measure.
+    [verified]
+    Multiple-threat exposure should fall. Passes or attempted passes of a yielding vehicle fell
+    from 48 at baseline to 8 across all beacon phases at four sites. [verified] Source: p. 12.
+    Beacons on the median island are what reach drivers in the inside lane. [inference]
+    The beacon does not make the pedestrian visible. In a closed-road study the RRFB without
+    lighting gave the shortest detection distances of any midblock treatment, and detection
+    rose with lighting up to about 10 lux vertical on the pedestrian. [verified] Source:
+    [Bhagavathula et al. 2021](../../catalog/bhagavathula-2021-ict.md) pp. 42, 44. So an
+    unlit RRFB crossing tells drivers that someone is crossing without showing them where.
+    [inference] A driver who sees the flash but not the pedestrian can still stop, if the
+    flash is seen beyond stopping distance. [inference]
+    The crash effect is [open]. The only crash estimate read is a cross-sectional CMF of 0.526
+    with p 0.34, from sites half of which were school crossings. Source:
+    [the NCHRP 841 RRFB finding](../finding/nchrp-841-rrfb-pedestrian-crashes.yml).
+  basis: hypothetical
+links:
+  - target: ../facility/uncontrolled-pedestrian-crossing.yml
+    relationship: configures
+  - target: ../control-scheme/pedestrian-priority-at-uncontrolled-crosswalk.yml
+    relationship: configures
+  - target: ../context/darkness.yml
+    relationship: under
+  - target: ../performance-measure/driver-yielding-rate.yml
+    relationship: evaluated-by
+  - target: ../performance-measure/pedestrian-vehicle-crash-frequency.yml
+    relationship: evaluated-by
+  - target: ../../catalog/shurbutt-van-houten-2010.md
+    relationship: cites
+  - target: ../../catalog/bhagavathula-2021-ict.md
+    relationship: cites
+  - target: ../scenario.ont.yml
+    relationship: instance-of
