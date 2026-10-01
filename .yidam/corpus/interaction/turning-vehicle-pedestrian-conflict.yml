@@ -7,6 +7,12 @@ description: |
   How severe it is depends on the vehicle's speed at the crosswalk, which the corner radius
   bounds. [inference]
   The conflict is located where the turning path crosses the crosswalk: at the kerb return that shapes the turn and at the crossing that the pedestrian occupies. [inference]
+  The pedestrian is not always the other party. [inference] Where a large truck turns on the
+  near side, the [right-turning truck conflict](right-turning-truck-vulnerable-user-conflict.yml)
+  is the heavier-vehicle case. At four Nanjing intersections, 149 of 171 coded conflicts with
+  right-turning trucks were with e-bike riders and 11 with pedestrians. [verified] Source:
+  [Zhu 2025](../../catalog/zhu-2025-nanjing-right-turn-trucks.md) Table 2. How far that mix
+  holds where e-bikes are fewer is [open].
 properties:
   interaction_type: crossing
   is_conflict: depends
@@ -19,5 +25,7 @@ links:
     relationship: located-at
   - target: ../design-element/raised-crosswalk.yml
     relationship: located-at
+  - target: ../../catalog/zhu-2025-nanjing-right-turn-trucks.md
+    relationship: cites
   - target: ../interaction.ont.yml
     relationship: instance-of
