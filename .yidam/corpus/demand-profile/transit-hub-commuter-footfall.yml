@@ -30,8 +30,14 @@ description: |
   from a Tuesday-to-Thursday morning count. [inference] A count taken on a Friday or Monday
   would understate it by roughly a quarter to two-fifths. [inference] The arrivals are taken
   as pulsed, released by train arrivals, but hourly counts cannot show the pulses, so the
-  peak-15-minute or per-train surge is not known here. [open] The counts sum both
-  directions and give no footway width, so a flow per metre for the
+  peak-15-minute or per-train surge is not known here. [open] The totals used above sum
+  both directions, but the dataset also splits them. In autumn 2025, from Tuesday to Thursday,
+  a mean of 3,410 walked west past the station sensor in the hour from 8:00 and 132 east.
+  [inference] Source:
+  [Melbourne directional counts](../../catalog/melbourne-pedestrian-counting-system-directional-commuter-flow-2025.md).
+  So the morning peak is close to one-way; see
+  [tidal commuter pedestrian flow](../flow-phenomenon/tidal-commuter-pedestrian-flow.yml).
+  [inference] No footway width is given, so a flow per metre for the
   [pedestrian level of service](../flow-phenomenon/pedestrian-speed-density-relation.yml)
   cannot be derived. [open] Unlike a
   [shopping street](high-street-retail-footfall.yml), whose peak falls at midday and on
@@ -41,6 +47,10 @@ properties:
   period: peak-hour
   arrival_pattern: pulsed
 links:
+  - target: ../flow-phenomenon/tidal-commuter-pedestrian-flow.yml
+    relationship: related-to
+  - target: ../../catalog/melbourne-pedestrian-counting-system-directional-commuter-flow-2025.md
+    relationship: cites
   - target: ../road-user-type/pedestrian.yml
     relationship: composed-of
     claim_tag: inference
