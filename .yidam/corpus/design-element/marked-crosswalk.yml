@@ -7,10 +7,15 @@ description: |
   pedestrians." [verified] Source: [Zegeer et al. 2005](../../catalog/zegeer-2005.md) Table 11.
   On two-lane roads, marked and unmarked crosswalks did not differ in pedestrian crash rate.
   On multilane roads above about 12,000 vehicles a day, marking alone went with a higher
-  rate. [verified] It draws crossings to it: 66.1% of the pedestrians observed crossed at the
-  marked sites, and more of the young and old on multilane roads. [verified]
-  Marking alone leaves many crossing elsewhere. At UK Zebra crossings without railings, 56%
-  of pedestrians crossed within the striped area; with
+  rate. [verified] Of all pedestrians counted at the 2,000 sites, "66.1 percent of the
+  observed pedestrians crossed at marked crosswalks, compared to 33.9 percent at unmarked
+  crossings". [verified] Source: p.39, Figure 20. That pools counts across separate, matched
+  sites. It does not show a marking drawing pedestrians away from other points on the same
+  street. [inference] The report itself only suggests that marking "may increase the number
+  of at-risk pedestrians" who cross there rather than at a signal. [verified] Source: p.39.
+  Marking alone leaves many crossing elsewhere, the subject of
+  [crossing-location choice](../behavior/crossing-location-choice.yml). [inference] At UK
+  Zebra crossings without railings, 56% of pedestrians crossed within the striped area; with
   [pedestrian guardrails](../control-device/pedestrian-guardrail.yml), 89%. [verified]
   Source: [LTN 2/09](../../catalog/dft-2009-ltn-2-09-pedestrian-guardrailing.md) §3.2.6,
   §3.3.4. Collision frequency did not differ significantly between the two. [verified]
@@ -34,5 +39,7 @@ links:
     relationship: cites
   - target: ../../catalog/dft-2009-ltn-2-09-pedestrian-guardrailing.md
     relationship: cites
+  - target: ../behavior/crossing-location-choice.yml
+    relationship: related-to
   - target: ../design-element.ont.yml
     relationship: instance-of
