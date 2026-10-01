@@ -25,6 +25,13 @@ description: |
   log-linear model, that is about 54% more crashes for a 10 mph difference. [inference]
   Whether a larger radius lowers crashes by the same route, through a smaller speed change,
   was not tested by either source. [open]
+  British police data do not record radius, but they do record whether a vehicle was on a
+  bend. In 2021–2023, 3.7% of vehicles going ahead on a left-hand bend and 3.6% on a
+  right-hand bend were in fatal collisions, against 1.9% of other going-ahead vehicles.
+  [inference] Source:
+  [STATS19 vehicles on bends](../../catalog/dft-stats19-2021-2023-vehicles-going-ahead-on-bends.md).
+  Those that left the road mostly did so on the outside of the curve. [inference] See
+  [going ahead on a bend](../maneuver/going-ahead-on-a-bend.yml).
 properties:
   symbol: R
   unit: m
@@ -38,6 +45,10 @@ links:
   - target: ../../catalog/hu-2024-curve-radius-operating-speed.md
     relationship: cites
   - target: ../../catalog/hallmark-2015-dsfs-rural-curves.md
+    relationship: cites
+  - target: ../maneuver/going-ahead-on-a-bend.yml
+    relationship: related-to
+  - target: ../../catalog/dft-stats19-2021-2023-vehicles-going-ahead-on-bends.md
     relationship: cites
   - target: ../design-parameter.ont.yml
     relationship: instance-of
