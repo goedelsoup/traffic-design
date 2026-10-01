@@ -41,6 +41,7 @@ Sorted by: kind, then alphabetically.
 | [snow-and-ice-on-footways.yml](context/snow-and-ice-on-footways.yml) | context | Snow and ice on footways | 5 | 10v / 5i / 3o | 1v / 0i / 0o | 52 |
 | [wet-surface.yml](context/wet-surface.yml) | context | Wet riding surface | 4 | 3v / 1i / 2o | — | 27 |
 | [accessible-pedestrian-signal.yml](control-device/accessible-pedestrian-signal.yml) | control-device | Accessible pedestrian signal | 5 | 11v / 4i / 2o | 0v / 1i / 0o | 56 |
+| [advanced-stop-line-for-two-wheelers.yml](control-device/advanced-stop-line-for-two-wheelers.yml) | control-device | Advanced stop line for motorized two-wheelers | 4 | 7v / 5i / 3o | 0v / 1i / 0o | 48 |
 | [countdown-pedestrian-signal.yml](control-device/countdown-pedestrian-signal.yml) | control-device | Countdown pedestrian signal | 5 | 7v / 8i / 3o | — | 57 |
 | [pedestrian-hybrid-beacon.yml](control-device/pedestrian-hybrid-beacon.yml) | control-device | Pedestrian hybrid beacon (HAWK) | 6 | 7v / 2i / 0o | — | 39 |
 | [pedestrian-signal-head.yml](control-device/pedestrian-signal-head.yml) | control-device | Pedestrian signal head | 6 | 5v / 1i / 0o | — | 34 |
@@ -297,7 +298,7 @@ Sorted by: kind, then alphabetically.
 | [driver.yml](road-user-type/driver.yml) | road-user-type | Driver | 6 | 2v / 3i / 0o | 1v / 0i / 0o | 32 |
 | [e-bike-rider.yml](road-user-type/e-bike-rider.yml) | road-user-type | E-bike rider | 4 | 9v / 8i / 5o | — | 54 |
 | [e-scooter-rider.yml](road-user-type/e-scooter-rider.yml) | road-user-type | E-scooter rider | 4 | 5v / 4i / 1o | — | 37 |
-| [motorcycle-delivery-rider.yml](road-user-type/motorcycle-delivery-rider.yml) | road-user-type | Motorcycle delivery rider | 3 | 8v / 5i / 2o | 1v / 0i / 0o | 42 |
+| [motorcycle-delivery-rider.yml](road-user-type/motorcycle-delivery-rider.yml) | road-user-type | Motorcycle delivery rider | 4 | 9v / 6i / 3o | 1v / 0i / 0o | 51 |
 | [motorcyclist.yml](road-user-type/motorcyclist.yml) | road-user-type | Motorcyclist (rider of a motorized two-wheeler) | 5 | 4v / 4i / 3o | 0v / 1i / 0o | 37 |
 | [pedestrian-with-low-vision.yml](road-user-type/pedestrian-with-low-vision.yml) | road-user-type | Pedestrian with low vision | 4 | 12v / 4i / 3o | 1v / 1i / 0o | 48 |
 | [pedestrian.yml](road-user-type/pedestrian.yml) | road-user-type | Pedestrian | 5 | 1v / 3i / 0o | — | 24 |

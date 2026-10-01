@@ -26,7 +26,14 @@ description: |
   riders, and what the role adds to the motorcyclist is [open]. Nor does it say how the
   observers told delivery riders from others, or whether one rider was counted on several
   passes. [verified] The 44.1% overrunning the stop line suggests a queue that spills past it,
-  which an advance stop line for two-wheelers is meant to absorb. [inference] The paper cites
+  which an [advance stop line for two-wheelers](../control-device/advanced-stop-line-for-two-wheelers.yml)
+  is meant to absorb. [inference] Where Barcelona added 35 such lines, the model term for the
+  change in injury collisions relative to comparison sites had p = 0.56, and riders' stopping
+  positions were not recorded. [verified] Source:
+  [Santamariña-Rubio & Pérez 2021](../../catalog/santamarina-rubio-perez-2021-asl-methods.md)
+  Method validation, supplementary model output. That is no detectable change. [inference]
+  So whether a box changes what these riders do
+  at the line is [open]. The paper cites
   a study where one cut motorcycles stopped outside the stop space from 46.2% to 11.4%; that
   study was not read. [verified] Source: Discussion.
 properties:
@@ -37,6 +44,8 @@ links:
     claim_tag: verified
     source: malik-2023-delivery-riders
   - target: ../../catalog/malik-2023-delivery-riders.md
+    relationship: cites
+  - target: ../../catalog/santamarina-rubio-perez-2021-asl-methods.md
     relationship: cites
   - target: ../road-user-type.ont.yml
     relationship: instance-of
