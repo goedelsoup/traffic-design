@@ -1,0 +1,44 @@
+class: flow-phenomenon
+label: Bus bunching
+description: |
+  Buses on a route that should arrive at even intervals instead arrive in pairs or clusters,
+  with long gaps between. Passengers then wait longer than the timetable implies and the
+  first bus of a cluster carries most of the load. [inference]
+  The feedback is at the stops. A bus's stoppage grows with the headway behind the bus ahead,
+  "τij = kj ∆tij", where k is the rate passengers arrive over the rate they board. [verified]
+  So a late bus finds more people, is held longer and falls further behind, while the bus
+  behind it finds fewer and catches up. [inference] Saw et al. describe two routes to bunching:
+  with "frequency detuning", "a fast bus catches a slow one, overtakes, then escapes"; with
+  strong coupling at high demand, buses lock together in "sustained bunching". [verified]
+  Source: [Saw et al. 2019](../../catalog/saw-2019-bus-bunching-synchronisation.md) §II.
+  The threshold depends on how many buses run. On a 12-stop loop with loop times of 12–18
+  minutes, the critical k was 0.028 for 2 buses and 0.091 for 6. [verified] Source: Table I.
+  On the Nanyang Technological University campus shuttle in April 2018, k was measured at
+  0.024 with 2 buses late in the evening and 0.018 with 3 buses at 4–5 pm, both below their
+  thresholds, and 0.065 with 6 to 7 buses at 9–10 am. [verified] The authors read the morning
+  case as "the busy phase", with "clusters of phase-locked buses". [verified] Source: §IV.
+  More buses raise the threshold for all of them locking together, but in the authors'
+  simulations partial clusters appear once k passes about the 2-bus value. [verified] Source: §III. So in the morning
+  peak the extra buses did not keep the loop apart, because demand rose more. [inference]
+  Even identical buses bunch once demand is high enough. With 5 identical buses on a 15-minute
+  loop and a minimum stop of 5 s, the threshold is 0.028, and "Unlike with frequency
+  detuning, bunched buses with identical ω stay bunched." [verified] Source: §V. So driver
+  variation is not the root cause, and automating the driving would not remove it. [inference]
+  The evidence on real buses is one campus loop over one week, sampled every 10 s, with the
+  busy-phase fit drawn from 10 selected series. [verified] Source: §IV. Whether city routes
+  with traffic signals and no overtaking cross the same thresholds is [open]. A bus stop that
+  boards faster lowers k, which the model predicts would delay bunching; see
+  [kerbside bus stop](../facility/kerbside-bus-stop.yml). [inference]
+properties:
+  scale: mesoscopic
+  medium: vehicular
+links:
+  - target: ../demand-profile/weekday-am-peak.yml
+    relationship: driven-by
+    claim_tag: inference
+  - target: ../../catalog/saw-2019-bus-bunching-synchronisation.md
+    relationship: cites
+  - target: ../facility/kerbside-bus-stop.yml
+    relationship: related-to
+  - target: ../flow-phenomenon.ont.yml
+    relationship: instance-of
