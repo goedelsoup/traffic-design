@@ -28,6 +28,10 @@ description: |
   Taxis and private hire cars were the turning vehicle in 6.5% of U-turn collisions, against
   1.6% of right-turn collisions. [verified] Whether that reflects how often they U-turn, to
   pick up or set down, is [open].
+  Seen from the taxi's side, 3.4% of taxis in urban collisions with a known manoeuvre were
+  making a U-turn, against 1.0% of cars. [inference] Source:
+  [STATS19 taxis and private hire cars](../../catalog/dft-stats19-2021-2025-taxi-and-private-hire-cars.md).
+  See [taxi or private hire car](../vehicle-type/taxi-or-private-hire-car.yml).
 properties:
   maneuver_kind: left-turn
 links:
@@ -44,6 +48,10 @@ links:
   - target: ../road-user-type/motorcyclist.yml
     relationship: related-to
     claim_tag: verified
+  - target: ../vehicle-type/taxi-or-private-hire-car.yml
+    relationship: related-to
+  - target: ../../catalog/dft-stats19-2021-2025-taxi-and-private-hire-cars.md
+    relationship: cites
   - target: ../../catalog/dft-stats19-2021-2025-u-turn-collisions.md
     relationship: cites
   - target: ../maneuver.ont.yml
