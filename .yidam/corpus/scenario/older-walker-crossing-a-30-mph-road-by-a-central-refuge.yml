@@ -1,0 +1,76 @@
+class: scenario
+label: Older walker crossing a 30 mph road by an uncontrolled central refuge
+description: |
+  A single-carriageway urban street with a 30 mph limit and two-way traffic. Midway along it is
+  a kerbed central refuge with no Zebra and no signal, so the walker crosses in two stages and
+  waits for a gap in each half. [inference] The walker is aged 65 or over. The question is
+  what the refuge does for them and what it leaves to them. [inference] The case is built from
+  British police data, where such a site is coded "Central refuge - no other controls".
+  [verified] Source:
+  [STATS19 central-refuge pedestrians](../../catalog/dft-stats19-2021-2025-central-refuge-pedestrians.md).
+properties:
+  prediction: |
+    **Injuries here are graver than at a Zebra, and graver for older walkers.** In Great
+    Britain in 2021–2025, police recorded 3,687 pedestrian casualties at central refuges with
+    no other controls: 88 killed and 1,217 seriously injured. [verified] Source:
+    [STATS19 central-refuge pedestrians](../../catalog/dft-stats19-2021-2025-central-refuge-pedestrians.md).
+    That is 35.4% killed or seriously injured, against 25.0% at Zebra crossings and 30.8%
+    where there was no crossing facility within 50 m. [inference] On 30 mph roads alone the
+    shares are 34.3%, 25.9% and 29.7%, so the gap is not a speed-limit mix. [inference]
+    Of the 88 pedestrians killed at refuge sites, 50 were aged 65 or over. [verified] That
+    is 57%, against 48% at Zebras and 36% with no facility. [inference] Older walkers are
+    also a larger part of the casualties: 19.1% at refuges, 12.2% at Zebras, 15.4% with no
+    facility. [inference] On 30 mph single carriageways, 207 of 393 older casualties at
+    refuges were killed or seriously injured, 27 of them killed. [verified] That is 52.7%,
+    against about 45% at Zebras and with no facility. [inference] None of this is a risk per
+    crossing. Nothing counts refuges or the people who use them. [verified] Source: the
+    catalog entry's defects. So whether older walkers favour refuges or fare worse at them
+    cannot be told apart here. [open] See the
+    [older pedestrian](../road-user-type/older-pedestrian.yml) and the
+    [pedestrian fatality risk](../performance-measure/pedestrian-fatality-risk.yml).
+
+    **The middle of the road is where the refuge's problem shows.** At refuge sites, 251
+    casualties were on the refuge itself and 477 were in the centre of the road but not on
+    it. [verified] Together that is 19.7% of casualties, against 3.0% at Zebras and 8.6%
+    with no facility. [inference] Some of the 477 may have been waiting beside a refuge too
+    small to hold them, or crossing near it rather than over it. The data cannot say which.
+    [open] No refuge dimension is recorded. [verified] Source: the catalog entry's defects.
+    Whether a deeper island, of the 1.5–2.0 m that British access guidance asks for, would
+    move these people onto it is [open] here. See
+    [refuge island depth](../design-parameter/refuge-island-depth.yml).
+
+    **The second half kills more often than the first.** A walker leaving the refuge steps in
+    front of traffic coming from the driver's offside. [inference] At refuge sites, 1,165
+    casualties were coded as crossing from the offside, 36 of them killed; 1,652 from the
+    nearside, 29 killed. [verified] So the offside death share was 3.1% against 1.8%.
+    [inference] With no facility the two were 2.2% and 1.8%, and at Zebras they were equal.
+    [inference] Thirty-six deaths are few, and this could narrow with more years. [inference]
+    The offside share of casualties at refuges, 41%, is the same as at Zebras. [inference]
+    So the refuge does not shift where walkers are hit, only, possibly, how hard. Why is
+    [open]: faster traffic in the far lane, a shorter look before stepping off, or a walker
+    hurrying from a cramped island are all readings with no test in this corpus. [inference]
+    See [gap acceptance](../behavior/gap-acceptance.yml).
+
+    **What would change it is [open].** No source read compares a refuge with a Zebra or a
+    signal at the same site, or tests a deeper refuge. [verified] The crash evidence held
+    for refuges comes from US studies, is for having one rather than for its size, and
+    NCHRP 841's two estimates are not significant at 5%. [verified] Source:
+    [median refuge island](../design-element/median-refuge-island.yml).
+  basis: hypothetical
+links:
+  - target: ../facility/uncontrolled-pedestrian-crossing.yml
+    relationship: configures
+  - target: ../performance-measure/pedestrian-fatality-risk.yml
+    relationship: evaluated-by
+  - target: ../design-element/median-refuge-island.yml
+    relationship: related-to
+  - target: ../design-parameter/refuge-island-depth.yml
+    relationship: related-to
+  - target: ../road-user-type/older-pedestrian.yml
+    relationship: related-to
+  - target: ../behavior/gap-acceptance.yml
+    relationship: related-to
+  - target: ../../catalog/dft-stats19-2021-2025-central-refuge-pedestrians.md
+    relationship: cites
+  - target: ../scenario.ont.yml
+    relationship: instance-of
