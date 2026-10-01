@@ -79,6 +79,7 @@ Sorted by: kind, then alphabetically.
 | [low-traffic-neighbourhood.yml](control-scheme/low-traffic-neighbourhood.yml) | control-scheme | Low traffic neighbourhood | 6 | 6v / 5i / 1o | 0v / 2i / 0o | 49 |
 | [pedestrian-actuated-red-indication.yml](control-scheme/pedestrian-actuated-red-indication.yml) | control-scheme | Pedestrian-actuated red indication | 5 | 4v / 3i / 0o | — | 34 |
 | [pedestrian-priority-at-uncontrolled-crosswalk.yml](control-scheme/pedestrian-priority-at-uncontrolled-crosswalk.yml) | control-scheme | Pedestrian priority at an uncontrolled crosswalk | 3 | 2v / 2i / 0o | — | 22 |
+| [protected-left-turn-phasing.yml](control-scheme/protected-left-turn-phasing.yml) | control-scheme | Protected left-turn phasing | 9 | 9v / 8i / 2o | — | 69 |
 | [ramp-metering.yml](control-scheme/ramp-metering.yml) | control-scheme | Ramp metering | 3 | 10v / 5i / 1o | 0v / 1i / 0o | 45 |
 | [right-turn-on-red.yml](control-scheme/right-turn-on-red.yml) | control-scheme | Right turn on red | 3 | 16v / 5i / 2o | — | 63 |
 | [school-crossing-patrol.yml](control-scheme/school-crossing-patrol.yml) | control-scheme | School crossing patrol | 7 | 8v / 8i / 2o | — | 57 |
@@ -285,7 +286,7 @@ Sorted by: kind, then alphabetically.
 | [same-direction-far-side-turn-cyclist-car-conflict.yml](interaction/same-direction-far-side-turn-cyclist-car-conflict.yml) | interaction | Cyclist and car both making the far-side turn at a signal | 8 | 12v / 7i / 2o | — | 64 |
 | [stop-go-rear-end-conflict.yml](interaction/stop-go-rear-end-conflict.yml) | interaction | Rear-end conflict between a stopping and a proceeding driver at yellow | 9 | 6v / 2i / 1o | — | 51 |
 | [trail-user-street-crossing.yml](interaction/trail-user-street-crossing.yml) | interaction | Trail user crossing a street at a trail junction | 5 | 6v / 4i / 1o | 1v / 2i / 0o | 43 |
-| [turning-vehicle-pedestrian-conflict.yml](interaction/turning-vehicle-pedestrian-conflict.yml) | interaction | Turning vehicle–pedestrian conflict | 6 | 1v / 5i / 1o | — | 31 |
+| [turning-vehicle-pedestrian-conflict.yml](interaction/turning-vehicle-pedestrian-conflict.yml) | interaction | Turning vehicle–pedestrian conflict | 8 | 2v / 6i / 1o | — | 41 |
 | [two-lane-overtaking.yml](interaction/two-lane-overtaking.yml) | interaction | Overtaking through the opposing lane on a two-lane road | 3 | 9v / 5i / 1o | 1v / 0i / 0o | 42 |
 | [two-way-cycle-track-meeting.yml](interaction/two-way-cycle-track-meeting.yml) | interaction | Meeting an oncoming rider on a two-way cycle track | 4 | 8v / 3i / 2o | 0v / 2i / 0o | 40 |
 | [vehicle-meets-pedestrian-crossing-elsewhere.yml](interaction/vehicle-meets-pedestrian-crossing-elsewhere.yml) | interaction | Vehicle meets a pedestrian crossing away from a crossing | 6 | 8v / 11i / 1o | — | 49 |
