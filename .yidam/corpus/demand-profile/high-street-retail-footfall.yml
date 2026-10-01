@@ -1,0 +1,43 @@
+class: demand-profile
+label: Pedestrian footfall on a city-centre high street, by hour and day of week
+description: |
+  The pedestrians passing a point on a shopping street through the day and across the week.
+  Its defining feature is that the timing of the peak depends on what the street is for.
+  [inference]
+  At 640 sensors in 40 British retail centres, read every 5 minutes from January 2017 to
+  August 2018, three kinds of location gave three shapes. [verified] Source:
+  [Philp et al. 2022](../../catalog/philp-2022-footfall-archetypes.md) Methodology; Results,
+  Table 2. On streets of chain and comparison retail, the weekday maximum came at 12:05,
+  94–98 a 5-minute interval, and the week's maximum on Saturday, 116 at 13:05. [verified]
+  In business districts with independent shops, mostly in London, weekdays had three peaks at
+  8:00, 12:00 and 17:00, the highest 106–121 at 17:10, and stayed above 25 per 5 minutes until
+  after 22:00. [verified] On value-oriented convenience streets the count rose slowly to a
+  weekday maximum of 55–62 at 16:15–17:10, and the week was flatter. [verified] Source:
+  Results, Table 2. Sunday ran 26–32% below other days in every type, which the authors put
+  down to six-hour Sunday opening for large stores. [verified] Source: Discussion.
+  The weekly means were 37, 49 and 27 a 5-minute interval. [verified] Source: Table 2. So the
+  weekday maximum was 2.2 to 2.6 times the weekly mean, depending on type and day. [inference] At 121 per
+  5 minutes, the business-district evening peak is about 1,450 an hour past one sensor.
+  [inference]
+  The counts are smartphones, not people. The sensors detect Wi-Fi probes, filter out other
+  devices and repeat addresses, and the authors list missed phones and address
+  randomisation as limits. [verified] Source: Methodology, Footfall Data. No calibration
+  against manual counts is given, so the absolute numbers may be low or high by an unknown
+  factor, and only the timing is reliable. [inference] The paper does not give footway
+  widths, so a flow per metre, which a footway's
+  [level of service](../flow-phenomenon/pedestrian-speed-density-relation.yml) needs, cannot
+  be derived. [open]
+  For a design check this means a footway count should be taken at the hour the street's
+  function sets: midday or Saturday afternoon on a shopping street, the evening commute in an
+  office district. [inference] How far a count at the wrong hour falls short is not given,
+  since the paper tabulates only maxima and means. [open]
+properties:
+  period: daily
+links:
+  - target: ../road-user-type/pedestrian.yml
+    relationship: composed-of
+    claim_tag: inference
+  - target: ../../catalog/philp-2022-footfall-archetypes.md
+    relationship: cites
+  - target: ../demand-profile.ont.yml
+    relationship: instance-of
