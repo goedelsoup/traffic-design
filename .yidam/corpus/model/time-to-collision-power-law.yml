@@ -1,0 +1,80 @@
+class: model
+label: Anticipatory time-to-collision power law for pedestrian interaction
+description: |
+  A pedestrian interaction law in which two walkers repel each other according to how soon
+  they would collide if both kept their current velocities, not how close they are.
+  [inference] It was fitted to pedestrian trajectories by Karamouzas, Skinner and Guy and then
+  run as a force-based simulator. [verified] Source:
+  [Karamouzas et al. 2014](../../catalog/karamouzas-2014-pedestrian-time-to-collision-power-law.md).
+
+  **What was measured.** Over 1,146 outdoor trajectories and 354 from laboratory bottlenecks,
+  how often two walkers were found at a given distance depended significantly on how fast they
+  were closing. [verified] How often they were found at a given time to collision did not, nor
+  did it depend on their relative orientation. [verified] Source: Fig. 1, Fig. S3A,
+  Statistical Methods. Read as an energy, the avoidance fell as the inverse square of time to
+  collision, with fitted exponents of 2.05 ± 0.123 outdoors and 2.017 ± 0.192 in the
+  bottlenecks. [verified] Source: Fig. 2; Statistical Methods. Beyond about 2.4 s outdoors
+  and 1.4 s in the dense bottlenecks no interaction was seen. [verified] Pairs not on a
+  collision course showed no repulsion beyond about 0.4 m. [verified] Source: Fig. S3B.
+
+  **What it implies.** Under the law, a walker 1 s from a collision is repelled about 5.6
+  times as strongly as one 2 s away. [inference] At the outdoor mean speed of 0.86 m/s, two
+  walkers meeting head-on close at about 1.7 m/s, so the 2.4 s range begins about 4.1 m
+  apart. [inference] That is why two people walking side by side can be close without
+  reacting, while two approaching each other turn aside at several metres. [inference] The
+  range is shorter in the dense bottleneck data, which the authors put down to nearer
+  neighbours screening farther ones. [verified] Source: main text, after Fig. 2.
+  The range also sits beside the vehicle conflict threshold. Traffic conflict software
+  records a [time to collision](../performance-measure/time-to-collision.yml) of 1.5 s or
+  less as a conflict by default. [verified] Source:
+  [FHWA-HRT-08-051](../../catalog/fhwa-hrt-08-051.md). Walkers outdoors were already avoiding
+  each other at 2.4 s, so a 1.5 s cut-off, if borrowed for walker–walker encounters, would
+  count only the late part of the avoidance. [inference]
+
+  **What it rests on.** Reading an energy from how often configurations occur assumes the
+  crowds were near statistical equilibrium. [verified] Source: main text, Eq. (1). Six
+  recordings from four places, with no street crossing and no vehicles. [verified] Source:
+  Table S1. The authors say it may not capture the shock waves and turbulence of extremely
+  dense crowds. [verified] Whether it holds for a walker meeting a cyclist or a vehicle is
+  [open] in this corpus.
+properties:
+  model_family: microscopic-simulation
+  formulation: |
+    Time to collision τ: the time until two discs of radius R_i and R_j, extrapolated at their
+    current velocities, first touch; undefined if they never do. [verified]
+    Interaction energy E(τ) = k τ⁻² e^(−τ/τ0); force F_ij = −∇_xij E(τ), zero when τ is
+    undefined. [verified]
+    Each walker also has a driving force toward its desired direction, following Helbing,
+    Farkas and Vicsek 2000, and a similar force from static obstacles. [verified]
+    Simulation values: k = 1.5, τ0 = 3 s, preferred speed 1.3 ± 0.3 m/s, normally
+    distributed. [verified]
+    Data analysis used disc radius 0.1 m. [verified] τ0 = 3 s is a lower-bound estimate from
+    the longest observed range, not a fitted value, and E is in arbitrary units. [verified]
+    Source: Karamouzas et al. 2014, Eq. (2)–(3), Eq. (S1)–(S2), Simulation Results.
+links:
+  - target: ../performance-measure/time-to-collision.yml
+    relationship: predicts
+    claim_tag: inference
+  - target: ../human-factor/walking-speed.yml
+    relationship: parameterized-by
+  - target: ../human-factor/perception-reaction-time.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: social-force-model.yml
+    relationship: related-to
+  - target: weidmann-speed-density-function.yml
+    relationship: related-to
+  - target: ../flow-phenomenon/pedestrian-counterflow-lanes.yml
+    relationship: related-to
+  - target: ../flow-phenomenon/crossing-flow-stripe-formation.yml
+    relationship: related-to
+  - target: ../flow-phenomenon/crowd-turbulence.yml
+    relationship: related-to
+  - target: ../behavior/crowd-spacing.yml
+    relationship: related-to
+  - target: ../../catalog/karamouzas-2014-pedestrian-time-to-collision-power-law.md
+    relationship: cites
+  - target: ../../catalog/fhwa-hrt-08-051.md
+    relationship: cites
+  - target: ../model.ont.yml
+    relationship: instance-of
