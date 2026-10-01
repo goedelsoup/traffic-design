@@ -1,0 +1,44 @@
+class: finding
+label: Teschke et al. 2012 — cycle tracks carried about one ninth the injury risk of major streets with parked cars
+description: |
+  In a case-crossover study of 690 injured adult cyclists in Toronto and Vancouver, cycle
+  tracks had "the lowest risk (adjusted odds ratio [OR] = 0.11; 95% confidence interval
+  [CI] = 0.02, 0.54)". The reference was major streets with parked cars and no bike
+  infrastructure. [verified] Source: [Teschke et al. 2012](../../catalog/teschke-2012.md).
+  Other adjusted ORs were:
+  - local streets: 0.51 (0.31, 0.84);
+  - local designated bike routes: 0.49 (0.26, 0.90);
+  - major streets without parked cars: 0.63 (0.41, 0.96).
+  [verified]
+  None of the off-street route types differed significantly from the reference: sidewalks
+  0.87, paved multiuse paths 0.79, bike paths 0.59. [verified]
+  The cycle-track estimate is the most extreme and the least precise, because it rests on 2
+  injury sites against 10 control sites. [verified] The upper confidence bound of 0.54 still
+  makes it significant. [verified] The point estimate of one ninth should be read as
+  "substantially lower", not as a design value. [inference]
+properties:
+  method: cross-sectional
+  effect_value: 0.11
+  effect_unit: adjusted conditional odds ratio of injury, cycle track against major street with parked cars and no bike infrastructure
+  conditions: |
+    Case-crossover design: each injury site was compared with a randomly selected control
+    site on the same trip. The schema has no case-crossover method, so `cross-sectional` is
+    the nearest value. [inference]
+    The sample was adults aged 19 and over, treated at five downtown-area hospitals between
+    May 2008 and November 2009. Deaths were excluded, as were mountain biking, racing and
+    trick riding. 88% of the sample were regular cyclists. Sites were observed after the
+    event by observers blind to site status. One-way and two-way cycle tracks were not
+    separated. [verified]
+  standing: verified
+links:
+  - target: ../mechanism/physical-separation-lowers-cyclist-injury.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../performance-measure/cyclist-injury-risk.yml
+    relationship: quantifies
+  - target: ../jurisdiction/canada.yml
+    relationship: observed-in
+  - target: ../../catalog/teschke-2012.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

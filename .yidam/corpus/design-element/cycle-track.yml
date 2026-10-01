@@ -1,0 +1,18 @@
+class: design-element
+label: Cycle track
+description: |
+  "Paved path meant for cyclist use alongside major streets, separated by a physical barrier
+  (e.g., a curb or bollards)". [verified] Source:
+  [Teschke et al. 2012](../../catalog/teschke-2012.md).
+  The barrier is what distinguishes it from a painted bike lane on the same street, and the
+  alongside-the-street position is what distinguishes it from an off-street bike path.
+  [inference] Teschke et al. did not separate one-way from two-way cycle tracks, and they name
+  that as a limitation. [verified] Whether the two behave alike is [open].
+properties:
+  element_kind: separation
+  primary_function: carry cyclists alongside a major street behind a physical barrier
+links:
+  - target: ../../catalog/teschke-2012.md
+    relationship: cites
+  - target: ../design-element.ont.yml
+    relationship: instance-of

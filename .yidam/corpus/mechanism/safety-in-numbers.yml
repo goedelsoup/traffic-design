@@ -1,0 +1,37 @@
+class: mechanism
+label: Safety in numbers — more walking and cycling, lower risk per walker or cyclist
+description: |
+  Jacobsen reports that "The likelihood that a given person walking or bicycling will be
+  struck by a motorist varies inversely with the amount of walking or bicycling", from
+  intersections up to cities, countries and time series. [verified] Source:
+  [Jacobsen 2003](../../catalog/jacobsen-2003.md).
+  Jacobsen's explanation is that motorists adjust their behavior when more people walk and
+  cycle, since walkers and cyclists are unlikely to become more careful as their numbers
+  grow. This is reasoned from aggregate data, not observed, and Jacobsen calls for research
+  on it. [verified]
+  The causal reading is contested. [open]
+  - The association could run the other way: safer places attract more walking and cycling.
+  - It could arise from how risk is calculated, with the count of walkers in the
+    denominator.
+  - The motorist-adaptation pathway has not been observed in any source read here.
+  Only Jacobsen's abstract has been read. The magnitude of the effect is in the unread body
+  of the paper. [verified]
+  Teschke et al. invoke the effect to argue that preferred, safer routes may set up "a
+  positive feedback cycle because increased ridership has been associated with increased
+  safety". [verified] Source: [Teschke et al. 2012](../../catalog/teschke-2012.md).
+properties:
+  pathway: |
+    More people walking or cycling → motorists expect and see them more often → motorists
+    drive more slowly or yield more → fewer collisions per walker or cyclist. [open]
+  direction_of_effect: decreases
+  standing: open
+links:
+  - target: ../behavior/driver-yielding.yml
+    relationship: produces
+    claim_tag: open
+  - target: ../../catalog/jacobsen-2003.md
+    relationship: cites
+  - target: ../../catalog/teschke-2012.md
+    relationship: cites
+  - target: ../mechanism.ont.yml
+    relationship: instance-of

@@ -1,0 +1,22 @@
+class: performance-measure
+label: Cyclist injury risk by route type
+description: |
+  The relative risk that a cyclist is injured at a place with given infrastructure, compared
+  with a reference type of place. Teschke et al. estimate it as a conditional odds ratio,
+  comparing injury sites with randomly chosen control sites on the same trip, against a
+  reference of major streets with parked cars and no bike infrastructure. [verified] Source:
+  [Teschke et al. 2012](../../catalog/teschke-2012.md).
+  Because each control site is drawn from the cyclist's own route, the comparison already
+  conditions on exposure along the route. It is a relative measure, though, and says nothing
+  about how many injuries happen per kilometre ridden. [inference] It counts all injuries
+  serious enough for an emergency department, whether or not a motor vehicle was involved. It
+  excludes deaths. [verified]
+properties:
+  measure_family: safety-outcome
+  unit: conditional odds ratio of injury relative to a reference route type
+  better_when: lower
+links:
+  - target: ../../catalog/teschke-2012.md
+    relationship: cites
+  - target: ../performance-measure.ont.yml
+    relationship: instance-of

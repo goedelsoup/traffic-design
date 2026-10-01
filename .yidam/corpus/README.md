@@ -31,10 +31,12 @@ Sorted by: kind, then alphabetically.
 | [fixed-time-signal-control.yml](control-scheme/fixed-time-signal-control.yml) | control-scheme | Fixed-time signal control | 3 | 0v / 3i / 0o | — | 19 |
 | [leading-pedestrian-interval.yml](control-scheme/leading-pedestrian-interval.yml) | control-scheme | Leading pedestrian interval | 5 | 4v / 0i / 0o | — | 27 |
 | [evacuation-surge.yml](demand-profile/evacuation-surge.yml) | demand-profile | Platform evacuation surge | 2 | 0v / 3i / 0o | — | 16 |
-| [weekday-pm-peak.yml](demand-profile/weekday-pm-peak.yml) | demand-profile | Weekday evening peak hour | 3 | 0v / 3i / 0o | — | 19 |
+| [weekday-pm-peak.yml](demand-profile/weekday-pm-peak.yml) | demand-profile | Weekday evening peak hour | 5 | 0v / 4i / 0o | 0v / 1i / 0o | 27 |
 | [corner-curb.yml](design-element/corner-curb.yml) | design-element | Corner kerb return | 2 | 0v / 2i / 0o | — | 14 |
+| [cycle-track.yml](design-element/cycle-track.yml) | design-element | Cycle track | 2 | 2v / 1i / 1o | — | 18 |
 | [egress-stair.yml](design-element/egress-stair.yml) | design-element | Egress stair | 2 | 0v / 2i / 0o | — | 15 |
 | [raised-crosswalk.yml](design-element/raised-crosswalk.yml) | design-element | Raised crosswalk | 2 | 0v / 2i / 0o | — | 14 |
+| [streetcar-track.yml](design-element/streetcar-track.yml) | design-element | Streetcar or train track in the riding surface | 2 | 1v / 1i / 0o | — | 17 |
 | [travel-lane.yml](design-element/travel-lane.yml) | design-element | Travel lane | 3 | 0v / 2i / 0o | — | 16 |
 | [calming-device-spacing.yml](design-parameter/calming-device-spacing.yml) | design-parameter | Calming device spacing | 4 | 3v / 0i / 0o | — | 27 |
 | [corner-radius.yml](design-parameter/corner-radius.yml) | design-parameter | Corner radius | 4 | 2v / 2i / 0o | — | 28 |
@@ -59,6 +61,7 @@ Sorted by: kind, then alphabetically.
 | [huang-cynecki-raised-crosswalk-speed.yml](finding/huang-cynecki-raised-crosswalk-speed.yml) | finding | Huang and Cynecki — vehicles are slower at raised crosswalks than at matched control sites | 5 | 3v / 1i / 0o | 0v / 1i / 0o | 35 |
 | [huang-cynecki-raised-crosswalk-yielding.yml](finding/huang-cynecki-raised-crosswalk-yielding.yml) | finding | Huang and Cynecki — a raised crosswalk alone did not raise yielding | 4 | 4v / 1i / 0o | 0v / 1i / 0o | 31 |
 | [islam-2023-pet-at-yellow-end.yml](finding/islam-2023-pet-at-yellow-end.yml) | finding | Islam et al. 2023 — post-encroachment time drops to 0.8 s as yellow turns red | 4 | 3v / 3i / 0o | 0v / 1i / 0o | 33 |
+| [jacobsen-2003-safety-in-numbers.yml](finding/jacobsen-2003-safety-in-numbers.yml) | finding | Jacobsen 2003 — risk per walker or cyclist falls as walking and cycling increase | 3 | 3v / 1i / 0o | 0v / 0i / 1o | 26 |
 | [mfs-visibility-width-speed-correlation.yml](finding/mfs-visibility-width-speed-correlation.yml) | finding | Manual for Streets — visibility and carriageway width correlate with speed | 5 | 4v / 3i / 2o | 0v / 0i / 1o | 45 |
 | [nchrp-504-no-lane-width-relationship.yml](finding/nchrp-504-no-lane-width-relationship.yml) | finding | NCHRP 504 — no apparent relationship between lane width and free-flow speed | 5 | 4v / 1i / 0o | 0v / 0i / 1o | 36 |
 | [nchrp-731-brake-response-deceleration.yml](finding/nchrp-731-brake-response-deceleration.yml) | finding | NCHRP 731 — drivers stopping at yellow brake after 1.00 s and decelerate at 10.08 ft/s² on average | 4 | 4v / 2i / 0o | 0v / 1i / 0o | 36 |
@@ -71,6 +74,8 @@ Sorted by: kind, then alphabetically.
 | [seyfried-2005-single-file-speed-density.yml](finding/seyfried-2005-single-file-speed-density.yml) | finding | Seyfried et al. 2005 — single-file walkers need 0.36 m plus 1.06 s of speed | 5 | 5v / 1i / 0o | — | 34 |
 | [ssam-2008-conflict-crash-correlation.yml](finding/ssam-2008-conflict-crash-correlation.yml) | finding | FHWA SSAM 2008 — simulated conflicts rank intersections by crashes less well than traffic volume does | 4 | 3v / 1i / 0o | — | 35 |
 | [tefft-impact-speed-fatality-risk.yml](finding/tefft-impact-speed-fatality-risk.yml) | finding | Tefft — pedestrian fatality risk by impact speed | 6 | 5v / 2i / 1o | 0v / 1i / 0o | 47 |
+| [teschke-2012-cycle-track-injury-risk.yml](finding/teschke-2012-cycle-track-injury-risk.yml) | finding | Teschke et al. 2012 — cycle tracks carried about one ninth the injury risk of major streets with parked cars | 5 | 6v / 2i / 0o | 0v / 1i / 0o | 44 |
+| [teschke-2012-streetcar-track-injury-risk.yml](finding/teschke-2012-streetcar-track-injury-risk.yml) | finding | Teschke et al. 2012 — streetcar or train tracks tripled the odds of cyclist injury | 5 | 4v / 1i / 2o | 0v / 0i / 1o | 37 |
 | [tti-0-4365-4-turn-speed-radius.yml](finding/tti-0-4365-4-turn-speed-radius.yml) | finding | Fitzpatrick and Schneider 2005 — right-turn speed rises with corner radius | 5 | 6v / 1i / 0o | 0v / 1i / 0o | 36 |
 | [tti-1769-3-lane-width-speed.yml](finding/tti-1769-3-lane-width-speed.yml) | finding | Fitzpatrick et al. 2000 — lane width predicts arterial speed only when posted speed is left out | 5 | 3v / 1i / 0o | 0v / 0i / 1o | 38 |
 | [tyrrell-2004-pedestrians-overestimate-visibility.yml](finding/tyrrell-2004-pedestrians-overestimate-visibility.yml) | finding | Tyrrell et al. 2004 — pedestrians overestimate how visible they are at night | 3 | 2v / 1i / 1o | 0v / 1i / 0o | 24 |
@@ -84,6 +89,7 @@ Sorted by: kind, then alphabetically.
 | [walking-speed.yml](human-factor/walking-speed.yml) | human-factor | Walking speed | 3 | 0v / 2i / 0o | — | 19 |
 | [stop-go-rear-end-conflict.yml](interaction/stop-go-rear-end-conflict.yml) | interaction | Rear-end conflict between a stopping and a proceeding driver at yellow | 9 | 6v / 2i / 1o | — | 51 |
 | [turning-vehicle-pedestrian-conflict.yml](interaction/turning-vehicle-pedestrian-conflict.yml) | interaction | Turning vehicle–pedestrian conflict | 5 | 0v / 4i / 0o | — | 23 |
+| [canada.yml](jurisdiction/canada.yml) | jurisdiction | Canada | 2 | 2v / 1i / 0o | — | 16 |
 | [germany.yml](jurisdiction/germany.yml) | jurisdiction | Germany | 2 | 1v / 1i / 0o | — | 15 |
 | [united-kingdom.yml](jurisdiction/united-kingdom.yml) | jurisdiction | United Kingdom | 2 | 0v / 2i / 0o | — | 16 |
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 3 | 0v / 2i / 0o | — | 18 |
@@ -98,13 +104,17 @@ Sorted by: kind, then alphabetically.
 | [egress-width-bottleneck.yml](mechanism/egress-width-bottleneck.yml) | mechanism | Effective width caps egress flow | 6 | 7v / 3i / 2o | — | 42 |
 | [lane-narrowing-speed-reduction.yml](mechanism/lane-narrowing-speed-reduction.yml) | mechanism | Lane narrowing lowers chosen speed | 6 | 3v / 1i / 2o | — | 39 |
 | [pedestrian-head-start.yml](mechanism/pedestrian-head-start.yml) | mechanism | A pedestrian head start establishes priority over turning vehicles | 6 | 2v / 2i / 1o | — | 36 |
+| [physical-separation-lowers-cyclist-injury.yml](mechanism/physical-separation-lowers-cyclist-injury.yml) | mechanism | A physical barrier between cyclists and motor traffic lowers cyclist injury risk | 3 | 4v / 4i / 1o | — | 38 |
+| [rail-groove-wheel-capture.yml](mechanism/rail-groove-wheel-capture.yml) | mechanism | Rail grooves in the riding surface catch bicycle wheels | 3 | 1v / 2i / 2o | — | 26 |
 | [raised-crosswalk-deflection.yml](mechanism/raised-crosswalk-deflection.yml) | mechanism | Raised crosswalk deflection slows and yields | 8 | 2v / 1i / 3o | — | 40 |
+| [safety-in-numbers.yml](mechanism/safety-in-numbers.yml) | mechanism | Safety in numbers — more walking and cycling, lower risk per walker or cyclist | 4 | 4v / 0i / 2o | 0v / 0i / 1o | 37 |
 | [speed-recovery-between-devices.yml](mechanism/speed-recovery-between-devices.yml) | mechanism | Speed recovery between calming devices | 6 | 2v / 4i / 0o | — | 35 |
 | [yellow-interval-dilemma-zone.yml](mechanism/yellow-interval-dilemma-zone.yml) | mechanism | Yellow interval creates a dilemma zone | 10 | 8v / 2i / 2o | — | 59 |
 | [fastest-path-speed-radius.yml](model/fastest-path-speed-radius.yml) | model | Fastest-path speed–radius relation | 6 | 3v / 1i / 0o | 0v / 2i / 0o | 43 |
 | [gazis-herman-maradudin-dilemma-zone.yml](model/gazis-herman-maradudin-dilemma-zone.yml) | model | Gazis–Herman–Maradudin dilemma zone model | 6 | 5v / 4i / 0o | 0v / 1i / 0o | 45 |
 | [single-file-required-length.yml](model/single-file-required-length.yml) | model | Single-file required-length relation | 6 | 4v / 2i / 0o | 0v / 2i / 0o | 33 |
 | [social-force-model.yml](model/social-force-model.yml) | model | Social force model | 8 | 7v / 1i / 4o | 0v / 2i / 1o | 60 |
+| [cyclist-injury-risk.yml](performance-measure/cyclist-injury-risk.yml) | performance-measure | Cyclist injury risk by route type | 2 | 2v / 1i / 0o | — | 22 |
 | [impact-speed.yml](performance-measure/impact-speed.yml) | performance-measure | Impact speed | 2 | 0v / 2i / 0o | — | 15 |
 | [operating-speed.yml](performance-measure/operating-speed.yml) | performance-measure | Operating speed (85th-percentile free-flow speed) | 3 | 1v / 2i / 0o | — | 21 |
 | [pedestrian-density.yml](performance-measure/pedestrian-density.yml) | performance-measure | Pedestrian density | 4 | 2v / 1i / 0o | 0v / 1i / 0o | 25 |
@@ -113,10 +123,12 @@ Sorted by: kind, then alphabetically.
 | [post-encroachment-time.yml](performance-measure/post-encroachment-time.yml) | performance-measure | Post-encroachment time | 4 | 3v / 2i / 1o | 0v / 1i / 0o | 32 |
 | [specific-flow.yml](performance-measure/specific-flow.yml) | performance-measure | Specific flow | 2 | 0v / 2i / 0o | — | 15 |
 | [time-to-collision.yml](performance-measure/time-to-collision.yml) | performance-measure | Time-to-collision | 3 | 3v / 1i / 0o | 0v / 1i / 0o | 27 |
+| [cyclist.yml](road-user-type/cyclist.yml) | road-user-type | Cyclist | 3 | 1v / 2i / 1o | — | 21 |
 | [driver.yml](road-user-type/driver.yml) | road-user-type | Driver | 3 | 0v / 2i / 0o | — | 16 |
 | [pedestrian.yml](road-user-type/pedestrian.yml) | road-user-type | Pedestrian | 3 | 0v / 2i / 0o | — | 17 |
 | [signalized-intersection-evening-peak.yml](scenario/signalized-intersection-evening-peak.yml) | scenario | Signalized intersection in the evening peak after dark | 9 | 0v / 2i / 1o | — | 35 |
 | [station-platform-evacuation.yml](scenario/station-platform-evacuation.yml) | scenario | Station platform evacuation | 6 | 0v / 2i / 0o | — | 27 |
+| [conventional-bicycle.yml](vehicle-type/conventional-bicycle.yml) | vehicle-type | Conventional bicycle | 2 | 0v / 2i / 1o | — | 14 |
 | [full-size-pickup.yml](vehicle-type/full-size-pickup.yml) | vehicle-type | Full-size pickup truck | 5 | 4v / 1i / 1o | — | 34 |
 | [passenger-car.yml](vehicle-type/passenger-car.yml) | vehicle-type | Passenger car | 5 | 2v / 4i / 0o | 0v / 1i / 0o | 34 |
 <!-- /REGEN -->

@@ -1,0 +1,37 @@
+class: finding
+label: Teschke et al. 2012 — streetcar or train tracks tripled the odds of cyclist injury
+description: |
+  In the same Toronto and Vancouver case-crossover study, injury sites had streetcar or train
+  tracks more often than control sites on the same trip (150 injury sites against 98 control
+  sites). Adjusted OR 3.04 (95% CI 1.80, 5.11). [verified] Source:
+  [Teschke et al. 2012](../../catalog/teschke-2012.md).
+  The same model put downhill grades at 2.32 (1.72, 3.13) and construction at 1.93 (1.27,
+  2.94). [verified] The authors note renewed interest in streetcars, and say the result
+  "deserves consideration in broader transportation planning". [verified]
+  The study did not record how injuries at tracks happened, so the finding cannot tell
+  wheel capture apart from other pathways. [verified] Its evidence for any particular
+  pathway is therefore [open].
+properties:
+  method: cross-sectional
+  effect_value: 3.04
+  effect_unit: adjusted conditional odds ratio of injury, site with streetcar or train tracks against site without
+  conditions: |
+    Case-crossover design, recorded as `cross-sectional` because the schema has no
+    case-crossover method. [inference] The sample and the observation conditions are those
+    of the cycle-track finding.
+    Toronto has an extensive streetcar network and contributed 276 of the 690 cases, but
+    the paper does not split the track result by city. Whether the effect transfers to
+    cities with other rail and groove designs is [open].
+  standing: verified
+links:
+  - target: ../mechanism/rail-groove-wheel-capture.yml
+    relationship: supports
+    claim_tag: open
+  - target: ../performance-measure/cyclist-injury-risk.yml
+    relationship: quantifies
+  - target: ../jurisdiction/canada.yml
+    relationship: observed-in
+  - target: ../../catalog/teschke-2012.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

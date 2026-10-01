@@ -1,0 +1,16 @@
+class: jurisdiction
+label: Canada
+description: |
+  Canada, where the Toronto and Vancouver case-crossover study of injured cyclists was run.
+  [verified] Source: [Teschke et al. 2012](../../catalog/teschke-2012.md). No Canadian design
+  standard is held. Tagging a finding with Canada records where it was observed. [inference]
+  At the time of the study, cycling was 1.7% of trips in Toronto and 3.7% in Vancouver, and
+  cycle tracks were rare in both cities. [verified]
+properties:
+  level: national
+  drives_on: right
+links:
+  - target: ../../catalog/teschke-2012.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

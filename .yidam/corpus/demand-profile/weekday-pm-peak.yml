@@ -5,7 +5,10 @@ description: |
   pedestrians load the facility together. [inference] Vehicles arrive in platoons released by
   upstream signals rather than at random, and pedestrian volumes at crosswalks are near their
   daily high. [inference] The 1,800 vehicles per hour recorded here is an illustrative total
-  for the intersection, not an observation. [inference]
+  for the intersection, not an observation. [inference] Cyclists ride in the same hour, but
+  where cycling is a small share of trips, 1.7–3.7% in Toronto and Vancouver, they are a
+  minor part of the volume while being a major part of the unprotected users. [inference]
+  Source for the mode shares: [Teschke et al. 2012](../../catalog/teschke-2012.md).
 properties:
   volume: 1800
   period: peak-hour
@@ -15,5 +18,10 @@ links:
     relationship: composed-of
   - target: ../road-user-type/pedestrian.yml
     relationship: composed-of
+  - target: ../road-user-type/cyclist.yml
+    relationship: composed-of
+    claim_tag: inference
+  - target: ../../catalog/teschke-2012.md
+    relationship: cites
   - target: ../demand-profile.ont.yml
     relationship: instance-of
