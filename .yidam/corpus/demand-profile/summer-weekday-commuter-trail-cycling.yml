@@ -1,0 +1,45 @@
+class: demand-profile
+label: Summer weekday cycling on a commuter trail, Monday to Friday
+description: |
+  The daily cyclist volume on an urban multi-use trail that carries commuters, across the
+  working week in summer. Its defining feature is that the week is not flat: Monday is the
+  busiest weekday and the volume falls day by day to Friday. [verified] Source:
+  [Fast et al. 2025](../../catalog/fast-2025-fresh-start.md) Results, Fig. 4.
+  In Winnipeg, inductive-loop counters on five trails were read hourly from May to September,
+  2014–2019. Three trails had peaks at 6:00–9:00 and 15:00–18:00 and were classed as commuter
+  trails. Two had one evening peak and were classed as leisure trails. [verified] Source:
+  Methods, Results. On the commuter trails, daily traffic was 22% lower on Friday than on
+  Monday, 147 cyclists a day fewer (95% CI 95 to 199). On the leisure trails the difference
+  was 22 a day and not significant (95% CI −59 to +15). [verified] Source: Results.
+  Weather and holidays were adjusted for. [verified] Source: Statistical analyses.
+  The paper does not tabulate the daily means. [verified] If 147 is 22% of Monday's volume,
+  a commuter trail carried about 670 cyclists on a summer Monday and about 520 on a Friday.
+  [inference] Those back-calculated figures are per trail only if the model's estimate is
+  per trail, which the paper does not state. [open]
+  In the two commuting windows the drop was 5 cyclists an hour (95% CI 2 to 8). [verified]
+  Source: Results. Six window hours at 5 an hour is about 30 of the 147. [inference] So most
+  of the weekly drop would fall outside the commuting windows. [inference] The paper does not
+  explain that. [open]
+  A secure bike-parking room at a large downtown employer showed the same shape. From
+  Tuesday, its usual first working day, to Friday, use fell by about 20%, or 12 cyclists a
+  day. [verified] Source: Results. The abstract gives that drop as about 14%. [verified]
+  Traffic on one busy road rose about 7% over the same days in 2019. [verified] Source:
+  Results. That is one road in one year. It does not show that cyclists switched to cars.
+  [inference]
+  For a design check this means a cycle count taken on one weekday describes that weekday.
+  [inference] A Monday count on a commuter route may overstate a Friday by about a fifth, and
+  a Friday count may understate a Monday by about the same. [inference] Whether the pattern
+  holds outside a northern Canadian summer, and what weekends and winter look like, is
+  [open]. The authors say only that cycling falls "by ~ 90% during winter months in Winnipeg",
+  citing a source not read. [verified] Source: Methods.
+properties:
+  period: daily
+links:
+  - target: ../road-user-type/cyclist.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: fast-2025-fresh-start
+  - target: ../../catalog/fast-2025-fresh-start.md
+    relationship: cites
+  - target: ../demand-profile.ont.yml
+    relationship: instance-of
