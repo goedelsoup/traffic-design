@@ -18,6 +18,14 @@ description: |
   acuity did not predict crashes. [verified] Source:
   [Huisingh et al. 2017](../../catalog/huisingh-2017-older-driver-vision-naturalistic-crashes.md);
   see [older driver](older-driver.yml).
+  The role can also be emptied. Over 3,868,506 driverless miles in Phoenix and San Francisco,
+  an [automated driving system vehicle](../vehicle-type/automated-driving-system-vehicle.yml)
+  had no bodily injury liability claims, against 1.11 per million miles for local insured
+  drivers. [verified] Yet the same fleet driven by hand by its trained specialists already had
+  2.22 property damage claims per million miles against 3.34. [verified] Source:
+  [Di Lillo et al. 2024](../../catalog/di-lillo-2024-waymo-liability-claims.md) §5. So a trained
+  professional in the seat already moves the figure, before any automation, and a comparison
+  with the general public mixes the two. [inference]
 properties:
   protection: enclosed
 links:
@@ -36,6 +44,10 @@ links:
   - target: older-driver.yml
     relationship: related-to
   - target: ../../catalog/huisingh-2017-older-driver-vision-naturalistic-crashes.md
+    relationship: cites
+  - target: ../vehicle-type/automated-driving-system-vehicle.yml
+    relationship: related-to
+  - target: ../../catalog/di-lillo-2024-waymo-liability-claims.md
     relationship: cites
   - target: ../road-user-type.ont.yml
     relationship: instance-of
