@@ -1,0 +1,44 @@
+class: human-factor
+label: Driver sleep loss
+description: |
+  How too little sleep before a drive degrades a driver's control and raises the chance of
+  a crash. It is measured here as hours of sleep in the previous night or day. [verified]
+  Source: [Sprajcer et al. 2023](../../catalog/sprajcer-2023-prior-sleep-driving.md)
+  Methods. It matters to design because a road cannot see it: a sleepy driver drifts, misses
+  and crashes on the same geometry an alert one drives safely. [inference]
+  The review read pools three small meta-analyses of crashes, falling asleep and driving
+  errors. Under 6 h of sleep against 6 h or more gave an odds ratio of 1.27 (95% CI
+  1.08–1.45) over 10 studies. Under 7 h against 7 h or more gave 1.45 over 6 studies, with
+  high heterogeneity. Under 5 h against 5 h or more gave 1.63 over 2 studies. [verified]
+  Source: Results, Meta-analysis. The 5-hour interval as printed, 0.07 to 3.19, runs below 1
+  while the text calls it significant, so that figure cannot be relied on. [verified] See
+  the catalog entry. The authors conclude that below 4–5 h the crash likelihood is "at least
+  double" a rested driver's, and case–control studies put it at two to twelve times.
+  [verified] Source: Discussion, Conclusion. That doubling rests more on narrative than on
+  pooled numbers. [inference]
+  In the laboratory the picture is mixed. Of six studies that cut sleep to about 4–5 h and
+  measured lane-keeping weave (SDLP), two found it worse and four found no main effect.
+  [verified] Source: Table 1. Others found more lane crossings or crashes after the same cut:
+  19% of drivers crashed in one simulator after 4 h in bed, against 4.7% after a normal
+  night. [verified] Source: Table 1. So a lost half-night shows up more as lapses and
+  departures than as steady weaving. [inference] After a whole night awake, SDLP on a real
+  motorway rose from 15.1 to 18.2 cm. [verified] Source: Table 1. Brake reaction after 4 h in
+  bed was 546 ms against 478 ms in one PC task. [verified] Source: Table 1.
+  The review left out samples made up only of drivers 65 or older, and many experiments
+  used young, healthy volunteers. [verified] Source: Methods; Discussion. Prior sleep alone
+  misses time of day, hours awake and sleep debt over several nights. [verified] Source:
+  Limitations. Whether lighting, rumble strips or rest areas offset sleep loss is not in
+  this source and is [open]. Compare [alcohol impairment](alcohol-impairment.yml), whose
+  weave is measured the same way.
+properties:
+  factor_kind: cognitive
+  unit: h of prior sleep
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: constrains
+    claim_tag: verified
+    source: sprajcer-2023-prior-sleep-driving
+  - target: ../../catalog/sprajcer-2023-prior-sleep-driving.md
+    relationship: cites
+  - target: ../human-factor.ont.yml
+    relationship: instance-of
