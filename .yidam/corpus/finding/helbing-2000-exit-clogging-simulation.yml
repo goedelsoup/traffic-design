@@ -1,0 +1,49 @@
+class: finding
+label: Helbing et al. 2000 — simulated crowds clog an exit when they rush
+description: |
+  Helbing, Farkas and Vicsek added two contact forces to the social force model: a body force
+  resisting compression and a sliding friction force. They simulated people leaving a room by
+  a 1 m exit. [verified] Below a desired speed of about 1.5 m/s the simulated outflow was
+  regular. Above it, they found "an irregular succession of arch-like blockings of the exit".
+  [verified] Raising the desired speed lowered the average speed of leaving, "if the friction
+  parameter κ is large enough". They called this the faster-is-slower effect. [verified] In
+  the same simulations:
+  - jamming also occurred where an escape corridor widens, cutting efficiency by about 20 %;
+  - columns placed asymmetrically in front of an exit improved outflow;
+  - the effects "become less pronounced for wider exits".
+
+  [verified] Source: [Helbing et al. 2000](../../catalog/helbing-farkas-vicsek-2000.md) pp.5–6,
+  14.
+  These are simulation outputs. The authors state they "could not find suitable data on escape
+  panics to test our model quantitatively", and close by calling for such data. [verified] The
+  model was calibrated to a bottleneck flow of 0.73 persons per second through an effectively
+  1 m door at a desired speed of about 0.8 m/s, taken from a handbook. [verified] p.4. That is
+  well below the roughly 1.9 per metre per second measured later at 1.0–1.2 m in the
+  laboratory. [inference] Source: [Seyfried et al. 2009](../../catalog/seyfried-2009.md). So
+  the simulation's rate of normal outflow, and any clearance time drawn from it, rests on a
+  calibration target about 60 % below the laboratory value. [inference] The two were taken at
+  different desired speeds, so part of the gap may be motivation, not error. [inference] Whether real
+  crowds show faster-is-slower at exits is not tested by this source. [open]
+properties:
+  method: simulation
+  effect_value: 1.5
+  effect_unit: m/s desired speed above which simulated arch-like blockings of a 1 m exit appear
+  conditions: |
+    Simulation only. 200 people leave a 15 m × 15 m room through a 1 m exit. Each has a mass
+    of 80 kg, a relaxation time of 0.5 s and a diameter drawn uniformly from 0.5 to 0.7 m.
+    Repulsion is A = 2000 N and B = 0.08 m. Body force k = 1.2 × 10⁵ kg/s² and friction
+    κ = 2.4 × 10⁵ kg/(m·s). [verified] The arXiv preprint was read, not the published letter.
+    [verified]
+  standing: verified
+links:
+  - target: ../mechanism/egress-width-bottleneck.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../performance-measure/specific-flow.yml
+    relationship: quantifies
+  - target: ../../catalog/helbing-farkas-vicsek-2000.md
+    relationship: cites
+  - target: ../../catalog/seyfried-2009.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

@@ -20,6 +20,11 @@ properties:
     per second at 1.4 ped/m², on a non-standard density. [inference] That figure is computed here
     from [Pouw et al. 2024](../../catalog/pouw-2024-stairways.md) Eq. (23), and it is a
     moderate everyday load, not capacity.
+    The model linked here gives different answers depending on its calibration. If its 2000
+    target of 0.73 persons per second through a 1 m door scaled linearly to 2 m, the same load
+    would take about 1,370 s, or 23 minutes. [inference] That is 2.6 times the 526 s from the
+    laboratory value. Source: [Helbing et al. 2000](../../catalog/helbing-farkas-vicsek-2000.md)
+    p.4. Whether a social-force run of this platform would land nearer either figure is [open].
   basis: hypothetical
 links:
   - target: ../facility/station-egress-route.yml
@@ -35,6 +40,8 @@ links:
   - target: ../../catalog/nist-tn-1839.md
     relationship: cites
   - target: ../../catalog/pouw-2024-stairways.md
+    relationship: cites
+  - target: ../../catalog/helbing-farkas-vicsek-2000.md
     relationship: cites
   - target: ../scenario.ont.yml
     relationship: instance-of

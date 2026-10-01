@@ -16,6 +16,11 @@ description: |
   [verified] Which of these dominates is [open]. Density in the queue sets the outflow more
   than the bottleneck's exact geometry does. [verified] So the design lever is partly
   upstream: how the approach funnels and packs people. [inference]
+  A simulation adds a second route to clogging. With contact friction, a rushing crowd forms
+  arches that block a 1 m exit and break in avalanches, and pushing harder lowers outflow.
+  [verified] Source: [Helbing et al. 2000](../../catalog/helbing-farkas-vicsek-2000.md). The
+  effect weakens as exits widen. [verified] Whether real crowds show it is untested in the
+  sources held. [open]
 properties:
   pathway: |
     The approaching crowd reaches the bottleneck → density rises at the entrance, even when
@@ -37,6 +42,8 @@ links:
   - target: ../flow-phenomenon/stair-bottleneck-flow.yml
     relationship: drives
   - target: ../../catalog/seyfried-2009.md
+    relationship: cites
+  - target: ../../catalog/helbing-farkas-vicsek-2000.md
     relationship: cites
   - target: ../mechanism.ont.yml
     relationship: instance-of
