@@ -38,6 +38,17 @@ description: |
   rider where to ride; it does not keep them there. [inference] The one evaluation read here
   recorded no rider positions, so whether the marking moves riders out of the door zone is
   [open].
+
+  **Motorcyclists.** The same conflict hurts motorcyclists. In Taipei in 2010–2015, 8,237
+  motorcyclists were hurt in door crashes with four-door vehicles, and 6,993 of them involved
+  the driver's door. [verified] Source:
+  [Chen et al. 2018](../../catalog/chen-2018-taipei-motorcycle-door-crashes.md) Methods.
+  Traffic there keeps to the right, so the driver's door opens onto the traffic side.
+  [verified] Source: Introduction. Driver-door cases were also the most often fatal, 3.4%,
+  against 1.2% for the left back passenger door and 0.2% for the right. [verified] Source:
+  Table 1. Those records also have no exposure, and the study compares doors only among door
+  crashes. [inference] The occupant's side of the conflict is
+  [looking back before opening a door](../behavior/looking-back-before-opening-a-door.yml).
 properties:
   interaction_type: passing
   is_conflict: "yes"
@@ -54,6 +65,15 @@ links:
   - target: ../control-device/shared-lane-marking.yml
     relationship: related-to
   - target: ../../catalog/mutcd-2009.md
+    relationship: cites
+  - target: ../road-user-type/motorcyclist.yml
+    relationship: related-to
+    claim_tag: verified
+    source: chen-2018-taipei-motorcycle-door-crashes
+  - target: ../behavior/looking-back-before-opening-a-door.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/chen-2018-taipei-motorcycle-door-crashes.md
     relationship: cites
   - target: ../interaction.ont.yml
     relationship: instance-of
