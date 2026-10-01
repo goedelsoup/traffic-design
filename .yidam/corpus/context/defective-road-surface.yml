@@ -1,0 +1,58 @@
+class: context
+label: Poor or defective carriageway surface
+description: |
+  A carriageway whose surface is broken, potholed, rutted or otherwise poor, as a police
+  officer at the scene judges it. [inference] A car rides over most defects. A two-wheeler
+  balances on two small contact patches, so a hole or ridge it cannot avoid can bring it down
+  with nobody else involved. [inference]
+
+  **How often it is recorded.** In Great Britain in 2021–2025, police recorded a poor or
+  defective road surface at 1,551 injury collisions, out of 513,801. [verified] Source:
+  [STATS19 defective road surface](../../catalog/dft-stats19-2021-2025-defective-road-surface.md).
+  That is 0.3%. [inference] 964 of the 1,551 were rural. [verified] That is 62%, against 33%
+  of all collisions. [inference] The count rose from 242 in 2023 to 331 in 2024 and 506 in
+  2025, when a new field replaced the old code. [verified] So part or all of the rise may be
+  the form, not the roads. [inference]
+
+  **Who is hurt.** The 1,551 collisions hurt 1,882 people: 300 cyclists, 494 motorcyclists,
+  887 car or taxi occupants and 66 pedestrians. [verified] Riders of two-wheelers were 42% of
+  those casualties, against 24% of all road casualties. [inference]
+  116 of the 300 cyclists were in single-vehicle collisions, against 3,271 of all 77,741
+  cyclist casualties. [verified] That is 39% against 4%. [inference] 325 of the 494
+  motorcyclists were in single-vehicle collisions, against 12,608 of 81,166. [verified] That
+  is 66% against 16%. [inference] So on a poor surface a two-wheeler's injury is far more often
+  a fall or a run off the road by the rider alone. [inference]
+  Five cyclists and five motorcyclists died. [verified] The numbers are too small to compare
+  severity. [inference]
+
+  **What this can and cannot show.** These are collisions on public roads reported to the
+  police. A cyclist who falls alone at a pothole and is not attended by police is likely
+  missing, so the 300 is a floor, not a count. [inference] Nothing measures defective road
+  length or traffic over it. [verified] Source: the catalog entry's defects. So these shares
+  are not risks. [inference] How much a given defect, of what depth, raises a rider's chance of
+  falling is [open] in this corpus.
+properties:
+  context_kind: surface-condition
+links:
+  - target: ../facility/two-lane-rural-road.yml
+    relationship: conditions
+    claim_tag: inference
+  - target: ../behavior/speed-choice.yml
+    relationship: conditions
+    claim_tag: open
+  - target: ../road-user-type/cyclist.yml
+    relationship: related-to
+  - target: ../road-user-type/motorcyclist.yml
+    relationship: related-to
+  - target: ../maneuver/ride-along-segment.yml
+    relationship: related-to
+  - target: ../mechanism/rail-groove-wheel-capture.yml
+    relationship: related-to
+  - target: wet-surface.yml
+    relationship: related-to
+  - target: flooded-carriageway.yml
+    relationship: related-to
+  - target: ../../catalog/dft-stats19-2021-2025-defective-road-surface.md
+    relationship: cites
+  - target: ../context.ont.yml
+    relationship: instance-of
