@@ -157,11 +157,12 @@ Sorted by: kind, then alphabetically.
 | [railway-level-crossing.yml](facility/railway-level-crossing.yml) | facility | Railway level crossing | 3 | 8v / 6i / 1o | 0v / 1i / 0o | 42 |
 | [school-street.yml](facility/school-street.yml) | facility | School street (timed motor-vehicle restriction outside a school) | 5 | 8v / 4i / 1o | 0v / 1i / 0o | 47 |
 | [shared-space-street.yml](facility/shared-space-street.yml) | facility | Shared-space street | 4 | 8v / 4i / 1o | 1v / 1i / 0o | 44 |
+| [signal-controlled-midblock-crossing.yml](facility/signal-controlled-midblock-crossing.yml) | facility | Signal-controlled midblock crossing | 10 | 11v / 7i / 2o | — | 71 |
 | [single-lane-roundabout.yml](facility/single-lane-roundabout.yml) | facility | Single-lane four-leg roundabout | 9 | 9v / 2i / 1o | — | 52 |
 | [station-egress-route.yml](facility/station-egress-route.yml) | facility | Station platform egress route | 4 | 1v / 3i / 1o | — | 29 |
 | [turbo-roundabout.yml](facility/turbo-roundabout.yml) | facility | Turbo roundabout | 7 | 15v / 3i / 2o | — | 52 |
 | [two-lane-rural-road.yml](facility/two-lane-rural-road.yml) | facility | Two-lane rural road | 4 | 2v / 3i / 0o | — | 29 |
-| [uncontrolled-pedestrian-crossing.yml](facility/uncontrolled-pedestrian-crossing.yml) | facility | Uncontrolled pedestrian crossing | 10 | 4v / 4i / 0o | — | 51 |
+| [uncontrolled-pedestrian-crossing.yml](facility/uncontrolled-pedestrian-crossing.yml) | facility | Uncontrolled pedestrian crossing | 12 | 5v / 5i / 0o | — | 59 |
 | [urban-footway.yml](facility/urban-footway.yml) | facility | Urban footway (sidewalk) | 7 | 8v / 7i / 2o | 1v / 0i / 0o | 58 |
 | [barbosa-1995-speed-between-measures.yml](finding/barbosa-1995-speed-between-measures.yml) | finding | Barbosa 1995 — speed between calming measures follows the crossing speed of the one before | 5 | 5v / 1i / 0o | 0v / 1i / 0o | 35 |
 | [basch-2023-bike-lane-obstruction.yml](finding/basch-2023-bike-lane-obstruction.yml) | finding | Basch et al. 2023 — when a parked vehicle or garbage blocked a Manhattan protected bike lane, 88% of riders went round it through the traffic lane | 3 | 6v / 3i / 0o | — | 34 |

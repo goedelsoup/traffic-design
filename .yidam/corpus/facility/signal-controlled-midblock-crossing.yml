@@ -1,0 +1,71 @@
+class: facility
+label: Signal-controlled midblock crossing
+description: |
+  A pedestrian crossing away from a junction where a signal shows drivers red when a pedestrian
+  has called it. [inference] British police data put Pelican, Puffin and Toucan crossings
+  under one code, "pelican or puffin or toucan or similar". [verified] Source: the STATS19
+  data guide, in the catalog entry cited below.
+  A Puffin crossing is at least 2.4 m wide, with the pedestrian signal on a nearside unit
+  beside the waiting area. [verified] Source:
+  [Traffic Signs Manual Chapter 6](../../catalog/dft-2019-traffic-signs-manual-chapter-6.md)
+  §19.1.1, §19.1.4. Kerbside detectors can cancel a call nobody is waiting for, and
+  on-crossing detectors can extend the all-red while people are still crossing. [verified]
+  Source: §18.7.1–18.7.2; see
+  [detector-extended clearance](../control-scheme/detector-extended-pedestrian-clearance.yml).
+  Unlike an [uncontrolled crossing](uncontrolled-pedestrian-crossing.yml), it does not depend
+  on drivers choosing to yield. It depends on pedestrians waiting for the signal and on drivers
+  obeying a red. [inference]
+
+  **Where pedestrians are hit.** In Great Britain in 2021–2025, police recorded 4,455
+  pedestrian casualties at light-controlled crossings away from a junction, and 3,440 at
+  Zebras. [verified] Source:
+  [STATS19 midblock crossings by pedestrian location](../../catalog/dft-stats19-2021-2025-midblock-crossing-pedestrian-location.md).
+  At light crossings 48.8% were on the crossing itself, against 60.6% at Zebras. [verified]
+  Another 17.7% were crossing elsewhere within 50 m of a light crossing, against 9.7% of a
+  Zebra. [verified] So a light crossing's casualties are more often people crossing near the
+  facility rather than on it. [inference] That fits pedestrians declining to wait for the
+  signal and crossing in the gaps nearby, but the data hold no motive and no signal state.
+  [inference] Pedestrians masked by a parked or stationary vehicle made up 8.8% against 5.0%.
+  [verified] A queue held at the red, or waiting to move off, can hide a pedestrian who crosses
+  through it from drivers in the next lane. [inference]
+
+  **How badly.** 35.2% of pedestrians hurt at midblock light crossings were killed or
+  seriously injured, against 25.7% at Zebras. 100 were killed, against 30. [verified] Light
+  crossings sit more often on 40 mph roads, but the gap holds on 30 mph roads alone: 34.3%
+  against 26.0%. For pedestrians on the crossing itself at 30 mph it was 33.2% against 24.7%.
+  [verified] A driver approaching a Zebra may expect to give way, while one approaching a
+  green signal has little reason to slow. That would explain a faster impact when a pedestrian
+  steps out against the signal or a driver runs the red. [inference] Neither impact speed nor
+  signal state is recorded, so this is untested here. [open]
+  Children were 27.9% of the casualties of known age at light crossings, against 22.7% at
+  Zebras. [verified]
+
+  **Limits.** None of these are risks. Nothing counts how many crossings there are, how many
+  people use them or how much traffic passes. [verified] Light crossings are often built where
+  traffic is heavier and faster, and that choice alone could produce more severe casualties.
+  [inference] Whether replacing a Zebra with a signal on the same street makes pedestrians
+  safer is [open] in this corpus.
+properties:
+  facility_type: midblock-crossing
+  setting: urban
+links:
+  - target: ../design-element/marked-crosswalk.yml
+    relationship: composed-of
+  - target: ../control-device/blister-tactile-paving.yml
+    relationship: related-to
+  - target: ../control-scheme/pedestrian-actuated-red-indication.yml
+    relationship: governed-by
+  - target: ../control-scheme/detector-extended-pedestrian-clearance.yml
+    relationship: governed-by
+  - target: ../control-device/pedestrian-signal-head.yml
+    relationship: related-to
+  - target: ../facility/uncontrolled-pedestrian-crossing.yml
+    relationship: related-to
+  - target: ../road-user-type/child-pedestrian.yml
+    relationship: related-to
+  - target: ../../catalog/dft-2019-traffic-signs-manual-chapter-6.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-midblock-crossing-pedestrian-location.md
+    relationship: cites
+  - target: ../facility.ont.yml
+    relationship: instance-of

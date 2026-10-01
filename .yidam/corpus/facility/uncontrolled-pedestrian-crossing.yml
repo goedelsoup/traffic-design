@@ -23,7 +23,11 @@ description: |
   crossing facility within 50 m. [verified] Source:
   [STATS19 crossing type and darkness](../../catalog/dft-stats19-2021-2025-crossing-type-darkness.md).
   Zebras sit more often on 20 mph roads, so the lower severity may reflect speed rather than the
-  crossing type. [inference] See
+  crossing type. [inference] On 30 mph roads alone, away from junctions, the gap remains:
+  26.0% at Zebras against 34.3% at light crossings. [verified] Source:
+  [STATS19 midblock crossings by pedestrian location](../../catalog/dft-stats19-2021-2025-midblock-crossing-pedestrian-location.md).
+  So the 20 mph share does not account for all of it. [inference] See
+  [the signal-controlled midblock crossing](signal-controlled-midblock-crossing.yml) and
   [a Zebra crossing after dark](../scenario/zebra-crossing-on-a-lit-street-after-dark.yml).
 properties:
   facility_type: midblock-crossing
@@ -47,5 +51,9 @@ links:
     relationship: cites
   - target: ../control-device/belisha-beacon.yml
     relationship: related-to
+  - target: signal-controlled-midblock-crossing.yml
+    relationship: related-to
+  - target: ../../catalog/dft-stats19-2021-2025-midblock-crossing-pedestrian-location.md
+    relationship: cites
   - target: ../facility.ont.yml
     relationship: instance-of
