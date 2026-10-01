@@ -1,0 +1,57 @@
+class: maneuver
+label: Descending a stair
+description: |
+  A pedestrian walking down a flight of stairs, one step at a time, and turning on the landing
+  to the next flight. [inference] In an evacuation of a multi-storey building it is the
+  movement most people spend longest in, so its speed sets much of the egress time.
+  [inference]
+
+  **Smoke slows it, and the slowing is not linear.** In a controlled stairwell, 40 adults aged
+  52–71 descended two flights of 300 mm treads and 180 mm risers in clear air and in four
+  densities of non-toxic artificial smoke. [verified] Mean stair speed, measured along the
+  slope, was 0.716 m/s in clear air and 0.692, 0.509, 0.352 and 0.249 m/s as the mean
+  extinction coefficient rose from 0.345 to 3.063 m⁻¹. [verified] Source:
+  [Liang, Chen and Wang 2026](../../catalog/liang-2026-elderly-stair-descent-smoke.md)
+  Results; Table 2; Table 4. The authors fit v = 0.751 − 0.321Cs + 0.050Cs² (R² 0.771) and
+  place a "critical mobility threshold", a 50% fall in speed, at Cs 1.5–1.6 m⁻¹. [verified]
+  At their visibility constant that is about 1.8–2.0 m of visibility, which they set against
+  the 2.0 m that NFPA 101 and the SFPE Handbook are said to treat as a minimum. [verified]
+  Source: Discussion. The threshold lies between two tested densities and is read off the
+  fitted curve. [inference] The observed means fell most between the first and second smoke
+  densities, as the authors acknowledge. [verified] So the 2.0 m figure marks roughly where
+  older people's descent has already halved, not a margin above it. [inference]
+
+  **What the walker does instead.** Handrail reliance, as the authors report it, rose
+  from about 40% in clear air to about 85% in the densest smoke. [verified] Walkers coded as
+  touching the rail for more than 80% of the descent averaged 0.371 m/s, against 0.682 m/s for those who never did.
+  [verified] Visual acuity was the strongest predictor of speed in dense smoke. [verified]
+  Source: Results. A rail on each side lets two walkers at a
+  time hold one. [inference] In a crowded stair the walkers who need a rail compete for its two
+  edges, and how that limits flow was not measured. [open]
+
+  **How far this carries.** The participants were independently mobile, screened for mobility
+  limits, descended alone, and breathed non-irritant smoke. [verified] Source: Methods;
+  Limitations. Frailer or older people, crowds and real smoke would plausibly all lower these
+  speeds further. [inference] The speed is a slope-line speed over two flights without the
+  landing, which is not the whole-stair speed of
+  [fire-drill observations](../finding/nist-tn-1839-stair-descent-speed.yml); see
+  [stair travel speed](../performance-measure/stair-travel-speed.yml). [inference]
+properties:
+  maneuver_kind: descent
+links:
+  - target: ../road-user-type/older-pedestrian.yml
+    relationship: performed-by
+  - target: ../road-user-type/pedestrian.yml
+    relationship: performed-by
+  - target: ../design-element/egress-stair.yml
+    relationship: enabled-by
+  - target: ../finding/nist-tn-1839-stair-descent-speed.yml
+    relationship: related-to
+  - target: ../performance-measure/stair-travel-speed.yml
+    relationship: related-to
+  - target: ../context/emergency-evacuation.yml
+    relationship: related-to
+  - target: ../../catalog/liang-2026-elderly-stair-descent-smoke.md
+    relationship: cites
+  - target: ../maneuver.ont.yml
+    relationship: instance-of
