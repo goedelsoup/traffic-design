@@ -1,0 +1,50 @@
+class: interaction
+label: Emergency vehicle right-of-way conflict
+description: |
+  An emergency vehicle under warning lights and siren entering a junction against the normal
+  priority — through a red light, past a stop or yield sign, or across an unsigned junction —
+  while cross and oncoming traffic must notice it and give way. [inference] The design sets
+  the priority that the emergency vehicle overrides, so this conflict tests how a junction
+  behaves when its own rules are suspended. [inference]
+  In 1,125 minutes of forward-camera video from 71 German ambulance drivers on emergency runs,
+  coders found 2,048 potentially critical driving situations, one every 33.0 seconds; 57.5%
+  were right-of-way situations and 30.2% overtaking. [verified] Of the 1,177 right-of-way
+  situations, 92.1% were on urban streets; 38.7% were at red lights, 30.1% at junctions
+  without signs and 18% at stop or yield signs. [verified] Where there was cross or oncoming
+  traffic, in 8.5% of these situations at least one road user "did not notice the ambulance
+  and did not let it pass". [verified] In 22.5% the ambulance driver showed no reaction,
+  including 138 unsigned junctions and 27 red lights crossed without braking or swerving.
+  [verified] Source:
+  [Prohn and Herbig 2023](../../catalog/prohn-2023-blue-light-driving-video.md), Results.
+  Crosswalk situations were 3.7%, and in 84.2% of them no pedestrian was present. [verified]
+  Source: Results.
+  The study counts situations, not crashes, and its authors say the risk of one becoming a
+  crash "has not been quantified". [verified] Source: Discussion. Other road users were not
+  directly observed, and when the siren was switched on was not recorded. [verified] So the
+  8.5% is a floor seen from the ambulance's windscreen, not a measure of how many drivers
+  fail to hear a siren. [inference] An unsigned junction, which gives cross traffic no reason
+  to stop, was where most no-reaction passes occurred. [inference] Whether a signal pre-emption
+  that turns cross traffic red, or a sightline that shows the ambulance earlier, would cut the
+  share that fails to yield is [open].
+properties:
+  interaction_type: crossing
+  is_conflict: depends
+links:
+  - target: ../facility/four-leg-signalized-intersection.yml
+    relationship: related-to
+  - target: ../control-device/vehicle-signal-head.yml
+    relationship: related-to
+  - target: ../control-device/stop-sign.yml
+    relationship: related-to
+  - target: ../control-device/yield-sign.yml
+    relationship: related-to
+  - target: ../maneuver/stop-at-signal.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../design-element/travel-lane.yml
+    relationship: located-at
+    claim_tag: inference
+  - target: ../../catalog/prohn-2023-blue-light-driving-video.md
+    relationship: cites
+  - target: ../interaction.ont.yml
+    relationship: instance-of
