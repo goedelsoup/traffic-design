@@ -49,6 +49,14 @@ description: |
   [Kirchner and Schadschneider 2002](../../catalog/kirchner-schadschneider-2002.md) §4. Neither
   model's evacuation regimes have been checked against a real panic, so their agreement is
   between models, not with crowds. [inference]
+  A rival built from what walkers see, the
+  [behavioural heuristics model](pedestrian-behavioral-heuristics-model.yml), keeps only the
+  2000 contact force and drops the pairwise social repulsion. [inference] Its authors argue
+  that summing pair forces leaves open "how to integrate the binary interactions", "how to
+  determine influential neighbors" and "how to weight their influence". [verified] Source:
+  [Moussaïd, Helbing & Theraulaz 2011](../../catalog/moussaid-2011-pedestrian-behavioral-heuristics.md)
+  Introduction. Which of the two predicts a real design better has not been tested here on
+  the same data. [open]
 properties:
   model_family: microscopic-simulation
   formulation: |
@@ -101,6 +109,10 @@ links:
   - target: floor-field-cellular-automaton.yml
     relationship: related-to
   - target: ../../catalog/kirchner-schadschneider-2002.md
+    relationship: cites
+  - target: pedestrian-behavioral-heuristics-model.yml
+    relationship: related-to
+  - target: ../../catalog/moussaid-2011-pedestrian-behavioral-heuristics.md
     relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of
