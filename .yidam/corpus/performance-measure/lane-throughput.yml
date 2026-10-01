@@ -15,6 +15,10 @@ description: |
   lane drop, a queue discharged 5,220–6,040 veh/h over three lanes depending on whether a
   stop-and-go wave or a standing queue sat upstream. [verified] Source:
   [Yuan et al. 2017](../../catalog/yuan-2017.md) pp. 12–13.
+  Weather lowers it as well. On freeways in three US metropolitan areas, capacity fell by
+  10–11% in rain of any intensity and by 12–20% in snow. [verified] Source:
+  [FHWA-HOP-07-073](../../catalog/fhwa-hop-07-073.md) p. ES-6; see
+  [precipitation](../context/precipitation.yml).
 properties:
   measure_family: efficiency
   unit: veh/h/lane
@@ -29,6 +33,8 @@ links:
   - target: ../../catalog/treiber-hennecke-helbing-2000.md
     relationship: cites
   - target: ../../catalog/yuan-2017.md
+    relationship: cites
+  - target: ../../catalog/fhwa-hop-07-073.md
     relationship: cites
   - target: ../performance-measure.ont.yml
     relationship: instance-of
