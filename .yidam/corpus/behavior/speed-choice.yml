@@ -5,6 +5,13 @@ description: |
   Speed choice responds more to how the road looks and feels — its width, enclosure,
   curvature and deflection — than to the posted limit, which is the premise of
   self-explaining street design. [inference] How much each cue contributes is [open].
+  Enforcement can move speed choice where the street itself does not. After New York City
+  switched on a school-zone speed camera, its violations of more than 10 mph over the limit
+  fell 26.5% from the first month to the second and were 47.7% below "baseline" by the fifth.
+  [verified] Source: [Stagoff-Belfort et al. 2025](../../catalog/stagoff-belfort-2025.md),
+  Results. The fine was a flat $50. [verified] Fewer violations means fewer drivers far over
+  the limit at the camera. [inference] It says nothing about mean speed, or about speed away
+  from the camera, neither of which was measured. [open]
   At a corner, speed choice shows up as the speed of the turn across the crosswalk. [inference]
 properties:
   behavior_kind: speed-choice
@@ -15,5 +22,7 @@ links:
     relationship: shaped-by
   - target: ../maneuver/turn-across-crosswalk.yml
     relationship: realized-in
+  - target: ../../catalog/stagoff-belfort-2025.md
+    relationship: cites
   - target: ../behavior.ont.yml
     relationship: instance-of
