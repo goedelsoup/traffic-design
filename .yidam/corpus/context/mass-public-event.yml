@@ -1,0 +1,56 @@
+class: context
+label: Mass public event
+description: |
+  A festival, show or celebration that draws far more people on foot into a few streets and
+  squares than they carry on an ordinary evening. Demand comes in pulses tied to the
+  programme, most people walk in social groups, and many are strolling or standing rather
+  than going somewhere. [inference] Unlike an
+  [emergency evacuation](emergency-evacuation.yml), the surge is scheduled and can be
+  managed in advance. [inference]
+  At the 2022 Festival of Lights in Lyon, Place des Terreaux ran a show cycle of 6 minutes
+  30 seconds. Gatekeepers closed a barrier before each show to keep the square below about
+  two-thirds of its maximum capacity, and the queue outside could stretch over several
+  blocks. [verified] Source:
+  [Dufour et al. 2025](../../catalog/dufour-2025-lyon-festival-crowd.md) Supplement §A.
+  The organisers also suggested routes, set barriers and safety agents, and made many
+  streets one-way. [verified] Source: Background & Summary. So the main control was
+  admission, applied upstream of the space, rather than the space's geometry. [inference]
+  How the capacity behind the two-thirds was set is not stated. [verified] Source:
+  Supplement §A.
+  More than 4,000 people could be in the square during a show. After one show, 3,833 were
+  counted leaving through two streets in about 6.5 minutes, with peak outflows above 11
+  and nearly 10 ped/s. [verified] Source: Supplement §A. That is a mean of about 9.8 ped/s
+  across both streets, so each street's peak was about twice its mean. [inference] The
+  exit widths are not given, so these cannot be turned into flow per metre. [verified]
+  Density was very uneven. The square averaged below 1 ped/m², while local density ran
+  from nearly 0 to 4 ped/m². [verified] Source: Supplement §§A–B. Around the fountain, mean
+  density was 1.92 and 1.85 ped/m² in two samples, and mean speed 0.30 and 0.29 m/s.
+  [verified] Source: Supplement Table 2. Those local densities may be up to 30% too low.
+  [verified] Source: Technical Validation. Weidmann's curve with the paper's parameters
+  gives about 0.63 m/s at 1.92 ped/m², and about 0.45 m/s even at a density 30% higher. So
+  this crowd moved at roughly half to two-thirds of the speed the
+  [fundamental diagram](../flow-phenomenon/pedestrian-speed-density-relation.yml) predicts
+  for its density. [inference]
+  Physical contact was routine well below crush densities. Student participants reported
+  between nearly zero and about 100 pushes each along one route through the square,
+  clustered at its entrance and exit. [verified] Source: Supplement §E. Those counts are
+  self-reported, by 16 of 24 participants. [verified] Source: Methods. Standing groups of
+  two to eight people forced others around them, and an ambulance crossed the crowd through
+  a channel that opened ahead of it. [verified] Source: Supplement §F. So the gaps of
+  [crowd spacing](../behavior/crowd-spacing.yml) at an event are set as much by who is
+  standing still as by density. [inference]
+  The evidence is one square at one festival edition. [verified] The paper's dates for the
+  same counts disagree, and it names different exit streets in different places. [verified]
+  Source: Supplement §A, Fig. S2 caption. Whether gating to two-thirds of capacity keeps
+  peak local density below a safe level at other events, and what that level is, are
+  [open].
+properties:
+  context_kind: temporal
+links:
+  - target: ../behavior/crowd-spacing.yml
+    relationship: conditions
+    claim_tag: inference
+  - target: ../../catalog/dufour-2025-lyon-festival-crowd.md
+    relationship: cites
+  - target: ../context.ont.yml
+    relationship: instance-of
