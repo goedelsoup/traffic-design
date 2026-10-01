@@ -1,6 +1,6 @@
 ---
-name: MUTCD 11th edition (2023), Part 4 and Section 2B.21
-description: The current Manual on Uniform Traffic Control Devices, Part 4 (highway traffic signals); Section 4I.06 carries the pedestrian walking speeds forward from the 2009 edition's 4E.06; Section 2B.21 (Chapter 2B) sets out how speed limits are established.
+name: MUTCD 11th edition (2023), Part 4, Section 2B.21 and Sections 2C.05–2C.08
+description: The current Manual on Uniform Traffic Control Devices, Part 4 (highway traffic signals); Section 4I.06 carries the pedestrian walking speeds forward from the 2009 edition's 4E.06; Section 2B.21 (Chapter 2B) sets out how speed limits are established; Sections 2C.05–2C.08 (Chapter 2C) set which warning devices a change in horizontal alignment needs.
 type: standard
 obtained: true
 retrieved: 2026-09-30
@@ -14,6 +14,9 @@ location:
   - kind: url
     value: https://mutcd.fhwa.dot.gov/pdfs/11th_Edition/Chapter2b.pdf
     description: FHWA PDF of Chapter 2B, pages dated December 2023 (Section 2B.21, pp. 84–85, read 2026-10-01)
+  - kind: url
+    value: https://mutcd.fhwa.dot.gov/pdfs/11th_Edition/Chapter2c.pdf
+    description: FHWA PDF of Chapter 2C, pages dated December 2023 (Sections 2C.05–2C.08 and Tables 2C-4 and 2C-5, pp. 153–157, read 2026-10-01)
   - kind: url
     value: https://mutcd.fhwa.dot.gov/pdfs/11th_Edition/mutcd11thedition.pdf
     description: full 11th edition PDF (Section 4I.06 ¶19–24 and Section 4D.02 read; retrieved 2026-10-01)
@@ -81,3 +84,36 @@ Later, from the full-edition PDF, §4I.06 ¶19–24 and §4D.02.
   practicable".
 - ¶13 (Standard): "The speed limits displayed shall be in multiples of 5 mph."
 - No paragraph defines "appreciably greater", and the section cites no study.
+
+**Horizontal Alignment Warning Signs: Sections 2C.05–2C.08 (Chapter 2C PDF, pp. 153–157, read
+2026-10-01):**
+- §2C.05 ¶01 (Support): uniform use of these devices "with respect to the amount of change in
+  the roadway alignment conveys a consistent message establishing driver expectancy". ¶02 lists
+  twelve treatments, A–L, from horizontal alignment signs and chevrons to wide edge lines,
+  rumble strips, vehicle speed feedback signs and speed reduction markings. ¶03 adds "improved
+  surface friction (high friction surface treatments), pavement edge treatments, lighting
+  improvements, increased superelevation, and rumble strips".
+- §2C.06 ¶01 (Standard): "The criteria shown in Chart A of Table 2C-4 shall be used to
+  determine the need for devices for changes in horizontal alignment." Chart B then sets the
+  type. "The speed differential in Chart B of Table 2C-4 shall be the difference between the
+  horizontal curve's advisory speed and the roadway's posted speed limit, statutory speed
+  limit, or the 85th-percentile speed on the approach to the curve."
+- **Table 2C-4, Chart A** (p. 155), by AADT less than 1,000 / 1,000–2,999 / 3,000–3,999 /
+  greater than 3,999: freeways and expressways Required in all four; arterial or collector
+  without pavement markings Optional, Recommended, Required, Required; with pavement markings
+  Optional, Recommended, Recommended, Required; "All other roadways" Optional in all four.
+- **Table 2C-4, Chart B**: speed differential 5 mph, "Pavement markings or advance horizontal
+  alignment warning sign on paved roadways"; 10 mph, "Advance horizontal alignment warning
+  sign"; 15 mph, "Delineators and advance horizontal alignment warning sign"; "20 mph or
+  more", "Chevrons and advance horizontal alignment warning sign".
+- §2C.06 ¶05–06 (Option): devices "may be omitted when the speed limit on the approach to an
+  alignment change is 20 mph or less", and "on urban streets with an AADT of 1,000 vehicles
+  per day or less".
+- §2C.08 ¶04 (Standard): chevrons "shall be installed on the outside of a turn or curve, in
+  line with and at approximately a right angle to approaching traffic", at least 4 ft high.
+- **Table 2C-5** (Guidance, ¶05), typical chevron spacing from the point of curvature:
+  advisory speed 15 mph or less, radius less than 200 ft, 40 ft; 20–30 mph, 200–400 ft,
+  80 ft; 35–45 mph, 401–700 ft, 120 ft; 50–60 mph, 701–1,250 ft, 160 ft; more than 60 mph,
+  more than 1,250 ft, 200 ft. Note: "The relationship between the curve radius and the
+  advisory speed shown in this table should not be used to determine the advisory speed."
+- These sections cite no study for the AADT or speed-differential thresholds.
