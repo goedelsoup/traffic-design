@@ -1,0 +1,70 @@
+class: scenario
+label: Freeway lane drop at the evening peak in rain
+description: |
+  The four-to-three freeway lane drop loaded by a weekday evening peak that exceeds what the
+  three lanes discharge, with rain falling. The question it poses is how much the congested
+  bottleneck discharges, and how far rain and the kind of congestion each move that figure.
+  The site is real (the A4 near The Hague, observed dry in May 2009), but the rain is
+  supposed, so the basis is hypothetical. [inference]
+properties:
+  prediction: |
+    Dry, the bottleneck discharged about 5,220–5,400 veh/h when a stop-and-go wave arrived
+    from downstream, and about 5,700–6,040 veh/h once the jam became a standing queue at the
+    drop. [verified] Source: [Yuan et al. 2017](../../catalog/yuan-2017.md) pp. 12–13. That is
+    about 1,740–2,010 veh/h per lane. [inference]
+    On three US freeway networks, rain cut fitted capacity by 10–11% at any intensity up to
+    about 1.7 cm/h. [verified] Source: [FHWA-HOP-07-073](../../catalog/fhwa-hop-07-073.md)
+    pp. 5-17 to 5-18. Applied as a proportion to the A4 discharge rates, rain would give about
+    4,650–4,860 veh/h behind a wave and 5,070–5,440 veh/h from a standing queue. [inference]
+    Two things limit that figure. The FHWA capacity is the peak of a fitted speed–flow curve,
+    not the discharge of a queue, so whether queue discharge falls by the same proportion is
+    [open]. The weather was measured at airports up to 25 km from the detectors, with no
+    road-surface data, so the loss belongs to "rain nearby", not to a wet road at the site.
+    [verified] Source: FHWA-HOP-07-073 pp. 4-1 to 4-6, 6-1.
+    The gap between a wave and a standing queue, about 8–11% of the standing-queue rate, is the
+    same size as the loss from rain. [inference] So for this bottleneck, what kind of
+    congestion reaches it matters about as much as whether it rains. [inference]
+    The pre-breakdown capacity of the site is not in the text that was read, so when the peak
+    breaks down cannot be stated in vehicles per hour. [verified] In relative terms, at a peak
+    hour factor of 0.95 the busiest quarter hour reaches capacity once the hourly demand
+    exceeds about 95% of capacity. [inference] Source:
+    [NCHRP Report 599](../../catalog/nchrp-599.md) Table 17. In rain, with capacity 10–11%
+    lower, the same quarter hour breaks down at about 85% of dry capacity. [inference] A peak
+    that the dry road carries without breaking down can therefore break down in rain. [inference]
+    Two transfers are assumed and not shown. The rain loss is from US freeways, and the
+    FHWA's own snow results differed between cities in ways the authors put down to driver
+    familiarity, so Dutch drivers' response to rain may differ. [inference] The site's
+    heavy-vehicle share is not reported. A
+    [tractor-semitrailer](../vehicle-type/tractor-semitrailer.yml) brakes and accelerates
+    worse than a car, so a higher truck share would lower all of these rates. [inference]
+    Source for the truck performance: [NCHRP Report 505](../../catalog/nchrp-505.md).
+    In the [intelligent driver model](../model/intelligent-driver-model.yml), capacity is set
+    mainly by the safe time headway T. [verified] Source:
+    [Treiber, Hennecke and Helbing](../../catalog/treiber-hennecke-helbing-2000.md).
+    Representing rain as a longer T is a modelling choice and has not been
+    calibrated against these data. [inference]
+  basis: hypothetical
+links:
+  - target: ../facility/freeway-lane-drop.yml
+    relationship: configures
+  - target: ../demand-profile/freeway-weekday-pm-peak.yml
+    relationship: loaded-by
+  - target: ../context/precipitation.yml
+    relationship: under
+  - target: ../model/intelligent-driver-model.yml
+    relationship: predicted-by
+    claim_tag: inference
+  - target: ../performance-measure/lane-throughput.yml
+    relationship: evaluated-by
+  - target: ../../catalog/yuan-2017.md
+    relationship: cites
+  - target: ../../catalog/fhwa-hop-07-073.md
+    relationship: cites
+  - target: ../../catalog/nchrp-599.md
+    relationship: cites
+  - target: ../../catalog/treiber-hennecke-helbing-2000.md
+    relationship: cites
+  - target: ../../catalog/nchrp-505.md
+    relationship: cites
+  - target: ../scenario.ont.yml
+    relationship: instance-of
