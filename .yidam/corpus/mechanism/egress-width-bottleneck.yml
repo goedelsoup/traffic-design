@@ -4,17 +4,27 @@ description: |
   The flow through a stair or doorway during an evacuation is capped by its effective width
   times a specific flow. [inference] Laboratory bottleneck experiments found flow growing
   linearly with width rather than in steps. [verified] Source: [Seyfried et al. 2009](../../catalog/seyfried-2009.md).
+  This held above about 0.7 m width, where the "specific flow concept is justified". [verified]
   The same experiments found a jam forming even when inflow stayed below the bottleneck's
   nominal capacity, so a queue cannot be assumed to form only once demand exceeds
-  capacity. [verified] Why that happens is [open].
+  capacity. [verified] The authors give three candidate reasons:
+  - stochastic fluctuations in flow;
+  - the regular arrangement of people that full flow needs, which random arrival cannot
+    achieve, so that "the actual bottleneck is the entrance into the passage";
+  - people preferring larger gaps unless something pushes them closer.
+
+  [verified] Which of these dominates is [open]. Density in the queue sets the outflow more
+  than the bottleneck's exact geometry does. [verified] So the design lever is partly
+  upstream: how the approach funnels and packs people. [inference]
 properties:
   pathway: |
     The approaching crowd reaches the bottleneck → density rises at the entrance, even when
     inflow is below the capacity the fundamental diagram gives → spacing shrinks and walking
     speed falls (the speed–density relation) → outflow saturates at roughly specific flow ×
     effective width → the queue grows by the difference between arrivals and outflow.
-    [inference] That a jam can start below nominal capacity is [verified]; the mechanism of
-    that onset is [open].
+    [inference] In the experiments, the queue in front reached 4–6 persons/m² while density
+    inside the bottleneck settled near 1.8. [verified] That a jam can start below nominal
+    capacity is [verified]. The mechanism of that onset is [open].
   direction_of_effect: decreases
   standing: inference
 links:

@@ -1,28 +1,48 @@
 class: finding
 label: Seyfried et al. — bottleneck flow grows linearly with width
 description: |
-  Seyfried and colleagues ran laboratory experiments on unidirectional pedestrian flow through
-  bottlenecks of different widths and found flow growing linearly with width, against earlier
-  experimental data that had suggested it grew in steps. [verified] Their main result is that
-  a jam forms even when the incoming flow does not exceed the capacity given by the maximum of
-  the fundamental diagram, contrary to most planning guidelines. [verified] Source:
-  [Seyfried et al. 2009](../../catalog/seyfried-2009.md).
-  The recorded specific flow of about 1.9 persons per metre per second is recalled, not taken
-  from the paper, whose body is unread. [open]
+  Seyfried and colleagues ran 18 laboratory runs of unidirectional flow through a 2.8 m long
+  bottleneck. Widths ran from 0.8 to 1.2 m, with 20, 40 or 60 people starting at 3.3 persons/m².
+  [verified] With 60 people, specific flow was 1.61, 1.86, 1.90, 1.93 and 1.97 persons per
+  metre per second at 0.8 to 1.2 m, "a small but systematic increase". [verified] Lanes formed
+  from 0.9 m upward, but their spacing grew continuously with width, and there was "no
+  indications of a stepwise change of the flow". [verified] Pooled with four other laboratory
+  data sets, the authors found flow consistent with a linear increase in width above about
+  0.7 m. [verified] Source: [Seyfried et al. 2009](../../catalog/seyfried-2009.md).
+  The 1.9 recorded here is the slope of the line labelled "1.9 b" in the paper's Figure 9.
+  The text does not call it a fit. [verified] The study's own points in that figure equal the
+  N = 60 specific flows times width. [inference]
+  Two further results bear on design:
+  - Initial density mattered more than geometry. In Nagai's data, flow at 1.2 m rose from 1.04
+    to 3.31 s⁻¹ as starting density rose from 0.4 to 5 m⁻². [verified]
+  - A jam of 4–6 persons/m² formed in front of the bottleneck while density inside settled
+    near 1.8. Since unidirectional fundamental diagrams peak at higher density, the jam formed
+    below capacity. [verified]
+
+  The authors warn that laboratory values "cannot simply be used for design recommendations".
+  [verified] At 1.0 m the handbook capacities in the paper's Table 1 are 0.78–1.60 s⁻¹.
+  [verified] That is 16–59% below the 1.90 measured here. [inference] The choice of value
+  therefore changes a predicted evacuation time by up to a factor of about two. [inference]
 properties:
   method: controlled-experiment
   effect_value: 1.9
-  effect_unit: persons per metre per second
+  effect_unit: persons per metre per second (slope of the J = 1.9 b line in Figure 9; N = 60 runs 1.61–1.97)
   conditions: |
-    Laboratory bottlenecks with unidirectional flow; test subjects, not a real emergency.
-    [verified] Level bottlenecks rather than stairs. [inference]
-  standing: inference
+    Laboratory at Research Centre Jülich; level, desk-built bottleneck 2.8 m long, 0.8–1.2 m
+    wide; young students and staff told to walk purposefully without pushing; initial density
+    3.3 m⁻² at 3 m from the entrance; stationary state not reached for b ≥ 1.0 m. [verified]
+    Level bottlenecks rather than stairs. [verified]
+  standing: verified
 links:
   - target: ../mechanism/egress-width-bottleneck.yml
     relationship: supports
   - target: ../performance-measure/specific-flow.yml
     relationship: quantifies
+  - target: ../performance-measure/pedestrian-density.yml
+    relationship: quantifies
   - target: ../../catalog/seyfried-2009.md
     relationship: cites
+  - target: ../jurisdiction/germany.yml
+    relationship: observed-in
   - target: ../finding.ont.yml
     relationship: instance-of
