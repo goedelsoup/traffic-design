@@ -30,6 +30,14 @@ description: |
   The data cover passenger cars only, by day, on freeways. [verified] Source: §6, §7. The study
   did not observe pedestrians or cyclists. [verified] How urban work zones change how they
   move is [open].
+  For pedestrians the corpus has guidance but no observation. Inclusive Mobility asks that a
+  walkway put in the carriageway during works be at least 1200 mm wide, and never under
+  1000 mm clear of barrier feet, and that footways beside scaffolding keep 1200 mm in lightly
+  used areas and 1500 mm in busier ones. [verified] Source:
+  [Inclusive Mobility](../../catalog/dft-2021-inclusive-mobility.md) §4.9, pp. 38–39. That is
+  below the guide's 2000 mm normal minimum for a
+  [footway's clear width](../design-parameter/footway-clear-width.yml), so works are allowed
+  to take a footway below the width at which two wheelchair users can pass. [inference]
 properties:
   context_kind: temporal
 links:
@@ -37,6 +45,10 @@ links:
     relationship: conditions
     claim_tag: verified
     source: mathew-2022-work-zone-speed-enforcement
+  - target: ../../catalog/dft-2021-inclusive-mobility.md
+    relationship: cites
+  - target: ../design-parameter/footway-clear-width.yml
+    relationship: related-to
   - target: ../../catalog/mathew-2022-work-zone-speed-enforcement.md
     relationship: cites
   - target: ../context.ont.yml
