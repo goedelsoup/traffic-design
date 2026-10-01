@@ -1,0 +1,54 @@
+class: model
+label: Power-based bicycle free-riding speed model
+description: |
+  A microscopic model of how fast a lone cyclist rides, with nobody in the way, as the road
+  climbs, bends, meets a junction or faces wind. Most simulators give each cyclist one desired
+  speed and a fixed acceleration; this model gives each rider a desired *power* instead. Speed
+  then follows from the physics of the bicycle. [verified] Source:
+  [Pérez Castro et al. 2026](../../catalog/perez-castro-2026-bicycle-free-riding-speed-simulation.md)
+  §2.5, §3.3.3.
+  The power a rider puts out at each point comes from a mixed-effects regression on local
+  gradient, climb so far, a hill ahead, curvature, a junction within 20 m, and wind. Each rider
+  has their own intercept and slopes. Speed follows by integrating kinetic energy against
+  drag, rolling resistance, bearing friction and gravity. [verified] Source: §3.2–3.3, Eq. 1–4.
+  It was fitted to 57 commuters on their own non-electric bicycles in Linköping and Wuppertal.
+  In both cities it tracked observed mean speed and acceleration more closely than a
+  speed-regression model or speed distributions binned by gradient. SUMO's default model,
+  which holds a constant desired speed, had about twice the whole-route speed error in
+  Linköping and three times in Wuppertal. [verified] Source: §5. All 57 riders were used for
+  fitting and none were held back. So this shows fit, not prediction on a new street or
+  population. [verified] Source: §6.
+  The fitted speed model says what a design does to free speed. [inference] In Linköping:
+  - a 1 m/s headwind cost 0.275 m/s, so a 5 m/s headwind takes about 1.4 m/s, or 23%, off a
+    6.1 m/s baseline [inference];
+  - each 1% of uphill gradient cost 0.072 m/s at the point, and each metre already climbed
+    cost a further 0.179 m/s [verified];
+  - at the end of a 4% climb of 10 m, the two terms together give about 2.1 m/s below the
+    flat speed, mostly from the accumulated climb, not the local grade. [inference]
+  On Wuppertal's longer, steeper hills, riders cut power rather than pushing harder. [verified]
+  Source: Table 1, §4. Steeper ground narrows the spread of speeds between riders. [verified]
+  The authors expect that to change overtaking and following on climbs. [verified] Source: §6.
+  The model's design reading is that a hill's length sets cyclist speed and speed differences,
+  not only its grade. [inference] Its coefficients come from two short routes and one
+  population; transfer to e-bikes, which the authors excluded, is [open].
+properties:
+  model_family: microscopic-simulation
+  formulation: |
+    Acceleration (1/M)[η·p(t)/v − F(x,v)], with F = ½·CdA·ρ·(v + w)² + Crr·m·g + α0 + α1·v +
+    m·g·s(x); solved in kinetic energy e = ½Mv² to avoid division by zero at standstill. The
+    power p(t) comes from a two-level mixed-effects regression on local trip features. It is
+    capped between zero and each rider's observed maximum power, and acceleration and
+    deceleration are bounded at 1.2 and 3 m/s². Implemented in SUMO through TraCI at a 0.1 s
+    step.
+links:
+  - target: ../performance-measure/operating-speed.yml
+    relationship: predicts
+    claim_tag: inference
+  - target: ../vehicle-type/conventional-bicycle.yml
+    relationship: related-to
+  - target: ../road-user-type/cyclist.yml
+    relationship: related-to
+  - target: ../../catalog/perez-castro-2026-bicycle-free-riding-speed-simulation.md
+    relationship: cites
+  - target: ../model.ont.yml
+    relationship: instance-of
