@@ -1,0 +1,72 @@
+class: context
+label: Oil or diesel on the carriageway
+description: |
+  A film of oil or diesel spilled on the road surface. [inference] It lowers the grip between
+  tyre and road. A car that loses some grip can usually stay upright and on line; a
+  two-wheeler that loses grip on its front tyre while leaning falls. [inference]
+
+  **How often it is recorded.** In Great Britain in 2021–2025, police recorded oil or diesel
+  on the carriageway at 615 injury collisions, out of 513,801. [verified] Source:
+  [STATS19 oil or diesel](../../catalog/dft-stats19-2021-2025-oil-or-diesel.md). That is about
+  one collision in 800. [inference] The yearly count held between 116 and 130 across a change
+  in the reporting form in 2024. [verified] So unlike the
+  [defective road surface](defective-road-surface.yml) code, this one did not jump with the new
+  field. [inference]
+
+  **Where and in what weather.** 359 of the 615 were rural and 74 at roundabouts. [verified]
+  That is 58% rural against 33% of all collisions, and 12% at roundabouts against 6%.
+  [inference] 338 involved a single vehicle. [verified] That is 55% against 29%. [inference]
+  The surface was recorded wet or damp at 391 and it was raining at 202. [verified] That is 64%
+  wet against 23% of all collisions, and 33% in rain against 12%. [inference] Rain on a spill
+  may make it more slippery. An officer may also record a fuel-soaked surface as wet.
+  [inference] The files cannot tell rain-wet from fuel-wet. [verified] Source: the catalog
+  entry's defects. So how much of the wet excess is rain is [open].
+
+  **Who is hurt.** The 615 collisions hurt 810 people, 251 of them motorcyclists and 35
+  cyclists. [verified] Motorcyclists were 31% of these casualties, against 12% of all road
+  casualties. [inference] 187 of the 251 motorcyclists were in single-vehicle collisions,
+  against 12,608 of all 81,166. [verified] That is 75% against 16%. [inference] 50 of the 251
+  were hurt at a roundabout, against 5,464 of all 81,166 motorcyclist casualties. [verified]
+  That is 20% against 7%. [inference] A rider leans throughout a roundabout's curve, so any
+  loss of grip there can bring them down. [inference] Whether spills also gather at
+  roundabouts more than elsewhere is not in the data. [open] See
+  [roundabout circulation](../maneuver/roundabout-circulation.yml). 1 of the 251 died and
+  86 were seriously injured. [verified] That share, 35%, is close to motorcyclists' 34% in
+  all collisions. [inference] So in this data the spill shifts the mix toward lone falls, not
+  toward worse injuries. [inference]
+
+  **Mud is a different picture.** Mud was recorded at 1,297 collisions, 1,137 of them rural
+  and 812 on 60 mph roads. [verified] That is 88% rural and 63% at 60 mph. [inference] Mud is
+  a rural, high-speed contaminant; oil is spread across urban and rural roads and gathers at
+  roundabouts. [inference]
+
+  **What this can and cannot show.** Nothing counts spills, their extent, or the traffic over
+  them. [verified] Source: the catalog entry's defects. These are shares of casualties, not
+  risks. [inference] A rider who falls alone and is not attended by police is likely missing,
+  so the 251 is a floor. [inference] How long a spill stays slippery, and how fast clean-up
+  removes the hazard, are [open] in this corpus.
+properties:
+  context_kind: surface-condition
+links:
+  - target: ../facility/single-lane-roundabout.yml
+    relationship: conditions
+    claim_tag: inference
+  - target: ../facility/two-lane-rural-road.yml
+    relationship: conditions
+    claim_tag: inference
+  - target: ../road-user-type/motorcyclist.yml
+    relationship: related-to
+  - target: ../road-user-type/cyclist.yml
+    relationship: related-to
+  - target: ../maneuver/roundabout-circulation.yml
+    relationship: related-to
+  - target: ../mechanism/rail-surface-slip.yml
+    relationship: related-to
+  - target: defective-road-surface.yml
+    relationship: related-to
+  - target: wet-surface.yml
+    relationship: related-to
+  - target: ../../catalog/dft-stats19-2021-2025-oil-or-diesel.md
+    relationship: cites
+  - target: ../context.ont.yml
+    relationship: instance-of

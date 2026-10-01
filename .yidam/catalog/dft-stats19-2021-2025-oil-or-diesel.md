@@ -1,0 +1,112 @@
+---
+name: "Department for Transport — road safety open data (STATS19), collision and casualty files 2021–2025, collisions with oil or diesel on the carriageway"
+description: "Police-recorded personal injury collisions in Great Britain, 2021–2025, where oil or diesel was recorded as a carriageway hazard; year, severity, area, number of vehicles, speed limit, road type, weather and surface, and casualties by road user type, against all collisions, with mud on the carriageway alongside."
+type: dataset
+obtained: true
+retrieved: 2026-10-01
+location:
+  - kind: url
+    value: https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-collision-last-5-years.csv
+    description: collision file, last 5 years, as read
+  - kind: url
+    value: https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-casualty-last-5-years.csv
+    description: casualty file, last 5 years, as read
+  - kind: url
+    value: https://assets.publishing.service.gov.uk/media/6ab2a71d997a4b2950cced58/dft-road-casualty-statistics-road-safety-open-dataset-data-guide-2025.xlsx
+    description: open dataset data guide 2025 (code lists), as read
+  - kind: url
+    value: https://www.gov.uk/government/statistical-data-sets/road-safety-open-data
+    description: gov.uk statistical data set page
+---
+
+Department for Transport, *Road safety open data*, the collision and casualty files for the
+last 5 years; the same release as
+[defective road surface](dft-stats19-2021-2025-defective-road-surface.md), whose method this
+entry follows.
+
+## What was read
+
+Every collision row's `carriageway_hazards`, `special_conditions_at_site`,
+`road_surface_conditions`, `collision_year`, `collision_severity`, `number_of_vehicles`,
+`urban_or_rural_area`, `speed_limit`, `road_type` and `weather_conditions`; every casualty
+row's `casualty_type` and `casualty_severity`, joined to its collision by `collision_index`.
+Counts are this catalog's own tally.
+
+Code labels, from the data guide:
+- `carriageway_hazards` 14 "Oil or diesel", 15 "Mud". Sheet `2024_code_list` notes the field
+  is "New field added with the 2024 data - data collected in or converted to the 2024 STATS19
+  specification".
+- Sheet `2011_to_2024_conversion` maps `special_conditions_at_site` 6 "Oil or diesel" to
+  `carriageway_hazards` 14, and 7 "Mud" to 15.
+- `road_surface_conditions` also lists 6 "Oil or diesel" and 7 "Mud". No collision in these
+  files carries either code.
+- `road_surface_conditions` 1 "Dry", 2 "Wet or damp". `road_type` 1 "Roundabout", 6 "Single
+  carriageway". `weather_conditions` 1 "Fine no high winds", 2 "Raining no high winds", 5
+  "Raining + high winds". `urban_or_rural_area` 1 "Urban", 2 "Rural". `collision_severity`
+  and `casualty_severity` 1 "Fatal", 2 "Serious", 3 "Slight".
+- `casualty_type` 0 "Pedestrian"; 1 "Cyclist"; motorcycle riders and passengers 2, 3, 4, 5,
+  23 and 97; car and taxi occupants 8, 9.
+
+## Collisions with oil or diesel (carriageway_hazards 14)
+
+| Year | All collisions | Hazard 14 | of which also special conditions 6 |
+|---|---:|---:|---:|
+| 2021 | 101,087 | 130 | 130 |
+| 2022 | 106,004 | 122 | 122 |
+| 2023 | 104,258 | 116 | 116 |
+| 2024 | 100,927 | 124 | 42 |
+| 2025 | 101,525 | 123 | 8 |
+
+| | Hazard 14 | All collisions |
+|---|---:|---:|
+| Collisions | 615 | 513,801 |
+| Fatal / serious / slight | 4 / 189 / 422 | 7,553 / 116,813 / 389,435 |
+| Rural / urban | 359 / 256 | 168,429 / 345,314 |
+| One vehicle / two / three or more | 338 / 230 / 47 | 150,641 / 317,917 / 45,243 |
+| Roundabout | 74 | 31,178 |
+| Single carriageway | 434 | 373,065 |
+| Speed limit 30 / 60 mph | 216 / 180 | 267,325 / 62,703 |
+| Fine no high winds | 360 | 413,632 |
+| Raining, with or without high winds | 202 | 61,007 |
+| Surface wet or damp | 391 | 120,572 |
+| Surface dry | 215 | 374,268 |
+
+## Casualties
+
+| Casualty | Hazard 14 | fatal | serious | single-vehicle | All collisions | fatal | serious | single-vehicle |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Cyclist | 35 | 2 | 16 | 16 | 77,741 | 450 | 19,053 | 3,271 |
+| Motorcyclist | 251 | 1 | 86 | 187 | 81,166 | 1,701 | 26,011 | 12,608 |
+| Car or taxi occupant | 424 | 1 | 81 | 138 | 354,843 | 3,510 | 48,848 | 56,165 |
+| Pedestrian | 17 | 0 | 5 | 11 | 94,398 | 1,924 | 27,168 | 88,140 |
+| Other | 83 | 0 | 12 | 14 | 44,673 | 448 | 7,931 | 10,500 |
+
+810 casualties in hazard-14 collisions, of 652,821 in all. Motorcyclist casualties at a
+roundabout: 50 of the 251 in hazard-14 collisions; 5,464 of all 81,166.
+
+## Mud, for comparison (carriageway_hazards 15)
+
+1,297 collisions: 6 fatal, 335 serious, 956 slight. Rural 1,137, urban 160. One vehicle 746.
+Speed limit 60 mph 812. 1,665 casualties, of whom 338 motorcyclists (245 single-vehicle), 75
+cyclists and 1,067 car or taxi occupants.
+
+## Defects noticed
+
+- **The coding changed in 2024.** Records for 2021–2023 were converted from "Oil or diesel"
+  under special conditions at site; from 2024 most were collected under the new field. Unlike
+  the defective-surface code, the yearly count did not jump when the field changed.
+- **A conversion-sheet slip.** The conversion sheet also lists a `weather_conditions` code 6
+  "Oil or diesel" mapped to hazard 14. The weather code list has 6 "Snowing + high winds", so
+  that row likely belongs to `road_surface_conditions`. It does not affect these counts, which
+  read hazard 14 only.
+- **It is the officer's judgement.** Nothing defines how much oil must be present, or whether
+  it contributed; it is recorded as present at the site.
+- **Wet may be the spill.** An officer may record a surface wet or damp because of the spill
+  itself. The files cannot tell rain-wet from fuel-wet.
+- **Falls are undercounted.** A rider who falls alone and is not attended by police is likely
+  missing.
+- **Code 23 is shared.** In the casualty code list, 23 is both "Electric motorcycle rider or
+  passenger" and "Personal Powered Transporter"; it is counted here with motorcycles, as in the
+  defective-surface entry.
+- **No exposure.** Nothing counts spills, their length, or traffic over them. These are shares,
+  not risks.
