@@ -1,0 +1,55 @@
+class: scenario
+label: Uncontrolled crossing on a school-zone street with a speed camera
+description: |
+  An unsignalised crosswalk on a street inside a school speed zone, where a fixed camera fines
+  drivers more than 10 mph over the limit. The limit is supposed to be 25 mph. The question it
+  poses is which drivers the camera's tolerance reaches, and how much a struck pedestrian's
+  risk of death depends on the speeds it leaves alone. The tolerance and fine are New York
+  City's, but the street is invented, so the basis is hypothetical. [inference]
+properties:
+  prediction: |
+    In New York a camera issues a violation when a driver is "traveling more than 10 mph above
+    the posted speed limit". [verified] Source:
+    [Stagoff-Belfort et al. 2025](../../catalog/stagoff-belfort-2025.md), Results. On a 25 mph
+    street the camera therefore fines drivers above 35 mph and no one below. [inference]
+    For a struck pedestrian aged 15 or over, Tefft's estimated risk of death "reached 10% at an
+    impact speed of 23 mph, 25% at 32 mph, 50% at 42 mph", rising about 2.8 points per mph
+    between 32 and 50 mph. [verified] Source: [Tefft 2011](../../catalog/tefft-2011.md). At
+    35 mph that gives about 33%. [inference] So the camera acts on impacts that would kill a
+    third or more of those struck, and leaves alone the band from the limit to 35 mph, where
+    the risk climbs from about 13% to 33%, interpolating linearly between Tefft's points.
+    [inference] Impact speed is lower than travel
+    speed when a driver brakes, so these are upper bounds for a driver who sees the pedestrian
+    in time. [inference]
+    Age moves the curve. A 70-year-old's death risk matched a 30-year-old's at an impact
+    "10.4 mph faster". [verified] Source: Tefft 2011. For an older pedestrian, then, the 25%
+    risk falls at about 22 mph, below the limit itself. [inference] Tefft's data exclude
+    pedestrians under 15. [verified] The children a school zone exists for are outside the
+    curve, and how their risk runs with speed is [open].
+    How many drivers the camera slows is known only for New York, and only as violations.
+    Violations above the tolerance fell 26.5% from the first month to the second, and police-
+    reported injuries near cameras fell by an estimated 2.5% in an average month of the first
+    seven. [verified] Source: Stagoff-Belfort et al. 2025, Results; see
+    [the finding](../finding/stagoff-belfort-2025-nyc-speed-camera-collisions.yml). Those
+    injuries are not broken out for pedestrians, and vehicle speeds were not measured.
+    [verified] Whether the camera also lowers speeds between 25 and 35 mph, where most of this
+    crossing's risk lies, is therefore [open].
+    The tolerance is the lever this scenario exposes: halving it to 5 mph would bring the
+    fined threshold to about 30 mph, where the same interpolation gives about 22%. [inference] No
+    source read measures what a lower tolerance does to compliance or to crashes. [open]
+  basis: hypothetical
+links:
+  - target: ../facility/uncontrolled-pedestrian-crossing.yml
+    relationship: configures
+  - target: ../control-scheme/automated-speed-enforcement.yml
+    relationship: configures
+  - target: ../context/child-protection-zone.yml
+    relationship: under
+  - target: ../performance-measure/pedestrian-fatality-risk.yml
+    relationship: evaluated-by
+  - target: ../../catalog/stagoff-belfort-2025.md
+    relationship: cites
+  - target: ../../catalog/tefft-2011.md
+    relationship: cites
+  - target: ../scenario.ont.yml
+    relationship: instance-of
