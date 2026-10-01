@@ -1,0 +1,82 @@
+class: control-scheme
+label: Contraflow cycling on a one-way street
+description: |
+  A street that is one-way for motor vehicles but open to cycling in both directions.
+  [verified] Source:
+  [Tait et al. 2024](../../catalog/tait-2024-contraflow-cycling-volumes-london.md) §1. It makes
+  a rider who goes against the motor traffic legal. It does not create that rider; the
+  [shared lane marking](../control-device/shared-lane-marking.yml) is offered for the opposite
+  purpose. [inference]
+
+  **Guidance.** England's cycle design note starts from "a general presumption in favour of
+  cycling in both directions in one way streets". It allows exceptions only for "safety,
+  operational or cost reasons". [verified] Source:
+  [LTN 1/20](../../catalog/dft-2020-ltn-1-20-cycle-infrastructure-design.md) §6.4.21, p. 64.
+  Contraflow cycling may run in a lane or track, or with signs and no marked lane. [verified]
+  A contraflow lane should normally be mandatory. An advisory lane may be considered at a
+  20 mph limit with no more than 1,000 PCU a day of motor traffic. [verified] Where traffic
+  speed and flow are higher, the contraflow entrance should be protected by an island against
+  turning vehicles. [verified] Source: §6.4.22–6.4.23.
+  On quiet, low-speed streets no lane may be needed. Where visibility is good, riders and
+  oncoming drivers "should be able to negotiate passage safely". [verified] The recommended
+  minimum carriageway widths are:
+  - 2.6 m with no parking;
+  - 3.9 m for a car to pass a cycle, with no parking;
+  - 4.6 m with parking on one side;
+  - 6.6 m with parking on both sides.
+  [verified] Source: §7.3.4–7.3.5, p. 78. The note gives no source for its statement that
+  this "has been found to be successful", and it does not define "low" speed. [verified]
+  Against [carriageway width](../design-parameter/carriageway-width.yml), 3.9 m is the note's
+  minimum for a car to pass an oncoming cycle. Between 2.6 and 3.9 m, the rider and the driver
+  would have to take turns. [inference]
+
+  **Use after legalisation.** Twenty-eight existing one-way streets in inner London legalised
+  contraflow cycling in 2018–2019. On over half of them, Strava counts of contraflow trips rose
+  more than the citywide trend predicted. [verified] Of the twelve streets with over 100 trips
+  a month, three rose by 260%, 630% and 1,750%. Five more rose by 39–199%, and three fell by
+  9–18%. [verified] On the largest gain, the contraflow share of trips went from about 3% to
+  39%. [verified] Source: Tait et al. 2024 §3.3.1.
+  On some streets contraflow riding was already common before it was legal. The authors read
+  this as unmet demand. [verified]
+  Fourteen two-way streets were converted to one-way with contraflow cycling. On most of them
+  contraflow volumes did not change. On five, the contraflow share fell, which the authors read
+  as riders shifting to the with-flow direction. [verified] Source: §3.4.1, §4.1.
+
+  **What separated success from failure.** The three largest gains had a traffic-island
+  entrance and a mandatory lane on at least part of the street. [verified] Source: §3.3.3.1.
+  On one street with no protected entrance, there was no sign of the permission until paint
+  metres inside the junction. On another, nothing on the ground had changed. Both saw counts
+  fall. [verified] Source: §3.3.3.2. On both, riders may not have known the permission
+  existed. [inference]
+  These are judgements on six of twenty-eight streets, made from Street View. [verified] They
+  agree with the note's island advice, but they do not test it. [inference]
+
+  **Limits.** The counts are Strava users only. A cited survey found 95% of Strava users would
+  ride illegally contraflow rather than divert. [verified] Source: §4.3. So the before counts
+  probably overstate contraflow riding by cyclists in general, and the gains may understate the
+  effect on new riders. [inference] The expected counts ignore motor traffic and speed, and no
+  statistical test was run. [verified] Source: catalog defects.
+  The authors' claim that contraflow is safe rests on their 2023 study, which was not
+  obtained. [verified] Whether contraflow lowers or raises risk per kilometre ridden is [open]
+  here.
+properties:
+  control_type: flow-direction
+  right_of_way: |
+    Motor vehicles may travel in one direction only; cycles may travel in both. [verified]
+    Where there is no marked lane, a rider and an oncoming driver must negotiate passage within
+    the carriageway. [verified] Source: LTN 1/20 §7.3.4.
+links:
+  - target: ../design-parameter/carriageway-width.yml
+    relationship: has-parameter
+  - target: ../control-device/shared-lane-marking.yml
+    relationship: related-to
+  - target: ../control-scheme/low-traffic-neighbourhood.yml
+    relationship: related-to
+  - target: ../road-user-type/cyclist.yml
+    relationship: related-to
+  - target: ../../catalog/tait-2024-contraflow-cycling-volumes-london.md
+    relationship: cites
+  - target: ../../catalog/dft-2020-ltn-1-20-cycle-infrastructure-design.md
+    relationship: cites
+  - target: ../control-scheme.ont.yml
+    relationship: instance-of
