@@ -1,0 +1,39 @@
+class: context
+label: Low-sun glare
+description: |
+  Driving towards a sun low over the horizon, soon after sunrise or before sunset, when its
+  light falls near the driver's line of sight. [inference] Pedestrians struck in such crashes
+  died more often. In Taiwan's police data for 2003–2016, 2.46% of 13,355 pedestrians in
+  daytime crashes classed as glare-related died, against 1.83% of 87,056 in other daytime
+  crashes. [verified] Source: [Ma et al. 2019](../../catalog/ma-2019.md) Table 1. That is a
+  crude odds ratio of about 1.35. [inference] Adjusted for age, road type, intoxication and
+  other factors, the glare coefficient was 0.527 (t 3.21). [verified] Source: Table 2. Read
+  as a log-odds, that is about 1.7 times the odds of death. [inference]
+  The excess was larger on rural roads (rural × glare 0.684) and with drivers aged 65 or
+  over (0.432), and smaller for pedestrians walking facing traffic (−0.439). [verified]
+  Source: Table 3.
+  This is a severity result, conditional on a crash. It does not show that glare makes
+  pedestrian crashes more frequent. [inference] A higher fatality share fits drivers who see
+  the pedestrian later and brake less before impact, which is how
+  [darkness](darkness.yml) is thought to act. [inference] The study measured neither
+  detection nor impact speed. [verified]
+  The glare classification is coarse. It combines one of four compass headings with a rule
+  that spreads 0–180° evenly over the hours of daylight and counts the first or last 45° as
+  glare time. [verified] Source: Methods. That is the first or last quarter of daylight, so
+  the class also marks early and late daylight travel in general. [inference] The paper's
+  exclusion counts do not add up (Methods), and its two models report different
+  constant-only log-likelihoods for the same sample (Tables 2–3). [verified] Whether a sharper solar-geometry rule would give the same excess is [open], as is
+  whether the result holds outside Taiwan.
+properties:
+  context_kind: lighting
+links:
+  - target: ../behavior/driver-yielding.yml
+    relationship: conditions
+    claim_tag: inference
+  - target: ../facility/two-lane-rural-road.yml
+    relationship: conditions
+    claim_tag: inference
+  - target: ../../catalog/ma-2019.md
+    relationship: cites
+  - target: ../context.ont.yml
+    relationship: instance-of
