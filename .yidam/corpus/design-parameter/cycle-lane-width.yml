@@ -1,0 +1,39 @@
+class: design-parameter
+label: Cycle lane width
+description: |
+  The usable width of a lane or path given to cyclists, edge to edge. It decides whether riders
+  must follow in single file or can pass and ride side by side. [inference] It dimensions the
+  [cycle track](../design-element/cycle-track.yml) and the painted bike lane alike.
+  [inference]
+  Controlled ring experiments span the range. Earlier rings at 0.8 m held riders to single
+  file; one at 3.0 m allowed overtaking. [verified] Source:
+  [Riehl et al. 2026](../../catalog/riehl-2026-bikez-eth.md) Table 1. At 0.8 m the stream
+  breaks down at about one cyclist per 3.3 m, as the
+  [single-file breakdown](../flow-phenomenon/single-file-bicycle-flow-breakdown.yml)
+  records. [inference]
+  In the BikeZ-ETH ring at Zurich, up to 22 riders rode a 2.5 m lane and then up to 17 rode a
+  3.75 m lane, on a track 10–14 m in radius. [verified] Source: Riehl et al., Methods;
+  Tables 1, 3 and 4. At both widths riders kept "closer to the outer lane boundary", and
+  "faster cyclists tend to travel closer to the inner boundary", passing slower riders
+  without lane-changing rules. [verified] Source: Technical Validation. The authors call
+  this "congestion absorption": "speed differences are accommodated laterally rather than
+  resulting in longitudinal queuing". [verified] In the 3.75 m lane, a stop from about 210 s to 225 s
+  "did not fully saturate the available lateral space" but "triggered numerous overtaking
+  manoeuvres". [verified]
+  So at 2.5 m and above, width works as passing room, not as a lane for each rider.
+  [inference] The paper gives no numbers for how flow, speed or overtaking changed between
+  the two widths, and width was confounded with order and rider count, so how much a metre
+  of width buys is [open]. The ring was always curving, so whether the outer-edge preference
+  holds on a straight path is [open].
+properties:
+  symbol: w_cyc
+  unit: m
+  quantity_kind: width
+links:
+  - target: ../design-element/cycle-track.yml
+    relationship: parameter-of
+    claim_tag: inference
+  - target: ../../catalog/riehl-2026-bikez-eth.md
+    relationship: cites
+  - target: ../design-parameter.ont.yml
+    relationship: instance-of
