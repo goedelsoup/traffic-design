@@ -6,6 +6,12 @@ description: |
   [inference] Much of the quantitative evidence base in road safety — crash modification
   factors in particular — was produced here, so evidence tagged to this jurisdiction should
   not be assumed to transfer. [inference]
+  National standardization does not make rules uniform below it. In the mid-1990s all 50
+  states permitted right turn on red, but New York's law did not apply in
+  [New York City](new-york-city.yml). [verified] Source:
+  [NHTSA report to Congress](../../catalog/nhtsa-1995-rtor.md), Executive Summary. So a
+  result tagged to the United States may come from a city whose rules differ from the
+  national default, and that city should be named. [inference]
 properties:
   level: national
   drives_on: right
@@ -14,5 +20,9 @@ links:
     relationship: adopts
   - target: ../design-standard/mutcd-pedestrian-walking-speed.yml
     relationship: adopts
+  - target: new-york-city.yml
+    relationship: related-to
+  - target: ../../catalog/nhtsa-1995-rtor.md
+    relationship: cites
   - target: ../jurisdiction.ont.yml
     relationship: instance-of
