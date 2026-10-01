@@ -13,7 +13,7 @@ location:
 L. Rodegerdts et al., *Roundabouts: An Informational Guide*, 2nd edition. NCHRP Report 672,
 Transportation Research Board, 2010.
 
-**What was read:** §4.2, §4.5.1–4.5.9, §6.7.1.2 and Appendix D.
+**What was read:** §4.2, §4.5.1–4.5.9 (to p.4-18), §6.7.1.2 and Appendix D.
 - **Speed–radius relation** (p.6-57). "V = 3.4415R^0.3861, for e = + 0.02" (Eq. 6-1) and
   "V = 3.4614R^0.3673, for e = − 0.02" (Eq. 6-2), with V in mph and R in ft. These are "a
   simplified relationship between speed and radius … that incorporates the AASHTO relationship
@@ -27,7 +27,8 @@ Transportation Research Board, 2010.
   performance of a roundabout is directly influenced by traffic patterns and gap acceptance
   characteristics."
 - **Capacity intercept** (§4.2.1, p.4-4). "The capacity of a roundabout entry decreases as the
-  conflicting flow increases." When the conflicting flow approaches zero, "the maximum entry
+  conflicting flow increases. In general, the primary conflicting flow is the circulating flow
+  that passes directly in front of the subject entry." When the conflicting flow approaches zero, "the maximum entry
   flow is given by 3,600 seconds per hour divided by the follow-up headway … This defines the
   intercept of the capacity model."
 - **Limits of the gap-acceptance model** (§4.2.1, p.4-4). "When both the entering and
@@ -72,7 +73,9 @@ Transportation Research Board, 2010.
 - **Volume-to-capacity ratio** (§4.5.5, pp.4-14 to 4-15). The ratio is x = v/c (Eq. 4-9).
   "volume-to-capacity ratios in the range of 0.85 to 0.90 represent an approximate threshold
   for satisfactory operation". Beyond that, operation "enters a more unstable range in which
-  conditions could deteriorate rapidly".
+  conditions could deteriorate rapidly". Where the ratio is above 0.85, "it is encouraged to
+  conduct additional sensitivity analysis to evaluate whether relatively small increments of
+  additional volume have dramatic impacts on delay or queues".
 - **Control delay** (§4.5.6, p.4-15). Eq. 4-10:
   d = 3,600/c + 900T[x − 1 + √((x − 1)² + (3,600/c)x/(450T))] + 5·min[x, 1].
   Here d is in s/veh, c in veh/h, and T is the analysis period in h. The model "assumes that
@@ -84,3 +87,5 @@ Transportation Research Board, 2010.
   procedures".
 - **95th-percentile queue** (§4.5.9, p.4-17). Eq. 4-13:
   Q95 = 900T[x − 1 + √((1 − x)² + (3,600/c)x/(150T))] × c/3,600, in vehicles.
+  "The queue length calculated for each lane should be checked against available storage"
+  (p.4-18).

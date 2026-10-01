@@ -111,7 +111,9 @@ PMC PDF route returned an HTML challenge page, as for Jacobsen 2003, and neither
     yielding and pedestrians waiting for gaps".
 - **Drivers** (§8.2.4, p.8-5). Under high entering and conflicting flows, "limited priority …
   priority reversal … and other behaviors may occur. A simplified gap-acceptance model may not
-  give reliable results." Also: "truck drivers often straddle lanes, even in multilane
+  give reliable results." On oversaturation: "the actual circulating flow downstream of the entry
+  over capacity will be less than the demand. The reduction in actual circulating flow may,
+  therefore, increase the capacity of the affected downstream entries." Also: "truck drivers often straddle lanes, even in multilane
   roundabouts designed to allow trucks to stay in their lane".
 - **Geometry** (§8.2.5, pp.8-5 to 8-6).
   - "more perpendicular entries requiring slower speeds and longer headways for acceptable
@@ -120,6 +122,7 @@ PMC PDF route returned an HTML challenge page, as for Jacobsen 2003, and neither
     statistically significant, minor changes in geometry are masked by the large variation in
     behavior from driver to driver".
 - **Volume-to-capacity ratio** (§8.3.1, p.8-6).
+  - It "directly assesses a given design's sufficiency".
   - Ratios "in the range of 0.85 to 0.90 represent an approximate threshold for satisfactory
     operation".
   - The authors "have found anecdotally that building to a volume-to-capacity ratio of 0.85,
@@ -129,10 +132,17 @@ PMC PDF route returned an HTML challenge page, as for Jacobsen 2003, and neither
   - "Control delay is that portion of delay equal to the time that a driver spends
     decelerating to a queue, queuing, waiting for an acceptable gap in the circulating flow
     while at the front of the queue, and accelerating out of the queue."
+  - "For pedestrians, control delay is the portion of delay waiting to cross the street. It
+    depends on the traffic control for the crossing, the volume of conflicting vehicular traffic,
+    and the propensity for drivers to yield to pedestrians if uncontrolled."
   - Geometric delay "can be more significant for turning movements at those intersections and
     for all movements through a roundabout".
-- **Queues** (§8.3.4, p.8-8): "Queues at roundabouts tend to move continuously, unlike those at
-  signalized intersections, and they tend to be shorter than stop-controlled movements."
+- **Queues** (§8.3.4, p.8-8).
+  - "Queues at roundabouts tend to move continuously, unlike those at signalized intersections,
+    and they tend to be shorter than stop-controlled movements."
+  - "Exceeding available storage is not necessarily a fatal flaw". If queues in the subject lane
+    exceed the storage for adjacent lanes, "the adjacent lane may be starved by the queue in the
+    subject lane".
 - **Planning capacity** (§8.6.2, pp.8-12 to 8-14).
   - "High conflicting volumes reduce the opportunity for vehicles to enter the roundabout,
     thereby reducing the capacity of a particular entry."
@@ -149,7 +159,8 @@ PMC PDF route returned an HTML challenge page, as for Jacobsen 2003, and neither
   - It "is based on a 2015 FHWA-sponsored update of the original NCHRP Report 572 study".
   - "This Guide presents an overview of the HCM method but not the formulas".
   - The HCM's scope limitations include "Priority reversal under extremely high flows" and "High
-    pedestrian or bicyclist activity levels".
+    pedestrian or bicyclist activity levels", and "Flared entry lanes, such as an entry that
+    widens from one approach lane to two entry lanes over a short distance".
 - **Design speeds** (Exhibit 9.2, p.9-4): "Design for target vehicular speeds (e.g., 15 mph to
   25 mph [25 km/h to 40 km/h]) throughout the roundabout, with maximum entering design speeds
   of 25 mph to 30 mph (40 km/h to 48 km/h), depending on lane configuration."
