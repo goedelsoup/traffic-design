@@ -1,0 +1,64 @@
+class: design-element
+label: Bicycle box (advanced stop line for cyclists)
+description: |
+  A marked waiting area for cyclists at a signal, between a motor-vehicle stop line set back
+  from the junction and the crosswalk. On red, cyclists wait in front of the queue of cars. The
+  aim is that drivers at the head of the queue see them, and that cyclists leave first. Boxes
+  "designed to help cyclists turn across traffic" are "more likely to extend across all lanes",
+  and those for cyclists going straight to "a one lane width". [verified] Source:
+  [Dill, Monsere & McNeil 2010](../../catalog/dill-2010-bike-boxes-portland-draft.md) §1.2.
+  The same marking for motorized two-wheelers is the
+  [advanced stop line for two-wheelers](../control-device/advanced-stop-line-for-two-wheelers.yml).
+
+  **Portland, 2008.** The city put boxes at 12 signals, aimed at the "right-hook", "where
+  right-turning motorists collide with through or stopped bicycles". [verified] The typical
+  installation added green marking, no-turn-on-red signs and intersection striping, and an
+  education and enforcement campaign came first. Three boxes had no colour. [verified] Source: Executive summary, §1.2. Right-hook here is the
+  near-side turn of right-hand traffic. [inference]
+  - **Where people stopped.** Drivers stopping at the right line went from 77% to 73%. With no
+    other cyclist present, 73% of stopping cyclists waited ahead of the car stop line. Only 5%
+    waited in the part of the box in front of a car, rising to 38% when another cyclist was
+    already waiting. [verified] So most riders used the box as an extension of the bike lane,
+    not as a place across the car's path. [inference] Cyclists encroaching on the crosswalk
+    on red fell from 41% to 25%. [verified]
+  - **Conflicts.** On the authors' broad definition of braking, swerving or stopping, conflicts
+    went from 29 in 44 hours to 20 in 45 hours. Cyclists counted rose from 1,991 to 3,864 and
+    right-turning cars from 3,910 to 4,496. [verified] Source: Table 8. That is about 14.6
+    conflicts per thousand cyclists before and 5.2 after. [inference] Models fitted to volume
+    predicted fewer conflicts with the box at every observed volume. [verified] Source:
+    §1.9.3.1. One site rose from 2 to 7, where the geometry encouraged fast right turns.
+    [verified]
+  - **Yielding.** At two treated sites, right-turning drivers yielding to cyclists went from 6
+    to 36 and from 7 to 37. At the one control it fell from 6 to 2. [verified] Source: Table 9.
+
+  **How far it carries.** The draft's limitations give 20 conflicts before and 14 after,
+  against Table 8's 29 and 20. [verified] There were no collisions to count, and no record of
+  whether a cyclist arrived on red or green. [verified] Source: catalog defects. A box can only
+  act on a cyclist who arrives on red. On green, a cyclist overtaking a turning queue in the
+  bike lane meets the right hook as before. [inference] Sites were chosen for their safety
+  record, and other measures came in at the same time. Most surveyed drivers also remembered
+  hearing of a right-hook crash. [verified] What share of the fall in conflicts is the box
+  alone is [open]. This is the draft; the final report and journal paper were not read.
+  [verified]
+  For a cyclist turning across the opposing traffic, a box across all lanes lets riders take
+  the turning position before the cars. [inference] Whether it then eases the sideways
+  spread seen in [the same-direction turning conflict](../interaction/same-direction-far-side-turn-cyclist-car-conflict.yml)
+  is [open].
+properties:
+  element_kind: surface
+  primary_function: hold cyclists ahead of the car queue on red
+links:
+  - target: ../interaction/right-turning-truck-vulnerable-user-conflict.yml
+    relationship: related-to
+  - target: ../interaction/same-direction-far-side-turn-cyclist-car-conflict.yml
+    relationship: related-to
+  - target: ../control-device/advanced-stop-line-for-two-wheelers.yml
+    relationship: related-to
+  - target: ../road-user-type/cyclist.yml
+    relationship: related-to
+  - target: ../facility/four-leg-signalized-intersection.yml
+    relationship: related-to
+  - target: ../../catalog/dill-2010-bike-boxes-portland-draft.md
+    relationship: cites
+  - target: ../design-element.ont.yml
+    relationship: instance-of
