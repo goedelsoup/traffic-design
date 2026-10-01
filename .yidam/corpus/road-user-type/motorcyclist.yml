@@ -21,6 +21,13 @@ description: |
   stopped beyond the stop line. [verified] Source:
   [Malik et al. 2023](../../catalog/malik-2023-delivery-riders.md) Results. No other
   motorcyclists were counted there, so how the general rider compares is [open].
+  Against a vehicle making a [U-turn](../maneuver/u-turn.yml), riders are over-represented in
+  the crash record. In British two-vehicle injury collisions, 2021–2025, the other vehicle was a
+  motorcycle in 41.8% of those with a U-turning vehicle and 25.6% of those with a right-turning
+  one. [verified] In 28.9% of the U-turn collisions with a motorcycle, the rider was coded as
+  overtaking. [verified] Source:
+  [STATS19 U-turn collisions](../../catalog/dft-stats19-2021-2025-u-turn-collisions.md). A
+  rider passing a vehicle that pulls round from the kerb has little warning. [inference]
 properties:
   protection: unprotected
 links:
@@ -32,6 +39,8 @@ links:
   - target: ../../catalog/suman-2026.md
     relationship: cites
   - target: ../../catalog/malik-2023-delivery-riders.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-u-turn-collisions.md
     relationship: cites
   - target: ../road-user-type.ont.yml
     relationship: instance-of
