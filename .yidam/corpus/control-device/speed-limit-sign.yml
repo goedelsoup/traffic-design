@@ -1,0 +1,20 @@
+class: control-device
+label: Speed limit sign
+description: |
+  The regulatory sign that states the maximum lawful speed on a road. [inference] It is the
+  only part of a speed limit a driver can see; whether drivers keep to it depends on what
+  else stands behind it. [inference] In New York City's automated enforcement program,
+  "Speed limit signs are posted ahead of all camera sites", and the law requires the city to
+  "post notices indicating a camera is in use". [verified] Source:
+  [Stagoff-Belfort et al. 2025](../../catalog/stagoff-belfort-2025.md), Results. There the sign
+  announces both the limit and the fact that it is enforced. [inference]
+properties:
+  device_kind: sign
+  modality: visual
+links:
+  - target: ../control-scheme/automated-speed-enforcement.yml
+    relationship: communicates
+  - target: ../../catalog/stagoff-belfort-2025.md
+    relationship: cites
+  - target: ../control-device.ont.yml
+    relationship: instance-of

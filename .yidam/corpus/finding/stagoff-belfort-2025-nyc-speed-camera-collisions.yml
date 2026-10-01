@@ -1,0 +1,49 @@
+class: finding
+label: New York City speed cameras and reported collisions (Stagoff-Belfort et al. 2025)
+description: |
+  In a staggered difference-in-differences across 1,868 New York City school-zone speed
+  cameras activated between 2014 and 2023, police-reported collisions within a camera's buffer
+  zone fell by an estimated 5% a month over the first seven months after activation (95% CI
+  −6.8 to −3.2%). [verified] Injuries fell by 2.5% a month (95% CI −4.3 to −0.6%). [verified]
+  The largest effects came three to six months after activation. [verified] Source:
+  [Stagoff-Belfort et al. 2025](../../catalog/stagoff-belfort-2025.md), Results.
+  The authors compound these into 30% fewer collisions and 16% fewer injuries "cumulatively"
+  over seven months. [verified] The pooled estimate is an average of each month's gap against
+  the counterfactual, not a monthly rate of decline, so compounding it does not follow.
+  [inference] This node reads it as about 5% fewer collisions in an average month of the first
+  seven. [inference]
+  The comparison is with buffers that received a camera later, so a camera site is compared
+  with sites that DOT also chose. [verified] Sites were chosen partly on crash history.
+  [verified] Picking sites after a bad spell could produce an apparent fall on its own; the
+  flat pre-activation event-study estimates argue against a large effect of that kind.
+  [inference]
+  Effects were larger in Manhattan and Brooklyn, at buffers with more violations, and at
+  buffers with more traffic beforehand. [verified] Violations fell 26.5% from the first month
+  to the second and were 47.7% below "baseline" by the fifth. [verified] The text does not say
+  what the baseline is. [verified] Source: Results. Vehicle speeds were not
+  measured. That drivers slowed is therefore inferred from the fall in violations of more than
+  10 mph over the limit. [inference]
+  Pedestrian and cyclist injuries are not reported separately in the main text. [verified]
+  The record says nothing yet about whether the camera protects people walking more or less
+  than people in cars. [open]
+properties:
+  method: before-after
+  effect_value: -5
+  effect_unit: percent change in police-reported collisions per buffer-month, pooled over months 0–6 after activation
+  conditions: |
+    New York City, cameras activated January 2014 to 2023, all in school speed zones; buffers of
+    900 ft diameter around each camera, clipped where they overlap; police-reported collisions,
+    log(1 + count) per buffer-month; Callaway–Sant'Anna estimator against not-yet-treated
+    buffers, 40 monthly cohorts. Camera locations were inferred from ticket addresses. The
+    method is a difference-in-differences with a staggered comparison group, recorded here
+    as before-after because the schema has no closer value. [inference] The robustness tables
+    (COVID, 600 ft buffers, window length, placebo) are in the SI, which was not read.
+    [verified]
+  standing: verified
+links:
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/stagoff-belfort-2025.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
