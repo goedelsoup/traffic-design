@@ -349,7 +349,7 @@ Sorted by: kind, then alphabetically.
 | [volume-to-capacity-ratio.yml](performance-measure/volume-to-capacity-ratio.yml) | performance-measure | Volume-to-capacity ratio | 3 | 3v / 1i / 0o | 0v / 1i / 0o | 23 |
 | [child-pedestrian.yml](road-user-type/child-pedestrian.yml) | road-user-type | Child pedestrian | 7 | 10v / 5i / 2o | 0v / 1i / 0o | 61 |
 | [cyclist.yml](road-user-type/cyclist.yml) | road-user-type | Cyclist | 10 | 9v / 8i / 1o | — | 81 |
-| [driver.yml](road-user-type/driver.yml) | road-user-type | Driver | 8 | 3v / 3i / 0o | 1v / 0i / 0o | 41 |
+| [driver.yml](road-user-type/driver.yml) | road-user-type | Driver | 10 | 5v / 4i / 0o | 1v / 0i / 0o | 53 |
 | [e-bike-rider.yml](road-user-type/e-bike-rider.yml) | road-user-type | E-bike rider | 5 | 12v / 9i / 6o | — | 70 |
 | [e-scooter-rider.yml](road-user-type/e-scooter-rider.yml) | road-user-type | E-scooter rider | 5 | 6v / 5i / 2o | — | 47 |
 | [horse-rider.yml](road-user-type/horse-rider.yml) | road-user-type | Horse rider or handler | 2 | 11v / 5i / 2o | — | 40 |
@@ -373,6 +373,7 @@ Sorted by: kind, then alphabetically.
 | [signalized-intersection-evening-peak.yml](scenario/signalized-intersection-evening-peak.yml) | scenario | Signalized intersection in the evening peak after dark | 10 | 1v / 3i / 2o | — | 45 |
 | [snowy-commuter-footway.yml](scenario/snowy-commuter-footway.yml) | scenario | A city-centre footway through a Nordic winter | 6 | 10v / 6i / 3o | — | 54 |
 | [station-platform-evacuation.yml](scenario/station-platform-evacuation.yml) | scenario | Station platform evacuation | 9 | 1v / 5i / 2o | — | 47 |
+| [automated-driving-system-vehicle.yml](vehicle-type/automated-driving-system-vehicle.yml) | vehicle-type | Automated driving system vehicle | 5 | 8v / 6i / 1o | 0v / 2i / 0o | 44 |
 | [battery-electric-car.yml](vehicle-type/battery-electric-car.yml) | vehicle-type | Battery electric car | 3 | 10v / 2i / 1o | — | 34 |
 | [cargo-bicycle.yml](vehicle-type/cargo-bicycle.yml) | vehicle-type | Cargo bicycle | 3 | 12v / 7i / 2o | 0v / 1i / 0o | 51 |
 | [city-bus.yml](vehicle-type/city-bus.yml) | vehicle-type | City bus | 4 | 8v / 6i / 3o | 0v / 1i / 0o | 47 |
