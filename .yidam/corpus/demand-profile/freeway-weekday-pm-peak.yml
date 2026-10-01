@@ -1,0 +1,40 @@
+class: demand-profile
+label: Freeway weekday evening peak hour
+description: |
+  The busiest hour of a weekday evening in one direction of an urban freeway. Its traffic is
+  drivers of cars and heavy vehicles, with no pedestrians or cyclists. [inference] Freeway
+  demand is spread more evenly through the hour than intersection demand. Across 250 freeway
+  counts from five US states, mostly from 2006, the peak hour factor averaged 0.94, with a
+  median of 0.95. The evening peak averaged 0.95 and the morning peak 0.92. [verified] The
+  factor rose with volume per lane: 0.89 below 500 veh/h/ln, and 0.95 at 1,501–2,000 and above
+  2,000. [verified] The report recommends 0.94 for freeways. [verified] Source:
+  [NCHRP Report 599](../../catalog/nchrp-599.md) pp. 41–43, Table 17.
+  The same report's summary says freeway PHF "did not vary by geographic region, time of day,
+  or metro area size" and keeps the old urban default of 0.92. [verified] Source: p. 4. That
+  contradicts its own chapter, where the morning-to-evening gap and the volume trend are both
+  called consistent. [inference] This node follows the chapter, which shows its data.
+  [inference]
+  At 0.95, the busiest quarter hour carries about 26% of the hour's volume, against 27% at an
+  intersection's 0.92. [inference] An hourly demand therefore reaches a bottleneck's capacity
+  in its peak quarter hour once it exceeds about 95% of that capacity. [inference]
+  Heavy vehicles vary more between states than the HCM's single urban default of 5%. For
+  freeways in areas over 250,000 people, state peak-period means run from 3% to 14%; in the
+  smallest areas they reach 36%. [verified] Source: Table 16, pp. 39–40, and p. 4. HCM
+  analyses assume a driver-population factor of 1.00. The HCM 2000 uses 0.85 where a
+  significant share of drivers are recreational. [verified] Source: pp. 7, 26. That is up to
+  15% less capacity on a road whose drivers do not commute on it. [inference]
+  Arrivals are recorded as random because no upstream signals platoon them. Ramp metering or a
+  nearby interchange could change this. [inference] No hourly volume is recorded, because
+  none of the sources held reports one for a profiled freeway. [verified] Of the 249 counts
+  with a region in Table 17, 154 came from the midwest and southeast and none from the
+  northeast. [inference] How well the factors hold elsewhere is [open].
+properties:
+  period: peak-hour
+  arrival_pattern: random
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: composed-of
+  - target: ../../catalog/nchrp-599.md
+    relationship: cites
+  - target: ../demand-profile.ont.yml
+    relationship: instance-of
