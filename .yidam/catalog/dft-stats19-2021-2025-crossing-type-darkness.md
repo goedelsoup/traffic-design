@@ -53,6 +53,26 @@ in daylight, 32 in darkness; at light crossings 104 and 108.
   448 (30.8%); light crossing, daylight 4,737 with 1,502 (31.7%), darkness 2,158 with 898
   (41.6%).
 
+- **Zebra and light crossings by lighting.** Darkness split into code 4 (lights lit), codes 5
+  and 6 (lights unlit or no lighting) and code 7 (lighting unknown):
+
+  | Crossing | Daylight | Dark, lit | Dark, unlit or none | Dark, unknown |
+  |---|---:|---:|---:|---:|
+  | Zebra, casualties (KSI) | 5,546 (1,295; 23.4%) | 2,152 (620; 28.8%) | 111 (45; 40.5%) | 142 (31; 21.8%) |
+  | Light crossing, casualties (KSI) | 6,743 (2,156; 32.0%) | 2,900 (1,228; 42.3%) | 106 (54; 50.9%) | 131 (43; 32.8%) |
+
+- **By speed limit and lighting, KSI share.** Zebra on 20 mph roads: daylight 471 of 2,106
+  (22.4%), dark and lit 202 of 819 (24.7%), dark and unlit 17 of 37. Zebra on 30 mph roads:
+  803 of 3,381 (23.8%), 401 of 1,293 (31.0%), 27 of 73. Light crossing on 20 mph: 454 of
+  1,519 (29.9%), 282 of 700 (40.3%); on 30 mph: 1,502 of 4,737 (31.7%), 834 of 1,989 (41.9%). These
+  dark-and-lit shares exclude unlit and unknown lighting, so they differ from the all-darkness
+  shares above.
+- **By pedestrian age, KSI share, daylight against all darkness.** Zebra: aged 0–15, 264 of
+  1,367 (19.3%) against 70 of 267 (26.2%); 16–64, 698 of 3,295 (21.2%) against 529 of 1,900
+  (27.8%); 65 and over, 319 of 755 (42.3%) against 93 of 191 (48.7%). Light crossing: 0–15,
+  26.9% against 32.2%; 16–64, 31.4% against 41.3%; 65 and over, 474 of 1,013 (46.8%) against
+  227 of 366 (62.0%). Age is `age_of_casualty`; rows with age missing are left out.
+
 ## Defects noticed
 
 - **No beacon field.** The files say a crossing was a Zebra, not whether its globes were lit,
