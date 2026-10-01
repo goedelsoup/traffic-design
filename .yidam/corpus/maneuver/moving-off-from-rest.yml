@@ -1,0 +1,77 @@
+class: maneuver
+label: Moving off from rest
+description: |
+  A vehicle starting to move from a standstill: away from a stop line, out of a queue, from
+  a kerbside stop or from a parked position. [inference] It is the slowest movement a driver
+  makes, so a pedestrian struck by it is usually hit at walking pace or less. [inference]
+  The danger is what the driver cannot see. Someone who stepped in front of a stopped vehicle
+  while it waited is close to it, below the bonnet line of a tall cab, at the moment it
+  starts. [inference]
+
+  **How many are hurt.** In Great Britain in 2021–2025, police recorded 6,903 pedestrian
+  casualties struck by a vehicle moving off, 74 of them killed. [verified] Source:
+  [STATS19 moving off](../../catalog/dft-stats19-2021-2025-moving-off-pedestrians.md). That is
+  1.1% killed, against 2.0% of all 94,398 pedestrian casualties. [inference]
+
+  **Cars and goods vehicles part ways.** A car moving off struck 5,433 pedestrians and killed
+  25; a car going ahead struck 39,717 and killed 1,035. [verified] That is 0.46% killed
+  against 2.6%, as the lower speed would lead one to expect. [inference] A goods vehicle over
+  3.5 t moving off struck 167 pedestrians and killed 25; going ahead it struck 927 and killed
+  150. [verified] That is 15% against 16%, so for goods vehicles moving off at low speed
+  was about as deadly as going ahead. [inference] Goods vehicles over 3.5 t were 2.4% of the
+  pedestrians struck by a vehicle moving off but 34% of those killed. [inference]
+  Of the 167, 103 were struck by a goods vehicle of 7.5 t or more, and 21 of those died.
+  [verified] That is 20%. [inference] The goods vehicle's front struck first in 95 of the 167,
+  including 19 of the 25 deaths. [verified] A bus or minibus moving off struck 476 and killed
+  11. [verified] That is 2.3%. [inference]
+
+  **Where.** 31 of the 167 struck by a goods vehicle moving off were near a pedestrian light
+  crossing and 27 near a pedestrian phase at traffic signals; 9 were near a zebra and 85 had
+  no crossing facility within 50 m. [verified] So about a third were at signal-controlled
+  places, where vehicles stand at a stop line and people cross in front of them. [inference]
+  None of the 27 struck on the footway or verge died. [verified]
+
+  **Cyclists.** 100 cyclists were hurt in two-vehicle collisions with a goods vehicle over
+  3.5 t moving off, and 3 killed; the front struck first for 51. [verified] A goods vehicle
+  turning left hurt 159 and killed 15. [verified] So for cyclists the goods vehicle's left turn was
+  deadlier than its start. [inference]
+
+  **What this means for a design check.** Where heavy goods vehicles stop at signals in
+  front of a crossing, the hazard is in the first metres after the green, not at speed.
+  [inference] Speed management does not reach it; what might is a stop line set back from
+  the crosswalk or a cab from which the driver can see the ground in front. [inference] The
+  data hold neither, so their effect is [open] in this corpus. Why the goods-vehicle deaths
+  are so high is not recorded either: whether the pedestrians were unseen, run over rather
+  than thrown, or both, is [open].
+properties:
+  maneuver_kind: through
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: performed-by
+    claim_tag: verified
+    source: dft-stats19-2021-2025-moving-off-pedestrians
+  - target: ../design-element/travel-lane.yml
+    relationship: enabled-by
+    claim_tag: inference
+  - target: stop-at-signal.yml
+    relationship: related-to
+  - target: reversing.yml
+    relationship: related-to
+  - target: ../road-user-type/pedestrian.yml
+    relationship: related-to
+  - target: ../road-user-type/cyclist.yml
+    relationship: related-to
+  - target: ../human-factor/pedestrian-impact-tolerance.yml
+    relationship: related-to
+  - target: ../vehicle-type/tractor-semitrailer.yml
+    relationship: related-to
+  - target: ../vehicle-type/city-bus.yml
+    relationship: related-to
+  - target: ../design-element/advance-yield-line.yml
+    relationship: related-to
+  - target: ../design-element/bicycle-box.yml
+    relationship: related-to
+  - target: ../../catalog/dft-stats19-2021-2025-moving-off-pedestrians.md
+    relationship: cites
+  - target: ../maneuver.ont.yml
+    relationship: instance-of
