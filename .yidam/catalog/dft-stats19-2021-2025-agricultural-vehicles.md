@@ -86,7 +86,7 @@ moving vehicle on its offside.
 339 collisions had an agricultural vehicle turning right; 13 were fatal. In 144 of them
 another vehicle was overtaking a moving vehicle on its offside; 9 of those were fatal. The
 overtaking vehicles: car 79, motorcycle over 500cc 40, van 9, motorcycle 125cc and under 7,
-motorcycle over 125cc up to 500cc 5, other 6. The agricultural vehicle's first point of impact
+motorcycle over 125cc up to 500cc 5, motorcycle 50cc and under 1, other 5. The agricultural vehicle's first point of impact
 in those 144: offside 105, front 18, did not impact 10, back 10, nearside 2. Speed limit: 60
 mph 104, 50 mph 22, 40 mph 9, 30 mph 8, 20 mph 1. Those 144 collisions had 190 casualties, 9
 killed; 55 were motorcyclists, 8 of them killed.
