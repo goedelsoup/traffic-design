@@ -20,6 +20,21 @@ description: |
   The other cycle-track estimates Teschke et al. cite range from 0.72 in Montreal to 1.10
   against expected injury rates in Copenhagen. [verified] Whether those differences come from
   design, comparison or method is [open].
+  The Montreal estimate, read directly, pools six two-way tracks against parallel streets with
+  no facility: RR 0.72 (0.60–0.85) per cyclist counted. [verified] Source:
+  [Lusk et al. 2011](../../catalog/lusk-2011.md); see the
+  [finding](../finding/lusk-2011-montreal-cycle-track-injury.yml). Track by track it ranges
+  from 0.32 to 1.18. The two lowest tracks run on streets with far fewer motor-vehicle-occupant
+  injuries than their references (0.09 and 0.22). Of the four on comparably dangerous streets,
+  only one shows a reduction. [verified] So where traffic danger is held roughly equal, the
+  Montreal data show separation alone giving anything from a halving to no change. The
+  ninefold Toronto–Vancouver figure is not reproduced. [inference]
+  One reading fits both studies: a separated track lowers risk mostly by taking cyclists off
+  busy mixed-traffic links, and less by separating them on a street that stays busy. [inference]
+  The Montreal tracks are two-way and lack parking setbacks at intersections, and the authors
+  cite Dutch guidance that one-way tracks "are even safer". [verified] So they may test a weaker
+  form of separation than a one-way, curb-protected track. [inference] Whether that explains the
+  smaller effect is [open].
   Separation at intersections, where the track meets turning traffic, is not covered here.
   Teschke et al. found no significant effect of being at an intersection (OR 0.96). [verified]
 properties:
@@ -33,6 +48,8 @@ links:
   - target: ../design-element/cycle-track.yml
     relationship: acts-on
   - target: ../../catalog/teschke-2012.md
+    relationship: cites
+  - target: ../../catalog/lusk-2011.md
     relationship: cites
   - target: ../mechanism.ont.yml
     relationship: instance-of
