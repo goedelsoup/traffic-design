@@ -30,11 +30,25 @@ description: |
   kerb would shorten and flatten the ramp is [open]: no source read measures kerb height at
   stops against ramp slope or boarding time. See [kerb height](../design-parameter/kerb-height.yml)
   and the [wheelchair user](../road-user-type/wheelchair-user.yml).
+  Where a protected cycle track runs along the street, the stop must also decide where the
+  track goes. One national guidance pauses new designs in which passengers board straight
+  from the track, and prefers a bypass behind an island at least 2.5 m wide, 3.5 m desired.
+  [verified] Source: [Floating bus stops provision and design](../../catalog/dft-2026-floating-bus-stops.md),
+  Pause on new installations; Design process step 1. Its desired widths for footway, island
+  and one-way track sum to 7.5 m beside the bus, 5.5 m at the minima. [inference] Every
+  passenger reaching the island from the footway then crosses the track on foot; see the
+  [cyclist–bus passenger conflict](../interaction/cyclist-bus-passenger-conflict-at-floating-bus-stop.yml).
+  [inference]
 properties:
   facility_type: segment
   setting: urban
 links:
+  - target: ../design-element/cycle-track.yml
+    relationship: composed-of
+    claim_tag: inference
   - target: ../../catalog/lim-2021-wheeled-mobility-transit.md
+    relationship: cites
+  - target: ../../catalog/dft-2026-floating-bus-stops.md
     relationship: cites
   - target: ../facility.ont.yml
     relationship: instance-of
