@@ -1,0 +1,68 @@
+class: behavior
+label: Cycling on the footway
+description: |
+  A rider choosing the footway over the carriageway, on a footway not marked for shared use.
+  [inference] It is a choice of where to ride within the street, made where the carriageway
+  feels unsafe or the footway is quicker. [inference] No source read here measures how much
+  riding happens on footways or why. [open]
+
+  **Who rides there.** British police records for 2021–2025 place 3,040 injury-collision pedal
+  cycles on the footway, against 59,509 on the main carriageway. [verified] Source:
+  [STATS19 pedal cycles on the footway](../../catalog/dft-stats19-2021-2025-pedal-cycles-on-footway.md).
+  Of footway riders of known age, 29.9% were under 16, against 11.8% on the carriageway.
+  [verified] Children are thus over-represented among footway riders who crash, by about 2.5
+  times. [inference] It fits a choice made by riders who, or whose parents, judge the
+  carriageway too dangerous. [inference] The data cannot show the motive. [open]
+
+  **Whom it endangers.** In 15.0% of footway-cycle collisions the cycle was the only vehicle and
+  a pedestrian was hurt, against 2.1% on the carriageway. [verified] 406 of the 470
+  pedestrians hurt by a footway cycle alone were themselves on the footway or verge. [verified]
+  A third of the pedestrians hurt in footway-cycle collisions were killed or seriously injured
+  (33.9%), the same share as with carriageway cycles (34.0%). [verified] Of those hurt by a
+  footway cycle alone, with known age, 93 of 458 were under 16 and 107 were over 65. [verified]
+  That is about 20% and 23%. [inference]
+  So moving riders off the carriageway moves part of the risk onto people walking, who include
+  the [older pedestrian](../road-user-type/older-pedestrian.yml). [inference]
+
+  **Where riders are hit.** Most footway-cycle collisions still involved a motor vehicle: 75.8%
+  had two vehicles, and in 78.7% of those the other was a car. [verified] The other vehicle was
+  reversing in 6.0% of them, against 1.2% for carriageway cycles. [verified] It was entering the
+  main road in 15.5%, against 8.2%. [verified] It was turning left in 14.4%, against 10.1%.
+  [verified] It was turning right less often, 10.9% against 18.7%. [verified]
+  Those are the movements that cross a footway: reversing off a driveway, nosing out of a side
+  road, and turning across the kerb line. [inference] A driver making them looks for traffic in
+  the carriageway, and a cycle on the footway arrives at a speed and from a place that walking
+  traffic does not. [inference]
+  Rider casualties from footway collisions were killed or seriously injured slightly less often
+  than those on the carriageway: 25.0% against 27.6%. [verified] 22 footway riders died over
+  five years. [verified]
+
+  **What the data cannot say.** There is no exposure. Nothing counts footway kilometres ridden,
+  so none of this is a risk rate. [verified] Location is unknown for 15% of cycles, more than
+  four times the footway count. [verified] Source: catalog defects. A footway ride that ends in
+  no injury, or in a fall with no one reporting it, is absent. [verified]
+  Whether a separated [cycle track](../design-element/cycle-track.yml) draws riders off the
+  footway is [open]. After a [shared lane marking](../control-device/shared-lane-marking.yml)
+  went in on one Californian street, sidewalk riding rose at one of two count sites. [verified]
+  Source: [Sami et al. 2026](../../catalog/sami-2026-sharrows-santa-ana.md) Tables 1–2.
+properties:
+  behavior_kind: route-choice
+links:
+  - target: ../road-user-type/cyclist.yml
+    relationship: exhibited-by
+  - target: ../design-element/footway.yml
+    relationship: related-to
+  - target: ../road-user-type/pedestrian.yml
+    relationship: related-to
+  - target: ../road-user-type/older-pedestrian.yml
+    relationship: related-to
+  - target: ../design-element/cycle-track.yml
+    relationship: related-to
+  - target: ../control-device/shared-lane-marking.yml
+    relationship: related-to
+  - target: ../../catalog/dft-stats19-2021-2025-pedal-cycles-on-footway.md
+    relationship: cites
+  - target: ../../catalog/sami-2026-sharrows-santa-ana.md
+    relationship: cites
+  - target: ../behavior.ont.yml
+    relationship: instance-of
