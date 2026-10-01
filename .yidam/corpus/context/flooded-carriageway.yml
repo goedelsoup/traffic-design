@@ -1,0 +1,44 @@
+class: context
+label: Flooded carriageway
+description: |
+  Standing water deep enough to cover the running surface, rather than a film of rain on it.
+  A tyre can lose contact with the road, and a driver cannot see how deep the water is or what
+  lies under it. [inference] It is held apart from the [wet surface](wet-surface.yml) because
+  its crash record differs in kind, not only in degree. [inference]
+  In Great Britain, 2021–2025, police recorded 788 injury collisions on a surface coded "Flood
+  over 3cm. deep", against 120,572 on a wet or damp one. [verified] Source:
+  [STATS19 flooded surface](../../catalog/dft-stats19-2021-2025-flooded-surface.md). Of the
+  vehicles in flood collisions, 42.9% skidded and 43.2% left the carriageway; for wet surfaces
+  the shares were 11.0% and 13.9%, for dry ones 5.7% and 9.1%. [verified] One vehicle was
+  involved in 60.7% of flood collisions, against 33.2% on wet roads. [verified] So a flood
+  crash is most often a lone vehicle losing control and running off the road. [inference]
+  Of flood collisions, 78.4% were rural, against 38.4% of wet ones. [verified] And 67.3% were under a 60 or 70 mph limit,
+  against 22.5%. [verified] Their killed-or-serious share was higher overall, 27.3% against
+  25.4% wet and 24.3% dry. [verified] Within rural roads at 60 or 70 mph it was lower, 28.4%
+  against 30.3% wet and 33.3% dry. [verified] That fits an overall excess that comes from
+  where floods happen rather than from a flood making a given crash worse. [inference] Drivers may also slow for
+  visible water, which would soften a crash. [inference] No speed was recorded to test that.
+  [open]
+  The surface code is all that is kept; depth, the length of the flooded stretch and how fast
+  vehicles entered it are not in the data, nor is any count of how often floods occur. [verified]
+  Whether a flood is more dangerous per kilometre driven than a wet road therefore cannot be
+  read from these figures. [open]
+properties:
+  context_kind: surface-condition
+links:
+  - target: ../facility/two-lane-rural-road.yml
+    relationship: conditions
+    claim_tag: inference
+  - target: ../behavior/speed-choice.yml
+    relationship: conditions
+    claim_tag: inference
+  - target: wet-surface.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: precipitation.yml
+    relationship: related-to
+    claim_tag: verified
+  - target: ../../catalog/dft-stats19-2021-2025-flooded-surface.md
+    relationship: cites
+  - target: ../context.ont.yml
+    relationship: instance-of
