@@ -8,11 +8,20 @@ description: |
   [Hu, Monfort and Cicchino](../../catalog/hu-monfort-cicchino-2023.md).
   It is conditional on a crash having happened, so it measures severity, not frequency. It
   pairs with crash frequency to give expected deaths. [inference]
+  Some studies stop short of death and count severe injury instead, such as an Injury Severity
+  Score of 15 or more. Ryu et al. used that among child pedestrians reaching emergency
+  departments in Korea. [verified] Source: [Ryu et al. 2025](../../catalog/ryu-2025.md) Methods;
+  see [that finding](../finding/ryu-2025-korea-child-pedestrian-severity.yml). Such a share is
+  also conditional on a crash, and on reaching hospital, so it belongs with this measure.
+  [inference] It is not a fatality risk, and the two cannot be converted into each other
+  without a source. [inference]
 properties:
   measure_family: safety-outcome
   unit: probability of death per pedestrian struck
   better_when: lower
 links:
+  - target: ../../catalog/ryu-2025.md
+    relationship: cites
   - target: ../interaction/turning-vehicle-pedestrian-conflict.yml
     relationship: measures
     claim_tag: inference
