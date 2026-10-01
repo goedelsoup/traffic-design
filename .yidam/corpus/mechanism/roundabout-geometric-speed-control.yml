@@ -1,0 +1,39 @@
+class: mechanism
+label: Entry geometry holds roundabout speeds down
+description: |
+  The roundabout controls speed by geometry. The entry path radius bounds how fast a vehicle can
+  enter, and the guide's maximum recommended entering design speed at single-lane entries is
+  25 mph (40 km/h). "Low
+  speed on entry reduces crash frequency and severity and helps to reduce speeds throughout
+  the roundabout." [verified] Source: [NCHRP Research Report 1043](../../catalog/nchrp-1043.md) §9.4.
+  Fastest-path speeds "are higher than the average speeds exhibited at a roundabout because
+  drivers react to other vehicles and traffic control devices". NCHRP Report 572 found that
+  they "can reasonably represent anticipated 85th-percentile speeds for free-flowing
+  vehicles". [verified] Source: §9.4.1, reporting NCHRP 572, which was not read.
+  The same raised edges are what a driver strikes who does not slow. 85% of US roundabout
+  fatal crashes in 2005–2013 involved a fixed object and 76% the curb, against 11% fixed-object
+  fatal crashes at other intersections. Speed was cited in 57% and impaired driving in 52%.
+  [verified] Source: Exhibit 7.13, reporting Steyn et al., which was not read.
+  The geometry turns a would-be crossing collision into a single-vehicle crash for drivers it
+  fails to slow. Those crashes are fewer but concentrated among speeding, impaired and
+  motorcycle riders. [inference] The 46 fatal crashes are counts, not rates per entering
+  vehicle, so they do not show that roundabouts are more dangerous for such drivers. [inference]
+properties:
+  pathway: |
+    A small entry path radius requires more lateral acceleration at a given speed → drivers
+    slow before and through the entry → lower speeds at every conflict point → fewer crashes,
+    and less severe ones. [inference] The design relation that turns the radius into a speed is
+    [the fastest-path model](../model/fastest-path-speed-radius.yml). [verified] That it
+    predicts the 85th-percentile free-flow speed comes from NCHRP 572 as reported, and is
+    [inference] here.
+  direction_of_effect: decreases
+  standing: inference
+links:
+  - target: ../design-parameter/entry-path-radius.yml
+    relationship: acts-on
+  - target: ../behavior/speed-choice.yml
+    relationship: produces
+  - target: ../../catalog/nchrp-1043.md
+    relationship: cites
+  - target: ../mechanism.ont.yml
+    relationship: instance-of

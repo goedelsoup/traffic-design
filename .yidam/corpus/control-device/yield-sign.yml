@@ -1,0 +1,19 @@
+class: control-device
+label: Yield sign
+description: |
+  The regulatory sign that assigns right of way to the other stream without requiring a stop.
+  [inference] At a roundabout it stands at each entrance, "the yield sign (R1-2) at the
+  roundabout entrance", and is sometimes preceded by a "Yield ahead" sign (W3-2). [verified]
+  Source: [NCHRP Research Report 1043](../../catalog/nchrp-1043.md) §12.2.1.
+  The sign states the rule. The entry geometry is what slows the driver enough to obey it.
+  [inference]
+properties:
+  device_kind: sign
+  modality: visual
+links:
+  - target: ../control-scheme/yield-on-entry.yml
+    relationship: communicates
+  - target: ../../catalog/nchrp-1043.md
+    relationship: cites
+  - target: ../control-device.ont.yml
+    relationship: instance-of

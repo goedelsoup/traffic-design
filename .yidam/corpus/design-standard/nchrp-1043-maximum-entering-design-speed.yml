@@ -1,0 +1,25 @@
+class: design-standard
+label: NCHRP 1043 maximum entering design speed
+description: |
+  The guide's recommended ceiling on entering speed, set through the fastest path. "The
+  maximum recommended entering design speeds (based on a theoretical fastest path)" are:
+  - 25 mph (40 km/h) at all single-lane roundabouts, an R1 of about 175 ft (52 m) at e = +0.02;
+  - 30 mph (48 km/h) at multilane entry and exit paths, an R1 of about 280 ft (85 m).
+  [verified] Source: [NCHRP Research Report 1043](../../catalog/nchrp-1043.md) §9.4.
+  The rationale given is that "Low speed on entry reduces crash frequency and severity and
+  helps to reduce speeds throughout the roundabout". [verified]
+  The guide is not a regulation. It is a research report that replaces NCHRP Report 672 as
+  the US national guide, and states adopt it or not. [inference]
+properties:
+  document: NCHRP Research Report 1043, Guide for Roundabouts (2023)
+  clause: §9.4, Exhibit 9.2
+  force: recommended
+links:
+  - target: ../design-parameter/entry-path-radius.yml
+    relationship: prescribes
+  - target: ../jurisdiction/united-states.yml
+    relationship: applies-in
+  - target: ../../catalog/nchrp-1043.md
+    relationship: cites
+  - target: ../design-standard.ont.yml
+    relationship: instance-of

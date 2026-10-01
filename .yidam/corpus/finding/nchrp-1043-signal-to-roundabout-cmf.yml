@@ -1,0 +1,47 @@
+class: finding
+label: Converting a signalized intersection to a roundabout cuts injury crashes by roughly 55–80%, but not all crashes in urban settings
+description: |
+  NCHRP Research Report 1043 tabulates CMFs for converting a signalized intersection to a
+  single- or two-lane roundabout. [verified] Source: [NCHRP Research Report 1043](../../catalog/nchrp-1043.md)
+  Exhibit 7.15. The rows give all crashes, then injury crashes.
+  - All settings, HSM: 0.52 and 0.22.
+  - All settings, Gross et al.: 0.79 and 0.34.
+  - Urban, HSM: 0.99 and 0.40.
+  - Urban, Gross et al.: 1.15 and 0.45.
+  - Suburban, Gross et al.: 0.58 and 0.26.
+  - 4-approach, Gross et al.: 0.76 and 0.34.
+  - 3-approach, Gross et al.: 1.07 and 0.37.
+  - Single-lane only, Gross et al.: 0.74 and 0.45.
+  - Two-lane only, suburban, HSM: 0.33 for all crashes, with no injury value.
+  [verified]
+  Every injury CMF is between 0.22 and 0.45. All-crash CMFs reach 1 or more in urban and
+  three-leg conversions. In those settings the roundabout trades severity for frequency: about
+  as many crashes, or more, but far fewer injuries. [inference] The CMFs are reported second
+  hand. The underlying studies, and the standard errors the guide says every CMF carries, were
+  not read. [verified]
+properties:
+  method: before-after
+  effect_value: 0.22
+  effect_unit: crash modification factor, injury crashes, all settings (HSM row)
+  conditions: |
+    US conversions of signalized intersections to single- or two-lane roundabouts, as reported
+    from the HSM, Part D, and Gross, Persaud and Lyon (FHWA-SA-10-032). [verified] The method
+    is set to before-after because a CMF for a conversion is normally estimated that way; the
+    guide does not describe the study designs. [inference]
+  standing: verified
+links:
+  - target: ../mechanism/roundabout-geometric-speed-control.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../mechanism/roundabout-conflict-point-reduction.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../performance-measure/intersection-crash-frequency.yml
+    relationship: quantifies
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+    claim_tag: inference
+  - target: ../../catalog/nchrp-1043.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

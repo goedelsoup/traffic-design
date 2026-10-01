@@ -1,0 +1,40 @@
+class: finding
+label: Converting an all-way stop-controlled intersection to a roundabout shows no crash reduction
+description: |
+  The HSM CMF for converting an all-way stop-controlled intersection to a single- or two-lane
+  roundabout is 1.03 for all crashes. No injury CMF is given. "For the conversions from AWSC,
+  there is no apparent safety performance effect." [verified] Source:
+  [NCHRP Research Report 1043](../../catalog/nchrp-1043.md) Exhibit 7.15 and §7.4.
+  The guide counts the same 32 vehicle conflict points at a stop-controlled intersection as at a
+  signalized one. [verified] So the conversion removes 24 conflict points and changes nothing
+  measurable. [inference]
+  That contradicts the conflict-point reduction as a mechanism in its own right. It fits the
+  speed mechanism: at an all-way stop, every vehicle already stops before entering, so the
+  roundabout has no speed to take away. [inference] Without an injury CMF, a shift in severity
+  cannot be ruled out. [open]
+properties:
+  method: before-after
+  effect_value: 1.03
+  effect_unit: crash modification factor, all crashes, all settings (HSM row)
+  conditions: |
+    US conversions of all-way stop-controlled intersections to single- or two-lane
+    roundabouts, as reported from the HSM, Part D. [verified] The method is set to
+    before-after because a conversion CMF is normally estimated that way; the guide does not
+    describe the study design. [inference]
+  standing: verified
+links:
+  - target: ../mechanism/roundabout-conflict-point-reduction.yml
+    relationship: contradicts
+    claim_tag: inference
+  - target: ../mechanism/roundabout-geometric-speed-control.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../performance-measure/intersection-crash-frequency.yml
+    relationship: quantifies
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+    claim_tag: inference
+  - target: ../../catalog/nchrp-1043.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

@@ -1,0 +1,23 @@
+class: control-scheme
+label: Yield on entry
+description: |
+  The roundabout's priority rule: every approach yields to traffic already circulating. "Each
+  approach must yield to circulating traffic, regardless of whether the approach is a local
+  street or major arterial." [verified] Source:
+  [NCHRP Research Report 1043](../../catalog/nchrp-1043.md) §2.4.2.
+  It replaces the alternation of a signal with gap acceptance at each entry. [inference] Under
+  it, the guide counts no vehicle–pedestrian conflict in which the driver must also look for a
+  gap at the same time. All 8 at a four-leg roundabout are "Uncontrolled with no driver gap
+  seeking". [verified] Source: Exhibit 7.11.
+properties:
+  control_type: yield-control
+  right_of_way: |
+    "Entering vehicles must yield to any circulating traffic coming from the left before
+    entering the circulatory roadway." [verified] Source: Exhibit 2.2 (right-hand traffic).
+links:
+  - target: ../control-device/yield-sign.yml
+    relationship: communicated-by
+  - target: ../../catalog/nchrp-1043.md
+    relationship: cites
+  - target: ../control-scheme.ont.yml
+    relationship: instance-of

@@ -1,0 +1,33 @@
+class: mechanism
+label: The central island removes high-speed-difference conflicts
+description: |
+  Converting a single-lane four-leg intersection into a roundabout reduces the motor-vehicle
+  conflict points from 32 to 8. It leaves none of the 16 crossing or 8 merging conflicts "with
+  relatively large differences in velocity", and the 8 that remain are at similar velocities.
+  [verified] Source: [NCHRP Research Report 1043](../../catalog/nchrp-1043.md) Exhibit 7.4.
+  Vehicle–pedestrian conflict points fall from 24 to 8. [verified] Source: Exhibit 7.11.
+  The guide links this to severity: "Lower relative velocities result in less severe
+  crashes", with injury-crash reductions of up to 87% against two-way stop control and 78%
+  against signals. [verified]
+  A conflict-point count is not a crash model. All-way stop control has the same 32 conflict
+  points, yet converting it to a roundabout shows "no apparent safety performance effect".
+  [verified] Removing conflict points therefore explains the gain only together with speed.
+  Where approach speeds are already low, fewer conflict points buys little. [inference]
+properties:
+  pathway: |
+    The central island deflects every path around it → left turns no longer cross opposing
+    flow, and no two streams meet at a right angle → the conflicts that remain are merges at a
+    shallow angle and similar speeds → a crash, when one happens, involves a lower relative
+    velocity → fewer injuries. [inference] The conflict-point counts are [verified]. That
+    they drive the crash reduction, separately from lower speed, is [inference].
+  direction_of_effect: decreases
+  standing: inference
+links:
+  - target: ../design-element/central-island.yml
+    relationship: acts-on
+  - target: ../control-scheme/yield-on-entry.yml
+    relationship: acts-on
+  - target: ../../catalog/nchrp-1043.md
+    relationship: cites
+  - target: ../mechanism.ont.yml
+    relationship: instance-of

@@ -1,0 +1,23 @@
+class: design-parameter
+label: Roundabout entry path radius (R1)
+description: |
+  "R1 is the roundabout entry path radius": the radius of the fastest path a passenger vehicle
+  can take through the entry, constrained only by the raised features. [verified] Source:
+  [NCHRP Research Report 1043](../../catalog/nchrp-1043.md) §9.4 and §9.4.1.
+  It is not a dimension drawn on the plan. It is constructed from the plan by drawing that
+  path, so the curb, splitter island and central island set it together. [inference]
+  The guide's recommended maximum entering design speeds translate, at e = +0.02, into an R1 of
+  about 52 m (175 ft) for single-lane entries and about 85 m (280 ft) for multilane entries.
+  [verified] Those are upper limits, not a typical range, so no typical range is given here.
+  [inference]
+properties:
+  symbol: R1
+  unit: m
+  quantity_kind: radius
+links:
+  - target: ../design-element/roundabout-entry.yml
+    relationship: parameter-of
+  - target: ../../catalog/nchrp-1043.md
+    relationship: cites
+  - target: ../design-parameter.ont.yml
+    relationship: instance-of

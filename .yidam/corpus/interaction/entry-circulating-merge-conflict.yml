@@ -1,0 +1,29 @@
+class: interaction
+label: Entry–circulating merge conflict
+description: |
+  An entering vehicle and a circulating vehicle meeting where the entry joins the circulatory
+  roadway. At a single-lane four-leg roundabout, the 16 crossing and 8 merging conflicts of an
+  ordinary intersection "reduce to 4 crossing or merging conflicts with similar velocities".
+  [verified] Source: [NCHRP Research Report 1043](../../catalog/nchrp-1043.md) §7.2.1, Exhibit 7.4.
+  These four are this interaction, one per entry. [inference] The guide's argument is that
+  conflicts at similar velocities are less severe than crossing conflicts at large velocity
+  differences: "Lower relative velocities result in less severe crashes." [verified] The
+  paths also meet at a shallow angle rather than a right angle. [inference] At US roundabouts, rear-end crashes are 29.7% of fatal and injury crashes and
+  right-angle crashes 11.0%. [verified] Source: Exhibit 7.12. Which of these happen at the
+  entry, and so belong to this conflict, the guide does not break out. [open]
+properties:
+  interaction_type: merging
+  is_conflict: "yes"
+links:
+  - target: ../maneuver/roundabout-entry-merge.yml
+    relationship: between
+  - target: ../maneuver/roundabout-circulation.yml
+    relationship: between
+  - target: ../design-element/roundabout-entry.yml
+    relationship: located-at
+  - target: ../design-element/circulatory-roadway.yml
+    relationship: located-at
+  - target: ../../catalog/nchrp-1043.md
+    relationship: cites
+  - target: ../interaction.ont.yml
+    relationship: instance-of

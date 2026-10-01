@@ -1,0 +1,25 @@
+class: performance-measure
+label: Intersection crash frequency
+description: |
+  The number of reported crashes at an intersection per year, counted at all severities or for
+  injury crashes alone. The effect of converting the intersection to another form is given as a
+  crash modification factor. "A CMF represents the expected change in crashes with
+  implementation of a treatment". A CMF of 0.7 is a 30% reduction. [verified] Source:
+  [NCHRP Research Report 1043](../../catalog/nchrp-1043.md) §7.4.
+  A whole-intersection count measures all its conflicts at once, so it measures any one of
+  them only in part. [inference] At roundabouts, injury and all-crash CMFs diverge sharply:
+  the guide finds "Roundabouts reduce injury crashes more dramatically than various
+  combinations of all crash severities". [verified] The two severities have to be read
+  separately. [inference]
+properties:
+  measure_family: safety-outcome
+  unit: crashes per site-year
+  better_when: lower
+links:
+  - target: ../interaction/entry-circulating-merge-conflict.yml
+    relationship: measures
+    claim_tag: inference
+  - target: ../../catalog/nchrp-1043.md
+    relationship: cites
+  - target: ../performance-measure.ont.yml
+    relationship: instance-of

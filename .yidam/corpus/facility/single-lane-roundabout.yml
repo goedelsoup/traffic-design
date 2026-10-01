@@ -1,0 +1,32 @@
+class: facility
+label: Single-lane four-leg roundabout
+description: |
+  A circular intersection with one entry lane per approach, in which traffic circulates
+  around a central island and "entering traffic must yield to circulating traffic".
+  [verified] Source: [NCHRP Research Report 1043](../../catalog/nchrp-1043.md) §1.
+  The guide says roundabouts "are designed to control motor vehicle speeds throughout the
+  roundabout, typically 15 mph to 25 mph (24 km/h to 40 km/h)". It counts 8 conflict points
+  among motor vehicles at a single-lane four-leg roundabout, against 32 at a single-lane
+  four-leg stop-controlled or signalized intersection. [verified]
+  Its behavior therefore rests on two levers that ordinary intersections lack. Geometry, not a
+  signal, sets the speed, and the remaining vehicle conflicts are merges at similar speeds.
+  [inference] Every approach yields, so the major road gets no priority, which the guide notes
+  "may result in more delay to the major movements". [verified]
+  The setting is left unset, because the guide's claims about the form are not tied to a
+  setting. [inference] Its crash factors do differ by setting. [verified] Source: Exhibit 7.15.
+properties:
+  facility_type: roundabout
+  leg_count: 4
+links:
+  - target: ../design-element/central-island.yml
+    relationship: composed-of
+  - target: ../design-element/roundabout-entry.yml
+    relationship: composed-of
+  - target: ../design-element/circulatory-roadway.yml
+    relationship: composed-of
+  - target: ../control-scheme/yield-on-entry.yml
+    relationship: governed-by
+  - target: ../../catalog/nchrp-1043.md
+    relationship: cites
+  - target: ../facility.ont.yml
+    relationship: instance-of

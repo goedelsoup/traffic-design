@@ -1,0 +1,47 @@
+class: finding
+label: Converting a two-way stop-controlled intersection to a roundabout cuts injury crashes by about 80%
+description: |
+  NCHRP Research Report 1043 gives HSM CMFs for converting a two-way stop-controlled
+  intersection to a roundabout. [verified] Source: [NCHRP Research Report 1043](../../catalog/nchrp-1043.md)
+  Exhibit 7.15. The rows give all crashes, then injury crashes.
+  - Single- or two-lane roundabout, all settings: 0.56 and 0.18.
+  - Single-lane, rural: 0.29 and 0.13.
+  - Single-lane, suburban: 0.22 and 0.22.
+  - Single-lane, urban: 0.61 and 0.22.
+  - Two-lane, suburban: 0.81 and 0.32.
+  - Two-lane, urban: 0.88, with no injury value.
+  [verified]
+  The guide reads these as: "The safety benefit is greater for single-lane roundabouts than for
+  two-lane configurations for urban and suburban roundabouts that were previously TWSC". It
+  also says rural sites, all single-lane, gained more than urban and suburban ones. [verified]
+  The larger single-lane benefit is consistent with entry speed. Multilane entries are
+  designed for 30 mph rather than 25, and a two-lane entry adds lane-change conflicts. [inference]
+properties:
+  method: before-after
+  effect_value: 0.18
+  effect_unit: crash modification factor, injury crashes, all settings (HSM row)
+  conditions: |
+    US conversions of two-way stop-controlled intersections to single- or two-lane
+    roundabouts, as reported from the HSM, Part D. [verified] The method is set to
+    before-after because a conversion CMF is normally estimated that way; the guide does not
+    describe the study designs. [inference]
+  standing: verified
+links:
+  - target: ../mechanism/roundabout-geometric-speed-control.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../mechanism/roundabout-conflict-point-reduction.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../performance-measure/intersection-crash-frequency.yml
+    relationship: quantifies
+  - target: ../facility/single-lane-roundabout.yml
+    relationship: observed-at
+    claim_tag: inference
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+    claim_tag: inference
+  - target: ../../catalog/nchrp-1043.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
