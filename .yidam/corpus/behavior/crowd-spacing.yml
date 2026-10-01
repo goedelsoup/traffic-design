@@ -8,6 +8,13 @@ description: |
   [verified] The authors attribute this to step length and a safety margin that both shrink
   with speed. At high density they observed lock-step marching and staggered foot placement.
   [verified] Source: [Seyfried et al. 2005](../../catalog/seyfried-2005.md).
+  On a station stair, spacing is anisotropic. When the stair is sparsely used, the nearest
+  neighbour is most often beside a walker at about 0.9 m, with more than 2.5 m left ahead. As
+  density rises, the mean nearest-neighbour distance approaches about 0.6 m, two treads.
+  [verified] Speed did not depend on how close a neighbour beside was. It fell once the person
+  ahead came closer than about 1.5 m. [verified] Source:
+  [Pouw et al. 2024](../../catalog/pouw-2024-stairways.md) pp.15–16. On a stair, the tread
+  length may set the shortest gap people accept. [inference]
 properties:
   behavior_kind: spacing
 links:
@@ -18,6 +25,8 @@ links:
   - target: ../context/emergency-evacuation.yml
     relationship: modulated-by
   - target: ../../catalog/seyfried-2005.md
+    relationship: cites
+  - target: ../../catalog/pouw-2024-stairways.md
     relationship: cites
   - target: ../behavior.ont.yml
     relationship: instance-of

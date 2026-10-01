@@ -1,15 +1,31 @@
 class: design-element
 label: Egress stair
 description: |
-  A stair forming part of a required exit route from an enclosed space. [inference] Flow per
-  unit width on a stair is lower than on level ground, and descending crowds slow sharply at
-  the transition from the floor to the stair, so the stair is usually the governing bottleneck
-  of an egress route. [inference]
+  A stair forming part of a required exit route from an enclosed space. [inference]
+  People move markedly more slowly on a stair than on level ground. On an everyday station
+  stair, unhindered descent averaged 0.73 m/s with a mode of 0.58, against a level-platform
+  mean of 1.02 and mode of 1.23. [verified] Source: [Pouw et al. 2024](../../catalog/pouw-2024-stairways.md). In fire
+  drills in 14 US buildings, descent averaged 0.44 ± 0.19 m/s over flights and landings.
+  [verified] Source: [NIST TN 1839](../../catalog/nist-tn-1839.md) Table 5. Descent is thus
+  about 0.5–0.7 times level speed in free stream, depending on whether modes or means are
+  compared, and lower in drills. [inference]
+  Because people move more slowly here, the stair is usually the governing bottleneck of an
+  egress route. [inference] But in the NIST drills no queue formed at the stair exits, and exit
+  flow followed how many people used the stair and how far they travelled. [verified] So in
+  those buildings the stair's descent time, not its exit capacity, set the pace. [inference]
+  Flow per unit width on a stair under a standing queue is not held here. It is [open] whether
+  it is lower than on level ground, and by how much.
+  Geometry matters beyond width. The NIST stairs with steeper risers (up to 198 mm) and deeper
+  treads (up to 305 mm) gave higher flows. [verified] NIST TN 1839 p.125.
 properties:
   element_kind: vertical-circulation
   primary_function: carry evacuating occupants between levels
 links:
   - target: ../design-parameter/stair-effective-width.yml
     relationship: has-parameter
+  - target: ../../catalog/pouw-2024-stairways.md
+    relationship: cites
+  - target: ../../catalog/nist-tn-1839.md
+    relationship: cites
   - target: ../design-element.ont.yml
     relationship: instance-of

@@ -1,0 +1,37 @@
+class: finding
+label: NIST TN 1839 — fire-drill stair descent averaged 0.44 m/s
+description: |
+  NIST observed 5244 people descending 30 stairs in fire drills in 14 US buildings. Their mean
+  overall speed was 0.44 ± 0.19 m/s, median 0.47 and range 0.07–1.7. Peak density on landings
+  averaged 1.87 ± 0.16 persons/m². [verified] Source:
+  [NIST TN 1839](../../catalog/nist-tn-1839.md) Table 5. Stairs with mainly able-bodied
+  evacuees averaged 0.45 ± 0.18 m/s. The two buildings with mainly mobility-impaired evacuees
+  averaged 0.28 ± 0.17 m/s. [verified] Table 6. The authors place the speeds "quite similar to
+  the 'optimum' or 'moderate' movement speed of Fruin". They found no support for concerns that
+  evacuation speeds are slowing. [verified] p.76.
+  The 0.44 m/s is about 43 % of the 1.02 m/s mean that Pouw et al. measured on a level station
+  platform. [inference] The two come from different settings and definitions; see
+  [stair travel speed](../performance-measure/stair-travel-speed.yml).
+  The speeds include landings and were taken at whatever density each stair reached, so this
+  is a typical drill speed, not a free-flow speed. [inference]
+properties:
+  method: naturalistic
+  effect_value: 0.44
+  effect_unit: m/s, mean overall descent speed (harmonic mean over flights and landings), ± 0.19
+  conditions: |
+    Fire drills, not real emergencies; 11 office and 3 residential
+    buildings, 6–62 stories; 30 stairs, 173 camera positions; density counted on landings as
+    the people a person sees on entering one. [verified] The authors call for research on how
+    drills differ from real fires. [verified]
+  standing: verified
+links:
+  - target: ../performance-measure/stair-travel-speed.yml
+    relationship: quantifies
+  - target: ../performance-measure/pedestrian-density.yml
+    relationship: quantifies
+  - target: ../../catalog/nist-tn-1839.md
+    relationship: cites
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../finding.ont.yml
+    relationship: instance-of

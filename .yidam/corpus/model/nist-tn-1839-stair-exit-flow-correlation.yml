@@ -1,0 +1,28 @@
+class: model
+label: NIST TN 1839 stair exit-flow correlation
+description: |
+  A power-law regression of a stair's mean exit flow on the number of people using it and the
+  longest distance travelled in it. It was fitted to fire-drill data from US office-building
+  stairs. [verified] Source: [NIST TN 1839](../../catalog/nist-tn-1839.md) Section 5.3.
+  It describes how quickly people reached the exit of stairs that did not queue. It is not a
+  capacity model, and it should not be used to predict a stair under a standing queue.
+  [inference] The fit is in-sample. No test against other buildings is reported in the
+  sections read. [verified]
+properties:
+  model_family: statistical
+  formulation: |
+    Fave = 0.42 (Ptotal / Dexit)^(1/3), R² 0.88. Fave is the mean exit flow of the middle 90 %
+    of evacuees in persons/s, Ptotal is stair population and Dexit is maximum distance
+    travelled. [verified] With N identical floors of population Pf and travel distance Df, the
+    exit time of the middle 90 % is T = 2.4 N Pf^(2/3) Df^(1/3). [verified] The first and last 5 %
+    add on average about a fifth of total time each. [verified]
+links:
+  - target: ../performance-measure/stair-exit-flow.yml
+    relationship: predicts
+  - target: ../finding/nist-tn-1839-stair-exit-flow.yml
+    relationship: validated-by
+    claim_tag: inference
+  - target: ../../catalog/nist-tn-1839.md
+    relationship: cites
+  - target: ../model.ont.yml
+    relationship: instance-of

@@ -1,0 +1,36 @@
+class: finding
+label: Pouw et al. — free-stream stair descent at 0.73 m/s mean, 0.58 mode
+description: |
+  On a 3.2 m staircase at Eindhoven Central Station, people descending unhindered averaged
+  about 0.73 m/s, with a mode of about 0.58 m/s. Ascending, the mean was 0.63 and the mode 0.48.
+  On the level platform the mean was 1.02 and the mode 1.23. [verified] Source:
+  [Pouw et al. 2024](../../catalog/pouw-2024-stairways.md) p.12. The stair distributions have
+  a long right tail of fast walkers. A two-Gaussian fit for descent gives 35 % slow walkers at
+  0.58 ± 0.1 m/s and 65 % fast walkers at 0.8 ± 0.27. [verified] p.12.
+  Descending free-stream speed is thus about 72 % of the platform mean and 47 % of the platform
+  mode. [inference] The platform mean is pulled down by people waiting for trains, so the mode
+  is the better level-walking reference. [inference] Speed rose to about 1.1 m/s on the 1.5 m
+  landing. [verified] p.19.
+  At this station, 58 % of people going down chose the escalator over the stair, and 86 % of
+  those going up. [verified] p.11. The stair users are a self-selected group. [inference]
+properties:
+  method: naturalistic
+  effect_value: 0.73
+  effect_unit: m/s, mean free-stream descending speed on the stair (mode 0.58)
+  conditions: |
+    Everyday use of one staircase, rise 167 mm, run 290 mm, beside an escalator; April 2021 to
+    May 2022, during reduced COVID ridership (46k travellers a day against 77k in 2019);
+    overhead depth sensors, about 3 million trajectories. [verified]
+  standing: verified
+links:
+  - target: ../performance-measure/stair-travel-speed.yml
+    relationship: quantifies
+  - target: ../../catalog/pouw-2024-stairways.md
+    relationship: cites
+  - target: ../jurisdiction/netherlands.yml
+    relationship: observed-in
+  - target: ../facility/station-egress-route.yml
+    relationship: observed-at
+    claim_tag: inference
+  - target: ../finding.ont.yml
+    relationship: instance-of

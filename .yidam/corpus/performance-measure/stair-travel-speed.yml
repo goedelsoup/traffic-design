@@ -1,0 +1,24 @@
+class: performance-measure
+label: Stair travel speed
+description: |
+  The speed at which people cover a stair, along the line of travel, in m/s. [inference]
+  How it is averaged changes the number. NIST TN 1839 takes the distance over all flights and
+  landings divided by the time, which is a harmonic mean of local speeds and always below the
+  arithmetic mean. [verified] Source: [NIST TN 1839](../../catalog/nist-tn-1839.md) Section 4.
+  Pouw et al. take frame-by-frame speeds on the inclined part of one staircase. [verified]
+  Source: [Pouw et al. 2024](../../catalog/pouw-2024-stairways.md). Values from the two
+  definitions are not directly comparable. [inference]
+properties:
+  measure_family: speed
+  unit: m/s
+  better_when: higher
+links:
+  - target: ../flow-phenomenon/pedestrian-speed-density-relation.yml
+    relationship: measures
+    claim_tag: inference
+  - target: ../../catalog/nist-tn-1839.md
+    relationship: cites
+  - target: ../../catalog/pouw-2024-stairways.md
+    relationship: cites
+  - target: ../performance-measure.ont.yml
+    relationship: instance-of
