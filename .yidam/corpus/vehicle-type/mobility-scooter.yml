@@ -17,8 +17,13 @@ description: |
   among people walking. [inference] The guide gives no evidence for the limits. [verified]
   An estimated 350,000 were in use in the UK, with about 80,000 bought a year. [verified]
   Source: Thoreau 2015 §4.1.2, citing a survey. Even so, the review's search found no
-  research on scooter accidents, only media reports. [verified] Source: §3. So how often
-  scooters collide with pedestrians, fall at kerbs or are struck crossing the road is [open].
+  research on scooter accidents, only media reports. [verified] Source: §3. British police
+  data now give counts: 1,339 riders hurt in 2021–2025, 1,062 of them with the scooter on the
+  main carriageway, and 251 pedestrians hurt in collisions with a scooter, 183 on the footway
+  or verge. [verified] Source:
+  [STATS19 mobility scooter riders](../../catalog/dft-stats19-2021-2025-mobility-scooter-riders.md).
+  See the [rider](../road-user-type/mobility-scooter-rider.yml). With no count of scooters or
+  trips, how often they collide or fall at kerbs per trip is still [open].
   Boarding a bus is one of the measured limits: five scooter users were among the 28 riders
   timed on low-floor bus ramps, and three of them reported the ramp too narrow. [verified]
   Source: [Lim and D'Souza 2021](../../catalog/lim-2021-wheeled-mobility-transit.md) §2.1;
@@ -30,5 +35,9 @@ links:
     relationship: cites
   - target: ../../catalog/lim-2021-wheeled-mobility-transit.md
     relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-mobility-scooter-riders.md
+    relationship: cites
+  - target: ../road-user-type/mobility-scooter-rider.yml
+    relationship: related-to
   - target: ../vehicle-type.ont.yml
     relationship: instance-of

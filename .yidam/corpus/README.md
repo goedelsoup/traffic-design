@@ -403,6 +403,7 @@ Sorted by: kind, then alphabetically.
 | [e-bike-rider.yml](road-user-type/e-bike-rider.yml) | road-user-type | E-bike rider | 5 | 12v / 9i / 6o | — | 70 |
 | [e-scooter-rider.yml](road-user-type/e-scooter-rider.yml) | road-user-type | E-scooter rider | 5 | 6v / 5i / 2o | — | 47 |
 | [horse-rider.yml](road-user-type/horse-rider.yml) | road-user-type | Horse rider or handler | 2 | 11v / 5i / 2o | — | 40 |
+| [mobility-scooter-rider.yml](road-user-type/mobility-scooter-rider.yml) | road-user-type | Mobility scooter rider | 8 | 11v / 8i / 1o | 0v / 1i / 0o | 56 |
 | [motorcycle-delivery-rider.yml](road-user-type/motorcycle-delivery-rider.yml) | road-user-type | Motorcycle delivery rider | 4 | 9v / 6i / 3o | 1v / 0i / 0o | 51 |
 | [motorcyclist.yml](road-user-type/motorcyclist.yml) | road-user-type | Motorcyclist (rider of a motorized two-wheeler) | 8 | 8v / 5i / 3o | 0v / 1i / 0o | 57 |
 | [older-cyclist.yml](road-user-type/older-cyclist.yml) | road-user-type | Older cyclist | 6 | 7v / 7i / 1o | 0v / 3i / 0o | 44 |
@@ -437,7 +438,7 @@ Sorted by: kind, then alphabetically.
 | [electric-kick-scooter.yml](vehicle-type/electric-kick-scooter.yml) | vehicle-type | Electric kick scooter | 3 | 9v / 5i / 1o | — | 39 |
 | [full-size-pickup.yml](vehicle-type/full-size-pickup.yml) | vehicle-type | Full-size pickup truck | 5 | 4v / 1i / 1o | — | 34 |
 | [light-goods-vehicle.yml](vehicle-type/light-goods-vehicle.yml) | vehicle-type | Light goods vehicle (van) | 8 | 4v / 8i / 3o | — | 50 |
-| [mobility-scooter.yml](vehicle-type/mobility-scooter.yml) | vehicle-type | Mobility scooter | 4 | 8v / 3i / 1o | — | 34 |
+| [mobility-scooter.yml](vehicle-type/mobility-scooter.yml) | vehicle-type | Mobility scooter | 6 | 9v / 3i / 1o | — | 43 |
 | [motorized-two-wheeler.yml](vehicle-type/motorized-two-wheeler.yml) | vehicle-type | Motorized two-wheeler (motorcycle, scooter, moped) | 3 | 5v / 5i / 2o | — | 30 |
 | [passenger-car.yml](vehicle-type/passenger-car.yml) | vehicle-type | Passenger car | 6 | 3v / 4i / 0o | 0v / 1i / 0o | 40 |
 | [pedelec.yml](vehicle-type/pedelec.yml) | vehicle-type | Pedelec (pedal-assist e-bike) | 3 | 1v / 5i / 1o | — | 23 |

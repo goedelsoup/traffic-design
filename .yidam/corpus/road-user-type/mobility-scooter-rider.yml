@@ -1,0 +1,56 @@
+class: road-user-type
+label: Mobility scooter rider
+description: |
+  A person, usually older, riding a [mobility scooter](../vehicle-type/mobility-scooter.yml)
+  on the footway and across or along the road. [inference] They sit on an open machine with no
+  body around them, so in a collision with a car they are as exposed as a person on foot.
+  [inference] British police data count them apart from pedestrians, as casualty type 22.
+  [verified] Source:
+  [STATS19 mobility scooter riders](../../catalog/dft-stats19-2021-2025-mobility-scooter-riders.md)
+  code list.
+
+  **Who is hurt.** In Great Britain in 2021–2025, police recorded 1,339 mobility scooter
+  riders hurt, between 256 and 279 a year, and 55 killed. [verified] That is 4.1% killed,
+  against 2.0% of the 94,398 pedestrians hurt. [inference] The median age of those of known
+  age was 66, and 439 were 75 or over. [verified] Among those 75 or over, 35 of 439 riders
+  died, against 490 of 6,966 pedestrians. [verified] That is 8.0% against 7.0%, so most of the
+  riders' higher fatality share goes with their age. [inference]
+
+  **Where.** 1,062 of the scooters were on the main carriageway and 205 on the footway.
+  [verified] So four in five riders hurt were on the road, not the pavement. [inference]
+  1,186 of the collisions involved two vehicles; in 902 of those the other was a car, going
+  ahead in 597 and reversing in 82. [verified] 243 scooters overturned. [verified] 888 of the
+  collisions had no crossing facility within 50 m, and 619 were not at a junction.
+  [verified] That fits riders crossing or riding where nothing marks a crossing, but the files
+  do not say which. [inference]
+
+  **As a hazard to people walking.** 251 pedestrians were hurt in a collision with a mobility
+  scooter, 183 of them on the footway or verge; one was killed. [verified] Their median age
+  was 64, and 70 were 75 or over. [verified] So the scooter's footway hazard falls mostly on
+  people of the riders' own generation. [inference]
+
+  **Limits.** Nothing counts scooters, trips or distance, so these are counts, not risks.
+  [verified] Source: the catalog entry's defects. Falls with no other party, and footway
+  collisions nobody reported, are unlikely to be recorded. [inference] Whether a rider is
+  safer on the footway or the carriageway, and how kerb and crossing design bear on it, is
+  [open] in this corpus.
+properties:
+  protection: unprotected
+links:
+  - target: ../vehicle-type/mobility-scooter.yml
+    relationship: moves-in
+  - target: ../human-factor/pedestrian-impact-tolerance.yml
+    relationship: constrained-by
+    claim_tag: inference
+  - target: older-pedestrian.yml
+    relationship: related-to
+  - target: wheelchair-user.yml
+    relationship: related-to
+  - target: ../facility/urban-footway.yml
+    relationship: related-to
+  - target: ../maneuver/reversing.yml
+    relationship: related-to
+  - target: ../../catalog/dft-stats19-2021-2025-mobility-scooter-riders.md
+    relationship: cites
+  - target: ../road-user-type.ont.yml
+    relationship: instance-of
