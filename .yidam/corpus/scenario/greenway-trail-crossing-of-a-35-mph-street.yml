@@ -1,0 +1,74 @@
+class: scenario
+label: Greenway trail crossing a multilane 35 mph street, push-button beacon
+description: |
+  A commuter trail meets a four-lane 35 mph street at a marked crosswalk with a median, a
+  yield-to-pedestrians sign and a push-button
+  [rectangular rapid flashing beacon](../control-device/rectangular-rapid-flashing-beacon.yml),
+  in daylight. Most users are cyclists. The question it poses is how much of the beacon's
+  measured effect on yielding reaches the users actually crossing, given that they choose
+  whether to press it. The layout copies the New Orleans greenway crossings, but the street is
+  invented, so the basis is hypothetical. [inference]
+properties:
+  prediction: |
+    Most crossings will be made without the beacon. On the New Orleans greenway, cyclists
+    pressed it in 10.5% and 15.5% of crossings, and pedestrians in 22.8% and 22.2%. [verified]
+    Source: [Anderson et al. 2019](../../catalog/anderson-2019-greenway-crossings.md) §3. So
+    roughly nine cyclist crossings in ten meet the plain marked crossing. [inference]
+    On those, yielding is that of an unaided multilane crosswalk. At four St. Petersburg sites
+    with three or four lanes, 35 mi/h limits and median islands, yielding averaged 18% before
+    beacons, and 18% again when they were briefly removed. [verified] Source:
+    [Shurbutt and Van Houten 2010](../../catalog/shurbutt-van-houten-2010.md) pp. 5, 9–10,
+    Table 1. Across 19 Florida sites the baseline was "less than 1.7 percent". [verified]
+    Source: p. 21. The authors' own summary: "If a device is not activated, it is not
+    effective." [verified] Source: p. 34. Baseline yielding varies widely between sites under
+    the same rule. [verified] Source:
+    [the uncontrolled-crosswalk rule](../control-scheme/pedestrian-priority-at-uncontrolled-crosswalk.yml).
+    So the unaided crossing here yields to somewhere between almost no one and about one driver
+    in five, and where in that range is
+    [open]. The trail user then waits for a gap in both directions, which the median halves.
+    [inference]
+    When the beacon is pressed, the Florida results predict most drivers yield: 79% within a
+    week across 19 sites, and 85% two years on at 17 of them. [verified] Source: Shurbutt and
+    Van Houten 2010 p. 21. The New Orleans observations did not show it. With the beacon on, the odds that
+    some vehicle in a lane failed to stop were 1.04 (0.37–2.91) for pedestrians and 5.12
+    (2.86–9.16) for cyclists. [verified] Source: Anderson et al. 2019, Table 4. The authors
+    read the cyclist figure as cyclists pressing only when traffic is too heavy to cross
+    without stopping. [verified] Source: §4. Read that way, the two results do not conflict:
+    pressing is a sign of heavy traffic, so a comparison of pressed and unpressed crossings
+    cannot show what the beacon does to drivers. [inference] What yielding a pressed beacon
+    gets on this street is therefore [open].
+    The cost of a failure is high at this speed. For a struck pedestrian aged 15 or over,
+    Tefft's estimated risk of death "reached 10% at an impact speed of 23 mph, 25% at 32 mph,
+    50% at 42 mph". [verified] Source: [Tefft 2011](../../catalog/tefft-2011.md). At 35 mph
+    that is about 33%, interpolating linearly. [inference] Tefft's curve is for pedestrians,
+    so it is not known to hold for cyclists. [inference]
+    Unsafe crossings will happen mostly when the beacon is not pressed. Without it, 6.63% of
+    cyclist and 9.14% of pedestrian crossings in New Orleans were unsafe, against 0% and 7.27%
+    with it. [verified] Source: Anderson et al. 2019, Table 2. For pedestrians that gap is
+    small. [inference] Users who press may be the more cautious ones, as the authors note.
+    [verified] Source: §4. So it does not follow that pressing makes a crossing safer.
+    [inference]
+    The lever this scenario exposes is activation, not the beacon's brightness. Detection by
+    passive sensors in place of a push button would make every crossing an activated one.
+    [inference] No source read measures yielding or conflicts under passive detection on a
+    trail. [open]
+  basis: hypothetical
+links:
+  - target: ../facility/uncontrolled-pedestrian-crossing.yml
+    relationship: configures
+  - target: ../control-scheme/pedestrian-priority-at-uncontrolled-crosswalk.yml
+    relationship: configures
+  - target: ../demand-profile/summer-weekday-commuter-trail-cycling.yml
+    relationship: loaded-by
+  - target: ../performance-measure/driver-yielding-rate.yml
+    relationship: evaluated-by
+  - target: ../performance-measure/pedestrian-fatality-risk.yml
+    relationship: evaluated-by
+  - target: ../../catalog/anderson-2019-greenway-crossings.md
+    relationship: cites
+  - target: ../../catalog/shurbutt-van-houten-2010.md
+    relationship: cites
+  - target: ../../catalog/tefft-2011.md
+    relationship: cites
+  - target: ../scenario.ont.yml
+    relationship: instance-of
