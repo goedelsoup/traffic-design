@@ -72,10 +72,13 @@ Sorted by: kind, then alphabetically.
 | [station-egress-route.yml](facility/station-egress-route.yml) | facility | Station platform egress route | 3 | 0v / 2i / 0o | — | 17 |
 | [uncontrolled-pedestrian-crossing.yml](facility/uncontrolled-pedestrian-crossing.yml) | facility | Uncontrolled pedestrian crossing | 8 | 3v / 2i / 0o | — | 38 |
 | [bottleneck-specific-flow-experiments.yml](finding/bottleneck-specific-flow-experiments.yml) | finding | Seyfried et al. — bottleneck flow grows linearly with width | 6 | 11v / 3i / 0o | — | 48 |
+| [elvik-bjornskau-2017-sin-meta-analysis.yml](finding/elvik-bjornskau-2017-sin-meta-analysis.yml) | finding | Elvik & Bjørnskau 2017 — accidents rise with about the square root of walking and cycling volume | 4 | 10v / 2i / 0o | 0v / 1i / 1o | 42 |
+| [elvik-goel-2019-sin-meta-analysis.yml](finding/elvik-goel-2019-sin-meta-analysis.yml) | finding | Elvik & Goel 2019 — the safety-in-numbers exponent is near 0.4 but varies widely and unexplained | 4 | 12v / 2i / 0o | 0v / 1i / 1o | 42 |
 | [ewing-1999-hump-spacing-recovery.yml](finding/ewing-1999-hump-spacing-recovery.yml) | finding | Ewing 1999 — speeds between humps rise with spacing but stay below pre-calming levels | 6 | 3v / 3i / 0o | 0v / 1i / 0o | 41 |
 | [fayish-gross-2010-lpi-crash-reduction.yml](finding/fayish-gross-2010-lpi-crash-reduction.yml) | finding | Fayish and Gross 2010 — LPIs cut pedestrian crashes by about 59% in State College | 6 | 5v / 1i / 0o | 0v / 2i / 0o | 37 |
 | [fitzpatrick-2006-pedestrian-accepted-gap.yml](finding/fitzpatrick-2006-pedestrian-accepted-gap.yml) | finding | NCHRP 562 — pedestrians' 85th-percentile accepted gap was 8.4 s, below the HCM critical gap | 4 | 4v / 1i / 0o | — | 31 |
 | [fitzpatrick-2006-yielding-by-treatment.yml](finding/fitzpatrick-2006-yielding-by-treatment.yml) | finding | NCHRP 562 — drivers yielded 97–99% at red-indication crossings, and 17–87% at other treatments | 6 | 4v / 0i / 0o | — | 38 |
+| [fyhri-2017-seasonal-cyclist-overlooks.yml](finding/fyhri-2017-seasonal-cyclist-overlooks.yml) | finding | Fyhri et al. 2017 — Oslo cyclists report fewer overlooks by drivers as the season fills up | 4 | 12v / 1i / 0o | 0v / 0i / 1o | 50 |
 | [gazis-1960-amber-observations.yml](finding/gazis-1960-amber-observations.yml) | finding | Gazis et al. 1960 — almost every observed amber left a dilemma zone | 5 | 4v / 3i / 0o | 0v / 2i / 0o | 45 |
 | [helbing-2000-exit-clogging-simulation.yml](finding/helbing-2000-exit-clogging-simulation.yml) | finding | Helbing et al. 2000 — simulated crowds clog an exit when they rush | 5 | 8v / 3i / 1o | 0v / 1i / 0o | 49 |
 | [hrt-18-044-lpi-crash-reduction.yml](finding/hrt-18-044-lpi-crash-reduction.yml) | finding | FHWA-HRT-18-044 — LPIs cut pedestrian crashes by about 13% across three cities | 7 | 5v / 1i / 0o | 0v / 2i / 0o | 42 |
@@ -138,6 +141,7 @@ Sorted by: kind, then alphabetically.
 | [hungary.yml](jurisdiction/hungary.yml) | jurisdiction | Hungary | 2 | 1v / 1i / 0o | — | 15 |
 | [japan.yml](jurisdiction/japan.yml) | jurisdiction | Japan | 2 | 1v / 1i / 0o | — | 15 |
 | [netherlands.yml](jurisdiction/netherlands.yml) | jurisdiction | Netherlands | 2 | 1v / 1i / 0o | — | 16 |
+| [norway.yml](jurisdiction/norway.yml) | jurisdiction | Norway | 2 | 2v / 1i / 0o | — | 16 |
 | [united-kingdom.yml](jurisdiction/united-kingdom.yml) | jurisdiction | United Kingdom | 2 | 0v / 2i / 0o | — | 16 |
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 3 | 0v / 2i / 0o | — | 18 |
 | [crosswalk-crossing.yml](maneuver/crosswalk-crossing.yml) | maneuver | Crossing at a crosswalk | 5 | 0v / 3i / 0o | — | 22 |
@@ -164,7 +168,7 @@ Sorted by: kind, then alphabetically.
 | [refuge-island-two-stage-crossing.yml](mechanism/refuge-island-two-stage-crossing.yml) | mechanism | A refuge island halves the gap a pedestrian needs | 8 | 3v / 6i / 0o | 0v / 1i / 0o | 45 |
 | [roundabout-conflict-point-reduction.yml](mechanism/roundabout-conflict-point-reduction.yml) | mechanism | The central island removes high-speed-difference conflicts | 4 | 5v / 3i / 0o | — | 33 |
 | [roundabout-geometric-speed-control.yml](mechanism/roundabout-geometric-speed-control.yml) | mechanism | Entry geometry holds roundabout speeds down | 4 | 4v / 4i / 0o | — | 39 |
-| [safety-in-numbers.yml](mechanism/safety-in-numbers.yml) | mechanism | Safety in numbers — more walking and cycling, lower risk per walker or cyclist | 4 | 4v / 0i / 2o | 0v / 0i / 1o | 37 |
+| [safety-in-numbers.yml](mechanism/safety-in-numbers.yml) | mechanism | Safety in numbers — more walking and cycling, lower risk per walker or cyclist | 7 | 11v / 3i / 3o | 0v / 0i / 1o | 64 |
 | [single-vehicle-wave-damping.yml](mechanism/single-vehicle-wave-damping.yml) | mechanism | One vehicle holding a steady speed damps stop-and-go waves behind it | 5 | 5v / 2i / 1o | — | 35 |
 | [speed-recovery-between-devices.yml](mechanism/speed-recovery-between-devices.yml) | mechanism | Speed recovery between calming devices | 6 | 2v / 4i / 0o | — | 35 |
 | [yellow-interval-dilemma-zone.yml](mechanism/yellow-interval-dilemma-zone.yml) | mechanism | Yellow interval creates a dilemma zone | 10 | 8v / 2i / 2o | — | 59 |

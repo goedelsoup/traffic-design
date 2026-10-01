@@ -1,0 +1,50 @@
+class: finding
+label: Fyhri et al. 2017 — Oslo cyclists report fewer overlooks by drivers as the season fills up
+description: |
+  Fyhri, Sundfør, Bjørnskau and Laureshyn used the seasonal rise in cycling in Oslo as a
+  natural change in numbers, surveying road users and filming four sites in April, June and
+  September 2013. [verified] Cyclists reported being overlooked by a car an average of 0.47
+  times in April, 0.27 in June and 0.25 in September (F(2, 1070) = 9.3, p < 0.001). Only the
+  April-to-June fall was significant. [verified] A panel of 86 cyclists showed the same trend,
+  from 16.86 to 11.40 overlooks per 100 cars. [verified] On video, conflicts per 1000 cyclists
+  were 1.26, 1.32 and 0.80. The spring-to-summer change was not significant, and the
+  summer-to-autumn drop was, at 95 %. [verified] Source:
+  [Fyhri et al. 2017](../../catalog/fyhri-2017.md) pp.126–127, 130.
+  Against the pathway, three results did not move:
+  - there was "no statistically significant change" in how often cyclists were seen but not
+    yielded to (p.126);
+  - drivers and pedestrians were not surprised by cyclists less often once exposure was
+    controlled, "no learning effect" (pp.127–128, 132);
+  - the video drop came a season after the survey drop, which the authors call a "delayed
+    effect" (p.131).
+
+  [verified] The authors claim "strong support" for drivers becoming more attentive, and also
+  that "A final verdict on Safety in Numbers can thus not be given just yet" (p.132).
+  [verified] Read together, the evidence is weaker than "strong": the main measure is
+  self-reported, the yielding item did not change, and the video and survey disagree on timing.
+  [inference]
+properties:
+  method: naturalistic
+  effect_value: 0.80
+  effect_unit: video conflicts per 1000 cyclists in September, against 1.32 in June, at four Oslo sites
+  conditions: |
+    Oslo, weekday daytime surveys on days without rain in April, June and September 2013.
+    Field samples were 1074 cyclists, 671 car drivers and 618 pedestrians; the panel was 86
+    cyclists. [verified] The overlook counts are self-reported, and the authors name this as a
+    limitation (p.131). [verified] April video covered three sites for 180 h, June and
+    September four sites for 300 h and 275 h, so the April rate is not on the same sites.
+    [verified] Per site, conflicts were too few for any significant difference. [verified]
+    New, less experienced cyclists join as the season goes on, so the cyclist population
+    changes along with its size. [verified] Cyclists only; walkers were respondents, not the
+    group whose numbers changed. [verified]
+  standing: verified
+links:
+  - target: ../mechanism/safety-in-numbers.yml
+    relationship: supports
+    claim_tag: open
+  - target: ../jurisdiction/norway.yml
+    relationship: observed-in
+  - target: ../../catalog/fyhri-2017.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
