@@ -46,6 +46,16 @@ description: |
   [Saw et al. 2019](../../catalog/saw-2019-bus-bunching-synchronisation.md) §IV. See
   [bus bunching](../flow-phenomenon/bus-bunching.yml). So boarding speed at a stop matters
   beyond its own queue. [inference]
+  Where the stop sits relative to a signal matters if the signal gives buses priority. In a
+  simulation of one arterial with green-extension priority and 14 stops of each kind, average
+  bus delay rose from 13.44 to 13.83 min with near-side stops and fell from 13.73 to 13.51
+  with mid-block stops, neither change in bus travel time being significant. [verified]
+  Source: [Rakha and Ahn 2006](../../catalog/rakha-2006-route-1-transit-signal-priority.md)
+  Table 11, pp. 24–25. The authors recommend "not implementing TSP in the vicinity of
+  near-side stops that are located within the detection zone of a TSP system". [verified]
+  Source: p. 28. A bus dwelling at a near-side stop can call an extension while still
+  loading, which costs the cross street and does not help the bus. [inference] See
+  [transit signal priority](../control-scheme/transit-signal-priority.yml).
 properties:
   facility_type: segment
   setting: urban
@@ -61,5 +71,11 @@ links:
     relationship: cites
   - target: ../flow-phenomenon/bus-bunching.yml
     relationship: related-to
+  - target: ../control-scheme/transit-signal-priority.yml
+    relationship: related-to
+    claim_tag: verified
+    source: rakha-2006-route-1-transit-signal-priority
+  - target: ../../catalog/rakha-2006-route-1-transit-signal-priority.md
+    relationship: cites
   - target: ../facility.ont.yml
     relationship: instance-of
