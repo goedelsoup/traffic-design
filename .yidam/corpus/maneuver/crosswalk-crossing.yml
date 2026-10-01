@@ -4,12 +4,19 @@ description: |
   A pedestrian crossing the carriageway within a marked crosswalk, from kerb to kerb.
   [inference] How long it takes is the crossing width divided by walking speed, which is the
   quantity signal timing has to accommodate. [inference]
+  Without a signal, the same quantity sets the gap a pedestrian needs. A refuge island splits
+  the crossing in two, so each stage needs a shorter gap. [inference] See
+  [the HCM pedestrian critical gap](../model/hcm-pedestrian-critical-gap.yml).
 properties:
   maneuver_kind: crossing
 links:
   - target: ../road-user-type/pedestrian.yml
     relationship: performed-by
   - target: ../design-element/raised-crosswalk.yml
+    relationship: enabled-by
+  - target: ../design-element/marked-crosswalk.yml
+    relationship: enabled-by
+  - target: ../design-element/median-refuge-island.yml
     relationship: enabled-by
   - target: ../maneuver.ont.yml
     relationship: instance-of
