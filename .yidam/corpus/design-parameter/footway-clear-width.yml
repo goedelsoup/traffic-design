@@ -34,6 +34,13 @@ description: |
   for a walkway in the carriageway during works, and 1200 mm in lightly used areas or 1500 mm
   in busier ones beside scaffolding. [verified] Source: §4.9, pp. 38–39. See the
   [active work zone](../context/active-work-zone.yml).
+  Law can hold the width open against parked vehicles. In Scotland, a vehicle allowed to stop
+  on the footway for works, care or deliveries must leave no part of itself "within 1.5
+  metres of the pavement edge which is furthest away from the centre of the carriageway".
+  [verified] Source:
+  [Transport (Scotland) Act 2019, Part 6](../../catalog/asp-2019-17-part-6-parking-prohibitions.md)
+  s. 55. That is Inclusive Mobility's constrained minimum. [inference] See
+  [Scotland](../jurisdiction/scotland.yml).
   On a stair the comparable quantity is the
   [effective width](stair-effective-width.yml), which subtracts a boundary layer from the
   clear width; whether a footway needs the same deduction for kerbs and building fronts is
@@ -54,6 +61,10 @@ links:
   - target: ../../catalog/manual-for-streets-2007.md
     relationship: cites
   - target: ../../catalog/zhang-2012.md
+    relationship: cites
+  - target: ../jurisdiction/scotland.yml
+    relationship: related-to
+  - target: ../../catalog/asp-2019-17-part-6-parking-prohibitions.md
     relationship: cites
   - target: ../design-parameter.ont.yml
     relationship: instance-of

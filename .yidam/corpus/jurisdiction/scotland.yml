@@ -1,0 +1,53 @@
+class: jurisdiction
+label: Scotland
+description: |
+  Scotland, a nation of the [United Kingdom](united-kingdom.yml) whose parliament has made
+  parking on the footway unlawful by default. [verified] Since 11 December 2023 "A person must not park a motor vehicle on a pavement",
+  and a vehicle counts as on the pavement if any part of any wheel is on it. [verified]
+  Source: [Transport (Scotland) Act 2019, Part 6](../../catalog/asp-2019-17-part-6-parking-prohibitions.md)
+  s. 50 and its commencement note. The same date brought in a ban on double parking, more than
+  50 cm from the carriageway edge, and on parking beside a dropped footway made for people to
+  cross. [verified] Source: ss. 54, 56. Traffic keeps to the left. [verified] Source:
+  [Highway Code rules 159–203](../../catalog/dft-highway-code-rules-159-203.md), rule 160.
+
+  **What the law protects.** Where a vehicle may still stop on the footway, for emergencies,
+  works, urgent care or deliveries, no part of it may be within 1.5 m of the footway's far
+  edge. [verified] Source: s. 55. Deliveries are limited to 20 minutes. [verified] That
+  1.5 m matches the width Inclusive Mobility gives for a wheelchair user and a walker to pass,
+  so the law keeps the guidance's constrained minimum open even when a vehicle is allowed on
+  the footway. [inference] See [footway clear width](../design-parameter/footway-clear-width.yml).
+  A council may exempt a footway, but the exemption must apply at all times, to all motor
+  vehicles, with signs, and only where the street has characteristics the Scottish Ministers
+  set. [verified] Source: ss. 51, 53. Those characteristics have not been read. [open]
+
+  **What the casualty data show.** Not much yet. [inference] Pedestrians hurt while "In
+  carriageway, not crossing" were 9.9% of Scotland's pedestrian casualties in 2021–2023 and
+  9.1% in 2024–2025, against 10.4% and 9.8% in England. [verified]
+  Source: [STATS19, Scotland and England](../../catalog/dft-stats19-2021-2025-scotland-pedestrian-location.md).
+  So Scotland's share fell by about the same as England's. [inference] Walking in the road
+  because a car blocks the footway is the mechanism a ban would act on, but no field records
+  why the pedestrian was in the road. [inference] Scotland has fewer than 100 such casualties
+  a year, and its "Unknown or other" locations rose from 4.7% to 8.4%. [verified] Whether the
+  ban changed where people walk, or how often they are hurt, is [open].
+properties:
+  level: subnational
+  drives_on: left
+links:
+  - target: united-kingdom.yml
+    relationship: related-to
+  - target: england.yml
+    relationship: related-to
+  - target: ../design-parameter/footway-clear-width.yml
+    relationship: related-to
+  - target: ../facility/urban-footway.yml
+    relationship: related-to
+  - target: ../road-user-type/wheelchair-user.yml
+    relationship: related-to
+  - target: ../../catalog/asp-2019-17-part-6-parking-prohibitions.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-scotland-pedestrian-location.md
+    relationship: cites
+  - target: ../../catalog/dft-highway-code-rules-159-203.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

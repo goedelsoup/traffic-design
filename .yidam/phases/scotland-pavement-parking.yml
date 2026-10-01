@@ -1,0 +1,9 @@
+format_version: 1
+phase: scotland-pavement-parking
+type: Investigation
+input:
+  commit: 824347c62881b4b152c567c9a25d800f2e8d2093
+  manifest_sha256: 9edde998ad670c6c1b017b283e4cf5f7d394d1bcd45b2792cafe8c87043be093
+  config_sha256: d7049a4b9d98a8d0cf843310fd7becc0202d354b4c69ceccc7f8dedbb0e1e41b
+  kuten: inquiry
+  kuten_revision: 2
