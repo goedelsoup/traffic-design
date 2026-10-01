@@ -1,6 +1,6 @@
 ---
-name: MUTCD 2009 edition, Chapters 4E and 4F
-description: The 2009 Manual on Uniform Traffic Control Devices, Chapter 4E (pedestrian control features) — pedestrian walking speeds for signal timing and accessible pedestrian signals — and Chapter 4F (pedestrian hybrid beacons); superseded by the 11th edition.
+name: MUTCD 2009 edition, Chapters 4E and 4F, with Sections 2B.54 and 4D.04
+description: The 2009 Manual on Uniform Traffic Control Devices, Chapter 4E (pedestrian control features) — pedestrian walking speeds for signal timing and accessible pedestrian signals — Chapter 4F (pedestrian hybrid beacons), and the turn-on-red provisions of Sections 2B.54 and 4D.04; superseded by the 11th edition.
 type: standard
 obtained: true
 retrieved: 2026-09-30
@@ -11,6 +11,12 @@ location:
   - kind: url
     value: https://mutcd.fhwa.dot.gov/htm/2009/part4/part4f.htm
     description: FHWA HTML of Chapter 4F (read 2026-10-01; Figures 4F-1 to 4F-3 are images and were not read)
+  - kind: url
+    value: https://mutcd.fhwa.dot.gov/htm/2009/part2/part2b.htm
+    description: FHWA HTML of Chapter 2B (only Section 2B.54 read, 2026-10-01; Figure 2B-27 is an image and was not read)
+  - kind: url
+    value: https://mutcd.fhwa.dot.gov/htm/2009/part4/part4d.htm
+    description: FHWA HTML of Chapter 4D (only Section 4D.04 ¶03, the meanings of steady red indications, read 2026-10-01)
 ---
 
 Federal Highway Administration, *Manual on Uniform Traffic Control Devices*, 2009 edition,
@@ -91,3 +97,26 @@ elsewhere in the manual, which was not read for this purpose.
   crosswalks, irregular geometry, or on request.
 
 No study of whether accessible signals change crossing outcomes is in this chapter.
+
+**Turn on red: Sections 4D.04 and 2B.54 (read 2026-10-01):**
+- 4D.04 ¶03 (Standard), item C: traffic facing a steady CIRCULAR RED shall stop, but "Except
+  when a traffic control device is in place prohibiting a turn on red or a steady RED ARROW
+  signal indication is displayed, vehicular traffic facing a steady CIRCULAR RED signal
+  indication is permitted to enter the intersection to turn right, or to turn left from a
+  one-way street into a one-way street, after stopping. The right to proceed with the turn
+  shall be subject to the rules applicable after making a stop at a STOP sign."
+- 2B.54 ¶01 (Standard): where a turn on red "is to be prohibited", a symbolic (R10-11) or word
+  (R10-11a, R10-11b) NO TURN ON RED sign "shall be used".
+- 2B.54 ¶03 (Guidance): the sign "should be considered when an engineering study finds that
+  one or more of the following conditions exists": inadequate sight distance to vehicles from
+  the left; geometry or operations "that might result in unexpected conflicts"; "An exclusive
+  pedestrian phase"; "An unacceptable number of pedestrian conflicts with right-turn-on-red
+  maneuvers, especially involving children, older pedestrians, or persons with disabilities";
+  "More than three right-turn-on-red accidents reported in a 12-month period for the
+  particular approach"; or a skew angle that makes traffic from the left hard to see.
+- 2B.54 ¶04–05 (Option): a time-of-day plaque (R10-20aP), or a blank-out sign shown "only at
+  certain times during the day or during one or more portion(s) of a particular cycle".
+- 2B.54 ¶06 (Option) and ¶07 (Guidance): lane-specific signs where there is more than one
+  right-turn lane, and a RIGHT (LEFT) ON RED ARROW AFTER STOP sign where turns on a red arrow
+  are permitted.
+- The section gives no threshold for "unacceptable" pedestrian conflicts.
