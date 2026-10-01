@@ -1,0 +1,51 @@
+class: vehicle-type
+label: Cargo bicycle
+description: |
+  A bicycle built or fitted to carry goods or passengers, often with electric assist. It is
+  heavier, longer and wider than an ordinary bicycle and less agile. [verified] Source:
+  [Paudel & Yap 2024](../../catalog/paudel-yap-2024-cargo-bikes.md) §1. It is the vehicle of
+  a [cyclist](../road-user-type/cyclist.yml) at work or carrying children, and differs from
+  the [conventional bicycle](conventional-bicycle.yml) by its load. [inference]
+
+  **Three forms.** Retrofitted bikes are ordinary or small-wheeled bikes with a rack. Long-johns
+  carry the load in a box between rider and front wheel. Long-tails carry it on an extended
+  rear rack. [verified] Source: §2, Table 1. Across eight models the bare bikes weighed
+  13.2–28.5 kg. Wheelbases were 0.89–1.04 m for retrofitted bikes, 1.17–1.28 m for long-tails
+  and 1.81–1.85 m for long-johns. [verified] Source: Table 1. The paper does not give overall
+  length. [verified] A long-john's wheelbase alone matches the 95th-percentile overall length
+  of an ordinary bicycle, 1.80 m, so its overall length is longer still. [inference] Long-johns
+  are said to carry over 150 kg and long-tails about 50 kg at the rear. Both figures are
+  cited from makers' material that was not read. [verified] Source: §2.
+  `mass` is set to 21 kg, near the median of the eight bare bikes. [inference] With a 72 kg
+  rider and 50 kg of cargo, as in the model, the moving mass is about 140–170 kg. [inference]
+
+  **Handling, from a model.** These results come from a linearised bicycle model with a rigid
+  rider, not from riding trials. [verified] Source: §3, §6. Unloaded long-johns are not
+  self-stable at any speed. Adding cargo anywhere raises the speed at which a bike becomes
+  self-stable. [verified] Source: §4, Fig. 6. The paper rates long-johns Poor at turning and
+  manoeuvring and Good at braking and acceleration, and retrofitted bikes the reverse.
+  [verified] Source: Table 3. It says long-johns need a larger turning radius and may not suit
+  "narrow and crowded paths". [verified] Source: §5.3.
+  With a 60 Nm rear hub motor, the acceleration above which the front wheel lifts falls with
+  rear load. For a small-wheeled retrofitted bike it falls from 2.70 m/s² unladen to 1.05
+  m/s² with 50 kg. [verified] Source: Table 2. A cited test put hub-motor acceleration of a
+  bike laden to 121–150 kg at 1.3–1.42 m/s². [verified] Source: §5.4. If both hold, such a
+  laden bike could lift its front wheel when starting from a stop. [inference] The authors
+  recommend at most 15 kg on a retrofitted rear rack. [verified] Source: §5.4, Table 3.
+
+  **For design.** A space sized for the ordinary bicycle may not fit a cargo bike. Examples are
+  a 1.8 m bicycle length in a waiting area, a staggered barrier or a parking stand. [inference]
+  A cargo bike starting slowly or wobbling at low speed would lengthen the time it takes to
+  clear a junction. [inference] The paper measures none of this in traffic. Cargo-bike
+  widths, field speeds and crash rates are [open] here, and the model's predictions have not
+  been checked against riders. [open]
+properties:
+  mass: 21
+links:
+  - target: ../road-user-type/cyclist.yml
+    relationship: carries
+    claim_tag: inference
+  - target: ../../catalog/paudel-yap-2024-cargo-bikes.md
+    relationship: cites
+  - target: ../vehicle-type.ont.yml
+    relationship: instance-of
