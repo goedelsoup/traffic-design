@@ -81,7 +81,7 @@ Sorted by: kind, then alphabetically.
 | [all-way-stop-control.yml](control-scheme/all-way-stop-control.yml) | control-scheme | All-way stop control | 3 | 4v / 3i / 3o | — | 35 |
 | [automated-speed-enforcement.yml](control-scheme/automated-speed-enforcement.yml) | control-scheme | Automated speed enforcement | 4 | 10v / 9i / 1o | — | 57 |
 | [contraflow-cycling.yml](control-scheme/contraflow-cycling.yml) | control-scheme | Contraflow cycling on a one-way street | 9 | 23v / 6i / 1o | — | 93 |
-| [cordon-congestion-charge.yml](control-scheme/cordon-congestion-charge.yml) | control-scheme | Cordon congestion charge | 3 | 11v / 8i / 2o | — | 62 |
+| [cordon-congestion-charge.yml](control-scheme/cordon-congestion-charge.yml) | control-scheme | Cordon congestion charge | 5 | 12v / 10i / 3o | 0v / 1i / 0o | 77 |
 | [detector-extended-pedestrian-clearance.yml](control-scheme/detector-extended-pedestrian-clearance.yml) | control-scheme | Detector-extended pedestrian clearance | 4 | 9v / 7i / 1o | 0v / 1i / 0o | 58 |
 | [exclusive-pedestrian-phase.yml](control-scheme/exclusive-pedestrian-phase.yml) | control-scheme | Exclusive pedestrian phase (scramble) | 6 | 20v / 6i / 1o | — | 80 |
 | [fixed-time-signal-control.yml](control-scheme/fixed-time-signal-control.yml) | control-scheme | Fixed-time signal control | 7 | 3v / 7i / 0o | — | 43 |
@@ -289,6 +289,7 @@ Sorted by: kind, then alphabetically.
 | [stair-bottleneck-flow.yml](flow-phenomenon/stair-bottleneck-flow.yml) | flow-phenomenon | Bottleneck flow at an egress stair | 4 | 2v / 4i / 2o | — | 29 |
 | [stop-and-go-wave.yml](flow-phenomenon/stop-and-go-wave.yml) | flow-phenomenon | Stop-and-go wave (phantom jam) | 9 | 14v / 6i / 2o | — | 78 |
 | [tidal-commuter-pedestrian-flow.yml](flow-phenomenon/tidal-commuter-pedestrian-flow.yml) | flow-phenomenon | Tidal commuter pedestrian flow | 7 | 2v / 14i / 2o | 0v / 2i / 0o | 58 |
+| [urban-network-critical-accumulation.yml](flow-phenomenon/urban-network-critical-accumulation.yml) | flow-phenomenon | Urban network congestion past a critical accumulation | 7 | 11v / 2i / 2o | 1v / 4i / 0o | 61 |
 | [alcohol-impairment.yml](human-factor/alcohol-impairment.yml) | human-factor | Alcohol impairment of lane keeping | 8 | 15v / 11i / 3o | 1v / 0i / 0o | 80 |
 | [auditory-detection-of-quiet-vehicles.yml](human-factor/auditory-detection-of-quiet-vehicles.yml) | human-factor | Hearing a quiet vehicle approach | 7 | 11v / 5i / 1o | 0v / 2i / 0o | 49 |
 | [cannabis-impairment.yml](human-factor/cannabis-impairment.yml) | human-factor | Cannabis impairment of lane keeping | 3 | 11v / 6i / 1o | 1v / 0i / 0o | 46 |
