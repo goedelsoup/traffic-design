@@ -371,7 +371,7 @@ Sorted by: kind, then alphabetically.
 | [darkness-detection-delay.yml](mechanism/darkness-detection-delay.yml) | mechanism | Darkness delays detection of pedestrians | 7 | 4v / 5i / 1o | — | 45 |
 | [density-limits-walking-speed.yml](mechanism/density-limits-walking-speed.yml) | mechanism | Crowding forces walkers to slow down | 7 | 5v / 5i / 1o | 0v / 1i / 0o | 44 |
 | [driver-indecision-at-yellow.yml](mechanism/driver-indecision-at-yellow.yml) | mechanism | Drivers differ in when they stop at yellow (Type II dilemma zone) | 8 | 5v / 3i / 1o | — | 47 |
-| [egress-width-bottleneck.yml](mechanism/egress-width-bottleneck.yml) | mechanism | Effective width caps egress flow | 9 | 10v / 4i / 4o | — | 61 |
+| [egress-width-bottleneck.yml](mechanism/egress-width-bottleneck.yml) | mechanism | Effective width caps egress flow | 12 | 13v / 6i / 5o | 2v / 0i / 0o | 85 |
 | [lane-narrowing-speed-reduction.yml](mechanism/lane-narrowing-speed-reduction.yml) | mechanism | Lane narrowing lowers chosen speed | 6 | 3v / 1i / 2o | — | 39 |
 | [marked-crosswalk-multiple-threat.yml](mechanism/marked-crosswalk-multiple-threat.yml) | mechanism | Marking alone on a multilane road sets up multiple-threat crashes | 6 | 4v / 4i / 0o | 0v / 3i / 0o | 44 |
 | [oncoming-traffic-compresses-passing-clearance.yml](mechanism/oncoming-traffic-compresses-passing-clearance.yml) | mechanism | Oncoming traffic and a narrow half-carriageway compress the clearance drivers leave cyclists | 5 | 3v / 4i / 1o | — | 42 |
@@ -448,8 +448,9 @@ Sorted by: kind, then alphabetically.
 | [older-driver.yml](road-user-type/older-driver.yml) | road-user-type | Older driver | 14 | 14v / 10i / 1o | 0v / 2i / 0o | 92 |
 | [older-pedestrian.yml](road-user-type/older-pedestrian.yml) | road-user-type | Older pedestrian | 11 | 14v / 9i / 2o | 0v / 1i / 0o | 81 |
 | [pedestrian-with-low-vision.yml](road-user-type/pedestrian-with-low-vision.yml) | road-user-type | Pedestrian with low vision | 4 | 12v / 4i / 3o | 1v / 1i / 0o | 48 |
+| [pedestrian-with-luggage.yml](road-user-type/pedestrian-with-luggage.yml) | road-user-type | Pedestrian with luggage | 6 | 8v / 5i / 1o | 1v / 3i / 0o | 52 |
 | [pedestrian.yml](road-user-type/pedestrian.yml) | road-user-type | Pedestrian | 6 | 2v / 5i / 1o | — | 36 |
-| [wheelchair-user.yml](road-user-type/wheelchair-user.yml) | road-user-type | Wheelchair user | 4 | 5v / 4i / 2o | 0v / 1i / 0o | 39 |
+| [wheelchair-user.yml](road-user-type/wheelchair-user.yml) | road-user-type | Wheelchair user | 7 | 11v / 5i / 3o | 1v / 2i / 0o | 62 |
 | [younger-driver.yml](road-user-type/younger-driver.yml) | road-user-type | Younger driver | 5 | 8v / 7i / 1o | — | 47 |
 | [cyclists-at-german-zebra-crossing.yml](scenario/cyclists-at-german-zebra-crossing.yml) | scenario | Cyclists meeting pedestrians at a zebra crossing on a two-lane German street | 5 | 4v / 6i / 5o | — | 46 |
 | [festival-crowd-dispersing-over-a-footbridge.yml](scenario/festival-crowd-dispersing-over-a-footbridge.yml) | scenario | Festival crowd dispersing over a long footbridge | 9 | 4v / 11i / 2o | — | 65 |

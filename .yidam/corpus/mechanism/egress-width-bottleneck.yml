@@ -29,6 +29,20 @@ description: |
   100 mm more for 50 more people, then 200 mm more for 110 more. [inference] The guidance gives
   no flow rate behind its door widths, so whether the steps track a flow line is [open]. See
   [the width standard](../design-standard/adb-volume-2-escape-route-and-exit-width.yml).
+
+  **Who is in the crowd.** Geoerg et al. say estimated capacities "usually rely on data from
+  homogeneous crowds, i.e., data from young adults without disabilities." [verified] Source:
+  [Geoerg et al. 2024](../../catalog/geoerg-2024-heterogeneous-crowd-bottleneck.md) §1. In
+  their experiment, two of up to 25 people using wheelchairs, or pulling two suitcases each,
+  delayed the last person through the bottleneck by a median 4.9 s or 3.9 s, against 18.3 s in
+  the control condition. [inference] Those figures are differences of the reported medians.
+  The slowed person held up those behind them, not those ahead. [verified] Source: §3, §4. So
+  the width × specific-flow cap is a ceiling for a homogeneous crowd, and a mixed one empties
+  more slowly. [inference] The authors judge that egress calculations ignoring heterogeneity
+  "likely generate overly optimistic results". [verified] Source: §4. No width was reported,
+  so the size of the shortfall per metre of door is [open]. See
+  [wheelchair user](../road-user-type/wheelchair-user.yml) and
+  [pedestrian with luggage](../road-user-type/pedestrian-with-luggage.yml).
 properties:
   pathway: |
     The approaching crowd reaches the bottleneck → density rises at the entrance, even when
@@ -57,5 +71,15 @@ links:
     relationship: cites
   - target: ../design-standard/adb-volume-2-escape-route-and-exit-width.yml
     relationship: related-to
+  - target: ../road-user-type/wheelchair-user.yml
+    relationship: related-to
+    claim_tag: verified
+    source: geoerg-2024-heterogeneous-crowd-bottleneck
+  - target: ../road-user-type/pedestrian-with-luggage.yml
+    relationship: related-to
+    claim_tag: verified
+    source: geoerg-2024-heterogeneous-crowd-bottleneck
+  - target: ../../catalog/geoerg-2024-heterogeneous-crowd-bottleneck.md
+    relationship: cites
   - target: ../mechanism.ont.yml
     relationship: instance-of

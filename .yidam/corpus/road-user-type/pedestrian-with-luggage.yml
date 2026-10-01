@@ -1,0 +1,52 @@
+class: road-user-type
+label: Pedestrian with luggage
+description: |
+  A person on foot pulling or carrying bags or suitcases, as at a station, an airport or a
+  coach stop. [inference] The load widens them and changes how they move, but they stay as
+  unprotected as any [pedestrian](pedestrian.yml). [inference]
+
+  **How vulnerable they look.** In an online pilot survey, 51 people picked, from pairs of
+  drawn figures, the one who "appeared more vulnerable". [verified] "Persons carrying two
+  suitcases were in the middle", below wheelchair users and above people with no items.
+  [verified] Source:
+  [Geoerg et al. 2024](../../catalog/geoerg-2024-heterogeneous-crowd-bottleneck.md) §2.1.
+
+  **At a bottleneck.** In a laboratory experiment, a group of up to 25 people walked at "a
+  leisurely pace" through a bottleneck. In one condition, the two people at the centre of the
+  group pulled two spinner suitcases each. [verified] Source: §2.2. Carrying two suitcases
+  "doubled (t˜pass = 1.3 s)" the median time to pass through the bottleneck, against 0.6 s in
+  the control condition. [verified] Source: §3. The last person through took a median 22.2 s
+  instead of 18.3 s. [verified] Source: §3. That is about 4 s, or a fifth, longer to clear the
+  group because of two people. [inference] Those ahead of them "remained largely unaffected";
+  those behind were slowed. [verified] Source: §4. The suitcase users had no training, on the
+  assumption that "spinner suitcases are common for personal travel". [verified] Source:
+  §2.2.
+
+  **What it means for design.** A station or terminal exit sized from flows of unencumbered
+  walkers would empty more slowly than planned when travellers have bags. [inference] How
+  much more depends on the share carrying luggage. The experiment tested only two in about 25.
+  [inference] The study gives no bottleneck width, so its times cannot be turned into a flow
+  per metre. [verified] Source: the catalog entry's defects. The
+  [effective-width rule](../mechanism/egress-width-bottleneck.yml) carries no allowance for
+  luggage in any source read. Whether luggage changes the speed–density relation in an open
+  corridor, or only at a bottleneck, is [open].
+properties:
+  protection: unprotected
+links:
+  - target: pedestrian.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: wheelchair-user.yml
+    relationship: related-to
+    claim_tag: verified
+    source: geoerg-2024-heterogeneous-crowd-bottleneck
+  - target: ../mechanism/egress-width-bottleneck.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../human-factor/walking-speed.yml
+    relationship: constrained-by
+    claim_tag: inference
+  - target: ../../catalog/geoerg-2024-heterogeneous-crowd-bottleneck.md
+    relationship: cites
+  - target: ../road-user-type.ont.yml
+    relationship: instance-of
