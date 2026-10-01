@@ -13,6 +13,14 @@ description: |
   combination mixes uni- and bidirectional data. [verified] Source:
   [Seyfried et al. 2005](../../catalog/seyfried-2005.md). Which shape governs a unidirectional
   egress, and so what capacity a width delivers, is [open].
+  Two-way data differ in shape as well as height. In laboratory corridors, the same
+  participants reached about 2.0 persons/(m·s) walking one way and about 1.5 walking both ways,
+  and the two-way flow barely rose with density above about 1.0 person/m². [verified] Source:
+  [Zhang et al. 2012](../../catalog/zhang-2012.md) pp. 8–10; see
+  [counterflow lanes](pedestrian-counterflow-lanes.yml). A combined diagram that includes such
+  data would have a lower and flatter peak, which makes the density at its maximum poorly
+  defined. [inference] This does not settle where the one-way peak lies, because the one-way
+  run above 2.0 persons/m² had a bottleneck added. [verified] Source: p. 8.
 properties:
   scale: macroscopic
   medium: pedestrian
@@ -25,6 +33,8 @@ links:
   - target: ../../catalog/seyfried-2009.md
     relationship: cites
   - target: ../../catalog/seyfried-2005.md
+    relationship: cites
+  - target: ../../catalog/zhang-2012.md
     relationship: cites
   - target: ../flow-phenomenon.ont.yml
     relationship: instance-of
