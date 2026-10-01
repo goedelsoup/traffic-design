@@ -2,10 +2,16 @@ class: mechanism
 label: Speed recovery between calming devices
 description: |
   Drivers slow at a vertical deflection device and speed up again after passing it, so the
-  speed reduction is local and fades with distance from the device. [inference] It partially
-  offsets any single-point calming measure, and is why speed humps are installed in series at
-  short spacing. [inference] How far speeds recover between devices at a given spacing is
-  [open].
+  speed reduction is local and fades with distance from the device. In Portland,
+  85th-percentile speeds were about 21 mph at a hump and 25 to 26 mph 100 ft either side of it.
+  [verified] Source: [Ewing 1999](../../catalog/ewing-1999.md).
+  It partially offsets any single-point calming measure, and is why speed humps are installed
+  in series. [inference]
+  How far speeds recover depends on spacing. Ewing states 0.5 to 1.0 mph more midpoint speed
+  per 100 ft of spacing, up to 1,000 ft. Recovery is incomplete: midpoint speeds stay below
+  pre-calming levels even at wide spacing. [verified] A straight-line fit to his own appendix
+  data gives about 0.4 mph per 100 ft, with spacing explaining about a tenth of the variation.
+  The size of the effect is therefore weaker and noisier than the stated range. [inference]
   It counteracts the raised crosswalk's deflection effect, confining the speed reduction to the approach to the device. [inference]
 properties:
   pathway: |
@@ -21,5 +27,9 @@ links:
     relationship: produces
   - target: ../mechanism/raised-crosswalk-deflection.yml
     relationship: counteracts
+  - target: ../design-parameter/calming-device-spacing.yml
+    relationship: acts-on
+  - target: ../../catalog/ewing-1999.md
+    relationship: cites
   - target: ../mechanism.ont.yml
     relationship: instance-of
