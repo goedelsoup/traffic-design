@@ -1,0 +1,75 @@
+class: interaction
+label: Lane changer meets a vehicle going ahead in the target lane
+description: |
+  A vehicle moving sideways into the next lane and a vehicle already travelling in that lane
+  in the same direction. Their paths merge, so unless the changer finds a gap the two meet
+  side to side or front to back. [inference] The changer's side is the
+  [freeway lane change](../maneuver/freeway-lane-change.yml). Its choice of gap is a
+  [gap acceptance](../behavior/gap-acceptance.yml). [inference]
+
+  **How often, and where, in one country's data.** In Great Britain, 2021–2025, police
+  recorded 317,917 injury collisions between exactly two vehicles. In 6,216 of them one
+  vehicle was changing lane and the other was going ahead from the same compass direction.
+  [verified] Source:
+  [STATS19, lane-change collisions](../../catalog/dft-stats19-2021-2025-lane-change-collisions.md).
+  So about one two-vehicle collision in fifty was of this kind. [inference] Motorways held
+  1,429 of the 6,216 and 70 mph roads 2,160. Of all 317,917, motorways held 8,816 and 70 mph
+  roads 15,274. [verified] So motorways carried 23% of these collisions, against 3% of
+  two-vehicle collisions as a whole. [inference] Most, 4,877, were not at a junction.
+  [verified] Lane changes to the left and to the right were almost equal, 3,112 and 3,104.
+  [verified]
+
+  **How badly.** Of the 6,216, 25 were fatal and 1,002 serious. [verified] That is 16.5%
+  killed or serious, against 20.4% for all two-vehicle collisions. [inference] The two
+  vehicles travel the same way, so the closing speed is the difference of their speeds, not
+  the sum. [inference] On motorways 211 of 1,429 were killed or serious, 14.8%, against 17.0%
+  for two-vehicle motorway collisions. [inference]
+
+  **Where they touch.** When the changer moved left, its first point of impact was its
+  nearside in 1,583 of 3,112, and the vehicle going ahead was struck first on its offside in
+  1,674. Moving right, the changer's offside came first in 1,571 of 3,104 and the other
+  vehicle's nearside in 1,485. [verified] So about half are side-to-side contacts on the
+  side the changer moved towards. [inference] The vehicle going ahead was struck first on
+  its front in 700 and 963 of the two groups. [verified] Whether those are
+  changers cutting in close ahead, or the vehicle going ahead running into the changer's
+  side, the data do not say. [open]
+
+  **Who changes, and who is hit.** The changer was a goods vehicle over 3.5 tonnes in 1,069
+  of the 6,216, and in 557 of the 1,429 on motorways. Such vehicles made up 14,047 of the
+  635,834 vehicles in two-vehicle collisions. [verified] So heavy goods vehicles are about
+  2% of the vehicles in two-vehicle collisions but 17% of the lane changers here, and 39% on
+  motorways. [inference] A large blind area beside the cab is a likely reason, but the data
+  do not say. [open] A motorcycle was the vehicle going ahead in 981 collisions and the
+  changer in 316. [verified] A motorcycle was in 1,274 of the 6,216, about the same share as
+  in two-vehicle collisions overall, 64,704 of 317,917. [inference] When the motorcycle was
+  going ahead, 307 of 981 were killed or serious, 31%. [inference] See
+  [motorcyclist](../road-user-type/motorcyclist.yml).
+
+  **What is not known here.** The data hold no count of lane changes made, so they give
+  crash mixes, not risks. [verified] Source: the catalog entry's defects. Whether a
+  [weaving section](../facility/freeway-weaving-section.yml) raises this collision per lane
+  change is [open]. So is what gap drivers accept, and how the follower in the target lane
+  responds.
+properties:
+  interaction_type: merging
+  is_conflict: "yes"
+links:
+  - target: ../maneuver/freeway-lane-change.yml
+    relationship: between
+    claim_tag: verified
+    source: dft-stats19-2021-2025-lane-change-collisions
+  - target: ../design-element/travel-lane.yml
+    relationship: located-at
+    claim_tag: inference
+  - target: ../behavior/gap-acceptance.yml
+    relationship: related-to
+  - target: ../facility/freeway-weaving-section.yml
+    relationship: related-to
+  - target: ../road-user-type/motorcyclist.yml
+    relationship: related-to
+  - target: far-side-turn-opposing-through-conflict.yml
+    relationship: related-to
+  - target: ../../catalog/dft-stats19-2021-2025-lane-change-collisions.md
+    relationship: cites
+  - target: ../interaction.ont.yml
+    relationship: instance-of
