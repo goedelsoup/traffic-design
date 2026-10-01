@@ -1,0 +1,112 @@
+---
+name: "Department for Transport — road safety open data (STATS19), collision and vehicle files 2021–2025, two-vehicle collisions between a vehicle changing lane and a vehicle going ahead from the same direction"
+description: "Police-recorded personal injury collisions in Great Britain, 2021–2025, between exactly two vehicles: one changing lane to the left or right, the other going ahead from the same compass direction; severity, road class, speed limit, area, junction, lighting, each vehicle's type and first point of impact, against all two-vehicle collisions."
+type: dataset
+obtained: true
+retrieved: 2026-10-01
+location:
+  - kind: url
+    value: https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-collision-last-5-years.csv
+    description: collision file, last 5 years, as read
+  - kind: url
+    value: https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-vehicle-last-5-years.csv
+    description: vehicle file, last 5 years, as read
+  - kind: url
+    value: https://assets.publishing.service.gov.uk/media/6ab2a71d997a4b2950cced58/dft-road-casualty-statistics-road-safety-open-dataset-data-guide-2025.xlsx
+    description: open dataset data guide 2025 (code lists), as read
+  - kind: url
+    value: https://www.gov.uk/government/statistical-data-sets/road-safety-open-data
+    description: gov.uk statistical data set page
+---
+
+Department for Transport, *Road safety open data*, the collision and vehicle files for the
+last 5 years; the same release as
+[far-side turn against opposing traffic](dft-stats19-2021-2025-far-side-turn-opposing.md).
+
+**What was read:** every vehicle row's `vehicle_manoeuvre`, `vehicle_type`,
+`vehicle_direction_from` and `first_point_of_impact`; every collision row's
+`number_of_vehicles`, `collision_severity`, `first_road_class`, `speed_limit`,
+`urban_or_rural_area`, `junction_detail`, `light_conditions` and `collision_year`. Counts are
+by this catalog's own tally.
+
+Code labels, from the data guide, sheet `2024_code_list`: `vehicle_manoeuvre` 11 "Changing
+lane to left", 12 "Changing lane to right", 19 "Going ahead". `first_point_of_impact` 1
+"Front", 2 "Back", 3 "Offside", 4 "Nearside". `first_road_class` 1 "Motorway".
+`urban_or_rural_area` 2 "Rural". `light_conditions` 4 "Darkness - lights lit", 5 "Darkness -
+lights unlit", 6 "Darkness - no lighting", 7 "Darkness - lighting unknown".
+`vehicle_direction_from` 1 to 8 are compass points, 0 "Parked", 9 "unknown (self reported)".
+Motorcycles are `vehicle_type` 2, 3, 4, 5, 23 and 97. Goods vehicles over 3.5 tonnes are 20
+"Goods over 3.5t. and under 7.5t", 21 "Goods 7.5 tonnes mgw and over" and 98 "Goods vehicle -
+unknown weight". 8 "Taxi/Private hire car", 9 "Car", 19 "Van / Goods 3.5 tonnes mgw or under".
+
+**The set.** Collisions with `number_of_vehicles` 2 and exactly two vehicle rows: 317,917.
+Of these, 7,890 had exactly one vehicle changing lane (11 or 12) and the other going ahead
+(19). The same-direction subset requires both vehicles' `vehicle_direction_from` to be the
+same compass point (1 to 8): 6,216 collisions. Of these, 3,112 had the vehicle changing lane
+to the left and 3,104 to the right.
+
+| 2021–2025, two vehicles | Lane change / going ahead, same direction | All |
+|---|---:|---:|
+| Collisions | 6,216 | 317,917 |
+| Fatal / serious / slight | 25 / 1,002 / 5,189 | 3,057 / 61,749 / 253,111 |
+| Motorway | 1,429 | 8,816 |
+| 70 mph | 2,160 | 15,274 |
+| 60 mph | 360 | 34,569 |
+| 50 mph | 679 | 14,237 |
+| 40 mph | 968 | 30,085 |
+| 30 mph | 1,694 | 168,420 |
+| 20 mph | 355 | 55,332 |
+| Rural | 3,072 | 98,892 |
+| Darkness (light conditions 4 to 7) | 1,511 | 81,374 |
+| Including a motorcycle | 1,274 | 64,704 |
+| Including a motorcycle: fatal / serious / slight | 10 / 415 / 849 | 911 / 18,125 / 45,668 |
+| Motorway: fatal / serious / slight | 7 / 204 / 1,218 | 142 / 1,357 / 7,317 |
+
+`junction_detail` 0 "Not at junction or within 20 metres" held 4,877 of the 6,216. By year,
+2021 to 2025, the set held 1,282, 1,324, 1,269, 1,144 and 1,197 collisions.
+
+By vehicle type, within the 6,216:
+
+| | Vehicle changing lane | Vehicle going ahead |
+|---|---:|---:|
+| Car or taxi / private hire car | 3,950 | 4,157 |
+| Goods over 3.5 t or unknown weight | 1,069 | 316 |
+| Van / goods 3.5 t or under | 489 | 280 |
+| Motorcycle | 316 | 981 |
+| Pedal cycle | 232 | 282 |
+| Minibus, bus or coach | 47 | 156 |
+| Any other | 113 | 44 |
+
+On motorways the vehicle changing lane was a goods vehicle over 3.5 tonnes or of unknown
+weight in 557 of the 1,429. Across all 635,834 vehicle rows in two-vehicle collisions, 14,047
+were of those types.
+
+By severity and the type of the vehicle going ahead: motorcycle 4 fatal, 303 serious, 674
+slight; car or taxi 14, 502, 3,641; pedal cycle 2, 71, 209.
+
+First point of impact, within the 6,216:
+
+| | Changing lane to left (3,112) | Changing lane to right (3,104) |
+|---|---:|---:|
+| Lane changer: front / back / offside / nearside | 811 / 323 / 213 / 1,583 | 653 / 484 / 1,571 / 222 |
+| Going-ahead vehicle: front / back / offside / nearside | 700 / 403 / 1,674 / 202 | 963 / 300 / 252 / 1,485 |
+
+The remainder in each row is "Did not impact", unknown or missing.
+
+## Defects noticed
+
+- **No exposure.** No count of lane changes made or of traffic on each road class, so these
+  compare crash mixes, not risks.
+- **Which vehicle changed lane is the police's coding.** Who moved, and who was at fault, is
+  not recorded by the manoeuvre code alone; contributory factors were not read.
+- **Directions are compass points.** On a curving road two vehicles in the same stream may be
+  given different points and fall outside the set; some opposing or crossing pairs may fall
+  in.
+- **Two-vehicle set only.** A lane change that makes a third vehicle brake and be struck from
+  behind is left out, as are lane changes coded with some other manoeuvre for the second
+  vehicle (for example slowing or stopping).
+- **Collision severity is the worst casualty's.** It does not say which road user was hurt.
+  Casualty rows were not read.
+- **Severity coding changed across forces.** Forces using injury-based reporting record more
+  injuries as serious. The adjusted severity fields were not used.
+- **Driving side.** Great Britain keeps left, so the nearside is the left.
