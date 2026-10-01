@@ -1,0 +1,75 @@
+class: road-user-type
+label: Alcohol-impaired pedestrian
+description: |
+  A person on foot with alcohol in the blood, usually above a level at which a driver would be
+  over the limit. [inference] They are as unprotected as any pedestrian. They are modelled as a
+  role of their own because they are common among pedestrians killed, often where the driver
+  was sober. [inference]
+
+  **How common among the dead.** Of 7,215 US crashes in 2023 that killed a pedestrian, the
+  pedestrian killed had a BAC of .08 g/dL or more in 2,165, 30%. [verified] Source:
+  [NHTSA 813 727](../../catalog/nhtsa-813727.md) Table 4. In 1,673 of those the driver's BAC
+  was .00. [verified] That is 77% of them. [inference] A sober pedestrian with a driver at
+  .08 or more made up 684 crashes, 9%. [verified] So among these deaths an impaired
+  pedestrian and a sober driver was about two and a half times as common as the reverse.
+  [inference]
+  The share falls with age. In 2023, 40% of pedestrians killed aged 21–24 were at .08 or
+  more, 37% at 35–44 and 11% at 75–84. [verified] Source: Table 5. In 2014 the overall share
+  was 34%, against 30% in 2023. [verified]
+  In Warsaw, 114 of 158 adult pedestrians killed by passenger cars in 2009–2013, 72.15%, had
+  0.2 ‰ or more of ethanol. [verified] Their mean was 2.00 ‰ and the highest 4.4 ‰.
+  [verified] Source: [Lasota et al. 2019](../../catalog/lasota-2019-ethanol-fatal-pedestrian-injury-severity.md)
+  Table 2, §4.6. Taking ‰ as grams per litre, 2.00 ‰ is about 0.20 g/dL, two and a half
+  times the US .08 line. [inference] In the Northern Territory of Australia, 62 of 82
+  pedestrian deaths in 2013–2023 were recorded as alcohol-related, but the records do not
+  say whose alcohol it was. [verified] Source:
+  [Clifford et al. 2026](../../catalog/clifford-2026-northern-territory-pedestrian-crashes.md)
+  Table 4.
+
+  **Where and how badly.** In Warsaw the impaired dead were mostly men, 81.58%, and were
+  killed mostly in the rural parts of the metropolitan area, 53.51%. The sober were killed
+  mostly in the city, 54.55%. [verified] 78.95% of the impaired died at the scene, against 50%
+  of the sober. [verified] Source: Table 2. Yet the ethanol level did not correlate with any
+  of the five injury scores. [verified] Source: §4.7. The authors conclude that alcohol "is
+  not an independent factor affecting the severity of injuries". [verified] They suggest
+  faster vehicles or slower pre-hospital care on rural roads for the deaths at the scene, and
+  had no vehicle speeds to test this. [verified] So rural roads may explain both who was
+  killed there and where they died. [inference]
+
+  **What the data cannot say.** None of these sources counts how many people walk after
+  drinking, so none gives a risk per trip. [verified] All three count only deaths. [verified]
+  NHTSA estimates the BAC when the test result is unknown, and states that alcohol "may or may
+  not be a contributing factor in the crash". [verified] Source: NHTSA pp. 5–6. Whether
+  alcohol makes a pedestrian more likely to be hit, through gap judgement, balance or where
+  they cross, is [open] here. The corpus measures alcohol's effect only on drivers' lane
+  keeping; see [alcohol impairment](../human-factor/alcohol-impairment.yml).
+
+  **For a design.** Pedestrian deaths in the US fall mostly in the dark and away from
+  intersections. [verified] Source: NHTSA p. 1. The fact sheet does not cross these with
+  alcohol. [verified] Where people walk home from bars after dark, a design that relies on
+  pedestrians waiting for a gap or a signal is relying on the people least able to.
+  [inference] Lower vehicle speed and lighting do not ask the pedestrian to judge anything.
+  [inference] Whether either lowers impaired pedestrian deaths is untested in the sources
+  read. [open]
+properties:
+  protection: unprotected
+links:
+  - target: ../human-factor/pedestrian-impact-tolerance.yml
+    relationship: constrained-by
+    claim_tag: inference
+  - target: pedestrian.yml
+    relationship: related-to
+  - target: ../human-factor/alcohol-impairment.yml
+    relationship: related-to
+  - target: ../context/darkness.yml
+    relationship: related-to
+  - target: ../demand-profile/weekend-late-night-footfall.yml
+    relationship: related-to
+  - target: ../../catalog/nhtsa-813727.md
+    relationship: cites
+  - target: ../../catalog/lasota-2019-ethanol-fatal-pedestrian-injury-severity.md
+    relationship: cites
+  - target: ../../catalog/clifford-2026-northern-territory-pedestrian-crashes.md
+    relationship: cites
+  - target: ../road-user-type.ont.yml
+    relationship: instance-of
