@@ -117,6 +117,7 @@ Sorted by: kind, then alphabetically.
 | [sa-dpti-scramble-crossing.yml](design-standard/sa-dpti-scramble-crossing.yml) | design-standard | South Australia DPTI conditions for scramble pedestrian crossings | 5 | 11v / 2i / 1o | — | 47 |
 | [four-leg-signalized-intersection.yml](facility/four-leg-signalized-intersection.yml) | facility | Four-leg signalized intersection | 6 | 0v / 2i / 0o | — | 24 |
 | [freeway-lane-drop.yml](facility/freeway-lane-drop.yml) | facility | Freeway lane drop | 3 | 1v / 3i / 0o | — | 23 |
+| [kerbside-bus-stop.yml](facility/kerbside-bus-stop.yml) | facility | Kerbside bus stop | 2 | 9v / 3i / 1o | — | 40 |
 | [local-street-traffic-circle.yml](facility/local-street-traffic-circle.yml) | facility | Local-street traffic circle | 3 | 7v / 3i / 1o | 0v / 1i / 0o | 38 |
 | [railway-level-crossing.yml](facility/railway-level-crossing.yml) | facility | Railway level crossing | 3 | 8v / 6i / 1o | 0v / 1i / 0o | 42 |
 | [school-street.yml](facility/school-street.yml) | facility | School street (timed motor-vehicle restriction outside a school) | 3 | 7v / 3i / 1o | 0v / 1i / 0o | 36 |
@@ -344,7 +345,7 @@ Sorted by: kind, then alphabetically.
 | [station-platform-evacuation.yml](scenario/station-platform-evacuation.yml) | scenario | Station platform evacuation | 9 | 1v / 5i / 2o | — | 47 |
 | [battery-electric-car.yml](vehicle-type/battery-electric-car.yml) | vehicle-type | Battery electric car | 3 | 10v / 2i / 1o | — | 34 |
 | [cargo-bicycle.yml](vehicle-type/cargo-bicycle.yml) | vehicle-type | Cargo bicycle | 3 | 12v / 7i / 2o | 0v / 1i / 0o | 51 |
-| [city-bus.yml](vehicle-type/city-bus.yml) | vehicle-type | City bus | 3 | 6v / 6i / 2o | 0v / 1i / 0o | 36 |
+| [city-bus.yml](vehicle-type/city-bus.yml) | vehicle-type | City bus | 4 | 8v / 6i / 3o | 0v / 1i / 0o | 47 |
 | [conventional-bicycle.yml](vehicle-type/conventional-bicycle.yml) | vehicle-type | Conventional bicycle | 4 | 5v / 6i / 2o | — | 46 |
 | [electric-kick-scooter.yml](vehicle-type/electric-kick-scooter.yml) | vehicle-type | Electric kick scooter | 3 | 9v / 5i / 1o | — | 39 |
 | [full-size-pickup.yml](vehicle-type/full-size-pickup.yml) | vehicle-type | Full-size pickup truck | 5 | 4v / 1i / 1o | — | 34 |

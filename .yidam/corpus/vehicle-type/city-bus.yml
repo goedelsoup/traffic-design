@@ -26,11 +26,22 @@ description: |
   [verified] Source: Discussion. Which features of a corridor set the rate is [open].
   A city bus is driven by a professional [driver](../road-user-type/driver.yml) and carries
   standing passengers. [inference]
+  Its layout sets how long it stands at a stop for a wheelchair user. On 12 m low-floor buses
+  in Ann Arbor, Michigan, with a front-door ramp and two securement areas, boarding with the
+  driver's securement averaged 90.9 s across 28 wheeled mobility users. [verified] Source:
+  [Lim and D'Souza 2021](../../catalog/lim-2021-wheeled-mobility-transit.md) §4.4.
+  Participants reported that the floor-mounted fare machine at the top of the ramp obstructed
+  turning, and that turning into the securement area needed several manoeuvres. [verified]
+  Source: §3.4. See the [kerbside bus stop](../facility/kerbside-bus-stop.yml). Whether a
+  different interior layout would shorten those times is [open]: the study tested one bus
+  design.
 links:
   - target: ../road-user-type/driver.yml
     relationship: carries
     claim_tag: inference
   - target: ../../catalog/morency-2018-bus-vs-car-injury.md
+    relationship: cites
+  - target: ../../catalog/lim-2021-wheeled-mobility-transit.md
     relationship: cites
   - target: ../vehicle-type.ont.yml
     relationship: instance-of

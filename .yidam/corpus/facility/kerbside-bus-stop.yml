@@ -1,0 +1,40 @@
+class: facility
+label: Kerbside bus stop
+description: |
+  A place on the footway edge where a fixed-route bus pulls in to let passengers board and
+  leave, with the waiting area behind the kerb and the bus standing in the traffic or a lay-by
+  lane beside it. [inference] It is filed as a segment because it sits along a street rather
+  than at a junction; the facility types have no closer fit. [inference]
+  The time the bus stands at the stop depends on who boards. In Ann Arbor, Michigan, 28
+  experienced users of powered wheelchairs, manual wheelchairs and scooters boarded 12 m
+  low-floor buses by a front-door folding ramp at three stops that "complied with relevant
+  federal accessibility standards". [verified] Source:
+  [Lim and D'Souza 2021](../../catalog/lim-2021-wheeled-mobility-transit.md) §2.1–§2.3.
+  Getting on took 43.1 ± 25.0 s and the driver's securement of the device 47.8 ± 14.9 s;
+  removing it took 27.7 ± 10.1 s and getting off 40.8 ± 19.0 s. [verified] Source: §3.2.
+  Boarding with securement was 90.9 ± 33.1 s. [verified] Source: §4.4. Leaving with securement
+  removal sums to about 68 s. [inference] The paper excluded one trip in which another
+  wheelchair user was already aboard and getting on took "approaching 4.5 min". [verified]
+  Source: §4.3.
+  Older users who needed more length to parallel-park their device took longer. Against a
+  modelled 29.6 s for a user of average age with a short parallel-park length, one standard
+  deviation more parallel-park length went with 39.0 s more to get on for users one standard
+  deviation older. [verified] Source: §3.2. The sample was
+  capable, experienced riders in summer, which the authors say may understate times.
+  [verified] Source: §4.5.
+  Some of the difficulty lay at the stop rather than on the bus: participants reported too
+  little room on the footway to turn onto the ramp and too little run-off at its foot.
+  [verified] Source: §3.4. Two climbed the ramp facing backwards because of its slope.
+  [verified] Source: §3.4. US rules allow a vehicle ramp of up to 9.5°, and a study the paper
+  cites found field slopes of −4° to 15.5°. [verified] Source: §4.3. How a higher boarding
+  kerb would shorten and flatten the ramp is [open]: no source read measures kerb height at
+  stops against ramp slope or boarding time. See [kerb height](../design-parameter/kerb-height.yml)
+  and the [wheelchair user](../road-user-type/wheelchair-user.yml).
+properties:
+  facility_type: segment
+  setting: urban
+links:
+  - target: ../../catalog/lim-2021-wheeled-mobility-transit.md
+    relationship: cites
+  - target: ../facility.ont.yml
+    relationship: instance-of
