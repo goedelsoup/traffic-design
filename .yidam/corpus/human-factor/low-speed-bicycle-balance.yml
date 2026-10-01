@@ -39,7 +39,8 @@ description: |
   [inference] The study measured rates, not sideways distance, so it gives no width a slow
   rider needs. [verified] How much lateral room a slow or looking-back rider sweeps is [open]
   in this corpus. So is whether a mirror, a wider path or a layout that removes the look back
-  cuts single-bicycle falls.
+  cuts single-bicycle falls. A [cycle-path chicane](../design-element/cycle-path-chicane.yml)
+  that slows riders on purpose pulls them into this unstable range. [inference]
 
   **Why it may matter for crashes.** The paper cites a Dutch report that 70% of cycling
   crashes in the Netherlands in 2020 were single-actor, with "slippery surfaces and loss of
@@ -65,6 +66,8 @@ links:
     relationship: constrains
     claim_tag: inference
   - target: ../design-element/cycle-track.yml
+    relationship: related-to
+  - target: ../design-element/cycle-path-chicane.yml
     relationship: related-to
   - target: ../../catalog/alizadehsaravi-2023-bicycle-balance-assist.md
     relationship: cites
