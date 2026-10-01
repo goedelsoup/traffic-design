@@ -31,7 +31,8 @@ Sorted by: kind, then alphabetically.
 | [stop-go-decision-at-yellow.yml](behavior/stop-go-decision-at-yellow.yml) | behavior | Stop-or-go decision at yellow onset | 3 | 0v / 2i / 0o | — | 16 |
 | [darkness.yml](context/darkness.yml) | context | Darkness | 5 | 2v / 3i / 0o | — | 31 |
 | [emergency-evacuation.yml](context/emergency-evacuation.yml) | context | Emergency evacuation | 3 | 0v / 2i / 1o | — | 17 |
-| [wet-surface.yml](context/wet-surface.yml) | context | Wet riding surface | 3 | 2v / 1i / 1o | — | 20 |
+| [precipitation.yml](context/precipitation.yml) | context | Precipitation (rain and snow) | 5 | 2v / 4i / 0o | 0v / 3i / 0o | 35 |
+| [wet-surface.yml](context/wet-surface.yml) | context | Wet riding surface | 4 | 3v / 1i / 2o | — | 27 |
 | [pedestrian-hybrid-beacon.yml](control-device/pedestrian-hybrid-beacon.yml) | control-device | Pedestrian hybrid beacon (HAWK) | 4 | 3v / 1i / 0o | — | 24 |
 | [pedestrian-signal-head.yml](control-device/pedestrian-signal-head.yml) | control-device | Pedestrian signal head | 4 | 2v / 0i / 0o | — | 23 |
 | [rectangular-rapid-flashing-beacon.yml](control-device/rectangular-rapid-flashing-beacon.yml) | control-device | Rectangular rapid flashing beacon (RRFB) | 5 | 4v / 2i / 0o | 0v / 1i / 0o | 38 |
@@ -86,6 +87,7 @@ Sorted by: kind, then alphabetically.
 | [elvik-goel-2019-sin-meta-analysis.yml](finding/elvik-goel-2019-sin-meta-analysis.yml) | finding | Elvik & Goel 2019 — the safety-in-numbers exponent is near 0.4 but varies widely and unexplained | 4 | 12v / 2i / 0o | 0v / 1i / 1o | 42 |
 | [ewing-1999-hump-spacing-recovery.yml](finding/ewing-1999-hump-spacing-recovery.yml) | finding | Ewing 1999 — speeds between humps rise with spacing but stay below pre-calming levels | 6 | 3v / 3i / 0o | 0v / 1i / 0o | 41 |
 | [fayish-gross-2010-lpi-crash-reduction.yml](finding/fayish-gross-2010-lpi-crash-reduction.yml) | finding | Fayish and Gross 2010 — LPIs cut pedestrian crashes by about 59% in State College | 6 | 5v / 1i / 0o | 0v / 2i / 0o | 37 |
+| [fhwa-2006-weather-freeway-parameters.yml](finding/fhwa-2006-weather-freeway-parameters.yml) | finding | FHWA 2006 — on three US metropolitan freeway networks, rain cut capacity by 10–11% at any intensity and snow by 12–20%, while jam density did not change | 4 | 5v / 3i / 0o | — | 42 |
 | [fitzpatrick-2006-pedestrian-accepted-gap.yml](finding/fitzpatrick-2006-pedestrian-accepted-gap.yml) | finding | NCHRP 562 — pedestrians' 85th-percentile accepted gap was 8.4 s, below the HCM critical gap | 4 | 4v / 1i / 0o | — | 31 |
 | [fitzpatrick-2006-yielding-by-treatment.yml](finding/fitzpatrick-2006-yielding-by-treatment.yml) | finding | NCHRP 562 — drivers yielded 97–99% at red-indication crossings, and 17–87% at other treatments | 6 | 4v / 0i / 0o | — | 38 |
 | [fyhri-2017-seasonal-cyclist-overlooks.yml](finding/fyhri-2017-seasonal-cyclist-overlooks.yml) | finding | Fyhri et al. 2017 — Oslo cyclists report fewer overlooks by drivers as the season fills up | 4 | 12v / 1i / 0o | 0v / 0i / 1o | 50 |
@@ -214,7 +216,7 @@ Sorted by: kind, then alphabetically.
 | [entry-lane-capacity.yml](performance-measure/entry-lane-capacity.yml) | performance-measure | Entry-lane capacity | 3 | 3v / 1i / 0o | 0v / 1i / 0o | 22 |
 | [impact-speed.yml](performance-measure/impact-speed.yml) | performance-measure | Impact speed | 2 | 0v / 2i / 0o | — | 15 |
 | [intersection-crash-frequency.yml](performance-measure/intersection-crash-frequency.yml) | performance-measure | Intersection crash frequency | 3 | 2v / 2i / 0o | 0v / 1i / 0o | 25 |
-| [lane-throughput.yml](performance-measure/lane-throughput.yml) | performance-measure | Lane throughput (flow rate) | 6 | 5v / 0i / 0o | — | 34 |
+| [lane-throughput.yml](performance-measure/lane-throughput.yml) | performance-measure | Lane throughput (flow rate) | 7 | 6v / 0i / 0o | — | 40 |
 | [lateral-passing-clearance.yml](performance-measure/lateral-passing-clearance.yml) | performance-measure | Lateral passing clearance | 3 | 1v / 3i / 0o | — | 23 |
 | [ninety-fifth-percentile-queue.yml](performance-measure/ninety-fifth-percentile-queue.yml) | performance-measure | 95th-percentile queue | 4 | 3v / 0i / 0o | — | 22 |
 | [operating-speed.yml](performance-measure/operating-speed.yml) | performance-measure | Operating speed (85th-percentile free-flow speed) | 3 | 1v / 2i / 0o | — | 21 |
