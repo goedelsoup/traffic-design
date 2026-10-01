@@ -41,7 +41,7 @@ Sorted by: kind, then alphabetically.
 | [active-work-zone.yml](context/active-work-zone.yml) | context | Active road work zone | 5 | 10v / 5i / 1o | 1v / 0i / 0o | 55 |
 | [child-protection-zone.yml](context/child-protection-zone.yml) | context | Child protection zone (school zone) | 7 | 7v / 9i / 1o | 0v / 3i / 0o | 63 |
 | [clock-change-transition.yml](context/clock-change-transition.yml) | context | Clock change between standard and daylight saving time | 6 | 11v / 6i / 1o | 0v / 2i / 0o | 57 |
-| [darkness.yml](context/darkness.yml) | context | Darkness | 15 | 9v / 12i / 1o | — | 100 |
+| [darkness.yml](context/darkness.yml) | context | Darkness | 17 | 10v / 13i / 1o | — | 112 |
 | [defective-road-surface.yml](context/defective-road-surface.yml) | context | Poor or defective carriageway surface | 10 | 8v / 12i / 1o | 0v / 1i / 1o | 58 |
 | [emergency-evacuation.yml](context/emergency-evacuation.yml) | context | Emergency evacuation | 3 | 0v / 2i / 1o | — | 17 |
 | [extreme-heat.yml](context/extreme-heat.yml) | context | Extreme heat | 5 | 10v / 4i / 1o | 0v / 3i / 0o | 43 |
@@ -62,6 +62,7 @@ Sorted by: kind, then alphabetically.
 | [blister-tactile-paving.yml](control-device/blister-tactile-paving.yml) | control-device | Blister tactile paving | 4 | 9v / 5i / 2o | 0v / 1i / 0o | 55 |
 | [countdown-pedestrian-signal.yml](control-device/countdown-pedestrian-signal.yml) | control-device | Countdown pedestrian signal | 6 | 8v / 9i / 3o | — | 65 |
 | [dynamic-speed-feedback-sign.yml](control-device/dynamic-speed-feedback-sign.yml) | control-device | Dynamic speed feedback sign | 4 | 6v / 4i / 1o | 0v / 1i / 0o | 43 |
+| [longitudinal-pavement-marking.yml](control-device/longitudinal-pavement-marking.yml) | control-device | Longitudinal pavement marking (lane, centre and edge lines) | 9 | 11v / 9i / 2o | — | 74 |
 | [pedestrian-guardrail.yml](control-device/pedestrian-guardrail.yml) | control-device | Pedestrian guardrail | 6 | 13v / 7i / 1o | 0v / 2i / 0o | 54 |
 | [pedestrian-hybrid-beacon.yml](control-device/pedestrian-hybrid-beacon.yml) | control-device | Pedestrian hybrid beacon (HAWK) | 6 | 7v / 2i / 0o | — | 39 |
 | [pedestrian-signal-head.yml](control-device/pedestrian-signal-head.yml) | control-device | Pedestrian signal head | 6 | 5v / 1i / 0o | — | 34 |
