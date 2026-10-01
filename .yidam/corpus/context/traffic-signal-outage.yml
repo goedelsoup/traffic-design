@@ -1,0 +1,66 @@
+class: context
+label: Traffic signal outage
+description: |
+  A period when a junction's or crossing's traffic signals are dark or failing, so the control
+  the design relies on is gone while the geometry stays. [inference] It is a temporary
+  condition laid over the permanent design, like a work zone. [inference]
+  In Great Britain the Highway Code tells drivers: "If the traffic lights are not working,
+  treat the situation as you would an unmarked junction and proceed with great care."
+  [verified] Source: rule 176 in
+  [the Highway Code, rules 159–203](../../catalog/dft-highway-code-rules-159-203.md). So a
+  dark signal hands the junction to drivers negotiating priority among themselves, as at
+  [all-way stop control](../control-scheme/all-way-stop-control.yml) but without its signs.
+  [inference]
+
+  **How often it shows up in crash records.** Police in Great Britain coded 913 injury
+  collisions in 2021–2023 as "Auto traffic signal - out", about 300 a year, out of 311,349.
+  [verified] Source:
+  [STATS19 signal outage collisions](../../catalog/dft-stats19-2021-2023-traffic-signal-outage.md).
+  Against 27,384 collisions at working signal junctions in the same years, 539 were at
+  junctions with the signals out. [verified] Neither figure says how often signals fail or for
+  how long, so these numbers say nothing about risk per hour of outage. [inference]
+
+  **What the collisions look like.** Of the 311 junction outage collisions also coded as
+  signal-controlled, 14.8% killed or seriously injured someone, against 20.4% at working
+  signals. [verified] 17.0% involved a single vehicle, against 24.2%, and pedestrians were
+  10.9% of casualties, against 15.2%. [verified] Each gap is about two to three standard
+  errors on a simple proportion test. [inference] So the collisions recorded during outages
+  lean towards less severe crashes between vehicles. [inference] That fits drivers slowing
+  and negotiating when the signals are dark, so that impacts happen at lower speed. [inference]
+  It fits equally a recording effect, if officers attending for the outage log minor
+  collisions they would otherwise not see. [inference] Which of the two holds is [open].
+
+  **Limits.** 205 of the 539 junction outage collisions were coded give way or uncontrolled,
+  and 142 of those were at T-junctions. [verified] Whether those were signal junctions coded
+  by their state at the time, or other junctions near a failed signal, cannot be told from the
+  files. [open] 251 outage collisions were away from any junction or crossing facility.
+  [verified] One force supplied 36.1% of the records, against 22.2% of all collisions.
+  [verified] From 2024 the field is mostly missing. [verified] Whether a dark signal is more
+  or less dangerous than a working one, per vehicle passing, is [open] in this corpus.
+properties:
+  context_kind: temporal
+links:
+  - target: ../facility/four-leg-signalized-intersection.yml
+    relationship: conditions
+  - target: ../behavior/driver-yielding.yml
+    relationship: conditions
+    claim_tag: inference
+  - target: ../behavior/speed-choice.yml
+    relationship: conditions
+    claim_tag: inference
+  - target: ../facility/signal-controlled-midblock-crossing.yml
+    relationship: related-to
+  - target: ../control-scheme/all-way-stop-control.yml
+    relationship: related-to
+  - target: ../control-scheme/fixed-time-signal-control.yml
+    relationship: related-to
+  - target: ../control-device/vehicle-signal-head.yml
+    relationship: related-to
+  - target: active-work-zone.yml
+    relationship: related-to
+  - target: ../../catalog/dft-highway-code-rules-159-203.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2023-traffic-signal-outage.md
+    relationship: cites
+  - target: ../context.ont.yml
+    relationship: instance-of
