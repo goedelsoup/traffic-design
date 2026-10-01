@@ -10,7 +10,7 @@ location:
     description: PDF, 53 pages, as read
   - kind: url
     value: https://www.gov.uk/government/publications/mini-roundabouts
-    description: gov.uk publication page, "Mini roundabouts: definition and use", first published 3 November 2011
+    description: "gov.uk publication page, 'Mini roundabouts: definition and use', first published 3 November 2011"
 ---
 
 County Surveyors Society and Department for Transport, *Mini-roundabouts: good practice
