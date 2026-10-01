@@ -1,0 +1,51 @@
+class: jurisdiction
+label: New York City
+description: |
+  A city within [the United States](united-states.yml) whose street rules are set partly by
+  its state and partly by exceptions to the state's rules, in ways that bear on several
+  results held here. [inference]
+  In the mid-1990s every state permitted right turn on red "unless a sign prohibits the turn
+  (New York's law does not apply in New York City)". [verified] Source:
+  [NHTSA report to Congress](../../catalog/nhtsa-1995-rtor.md), Executive Summary.
+  "By law, the city can only install fixed cameras within designated school speed zones", and
+  by 2023 about two-thirds of its streets were eligible. [verified] Source:
+  [Stagoff-Belfort et al. 2025](../../catalog/stagoff-belfort-2025.md), Results. So a
+  municipal programme here runs inside a perimeter drawn by state law; the city chooses sites
+  only within it. [inference]
+  Since 4 January 2025, drivers entering Manhattan south of 60th Street have been charged a
+  toll. [verified] Source:
+  [Itzkowitz et al. 2026](../../catalog/itzkowitz-2026-nyc-congestion-relief-zone-crashes.md),
+  Introduction. The city "typically provides 7 s for the LPI"; its 42 leading pedestrian
+  interval sites gave a pedestrian crash modification factor of 0.91 that was not
+  significant, against 0.81 in Chicago. [verified] Source:
+  [FHWA-HRT-18-044](../../catalog/fhwa-hrt-18-044.md) pp.28, 61–62.
+  If the 1990s exemption still holds, a result measured here comes from streets without right
+  turn on red by default and, since 2025, with a priced centre. [inference] A treatment whose
+  benefit runs through turning conflicts, such as a leading interval, may therefore show a different
+  effect here than in a city where right turns on red are permitted. [inference] Whether that
+  explains the gap between New York and Chicago was not tested. [open]
+properties:
+  level: municipal
+  drives_on: right
+links:
+  - target: united-states.yml
+    relationship: related-to
+  - target: ../control-scheme/right-turn-on-red.yml
+    relationship: related-to
+  - target: ../control-scheme/automated-speed-enforcement.yml
+    relationship: related-to
+  - target: ../control-scheme/cordon-congestion-charge.yml
+    relationship: related-to
+  - target: ../control-scheme/leading-pedestrian-interval.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/nhtsa-1995-rtor.md
+    relationship: cites
+  - target: ../../catalog/stagoff-belfort-2025.md
+    relationship: cites
+  - target: ../../catalog/itzkowitz-2026-nyc-congestion-relief-zone-crashes.md
+    relationship: cites
+  - target: ../../catalog/fhwa-hrt-18-044.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of
