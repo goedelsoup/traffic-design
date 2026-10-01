@@ -1,0 +1,41 @@
+class: facility
+label: Urban footway (sidewalk)
+description: |
+  The paved strip beside a street that is reserved for walking, together with the paths and
+  stops that pedestrians use between crossings. [inference] It has no vehicle traffic, so most
+  injuries on it are falls. [inference]
+  In Oslo in 2016, the emergency clinic recorded 6,109 pedestrians injured in falls with no
+  other road user involved, and 200 struck by a vehicle. [verified] Source:
+  [Elvik & Bjørnskau 2019](../../catalog/elvik-2019-oslo-falls.md) Introduction. Of the
+  falls, 4,804 were on locations coded as traffic: road, pedestrian crossing, sidewalk, public
+  transport stop, and path for walking or cycling. [verified] Source: §3. Their rate per km
+  walked was "roughly 90–110 times higher" than the injury rate of car occupants per km.
+  [verified] Source: §4. The two rates are per km on foot and per km by car, so this compares
+  modes and does not compare trips. [inference]
+  Fall injuries are left out of road-crash statistics, which count only crashes involving a
+  vehicle. [verified] Source: Introduction. So a design judged on those statistics alone
+  misses most of the injuries that happen on its footways. [inference] Finnish slip injuries
+  "occur typically on the sidewalk, outdoor path, courtyard or in a parking lot". [verified]
+  Source: [Hippi & Kangas 2022](../../catalog/hippi-2022.md) §2, citing others.
+  Its condition depends on maintenance as well as design. In Finland, sidewalks are kept
+  clear by ploughing and gritting, and salt "is not typically used on sidewalks". [verified]
+  Source: [Ruuhela et al. 2025](../../catalog/ruuhela-2025.md) Introduction. How width,
+  gradient, surface material and drainage change the fall rate is [open]: no source read
+  measures them.
+  The setting is urban because the data come from Oslo and Finnish cities. [inference]
+properties:
+  facility_type: segment
+  setting: urban
+links:
+  - target: ../context/snow-and-ice-on-footways.yml
+    relationship: subject-to
+    claim_tag: verified
+    source: elvik-2019-oslo-falls
+  - target: ../../catalog/elvik-2019-oslo-falls.md
+    relationship: cites
+  - target: ../../catalog/hippi-2022.md
+    relationship: cites
+  - target: ../../catalog/ruuhela-2025.md
+    relationship: cites
+  - target: ../facility.ont.yml
+    relationship: instance-of
