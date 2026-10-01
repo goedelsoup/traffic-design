@@ -1,0 +1,60 @@
+class: design-parameter
+label: Refuge island depth (along the line of crossing)
+description: |
+  How much room a central refuge gives a person waiting on it, measured across the road, in
+  the direction they are crossing. [inference] It decides who can stop there: whatever is
+  longer than the island, in the direction of travel, overhangs a live lane. [inference] It
+  is separate from how long the island is along the road, which
+  [crossing width](crossing-width.yml) governs. [inference] The guides do not use one word
+  for it. One calls it "width", another "long (in the direction of travel for the cyclist)".
+  [verified] Sources below. That both mean this dimension is read from what each says it
+  must hold. [inference]
+
+  **What the guides ask.** A US source sets a floor: a raised median or crossing island
+  "must be at least 1.2 m (4 ft) wide and 1.8 m (6 ft) long". [verified] Source:
+  [Zegeer et al. 2005](../../catalog/zegeer-2005.md) Table 11, citing MUTCD and AASHTO.
+  British access guidance asks for more: "Where centre refuge islands are provided at a
+  crossing, they must be a minimum of 1500mm in width to be able to cater for wheelchair
+  users, but preferably 2000mm in width." On a staggered crossing "the clear space between
+  guardrails must be a minimum of 2000mm". [verified] Source:
+  [Inclusive Mobility](../../catalog/dft-2021-inclusive-mobility.md) §4.10, p. 43. British
+  cycle guidance asks that a refuge be "at least 3.0m long (in the direction of travel for
+  the cyclist) to protect users, including the cycle design vehicle, wheelchairs and
+  mobility scooters." [verified] Source:
+  [LTN 1/20](../../catalog/dft-2020-ltn-1-20-cycle-infrastructure-design.md) §10.4.7, p. 100.
+  Its cycle design vehicle "is assumed as 2.8m long and 1.2m wide." [verified] Source: §5.4.1,
+  Table 5-1.
+
+  **Reading the ladder.** So the figures step up with the user to be held: 1.2 m, 1.5 m with
+  2.0 m preferred for a wheelchair user, and 3.0 m for a cycle of up to 2.8 m. [inference]
+  A 1.2 m island is shorter than the cycle design vehicle by 1.6 m, so a long cycle waiting
+  on it would stand partly in a traffic lane. [inference] None of the three sources gives
+  evidence that a deeper island changes crashes, yielding or delay. [verified] Source: the
+  catalog entries. The refuge evidence held in this corpus is for the presence of an island,
+  not its depth; see [median refuge island](../design-element/median-refuge-island.yml).
+  [inference] How crash risk or crossing delay varies with island depth is [open].
+properties:
+  unit: m
+  quantity_kind: width
+  typical_min: 1.2
+  typical_max: 3.0
+links:
+  - target: ../design-element/median-refuge-island.yml
+    relationship: parameter-of
+    claim_tag: inference
+  - target: crossing-width.yml
+    relationship: related-to
+  - target: ../road-user-type/wheelchair-user.yml
+    relationship: related-to
+  - target: ../road-user-type/mobility-scooter-rider.yml
+    relationship: related-to
+  - target: ../road-user-type/cyclist.yml
+    relationship: related-to
+  - target: ../../catalog/zegeer-2005.md
+    relationship: cites
+  - target: ../../catalog/dft-2021-inclusive-mobility.md
+    relationship: cites
+  - target: ../../catalog/dft-2020-ltn-1-20-cycle-infrastructure-design.md
+    relationship: cites
+  - target: ../design-parameter.ont.yml
+    relationship: instance-of
