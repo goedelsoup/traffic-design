@@ -126,7 +126,7 @@ Sorted by: kind, then alphabetically.
 | [station-egress-route.yml](facility/station-egress-route.yml) | facility | Station platform egress route | 4 | 1v / 3i / 1o | — | 29 |
 | [two-lane-rural-road.yml](facility/two-lane-rural-road.yml) | facility | Two-lane rural road | 4 | 2v / 3i / 0o | — | 29 |
 | [uncontrolled-pedestrian-crossing.yml](facility/uncontrolled-pedestrian-crossing.yml) | facility | Uncontrolled pedestrian crossing | 8 | 3v / 2i / 0o | — | 38 |
-| [urban-footway.yml](facility/urban-footway.yml) | facility | Urban footway (sidewalk) | 6 | 7v / 6i / 1o | 1v / 0i / 0o | 49 |
+| [urban-footway.yml](facility/urban-footway.yml) | facility | Urban footway (sidewalk) | 7 | 8v / 7i / 2o | 1v / 0i / 0o | 58 |
 | [barbosa-1995-speed-between-measures.yml](finding/barbosa-1995-speed-between-measures.yml) | finding | Barbosa 1995 — speed between calming measures follows the crossing speed of the one before | 5 | 5v / 1i / 0o | 0v / 1i / 0o | 35 |
 | [basch-2023-bike-lane-obstruction.yml](finding/basch-2023-bike-lane-obstruction.yml) | finding | Basch et al. 2023 — when a parked vehicle or garbage blocked a Manhattan protected bike lane, 88% of riders went round it through the traffic lane | 3 | 6v / 3i / 0o | — | 34 |
 | [bhagavathula-2021-crosswalk-lighting-plateau.yml](finding/bhagavathula-2021-crosswalk-lighting-plateau.yml) | finding | Bhagavathula et al. 2021 — night detection of a crossing mannequin stops improving above about 10 lux vertical at midblock and 14 lux horizontal at intersections, and older drivers detect about 60 m closer | 4 | 7v / 2i / 1o | 0v / 1i / 0o | 42 |
@@ -351,6 +351,7 @@ Sorted by: kind, then alphabetically.
 | [conventional-bicycle.yml](vehicle-type/conventional-bicycle.yml) | vehicle-type | Conventional bicycle | 4 | 5v / 6i / 2o | — | 46 |
 | [electric-kick-scooter.yml](vehicle-type/electric-kick-scooter.yml) | vehicle-type | Electric kick scooter | 3 | 9v / 5i / 1o | — | 39 |
 | [full-size-pickup.yml](vehicle-type/full-size-pickup.yml) | vehicle-type | Full-size pickup truck | 5 | 4v / 1i / 1o | — | 34 |
+| [mobility-scooter.yml](vehicle-type/mobility-scooter.yml) | vehicle-type | Mobility scooter | 4 | 8v / 3i / 1o | — | 34 |
 | [motorized-two-wheeler.yml](vehicle-type/motorized-two-wheeler.yml) | vehicle-type | Motorized two-wheeler (motorcycle, scooter, moped) | 3 | 5v / 5i / 2o | — | 30 |
 | [passenger-car.yml](vehicle-type/passenger-car.yml) | vehicle-type | Passenger car | 6 | 3v / 4i / 0o | 0v / 1i / 0o | 40 |
 | [pedelec.yml](vehicle-type/pedelec.yml) | vehicle-type | Pedelec (pedal-assist e-bike) | 3 | 1v / 5i / 1o | — | 23 |

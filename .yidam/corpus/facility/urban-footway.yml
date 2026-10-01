@@ -29,6 +29,13 @@ description: |
   [Philp et al. 2022](../../catalog/philp-2022-footfall-archetypes.md) Table 2; see
   [the footfall profile](../demand-profile/high-street-retail-footfall.yml). Those counts are
   smartphones, so they time the peak but do not size it. [inference]
+  Not everyone on it walks. UK guidance allows class 2 and 3 mobility scooters and powered
+  wheelchairs on pavements at up to 4 mph, if no wider than 0.85 m, and tells their users to
+  "make way for other people using the pavement". [verified] Source:
+  [GOV.UK guide](../../catalog/govuk-mobility-scooter-rules.md) Classes; Driving on pavements.
+  So a footway is sized for vehicles too. [inference] See the
+  [mobility scooter](../vehicle-type/mobility-scooter.yml). How often they collide with people
+  walking is [open].
 properties:
   facility_type: segment
   setting: urban
@@ -44,6 +51,8 @@ links:
   - target: ../../catalog/ruuhela-2025.md
     relationship: cites
   - target: ../../catalog/philp-2022-footfall-archetypes.md
+    relationship: cites
+  - target: ../../catalog/govuk-mobility-scooter-rules.md
     relationship: cites
   - target: ../facility.ont.yml
     relationship: instance-of
