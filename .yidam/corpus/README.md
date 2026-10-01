@@ -126,7 +126,7 @@ Sorted by: kind, then alphabetically.
 | [cycle-path-chicane.yml](design-element/cycle-path-chicane.yml) | design-element | Cycle-path chicane (kerb extension and serpentine curve) | 7 | 12v / 6i / 3o | — | 66 |
 | [cycle-track.yml](design-element/cycle-track.yml) | design-element | Cycle track | 9 | 11v / 6i / 2o | 1v / 0i / 0o | 68 |
 | [egress-stair.yml](design-element/egress-stair.yml) | design-element | Egress stair | 4 | 4v / 4i / 1o | — | 31 |
-| [footway.yml](design-element/footway.yml) | design-element | Footway (sidewalk) | 9 | 7v / 5i / 0o | — | 56 |
+| [footway.yml](design-element/footway.yml) | design-element | Footway (sidewalk) | 10 | 8v / 6i / 0o | — | 63 |
 | [marked-crosswalk.yml](design-element/marked-crosswalk.yml) | design-element | Marked crosswalk | 6 | 9v / 5i / 0o | — | 50 |
 | [median-refuge-island.yml](design-element/median-refuge-island.yml) | design-element | Median refuge island | 8 | 5v / 5i / 0o | — | 51 |
 | [on-street-parking-lane.yml](design-element/on-street-parking-lane.yml) | design-element | On-street parking lane | 2 | 3v / 4i / 1o | — | 24 |
@@ -144,6 +144,7 @@ Sorted by: kind, then alphabetically.
 | [cycle-lane-width.yml](design-parameter/cycle-lane-width.yml) | design-parameter | Cycle lane width | 5 | 6v / 5i / 2o | 0v / 1i / 0o | 50 |
 | [entry-path-radius.yml](design-parameter/entry-path-radius.yml) | design-parameter | Roundabout entry path radius (R1) | 3 | 2v / 2i / 0o | — | 23 |
 | [footway-clear-width.yml](design-parameter/footway-clear-width.yml) | design-parameter | Footway clear width | 9 | 10v / 5i / 3o | — | 70 |
+| [footway-gradient.yml](design-parameter/footway-gradient.yml) | design-parameter | Footway gradient (longitudinal slope and crossfall) | 10 | 15v / 10i / 2o | 1v / 0i / 2o | 85 |
 | [horizontal-curve-radius.yml](design-parameter/horizontal-curve-radius.yml) | design-parameter | Horizontal curve radius | 10 | 8v / 7i / 2o | 0v / 1i / 0o | 70 |
 | [hump-height.yml](design-parameter/hump-height.yml) | design-parameter | Hump height | 2 | 0v / 2i / 0o | — | 18 |
 | [intersection-sight-distance.yml](design-parameter/intersection-sight-distance.yml) | design-parameter | Intersection sight distance (junction visibility splay) | 14 | 13v / 11i / 2o | — | 99 |
