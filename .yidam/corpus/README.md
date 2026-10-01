@@ -29,18 +29,24 @@ Sorted by: kind, then alphabetically.
 | [emergency-evacuation.yml](context/emergency-evacuation.yml) | context | Emergency evacuation | 3 | 0v / 2i / 1o | — | 17 |
 | [pedestrian-signal-head.yml](control-device/pedestrian-signal-head.yml) | control-device | Pedestrian signal head | 4 | 2v / 0i / 0o | — | 23 |
 | [vehicle-signal-head.yml](control-device/vehicle-signal-head.yml) | control-device | Vehicle signal head | 2 | 0v / 2i / 0o | — | 15 |
+| [yield-sign.yml](control-device/yield-sign.yml) | control-device | Yield sign | 3 | 1v / 2i / 0o | — | 19 |
 | [fixed-time-signal-control.yml](control-scheme/fixed-time-signal-control.yml) | control-scheme | Fixed-time signal control | 3 | 0v / 3i / 0o | — | 19 |
 | [leading-pedestrian-interval.yml](control-scheme/leading-pedestrian-interval.yml) | control-scheme | Leading pedestrian interval | 5 | 4v / 0i / 0o | — | 27 |
+| [yield-on-entry.yml](control-scheme/yield-on-entry.yml) | control-scheme | Yield on entry | 3 | 3v / 1i / 0o | — | 23 |
 | [evacuation-surge.yml](demand-profile/evacuation-surge.yml) | demand-profile | Platform evacuation surge | 2 | 0v / 3i / 0o | — | 16 |
 | [weekday-pm-peak.yml](demand-profile/weekday-pm-peak.yml) | demand-profile | Weekday evening peak hour | 5 | 0v / 4i / 0o | 0v / 1i / 0o | 27 |
+| [central-island.yml](design-element/central-island.yml) | design-element | Roundabout central island | 2 | 3v / 1i / 1o | — | 20 |
+| [circulatory-roadway.yml](design-element/circulatory-roadway.yml) | design-element | Roundabout circulatory roadway | 2 | 1v / 2i / 0o | — | 17 |
 | [corner-curb.yml](design-element/corner-curb.yml) | design-element | Corner kerb return | 2 | 0v / 2i / 0o | — | 14 |
 | [cycle-track.yml](design-element/cycle-track.yml) | design-element | Cycle track | 2 | 2v / 1i / 1o | — | 18 |
 | [egress-stair.yml](design-element/egress-stair.yml) | design-element | Egress stair | 2 | 0v / 2i / 0o | — | 15 |
 | [raised-crosswalk.yml](design-element/raised-crosswalk.yml) | design-element | Raised crosswalk | 2 | 0v / 2i / 0o | — | 14 |
+| [roundabout-entry.yml](design-element/roundabout-entry.yml) | design-element | Roundabout entry | 3 | 2v / 1i / 0o | — | 21 |
 | [streetcar-track.yml](design-element/streetcar-track.yml) | design-element | Streetcar or train track in the riding surface | 2 | 1v / 1i / 0o | — | 17 |
 | [travel-lane.yml](design-element/travel-lane.yml) | design-element | Travel lane | 3 | 0v / 2i / 0o | — | 16 |
 | [calming-device-spacing.yml](design-parameter/calming-device-spacing.yml) | design-parameter | Calming device spacing | 4 | 3v / 0i / 0o | — | 27 |
 | [corner-radius.yml](design-parameter/corner-radius.yml) | design-parameter | Corner radius | 4 | 2v / 2i / 0o | — | 28 |
+| [entry-path-radius.yml](design-parameter/entry-path-radius.yml) | design-parameter | Roundabout entry path radius (R1) | 3 | 2v / 2i / 0o | — | 23 |
 | [hump-height.yml](design-parameter/hump-height.yml) | design-parameter | Hump height | 2 | 0v / 2i / 0o | — | 18 |
 | [lane-width.yml](design-parameter/lane-width.yml) | design-parameter | Lane width | 2 | 0v / 1i / 1o | — | 17 |
 | [leading-pedestrian-interval-duration.yml](design-parameter/leading-pedestrian-interval-duration.yml) | design-parameter | Leading pedestrian interval duration | 6 | 3v / 0i / 1o | — | 32 |
@@ -51,7 +57,9 @@ Sorted by: kind, then alphabetically.
 | [manual-for-streets-stopping-sight-distance.yml](design-standard/manual-for-streets-stopping-sight-distance.yml) | design-standard | Manual for Streets stopping sight distance | 5 | 5v / 0i / 1o | — | 35 |
 | [mutcd-leading-pedestrian-interval.yml](design-standard/mutcd-leading-pedestrian-interval.yml) | design-standard | MUTCD leading pedestrian interval | 6 | 1v / 1i / 0o | 0v / 1i / 0o | 33 |
 | [mutcd-pedestrian-walking-speed.yml](design-standard/mutcd-pedestrian-walking-speed.yml) | design-standard | MUTCD pedestrian clearance walking speed | 6 | 3v / 1i / 1o | — | 35 |
+| [nchrp-1043-maximum-entering-design-speed.yml](design-standard/nchrp-1043-maximum-entering-design-speed.yml) | design-standard | NCHRP 1043 maximum entering design speed | 4 | 2v / 1i / 0o | — | 25 |
 | [four-leg-signalized-intersection.yml](facility/four-leg-signalized-intersection.yml) | facility | Four-leg signalized intersection | 6 | 0v / 2i / 0o | — | 24 |
+| [single-lane-roundabout.yml](facility/single-lane-roundabout.yml) | facility | Single-lane four-leg roundabout | 6 | 4v / 2i / 0o | — | 32 |
 | [station-egress-route.yml](facility/station-egress-route.yml) | facility | Station platform egress route | 3 | 0v / 2i / 0o | — | 17 |
 | [bottleneck-specific-flow-experiments.yml](finding/bottleneck-specific-flow-experiments.yml) | finding | Seyfried et al. — bottleneck flow grows linearly with width | 6 | 11v / 3i / 0o | — | 48 |
 | [ewing-1999-hump-spacing-recovery.yml](finding/ewing-1999-hump-spacing-recovery.yml) | finding | Ewing 1999 — speeds between humps rise with spacing but stay below pre-calming levels | 6 | 3v / 3i / 0o | 0v / 1i / 0o | 41 |
@@ -65,6 +73,9 @@ Sorted by: kind, then alphabetically.
 | [islam-2023-pet-at-yellow-end.yml](finding/islam-2023-pet-at-yellow-end.yml) | finding | Islam et al. 2023 — post-encroachment time drops to 0.8 s as yellow turns red | 4 | 3v / 3i / 0o | 0v / 1i / 0o | 33 |
 | [jacobsen-2003-safety-in-numbers.yml](finding/jacobsen-2003-safety-in-numbers.yml) | finding | Jacobsen 2003 — risk per walker or cyclist falls as walking and cycling increase | 3 | 3v / 1i / 0o | 0v / 0i / 1o | 26 |
 | [mfs-visibility-width-speed-correlation.yml](finding/mfs-visibility-width-speed-correlation.yml) | finding | Manual for Streets — visibility and carriageway width correlate with speed | 5 | 4v / 3i / 2o | 0v / 0i / 1o | 45 |
+| [nchrp-1043-awsc-to-roundabout-cmf.yml](finding/nchrp-1043-awsc-to-roundabout-cmf.yml) | finding | Converting an all-way stop-controlled intersection to a roundabout shows no crash reduction | 6 | 3v / 3i / 1o | 0v / 3i / 0o | 40 |
+| [nchrp-1043-signal-to-roundabout-cmf.yml](finding/nchrp-1043-signal-to-roundabout-cmf.yml) | finding | Converting a signalized intersection to a roundabout cuts injury crashes by roughly 55–80%, but not all crashes in urban settings | 6 | 4v / 2i / 0o | 0v / 3i / 0o | 47 |
+| [nchrp-1043-twsc-to-roundabout-cmf.yml](finding/nchrp-1043-twsc-to-roundabout-cmf.yml) | finding | Converting a two-way stop-controlled intersection to a roundabout cuts injury crashes by about 80% | 7 | 4v / 2i / 0o | 0v / 4i / 0o | 47 |
 | [nchrp-504-no-lane-width-relationship.yml](finding/nchrp-504-no-lane-width-relationship.yml) | finding | NCHRP 504 — no apparent relationship between lane width and free-flow speed | 5 | 4v / 1i / 0o | 0v / 0i / 1o | 36 |
 | [nchrp-731-brake-response-deceleration.yml](finding/nchrp-731-brake-response-deceleration.yml) | finding | NCHRP 731 — drivers stopping at yellow brake after 1.00 s and decelerate at 10.08 ft/s² on average | 4 | 4v / 2i / 0o | 0v / 1i / 0o | 36 |
 | [nchrp-731-stopping-probability-band.yml](finding/nchrp-731-stopping-probability-band.yml) | finding | NCHRP 731 — drivers 2.5 to 5.2 s from the stop line split between stopping and going | 5 | 3v / 2i / 0o | 0v / 2i / 0o | 36 |
@@ -92,6 +103,7 @@ Sorted by: kind, then alphabetically.
 | [pedestrian-impact-tolerance.yml](human-factor/pedestrian-impact-tolerance.yml) | human-factor | Pedestrian impact tolerance | 2 | 0v / 2i / 0o | — | 16 |
 | [perception-reaction-time.yml](human-factor/perception-reaction-time.yml) | human-factor | Perception-reaction time | 6 | 2v / 4i / 0o | — | 41 |
 | [walking-speed.yml](human-factor/walking-speed.yml) | human-factor | Walking speed | 3 | 0v / 2i / 0o | — | 19 |
+| [entry-circulating-merge-conflict.yml](interaction/entry-circulating-merge-conflict.yml) | interaction | Entry–circulating merge conflict | 6 | 3v / 2i / 1o | — | 29 |
 | [stop-go-rear-end-conflict.yml](interaction/stop-go-rear-end-conflict.yml) | interaction | Rear-end conflict between a stopping and a proceeding driver at yellow | 9 | 6v / 2i / 1o | — | 51 |
 | [turning-vehicle-pedestrian-conflict.yml](interaction/turning-vehicle-pedestrian-conflict.yml) | interaction | Turning vehicle–pedestrian conflict | 5 | 0v / 4i / 0o | — | 23 |
 | [canada.yml](jurisdiction/canada.yml) | jurisdiction | Canada | 2 | 2v / 1i / 0o | — | 16 |
@@ -101,6 +113,8 @@ Sorted by: kind, then alphabetically.
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 3 | 0v / 2i / 0o | — | 18 |
 | [crosswalk-crossing.yml](maneuver/crosswalk-crossing.yml) | maneuver | Crossing at a crosswalk | 3 | 0v / 2i / 0o | — | 15 |
 | [proceed-through-on-yellow.yml](maneuver/proceed-through-on-yellow.yml) | maneuver | Proceeding through on yellow | 6 | 2v / 1i / 0o | — | 24 |
+| [roundabout-circulation.yml](maneuver/roundabout-circulation.yml) | maneuver | Roundabout circulation | 4 | 1v / 1i / 0o | — | 19 |
+| [roundabout-entry-merge.yml](maneuver/roundabout-entry-merge.yml) | maneuver | Roundabout entry merge | 4 | 1v / 2i / 0o | — | 19 |
 | [stop-at-signal.yml](maneuver/stop-at-signal.yml) | maneuver | Stopping at a signal | 4 | 1v / 1i / 0o | — | 18 |
 | [turn-across-crosswalk.yml](maneuver/turn-across-crosswalk.yml) | maneuver | Turn across a crosswalk | 3 | 0v / 2i / 0o | — | 17 |
 | [car-following-instability.yml](mechanism/car-following-instability.yml) | mechanism | Above a critical density, car following amplifies small speed fluctuations into a jam | 6 | 3v / 4i / 1o | 0v / 1i / 0o | 44 |
@@ -114,17 +128,20 @@ Sorted by: kind, then alphabetically.
 | [physical-separation-lowers-cyclist-injury.yml](mechanism/physical-separation-lowers-cyclist-injury.yml) | mechanism | A physical barrier between cyclists and motor traffic lowers cyclist injury risk | 3 | 4v / 4i / 1o | — | 38 |
 | [rail-groove-wheel-capture.yml](mechanism/rail-groove-wheel-capture.yml) | mechanism | Rail grooves in the riding surface catch bicycle wheels | 3 | 1v / 2i / 2o | — | 26 |
 | [raised-crosswalk-deflection.yml](mechanism/raised-crosswalk-deflection.yml) | mechanism | Raised crosswalk deflection slows and yields | 8 | 2v / 1i / 3o | — | 40 |
+| [roundabout-conflict-point-reduction.yml](mechanism/roundabout-conflict-point-reduction.yml) | mechanism | The central island removes high-speed-difference conflicts | 4 | 5v / 3i / 0o | — | 33 |
+| [roundabout-geometric-speed-control.yml](mechanism/roundabout-geometric-speed-control.yml) | mechanism | Entry geometry holds roundabout speeds down | 4 | 4v / 4i / 0o | — | 39 |
 | [safety-in-numbers.yml](mechanism/safety-in-numbers.yml) | mechanism | Safety in numbers — more walking and cycling, lower risk per walker or cyclist | 4 | 4v / 0i / 2o | 0v / 0i / 1o | 37 |
 | [single-vehicle-wave-damping.yml](mechanism/single-vehicle-wave-damping.yml) | mechanism | One vehicle holding a steady speed damps stop-and-go waves behind it | 5 | 5v / 2i / 1o | — | 35 |
 | [speed-recovery-between-devices.yml](mechanism/speed-recovery-between-devices.yml) | mechanism | Speed recovery between calming devices | 6 | 2v / 4i / 0o | — | 35 |
 | [yellow-interval-dilemma-zone.yml](mechanism/yellow-interval-dilemma-zone.yml) | mechanism | Yellow interval creates a dilemma zone | 10 | 8v / 2i / 2o | — | 59 |
-| [fastest-path-speed-radius.yml](model/fastest-path-speed-radius.yml) | model | Fastest-path speed–radius relation | 6 | 3v / 1i / 0o | 0v / 2i / 0o | 43 |
+| [fastest-path-speed-radius.yml](model/fastest-path-speed-radius.yml) | model | Fastest-path speed–radius relation | 8 | 4v / 3i / 0o | 0v / 3i / 0o | 55 |
 | [gazis-herman-maradudin-dilemma-zone.yml](model/gazis-herman-maradudin-dilemma-zone.yml) | model | Gazis–Herman–Maradudin dilemma zone model | 6 | 5v / 4i / 0o | 0v / 1i / 0o | 45 |
 | [intelligent-driver-model.yml](model/intelligent-driver-model.yml) | model | Intelligent Driver Model (IDM) | 5 | 10v / 1i / 1o | 0v / 1i / 0o | 47 |
 | [single-file-required-length.yml](model/single-file-required-length.yml) | model | Single-file required-length relation | 6 | 4v / 2i / 0o | 0v / 2i / 0o | 33 |
 | [social-force-model.yml](model/social-force-model.yml) | model | Social force model | 8 | 7v / 1i / 4o | 0v / 2i / 1o | 60 |
 | [cyclist-injury-risk.yml](performance-measure/cyclist-injury-risk.yml) | performance-measure | Cyclist injury risk by route type | 2 | 2v / 1i / 0o | — | 22 |
 | [impact-speed.yml](performance-measure/impact-speed.yml) | performance-measure | Impact speed | 2 | 0v / 2i / 0o | — | 15 |
+| [intersection-crash-frequency.yml](performance-measure/intersection-crash-frequency.yml) | performance-measure | Intersection crash frequency | 3 | 2v / 2i / 0o | 0v / 1i / 0o | 25 |
 | [lane-throughput.yml](performance-measure/lane-throughput.yml) | performance-measure | Lane throughput (flow rate) | 4 | 4v / 0i / 0o | — | 25 |
 | [operating-speed.yml](performance-measure/operating-speed.yml) | performance-measure | Operating speed (85th-percentile free-flow speed) | 3 | 1v / 2i / 0o | — | 21 |
 | [pedestrian-density.yml](performance-measure/pedestrian-density.yml) | performance-measure | Pedestrian density | 4 | 2v / 1i / 0o | 0v / 1i / 0o | 25 |
