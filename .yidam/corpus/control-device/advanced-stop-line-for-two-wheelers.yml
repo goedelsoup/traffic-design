@@ -1,0 +1,48 @@
+class: control-device
+label: Advanced stop line for motorized two-wheelers
+description: |
+  A marked waiting area between the general stop line and the crosswalk at a signal, where
+  riders of [motorized two-wheelers](../vehicle-type/motorized-two-wheeler.yml) wait on red in
+  front of the cars. It is the bicycle box applied to motorcycles and mopeds. [inference] In
+  Barcelona it is "a 4-meter grid painted immediately before the crosswalk, with vertical
+  signalling". [verified] Source:
+  [Santamariña-Rubio & Pérez 2021](../../catalog/santamarina-rubio-perez-2021-asl-methods.md)
+  Introduction. Its purpose there was to ease the flow of two-wheelers. [verified] Source:
+  Introduction. Putting riders ahead of the queue also puts them closest to the crosswalk at
+  the start of green. [inference]
+
+  **Collisions in Barcelona.** 35 such lines were added at crosswalks in 2009. Injury
+  collisions at those sites and at comparison sites were counted for 2002–2014, and a
+  Poisson-lognormal mixed model was fitted with traffic and street covariates. [verified]
+  Source: Method validation. The term for the change at the ASL sites, relative to the
+  comparison sites, was 0.0446 with standard error 0.0770 (p = 0.56). [verified] Source:
+  supplementary model output. That is a rate ratio of about 1.05, with a 95% interval of
+  about 0.90 to 1.22. [inference] So these data show no detectable change in injury
+  collisions either way. [inference]
+  This is the methods paper's check of its own model, not the full evaluation. It uses only
+  the 2009 sites and only the collision count. [verified] Source: Method validation, A. The
+  full evaluation, Pérez & Santamariña-Rubio 2019, was not read. [verified] Whether riders
+  used the boxes, and what happened to pedestrians at those crosswalks, is [open].
+
+  **Where it may matter more.** At four signals in Malaysia, 44.1% of
+  [motorcycle delivery rider](../road-user-type/motorcycle-delivery-rider.yml) passages
+  stopped beyond the stop line. [verified] Source:
+  [Malik et al. 2023](../../catalog/malik-2023-delivery-riders.md) Results. Where two-wheelers
+  form much of the queue, a box gives that overrun a legal place to wait. [inference] Whether
+  it then reduces conflict with the crosswalk ahead is [open].
+
+  It is linked below to fixed-time signal control as the plan it sits within. Neither paper
+  says what signal plan their sites used. [open]
+properties:
+  device_kind: marking
+  modality: visual
+links:
+  - target: ../control-scheme/fixed-time-signal-control.yml
+    relationship: communicates
+    claim_tag: inference
+  - target: ../../catalog/santamarina-rubio-perez-2021-asl-methods.md
+    relationship: cites
+  - target: ../../catalog/malik-2023-delivery-riders.md
+    relationship: cites
+  - target: ../control-device.ont.yml
+    relationship: instance-of
