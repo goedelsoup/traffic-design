@@ -28,6 +28,13 @@ description: |
   or bus. [verified] Source: Table 9. So the gap a pedestrian accepts is not judged on time
   alone; the kind of vehicle enters it. [inference] See
   [that finding](../finding/suman-2026-patna-safety-margin.yml).
+  Age changes how gaps are judged. In a virtual-reality experiment, older adults (65–91) were
+  less discriminating between small and large gaps than adults and started later, and 15.99% of
+  their crosses ended in a collision, against 1.46% for adults. [verified] Source:
+  [Stafford et al. 2022](../../catalog/stafford-2022.md) Results. See
+  [time-to-arrival judgement](../human-factor/time-to-arrival-judgement.yml). The
+  logistic fits above pool all ages, so a crossing used mostly by older pedestrians may see
+  riskier gap choices than they suggest. [inference]
 properties:
   behavior_kind: gap-acceptance
 links:
@@ -35,11 +42,15 @@ links:
     relationship: exhibited-by
   - target: ../human-factor/walking-speed.yml
     relationship: shaped-by
+  - target: ../human-factor/time-to-arrival-judgement.yml
+    relationship: shaped-by
   - target: ../maneuver/crosswalk-crossing.yml
     relationship: realized-in
   - target: ../../catalog/nchrp-562.md
     relationship: cites
   - target: ../../catalog/suman-2026.md
+    relationship: cites
+  - target: ../../catalog/stafford-2022.md
     relationship: cites
   - target: ../behavior.ont.yml
     relationship: instance-of
