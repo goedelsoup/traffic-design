@@ -32,6 +32,16 @@ description: |
   [STATS19 vehicles on bends](../../catalog/dft-stats19-2021-2023-vehicles-going-ahead-on-bends.md).
   Those that left the road mostly did so on the outside of the curve. [inference] See
   [going ahead on a bend](../maneuver/going-ahead-on-a-bend.yml).
+  The US manual pairs radius with advisory speed when it spaces chevrons: 40 ft apart on bends
+  under 200 ft radius with an advisory speed of 15 mph or less, 200 ft apart above 1,250 ft
+  and 60 mph. It adds that this pairing "should not be used to determine the advisory speed".
+  [verified] Source: [MUTCD 11th edition](../../catalog/mutcd-11th-2023.md) Table 2C-5. Where
+  curve signs were upgraded in Connecticut, crashes fell more on curves under 0.093 mi
+  (about 150 m) radius, but Washington's chevron sites showed "no clear trends" by radius.
+  [verified] Source:
+  [Srinivasan et al. 2009](../../catalog/srinivasan-2009-improved-curve-delineation.md),
+  disaggregate analysis. So whether warning a sharp bend pays more than warning a gentle one
+  is [open]. See the [chevron alignment sign](../control-device/chevron-alignment-sign.yml).
 properties:
   symbol: R
   unit: m
@@ -49,6 +59,12 @@ links:
   - target: ../maneuver/going-ahead-on-a-bend.yml
     relationship: related-to
   - target: ../../catalog/dft-stats19-2021-2023-vehicles-going-ahead-on-bends.md
+    relationship: cites
+  - target: ../control-device/chevron-alignment-sign.yml
+    relationship: related-to
+  - target: ../../catalog/mutcd-11th-2023.md
+    relationship: cites
+  - target: ../../catalog/srinivasan-2009-improved-curve-delineation.md
     relationship: cites
   - target: ../design-parameter.ont.yml
     relationship: instance-of
