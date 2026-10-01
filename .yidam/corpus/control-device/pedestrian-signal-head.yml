@@ -11,6 +11,11 @@ description: |
   [accessible pedestrian signals](accessible-pedestrian-signal.yml). [verified]
   The 2009 edition lists leading intervals among the phasings that should prompt a study of
   accessible signals. [verified] Source: [MUTCD 2009](../../catalog/mutcd-2009.md) §4E.09 ¶03.
+  Where the flashing UPRAISED HAND lasts more than 7 s, the 2009 edition requires a
+  [countdown display](countdown-pedestrian-signal.yml) beside the head. [verified] Source:
+  §4E.07 ¶01. A Toronto reanalysis found pedestrian collisions rose after countdowns were
+  added (IRR 1.26). [verified] Source: [Richmond et al. 2014](../../catalog/richmond-2014.md)
+  Table 1. So the head's information content is not safety-neutral. [inference]
 properties:
   device_kind: signal
   modality: visual
@@ -22,6 +27,8 @@ links:
   - target: ../../catalog/mutcd-11th-2023.md
     relationship: cites
   - target: ../../catalog/mutcd-2009.md
+    relationship: cites
+  - target: ../../catalog/richmond-2014.md
     relationship: cites
   - target: ../control-device.ont.yml
     relationship: instance-of
