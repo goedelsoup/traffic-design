@@ -22,8 +22,8 @@ content record.
 (pp. 29–30); §4.11 Dropped kerbs and raised crossings (pp. 43–44); the §6.1 blister-surface
 purpose statement. A later reading added §3.2 (p. 19), the opening of §4 (p. 27), §4.2
 Width and height clearance (p. 28) and the street works passages of §4.9 (pp. 38–39).
-A third reading added §3.4 Walking distances (p. 26) and §4.5 Seating (p. 31). Other
-sections were not read.
+A third reading added §3.4 Walking distances (p. 26) and §4.5 Seating (p. 31). A fourth
+added the refuge-island paragraph of §4.10 (p. 43). Other sections were not read.
 
 - Status: "This document is a guide to best practice on access to pedestrian and transport
   infrastructure" (§1.1). It "supersedes Inclusive Mobility first published by the Department
