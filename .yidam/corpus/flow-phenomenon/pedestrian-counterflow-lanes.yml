@@ -1,0 +1,46 @@
+class: flow-phenomenon
+label: Lane formation and capacity loss in pedestrian counterflow
+description: |
+  When two crowds walk through each other along a corridor, they sort themselves into lanes of
+  one direction. The authors explain this as pedestrians following closely behind someone
+  moving their way to avoid meeting people head on. [verified] Source:
+  [Zhang et al. 2012](../../catalog/zhang-2012.md) p. 4. That is the same gap-keeping as
+  [crowd spacing](../behavior/crowd-spacing.yml), with the person ahead chosen by direction.
+  [inference]
+  In laboratory corridors 3.0 and 3.6 m wide, lanes formed at once and stayed put when walkers
+  were free to choose. They formed and broke up continually when walkers were assigned exits on
+  either side. [verified] Source: p. 4. Below 2.0 persons/m², the density–flow relation was
+  much the same in each bidirectional comparison made:
+  - stable or shifting lanes;
+  - balanced or unbalanced opposing flows;
+  - a 3.0 or 3.6 m corridor.
+
+  [verified] Source: pp. 7–8. So the order of the lanes did not change capacity in that range.
+  [inference] Whether it matters at higher density, where a total jam might occur, was not
+  tested. [verified] It is [open] here.
+  What did change capacity was the counterflow itself. The same participants, on the same day,
+  reached a specific flow of about 2.0 persons/(m·s) walking one way, and about 1.5 walking
+  both ways. [verified] Source: p. 10. Above about 1.0 person/m², the bidirectional flow hardly
+  rose with density; the authors attribute this plateau to the conflicts with people walking
+  the other way. [verified] Source: pp. 8–9. A walkway carrying two-way traffic would then pass
+  about a quarter fewer people per metre of width at its peak than the
+  [unidirectional fundamental diagram](pedestrian-speed-density-relation.yml) predicts.
+  [inference] Treating the two directions as two separate one-way streams overstates it; the
+  authors say stable lanes "should not be interpreted as two unidirectional flows". [verified]
+  The comparison is weaker than it looks. [inference] The one-way run was in a 3.0 m corridor
+  and the two-way runs in 3.6 m. The one-way data above 2.0 persons/m² came from a run with a
+  bottleneck added. No statistical test is reported. [verified] Source: pp. 8–9. The
+  participants were young, paid and walking on instruction in a hall. [verified] How the loss
+  scales with the share walking against the main flow, as at a station entrance during an
+  outflow, is [open].
+properties:
+  scale: macroscopic
+  medium: pedestrian
+links:
+  - target: ../behavior/crowd-spacing.yml
+    relationship: emerges-from
+    claim_tag: inference
+  - target: ../../catalog/zhang-2012.md
+    relationship: cites
+  - target: ../flow-phenomenon.ont.yml
+    relationship: instance-of
