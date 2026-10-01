@@ -1,0 +1,24 @@
+class: design-element
+label: On-street parking lane
+description: |
+  A strip along the kerb where vehicles stop or park, beside the first moving lane. [inference]
+  Its hazard to cyclists is the "door zone": the width a driver's or passenger's door sweeps
+  when it opens into the lane beside it. [inference] A cyclist riding next to parked cars in
+  that width can be struck by, or ride into, an opening door. [inference] In Great Britain,
+  door crashes made up 6.2% of police-reported bicycle crashes away from junctions on roads
+  limited to 20–30 mph, and 0.5% on roads limited to 40 mph or more. [verified] Source:
+  [Chao et al. 2025](../../catalog/chao-2025.md) Table 3. Kerbside parking is far more common
+  on the slower urban roads, which would explain much of that difference. [inference] The
+  data hold no parking variable, so they cannot confirm this. [verified]
+  The STATS19 definition covers any "opening door of an automobile", so stopped taxis and cars
+  setting down passengers in a traffic lane are included as well as parked ones. [verified]
+  Source: Material and methods. How wide the door zone is, and how far from it a cyclist rides
+  where a bike lane is marked beside parking, is [open]; no source read gives either.
+properties:
+  element_kind: edge-treatment
+  primary_function: store stopped and parked vehicles at the kerb
+links:
+  - target: ../../catalog/chao-2025.md
+    relationship: cites
+  - target: ../design-element.ont.yml
+    relationship: instance-of
