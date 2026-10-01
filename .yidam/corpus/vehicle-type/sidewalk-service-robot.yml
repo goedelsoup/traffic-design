@@ -1,0 +1,61 @@
+class: vehicle-type
+label: Sidewalk service robot
+description: |
+  A driverless wheeled robot that moves among pedestrians on footways and in pedestrian areas
+  to deliver goods or clean. [inference] It carries no rider, so the only people it can hurt
+  are the ones it moves among. [inference]
+
+  **What a collision does.** One crash-test study drove a 60 kg robot, "similar to commercially
+  available delivery and cleaning MSRs", into a 15 kg child dummy and an 81.5 kg adult dummy.
+  [verified] Source:
+  [Paez-Granados and Billard 2022](../../catalog/paez-granados-2022-service-robot-crash-tests.md)
+  Results; Methods. At 3.1 m/s, a chest impact on the child gave a 32.4% probability of serious
+  (AIS3+) injury, and 50.8% with the 133 kg version carrying a passenger. [verified] At 1.0 and
+  1.5 m/s there was "No significant risk of serious injury". [verified] For the adult the
+  robot strikes the lower leg, and tibia fracture risk was 7.7%, 14.9% and 33.2% at 1.0, 1.5
+  and 3.1 m/s. [verified] The authors chose 3.1 m/s as a walking pedestrian at 1.6 m/s meeting
+  a robot at 1.5 m/s. [verified] So walking into a robot's path counts toward the impact speed
+  as much as the robot's own speed. [inference]
+
+  **Height matters more than mass.** A robot's hull reaches an adult's shins but "several
+  mobile robots could reach all body parts" of a small child. [verified] In the study's fitted
+  head-impact model, "Above 20 kg, the robot’s mass has little bearing on impact", and the 5%
+  skull-fracture cut-off for children of 3–12 was reached at a relative speed of 1.41 m/s.
+  [verified] A softer hull cut the head-injury index by up to 93% in that model. [verified]
+  So for a child, a robot's speed and its outer surface matter more than how heavy it is.
+  [inference]
+
+  **The fall.** Hitting the ground after the impact gave a serious head injury in 7 of 14
+  child trials and 1 of 3 adult falls. [verified] Whether an impact
+  would make a real person fall at all is unknown, since "neither the dummy nor
+  simulated tests capture the dynamics and variability of pedestrians’ responses".
+  [verified] Someone who sees the robot coming may step aside or brace. [inference] The
+  authors write that a healthy pedestrian "may be able to recover balance, whereas an older
+  pedestrian with limited mobility may not". [verified] See
+  [older pedestrian](../road-user-type/older-pedestrian.yml).
+
+  **Limits.** Each speed and body part was tested about once, on one research robot with a
+  flat Nylon impactor. [verified] How often sidewalk robots hit pedestrians, or how
+  pedestrians give way to them on a narrow [footway](../facility/urban-footway.yml), is
+  [open] in this corpus. A [mobility scooter](mobility-scooter.yml) is the nearest vehicle
+  that already shares the footway at walking pace, and the 133 kg test stands for one with a
+  rider. [inference]
+properties:
+  mass: 60
+links:
+  - target: ../facility/urban-footway.yml
+    relationship: related-to
+  - target: ../road-user-type/child-pedestrian.yml
+    relationship: related-to
+  - target: ../road-user-type/older-pedestrian.yml
+    relationship: related-to
+  - target: ../road-user-type/pedestrian.yml
+    relationship: related-to
+  - target: ../performance-measure/impact-speed.yml
+    relationship: related-to
+  - target: mobility-scooter.yml
+    relationship: related-to
+  - target: ../../catalog/paez-granados-2022-service-robot-crash-tests.md
+    relationship: cites
+  - target: ../vehicle-type.ont.yml
+    relationship: instance-of
