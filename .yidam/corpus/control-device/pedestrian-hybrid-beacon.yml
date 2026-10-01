@@ -1,0 +1,17 @@
+class: control-device
+label: Pedestrian hybrid beacon (HAWK)
+description: |
+  An overhead beacon, dark until a pedestrian calls it, that then shows drivers a red
+  indication. [inference] NCHRP 562 calls it the "HAWK signal beacon". At five sites drivers
+  yielded to staged pedestrians 94–100% of the time, 97% on average, on four- and six-lane
+  roads. [verified] Source: [NCHRP Report 562](../../catalog/nchrp-562.md) Table 21 and p.50.
+properties:
+  device_kind: beacon
+  modality: visual
+links:
+  - target: ../control-scheme/pedestrian-actuated-red-indication.yml
+    relationship: communicates
+  - target: ../../catalog/nchrp-562.md
+    relationship: cites
+  - target: ../control-device.ont.yml
+    relationship: instance-of

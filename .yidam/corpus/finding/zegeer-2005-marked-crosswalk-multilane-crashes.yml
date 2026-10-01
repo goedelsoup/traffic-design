@@ -1,0 +1,38 @@
+class: finding
+label: Zegeer et al. — on busy multilane roads, marked crosswalks alone had more pedestrian crashes than unmarked ones
+description: |
+  At uncontrolled crossings on multilane roads with no raised median and over 15,000 vehicles
+  a day, marked crosswalks had 91 pedestrian crashes against 73.08 expected if marked and
+  unmarked were equally safe, with p = .000002. The rows for 12,000–15,000 without a raised
+  median (23 against 18.46, p = .0242) and above 15,000 with one (20 against 13.61, p = .0041)
+  were also significant. [verified] Source: [Zegeer et al. 2005](../../catalog/zegeer-2005.md) Table 8.
+  On two-lane roads there was no significant difference. [verified]
+  As a rate per crossing pedestrian, the top row's marked crosswalks had about 5.0 times the
+  crash rate of unmarked ones: 91 crashes on 75.35% of the exposure against 6 on 24.65%.
+  [inference] That ratio is computed here, and it rests on 6 unmarked crashes. [inference]
+properties:
+  method: cross-sectional
+  effect_value: 4.96
+  effect_unit: ratio of pedestrian crashes per unit of pedestrian exposure, marked against unmarked, multilane without raised median, ADT > 15,000; computed here from Table 8
+  conditions: |
+    1,000 marked crosswalks and 1,000 matched unmarked sites in US cities, with 5 years of
+    pedestrian crashes and no signal or stop sign on the approaches. Marked and unmarked sites
+    were compared under a binomial test conditional on total crashes, with exposure from
+    pedestrian counts. [verified] It is not a before-after study, so where pedestrians chose to
+    cross is part of what is being compared. [inference]
+  standing: verified
+links:
+  - target: ../mechanism/marked-crosswalk-multiple-threat.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../performance-measure/pedestrian-vehicle-crash-frequency.yml
+    relationship: quantifies
+    claim_tag: inference
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../facility/uncontrolled-pedestrian-crossing.yml
+    relationship: observed-at
+  - target: ../../catalog/zegeer-2005.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

@@ -1,0 +1,22 @@
+class: control-scheme
+label: Pedestrian priority at an uncontrolled crosswalk
+description: |
+  The rule at a crossing with no signal or stop sign: drivers must yield to pedestrians in the
+  crosswalk. Its exact wording varies between jurisdictions. [inference] Zegeer et al. call for
+  examining "the current laws … on motorist responsibility to yield to pedestrians and how
+  these laws differ between States". [verified] Source: [Zegeer et al. 2005](../../catalog/zegeer-2005.md) p.41.
+  Nothing on the road compels the stop. Compliance is a behavior, measured as the share of
+  drivers who yield, and it ranges from under 10% to over 90% between sites under the same
+  rule. [verified] Source: [NCHRP Report 562](../../catalog/nchrp-562.md) Tables 21–22.
+properties:
+  control_type: priority-rule
+  right_of_way: |
+    Drivers yield to a pedestrian in the crosswalk. Pedestrians may cross only when drivers
+    yield or a gap allows it. [inference]
+links:
+  - target: ../../catalog/zegeer-2005.md
+    relationship: cites
+  - target: ../../catalog/nchrp-562.md
+    relationship: cites
+  - target: ../control-scheme.ont.yml
+    relationship: instance-of

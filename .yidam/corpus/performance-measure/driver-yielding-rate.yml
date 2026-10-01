@@ -1,0 +1,23 @@
+class: performance-measure
+label: Driver yielding rate
+description: |
+  The share of drivers who yield to a pedestrian waiting at or entering a crossing, in
+  percent. NCHRP 562 calls it "compliance". It measured it for staged pedestrians, who wait at
+  the kerb in a fixed way, and for the general population, and the two mostly agreed within
+  10 points. [verified] Source: [NCHRP Report 562](../../catalog/nchrp-562.md) Tables 21–22 and p.49.
+  It is an intermediate measure, not a safety outcome. A high rate in one lane of a multilane
+  road with a low rate in the next is the multiple-threat setup. [inference] Results from
+  different sites are hard to compare because "the wide range in compliance does not mean that
+  one treatment is statistically more effective than others". [verified]
+properties:
+  measure_family: safety-surrogate
+  unit: percent of drivers yielding
+  better_when: higher
+links:
+  - target: ../interaction/multiple-threat-conflict.yml
+    relationship: measures
+    claim_tag: inference
+  - target: ../../catalog/nchrp-562.md
+    relationship: cites
+  - target: ../performance-measure.ont.yml
+    relationship: instance-of

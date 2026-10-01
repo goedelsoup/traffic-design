@@ -1,0 +1,44 @@
+class: mechanism
+label: Marking alone on a multilane road sets up multiple-threat crashes
+description: |
+  On a multilane road with heavy traffic, a crosswalk marked with no other treatment went with
+  more pedestrian crashes, not fewer. Zegeer et al. found "a significant increase in pedestrian
+  crashes on roads with marked crosswalks" on multilane roads above 12,000 vehicles a day
+  without a raised median, and above 15,000 with one. [verified] Source:
+  [Zegeer et al. 2005](../../catalog/zegeer-2005.md) p.23.
+  The pathway is the authors' hypothesis, and the study did not test it. [verified] Marking
+  draws pedestrians, especially the young and old, to cross there. Some drivers yield, but not
+  most. A pedestrian who steps out in front of the yielding car meets the next lane's driver,
+  whose view the stopped car blocks. [inference]
+  The crash-type data fit this explanation: 33 of 188 crashes at marked crosswalks (17.6%) were
+  multiple-threat, and none of 41 at unmarked ones. [verified] Source: p.41.
+  The study did not observe how many pedestrians chose each crossing because of the marking,
+  how many drivers yielded, or how pedestrians searched. [inference]
+  Two treatments work against it:
+  - A red indication makes every lane stop.
+  - A refuge island means each stage crosses fewer lanes in one direction.
+  [inference]
+properties:
+  pathway: |
+    Marking with no other treatment → pedestrians concentrate there and expect drivers to
+    stop → one lane's driver yields, the adjacent lane's does not → the stopped vehicle hides
+    the pedestrian and the driver from each other → multiple-threat crash. [inference] Each
+    step is the authors' hypothesis. The crash-type split supports the last step. [verified]
+  direction_of_effect: increases
+  standing: inference
+links:
+  - target: ../design-element/marked-crosswalk.yml
+    relationship: acts-on
+  - target: ../behavior/driver-yielding.yml
+    relationship: produces
+    claim_tag: inference
+  - target: ../behavior/pedestrian-gap-acceptance.yml
+    relationship: produces
+    claim_tag: inference
+  - target: ../mechanism/red-indication-compels-yielding.yml
+    relationship: counteracts
+    claim_tag: inference
+  - target: ../../catalog/zegeer-2005.md
+    relationship: cites
+  - target: ../mechanism.ont.yml
+    relationship: instance-of

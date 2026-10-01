@@ -1,0 +1,38 @@
+class: mechanism
+label: A refuge island halves the gap a pedestrian needs
+description: |
+  A pedestrian who can wait mid-road needs a gap in only one direction of traffic at a time,
+  over half the width. [inference] The HCM's pedestrian critical gap rises with crossing
+  length: 9.0 s for two lanes against 15.0 s for four, at 4 ft/s and a 3 s start-up. [verified]
+  Source: [NCHRP Report 562](../../catalog/nchrp-562.md) Table 11. A four-lane road with an island is therefore two
+  crossings of two lanes, each needing 9 s, not one needing 15 s. Gaps of 9 s are much more
+  common than gaps of 15 s in the same traffic. [inference]
+  On multilane roads, a raised median went with crash rates about 0.56 times those without,
+  with a 95% interval of about 0.33 to 0.96. [inference] These are exp of the coefficient and
+  its limits in Zegeer et al.'s model of marked-crosswalk crashes (−0.58; −1.12, −0.04).
+  [verified] Source: [Zegeer et al. 2005](../../catalog/zegeer-2005.md) Table 3.
+  A raised median also changes left turns and lane use, so the association need not be due to
+  the refuge alone. [inference]
+properties:
+  pathway: |
+    Refuge island → the crossing splits into one stage per direction → each stage is shorter,
+    so the critical gap is smaller → acceptable gaps come more often and a pedestrian faces one
+    traffic stream at a time → less waiting and fewer short-gap acceptances. [inference]
+  direction_of_effect: decreases
+  standing: inference
+links:
+  - target: ../design-element/median-refuge-island.yml
+    relationship: acts-on
+  - target: ../behavior/pedestrian-gap-acceptance.yml
+    relationship: produces
+  - target: ../human-factor/walking-speed.yml
+    relationship: mediated-by
+  - target: ../mechanism/marked-crosswalk-multiple-threat.yml
+    relationship: counteracts
+    claim_tag: inference
+  - target: ../../catalog/zegeer-2005.md
+    relationship: cites
+  - target: ../../catalog/nchrp-562.md
+    relationship: cites
+  - target: ../mechanism.ont.yml
+    relationship: instance-of

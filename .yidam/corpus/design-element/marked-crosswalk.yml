@@ -1,0 +1,21 @@
+class: design-element
+label: Marked crosswalk
+description: |
+  Pavement markings that delineate where pedestrians cross. On its own, at an uncontrolled
+  location, it is a marking and not a control. "Adding crosswalks alone will not make
+  crossings safer, nor will they necessarily result in more vehicles stopping for
+  pedestrians." [verified] Source: [Zegeer et al. 2005](../../catalog/zegeer-2005.md) Table 11.
+  On two-lane roads, marked and unmarked crosswalks did not differ in pedestrian crash rate.
+  On multilane roads above about 12,000 vehicles a day, marking alone went with a higher
+  rate. [verified] It draws crossings to it: 66.1% of the pedestrians observed crossed at the
+  marked sites, and more of the young and old on multilane roads. [verified]
+  So marking concentrates crossings where drivers are not compelled to stop. Whether that is
+  safe depends on how many lanes a pedestrian must cross past a yielding driver. [inference]
+properties:
+  element_kind: crossing-treatment
+  primary_function: delineate the pedestrian crossing path
+links:
+  - target: ../../catalog/zegeer-2005.md
+    relationship: cites
+  - target: ../design-element.ont.yml
+    relationship: instance-of

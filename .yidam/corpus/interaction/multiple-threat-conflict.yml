@@ -1,0 +1,24 @@
+class: interaction
+label: Multiple-threat conflict
+description: |
+  "A multiple-threat crash involves a driver stopping in one lane of a multilane road to
+  permit pedestrians to cross, and an oncoming vehicle (in the same direction) strikes the
+  pedestrian who is crossing in front of the stopped vehicle. This crash type involves both
+  the pedestrian and driver failing to see each other in time". [verified] Source:
+  [Zegeer et al. 2005](../../catalog/zegeer-2005.md) p.39.
+  It needs at least two lanes in one direction, and at least one driver who yields. [inference]
+  The stopped vehicle hides each road user from the other. So the more a design gets some
+  drivers to yield without making all of them stop, the more it sets this conflict up.
+  [inference]
+properties:
+  interaction_type: crossing
+  is_conflict: "yes"
+links:
+  - target: ../maneuver/crosswalk-crossing.yml
+    relationship: between
+  - target: ../design-element/marked-crosswalk.yml
+    relationship: located-at
+  - target: ../../catalog/zegeer-2005.md
+    relationship: cites
+  - target: ../interaction.ont.yml
+    relationship: instance-of

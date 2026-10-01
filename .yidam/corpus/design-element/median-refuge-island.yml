@@ -1,0 +1,23 @@
+class: design-element
+label: Median refuge island
+description: |
+  A raised island in the middle of the road where a crossing pedestrian can wait, so the road
+  is crossed one direction of traffic at a time. [inference] To serve as a refuge, a raised
+  median or crossing island "must be at least 1.2 m (4 ft) wide and 1.8 m (6 ft) long".
+  [verified] Source: [Zegeer et al. 2005](../../catalog/zegeer-2005.md) Table 11, citing MUTCD and AASHTO.
+  On multilane roads, raised medians went with pedestrian crash rates about 0.56 times those
+  without. [inference] That is exp(−0.58), from the model's coefficient. Yet refuge islands
+  did little for driver yielding: 34% on average at six sites, ranging from 7% to 75%, and
+  lower at higher speed limits. [verified] Source: [NCHRP Report 562](../../catalog/nchrp-562.md) Table 22 and p.53.
+  The island helps by shortening the gap a pedestrian needs, not by making drivers stop.
+  [inference]
+properties:
+  element_kind: crossing-treatment
+  primary_function: let pedestrians cross one direction of traffic at a time
+links:
+  - target: ../../catalog/zegeer-2005.md
+    relationship: cites
+  - target: ../../catalog/nchrp-562.md
+    relationship: cites
+  - target: ../design-element.ont.yml
+    relationship: instance-of

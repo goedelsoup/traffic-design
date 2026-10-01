@@ -1,0 +1,38 @@
+class: finding
+label: NCHRP 562 — drivers yielded 97–99% at red-indication crossings, and 17–87% at other treatments
+description: |
+  Average yielding to staged pedestrians, by treatment:
+  - midblock signal 99%, half signal 97% and HAWK beacon 97%, each with every site at 94% or
+    above;
+  - in-street crossing signs on 25–30 mph roads 87%;
+  - pedestrian crossing flags 65%;
+  - overhead flashing beacons 47% with a pushbutton and 31% passive;
+  - median refuge islands 34%;
+  - high-visibility signs and markings 17% at 35 mph and 61% at 25 mph.
+  [verified] Source: [NCHRP Report 562](../../catalog/nchrp-562.md) Tables 21–22.
+  Ranges were wide among non-red devices: refuge islands ran from 7% to 75%. The authors warn
+  that a higher average "does not mean that one treatment is statistically more effective than
+  others". [verified]
+properties:
+  method: cross-sectional
+  effect_value: 97
+  effect_unit: percent of drivers yielding to staged pedestrians, HAWK signal beacon, 5 sites (non-red treatments 17–87%)
+  conditions: |
+    US study sites with staged pedestrians, 1 to 6 sites per treatment, on 2- to 6-lane roads
+    with speed limits from 25 to 35 mph or more. [verified] Treatments were not randomly
+    assigned: flags and in-street signs were mostly on lower-volume two-lane roads, red
+    devices mostly on busy arterials. [verified]
+  standing: verified
+links:
+  - target: ../mechanism/red-indication-compels-yielding.yml
+    relationship: supports
+  - target: ../performance-measure/driver-yielding-rate.yml
+    relationship: quantifies
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../facility/uncontrolled-pedestrian-crossing.yml
+    relationship: observed-at
+  - target: ../../catalog/nchrp-562.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

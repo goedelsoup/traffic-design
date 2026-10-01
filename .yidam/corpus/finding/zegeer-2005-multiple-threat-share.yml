@@ -1,0 +1,28 @@
+class: finding
+label: Zegeer et al. — multiple-threat crashes were 17.6% of crashes at marked crosswalks and none at unmarked ones
+description: |
+  "A total of 17.6 percent (33 out of 188) of the pedestrian crashes in marked crosswalks were
+  classified as multiple threat. None of the 41 pedestrian crashes in unmarked crosswalks was a
+  multiple-threat crash." [verified] Source: [Zegeer et al. 2005](../../catalog/zegeer-2005.md) p.41.
+  This is the largest difference in crash type between the two. [verified] It ties the
+  extra crashes at marked crosswalks to the yielding-driver setup, though it does not show that
+  the marking caused the yielding. [inference]
+properties:
+  method: cross-sectional
+  effect_value: 17.6
+  effect_unit: percent of pedestrian crashes at marked crosswalks that were multiple-threat (0 of 41 at unmarked)
+  conditions: |
+    The 229 pedestrian crashes at the 2,000 study sites, on two-lane and multilane roads, typed
+    from crash reports. [verified]
+  standing: verified
+links:
+  - target: ../mechanism/marked-crosswalk-multiple-threat.yml
+    relationship: supports
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../facility/uncontrolled-pedestrian-crossing.yml
+    relationship: observed-at
+  - target: ../../catalog/zegeer-2005.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
