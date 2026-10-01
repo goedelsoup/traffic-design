@@ -1,0 +1,80 @@
+class: behavior
+label: Which way a pedestrian faces when walking along the carriageway
+description: |
+  Where there is no footway, or a person does not use it, they walk along the road itself.
+  They can walk at the edge that faces the oncoming lane, and so see what is about to pass them,
+  or at the other edge, with their back to it. [inference] Facing traffic gives the pedestrian
+  the chance to step aside; back to traffic leaves the escape to the driver. [inference] Some
+  places advise facing traffic: "In Taiwan, pedestrians are advised to walk facing traffic".
+  [verified] Source:
+  [Pai et al. 2019](../../catalog/pai-2019-walking-against-with-traffic.md).
+
+  **What one study found.** In Taiwan's police data, 2011–2016, 14,382 pedestrians were struck
+  while walking along the road: 3,633 facing traffic and 10,749 with traffic. [verified] Of
+  those walking with traffic 1.55% died, against 0.88% of those facing it. [verified] Adjusted
+  for age, light, rural roads, crash partner and other factors, the odds of death were 2.21
+  times as high with traffic (95% CI 1.20–4.08). Head or neck injury odds were 1.26 times as
+  high (1.03–1.54). [verified] Source: Pai et al. 2019, Tables 1, 2 and 4. The paper counts
+  only those struck. It cannot say how many people walk each way, so it shows how badly they
+  are hurt, not how often. [inference] It cannot tell whether a footway was present.
+  [verified] Source: its limitations. Age weighed more than direction: pedestrians 65 or
+  older had 8.72 times the odds of death of those under 18 (2.73–27.79). [verified] See
+  [older pedestrian](../road-user-type/older-pedestrian.yml).
+
+  **What British data add.** In Great Britain, 2021–2025, police recorded 2,854 pedestrian
+  casualties walking along in the carriageway facing traffic and 2,686 with their back to it.
+  [verified] Source:
+  [STATS19 pedestrians walking along](../../catalog/dft-stats19-2021-2025-pedestrians-walking-along.md).
+  Together they are about 6% of pedestrian casualties. [inference] 68 of those facing traffic
+  died and 92 of those walking with it. [verified] That is 2.4% against 3.4%. [inference] But
+  those with their back to traffic were more often on rural roads, such as the
+  [two-lane rural road](../facility/two-lane-rural-road.yml): 1,022 against 766.
+  [verified] Within rural collisions, 50 of 766 facing traffic died and 67 of 1,022 with it;
+  on roads limited to 50 mph or more, 42 of 323 and 60 of 474. [verified] Those are 6.5%
+  against 6.6%, and 13.0% against 12.7%. [inference] So in these data, once the road is fast,
+  which way the pedestrian faced makes little difference to whether a struck pedestrian dies.
+  [inference] The overall gap comes mostly from where the two groups were walking. [inference]
+  The Taiwanese model adjusted for rural roads with a 51 km/h cut, which may leave speed within
+  "rural" uncontrolled. [inference] Whether facing traffic cuts how often people are struck,
+  rather than how badly, is [open] in this corpus.
+
+  **Where it happens.** In darkness without street lighting, 190 casualties were facing traffic
+  and 313 had their back to it. [verified] Facing traffic may help most where the pedestrian is
+  hardest to see; see [darkness](../context/darkness.yml) and
+  [night pedestrian recognition](../human-factor/night-pedestrian-recognition.yml).
+  [inference] A walker facing traffic in low sun is also a different case for the driver; see
+  [low sun glare](../context/low-sun-glare.yml). [inference] A usable
+  [footway](../design-element/footway.yml) removes the choice altogether. [inference]
+
+  **How far the codes can be trusted.** 1,146 of the British casualties coded as walking along
+  in the carriageway were placed on a footway or verge. [verified] Source: the catalog entry's
+  defects. So the movement code may be read loosely, and the direction is the officer's
+  reconstruction. [inference]
+properties:
+  behavior_kind: route-choice
+links:
+  - target: ../road-user-type/pedestrian.yml
+    relationship: exhibited-by
+    claim_tag: verified
+    source: pai-2019-walking-against-with-traffic
+  - target: ../context/darkness.yml
+    relationship: modulated-by
+    claim_tag: inference
+  - target: ../context/low-sun-glare.yml
+    relationship: modulated-by
+    claim_tag: inference
+  - target: ../human-factor/night-pedestrian-recognition.yml
+    relationship: shaped-by
+    claim_tag: inference
+  - target: ../design-element/footway.yml
+    relationship: related-to
+  - target: ../facility/two-lane-rural-road.yml
+    relationship: related-to
+  - target: ../road-user-type/older-pedestrian.yml
+    relationship: related-to
+  - target: ../../catalog/pai-2019-walking-against-with-traffic.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-pedestrians-walking-along.md
+    relationship: cites
+  - target: ../behavior.ont.yml
+    relationship: instance-of
