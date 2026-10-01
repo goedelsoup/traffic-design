@@ -22,6 +22,13 @@ description: |
   [LTN 1/20](../../catalog/dft-2020-ltn-1-20-cycle-infrastructure-design.md) §10.4.7. See
   [refuge island depth](../design-parameter/refuge-island-depth.yml). The crash evidence
   above is for having an island, at whatever depth the study sites had. [inference]
+  In British police data for 2021–2025, 3,687 pedestrians were hurt at central refuges with
+  no other controls, 251 of them on the refuge itself and 477 in the middle of the road
+  beside it. [verified] Source:
+  [STATS19 central-refuge pedestrians](../../catalog/dft-stats19-2021-2025-central-refuge-pedestrians.md).
+  There is no count of crossings, so this says where casualties were, not how safe the
+  island is. [inference] See
+  [an older walker at a central refuge](../scenario/older-walker-crossing-a-30-mph-road-by-a-central-refuge.yml).
 properties:
   element_kind: crossing-treatment
   primary_function: let pedestrians cross one direction of traffic at a time
@@ -31,6 +38,8 @@ links:
   - target: ../../catalog/dft-2021-inclusive-mobility.md
     relationship: cites
   - target: ../../catalog/dft-2020-ltn-1-20-cycle-infrastructure-design.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-central-refuge-pedestrians.md
     relationship: cites
   - target: ../../catalog/zegeer-2005.md
     relationship: cites
