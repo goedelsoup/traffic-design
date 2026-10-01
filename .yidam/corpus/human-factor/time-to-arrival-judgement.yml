@@ -1,0 +1,50 @@
+class: human-factor
+label: Time-to-arrival judgement
+description: |
+  A pedestrian's ability to judge how soon an approaching vehicle will arrive, and to use that
+  judgement both to choose a gap and to time the crossing within it. It is perceptual: tau,
+  the size of a closing gap divided by its rate of closure, specifies time to arrival
+  regardless of the vehicle's speed or distance. [verified] Source:
+  [Stafford et al. 2022](../../catalog/stafford-2022.md), "Optical specification of gap-closure
+  information".
+  In a head-mounted-display experiment, 15 children aged 10–12, 15 adults aged 18–39 and 15
+  older adults aged 65–91 walked across a virtual 6 m two-lane road between pairs of vehicles.
+  [verified] Tau explained 80.9% of adults' gap choices, 73.1% of children's and 56.8% of older
+  adults'. [verified] Older adults took more of the smaller gaps and fewer of the larger ones
+  than adults (p < 0.001). Children did not differ significantly from adults (p = 0.08).
+  [verified] Source: Results, "Action selection".
+  Older adults also started later. They entered the gap 0.93 s after the lead vehicle passed,
+  against 0.59 s for adults and 0.52 s for children. [verified] They spent 79.6% of the
+  crossing on a course that would clear the vehicle, against 92.7% for adults. [verified]
+  Their walk across took no longer: crossing time did not differ by age (p = 0.576).
+  [verified] Source: Table 2 and Results, "Action timing" and "Action control".
+  The result was that 15.99% of older adults' crosses ended in a virtual collision, against
+  1.46% of adults' (p = 0.002) and 7.23% of children's. [verified] Source: Results,
+  "Collisions". That is about eleven times the adult share. [inference] The children's share
+  did not differ significantly from either group. [verified]
+  The deficit here is in judgement and timing, not in walking. [inference] So a lower design
+  [walking speed](walking-speed.yml) does not cover it at an uncontrolled crossing, where the
+  pedestrian chooses the gap. [inference] It bears most on facilities that leave gap choice to
+  the pedestrian, and least on signals that assign a walk interval. [inference]
+  The authors cite field and indoor studies in which older pedestrians took about 1 s longer
+  than younger adults to begin crossing. [verified] Those studies were not read. [verified]
+  The evidence is thin. [inference] There were 15 people per group, in virtual reality, with
+  aligned gaps from vehicles that did not accelerate, and an HMD with a 90° diagonal field of
+  view. [verified] Rolling gaps, which the [pedestrian gap
+  acceptance](../behavior/pedestrian-gap-acceptance.yml) node records as common on multilane
+  roads, were not tested. [verified] Whether children of 10–12 match adults when gaps are not
+  aligned is [open]. The paper also has internal errors: Table 1's speed labels, the crossing
+  times and the collision ranges are misprinted (see the catalog entry). [verified] No design
+  value is recorded, because no source read gives one. [verified]
+properties:
+  factor_kind: perceptual
+  unit: s
+links:
+  - target: ../road-user-type/pedestrian.yml
+    relationship: constrains
+  - target: ../behavior/pedestrian-gap-acceptance.yml
+    relationship: constrains
+  - target: ../../catalog/stafford-2022.md
+    relationship: cites
+  - target: ../human-factor.ont.yml
+    relationship: instance-of
