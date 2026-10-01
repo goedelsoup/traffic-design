@@ -1,0 +1,9 @@
+format_version: 1
+phase: pedestrian-crowd-flow
+type: Investigation
+input:
+  commit: 68e1a34b29902b13500a341775cf7c51ce7a28b1
+  manifest_sha256: 6ab886ae9eeca063274a7309d49a980e0b136d33bf47196be0a18067570558c8
+  config_sha256: d7049a4b9d98a8d0cf843310fd7becc0202d354b4c69ceccc7f8dedbb0e1e41b
+  kuten: inquiry
+  kuten_revision: 2

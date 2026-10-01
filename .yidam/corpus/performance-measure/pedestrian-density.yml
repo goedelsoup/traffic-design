@@ -1,0 +1,25 @@
+class: performance-measure
+label: Pedestrian density
+description: |
+  Persons per square metre of walking area, or per metre of line in single file. It is the
+  independent variable of the pedestrian fundamental diagram. In the bottleneck experiments
+  it was taken as the momentary count in a measurement area. With only one to four people
+  inside, that count fluctuated strongly. [verified] Source:
+  [Seyfried et al. 2009](../../catalog/seyfried-2009.md).
+  As a design measure it is a comfort and safety indicator: low is comfortable, and very high
+  density in a jam is where crush risk lies. [inference] Seyfried et al. found 4–6 persons/m²
+  in the jam in front of a bottleneck and about 1.8 inside it. [verified]
+properties:
+  measure_family: density
+  unit: persons/m²
+  better_when: lower
+links:
+  - target: ../flow-phenomenon/pedestrian-speed-density-relation.yml
+    relationship: measures
+  - target: ../flow-phenomenon/stair-bottleneck-flow.yml
+    relationship: measures
+    claim_tag: inference
+  - target: ../../catalog/seyfried-2009.md
+    relationship: cites
+  - target: ../performance-measure.ont.yml
+    relationship: instance-of

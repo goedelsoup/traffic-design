@@ -18,7 +18,11 @@ description: |
   The 1995 parameters are only said to be "compatible with empirical data". [verified]
   Laboratory bottleneck experiments are the data the model's parameters are now commonly
   calibrated and checked against [inference]; whether that validates it for real emergencies
-  is [open].
+  is [open]. Two empirical targets are now held. One is the single-file speed–density relation,
+  d = 0.36 + 1.06v; Seyfried et al. offer it as a test of whether microscopic models reproduce
+  the simplest case. [verified] Source: [Seyfried et al. 2005](../../catalog/seyfried-2005.md).
+  The other is the bottleneck specific flows. Whether the 1995 parameters reproduce either is
+  untested here. [open]
 properties:
   model_family: microscopic-simulation
   formulation: |
@@ -46,6 +50,11 @@ links:
     relationship: validated-by
     claim_tag: inference
   - target: ../../catalog/helbing-molnar-1995.md
+    relationship: cites
+  - target: ../finding/seyfried-2005-single-file-speed-density.yml
+    relationship: validated-by
+    claim_tag: open
+  - target: ../../catalog/seyfried-2005.md
     relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of

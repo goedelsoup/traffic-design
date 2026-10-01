@@ -1,0 +1,39 @@
+class: mechanism
+label: Crowding forces walkers to slow down
+description: |
+  A walking pedestrian needs room ahead that grows with speed. As density rises, the room
+  available per person shrinks, so speed falls. In single-file laboratory walking, the length
+  each person occupied grew linearly with speed, d = 0.36 + 1.06v (m, m/s), for speeds of 0.1
+  to 1.0 m/s. [verified] Source: [Seyfried et al. 2005](../../catalog/seyfried-2005.md).
+  Once rescaled for lateral width, the single-file relation matched Weidmann's two-dimensional
+  diagram between 1 and 5 persons/m². The authors read this as lateral friction and passing
+  having little influence in that range. [verified] So the dominant constraint on crowd speed
+  is longitudinal headway, not jostling. [inference]
+  A walkway or stair that is narrower for the same arrivals packs people denser. The mechanism
+  therefore turns a width choice into a walking speed. [inference] The step from density to a
+  per-person speed is laboratory-measured with relaxed young subjects. How it shifts with age,
+  motivation or emergency is [open].
+properties:
+  pathway: |
+    Arrivals onto a walkway of given width → density per m² → available length ahead per
+    person, which is about 1/ρ in single file → step length and safety margin shrink with that
+    length → walking speed falls, roughly linearly in available length. [inference] The final
+    linear step is measured for single file. [verified] At high density, lock-step marching and
+    overlapping foot placement were observed. [verified] That they let people keep moving at
+    very short spacing is the authors' proposed explanation. [inference]
+  direction_of_effect: decreases
+  standing: inference
+links:
+  - target: ../design-parameter/stair-effective-width.yml
+    relationship: acts-on
+    claim_tag: inference
+  - target: ../behavior/crowd-spacing.yml
+    relationship: produces
+  - target: ../human-factor/walking-speed.yml
+    relationship: mediated-by
+  - target: ../flow-phenomenon/pedestrian-speed-density-relation.yml
+    relationship: drives
+  - target: ../../catalog/seyfried-2005.md
+    relationship: cites
+  - target: ../mechanism.ont.yml
+    relationship: instance-of

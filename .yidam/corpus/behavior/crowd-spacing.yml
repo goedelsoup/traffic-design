@@ -4,6 +4,10 @@ description: |
   The distance pedestrians keep from the people ahead and beside them, and the way they slow
   down as that distance shrinks. [inference] It underlies the speed–density relation for
   pedestrians: walking speed falls as density rises, until flow itself declines. [inference]
+  In single file, the length each walker occupies grew linearly with speed, d = 0.36 + 1.06v.
+  [verified] The authors attribute this to step length and a safety margin that both shrink
+  with speed. At high density they observed lock-step marching and staggered foot placement.
+  [verified] Source: [Seyfried et al. 2005](../../catalog/seyfried-2005.md).
 properties:
   behavior_kind: spacing
 links:
@@ -13,5 +17,7 @@ links:
     relationship: shaped-by
   - target: ../context/emergency-evacuation.yml
     relationship: modulated-by
+  - target: ../../catalog/seyfried-2005.md
+    relationship: cites
   - target: ../behavior.ont.yml
     relationship: instance-of

@@ -1,0 +1,34 @@
+class: finding
+label: Seyfried et al. 2005 — single-file walkers need 0.36 m plus 1.06 s of speed
+description: |
+  In a 0.8 m wide ring corridor, laboratory subjects walked single file without passing, in
+  cycles of 1, 15, 20, 25, 30 and 34 people. Mean speed fell from 1.24 m/s alone to 0.90, 0.56,
+  0.35, 0.23 and 0.17 m/s as numbers rose. [verified] The length per person grew linearly with
+  speed, d = 0.36 + 1.06v, the best of the forms the authors tested. [verified] Source:
+  [Seyfried et al. 2005](../../catalog/seyfried-2005.md).
+  The 1.06 coefficient is in seconds: a walker keeps about one second of travel ahead on top of
+  a 0.36 m body-and-step allowance. [inference] The free speed of 1.24 m/s is below
+  Weidmann's 1.34 because the subjects were told not to hurry. [verified]
+  It supports the density mechanism directly. It bears on bottleneck egress only through the
+  speed–density relation, because the authors say two-dimensional effects "can certainly not
+  be disregarded" at bottlenecks. [verified]
+properties:
+  method: controlled-experiment
+  effect_value: 1.06
+  effect_unit: s, slope of required length per person against walking speed (d = 0.36 + 1.06 v)
+  conditions: |
+    Research Centre Jülich auditorium; 0.8 m wide, 17.3 m long ring corridor with a 2 m
+    measured section; students and staff; instructed not to hurry or pass; video hand-coded
+    at 25 fps; fit valid for 0.1–1.0 m/s. [verified]
+  standing: verified
+links:
+  - target: ../mechanism/density-limits-walking-speed.yml
+    relationship: supports
+  - target: ../performance-measure/pedestrian-density.yml
+    relationship: quantifies
+  - target: ../../catalog/seyfried-2005.md
+    relationship: cites
+  - target: ../jurisdiction/germany.yml
+    relationship: observed-in
+  - target: ../finding.ont.yml
+    relationship: instance-of
