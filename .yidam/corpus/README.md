@@ -399,9 +399,10 @@ Sorted by: kind, then alphabetically.
 | [mobil-lane-changing.yml](model/mobil-lane-changing.yml) | model | MOBIL lane-changing model | 4 | 9v / 3i / 1o | 1v / 0i / 0o | 52 |
 | [nist-tn-1839-stair-exit-flow-correlation.yml](model/nist-tn-1839-stair-exit-flow-correlation.yml) | model | NIST TN 1839 stair exit-flow correlation | 4 | 5v / 1i / 0o | 0v / 1i / 0o | 28 |
 | [optimal-velocity-model.yml](model/optimal-velocity-model.yml) | model | Optimal Velocity Model (OVM) | 8 | 22v / 10i / 1o | — | 80 |
+| [pedestrian-behavioral-heuristics-model.yml](model/pedestrian-behavioral-heuristics-model.yml) | model | Pedestrian behavioural heuristics model | 12 | 21v / 6i / 2o | 5v / 3i / 0o | 105 |
 | [pouw-2024-stair-speed-mixture.yml](model/pouw-2024-stair-speed-mixture.yml) | model | Pouw et al. two-Gaussian stair speed distribution | 6 | 3v / 1i / 1o | 0v / 3i / 0o | 35 |
 | [single-file-required-length.yml](model/single-file-required-length.yml) | model | Single-file required-length relation | 6 | 4v / 2i / 0o | 0v / 2i / 0o | 33 |
-| [social-force-model.yml](model/social-force-model.yml) | model | Social force model | 13 | 16v / 4i / 6o | 0v / 3i / 1o | 106 |
+| [social-force-model.yml](model/social-force-model.yml) | model | Social force model | 15 | 17v / 5i / 7o | 0v / 3i / 1o | 118 |
 | [time-to-collision-power-law.yml](model/time-to-collision-power-law.yml) | model | Anticipatory time-to-collision power law for pedestrian interaction | 12 | 17v / 5i / 1o | 0v / 2i / 0o | 80 |
 | [webster-optimum-cycle-length.yml](model/webster-optimum-cycle-length.yml) | model | Webster optimum cycle length | 7 | 9v / 7i / 1o | 0v / 1i / 0o | 52 |
 | [weidmann-speed-density-function.yml](model/weidmann-speed-density-function.yml) | model | Weidmann's speed–density function | 8 | 12v / 5i / 0o | — | 57 |
