@@ -1,0 +1,39 @@
+class: demand-profile
+label: Daily pedestrian demand at a signalised intersection
+description: |
+  The number of people who walk through a signalised intersection in an average day of the
+  year, the annual average daily pedestrian traffic (AADPT). It is the exposure term in most
+  pedestrian safety analyses. [verified] Source:
+  [Sobreira & Hellinga 2025](../../catalog/sobreira-hellinga-2025.md), Introduction.
+  A year of camera counts at 188 signalised intersections shows how far it ranges. The mean
+  AADPT was 52 in suburban Pima County, Arizona, 350 in Milton, 852 in Waterloo Region and
+  14,282 in Toronto, where 19 of 34 sites were downtown. [verified] Within Waterloo alone it
+  ran from 16 to 6,146. [verified] Source: Table 1. A volume for "a signalised intersection"
+  therefore means little without the place; this node records none. [inference]
+  Demand also varies through the year, and sites differ in how. In Waterloo and Toronto the
+  counts fell into three groups: "multipurpose" sites with fairly constant activity all year,
+  "commuter" sites quieter at weekends, and school sites "showing reduced activity on weekends
+  and during school holiday months". [verified] Source: Steps 1–3 overview.
+  Most agencies never see the year. They count for eight hours on a weekday, usually for
+  signal timing, and expand the count. [verified] Grossman et al., as cited, found 84.2% of 133
+  US agencies had no continuous pedestrian counter. [verified] Source: Introduction. The
+  Ontario expansion factors for an 8-hour midweek count (7–9 a.m., 11 a.m.–2 p.m., 3–6 p.m.)
+  run from 1.25 to 1.97, and are highest in November. [verified] Source: Table 9.
+  Even then, the daily figure is uncertain. With an average factor from its own region, one
+  8-hour count missed the true AADPT by a mean of 19–31% across the three Ontario
+  jurisdictions. With the site's own factors, which nobody without a counter has, the miss was
+  8–17%. [verified] Source: Tables 2 and 7. At school sites the average-factor error rose to
+  32–41%. [verified] Factors borrowed from Arizona gave errors of 71–98% in Ontario. [verified]
+  Source: Discussion, Q1. A pedestrian volume used to load a scenario is therefore uncertain
+  by a quarter or more unless the site has been counted for a year. [inference]
+  No arrival pattern is recorded. A daily total says nothing about how walkers arrive within
+  a signal cycle. [inference]
+properties:
+  period: daily
+links:
+  - target: ../road-user-type/pedestrian.yml
+    relationship: composed-of
+  - target: ../../catalog/sobreira-hellinga-2025.md
+    relationship: cites
+  - target: ../demand-profile.ont.yml
+    relationship: instance-of
