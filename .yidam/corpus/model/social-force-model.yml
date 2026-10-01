@@ -23,6 +23,25 @@ description: |
   the simplest case. [verified] Source: [Seyfried et al. 2005](../../catalog/seyfried-2005.md).
   The other is the bottleneck specific flows. Whether the 1995 parameters reproduce either is
   untested here. [open]
+  Two later versions are now held.
+  - **2000, with contact forces.** Helbing, Farkas and Vicsek recast the model as a mass times
+    an acceleration and added a body force and a sliding friction force that act on contact.
+    [verified] With them, simulated crowds clog a 1 m exit with arch-like blockings above about
+    1.5 m/s desired speed. Faster-is-slower appears when friction is large. [verified] Source:
+    [Helbing et al. 2000](../../catalog/helbing-farkas-vicsek-2000.md). This is clogging of a
+    one-way flow at an exit, but in a rushing crowd. It is not the jam below capacity that
+    Seyfried et al. saw among people walking purposefully, which stays [open]. The 2000
+    parameters were set to a handbook flow of 0.73 persons per second through a 1 m door, and
+    the authors had no panic data to test against. [verified] So the model's behaviour in real
+    emergencies is still [open].
+  - **2007, fitted to trajectories.** Johansson, Helbing and Shukla fitted the interaction
+    terms to video of walkers in Budapest and Stuttgart and to Weidmann's fundamental diagram.
+    [verified] Source: [Johansson et al. 2007](../../catalog/johansson-helbing-shukla-2007.md).
+    Many combinations of strength A and range B fit about equally well, and differences among
+    walkers dominate what the model cannot explain. [verified] The authors caution against
+    moving calibrations between places. [verified] A calibration from one site therefore fixes
+    the angular weighting better than it fixes the strength and range of repulsion. [inference]
+    Whether that matters for bottleneck flow is [open].
 properties:
   model_family: microscopic-simulation
   formulation: |
@@ -37,7 +56,16 @@ properties:
     - v^max = 1.3 v⁰; τ = 0.5 s;
     - repulsion: V⁰ = 2.1 m²/s², σ = 0.3 m; U⁰ = 10 m²/s², R = 0.2 m;
     - 2φ = 200°, c = 0.5.
-    The m_i dv_i/dt form with body forces belongs to later versions of the model. [open]
+    The m_i dv_i/dt form with body forces is the 2000 version [verified]:
+    - m_i dv_i/dt = m_i (v_i⁰ e_i⁰ − v_i)/τ_i + Σ f_ij + Σ f_iW;
+    - f_ij = {A exp[(r_ij − d_ij)/B] + k g(r_ij − d_ij)} n_ij + κ g(r_ij − d_ij) Δv_ji^t t_ij,
+      where g(x) is x when people touch and 0 otherwise;
+    - m = 80 kg, τ = 0.5 s, A = 2000 N, B = 0.08 m, k = 1.2 × 10⁵ kg/s², κ = 2.4 × 10⁵ kg/(m·s),
+      and diameters from 0.5 to 0.7 m.
+    The 2007 trajectory fit leaves out contact forces. Its best specification has A = 0.04,
+    B = 3.22 and λ = 0.06, where λ weights interactions behind the walker. [verified] Those A
+    values are accelerations, not forces in newtons, so they cannot be compared directly with
+    the 2000 values. [inference]
 links:
   - target: ../mechanism/egress-width-bottleneck.yml
     relationship: represents
@@ -55,6 +83,13 @@ links:
     relationship: validated-by
     claim_tag: open
   - target: ../../catalog/seyfried-2005.md
+    relationship: cites
+  - target: ../finding/johansson-2007-social-force-trajectory-fit.yml
+    relationship: validated-by
+    claim_tag: inference
+  - target: ../../catalog/helbing-farkas-vicsek-2000.md
+    relationship: cites
+  - target: ../../catalog/johansson-helbing-shukla-2007.md
     relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of
