@@ -3,7 +3,10 @@ label: Netherlands
 description: |
   The Netherlands, where Pouw et al. tracked pedestrians on a staircase at Eindhoven Central
   Station for about a year. [verified] Source:
-  [Pouw et al. 2024](../../catalog/pouw-2024-stairways.md). No Dutch design standard is held.
+  [Pouw et al. 2024](../../catalog/pouw-2024-stairways.md). Yuan et al. measured queue
+  discharge at a four-to-three lane drop on the A4 near The Hague, where a "Keep Right Unless
+  Overtaking" rule applies. [verified] Source: [Yuan et al. 2017](../../catalog/yuan-2017.md)
+  pp. 9–10. No Dutch design standard is held.
   Tagging an observation with the Netherlands records where it was made, not a rule that
   applies there. [inference]
 properties:
@@ -11,6 +14,8 @@ properties:
   drives_on: right
 links:
   - target: ../../catalog/pouw-2024-stairways.md
+    relationship: cites
+  - target: ../../catalog/yuan-2017.md
     relationship: cites
   - target: ../jurisdiction.ont.yml
     relationship: instance-of

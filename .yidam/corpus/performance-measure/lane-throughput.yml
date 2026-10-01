@@ -10,6 +10,11 @@ description: |
   It is the efficiency measure a stop-and-go wave degrades, by an 18.8% fall in one ring run.
   [verified] Treiber et al. also cite a capacity drop of "typically of the order of 20%" at
   freeway breakdown. [verified]
+  At a lane-drop bottleneck it is also the measure of the
+  [capacity drop](../flow-phenomenon/bottleneck-capacity-drop.yml): at a Dutch four-to-three
+  lane drop, a queue discharged 5,220–6,040 veh/h over three lanes depending on whether a
+  stop-and-go wave or a standing queue sat upstream. [verified] Source:
+  [Yuan et al. 2017](../../catalog/yuan-2017.md) pp. 12–13.
 properties:
   measure_family: efficiency
   unit: veh/h/lane
@@ -17,9 +22,13 @@ properties:
 links:
   - target: ../flow-phenomenon/stop-and-go-wave.yml
     relationship: measures
+  - target: ../flow-phenomenon/bottleneck-capacity-drop.yml
+    relationship: measures
   - target: ../../catalog/stern-2018.md
     relationship: cites
   - target: ../../catalog/treiber-hennecke-helbing-2000.md
+    relationship: cites
+  - target: ../../catalog/yuan-2017.md
     relationship: cites
   - target: ../performance-measure.ont.yml
     relationship: instance-of

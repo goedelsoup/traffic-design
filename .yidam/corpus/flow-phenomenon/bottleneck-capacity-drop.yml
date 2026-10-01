@@ -1,0 +1,34 @@
+class: flow-phenomenon
+label: Bottleneck capacity drop
+description: |
+  Once a queue has formed at a bottleneck, the flow leaving it is lower than the maximum flow
+  the same road carried before breakdown. In Yuan et al.'s words, "the maximum traffic flow
+  is higher than congestion discharge rates there." [verified] Source:
+  [Yuan et al. 2017](../../catalog/yuan-2017.md) p. 3.
+  The size of the drop varies by study. As Yuan et al. report the earlier literature, it was
+  about 6%, 8–10%, about 15%, 8.3–14.7% and, across a collection of studies, 3–18%.
+  [verified] Those earlier sources were not read here. Treiber et al. cite a drop "typically
+  of the order of 20%". [verified] Source:
+  [Treiber, Hennecke and Helbing](../../catalog/treiber-hennecke-helbing-2000.md).
+  The discharge rate is not one number even at one site. At a Dutch four-to-three lane drop,
+  the outflow downstream of a stop-and-go wave was 5,220–5,400 veh/h, and that of a standing
+  queue at the bottleneck 5,700–6,040 veh/h. [verified] Source:
+  [the A4 finding](../finding/yuan-2017-wave-versus-standing-queue.yml). So what the
+  bottleneck delivers after breakdown depends on the kind of congestion upstream, not only on
+  its geometry. [inference]
+  The drop arises from how drivers accelerate out of the queue and the gaps they keep while
+  doing so, which makes it a product of car-following. [inference] Yuan et al. leave the
+  mechanism to future research, and why waves discharge less than standing queues is [open].
+properties:
+  scale: macroscopic
+  medium: vehicular
+links:
+  - target: ../behavior/car-following.yml
+    relationship: emerges-from
+    claim_tag: inference
+  - target: ../../catalog/yuan-2017.md
+    relationship: cites
+  - target: ../../catalog/treiber-hennecke-helbing-2000.md
+    relationship: cites
+  - target: ../flow-phenomenon.ont.yml
+    relationship: instance-of
