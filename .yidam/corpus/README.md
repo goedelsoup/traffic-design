@@ -86,7 +86,8 @@ Sorted by: kind, then alphabetically.
 | [nchrp-1043-maximum-entering-design-speed.yml](design-standard/nchrp-1043-maximum-entering-design-speed.yml) | design-standard | NCHRP 1043 maximum entering design speed | 4 | 2v / 1i / 0o | — | 25 |
 | [four-leg-signalized-intersection.yml](facility/four-leg-signalized-intersection.yml) | facility | Four-leg signalized intersection | 6 | 0v / 2i / 0o | — | 24 |
 | [freeway-lane-drop.yml](facility/freeway-lane-drop.yml) | facility | Freeway lane drop | 3 | 1v / 3i / 0o | — | 23 |
-| [single-lane-roundabout.yml](facility/single-lane-roundabout.yml) | facility | Single-lane four-leg roundabout | 6 | 4v / 2i / 0o | — | 32 |
+| [local-street-traffic-circle.yml](facility/local-street-traffic-circle.yml) | facility | Local-street traffic circle | 3 | 7v / 3i / 1o | 0v / 1i / 0o | 38 |
+| [single-lane-roundabout.yml](facility/single-lane-roundabout.yml) | facility | Single-lane four-leg roundabout | 7 | 5v / 2i / 1o | — | 40 |
 | [station-egress-route.yml](facility/station-egress-route.yml) | facility | Station platform egress route | 3 | 0v / 2i / 0o | — | 17 |
 | [two-lane-rural-road.yml](facility/two-lane-rural-road.yml) | facility | Two-lane rural road | 3 | 1v / 2i / 0o | — | 22 |
 | [uncontrolled-pedestrian-crossing.yml](facility/uncontrolled-pedestrian-crossing.yml) | facility | Uncontrolled pedestrian crossing | 8 | 3v / 2i / 0o | — | 38 |
