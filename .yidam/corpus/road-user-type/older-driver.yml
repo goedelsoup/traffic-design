@@ -35,6 +35,11 @@ description: |
   - Contrast loss matters most where a pedestrian or kerb differs little in brightness from
     its background, as at night or against glare; see
     [disability glare](../human-factor/disability-glare.yml). [inference]
+  A laboratory result points the same way. In video clips, Australian drivers aged 65 and over
+  with glaucoma took 7.07 s to spot a developing conflict, against 5.88 s for those with normal
+  vision, and motion sensitivity predicted the delay better than acuity. [verified] Source:
+  [Wood et al. 2021](../../catalog/wood-2021-hazard-perception-eye-disease.md) Table 2 and
+  Results. See [hazard perception](../human-factor/hazard-perception.yml). [inference]
   How large either effect is at a given junction is [open]. The same person later walks as an
   [older pedestrian](older-pedestrian.yml), so one design serves both roles. [inference]
 properties:
@@ -56,5 +61,9 @@ links:
     claim_tag: inference
   - target: ../../catalog/huisingh-2017-older-driver-vision-naturalistic-crashes.md
     relationship: cites
+  - target: ../../catalog/wood-2021-hazard-perception-eye-disease.md
+    relationship: cites
+  - target: ../human-factor/hazard-perception.yml
+    relationship: related-to
   - target: ../road-user-type.ont.yml
     relationship: instance-of
