@@ -11,9 +11,16 @@ description: |
   Pedestrians overestimate how visible they are. [verified] Source:
   [Tyrrell et al. 2004](../../catalog/tyrrell-2004.md). That this gap contributes to
   night-time crashes is [inference].
-  The evidence read has no daylight or street-lit comparison. The effect of street lighting on
-  detection is [open]. 78% of US pedestrian deaths in 2022 occurred in the dark, but that
-  share carries no exposure measure. [inference]
+  More light lengthens detection, up to a point. In a closed-road test with a stationary
+  child-sized mannequin, detection improved from 2 to 10 lux of vertical illuminance at a
+  midblock crosswalk and from 8 to 14 lux horizontal at an intersection, and not significantly
+  beyond. Older drivers detected the mannequin about 60 m closer than younger ones. [verified] Source:
+  [Bhagavathula et al. 2021](../../catalog/bhagavathula-2021-ict.md) pp. 29, 40–42.
+  That study tested no unlit condition, and the Tyrrell studies tested no lit one. So the size
+  of the step from an unlit road to a lit one is still [open]. That the step is larger than
+  any gain above 10 lux is [inference].
+  78% of US pedestrian deaths in 2022 occurred in the dark, but that share carries no exposure
+  measure. [inference]
 properties:
   pathway: |
     Low luminance and contrast → the pedestrian is detected later → less of the stopping sight
@@ -31,6 +38,8 @@ links:
   - target: ../../catalog/tyrrell-2009.md
     relationship: cites
   - target: ../../catalog/tyrrell-2004.md
+    relationship: cites
+  - target: ../../catalog/bhagavathula-2021-ict.md
     relationship: cites
   - target: ../mechanism.ont.yml
     relationship: instance-of
