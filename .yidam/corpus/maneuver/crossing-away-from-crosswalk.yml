@@ -1,0 +1,58 @@
+class: maneuver
+label: Crossing away from a crosswalk
+description: |
+  A pedestrian crossing the carriageway somewhere other than a provided crossing: between
+  junctions, or near a crossing but outside its markings. [inference] It is the other branch
+  of [crossing-location choice](../behavior/crossing-location-choice.yml), next to
+  [crossing at a crosswalk](crosswalk-crossing.yml). [inference]
+  How common it is depends on the design. At UK Zebra crossings without railings, 56% of
+  pedestrians crossed within the striped area. [verified] Source:
+  [LTN 2/09](../../catalog/dft-2009-ltn-2-09-pedestrian-guardrailing.md) §3.3.4. That leaves
+  about 44% crossing outside it, even beside a crossing. [inference]
+  Signal timing can push pedestrians to it. Long cycle lengths "may reduce the compliance of
+  pedestrians or increase mid-block crossings (to avoid the signal)." [verified] Source:
+  [FHWA Signal Timing Manual](../../catalog/fhwa-hop-08-024-signal-timing-manual.md) p.2-6.
+  With no signal and often no driver yielding, the pedestrian has to find a gap. [inference]
+  So the gap evidence in
+  [pedestrian gap acceptance](../behavior/pedestrian-gap-acceptance.yml) applies, without the
+  priority a marked crossing may give. [inference]
+  Crashes during this maneuver are common on arterials. In Louisiana police records for
+  2017–2021, the midblock-crossing indicator was set in 34.0% of records on principal arterials
+  and 25.8% on minor arterials. [verified] Source:
+  [Hossain et al. 2025](../../catalog/hossain-2025-arterial-pedestrian-crash-severity.md)
+  Table 4. Those shares are over a record count larger than the crash count, and the unit is
+  not stated. [verified] Source: Hossain catalog entry, Defects.
+  Given a crash on a principal arterial, crossing midblock raised the probability of a fatal or
+  severe injury by 0.0182. [verified] Source: Hossain et al. 2025 Table 8. Against a base of
+  27.1% fatal or severe, that is about a 7% relative rise. [inference] It is a small effect
+  next to darkness without street lighting, 0.0360 in the same table. [inference] The authors
+  put it down to drivers not expecting pedestrians there, "leading to higher impact speeds".
+  [verified] Speeds were not measured, so that remains their reading. [inference]
+  These are severity figures, given a crash. Whether crossing away from a crosswalk raises the
+  chance of a crash per crossing needs an exposure count, which none of these sources has.
+  [open] Hossain et al. do not say whether their midblock category includes marked midblock
+  crosswalks. [verified] Source: Hossain catalog entry, Defects.
+properties:
+  maneuver_kind: crossing
+links:
+  - target: ../road-user-type/pedestrian.yml
+    relationship: performed-by
+    claim_tag: verified
+  - target: crosswalk-crossing.yml
+    relationship: related-to
+  - target: ../behavior/crossing-location-choice.yml
+    relationship: related-to
+  - target: ../behavior/pedestrian-gap-acceptance.yml
+    relationship: related-to
+  - target: ../control-device/pedestrian-guardrail.yml
+    relationship: related-to
+  - target: ../performance-measure/pedestrian-fatality-risk.yml
+    relationship: related-to
+  - target: ../../catalog/dft-2009-ltn-2-09-pedestrian-guardrailing.md
+    relationship: cites
+  - target: ../../catalog/fhwa-hop-08-024-signal-timing-manual.md
+    relationship: cites
+  - target: ../../catalog/hossain-2025-arterial-pedestrian-crash-severity.md
+    relationship: cites
+  - target: ../maneuver.ont.yml
+    relationship: instance-of
