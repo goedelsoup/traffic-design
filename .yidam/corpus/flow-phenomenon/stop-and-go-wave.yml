@@ -29,7 +29,16 @@ description: |
   [inference] Whether the 15 and 20 km/h
   values are one constant measured on different roads, or vary with the driving population,
   is [open].
-  On real roads, bottlenecks, lane changes and grades start most of these waves. The ring
+  A drone study on a Milan urban freeway, co-authored by Treiber, read lower speeds from its
+  trajectories: about 4.3 m/s in dense traffic, about 4 m/s in full stop-and-go, and about
+  4.6 m/s from the flow-density plot. [verified] Source:
+  [Chaudhari, Treiber & Okhrin 2025](../../catalog/chaudhari-treiber-okhrin-2025-mitra.md)
+  Technical Validation. That is about 14–17 km/h, near the 15 km/h figure and below 20 km/h.
+  [inference] The authors read the drop from 4.3 to 4 m/s as wave speed falling in heavier
+  congestion. [verified] Two approximate values from two flights on one afternoon cannot show
+  that. [inference]
+  On real roads, bottlenecks, [lane changes](../maneuver/freeway-lane-change.yml) and grades
+  start most of these waves. The ring
   experiments show that the trigger is not their origin: in dense enough traffic, ordinary
   fluctuation suffices. [inference]
   The waves are not peculiar to cars. On rings without overtaking, single-file pedestrians
@@ -60,6 +69,8 @@ links:
   - target: ../../catalog/treiber-hennecke-helbing-2000.md
     relationship: cites
   - target: ../../catalog/yuan-2017.md
+    relationship: cites
+  - target: ../../catalog/chaudhari-treiber-okhrin-2025-mitra.md
     relationship: cites
   - target: ../../catalog/zhang-2014-single-file.md
     relationship: cites
