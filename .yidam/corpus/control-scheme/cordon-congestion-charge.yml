@@ -47,6 +47,16 @@ description: |
   every road user, and it depends on how many people it moves onto bicycles or onto foot; see
   [cyclist](../road-user-type/cyclist.yml). [inference] How large a charge must be before the
   mode shift outweighs the drop in traffic is [open].
+
+  **Why a small cut in traffic can matter.** A district's road network moves the most
+  vehicle-km at a critical number of vehicles in it, and fewer once more vehicles are added.
+  [verified] Source:
+  [Loder et al. 2019](../../catalog/loder-2019-urban-network-traffic-capacity.md),
+  Introduction. So a charge that holds a congested zone just below that number could speed
+  traffic more than its share of trips removed would suggest. [inference] That would fit the
+  faster traffic Itzkowitz et al. suspect but did not measure. [inference] No source read here
+  locates a charged zone on its own network curve, so this is [open]. See
+  [the critical accumulation](../flow-phenomenon/urban-network-critical-accumulation.yml).
 properties:
   control_type: access-restriction
   right_of_way: |
@@ -57,6 +67,11 @@ links:
   - target: ../../catalog/itzkowitz-2026-nyc-congestion-relief-zone-crashes.md
     relationship: cites
   - target: ../../catalog/singichetti-2021-congestion-pricing-safety-review.md
+    relationship: cites
+  - target: ../flow-phenomenon/urban-network-critical-accumulation.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/loder-2019-urban-network-traffic-capacity.md
     relationship: cites
   - target: ../control-scheme.ont.yml
     relationship: instance-of
