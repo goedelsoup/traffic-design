@@ -1,0 +1,9 @@
+format_version: 1
+phase: bus-bunching
+type: Investigation
+input:
+  commit: 9d58bc70ab8b387e39eae16265c7207cd256f3d6
+  manifest_sha256: 9edde998ad670c6c1b017b283e4cf5f7d394d1bcd45b2792cafe8c87043be093
+  config_sha256: d7049a4b9d98a8d0cf843310fd7becc0202d354b4c69ceccc7f8dedbb0e1e41b
+  kuten: inquiry
+  kuten_revision: 2

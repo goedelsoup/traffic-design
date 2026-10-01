@@ -143,7 +143,7 @@ Sorted by: kind, then alphabetically.
 | [wales-20mph-restricted-roads-default.yml](design-standard/wales-20mph-restricted-roads-default.yml) | design-standard | Wales 20 mph default limit on restricted roads | 5 | 5v / 3i / 1o | 1v / 1i / 0o | 38 |
 | [four-leg-signalized-intersection.yml](facility/four-leg-signalized-intersection.yml) | facility | Four-leg signalized intersection | 6 | 0v / 2i / 0o | — | 24 |
 | [freeway-lane-drop.yml](facility/freeway-lane-drop.yml) | facility | Freeway lane drop | 3 | 1v / 3i / 0o | — | 23 |
-| [kerbside-bus-stop.yml](facility/kerbside-bus-stop.yml) | facility | Kerbside bus stop | 4 | 10v / 5i / 1o | 0v / 1i / 0o | 54 |
+| [kerbside-bus-stop.yml](facility/kerbside-bus-stop.yml) | facility | Kerbside bus stop | 6 | 11v / 6i / 1o | 0v / 1i / 0o | 65 |
 | [local-street-traffic-circle.yml](facility/local-street-traffic-circle.yml) | facility | Local-street traffic circle | 3 | 7v / 3i / 1o | 0v / 1i / 0o | 38 |
 | [mini-roundabout.yml](facility/mini-roundabout.yml) | facility | Mini-roundabout | 7 | 11v / 9i / 1o | 1v / 1i / 0o | 60 |
 | [pedestrian-footbridge.yml](facility/pedestrian-footbridge.yml) | facility | Pedestrian footbridge | 6 | 11v / 7i / 1o | 0v / 2i / 0o | 66 |
@@ -232,6 +232,7 @@ Sorted by: kind, then alphabetically.
 | [zegeer-2005-multiple-threat-share.yml](finding/zegeer-2005-multiple-threat-share.yml) | finding | Zegeer et al. — multiple-threat crashes were 17.6% of crashes at marked crosswalks and none at unmarked ones | 5 | 3v / 1i / 0o | — | 28 |
 | [zegeer-2005-raised-median-crash-rate.yml](finding/zegeer-2005-raised-median-crash-rate.yml) | finding | Zegeer et al. — a raised median went with lower pedestrian crash rates at marked crosswalks | 5 | 4v / 1i / 0o | 0v / 2i / 0o | 31 |
 | [bottleneck-capacity-drop.yml](flow-phenomenon/bottleneck-capacity-drop.yml) | flow-phenomenon | Bottleneck capacity drop | 5 | 6v / 4i / 1o | 0v / 1i / 0o | 44 |
+| [bus-bunching.yml](flow-phenomenon/bus-bunching.yml) | flow-phenomenon | Bus bunching | 4 | 8v / 5i / 1o | 0v / 1i / 0o | 44 |
 | [crossing-flow-stripe-formation.yml](flow-phenomenon/crossing-flow-stripe-formation.yml) | flow-phenomenon | Stripe formation in crossing pedestrian flows | 3 | 8v / 3i / 1o | 0v / 1i / 0o | 36 |
 | [crowd-turbulence.yml](flow-phenomenon/crowd-turbulence.yml) | flow-phenomenon | Crowd turbulence | 3 | 12v / 4i / 1o | 0v / 1i / 0o | 42 |
 | [faster-is-slower-at-exit.yml](flow-phenomenon/faster-is-slower-at-exit.yml) | flow-phenomenon | Faster-is-slower at an exit | 5 | 8v / 3i / 1o | 0v / 2i / 0o | 42 |

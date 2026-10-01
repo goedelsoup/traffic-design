@@ -39,6 +39,13 @@ description: |
   passenger reaching the island from the footway then crosses the track on foot; see the
   [cyclist–bus passenger conflict](../interaction/cyclist-bus-passenger-conflict-at-floating-bus-stop.yml).
   [inference]
+  A stop's dwell time also feeds back on the whole route. When stoppage grows with the
+  headway behind the bus ahead, a late bus is held longer at each stop and buses drift into
+  clusters; on one campus loop, clusters formed in the morning peak at a measured
+  boarding-coupling of 0.065, against 0.018 in a quieter afternoon hour. [verified] Source:
+  [Saw et al. 2019](../../catalog/saw-2019-bus-bunching-synchronisation.md) §IV. See
+  [bus bunching](../flow-phenomenon/bus-bunching.yml). So boarding speed at a stop matters
+  beyond its own queue. [inference]
 properties:
   facility_type: segment
   setting: urban
@@ -50,5 +57,9 @@ links:
     relationship: cites
   - target: ../../catalog/dft-2026-floating-bus-stops.md
     relationship: cites
+  - target: ../../catalog/saw-2019-bus-bunching-synchronisation.md
+    relationship: cites
+  - target: ../flow-phenomenon/bus-bunching.yml
+    relationship: related-to
   - target: ../facility.ont.yml
     relationship: instance-of
