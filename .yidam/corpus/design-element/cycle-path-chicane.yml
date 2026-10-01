@@ -1,0 +1,66 @@
+class: design-element
+label: Cycle-path chicane (kerb extension and serpentine curve)
+description: |
+  A short bend put into a cycle lane or track just before a place where riders meet people
+  on foot, such as a marked crossing. A kerb extension narrows the lane, and a tight S-curve
+  then makes riders steer one way and back. It is placed to bring riders' speed down and
+  make it more even. [inference] It is the cycling form of horizontal deflection. Riders
+  cannot cut a curve that is narrow enough, so they slow, stop pedalling or brake. [inference]
+
+  **What one test found.** On a campus test lane in Beijing, about 30 riders aged 18 to 24
+  per condition rode towards a marked crossing 20 m beyond the treatment. [verified] Source:
+  [Zhu et al. 2023](../../catalog/zhu-2023-cycling-speed-calming-uwb.md) §3. The layout
+  tested was a 5.48 m kerb extension narrowing the lane, then a 3 m radius curve of 49
+  degrees towards the crossing. [verified] Mean speed in the conflict zone, in m/s:
+
+  | Measure | Fast runs | Slow runs |
+  |---|---:|---:|
+  | Markings only | 4.21 | 3.15 |
+  | Static warning sign | 4.30 | 3.07 |
+  | LED warning sign | 4.36 | 3.03 |
+  | Chicane | 3.27 | 2.78 |
+
+  [verified] Source: Table 1. Neither sign changed mean speed significantly. The chicane did,
+  for fast and slow runs alike. [verified] Source: Table 2. In fast runs it took about
+  0.94 m/s off, roughly 22%. That is from about 15 to about 12 km/h. In slow runs it took
+  about 0.37 m/s, roughly 12%. [inference] Since impact energy goes with the square of speed,
+  the fast-run drop is about 40% less energy at the crossing. [inference] The spread narrowed
+  too. The variance fell from 0.6 to 0.14 in fast runs and from 0.25 to 0.12 in slow runs.
+  [verified] Source: Table 1. The authors note that the curve's radius was "not large enough
+  to force cyclists to brake", yet riders still had to "stop pedaling, even braking".
+  [verified] Source: §5.
+
+  **The trade-off with balance.** The chicane brought mean speeds to about 2.8 to 3.3 m/s.
+  That is below the roughly 4.3 m/s under which a model bicycle can no longer steady itself.
+  [inference] See [low-speed bicycle balance](../human-factor/low-speed-bicycle-balance.yml).
+  The authors warn that a radius that is too small "can cause uncomfortable deceleration,
+  even falling from bicycles". [verified] Source: §3.3. The test measured speed, not wobble
+  or falls. [verified] It used only young, frequent riders. [verified] How tight a chicane can
+  be before older or less steady riders fall is [open] in this corpus.
+
+  **For a design check.** If the aim is a lower and more even speed where riders cross
+  pedestrians, the one test held here favours geometry over warning signs. [inference] It
+  gives one working layout, not a rule for radius against speed. [verified] Source: the
+  catalog entry's defects. The riders knew they were being tested and were set a speed to
+  hold. No collisions or conflicts were counted. [verified] Whether chicanes cut
+  cyclist–pedestrian collisions on real paths is [open]. The authors say capacity loss and
+  cost should be weighed first, but did not measure either. [verified] Source: §6. How cargo
+  bikes and trailers get through such a curve is [open].
+properties:
+  element_kind: horizontal-geometry
+  primary_function: slow cyclists and even out their speed just before a place where they meet pedestrians
+links:
+  - target: cycle-track.yml
+    relationship: related-to
+  - target: marked-crosswalk.yml
+    relationship: related-to
+  - target: ../interaction/cyclist-pedestrian-zebra-conflict.yml
+    relationship: related-to
+  - target: ../human-factor/low-speed-bicycle-balance.yml
+    relationship: related-to
+  - target: ../road-user-type/cyclist.yml
+    relationship: related-to
+  - target: ../../catalog/zhu-2023-cycling-speed-calming-uwb.md
+    relationship: cites
+  - target: ../design-element.ont.yml
+    relationship: instance-of
