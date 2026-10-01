@@ -21,6 +21,14 @@ description: |
   The German cap is 20 km/h, as compiled by
   [Gulino et al. 2025](../../catalog/gulino-2025.md) Appendix Table 2. [verified] That is
   5.6 m/s, so the 6 m/s filter lets through trips averaging somewhat above the cap. [inference]
+  There is a floor as well as a cap. In hallway trials with novice riders, most hesitated to
+  ride slower than about 2 m/s, and the slowest observed was 1.4 m/s, because balancing took
+  too much effort. [verified] Source:
+  [Jafari & Liu 2024](../../catalog/jafari-liu-2024-escooter-pedestrian-pttc.md) Limitations.
+  [Walking speed](../human-factor/walking-speed.yml) is mostly below that floor, so on a crowded footway a rider can neither keep pace
+  with pedestrians nor stop and go smoothly among them; see
+  [passing a pedestrian on a footway](../interaction/e-scooter-pedestrian-sidewalk-passing.yml).
+  [inference] Whether experienced riders have a lower floor is [open].
   The rider stands on an [electric kick scooter](../vehicle-type/electric-kick-scooter.yml).
   In German crash samples of light electric vehicles, a group that includes powered bicycles,
   most crashes were loss of control or solo falls. [verified] Source: Gulino et al. §4.2–4.3.
@@ -32,6 +40,8 @@ links:
   - target: ../../catalog/basch-2023.md
     relationship: cites
   - target: ../../catalog/gulino-2025.md
+    relationship: cites
+  - target: ../../catalog/jafari-liu-2024-escooter-pedestrian-pttc.md
     relationship: cites
   - target: ../road-user-type.ont.yml
     relationship: instance-of
