@@ -1,17 +1,20 @@
 class: mechanism
 label: Effective width caps egress flow
 description: |
-  The flow through a stair or doorway during evacuation is capped by its effective width
-  times a specific flow. [inference] Laboratory bottleneck experiments indicate flow grows
-  roughly linearly with width, not in discrete steps as extra lanes of walkers form, though
-  lanes do form. [inference]
-  It drives the stair bottleneck flow: capping flow at the stair is what the aggregate queue consists of. [inference]
+  The flow through a stair or doorway during an evacuation is capped by its effective width
+  times a specific flow. [inference] Laboratory bottleneck experiments found flow growing
+  linearly with width rather than in steps. [verified] Source: [Seyfried et al. 2009](../../catalog/seyfried-2009.md).
+  The same experiments found a jam forming even when inflow stayed below the bottleneck's
+  nominal capacity, so a queue cannot be assumed to form only once demand exceeds
+  capacity. [verified] Why that happens is [open].
 properties:
   pathway: |
-    The approaching crowd exceeds what the bottleneck can pass → density rises upstream →
-    spacing shrinks and walking speed falls (the speed–density relation) → outflow saturates at
-    specific flow × effective width → a queue grows by the difference between arrivals and
-    outflow. [inference]
+    The approaching crowd reaches the bottleneck → density rises at the entrance, even when
+    inflow is below the capacity the fundamental diagram gives → spacing shrinks and walking
+    speed falls (the speed–density relation) → outflow saturates at roughly specific flow ×
+    effective width → the queue grows by the difference between arrivals and outflow.
+    [inference] That a jam can start below nominal capacity is [verified]; the mechanism of
+    that onset is [open].
   direction_of_effect: decreases
   standing: inference
 links:
@@ -23,5 +26,7 @@ links:
     relationship: mediated-by
   - target: ../flow-phenomenon/stair-bottleneck-flow.yml
     relationship: drives
+  - target: ../../catalog/seyfried-2009.md
+    relationship: cites
   - target: ../mechanism.ont.yml
     relationship: instance-of

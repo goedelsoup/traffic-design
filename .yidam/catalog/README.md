@@ -14,7 +14,13 @@ Fields per entry: slug, source type (paper/dataset/API/database/other), descript
                   corpus citation count (used-by).
 Sorted by: type, then slug.
 -->
-_No catalog entries yet._
+| Entry | Type | Description | Obtained | Artifacts | Nodes | Elsewhere |
+|---|---|---|---|---|---|---|
+| [seyfried-2009.md](seyfried-2009.md) | paper | Laboratory experiments on unidirectional pedestrian flow through bottlenecks of varying width; flow grows linearly with width, and jams form below fundamental-diagram capacity. | yes | — | 2 | 0 |
+| [tefft-2011.md](tefft-2011.md) | paper | AAA Foundation report estimating a struck pedestrian's risk of severe injury or death by vehicle impact speed, from US crash data. | yes | — | 1 | 0 |
+| [tefft-2013.md](tefft-2013.md) | paper | Journal version of the Tefft impact-speed analysis, Accident Analysis & Prevention 50 (2013) — registered, not yet read. | not yet | — | 0 | 0 |
+
+**Nodes** counts corpus instances that cite this entry, by a link, an edge `source:` or a quotation's `of:` — the number every gate reads, and what `catalog-uncited` means by *no corpus node draws on this source*. **Elsewhere** counts other files under `.yidam/corpus/` that link here: class definitions and README prose. They are kept apart rather than summed, because a claim resting on a source and a page linking to one are different things. **Artifacts** counts what an entry records having obtained, by content address, and how many of those records name bytes — `1 of 2` is an entry that recorded two and gave a digest for one. It says nothing about whether the bytes are present or correct: that is a fact about the machine asking, and `yidam vault verify` is where it is answered.
 <!-- /REGEN -->
 
 ## Adding a source
