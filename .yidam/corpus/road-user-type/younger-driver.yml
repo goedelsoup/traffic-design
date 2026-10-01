@@ -1,0 +1,47 @@
+class: road-user-type
+label: Younger driver
+description: |
+  A [driver](driver.yml) aged 17 to 24, in the first years of holding a licence. The role is
+  the same as any driver's; what differs is experience and the speed chosen. [inference]
+  Per mile driven, young car drivers are hurt far more often. In Great Britain in 2025, killed
+  or seriously injured (KSI) car-driver casualties per billion miles were 152.1 for men aged
+  17-24 and 92.4 for women, against 20.8 for men aged 51-55. [verified] Source:
+  [DfT younger and older car driver tables](../../catalog/dft-2025-younger-older-car-driver-factsheet-tables.md),
+  Chart 3. Pooling the chart's bands, drivers aged 17-24 run at about 127 per billion miles
+  and drivers aged 25-70 at about 30.5, about four times lower. [inference] By trips, men aged
+  17-24 had 1.64 KSI per million trips against 0.20 for men aged 51-55. [verified] Source:
+  Chart 4. The count is of the drivers' own injuries, so it measures the risk they carry
+  rather than the risk they pose to others. [inference]
+  The causes the police record point to speed rather than attention. For car drivers in fatal
+  or serious collisions in 2024–2025, "Exceeding the speed limit" was recorded for 20.6% of
+  younger drivers and 8.0% of drivers aged 25 to 69. "Travelling too fast for conditions" was
+  recorded for 18.7% against 7.9%. "Ineffective observation" was recorded for 31.4% against
+  30.4%. [verified] Source: Table 5. Those are an officer's judgements, not measured speeds.
+  [inference]
+  The setting differs too. Of KSI casualties in collisions with a younger car driver in
+  2021–2025, 20.8% were passengers, against 12.5% with drivers aged 25 to 69. [verified]
+  Source: Chart 5. Of younger drivers' own KSI injuries, 19.8% came between 21:00 and 23:59,
+  against 11.4% for drivers aged 25 to 69. [inference] Those shares are sums of the Chart 10
+  hourly values. [verified] Source: Chart 10. Two-thirds, 67.0%, were away from any junction,
+  against 62.6%. [verified] Source: Chart 13. Of KSI casualties in their collisions, 61.5%
+  were on rural roads, against 56.0%. [verified] Source: Chart 12. So the young driver's typical serious crash is
+  a night-time, off-junction, rural one, with passengers in the car. [inference] That points
+  less to junction layout and more to speed management on rural links. [inference]
+  The group has shrunk. Killed casualties in collisions involving a younger car driver fell
+  from 939 in 2004 to 269 in 2025. Full licences held at 17 to 24 fell from 2,886,868 in 2012
+  to 2,706,384 in 2025. [verified] Source: Tables 1 and 3. How much of the drop in deaths is
+  less driving and how much is safer driving is [open], because the factsheet gives miles for
+  2025 alone.
+properties:
+  protection: enclosed
+links:
+  - target: ../vehicle-type/passenger-car.yml
+    relationship: moves-in
+  - target: driver.yml
+    relationship: related-to
+  - target: older-driver.yml
+    relationship: related-to
+  - target: ../../catalog/dft-2025-younger-older-car-driver-factsheet-tables.md
+    relationship: cites
+  - target: ../road-user-type.ont.yml
+    relationship: instance-of

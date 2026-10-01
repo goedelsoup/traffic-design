@@ -372,11 +372,12 @@ Sorted by: kind, then alphabetically.
 | [motorcycle-delivery-rider.yml](road-user-type/motorcycle-delivery-rider.yml) | road-user-type | Motorcycle delivery rider | 4 | 9v / 6i / 3o | 1v / 0i / 0o | 51 |
 | [motorcyclist.yml](road-user-type/motorcyclist.yml) | road-user-type | Motorcyclist (rider of a motorized two-wheeler) | 5 | 4v / 4i / 3o | 0v / 1i / 0o | 37 |
 | [older-cyclist.yml](road-user-type/older-cyclist.yml) | road-user-type | Older cyclist | 6 | 7v / 7i / 1o | 0v / 3i / 0o | 44 |
-| [older-driver.yml](road-user-type/older-driver.yml) | road-user-type | Older driver | 6 | 5v / 5i / 1o | 0v / 2i / 0o | 44 |
+| [older-driver.yml](road-user-type/older-driver.yml) | road-user-type | Older driver | 8 | 8v / 8i / 1o | 0v / 2i / 0o | 60 |
 | [older-pedestrian.yml](road-user-type/older-pedestrian.yml) | road-user-type | Older pedestrian | 7 | 11v / 9i / 1o | 0v / 1i / 0o | 62 |
 | [pedestrian-with-low-vision.yml](road-user-type/pedestrian-with-low-vision.yml) | road-user-type | Pedestrian with low vision | 4 | 12v / 4i / 3o | 1v / 1i / 0o | 48 |
 | [pedestrian.yml](road-user-type/pedestrian.yml) | road-user-type | Pedestrian | 6 | 2v / 5i / 1o | — | 36 |
 | [wheelchair-user.yml](road-user-type/wheelchair-user.yml) | road-user-type | Wheelchair user | 4 | 5v / 4i / 2o | 0v / 1i / 0o | 39 |
+| [younger-driver.yml](road-user-type/younger-driver.yml) | road-user-type | Younger driver | 5 | 8v / 7i / 1o | — | 47 |
 | [cyclists-at-german-zebra-crossing.yml](scenario/cyclists-at-german-zebra-crossing.yml) | scenario | Cyclists meeting pedestrians at a zebra crossing on a two-lane German street | 5 | 4v / 6i / 5o | — | 46 |
 | [festival-crowd-dispersing-over-a-footbridge.yml](scenario/festival-crowd-dispersing-over-a-footbridge.yml) | scenario | Festival crowd dispersing over a long footbridge | 9 | 4v / 11i / 2o | — | 65 |
 | [freeway-lane-drop-in-rain.yml](scenario/freeway-lane-drop-in-rain.yml) | scenario | Freeway lane drop at the evening peak in rain | 11 | 5v / 11i / 1o | 0v / 1i / 0o | 70 |

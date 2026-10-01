@@ -10,6 +10,18 @@ description: |
   [Huisingh et al. 2017](../../catalog/huisingh-2017-older-driver-vision-naturalistic-crashes.md),
   Results and Discussion. The study had no younger group, so these rates do not say whether
   older drivers crash more per mile than others. [verified]
+  National police data give a partial answer. In Great Britain in 2025, KSI car-driver
+  casualties per billion miles were 30.1 for men aged 71-75 and 53.9 for women, rising to
+  160.8 and 261.2 at 86 and over, against 20.8 and 24.0 at 51-55. [verified] Source:
+  [DfT younger and older car driver tables](../../catalog/dft-2025-younger-older-car-driver-factsheet-tables.md),
+  Chart 3. Pooled, drivers aged 71 and over run at about 63 per billion miles, about twice
+  the rate at 25-70 and half the rate at 17-24. [inference] These count the drivers' own
+  injuries, and an older body is hurt more by the same crash, so they overstate how often
+  older drivers crash. [inference] The police recorded "Overshot junction or poor turn or manoeuvre" for
+  22.4% of older car drivers in fatal or serious collisions in 2024–2025, against 12.9% for
+  drivers aged 25 to 69. [verified] Source: Table 5. Of older drivers' KSI injuries in
+  2021–2025, 24.8% were at a T or staggered junction, against 19.7%. [verified] Source:
+  Chart 13. That fits the field-loss result below, but does not test it. [inference]
   The functions that predicted crashes are not the ones a licence test checks. Visual acuity
   worse than 20/40 was not associated with any crash outcome. [verified] Contrast-sensitivity
   loss in the worse eye raised the adjusted crash rate by 38% (RR 1.38, 95% CI 1.05–1.81).
@@ -32,6 +44,10 @@ links:
     relationship: moves-in
   - target: driver.yml
     relationship: related-to
+  - target: younger-driver.yml
+    relationship: related-to
+  - target: ../../catalog/dft-2025-younger-older-car-driver-factsheet-tables.md
+    relationship: cites
   - target: older-pedestrian.yml
     relationship: related-to
     claim_tag: inference
