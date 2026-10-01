@@ -1,0 +1,72 @@
+class: scenario
+label: A four-lane signalised crossing outside a hospital
+description: |
+  A pedestrian crossing at a four-leg signalised intersection beside a hospital entrance,
+  with four 3.6 m traffic lanes, 14.4 m kerb to kerb and no refuge. Its pedestrian signal is
+  timed to the US MUTCD guidance. The question it poses is what share of the older people
+  the site draws can finish the crossing before conflicting traffic is released, and how
+  much that depends on when they step off. The site and its geometry are supposed, so the
+  basis is hypothetical. [inference]
+properties:
+  prediction: |
+    Older people are over-represented among those killed at such sites. Across US
+    metropolitan areas, locations in the densest quarter of health services and similar
+    destinations within 1 km had 3.44 times the odds (2.61–4.52) of being where someone 65 or
+    over was killed. [verified] Source:
+    [Burford et al. 2026](../../catalog/burford-2026-older-pedestrian-fatality-locations.md)
+    Table 2, model 2d. See [older pedestrian](../road-user-type/older-pedestrian.yml).
+    The signal is timed to two checks. The clearance interval should let someone leaving the
+    kerb at the end of WALK cross at 3.5 ft/s (1.07 m/s), and WALK plus clearance should let
+    someone starting 6 ft (1.83 m) behind the kerb cross at 3 ft/s (0.91 m/s). [verified]
+    Source: [MUTCD 2009](../../catalog/mutcd-2009.md) Section 4E.06. For 14.4 m these give a clearance of
+    13.5 s and a total of at least 17.7 s. [inference]
+    Speeds come from 61 Swiss adults aged 80 to 96 and 59 aged 70 to 79, measured on a level
+    walkway. [verified] Source:
+    [Eggenberger et al. 2017](../../catalog/eggenberger-2017-older-adults-walking-speed-lights.md)
+    Methods; S1 Dataset. Walking fast while doing a mental task is taken as closest to a
+    hurried crossing, following the authors. [inference]
+    Someone who steps off as WALK ends needs 1.07 m/s. Under fast dual-task walking, 57.4% of
+    the over-80s and 20.3% of the 70–79s were slower. [inference] At their preferred speed
+    with a mental task, it was 77.0% and 40.7%. [inference] They would still be in the road
+    when the clearance interval ends. [inference]
+    Someone who starts at the kerb at the onset of a 17.7 s WALK-plus-clearance needs only
+    0.81 m/s. [inference] Under fast dual-task walking 29.5% of the over-80s and 5.1% of the
+    70–79s were slower; at preferred dual-task speed it was 54.1% and 15.3%. [inference] So
+    even the most favourable start leaves a large share of the oldest walkers short.
+    [inference]
+    Where they are left depends on what follows the clearance. If an all-red or a protected
+    turn phase follows, they are exposed only to drivers who run it. [inference] If
+    permissive turning traffic is released, they meet the
+    [turning-vehicle conflict](../interaction/turning-vehicle-pedestrian-conflict.yml) while
+    still crossing. [inference] Each extra second counts in
+    [crossing time](../performance-measure/pedestrian-crossing-time.yml), and how much risk
+    each second adds is not quantified in any source read. [open]
+    Design levers follow from the arithmetic. A US field study recommended 0.9 m/s (3.0 ft/s)
+    where older or less able pedestrians are a concern. [verified] Source:
+    [NCHRP Report 562](../../catalog/nchrp-562.md) pp.45 and 60. Timing the clearance at
+    0.91 m/s raises it to 15.8 s and covers all but 37.7% of the over-80s walking fast with a
+    task. [inference] A refuge
+    island halfway halves the distance each stage needs. [inference] Neither fully covers
+    the slowest, whose fast dual-task speed fell to 0.18 m/s. [inference] How older walkers'
+    speed in a real crosswalk compares with the walkway figures, and whether these changes
+    lower deaths at such sites, are not in any source read. [open]
+  basis: hypothetical
+links:
+  - target: ../facility/four-leg-signalized-intersection.yml
+    relationship: configures
+  - target: ../control-scheme/fixed-time-signal-control.yml
+    relationship: configures
+  - target: ../design-standard/mutcd-pedestrian-walking-speed.yml
+    relationship: checked-against
+  - target: ../performance-measure/pedestrian-crossing-time.yml
+    relationship: evaluated-by
+  - target: ../../catalog/burford-2026-older-pedestrian-fatality-locations.md
+    relationship: cites
+  - target: ../../catalog/mutcd-2009.md
+    relationship: cites
+  - target: ../../catalog/nchrp-562.md
+    relationship: cites
+  - target: ../../catalog/eggenberger-2017-older-adults-walking-speed-lights.md
+    relationship: cites
+  - target: ../scenario.ont.yml
+    relationship: instance-of
