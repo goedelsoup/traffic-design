@@ -49,7 +49,7 @@ Sorted by: kind, then alphabetically.
 | [leading-pedestrian-interval.yml](control-scheme/leading-pedestrian-interval.yml) | control-scheme | Leading pedestrian interval | 5 | 4v / 0i / 0o | — | 27 |
 | [pedestrian-actuated-red-indication.yml](control-scheme/pedestrian-actuated-red-indication.yml) | control-scheme | Pedestrian-actuated red indication | 5 | 4v / 3i / 0o | — | 34 |
 | [pedestrian-priority-at-uncontrolled-crosswalk.yml](control-scheme/pedestrian-priority-at-uncontrolled-crosswalk.yml) | control-scheme | Pedestrian priority at an uncontrolled crosswalk | 3 | 2v / 2i / 0o | — | 22 |
-| [right-turn-on-red.yml](control-scheme/right-turn-on-red.yml) | control-scheme | Right turn on red | 3 | 15v / 5i / 2o | — | 58 |
+| [right-turn-on-red.yml](control-scheme/right-turn-on-red.yml) | control-scheme | Right turn on red | 3 | 16v / 5i / 2o | — | 63 |
 | [yield-on-entry.yml](control-scheme/yield-on-entry.yml) | control-scheme | Yield on entry | 3 | 3v / 1i / 0o | — | 23 |
 | [evacuation-surge.yml](demand-profile/evacuation-surge.yml) | demand-profile | Platform evacuation surge | 2 | 0v / 3i / 0o | — | 16 |
 | [freeway-weekday-pm-peak.yml](demand-profile/freeway-weekday-pm-peak.yml) | demand-profile | Freeway weekday evening peak hour | 3 | 7v / 8i / 1o | — | 40 |
@@ -83,6 +83,7 @@ Sorted by: kind, then alphabetically.
 | [yellow-change-interval.yml](design-parameter/yellow-change-interval.yml) | design-parameter | Yellow change interval | 2 | 0v / 2i / 0o | — | 18 |
 | [aashto-green-book-stopping-sight-distance.yml](design-standard/aashto-green-book-stopping-sight-distance.yml) | design-standard | AASHTO Green Book stopping sight distance | 5 | 2v / 1i / 1o | — | 28 |
 | [manual-for-streets-stopping-sight-distance.yml](design-standard/manual-for-streets-stopping-sight-distance.yml) | design-standard | Manual for Streets stopping sight distance | 5 | 5v / 0i / 1o | — | 35 |
+| [mutcd-2009-no-turn-on-red.yml](design-standard/mutcd-2009-no-turn-on-red.yml) | design-standard | MUTCD 2009 turn-on-red rule and No Turn on Red sign conditions | 5 | 9v / 6i / 2o | — | 48 |
 | [mutcd-2009-pedestrian-hybrid-beacon.yml](design-standard/mutcd-2009-pedestrian-hybrid-beacon.yml) | design-standard | MUTCD 2009 pedestrian hybrid beacon | 7 | 8v / 2i / 1o | 0v / 1i / 0o | 49 |
 | [mutcd-leading-pedestrian-interval.yml](design-standard/mutcd-leading-pedestrian-interval.yml) | design-standard | MUTCD leading pedestrian interval | 6 | 1v / 1i / 0o | 0v / 1i / 0o | 33 |
 | [mutcd-pedestrian-walking-speed.yml](design-standard/mutcd-pedestrian-walking-speed.yml) | design-standard | MUTCD pedestrian clearance walking speed | 7 | 5v / 2i / 0o | — | 43 |
