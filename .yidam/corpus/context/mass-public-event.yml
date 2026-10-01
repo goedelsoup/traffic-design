@@ -44,6 +44,13 @@ description: |
   Source: Supplement §A, Fig. S2 caption. Whether gating to two-thirds of capacity keeps
   peak local density below a safe level at other events, and what that level is, are
   [open].
+  An event crowd can also load a structure beyond what its geometry suggests. A slender
+  [footbridge](../facility/pedestrian-footbridge.yml) can sway sideways once enough walkers
+  are on it, and the Clifton Suspension Bridge is now closed to all traffic at peak times of
+  a balloon festival whose returning crowd set it swaying. [verified] Source:
+  [Belykh et al. 2021](../../catalog/belykh-2021-millennium-bridge-instability.md),
+  Observational evidence. Closure is the same upstream control as Lyon's gating, applied to
+  a link rather than a square. [inference]
 properties:
   context_kind: temporal
 links:
@@ -51,6 +58,8 @@ links:
     relationship: conditions
     claim_tag: inference
   - target: ../../catalog/dufour-2025-lyon-festival-crowd.md
+    relationship: cites
+  - target: ../../catalog/belykh-2021-millennium-bridge-instability.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of

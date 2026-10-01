@@ -1,0 +1,59 @@
+class: facility
+label: Pedestrian footbridge
+description: |
+  A bridge that carries people on foot over a river, road or railway. A long, light or slender
+  footbridge has a behaviour no street at grade has: a big enough walking crowd can set its
+  deck swaying from side to side. [inference] At least 30 footbridges are known to have done
+  so. [verified] Source:
+  [Belykh et al. 2021](../../catalog/belykh-2021-millennium-bridge-instability.md),
+  Observational evidence. The best known is the London Millennium Bridge on its opening day
+  in 2000, with 1.3–1.5 ped/m² on the deck and peak lateral accelerations of 1.86–2.45 m/s².
+  [verified] Source: Table 1.
+  The onset is a threshold in crowd size, not a gradual rise. [inference] On the Pedro e
+  Inês footbridge the peak was 0.2 m/s² with 73 pedestrians and 1.2 m/s² with 145, an
+  "abrupt amplitude increase once critical number of pedestrian reached". [verified] Source:
+  Table 1. In the paper's account, each walker's balance corrections add, on average, a
+  negative damping σ̄, and the deck becomes unstable once N_crit = −c₀/σ̄ walkers are on it,
+  where c₀ is the bridge's own damping. [verified] Source: Analytical prediction, Eq. 2.
+  Footfall synchrony is then a consequence of the sway, not its cause; only about 20% of one
+  crowd was estimated to walk in time with the deck. [verified] Source: Introduction;
+  Discussion. So keeping a deck's lateral frequency away from walking frequencies does not
+  make it safe, and the authors argue that only enough lateral damping does. [verified]
+  Source: Discussion.
+  The crowds that trigger it are mostly those of [mass public events](../context/mass-public-event.yml):
+  an opening day, a regatta, a firework display, a festival, a New Year's celebration.
+  [verified] Source: Tables 1 and 2; Observational evidence. At those events a footbridge is
+  often the only way across, so it carries the dispersing crowd at its densest. [inference]
+  One operator's answer was operational: after accelerometers recorded two lateral modes
+  excited by a returning balloon-festival crowd, the Clifton Suspension Bridge is closed to
+  all traffic at peak times of the festival. [verified] Source: Observational evidence. The
+  worst outcome on record is the Bassac River Bridge in 2010, where 456 people died in a
+  stampede after panic caused by the swaying of a bridge holding over 7,000 pedestrians.
+  [verified] Source: Table 2. That figure is anecdotal by the paper's own classification.
+  [verified] Sway also meets crowds that are already leaving in a hurry: the Brooklyn Bridge
+  swayed under a crowd packed shoulder to shoulder that trudged across it in the 2003
+  blackout, and a crowd rapidly evacuating the Geneva Airport footbridge "bordered on
+  panic". [verified] Source: Observational evidence; Tables 1 and 2. So a swaying deck can turn an
+  [evacuation](../context/emergency-evacuation.yml) or a dispersal into the dense, panicked
+  crowd in which [crowd turbulence](../flow-phenomenon/crowd-turbulence.yml) arises.
+  [inference]
+  The densities at which decks went unstable, around 1–2 ped/m², are far below crush
+  densities, so a footbridge can become hazardous while the crowd on it still walks freely.
+  [inference] What crowd size a given footbridge can carry before it sways cannot be read
+  from its width or level of service; it needs the bridge's damping and the walkers'
+  σ̄, and how σ̄ varies with crowd density and walking speed is [open] in the source read.
+properties:
+  facility_type: corridor
+  setting: urban
+links:
+  - target: ../context/mass-public-event.yml
+    relationship: subject-to
+  - target: ../context/emergency-evacuation.yml
+    relationship: subject-to
+  - target: ../flow-phenomenon/crowd-turbulence.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/belykh-2021-millennium-bridge-instability.md
+    relationship: cites
+  - target: ../facility.ont.yml
+    relationship: instance-of

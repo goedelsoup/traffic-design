@@ -1,0 +1,9 @@
+format_version: 1
+phase: footbridge-lateral-instability
+type: Investigation
+input:
+  commit: 757a6e9b41e4bb09f30877af6184d2ca25e4aa10
+  manifest_sha256: 9edde998ad670c6c1b017b283e4cf5f7d394d1bcd45b2792cafe8c87043be093
+  config_sha256: d7049a4b9d98a8d0cf843310fd7becc0202d354b4c69ceccc7f8dedbb0e1e41b
+  kuten: inquiry
+  kuten_revision: 2
