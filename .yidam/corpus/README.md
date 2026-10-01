@@ -39,7 +39,7 @@ Sorted by: kind, then alphabetically.
 | [speed-choice.yml](behavior/speed-choice.yml) | behavior | Driver speed choice | 7 | 4v / 7i / 2o | — | 47 |
 | [stop-go-decision-at-yellow.yml](behavior/stop-go-decision-at-yellow.yml) | behavior | Stop-or-go decision at yellow onset | 3 | 0v / 2i / 0o | — | 16 |
 | [walking-direction-along-carriageway.yml](behavior/walking-direction-along-carriageway.yml) | behavior | Which way a pedestrian faces when walking along the carriageway | 10 | 12v / 13i / 1o | 1v / 3i / 0o | 80 |
-| [active-work-zone.yml](context/active-work-zone.yml) | context | Active road work zone | 5 | 10v / 5i / 1o | 1v / 0i / 0o | 55 |
+| [active-work-zone.yml](context/active-work-zone.yml) | context | Active road work zone | 6 | 13v / 5i / 2o | 1v / 0i / 0o | 65 |
 | [child-protection-zone.yml](context/child-protection-zone.yml) | context | Child protection zone (school zone) | 7 | 7v / 9i / 1o | 0v / 3i / 0o | 63 |
 | [clock-change-transition.yml](context/clock-change-transition.yml) | context | Clock change between standard and daylight saving time | 6 | 11v / 6i / 1o | 0v / 2i / 0o | 57 |
 | [darkness.yml](context/darkness.yml) | context | Darkness | 18 | 11v / 14i / 1o | — | 115 |
@@ -170,6 +170,7 @@ Sorted by: kind, then alphabetically.
 | [mutcd-leading-pedestrian-interval.yml](design-standard/mutcd-leading-pedestrian-interval.yml) | design-standard | MUTCD leading pedestrian interval | 6 | 1v / 1i / 0o | 0v / 1i / 0o | 33 |
 | [mutcd-pedestrian-walking-speed.yml](design-standard/mutcd-pedestrian-walking-speed.yml) | design-standard | MUTCD pedestrian clearance walking speed | 7 | 5v / 2i / 0o | — | 43 |
 | [mutcd-speed-zone-85th-percentile-rule.yml](design-standard/mutcd-speed-zone-85th-percentile-rule.yml) | design-standard | MUTCD speed zones and the 85th-percentile rule, 2009 and 11th editions | 7 | 15v / 6i / 1o | — | 62 |
+| [mutcd-temporary-pedestrian-route.yml](design-standard/mutcd-temporary-pedestrian-route.yml) | design-standard | MUTCD temporary pedestrian route past a work zone | 8 | 14v / 5i / 2o | 0v / 3i / 0o | 66 |
 | [nchrp-1043-maximum-entering-design-speed.yml](design-standard/nchrp-1043-maximum-entering-design-speed.yml) | design-standard | NCHRP 1043 maximum entering design speed | 4 | 2v / 1i / 0o | — | 25 |
 | [sa-dpti-scramble-crossing.yml](design-standard/sa-dpti-scramble-crossing.yml) | design-standard | South Australia DPTI conditions for scramble pedestrian crossings | 5 | 11v / 2i / 1o | — | 47 |
 | [wales-20mph-restricted-roads-default.yml](design-standard/wales-20mph-restricted-roads-default.yml) | design-standard | Wales 20 mph default limit on restricted roads | 5 | 5v / 3i / 1o | 1v / 1i / 0o | 38 |

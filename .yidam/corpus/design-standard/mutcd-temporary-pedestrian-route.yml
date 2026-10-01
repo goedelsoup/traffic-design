@@ -1,0 +1,66 @@
+class: design-standard
+label: MUTCD temporary pedestrian route past a work zone
+description: |
+  What the US manual requires when a work zone cuts across a footway. As a Standard, "adequate
+  pedestrian access and walkways shall be provided". [verified] Where a footway is closed, a
+  barrier detectable with a long cane "shall be placed across the full width of the closed
+  pedestrian facility". [verified] The temporary route itself "shall be detectable".
+  [verified] Ordinary kerbing "shall not be used as a substitute for temporary traffic
+  barriers when temporary traffic barriers are needed". [verified] Source:
+  [MUTCD 11th edition, Part 6](../../catalog/mutcd-11th-2023-part-6-pedestrians-in-ttc-zones.md)
+  §6C.02 ¶03, ¶23; §6C.03 ¶04.
+
+  **Guidance on the route.** The rest is "should". [verified]
+  - **Width.** Keep the existing width "if practical". Where 60 inches cannot be kept
+    throughout, provide a 60 by 60 inch passing space at least every 200 feet. [verified]
+    That is about 1.5 m, with a passing place every 61 m. [inference] It matches the 1500 mm
+    that Inclusive Mobility treats as the constrained minimum on a permanent
+    [footway](../design-parameter/footway-clear-width.yml). [inference]
+  - **Kept in place.** In urban and commercial suburban areas, routes "should be preserved"
+    and alternative routing "should be discouraged". [verified]
+  - **Signed at junctions.** Where people must cross, advance signs go at intersections, not
+    mid-block, so that they are not led to skirt the site or cross mid-block. [verified]
+  - **Edged for a cane.** Tape, rope or chain between cones "should not be used", being "not
+    detectable". Continuous edging should stand at least 8 inches high, with its bottom at
+    most 2 inches above the surface. [verified] That is about 200 mm and 50 mm. [inference]
+    Source: §6C.02 ¶09, ¶11, ¶28–29; §6M.04 ¶02.
+
+  **The behaviour it assumes.** The manual says "Pedestrians are reluctant to retrace their
+  steps to a prior intersection for a crossing or to add distance". [verified] It expects
+  rough access points to push them into "non-intersection crossings where no curb ramps are
+  available". [verified] It names building work on footways as forcing people "off the curb
+  into direct conflict with moving vehicles". [verified] Source: §6C.02 ¶06, ¶17, ¶25. None
+  of these is backed by a cited study in the text read. [verified] They are claims about
+  [crossing location choice](../behavior/crossing-location-choice.yml), where how far a
+  pedestrian will divert to reach a crossing is also [open]. [inference] How many people leave a temporary route for
+  the carriageway, and at what detour or width, is [open].
+
+  **For people who cannot see the signs.** A channelized route that can be followed with a
+  cane is "much more useful" to people with vision disabilities than a closure with audible
+  directions to a detour. [verified] Source: §6C.03 ¶05. So the standard ranks keeping the
+  route above signing a diversion, for [pedestrians with low vision](../road-user-type/pedestrian-with-low-vision.yml)
+  and [wheelchair users](../road-user-type/wheelchair-user.yml) alike. [inference]
+properties:
+  document: Manual on Uniform Traffic Control Devices, 11th edition (2023)
+  clause: Section 6C.02 ¶03–30; Section 6C.03 ¶04–05; Section 6M.04 ¶02
+  force: mandatory
+links:
+  - target: ../design-parameter/footway-clear-width.yml
+    relationship: prescribes
+  - target: ../jurisdiction/united-states.yml
+    relationship: applies-in
+  - target: ../context/active-work-zone.yml
+    relationship: related-to
+  - target: ../behavior/crossing-location-choice.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../road-user-type/pedestrian-with-low-vision.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../road-user-type/wheelchair-user.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/mutcd-11th-2023-part-6-pedestrians-in-ttc-zones.md
+    relationship: cites
+  - target: ../design-standard.ont.yml
+    relationship: instance-of
