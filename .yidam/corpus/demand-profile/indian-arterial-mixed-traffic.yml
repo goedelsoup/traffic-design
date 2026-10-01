@@ -1,0 +1,33 @@
+class: demand-profile
+label: Mixed motor traffic on an Indian urban arterial, weekday daytime
+description: |
+  The stream of motor vehicles a pedestrian meets when crossing a busy urban arterial in an
+  Indian city during the weekday day, and the pedestrians who cross it. Its defining feature
+  is its mix. On Patna's Old Bypass Road, the vehicles at three mid-block crossings were
+  two-wheelers 230 (31.8%), auto-rickshaws and other motorized three-wheelers 191 (26.5%),
+  cars and SUVs 270 (37.4%), and trucks and buses 32 (4.4%). [verified] Source:
+  [Suman et al. 2026](../../catalog/suman-2026.md) Table 3. Those shares are of 723 vehicles
+  that interacted with a crossing pedestrian, not of all traffic counted. [verified] Source:
+  Table 3; Data collection. So they describe the vehicles pedestrians met, which need not match
+  the flow's mix. [inference]
+  Of the 722 pedestrians, 485 were male and 237 female, and half were judged to be 16–30.
+  [verified] 55% crossed in groups and 26% rolled into gaps. [verified] Source: Tables 1, 5–6.
+  The video covered about 13.5 h in morning, afternoon and evening sessions. [verified] So the
+  profile spans the weekday day, not a single peak hour. [inference] No hourly volume or peak
+  hour factor is reported, and the arrival pattern is not described. [open]
+  Three-wheelers' "stop-and-go activity" is said to increase "the randomness in pedestrian
+  decision-making". [verified] Source: Vehicular-related variables. This is a qualitative
+  remark; it is not measured. [inference]
+properties:
+  period: daily
+links:
+  - target: ../road-user-type/pedestrian.yml
+    relationship: composed-of
+  - target: ../road-user-type/motorcyclist.yml
+    relationship: composed-of
+  - target: ../road-user-type/driver.yml
+    relationship: composed-of
+  - target: ../../catalog/suman-2026.md
+    relationship: cites
+  - target: ../demand-profile.ont.yml
+    relationship: instance-of

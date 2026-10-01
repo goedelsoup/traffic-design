@@ -18,10 +18,12 @@ description: |
   [conventional bicycle](conventional-bicycle.yml): it is motor-driven and travels in the
   general traffic lanes. [inference]
   No source read gives its mass, length or front height, so all are left unset. [open] Its
-  rider is not yet a road-user type in the corpus: the [driver](../road-user-type/driver.yml)
-  role is enclosed, and a motorcyclist is not. [inference]
+  rider is the [motorcyclist](../road-user-type/motorcyclist.yml), not the
+  [driver](../road-user-type/driver.yml), whose role is enclosed. [inference]
 properties: {}
 links:
+  - target: ../road-user-type/motorcyclist.yml
+    relationship: carries
   - target: ../../catalog/suman-2026.md
     relationship: cites
   - target: ../vehicle-type.ont.yml

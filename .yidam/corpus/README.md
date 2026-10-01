@@ -46,6 +46,7 @@ Sorted by: kind, then alphabetically.
 | [yield-on-entry.yml](control-scheme/yield-on-entry.yml) | control-scheme | Yield on entry | 3 | 3v / 1i / 0o | — | 23 |
 | [evacuation-surge.yml](demand-profile/evacuation-surge.yml) | demand-profile | Platform evacuation surge | 2 | 0v / 3i / 0o | — | 16 |
 | [freeway-weekday-pm-peak.yml](demand-profile/freeway-weekday-pm-peak.yml) | demand-profile | Freeway weekday evening peak hour | 3 | 7v / 8i / 1o | — | 40 |
+| [indian-arterial-mixed-traffic.yml](demand-profile/indian-arterial-mixed-traffic.yml) | demand-profile | Mixed motor traffic on an Indian urban arterial, weekday daytime | 5 | 6v / 3i / 1o | — | 33 |
 | [weekday-am-peak.yml](demand-profile/weekday-am-peak.yml) | demand-profile | Weekday morning peak hour | 3 | 4v / 3i / 0o | — | 28 |
 | [weekday-pm-peak.yml](demand-profile/weekday-pm-peak.yml) | demand-profile | Weekday evening peak hour | 6 | 4v / 6i / 0o | 0v / 1i / 0o | 42 |
 | [advance-yield-line.yml](design-element/advance-yield-line.yml) | design-element | Advance yield or stop line | 2 | 3v / 1i / 0o | — | 21 |
@@ -245,15 +246,17 @@ Sorted by: kind, then alphabetically.
 | [cyclist.yml](road-user-type/cyclist.yml) | road-user-type | Cyclist | 6 | 5v / 4i / 1o | — | 49 |
 | [driver.yml](road-user-type/driver.yml) | road-user-type | Driver | 3 | 0v / 2i / 0o | — | 16 |
 | [e-scooter-rider.yml](road-user-type/e-scooter-rider.yml) | road-user-type | E-scooter rider | 3 | 3v / 3i / 1o | — | 29 |
+| [motorcyclist.yml](road-user-type/motorcyclist.yml) | road-user-type | Motorcyclist (rider of a motorized two-wheeler) | 4 | 3v / 3i / 2o | 0v / 1i / 0o | 29 |
 | [pedestrian.yml](road-user-type/pedestrian.yml) | road-user-type | Pedestrian | 4 | 1v / 3i / 0o | — | 22 |
 | [wheelchair-user.yml](road-user-type/wheelchair-user.yml) | road-user-type | Wheelchair user | 3 | 4v / 1i / 2o | 0v / 1i / 0o | 27 |
 | [freeway-lane-drop-in-rain.yml](scenario/freeway-lane-drop-in-rain.yml) | scenario | Freeway lane drop at the evening peak in rain | 11 | 5v / 11i / 1o | 0v / 1i / 0o | 70 |
 | [multilane-rrfb-crossing-at-night.yml](scenario/multilane-rrfb-crossing-at-night.yml) | scenario | Multilane uncontrolled crosswalk with an RRFB, after dark | 8 | 5v / 4i / 1o | — | 51 |
+| [patna-midblock-mixed-traffic-crossing.yml](scenario/patna-midblock-mixed-traffic-crossing.yml) | scenario | Unsignalized mid-block crossing of a six-lane arterial in Indian mixed traffic | 6 | 6v / 11i / 2o | 0v / 1i / 0o | 59 |
 | [signalized-intersection-evening-peak.yml](scenario/signalized-intersection-evening-peak.yml) | scenario | Signalized intersection in the evening peak after dark | 9 | 0v / 2i / 1o | — | 35 |
 | [station-platform-evacuation.yml](scenario/station-platform-evacuation.yml) | scenario | Station platform evacuation | 9 | 1v / 5i / 2o | — | 47 |
 | [conventional-bicycle.yml](vehicle-type/conventional-bicycle.yml) | vehicle-type | Conventional bicycle | 3 | 5v / 5i / 2o | — | 39 |
 | [full-size-pickup.yml](vehicle-type/full-size-pickup.yml) | vehicle-type | Full-size pickup truck | 5 | 4v / 1i / 1o | — | 34 |
-| [motorized-two-wheeler.yml](vehicle-type/motorized-two-wheeler.yml) | vehicle-type | Motorized two-wheeler (motorcycle, scooter, moped) | 2 | 5v / 5i / 2o | — | 28 |
+| [motorized-two-wheeler.yml](vehicle-type/motorized-two-wheeler.yml) | vehicle-type | Motorized two-wheeler (motorcycle, scooter, moped) | 3 | 5v / 5i / 2o | — | 30 |
 | [passenger-car.yml](vehicle-type/passenger-car.yml) | vehicle-type | Passenger car | 5 | 2v / 4i / 0o | 0v / 1i / 0o | 34 |
 | [tractor-semitrailer.yml](vehicle-type/tractor-semitrailer.yml) | vehicle-type | Tractor-semitrailer (combination truck) | 3 | 10v / 5i / 1o | — | 40 |
 <!-- /REGEN -->
