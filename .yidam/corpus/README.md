@@ -274,7 +274,7 @@ Sorted by: kind, then alphabetically.
 | [pedestrian-counterflow-lanes.yml](flow-phenomenon/pedestrian-counterflow-lanes.yml) | flow-phenomenon | Lane formation and capacity loss in pedestrian counterflow | 5 | 15v / 7i / 3o | 0v / 1i / 0o | 70 |
 | [pedestrian-merge-congestion.yml](flow-phenomenon/pedestrian-merge-congestion.yml) | flow-phenomenon | Congestion before a pedestrian merge | 4 | 11v / 7i / 2o | 0v / 1i / 0o | 53 |
 | [pedestrian-social-group-formation.yml](flow-phenomenon/pedestrian-social-group-formation.yml) | flow-phenomenon | Social-group walking formations | 9 | 6v / 8i / 1o | — | 57 |
-| [pedestrian-speed-density-relation.yml](flow-phenomenon/pedestrian-speed-density-relation.yml) | flow-phenomenon | Pedestrian fundamental diagram | 11 | 15v / 7i / 2o | 0v / 1i / 0o | 90 |
+| [pedestrian-speed-density-relation.yml](flow-phenomenon/pedestrian-speed-density-relation.yml) | flow-phenomenon | Pedestrian fundamental diagram | 13 | 16v / 8i / 2o | 0v / 1i / 0o | 102 |
 | [platoon-dispersion.yml](flow-phenomenon/platoon-dispersion.yml) | flow-phenomenon | Platoon dispersion between signals | 6 | 8v / 4i / 2o | 0v / 3i / 0o | 48 |
 | [platoon-oscillation-growth.yml](flow-phenomenon/platoon-oscillation-growth.yml) | flow-phenomenon | Growth of speed oscillations along a platoon | 8 | 10v / 7i / 1o | — | 69 |
 | [roundabout-entry-queue.yml](flow-phenomenon/roundabout-entry-queue.yml) | flow-phenomenon | Roundabout entry queue | 5 | 3v / 1i / 0o | — | 28 |
@@ -388,6 +388,7 @@ Sorted by: kind, then alphabetically.
 | [fastest-path-speed-radius.yml](model/fastest-path-speed-radius.yml) | model | Fastest-path speed–radius relation | 8 | 4v / 3i / 0o | 0v / 3i / 0o | 55 |
 | [floor-field-cellular-automaton.yml](model/floor-field-cellular-automaton.yml) | model | Floor-field cellular automaton | 10 | 17v / 8i / 1o | 0v / 2i / 0o | 89 |
 | [gazis-herman-maradudin-dilemma-zone.yml](model/gazis-herman-maradudin-dilemma-zone.yml) | model | Gazis–Herman–Maradudin dilemma zone model | 6 | 5v / 4i / 0o | 0v / 1i / 0o | 45 |
+| [generalized-centrifugal-force-model.yml](model/generalized-centrifugal-force-model.yml) | model | Generalized centrifugal force model | 8 | 11v / 3i / 1o | 2v / 3i / 0o | 74 |
 | [hcm-2010-roundabout-entry-capacity.yml](model/hcm-2010-roundabout-entry-capacity.yml) | model | HCM 2010 roundabout entry capacity, delay and queue | 8 | 10v / 2i / 2o | — | 70 |
 | [hcm-pedestrian-critical-gap.yml](model/hcm-pedestrian-critical-gap.yml) | model | HCM pedestrian critical gap at an unsignalized crossing | 5 | 4v / 3i / 0o | 0v / 1i / 0o | 35 |
 | [intelligent-driver-model.yml](model/intelligent-driver-model.yml) | model | Intelligent Driver Model (IDM) | 8 | 15v / 2i / 1o | 0v / 1i / 0o | 70 |
