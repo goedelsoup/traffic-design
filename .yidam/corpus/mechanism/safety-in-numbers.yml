@@ -9,13 +9,34 @@ description: |
   cycle, since walkers and cyclists are unlikely to become more careful as their numbers
   grow. This is reasoned from aggregate data, not observed, and Jacobsen calls for research
   on it. [verified]
-  The causal reading is contested. [open]
+  How large it is: accidents grow with about the 0.4 to 0.5 power of walking or cycling
+  volume. Two meta-analyses give random-effects exponents of 0.511 and 0.449 for pedestrians
+  and 0.432 and 0.401 for cyclists. [verified] Sources:
+  [Elvik & Bjørnskau 2017](../finding/elvik-bjornskau-2017-sin-meta-analysis.yml),
+  [Elvik & Goel 2019](../finding/elvik-goel-2019-sin-meta-analysis.yml). At 0.5, doubling the
+  number of walkers raises their accidents by about 41 %, so each walker's risk falls by about
+  29 %. [inference] The exponent varies widely between studies, more so at junctions than
+  citywide, and most of that spread is unexplained, so the pooled value is a weak guide to any
+  one site. [verified]
+  The causal reading is still open. Both meta-analyses say causality cannot be determined, and
+  all but one pooled study is cross-sectional. [verified] [open]
   - The association could run the other way: safer places attract more walking and cycling.
+    Elvik and Goel found no clear link between the strength of the effect and the safety of
+    the infrastructure. [verified] That weakens this reading but does not test it directly.
+    [inference]
   - It could arise from how risk is calculated, with the count of walkers in the
-    denominator.
-  - The motorist-adaptation pathway has not been observed in any source read here.
-  Only Jacobsen's abstract has been read. The magnitude of the effect is in the unread body
-  of the paper. [verified]
+    denominator. The pooled exponents come from count models that leave out the rate
+    construction for this reason. [verified] So the 0.4–0.5 range is not that artefact,
+    though the count models can still be confounded. [inference] Jacobsen's own population
+    data sets are rate comparisons. Whether they carry the artefact cannot be judged from
+    his abstract. [open]
+  - The motorist-adaptation pathway has now been tested once, for cyclists in Oslo. As cycling
+    rose through the season, cyclists reported fewer overlooks by drivers, but no fewer
+    failures to yield, and the video conflicts dropped a season later. [verified] Source:
+    [Fyhri et al. 2017](../finding/fyhri-2017-seasonal-cyclist-overlooks.yml). This is
+    self-reported, cyclists only, one city, and is not tested for walkers. [verified]
+  Only Jacobsen's abstract has been read; its body is a scanned PDF that could not be
+  obtained. [verified]
   Teschke et al. invoke the effect to argue that preferred, safer routes may set up "a
   positive feedback cycle because increased ridership has been associated with increased
   safety". [verified] Source: [Teschke et al. 2012](../../catalog/teschke-2012.md).
@@ -32,6 +53,12 @@ links:
   - target: ../../catalog/jacobsen-2003.md
     relationship: cites
   - target: ../../catalog/teschke-2012.md
+    relationship: cites
+  - target: ../../catalog/elvik-bjornskau-2017.md
+    relationship: cites
+  - target: ../../catalog/elvik-goel-2019.md
+    relationship: cites
+  - target: ../../catalog/fyhri-2017.md
     relationship: cites
   - target: ../mechanism.ont.yml
     relationship: instance-of
