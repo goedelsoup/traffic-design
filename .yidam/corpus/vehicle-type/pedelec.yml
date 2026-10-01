@@ -1,0 +1,23 @@
+class: vehicle-type
+label: Pedelec (pedal-assist e-bike)
+description: |
+  A bicycle with a small electric motor that adds power only while the rider pedals, and
+  only up to a cut-off speed. [inference] The Norwegian specification is typical of the
+  European class: "The motor assists only when pedalling at speeds <25 km/h", it "can assist
+  without pedalling up to 6 km/h", and its nominal power "does not exceed 0.25 kW".
+  [verified] Source: [Riiser et al. 2026](../../catalog/riiser-2026.md) Methods.
+  So it is legally a bicycle with a ceiling on assisted speed, not a moped. [inference] Above
+  25 km/h the rider is pedalling a heavier bicycle unaided. [inference]
+  It is distinct from the [conventional bicycle](conventional-bicycle.yml) by the motor, and
+  from the [electric kick scooter](electric-kick-scooter.yml) by being pedalled and seated.
+  [inference] Its mass, length and front height were not measured in any source read, so the
+  properties are left empty. [open] Faster classes, such as 45 km/h speed pedelecs, are not
+  covered here. [inference]
+properties: {}
+links:
+  - target: ../road-user-type/e-bike-rider.yml
+    relationship: carries
+  - target: ../../catalog/riiser-2026.md
+    relationship: cites
+  - target: ../vehicle-type.ont.yml
+    relationship: instance-of

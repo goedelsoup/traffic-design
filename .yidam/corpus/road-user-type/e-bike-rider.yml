@@ -1,0 +1,54 @@
+class: road-user-type
+label: E-bike rider
+description: |
+  A person riding a [pedelec](../vehicle-type/pedelec.yml): a cyclist whose pedalling is
+  assisted up to 25 km/h. [inference] Like a [cyclist](cyclist.yml) the rider is unprotected,
+  but the motor lets them hold a higher speed for the same effort. [inference] Among the seriously
+  injured, pedelec riders are older than cyclists. [verified] Source: see Injury below.
+
+  **Speed.** 19 Norwegian commuters, each riding one ordinary commute home on their own
+  pedelec, averaged 21.5 km/h (SD 3.1): women 22.5 and men 20.4. The mean ride was about
+  4.0 km in about 10 min 42 s. [verified] Source:
+  [Riiser et al. 2026](../../catalog/riiser-2026.md) Table 1. `typical_speed` is set to
+  6.0 m/s, the 21.5 km/h mean converted. [inference] It is a GPS trip average on hilly routes
+  with "relatively little traffic", in dry daylight weather, and the authors expect "more
+  stops at intersections and a lower speed" in denser traffic. [verified] Source:
+  Limitations. Whether it includes time stopped is not stated. [open]
+  It sits just below the assist cut-off of 25 km/h. [inference] The commuters held about
+  5.9 METs, a moderate-to-vigorous effort. [verified] Source: Results. So the motor went into
+  speed rather than into removing effort. [inference]
+  The cyclist node's 17 km/h is a spot speed on level US paths, a different measure, so the
+  gap between the two is not an effect of the motor. [inference] A German sample of 48
+  pedelec and 28 conventional riders, mean age about 53, averaged 12.6 km/h or less over
+  whole trips. [verified] Source: see [cyclist](cyclist.yml). How much faster a pedelec is
+  than a bicycle for the same rider and route is [open] in the sources read.
+
+  **Injury.** In the German-speaking trauma registry, 2020–2023, 1,160 pedelec riders and
+  8,010 conventional cyclists aged 16 and over were admitted with an injury of AIS 3 or more.
+  The pedelec riders were older (median 63 against 57) and more often had a head injury
+  (67.2% against 56.2%) or polytrauma (16.7% against 12.3%). [verified] Source:
+  [Özman et al. 2026](../../catalog/ozman-2026.md) Abstract. In-hospital
+  mortality did not differ: 7.2% against 7.8%, p = 0.49. [verified] Source: Table 3.
+  Among pedelec riders it rose with age, from 2.7% at 16–59 to 18.6% at 80 and over.
+  [verified] Source: Table 4. The paper's Discussion says mortality "increased sevenfold
+  across all age groups compared to the CB-group", which its own Table 3 contradicts; the
+  sevenfold rise is within pedelec riders by age. [inference]
+  The head-injury difference is not adjusted for age, and helmet use was not recorded.
+  [verified] Source: Discussion. So whether the pedelec or the older rider explains it is
+  [open]. A registry of admitted patients gives severity given a serious crash, not risk per
+  trip; the crash rate of pedelec riders is [open].
+  For design, the role combines a cyclist's exposure with a higher speed and, among the
+  injured, an older rider. [inference] No source read measures pedelec crashes by speed.
+  [open]
+properties:
+  protection: unprotected
+  typical_speed: 6.0
+links:
+  - target: ../vehicle-type/pedelec.yml
+    relationship: moves-in
+  - target: ../../catalog/riiser-2026.md
+    relationship: cites
+  - target: ../../catalog/ozman-2026.md
+    relationship: cites
+  - target: ../road-user-type.ont.yml
+    relationship: instance-of
