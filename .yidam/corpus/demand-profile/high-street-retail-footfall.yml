@@ -48,9 +48,19 @@ description: |
   [commuter station footway](transit-hub-commuter-footfall.yml) in the same city peaked at
   8:00 instead and nearly emptied at weekends, which supports the rule that the street's
   function sets the design hour. [inference]
+  The season matters as well as the week. In the same mall in late 2024, weekdays from 9 to
+  23 December averaged about 40% more than in October and November, and Boxing Day afternoon
+  carried the busiest hours of the quarter. [inference] Source:
+  [Bourke Street Mall counts, October–December 2024](../../catalog/melbourne-pedestrian-counting-system-bourke-street-mall-christmas-2024.md).
+  So a design hour taken from an ordinary week understates the street's busiest weeks. See
+  [pre-Christmas footfall](pre-christmas-retail-footfall.yml). [inference]
 properties:
   period: daily
 links:
+  - target: pre-christmas-retail-footfall.yml
+    relationship: related-to
+  - target: ../../catalog/melbourne-pedestrian-counting-system-bourke-street-mall-christmas-2024.md
+    relationship: cites
   - target: ../road-user-type/pedestrian.yml
     relationship: composed-of
     claim_tag: inference
