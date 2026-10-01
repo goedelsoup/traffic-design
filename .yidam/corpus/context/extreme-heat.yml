@@ -1,0 +1,43 @@
+class: context
+label: Extreme heat
+description: |
+  A day among the hottest one in a hundred for its place. The threshold is local, so in a
+  California city it was a daily mean of about 30 °C. [verified] Source:
+  [Hsu et al. 2026](../../catalog/hsu-2026.md), Results. Unlike rain or darkness, heat leaves
+  the road and the view unchanged. [inference] What it changes is the people: walkers and
+  cyclists are exposed to it and working hard in it, while drivers usually sit in cooled cars.
+  [inference]
+  Across 177 California cities from 2012 to 2023, injury crashes of all severities were 18%
+  more likely on a 99th-percentile day than at the coldest temperatures (RR 1.18, 95% CI
+  1.15–1.21). [verified] The curve for all crashes peaked near the 80th percentile and fell
+  after it. [verified] The curves for severe and fatal crashes kept rising. [verified] Source:
+  Results, Fig. 1. Fatal and severe crashes rose more where a pedestrian or cyclist was
+  struck, at intersections and by day. [verified] Source: Table 1; see
+  [the finding](../finding/hsu-2026-heat-pedestrian-severe-crashes.yml).
+  The authors read their results as heat changing behavior, not only exposure. [verified]
+  Crashes coded as a
+  pedestrian violation rose with heat (fatal/severe RR 1.50, 1.16–1.93). [verified] The
+  authors report that "improper turning and failure to yield to pedestrians" were the driver
+  violations most sensitive to heat. [verified] Source: Results; the supporting figure is in
+  the supplement, which was not read. Fault and violation are coded by the attending officer.
+  [verified] So heat marks a shift in who is blamed as well as in what happens. [inference]
+  The design controls for weekday and month, not for how many people walk or cycle that day.
+  [verified] If walking falls on hot days, as the authors suggest without measuring it, each
+  remaining walker's risk rises more than the per-day figures show. [inference] How much
+  walking and cycling change in extreme heat is [open].
+properties:
+  context_kind: weather
+links:
+  - target: ../behavior/driver-yielding.yml
+    relationship: conditions
+    claim_tag: inference
+  - target: ../behavior/pedestrian-gap-acceptance.yml
+    relationship: conditions
+    claim_tag: inference
+  - target: ../facility/four-leg-signalized-intersection.yml
+    relationship: conditions
+    claim_tag: inference
+  - target: ../../catalog/hsu-2026.md
+    relationship: cites
+  - target: ../context.ont.yml
+    relationship: instance-of
