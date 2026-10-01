@@ -1,0 +1,74 @@
+class: control-device
+label: Chevron alignment sign
+description: |
+  A row of upright signs, each carrying a chevron, set on the outside of a bend so that a
+  driver sees where the road turns before reaching it. [inference] In the US manual it is the
+  W1-8 sign, and "shall be installed on the outside of a turn or curve, in line with and at
+  approximately a right angle to approaching traffic". [verified] Source:
+  [MUTCD 11th edition](../../catalog/mutcd-11th-2023.md) §2C.08 ¶04.
+
+  **When the manual calls for it.** Whether a bend needs warning devices at all is set by road
+  type and traffic volume: always on freeways and expressways, and on marked arterials and
+  collectors "Required" only above 3,999 vehicles a day. [verified] Source: Table 2C-4, Chart
+  A. Which devices is set by the speed differential, the advisory speed for the bend against
+  the speed limit or the approach 85th-percentile speed. [verified] Source: §2C.06 ¶01. A
+  5 mph differential calls for markings or an advance sign; 15 mph adds delineators; "20 mph
+  or more" calls for "Chevrons and advance horizontal alignment warning sign". [verified]
+  Source: Table 2C-4, Chart B. Chevrons are spaced from 40 ft on bends with an advisory speed
+  of 15 mph or less to 200 ft above 60 mph. [verified] Source: Table 2C-5. So the sharper the
+  drop in speed a bend demands, the more emphatic the device. [inference] The manual cites no
+  study for these thresholds. [verified] Source: the catalog entry.
+
+  **What chevrons alone did.** At 139 curves on rural two-lane roads in Washington State,
+  chevrons were added between 1994 and 2006 and compared with reference curves, drawn from an
+  initial set of about 4,000, by an Empirical Bayes before-after method. [verified] Source:
+  [Srinivasan et al. 2009](../../catalog/srinivasan-2009-improved-curve-delineation.md),
+  Washington background, reference sites and abstract. Crashes in the dark fell by an estimated 24.5% (SE 9.5),
+  and lane-departure crashes in the dark by 22.1% (SE 10.1), both statistically significant.
+  [verified] Source: Table 6. All non-intersection crashes fell by 4.3% (SE 8.9), and injury
+  and fatal crashes by 16.4% (SE 10.4), neither significant. [verified] So the chevrons'
+  measurable effect was at night. [inference] That fits a device whose job is to show the
+  road's line when headlights reach the signs before they reach the bend's edge. [inference]
+  Whether chevrons do anything for daytime crashes is [open] on this evidence: the daytime
+  effect may be small or absent.
+
+  **With other curve signs.** Where Connecticut upgraded warning and delineation signs with
+  fluorescent yellow sheeting at 89 curves, every crash type fell significantly, by 17.8% for
+  all non-intersection crashes and 35.3% in the dark. [verified] Source: Table 5. Those curves
+  were chosen for high crash rates. [verified] Combined, the two states gave 18% fewer injury
+  and fatal crashes and 27.5% fewer crashes in the dark. [verified] Source: Table 7; Table 12.
+  Each chevron cost about $100, and the authors put the benefit-cost ratio above 8:1.
+  [verified] Source: Washington background; Conclusions.
+
+  **For a bend in this corpus.** British police data show most run-off collisions on bends
+  leave the road on the outside of the curve, where chevrons stand. [inference] See
+  [going ahead on a bend](../maneuver/going-ahead-on-a-bend.yml) and
+  [horizontal curve radius](../design-parameter/horizontal-curve-radius.yml). Whether chevrons
+  cut those collisions on British roads, under British signing, is [open]: the evidence here is
+  from two US states.
+properties:
+  device_kind: sign
+  modality: visual
+links:
+  - target: ../design-parameter/horizontal-curve-radius.yml
+    relationship: related-to
+  - target: ../maneuver/going-ahead-on-a-bend.yml
+    relationship: related-to
+  - target: ../facility/two-lane-rural-road.yml
+    relationship: related-to
+  - target: ../context/darkness.yml
+    relationship: related-to
+    claim_tag: verified
+    source: srinivasan-2009-improved-curve-delineation
+  - target: ../performance-measure/operating-speed.yml
+    relationship: related-to
+  - target: ../design-standard/mutcd-speed-zone-85th-percentile-rule.yml
+    relationship: related-to
+  - target: ../jurisdiction/united-states.yml
+    relationship: related-to
+  - target: ../../catalog/mutcd-11th-2023.md
+    relationship: cites
+  - target: ../../catalog/srinivasan-2009-improved-curve-delineation.md
+    relationship: cites
+  - target: ../control-device.ont.yml
+    relationship: instance-of
