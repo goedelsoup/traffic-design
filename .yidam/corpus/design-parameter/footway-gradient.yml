@@ -1,0 +1,85 @@
+class: design-parameter
+label: Footway gradient (longitudinal slope and crossfall)
+description: |
+  The slope of a walking surface, along the direction of travel and across it. The slope
+  across it is the crossfall, which drains the surface. [inference] For a person walking it is
+  extra effort. For a manual wheelchair user it is also a matter of control: on a slope the
+  chair runs downhill, and on a crossfall it drifts sideways. [inference]
+
+  **What UK guidance asks.** Pedestrian environments should generally be level, "which means
+  that there should be no gradient in excess of 1 in 60". [verified] If a level route is not
+  feasible, gradients "should not exceed 1 in 20". [verified] "1 in 12 should be the absolute
+  maximum", and 1 in 10 is allowed only over 1000 mm or less, such as a ramp to a bus.
+  [verified] A level landing should be provided "for every 500mm that the route rises".
+  [verified] Crossfall should preferably be 1 to 2 per cent, "with 1 in 40 the maximum".
+  [verified] Source: [Inclusive Mobility](../../catalog/dft-2021-inclusive-mobility.md) §4.3,
+  pp. 28–29.
+  In percent and degrees, 1 in 60 is 1.7% (1.0°), 1 in 20 is 5% (2.9°), 1 in 12 is 8.3%
+  (4.8°), and 1 in 40 is 2.5% (1.4°). [inference] At 1 in 20, the landing rule means a
+  landing every 10 m along the route; at 1 in 12, every 6 m. [inference]
+  The guide gives two reasons for the 1 in 12 limit: the effort is "beyond many wheelchair
+  users", and "there is also a risk of the wheelchair toppling over". [verified] Source: §4.3,
+  p. 29. Section 4.3 cites no study for any of its values. [verified]
+
+  **What wheelchair users do on slopes.** A review of 34 studies of manual wheelchair
+  propulsion found that, overground, "MWC speed was found to decrease with increasing slope".
+  [verified] Source:
+  [Rouvier et al. 2022](../../catalog/rouvier-2022-wheelchair-barrier-biomechanics.md) §3.1.2.1.
+  In its workbook, 10 users in one overground study went 1.29 m/s on the level, 1.22 at 4°,
+  1.13 at 8° and 0.96 at 12°. [verified] In a second study, 17 users with spinal cord injury
+  went 1.51 m/s on the level and 1.07 at 4.6°. [verified] In a third, 7 such users went 0.87
+  m/s on the level, 0.81 at 3.7° and 0.59 at 6.8°. [verified] Source: S3 workbook, Slope
+  sheet.
+  So near the 1 in 12 limit (4 to 4.6°), speed fell by 5% in one study and 29% in another.
+  [inference] The studies disagree by a factor of about five, so a single design speed on a
+  slope cannot be read from them. [inference]
+  Across the slope, one treadmill study measured 1.2, 1.1 and 1.1 m/s at 0, 3 and 6°.
+  [verified] Source: S3 workbook, Cross-slope sheet. Its lowest crossfall, 3°, is 5.2%, about
+  twice the guide's 1 in 40 maximum. [inference]
+
+  **What is not known.** None of the three slope speed series above has a point below 3.7°, or 6.5%.
+  [inference] So the evidence read here says nothing about the band the guide cares most
+  about, between level (1 in 60) and 1 in 20. [inference] The review's slope studies were all
+  of ascent, and it says that descending slopes "deserve to be studied". [verified] Source:
+  [Rouvier et al. 2022](../../catalog/rouvier-2022-wheelchair-barrier-biomechanics.md) §4.1.
+  Going downhill a chair can run away, so that risk of a steep footway has no data here.
+  [inference]
+  How slope changes walking speed or effort for older pedestrians on a street is [open]: no
+  source read here measures it. How far a route at 1 in 20 can run before
+  people need the landings is [open]; see
+  [walking distance without a rest](../human-factor/walking-distance-without-rest.yml).
+  The footway's slope also feeds its crossings. The same guide caps a dropped kerb's approach
+  at 1 in 12; see [kerb height](kerb-height.yml) and the
+  [dropped-kerb standard](../design-standard/inclusive-mobility-2021-dropped-kerb.yml).
+  [verified] Source: [Inclusive Mobility](../../catalog/dft-2021-inclusive-mobility.md) §4.11.
+  It also warns that vehicle cross-overs make crossfall vary along a footway, which "can cause
+  problems for wheelchair users". [verified] Source: §4.3, p. 29.
+properties:
+  symbol: i_fw
+  unit: "%"
+  quantity_kind: grade
+links:
+  - target: ../design-element/footway.yml
+    relationship: parameter-of
+  - target: kerb-height.yml
+    relationship: related-to
+  - target: footway-clear-width.yml
+    relationship: related-to
+  - target: ../road-user-type/wheelchair-user.yml
+    relationship: related-to
+    claim_tag: verified
+    source: rouvier-2022-wheelchair-barrier-biomechanics
+  - target: ../road-user-type/older-pedestrian.yml
+    relationship: related-to
+    claim_tag: open
+  - target: ../human-factor/walking-distance-without-rest.yml
+    relationship: related-to
+    claim_tag: open
+  - target: ../design-standard/inclusive-mobility-2021-dropped-kerb.yml
+    relationship: related-to
+  - target: ../../catalog/dft-2021-inclusive-mobility.md
+    relationship: cites
+  - target: ../../catalog/rouvier-2022-wheelchair-barrier-biomechanics.md
+    relationship: cites
+  - target: ../design-parameter.ont.yml
+    relationship: instance-of
