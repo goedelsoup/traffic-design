@@ -16,6 +16,14 @@ description: |
   and darkness together. [inference]
   Neither sheet separates lit from unlit roads, and neither has an exposure measure, so the
   share alone does not show how much riskier a dark crossing is. [inference]
+  The [clock change](clock-change-transition.yml) gives a partial answer, because it moves
+  darkness while trips keep their clock times. In US fatal-crash data there were 4.1 times as
+  many pedestrian deaths in darkness as in daylight around the change, and 1.3 times as many
+  motor-vehicle crashes. [verified] Source:
+  [Carey & Sarma 2017](../../catalog/carey-sarma-2017-dst-review.md) Results, reporting
+  Sullivan and Flannagan. So darkness weighs on pedestrians far more than on drivers.
+  [inference] The primary study was not read, and whether lit and unlit roads differ in that
+  ratio is [open].
   Daylight has its own visibility hazard near sunrise and sunset. In Taiwan, pedestrians in
   daytime crashes classed as glare-related died more often than those in other daytime crashes
   (2.46% against 1.83%). [verified] Source: [Ma et al. 2019](../../catalog/ma-2019.md)
@@ -33,6 +41,8 @@ links:
   - target: ../../catalog/nhtsa-813590.md
     relationship: cites
   - target: ../../catalog/ma-2019.md
+    relationship: cites
+  - target: ../../catalog/carey-sarma-2017-dst-review.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
