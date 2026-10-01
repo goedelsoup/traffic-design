@@ -1,0 +1,44 @@
+class: mechanism
+label: Above a critical density, car following amplifies small speed fluctuations into a jam
+description: |
+  At low density, a driver's brief slowdown dies out down the line of followers. Above a
+  critical density, each follower brakes a little harder than the one ahead, the disturbance
+  grows, and a stop-and-go wave forms with no bottleneck needed. [inference] Sugiyama et al.
+  observed the outcome directly on a ring: free flow, then "small fluctuations appeared in the
+  headway distances and developed as time progressed", then several cars were forced to stop.
+  [verified] Source: [Sugiyama et al. 2008](../../catalog/sugiyama-2008.md).
+  They read this as a phase transition, with the free-flow state becoming unstable past a
+  critical density, and argue that a bottleneck acts by raising density over that value.
+  [verified]
+  The account is the authors' and the modellers' interpretation of the observed breakdown;
+  the ring experiments do not measure the amplification follower by follower. [inference]
+  In the IDM the same instability appears for intermediate densities. Traffic is more
+  unstable with lower maximum acceleration a, shorter safe time headway T and larger desired
+  deceleration b. [verified] Source:
+  [Treiber, Hennecke and Helbing](../../catalog/treiber-hennecke-helbing-2000.md).
+  Which real driver traits set the critical density is [open]. Sugiyama's freeway critical
+  density of about 25 veh/km cannot be compared with the ring densities, of 96 veh/km (22
+  cars on 230 m) and 81–85 veh/km (21–22 cars on 260 m), because the rings ran at 30 km/h
+  rather than freeway speeds. [inference]
+properties:
+  pathway: |
+    Density above a critical value → each driver follows at a short gap → a small slowdown
+    reaches the follower, who brakes later and harder → the disturbance grows down the
+    platoon → vehicles stop → the stopped cluster travels upstream as vehicles leave its
+    front and join its back. [inference]
+  direction_of_effect: increases
+  standing: inference
+links:
+  - target: ../behavior/car-following.yml
+    relationship: produces
+  - target: ../flow-phenomenon/stop-and-go-wave.yml
+    relationship: drives
+  - target: ../human-factor/perception-reaction-time.yml
+    relationship: mediated-by
+    claim_tag: inference
+  - target: ../../catalog/sugiyama-2008.md
+    relationship: cites
+  - target: ../../catalog/treiber-hennecke-helbing-2000.md
+    relationship: cites
+  - target: ../mechanism.ont.yml
+    relationship: instance-of

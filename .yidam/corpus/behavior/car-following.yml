@@ -1,0 +1,35 @@
+class: behavior
+label: Car following
+description: |
+  A driver in a single lane adjusts speed to the vehicle ahead: closing a widening gap,
+  braking when closing too fast, and otherwise holding a desired speed. [inference] Sugiyama
+  et al. gave their drivers only that brief: "follow the vehicle ahead in safety in addition to
+  trying to maintain their cruising velocity". [verified] Source:
+  [Sugiyama et al. 2008](../../catalog/sugiyama-2008.md). Stern et al. asked for rush-hour
+  driving with "an emphasis on catching up to the vehicle ahead, if a gap starts opening up".
+  [verified] Source: [Stern et al. 2018](../../catalog/stern-2018.md).
+  The Intelligent Driver Model writes the behavior as two tendencies. One is to accelerate
+  toward a desired speed on a free road. The other is to brake as the actual gap falls below
+  a desired gap, s0 + vT + vΔv/(2√(ab)), which grows with speed and with the closing rate.
+  [verified] Source: [Treiber, Hennecke and Helbing](../../catalog/treiber-hennecke-helbing-2000.md).
+  Each driver's following is locally sensible. The instability lies in how a slowdown passes
+  from one follower to the next. [inference]
+  How much of that comes from the delay in perceiving and reacting, and how much from
+  over-braking, is [open]. The IDM has no explicit reaction time, and it makes traffic more
+  unstable as the desired deceleration b grows. [verified]
+properties:
+  behavior_kind: spacing
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: exhibited-by
+  - target: ../human-factor/perception-reaction-time.yml
+    relationship: shaped-by
+    claim_tag: inference
+  - target: ../../catalog/sugiyama-2008.md
+    relationship: cites
+  - target: ../../catalog/stern-2018.md
+    relationship: cites
+  - target: ../../catalog/treiber-hennecke-helbing-2000.md
+    relationship: cites
+  - target: ../behavior.ont.yml
+    relationship: instance-of

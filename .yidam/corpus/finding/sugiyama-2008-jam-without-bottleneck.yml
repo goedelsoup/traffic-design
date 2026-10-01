@@ -1,0 +1,34 @@
+class: finding
+label: Sugiyama et al. 2008 — 22 cars on a 230 m ring formed a jam with no bottleneck, travelling backward at about 20 km/h
+description: |
+  Twenty-two cars began cruising at about 30 km/h, almost evenly spaced, on a flat single-lane
+  ring of 230 m. Small headway fluctuations grew, and after about 3 minutes a jam of five
+  stopped or nearly stopped vehicles had formed. It moved backward "with a velocity of roughly
+  20 km h−1" and kept its size and speed. [verified] With 23 cars, a jam formed again at the
+  same speed. [verified] Source: [Sugiyama et al. 2008](../../catalog/sugiyama-2008.md).
+  The observation shows a jam forming without a bottleneck. [verified] That the cause is an
+  instability above a critical density is the authors' interpretation, and is consistent with
+  their models. [inference]
+properties:
+  method: controlled-experiment
+  effect_value: 20
+  effect_unit: km/h upstream propagation speed of the jam cluster (approximate)
+  conditions: |
+    Track at Nakanihon Automotive College. Density was chosen from a model to exceed the
+    instability threshold. Positions were read from a 360-degree camera at the centre.
+    [verified] The number of runs, and runs in which no jam formed, are not reported. The
+    authors note the short circuit made the speed and headway "hard for drivers". [verified]
+  standing: verified
+links:
+  - target: ../mechanism/car-following-instability.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../performance-measure/lane-throughput.yml
+    relationship: quantifies
+    claim_tag: inference
+  - target: ../jurisdiction/japan.yml
+    relationship: observed-in
+  - target: ../../catalog/sugiyama-2008.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

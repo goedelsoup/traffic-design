@@ -1,0 +1,38 @@
+class: finding
+label: Stern et al. 2018 — controlling one car of 21–22 on a ring cut velocity variability by 50–81%
+description: |
+  On a 260 m single-lane ring, stop-and-go waves formed under human driving in every
+  experiment. Switching one car to a wave-damping controller then cut the velocity standard
+  deviation by 80.8% (Experiment A, FollowerStopper), 49.5% (B, a trained human driver) and
+  54.7% (C, a PI controller with saturation). [verified] Fuel use fell by 22.1–42.5%.
+  Throughput changed by +14.1%, +9.8% and −2.5%. [verified] When the controller was
+  disabled, or set faster than the flow, the wave returned. [verified] Source:
+  [Stern et al. 2018](../../catalog/stern-2018.md).
+  The on-off-on pattern within a run is the strongest evidence that the controlled car, not
+  drift in the drivers, did the damping. [inference]
+properties:
+  method: controlled-experiment
+  effect_value: -80.8
+  effect_unit: percent change in velocity standard deviation, wave interval to best controlled interval (Experiment A)
+  conditions: |
+    Three experiments of 7–10 minutes each, single lane, ring radius 41.4 m. The other
+    drivers were University of Arizona employees instructed to close opening gaps. The
+    controlled car was steered by a human throughout. Values are from arXiv v1; the
+    published version was not compared. [verified] That the experiments ran in Arizona is
+    inferred from the fleet and drivers, not stated. [inference]
+  standing: verified
+links:
+  - target: ../mechanism/single-vehicle-wave-damping.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../performance-measure/velocity-standard-deviation.yml
+    relationship: quantifies
+  - target: ../performance-measure/lane-throughput.yml
+    relationship: quantifies
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+    claim_tag: inference
+  - target: ../../catalog/stern-2018.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

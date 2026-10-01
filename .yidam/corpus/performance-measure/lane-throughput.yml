@@ -1,0 +1,25 @@
+class: performance-measure
+label: Lane throughput (flow rate)
+description: |
+  Vehicles passing a point per hour in one lane. On a ring it is density times mean speed,
+  (n/L)·v̄. [verified] Source: [Stern et al. 2018](../../catalog/stern-2018.md).
+  In the IDM, the equilibrium flow as a function of density is the fundamental diagram. At
+  high density the flow falls roughly as [1 − ρ(l + s0)]/T, so the safe time headway T sets
+  capacity. [verified] Source:
+  [Treiber, Hennecke and Helbing](../../catalog/treiber-hennecke-helbing-2000.md).
+  It is the efficiency measure a stop-and-go wave degrades, by an 18.8% fall in one ring run.
+  [verified] Treiber et al. also cite a capacity drop of "typically of the order of 20%" at
+  freeway breakdown. [verified]
+properties:
+  measure_family: efficiency
+  unit: veh/h/lane
+  better_when: higher
+links:
+  - target: ../flow-phenomenon/stop-and-go-wave.yml
+    relationship: measures
+  - target: ../../catalog/stern-2018.md
+    relationship: cites
+  - target: ../../catalog/treiber-hennecke-helbing-2000.md
+    relationship: cites
+  - target: ../performance-measure.ont.yml
+    relationship: instance-of

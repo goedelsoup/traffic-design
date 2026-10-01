@@ -1,0 +1,35 @@
+class: mechanism
+label: One vehicle holding a steady speed damps stop-and-go waves behind it
+description: |
+  A vehicle that drives at about the average speed of the flow, rather than closing every gap,
+  absorbs the speed swings of the wave ahead instead of passing them on. The drivers behind
+  it then see a steadier leader. [inference]
+  On a 260 m ring with 21–22 cars, switching one car to such a controller cut the velocity
+  standard deviation by 49.5–80.8% and fuel use by 22.1–42.5%. Braking events fell by
+  74.4–98.6%. [verified] Source: [Stern et al. 2018](../../catalog/stern-2018.md).
+  It worked whether the car was automated or driven by a trained human. [verified]
+  The set point matters. At 8.00 m/s, faster than the flow, the controlled car reintroduced
+  a wave. [verified]
+  Throughput rose by 14.1% and 9.8% in two experiments and fell by 2.5% in the third.
+  [verified]
+  That a few such vehicles would damp waves on a multi-lane freeway, where lane changes into
+  the gap they leave start new waves, is [open]. Stern et al. say multi-lane experiments are
+  needed. [verified]
+properties:
+  pathway: |
+    One vehicle holds a speed near the flow's average → it lets the gap ahead open and close
+    instead of braking and accelerating with the leader → the followers behind it see a
+    steady leader → the disturbance stops growing and the wave dissipates. [inference]
+  direction_of_effect: decreases
+  standing: inference
+links:
+  - target: ../mechanism/car-following-instability.yml
+    relationship: counteracts
+  - target: ../flow-phenomenon/stop-and-go-wave.yml
+    relationship: drives
+  - target: ../behavior/car-following.yml
+    relationship: produces
+  - target: ../../catalog/stern-2018.md
+    relationship: cites
+  - target: ../mechanism.ont.yml
+    relationship: instance-of
