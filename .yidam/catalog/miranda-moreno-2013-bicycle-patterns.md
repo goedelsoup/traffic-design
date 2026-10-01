@@ -1,0 +1,55 @@
+---
+name: Miranda-Moreno 2013 — Classification of bicycle traffic patterns in five North American cities
+description: "Hourly inductive-loop bicycle counts, April to November 2008–2011, at 37 permanent sites in Montreal, Ottawa, Portland, San Francisco, Vancouver and on Quebec's Route Verte, classed as utilitarian, mixed-utilitarian, mixed-recreational or recreational by their hourly and weekly profiles, with daily and monthly expansion factors. Read as the revised TRB 2013 Annual Meeting manuscript."
+type: paper
+obtained: true
+retrieved: 2026-10-01
+location:
+  - kind: url
+    value: https://trec.pdx.edu/sites/default/files/Miranda-Moreno2013Patterns.pdf
+    description: TRB 2013 Annual Meeting paper, "revised from original submittal", as read
+  - kind: url
+    value: https://doi.org/10.3141/2339-08
+    description: publisher DOI of the journal version, not read
+---
+
+L. F. Miranda-Moreno, T. Nosal, R. J. Schneider and F. Proulx, "Classification of Bicycle
+Traffic Patterns in Five North American Cities." *Transportation Research Record* 2339(1)
+(2013) 68–79. Authors, title, journal, volume, issue, pages and year are from Crossref. The
+text read is the revised meeting manuscript; the journal version may differ.
+
+**What was read:**
+- **Data** (§2, Table 1): hourly counts from in-pavement inductive loops at 37 permanent
+  locations, 2008–2011, April to November only, because some facilities are not maintained
+  in winter. Days with missing data or "abnormally large" counts (races, group rides) were
+  dropped. Counts are "not adjusted for undercounting".
+- **Classification** (§3.2): "typical utilitarian patterns consist of two peak traffic periods
+  on weekdays (during the AM and PM commuting hours) and a higher proportion of traffic during
+  the week than on the weekend. Standard recreational patterns consist of one midday or PM
+  peak traffic period on weekdays, and a higher proportion of traffic on weekends than during
+  the week." Mixed sites were assigned by iterated confidence bands.
+- **Results** (§4.2, Table 2): Route Verte suburban and rural paths mostly showed "only one
+  midday or PM peak on both workdays and weekends". The recreational weekday hourly profile
+  "closely resembles the weekend profile, which increases steeply to and decreases steeply
+  from a mid-day plateau." "The decrease in ridership due to winter is most significant at
+  recreational locations."
+- **Table 3, daily factors** (day ÷ seasonal average daily volume): utilitarian Sat 0.71, Sun
+  0.66, Mon 1.05, Tue 1.18, Wed 1.21, Thu 1.13, Fri 1.06; recreational Sat 1.35, Sun 1.41,
+  Mon 0.82, Tue 0.89, Wed 0.84, Thu 0.72, Fri 0.97.
+- **Table 4, monthly factors**: Vélo Québec (recreational) Apr 0.66, May 1.44, Jun 1.51, Jul
+  2.15, Aug 2.12, Sep 0.91, Oct 0.28, Nov 0.14; utilitarian Montreal Jul 1.29, Nov 0.53;
+  Vancouver Jul 1.30, Nov 1.04.
+- **Table 5**: weekend-to-weekday index (WWI) mean 0.65 for 15 utilitarian sites and 1.97
+  for 5 recreational sites (range 1.77–2.26); AM-to-midday index (AMI) means 1.97 and 0.28.
+  Recreational daily volumes 112–359; utilitarian 156–4,869.
+
+**Defects noticed:**
+- Table 3's hourly columns do not match the daily columns' order as labelled: the first
+  hourly column, read as utilitarian, has no morning peak and peaks at 14:00, while the
+  second has peaks at 08:00 and 17:00. The column headings were garbled in extraction and
+  cannot be trusted for the hourly factors.
+- Table 1's average daily volumes differ from Table 5's "AADT" for the same sites (Mon2 4,324
+  against 4,021; Mon4 3,735 against 3,267), with no explanation.
+- The recreational group is five gravel and asphalt paths in rural Quebec; the text says the
+  group "was made to contain only those facilities with very high" weekend share.
+- The Figures 2–7 profiles were not legible in the text extraction.
