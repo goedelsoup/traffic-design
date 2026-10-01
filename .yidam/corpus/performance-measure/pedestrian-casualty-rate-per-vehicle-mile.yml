@@ -14,12 +14,24 @@ description: |
   location-adjusted. [inference]
   In Great Britain in 2019–2023, combustion-engine cars injured 58.88 pedestrians per billion
   vehicle-miles. [verified] Source: Table 1.
+  The choice of distance changes the answer. A Montreal study divided pedestrian injuries by
+  passenger-kilometres instead, and found car travel injured 4.1 times as many pedestrians
+  per passenger-kilometre as [city bus](../vehicle-type/city-bus.yml) travel on the same ten
+  routes. [verified] Source:
+  [Morency et al. 2018](../../catalog/morency-2018-bus-vs-car-injury.md) Results. Comparing
+  modes on the same routes adjusts for location, which the national per-mile rate does not.
+  [inference] But per vehicle-kilometre a full bus may rank above a car, so a rate per
+  passenger answers "which trip is safer for others", and a rate per vehicle answers "which
+  vehicle is". [inference] Which one a design question needs depends on whether it moves
+  trips between modes or vehicles between streets. [inference]
 properties:
   measure_family: safety-outcome
   unit: pedestrian casualties per billion vehicle-miles
   better_when: lower
 links:
   - target: ../../catalog/wadud-2025.md
+    relationship: cites
+  - target: ../../catalog/morency-2018-bus-vs-car-injury.md
     relationship: cites
   - target: ../performance-measure.ont.yml
     relationship: instance-of
