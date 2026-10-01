@@ -1,0 +1,49 @@
+class: behavior
+label: Pedestrian crossing against the signal
+description: |
+  A pedestrian at a signalised crossing starts across while the pedestrian signal shows
+  don't-walk, or crosses near the signal but outside the crosswalk. [inference] It is a
+  compliance behavior. What it decides is whether the signal's separation of pedestrians from
+  vehicles holds. [inference]
+  At six Brisbane CBD intersections on weekdays, 79.0% of 62,224 crossings were legal. 7.3%
+  entered on the flashing red man, 5.5% on the steady red man, and 8.2% crossed within 20 m of
+  the signals but away from the crossing. [verified] Source:
+  [King et al. 2009](../../catalog/king-2009.md) Table 1.
+  Per crossing, entering against the red man carried 8.1 times the police-reported crash risk
+  of legal crossing (95% CI 5.5–11.7). Crossing within 20 m carried 7.8 times (5.6–10.9).
+  [verified] Source: Table 3. In absolute terms the risk is small: about one crash per 173,000
+  illegal crossings. [verified] Source: §4.2. So the behavior raises the risk of each
+  crossing a lot, but any one crossing is still very unlikely to end in a crash. That fits
+  how common it is. [inference]
+  Flashing and steady red could not be told apart in the crash data, so the 8.1 is a pooled
+  figure. [verified] The authors expect steady-red entry to be riskier. [verified] Source:
+  §4.5.2. How much riskier is [open].
+  Traffic on the conflicting leg seems to matter. At the one site where a leg had "very
+  little traffic", 12.8% entered on steady red, against 3.0–5.0% at the other five.
+  [verified] Source: Table 2; §3.1. That is one site, and the comparison is not controlled.
+  [inference] It agrees with South Australia's statement that pedestrians are "much more
+  likely to disobey the red display ... when vehicle flows are light". [verified] Source:
+  [DPTI Operational Instruction 14.1](../../catalog/dpti-2019-scramble.md) §4. The
+  instruction gives no data for this. [verified]
+  The sites were picked for their high crash counts and observed only in daylight on
+  weekdays, so the rates are for busy CBD crossings. [verified] Source: §§2.2, 4.5.1. How
+  the rate depends on waiting time, cycle length or a countdown display is [open] here. See
+  [the pedestrian countdown signal](../control-device/countdown-pedestrian-signal.yml) and
+  [the exclusive pedestrian phase](../control-scheme/exclusive-pedestrian-phase.yml).
+properties:
+  behavior_kind: compliance
+links:
+  - target: ../road-user-type/pedestrian.yml
+    relationship: exhibited-by
+    claim_tag: verified
+    source: king-2009
+  - target: ../maneuver/crosswalk-crossing.yml
+    relationship: realized-in
+    claim_tag: verified
+    source: king-2009
+  - target: ../../catalog/king-2009.md
+    relationship: cites
+  - target: ../../catalog/dpti-2019-scramble.md
+    relationship: cites
+  - target: ../behavior.ont.yml
+    relationship: instance-of
