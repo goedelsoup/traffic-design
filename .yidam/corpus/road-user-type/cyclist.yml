@@ -55,10 +55,20 @@ description: |
   braking 0.9 s after it appeared on average, 1.3 s at the 85th percentile. [verified] Source:
   FHWA-HRT-04-103 Table 14, p. 76. See
   [perception-reaction time](../human-factor/perception-reaction-time.yml).
+
+  **Age and severity.** Who rides changes what a crash costs. In Japan in 2010–2020, a cyclist
+  casualty aged 80 or over was 15.18 times as likely to die as one aged 40–49. [verified]
+  Source: [Tanaka et al. 2025](../../catalog/tanaka-2025-japan-bicycle-mortality-by-age.md)
+  Table 5. So a route used mostly by older riders carries more fatal risk per crash than the
+  same route used by commuters. [inference] See the [older cyclist](older-cyclist.yml).
 properties:
   protection: unprotected
   typical_speed: 4.7
 links:
+  - target: older-cyclist.yml
+    relationship: related-to
+  - target: ../../catalog/tanaka-2025-japan-bicycle-mortality-by-age.md
+    relationship: cites
   - target: ../vehicle-type/conventional-bicycle.yml
     relationship: moves-in
   - target: ../human-factor/perception-reaction-time.yml
