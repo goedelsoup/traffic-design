@@ -1,0 +1,43 @@
+class: control-device
+label: Pedestrian guardrail
+description: |
+  A railing along the kerb edge that stops pedestrians stepping into the carriageway except at
+  its gaps, usually at a crossing or junction. [inference] It carries no message; it makes
+  crossing elsewhere physically awkward. [inference]
+  It moves where people cross. At 78 sites outside London, filmed 07:00–19:00, the share of
+  pedestrians crossing within the designated crossing area was higher with guardrailing at
+  all five site types, and significantly so at four. [verified] With against without:
+  - **Signal junctions:** 83% against 40%. [verified]
+  - **Roundabouts:** 90% against 32%. [verified]
+  - **Zebra crossings:** 89% against 56%. [verified]
+  - **Pelican and Puffin crossings:** 74% against 53%. [verified]
+  - **Priority junctions:** 72% against 56%, not significant. [verified]
+  Source: [LTN 2/09](../../catalog/dft-2009-ltn-2-09-pedestrian-guardrailing.md) §3.3.4. Traffic
+  speed, traffic flow and pedestrian flow did not differ significantly between the two groups
+  of sites. [verified] Source: §3.3.1.
+  It has not been shown to change collisions. Across all sites, total collisions were 1.5
+  times and pedestrian collisions 1.6 times as frequent with guardrailing, and no difference
+  at any site type was significant. [verified] Source: §3.3.2, §3.4.1. The sites were chosen
+  without knowing why the railing had been put up. [verified] Source: §3.1.4. So the higher
+  rate may be why the railing is there, not what it does. [inference] The note concludes that
+  there is "no conclusive evidence" of a safety effect but "certainly an effect on pedestrian
+  behaviour". [verified] Source: §3.4.5.
+  So a guardrail is a lever on crossing location, not, on this evidence, on crash risk.
+  [inference] Moving people into a [marked crosswalk](../design-element/marked-crosswalk.yml)
+  helps only if the crosswalk is the safer place to cross. [inference] Whether forcing a
+  longer walk raises crossing elsewhere along the railing, or deters walking, was not
+  measured. [open] School entrances and transport interchanges were excluded, where the note
+  treats guardrailing as unlikely to be removed. [verified] Source: §3.2.1–3.2.2.
+properties:
+  device_kind: barrier
+links:
+  - target: ../control-scheme/pedestrian-priority-at-uncontrolled-crosswalk.yml
+    relationship: communicates
+    claim_tag: inference
+  - target: ../control-scheme/fixed-time-signal-control.yml
+    relationship: communicates
+    claim_tag: inference
+  - target: ../../catalog/dft-2009-ltn-2-09-pedestrian-guardrailing.md
+    relationship: cites
+  - target: ../control-device.ont.yml
+    relationship: instance-of
