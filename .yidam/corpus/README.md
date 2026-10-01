@@ -311,7 +311,7 @@ Sorted by: kind, then alphabetically.
 | [two-lane-overtaking.yml](interaction/two-lane-overtaking.yml) | interaction | Overtaking through the opposing lane on a two-lane road | 5 | 10v / 7i / 1o | 1v / 0i / 0o | 53 |
 | [two-way-cycle-track-meeting.yml](interaction/two-way-cycle-track-meeting.yml) | interaction | Meeting an oncoming rider on a two-way cycle track | 4 | 8v / 3i / 2o | 0v / 2i / 0o | 40 |
 | [vehicle-meets-pedestrian-crossing-elsewhere.yml](interaction/vehicle-meets-pedestrian-crossing-elsewhere.yml) | interaction | Vehicle meets a pedestrian crossing away from a crossing | 6 | 8v / 11i / 1o | — | 49 |
-| [australia.yml](jurisdiction/australia.yml) | jurisdiction | Australia | 2 | 2v / 1i / 0o | — | 17 |
+| [australia.yml](jurisdiction/australia.yml) | jurisdiction | Australia | 4 | 3v / 1i / 1o | — | 27 |
 | [canada.yml](jurisdiction/canada.yml) | jurisdiction | Canada | 2 | 2v / 1i / 0o | — | 16 |
 | [england.yml](jurisdiction/england.yml) | jurisdiction | England | 6 | 3v / 4i / 0o | 1v / 0i / 0o | 36 |
 | [germany.yml](jurisdiction/germany.yml) | jurisdiction | Germany | 4 | 4v / 2i / 0o | — | 28 |
@@ -327,6 +327,7 @@ Sorted by: kind, then alphabetically.
 | [spain.yml](jurisdiction/spain.yml) | jurisdiction | Spain | 2 | 2v / 1i / 0o | — | 17 |
 | [united-kingdom.yml](jurisdiction/united-kingdom.yml) | jurisdiction | United Kingdom | 2 | 0v / 2i / 0o | — | 16 |
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 5 | 1v / 3i / 0o | — | 28 |
+| [victoria.yml](jurisdiction/victoria.yml) | jurisdiction | Victoria | 9 | 8v / 6i / 2o | 0v / 1i / 0o | 65 |
 | [wales.yml](jurisdiction/wales.yml) | jurisdiction | Wales | 6 | 5v / 6i / 1o | 1v / 0i / 0o | 39 |
 | [crossing-away-from-crosswalk.yml](maneuver/crossing-away-from-crosswalk.yml) | maneuver | Crossing away from a crosswalk | 12 | 8v / 11i / 1o | 1v / 0i / 0o | 70 |
 | [crosswalk-crossing.yml](maneuver/crosswalk-crossing.yml) | maneuver | Crossing at a crosswalk | 5 | 0v / 3i / 0o | — | 22 |

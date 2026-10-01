@@ -7,11 +7,21 @@ description: |
   [Bhuiyan et al. 2023](../../catalog/bhuiyan-2023-atrf.md) p.4. No Australian design standard
   is held. Tagging a result with Australia records where it was observed, not a rule that
   applies there. [inference]
+  One state's road rules are held. Victoria's are made to be "substantially consistent with
+  road rules across Australia, based on the current version of the Australian Road Rules".
+  [verified] Source:
+  [Road Safety Road Rules 2017](../../catalog/vic-road-safety-road-rules-2017-hook-turns.md)
+  rule 1. Which of Victoria's rules, such as its hook turn, the other states share is [open]
+  here. See [Victoria](victoria.yml).
 properties:
   level: national
   drives_on: left
 links:
   - target: ../../catalog/bhuiyan-2023-atrf.md
+    relationship: cites
+  - target: victoria.yml
+    relationship: related-to
+  - target: ../../catalog/vic-road-safety-road-rules-2017-hook-turns.md
     relationship: cites
   - target: ../jurisdiction.ont.yml
     relationship: instance-of

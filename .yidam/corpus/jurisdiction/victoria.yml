@@ -1,0 +1,65 @@
+class: jurisdiction
+label: Victoria
+description: |
+  Victoria, a state of [Australia](australia.yml) whose road rules are made to be
+  "substantially consistent with road rules across Australia", while also covering matters
+  "not otherwise dealt with in the Australian Road Rules". [verified] Source:
+  [Road Safety Road Rules 2017](../../catalog/vic-road-safety-road-rules-2017-hook-turns.md)
+  rule 1. A driver on a road that is not multi-lane "must drive as near as practicable to the
+  far left side of the road". [verified] Source: rule 129. Melbourne, its capital, supplies
+  this corpus's pedestrian counts, for example the
+  [stadium event pulse](../demand-profile/stadium-event-pulse.yml). [inference] The survey of
+  Melbourne cyclists hurt on tram track is held under Australia; see
+  [streetcar track](../design-element/streetcar-track.yml). [inference]
+
+  **The hook turn.** At an intersection with traffic lights and a hook turn only sign, a
+  driver turning right must do it as a hook turn. [verified] Source: rule 34(1). The driver
+  enters "from as near as practicable to the far left side of the road that the driver is
+  leaving". They move forward to the far side of the intersection, keeping left and clear of
+  any marked foot crossing. They then "Remain at the position reached under step 2 until the
+  traffic lights on the road that the driver is entering change to green", and only then turn.
+  [verified] Source: rule 34(2). So the turn across the opposing lanes is split in two, and
+  the second half runs on the cross street's green, when opposing traffic on the first road
+  has red. [inference] That removes the gap choice that produces the
+  [far-side turner meeting an oncoming vehicle](../interaction/far-side-turn-opposing-through-conflict.yml).
+  [inference] It also keeps the turner out of the middle of the road while it waits.
+  [inference] The rules give no reason for the hook turn. That it exists to keep the centre
+  of the road clear for trams is a common account, not confirmed here. [open]
+
+  **Riders.** A bicycle or electric scooter rider may choose a hook turn at any intersection
+  without a hook turn only sign or a "no hook turn by bicycles sign". [verified] Source: rule
+  35(1). Without traffic lights the rider waits at the far corner "until the rider has given
+  way to approaching drivers on the road that the rider is leaving". [verified] Where there is
+  "a bicycle hook turn storage area", the rider waits in it. [verified] Source: rule 35(3),
+  35(4). It is the same two-stage turn that a cyclist would otherwise make by crossing the
+  opposing lanes in one go. [inference] See
+  [cyclist and car both making the far-side turn](../interaction/same-direction-far-side-turn-cyclist-car-conflict.yml)
+  and [bicycle box](../design-element/bicycle-box.yml).
+
+  **What is not known here.** The rules do not list which intersections carry the sign, and
+  hold no evidence of what the hook turn does to delay or to crashes. [verified] Source: the
+  catalog entry's defects. Whether hook turns cut the far-side turn collision, and what they
+  cost in queuing at the far corner, is [open] in this corpus.
+properties:
+  level: subnational
+  drives_on: left
+links:
+  - target: australia.yml
+    relationship: related-to
+  - target: ../maneuver/far-side-turn-across-oncoming.yml
+    relationship: related-to
+  - target: ../interaction/far-side-turn-opposing-through-conflict.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../interaction/same-direction-far-side-turn-cyclist-car-conflict.yml
+    relationship: related-to
+  - target: ../design-element/bicycle-box.yml
+    relationship: related-to
+  - target: ../design-element/streetcar-track.yml
+    relationship: related-to
+  - target: ../demand-profile/stadium-event-pulse.yml
+    relationship: related-to
+  - target: ../../catalog/vic-road-safety-road-rules-2017-hook-turns.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of
