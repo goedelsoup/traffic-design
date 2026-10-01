@@ -28,6 +28,13 @@ description: |
   by a quarter or more unless the site has been counted for a year. [inference]
   No arrival pattern is recorded. A daily total says nothing about how walkers arrive within
   a signal cycle. [inference]
+  Nor does it say whether a crossing qualifies for a signal. The US
+  [pedestrian volume warrant](../design-standard/mutcd-2009-pedestrian-volume-signal-warrant.yml)
+  asks for at least 107 pedestrians an hour in each of four hours on the busiest roads, and
+  more on quieter ones. [verified] Source: [MUTCD 2009](../../catalog/mutcd-2009.md) §4C.05,
+  Figure 4C-5. That is at least 428 in four hours, against mean daily totals of 52 in Pima
+  County and 350 in Milton, so a site at either mean could not meet it even if every
+  walker came in those four hours. [inference]
 properties:
   period: daily
 links:
@@ -35,5 +42,9 @@ links:
     relationship: composed-of
   - target: ../../catalog/sobreira-hellinga-2025.md
     relationship: cites
+  - target: ../../catalog/mutcd-2009.md
+    relationship: cites
+  - target: ../design-standard/mutcd-2009-pedestrian-volume-signal-warrant.yml
+    relationship: related-to
   - target: ../demand-profile.ont.yml
     relationship: instance-of
