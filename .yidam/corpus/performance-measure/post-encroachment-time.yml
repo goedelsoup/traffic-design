@@ -16,6 +16,10 @@ description: |
   [verified] Source: [Islam et al. 2023](../finding/islam-2023-pet-at-yellow-end.yml).
   Which PET value separates a serious conflict from ordinary close following is still
   [open].
+  For conflicts between right-turning large trucks and pedestrians or two-wheelers at four
+  Nanjing intersections, mean PET by site was 2.72–3.60 s and minima 1.04–1.27 s.
+  [verified] Source: [Zhu 2025](../../catalog/zhu-2025-nanjing-right-turn-trucks.md)
+  Table 6. Those are means over conflicts the video caught, not over all turns. [inference]
 properties:
   measure_family: safety-surrogate
   unit: s
@@ -27,6 +31,8 @@ links:
     relationship: measures
     claim_tag: inference
   - target: ../../catalog/fhwa-hrt-08-051.md
+    relationship: cites
+  - target: ../../catalog/zhu-2025-nanjing-right-turn-trucks.md
     relationship: cites
   - target: ../performance-measure.ont.yml
     relationship: instance-of
