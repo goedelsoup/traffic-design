@@ -8,11 +8,11 @@ description: |
   between the two. [verified] Source:
   [Hu, Monfort and Cicchino](../../catalog/hu-monfort-cicchino-2023.md). The 0.75 m
   `front_height` therefore sits at the top of the low band, a typical rather than a measured
-  value. [inference] A pedestrian struck by a light truck is about 3.4 times as likely to die
-  as one struck by a car. [verified] Source:
+  value. [inference] Adjusted for age and impact speed, a pedestrian struck by a light truck
+  had 3.4 times the odds of dying of one struck by a car. [verified] Source:
   [Roudsari et al. 2004](../../catalog/roudsari-2004.md). See
-  [the full-size pickup](full-size-pickup.yml) for the contrast. Its kinetic energy at urban speeds far exceeds what an
-  unprotected body tolerates, which is the physical basis of pedestrian injury. [inference]
+  [the full-size pickup](full-size-pickup.yml) for the contrast. Its kinetic energy at urban
+  speeds far exceeds what an unprotected body tolerates, which is the physical basis of pedestrian injury. [inference]
   Where the passenger car is the design vehicle, as on residential streets, it sets the
   smallest corner radius the geometry will allow, because its turning path is what the radius
   must accommodate. [inference]
