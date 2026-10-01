@@ -1,0 +1,28 @@
+class: vehicle-type
+label: Motorized two-wheeler (motorcycle, scooter, moped)
+description: |
+  A motorcycle, scooter or moped. [verified] That is how Suman et al. define "two-wheelers" in
+  Patna, where they were 230 of 723 vehicles (31.8%) passing three mid-block crossings.
+  [verified] The authors describe them as having "a large manoeuvring ability" and say they
+  "weave their way through gaps". [verified] Source:
+  [Suman et al. 2026](../../catalog/suman-2026.md) Vehicular-related variables, Table 3. That
+  description is the authors' characterisation; the paper does not measure weaving. [inference]
+  Pedestrians crossing in front of one kept the smallest safety margin of any vehicle class:
+  0.964 s less than with a truck or bus at the same gap and speeds. [verified] Source: Table 9,
+  Model 6. Against a car (−0.602) that is about 0.36 s less. [inference] See
+  [that finding](../finding/suman-2026-patna-safety-margin.yml). The authors suggest that
+  pedestrians "underestimate risk or display higher confidence" with smaller vehicles. [verified]
+  A smaller vehicle may also be harder to judge in speed and distance, which would lower the
+  margin without any change in confidence. [inference] Which explanation holds is [open].
+  It is distinct from the [e-scooter](../road-user-type/e-scooter-rider.yml) and the
+  [conventional bicycle](conventional-bicycle.yml): it is motor-driven and travels in the
+  general traffic lanes. [inference]
+  No source read gives its mass, length or front height, so all are left unset. [open] Its
+  rider is not yet a road-user type in the corpus: the [driver](../road-user-type/driver.yml)
+  role is enclosed, and a motorcyclist is not. [inference]
+properties: {}
+links:
+  - target: ../../catalog/suman-2026.md
+    relationship: cites
+  - target: ../vehicle-type.ont.yml
+    relationship: instance-of

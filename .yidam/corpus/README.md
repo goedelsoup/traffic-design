@@ -26,7 +26,7 @@ Sorted by: kind, then alphabetically.
 | [gap-acceptance.yml](behavior/gap-acceptance.yml) | behavior | Gap acceptance at a yield-controlled entry | 6 | 10v / 4i / 0o | — | 50 |
 | [micromobility-route-choice.yml](behavior/micromobility-route-choice.yml) | behavior | Micromobility route choice | 4 | 6v / 3i / 1o | 0v / 1i / 0o | 34 |
 | [passing-clearance-choice.yml](behavior/passing-clearance-choice.yml) | behavior | Passing-clearance choice | 4 | 2v / 2i / 0o | — | 22 |
-| [pedestrian-gap-acceptance.yml](behavior/pedestrian-gap-acceptance.yml) | behavior | Pedestrian gap acceptance at an uncontrolled crossing | 5 | 5v / 3i / 0o | — | 33 |
+| [pedestrian-gap-acceptance.yml](behavior/pedestrian-gap-acceptance.yml) | behavior | Pedestrian gap acceptance at an uncontrolled crossing | 6 | 7v / 5i / 0o | — | 45 |
 | [pedestrian-scanning-before-crossing.yml](behavior/pedestrian-scanning-before-crossing.yml) | behavior | Pedestrian scanning before crossing (looking left and right) | 5 | 5v / 1i / 1o | — | 33 |
 | [speed-choice.yml](behavior/speed-choice.yml) | behavior | Driver speed choice | 4 | 0v / 3i / 1o | — | 19 |
 | [stop-go-decision-at-yellow.yml](behavior/stop-go-decision-at-yellow.yml) | behavior | Stop-or-go decision at yellow onset | 3 | 0v / 2i / 0o | — | 16 |
@@ -137,6 +137,7 @@ Sorted by: kind, then alphabetically.
 | [ssam-2008-conflict-crash-correlation.yml](finding/ssam-2008-conflict-crash-correlation.yml) | finding | FHWA SSAM 2008 — simulated conflicts rank intersections by crashes less well than traffic volume does | 4 | 3v / 1i / 0o | — | 35 |
 | [stern-2018-single-vehicle-wave-damping.yml](finding/stern-2018-single-vehicle-wave-damping.yml) | finding | Stern et al. 2018 — controlling one car of 21–22 on a ring cut velocity variability by 50–81% | 6 | 4v / 2i / 0o | 0v / 2i / 0o | 38 |
 | [sugiyama-2008-jam-without-bottleneck.yml](finding/sugiyama-2008-jam-without-bottleneck.yml) | finding | Sugiyama et al. 2008 — 22 cars on a 230 m ring formed a jam with no bottleneck, travelling backward at about 20 km/h | 5 | 5v / 1i / 0o | 0v / 2i / 0o | 34 |
+| [suman-2026-patna-safety-margin.yml](finding/suman-2026-patna-safety-margin.yml) | finding | Suman et al. 2026 — in Patna, pedestrians kept about a second less margin from two-wheelers than from trucks and buses at the same gap | 5 | 10v / 5i / 1o | 0v / 2i / 0o | 52 |
 | [tefft-impact-speed-fatality-risk.yml](finding/tefft-impact-speed-fatality-risk.yml) | finding | Tefft — pedestrian fatality risk by impact speed | 6 | 5v / 2i / 1o | 0v / 1i / 0o | 47 |
 | [teschke-2012-cycle-track-injury-risk.yml](finding/teschke-2012-cycle-track-injury-risk.yml) | finding | Teschke et al. 2012 — cycle tracks carried about one ninth the injury risk of major streets with parked cars | 5 | 6v / 2i / 0o | 0v / 1i / 0o | 44 |
 | [teschke-2012-streetcar-track-injury-risk.yml](finding/teschke-2012-streetcar-track-injury-risk.yml) | finding | Teschke et al. 2012 — streetcar or train tracks tripled the odds of cyclist injury | 6 | 4v / 2i / 1o | 0v / 1i / 0o | 41 |
@@ -170,6 +171,7 @@ Sorted by: kind, then alphabetically.
 | [canada.yml](jurisdiction/canada.yml) | jurisdiction | Canada | 2 | 2v / 1i / 0o | — | 16 |
 | [germany.yml](jurisdiction/germany.yml) | jurisdiction | Germany | 3 | 3v / 1i / 0o | — | 21 |
 | [hungary.yml](jurisdiction/hungary.yml) | jurisdiction | Hungary | 2 | 1v / 1i / 0o | — | 15 |
+| [india.yml](jurisdiction/india.yml) | jurisdiction | India | 2 | 2v / 4i / 0o | — | 22 |
 | [japan.yml](jurisdiction/japan.yml) | jurisdiction | Japan | 2 | 1v / 1i / 0o | — | 15 |
 | [netherlands.yml](jurisdiction/netherlands.yml) | jurisdiction | Netherlands | 3 | 2v / 1i / 0o | — | 21 |
 | [norway.yml](jurisdiction/norway.yml) | jurisdiction | Norway | 2 | 2v / 1i / 0o | — | 16 |
@@ -248,6 +250,7 @@ Sorted by: kind, then alphabetically.
 | [station-platform-evacuation.yml](scenario/station-platform-evacuation.yml) | scenario | Station platform evacuation | 9 | 1v / 5i / 2o | — | 47 |
 | [conventional-bicycle.yml](vehicle-type/conventional-bicycle.yml) | vehicle-type | Conventional bicycle | 3 | 5v / 5i / 2o | — | 39 |
 | [full-size-pickup.yml](vehicle-type/full-size-pickup.yml) | vehicle-type | Full-size pickup truck | 5 | 4v / 1i / 1o | — | 34 |
+| [motorized-two-wheeler.yml](vehicle-type/motorized-two-wheeler.yml) | vehicle-type | Motorized two-wheeler (motorcycle, scooter, moped) | 2 | 5v / 5i / 2o | — | 28 |
 | [passenger-car.yml](vehicle-type/passenger-car.yml) | vehicle-type | Passenger car | 5 | 2v / 4i / 0o | 0v / 1i / 0o | 34 |
 | [tractor-semitrailer.yml](vehicle-type/tractor-semitrailer.yml) | vehicle-type | Tractor-semitrailer (combination truck) | 3 | 10v / 5i / 1o | — | 40 |
 <!-- /REGEN -->

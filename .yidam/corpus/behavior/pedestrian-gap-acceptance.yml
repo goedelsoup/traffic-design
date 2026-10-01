@@ -18,6 +18,16 @@ description: |
   [inference]
   Under the HCM, as average pedestrian delay grows, so does the "Likelihood of acceptance of
   short gaps". [verified] Source: Table 12, reproducing HCM Exhibit 18-13.
+  In mixed traffic in Patna, India, 26% of 722 crossing pedestrians rolled into gaps and 55%
+  crossed in groups. In a regression of the margin they kept on the gap they took, each extra
+  second of gap added 0.383 s of margin. [verified] Source:
+  [Suman et al. 2026](../../catalog/suman-2026.md) Tables 6 and 9. A longer gap is thus only
+  partly converted into safety. [inference]
+  The margin also depended on what was coming. At the same gap, pedestrians kept about 1 s less
+  from a [motorized two-wheeler](../vehicle-type/motorized-two-wheeler.yml) than from a truck
+  or bus. [verified] Source: Table 9. So the gap a pedestrian accepts is not judged on time
+  alone; the kind of vehicle enters it. [inference] See
+  [that finding](../finding/suman-2026-patna-safety-margin.yml).
 properties:
   behavior_kind: gap-acceptance
 links:
@@ -28,6 +38,8 @@ links:
   - target: ../maneuver/crosswalk-crossing.yml
     relationship: realized-in
   - target: ../../catalog/nchrp-562.md
+    relationship: cites
+  - target: ../../catalog/suman-2026.md
     relationship: cites
   - target: ../behavior.ont.yml
     relationship: instance-of
