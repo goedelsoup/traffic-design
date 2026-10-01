@@ -1,0 +1,47 @@
+class: maneuver
+label: Freeway lane change
+description: |
+  A vehicle moves sideways from one travel lane of a multi-lane road into the next, in the
+  same direction. [inference] It may be chosen, to pass a slower vehicle, or forced, to reach
+  a ramp; a drone dataset from Milan describes itself as including "both discretionary and
+  mandatory lane changes". [verified] Source:
+  [Chaudhari, Treiber & Okhrin 2025](../../catalog/chaudhari-treiber-okhrin-2025-mitra.md)
+  Usage Notes.
+  On a 900 m section of the A50 urban freeway with two on-ramps and two off-ramps, filmed for
+  135 minutes on one weekday afternoon from free flow into stop-and-go traffic, 51.9% of
+  vehicles changed lane at least once: 24.8% once and 27.1% more than once. [verified]
+  Source: Descriptive Aspects. The shares were 52.8% of cars, 49.3% of medium vehicles, 42.3%
+  of heavy vehicles and 85.7% of motorcycles. [verified] So on this kind of section a lane
+  change is the normal case, not the exception, and more than half of those who change lane
+  change more than once. [inference] The motorcycle share rests on 2.1% of the vehicles.
+  [verified] So it is the least certain of the four. [inference]
+  The paper does not say how a lane change was detected, whether a ramp merge counts as
+  one, or which trajectory count is the denominator. [verified] Source: Descriptive Aspects.
+  The tracking also shows lateral jumps, in 914 instances among 595 vehicles in the
+  single-drone data. [verified] Source: Technical Validation. A jump across a lane line would
+  read as a lane change, so the 51.9% may include some. [inference] How long a lane change
+  takes, what gap the driver accepts in the target lane, and how the follower in that lane
+  responds are not reported. [verified] These are what a simulation of the maneuver needs.
+  So they remain [open] here.
+  Each lane change inserts a vehicle into a gap that the follower must open by braking.
+  [inference] Lane changes are among the triggers that start a
+  [stop-and-go wave](../flow-phenomenon/stop-and-go-wave.yml) on a real road. [inference]
+  How much of the Milan congestion they caused is not measured. [open]
+properties:
+  maneuver_kind: lane-change
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: performed-by
+    claim_tag: verified
+    source: chaudhari-treiber-okhrin-2025-mitra
+  - target: ../road-user-type/motorcyclist.yml
+    relationship: performed-by
+    claim_tag: verified
+    source: chaudhari-treiber-okhrin-2025-mitra
+  - target: ../design-element/travel-lane.yml
+    relationship: enabled-by
+    claim_tag: inference
+  - target: ../../catalog/chaudhari-treiber-okhrin-2025-mitra.md
+    relationship: cites
+  - target: ../maneuver.ont.yml
+    relationship: instance-of

@@ -199,7 +199,7 @@ Sorted by: kind, then alphabetically.
 | [signal-queue-discharge.yml](flow-phenomenon/signal-queue-discharge.yml) | flow-phenomenon | Queue discharge at a signal | 3 | 16v / 6i / 1o | 0v / 1i / 0o | 51 |
 | [single-file-bicycle-flow-breakdown.yml](flow-phenomenon/single-file-bicycle-flow-breakdown.yml) | flow-phenomenon | Single-file bicycle flow breakdown | 3 | 5v / 10i / 2o | 0v / 1i / 0o | 52 |
 | [stair-bottleneck-flow.yml](flow-phenomenon/stair-bottleneck-flow.yml) | flow-phenomenon | Bottleneck flow at an egress stair | 4 | 2v / 4i / 2o | — | 29 |
-| [stop-and-go-wave.yml](flow-phenomenon/stop-and-go-wave.yml) | flow-phenomenon | Stop-and-go wave (phantom jam) | 8 | 12v / 4i / 2o | — | 67 |
+| [stop-and-go-wave.yml](flow-phenomenon/stop-and-go-wave.yml) | flow-phenomenon | Stop-and-go wave (phantom jam) | 9 | 14v / 6i / 2o | — | 78 |
 | [alcohol-impairment.yml](human-factor/alcohol-impairment.yml) | human-factor | Alcohol impairment of lane keeping | 5 | 13v / 8i / 2o | 1v / 0i / 0o | 61 |
 | [child-pedestrian-crossing-skill.yml](human-factor/child-pedestrian-crossing-skill.yml) | human-factor | Child pedestrian road-crossing skill | 6 | 10v / 7i / 2o | — | 62 |
 | [driver-attention-to-cyclists.yml](human-factor/driver-attention-to-cyclists.yml) | human-factor | Driver attention to cyclists | 5 | 14v / 9i / 1o | 0v / 1i / 0o | 61 |
@@ -235,6 +235,7 @@ Sorted by: kind, then alphabetically.
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 3 | 0v / 2i / 0o | — | 18 |
 | [crosswalk-crossing.yml](maneuver/crosswalk-crossing.yml) | maneuver | Crossing at a crosswalk | 5 | 0v / 3i / 0o | — | 22 |
 | [far-side-turn-across-oncoming.yml](maneuver/far-side-turn-across-oncoming.yml) | maneuver | Far-side turn across oncoming traffic | 4 | 7v / 5i / 2o | 1v / 1i / 0o | 46 |
+| [freeway-lane-change.yml](maneuver/freeway-lane-change.yml) | maneuver | Freeway lane change | 5 | 7v / 6i / 2o | 2v / 1i / 0o | 47 |
 | [overtake-cyclist.yml](maneuver/overtake-cyclist.yml) | maneuver | Overtake a cyclist | 4 | 3v / 1i / 0o | — | 21 |
 | [proceed-through-on-yellow.yml](maneuver/proceed-through-on-yellow.yml) | maneuver | Proceeding through on yellow | 6 | 2v / 1i / 0o | — | 24 |
 | [ride-along-segment.yml](maneuver/ride-along-segment.yml) | maneuver | Ride along a road segment | 5 | 2v / 2i / 0o | — | 25 |
