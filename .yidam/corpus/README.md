@@ -46,7 +46,7 @@ Sorted by: kind, then alphabetically.
 | [countdown-pedestrian-signal.yml](control-device/countdown-pedestrian-signal.yml) | control-device | Countdown pedestrian signal | 5 | 7v / 8i / 3o | — | 57 |
 | [pedestrian-hybrid-beacon.yml](control-device/pedestrian-hybrid-beacon.yml) | control-device | Pedestrian hybrid beacon (HAWK) | 6 | 7v / 2i / 0o | — | 39 |
 | [pedestrian-signal-head.yml](control-device/pedestrian-signal-head.yml) | control-device | Pedestrian signal head | 6 | 5v / 1i / 0o | — | 34 |
-| [rectangular-rapid-flashing-beacon.yml](control-device/rectangular-rapid-flashing-beacon.yml) | control-device | Rectangular rapid flashing beacon (RRFB) | 5 | 4v / 2i / 0o | 0v / 1i / 0o | 38 |
+| [rectangular-rapid-flashing-beacon.yml](control-device/rectangular-rapid-flashing-beacon.yml) | control-device | Rectangular rapid flashing beacon (RRFB) | 6 | 8v / 3i / 1o | 0v / 1i / 0o | 52 |
 | [speed-limit-sign.yml](control-device/speed-limit-sign.yml) | control-device | Speed limit sign | 5 | 2v / 4i / 1o | — | 31 |
 | [stop-sign.yml](control-device/stop-sign.yml) | control-device | STOP sign | 3 | 5v / 1i / 1o | — | 30 |
 | [vehicle-signal-head.yml](control-device/vehicle-signal-head.yml) | control-device | Vehicle signal head | 2 | 0v / 2i / 0o | — | 15 |
@@ -215,6 +215,7 @@ Sorted by: kind, then alphabetically.
 | [multiple-threat-conflict.yml](interaction/multiple-threat-conflict.yml) | interaction | Multiple-threat conflict | 4 | 1v / 2i / 0o | — | 24 |
 | [right-turning-truck-vulnerable-user-conflict.yml](interaction/right-turning-truck-vulnerable-user-conflict.yml) | interaction | Right-turning truck–pedestrian or two-wheeler conflict | 6 | 8v / 5i / 1o | 3v / 1i / 0o | 55 |
 | [stop-go-rear-end-conflict.yml](interaction/stop-go-rear-end-conflict.yml) | interaction | Rear-end conflict between a stopping and a proceeding driver at yellow | 9 | 6v / 2i / 1o | — | 51 |
+| [trail-user-street-crossing.yml](interaction/trail-user-street-crossing.yml) | interaction | Trail user crossing a street at a trail junction | 5 | 6v / 4i / 1o | 1v / 2i / 0o | 43 |
 | [turning-vehicle-pedestrian-conflict.yml](interaction/turning-vehicle-pedestrian-conflict.yml) | interaction | Turning vehicle–pedestrian conflict | 6 | 1v / 5i / 1o | — | 31 |
 | [two-lane-overtaking.yml](interaction/two-lane-overtaking.yml) | interaction | Overtaking through the opposing lane on a two-lane road | 3 | 9v / 5i / 1o | 1v / 0i / 0o | 42 |
 | [australia.yml](jurisdiction/australia.yml) | jurisdiction | Australia | 2 | 2v / 1i / 0o | — | 17 |
