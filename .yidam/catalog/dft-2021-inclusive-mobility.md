@@ -1,6 +1,6 @@
 ---
 name: "Department for Transport 2021 — Inclusive Mobility: a guide to best practice on access to pedestrian and transport infrastructure"
-description: "UK Department for Transport best-practice guide (December 2021, published 10 January 2022) on accessible pedestrian and transport infrastructure; §4.3 (footway gradients and crossfall) and §4.11 (dropped kerbs and raised crossings) read in full from the gov.uk PDF."
+description: "UK Department for Transport best-practice guide (December 2021, published 10 January 2022) on accessible pedestrian and transport infrastructure; §4.3 (footway gradients and crossfall) and §4.11 (dropped kerbs and raised crossings) read in full from the gov.uk PDF, later §3.2, §4.2 and the street works passages of §4.9 on widths."
 type: standard
 obtained: true
 retrieved: 2026-10-01
@@ -20,7 +20,9 @@ content record.
 
 **What was read:** title page and imprint; §1.1–§1.2 (status and basis); §4.3 Gradients
 (pp. 29–30); §4.11 Dropped kerbs and raised crossings (pp. 43–44); the §6.1 blister-surface
-purpose statement. Other sections were not read.
+purpose statement. A later reading added §3.2 (p. 19), the opening of §4 (p. 27), §4.2
+Width and height clearance (p. 28) and the street works passages of §4.9 (pp. 38–39).
+Other sections were not read.
 
 - Status: "This document is a guide to best practice on access to pedestrian and transport
   infrastructure" (§1.1). It "supersedes Inclusive Mobility first published by the Department
@@ -39,13 +41,33 @@ purpose statement. Other sections were not read.
 - §4.3: pedestrian environments should have "no gradient in excess of 1 in 60"; otherwise
   not over 1 in 20; "1 in 12 should be the absolute maximum", with 1 in 10 over 1000 mm or
   less; crossfall preferably 1–2% "with 1 in 40 the maximum".
+- §3.2 (p. 19): a person walking without an aid can use a passageway "less than 700mm
+  wide"; one stick needs 750 mm, two sticks, crutches or a walking frame 900 mm, a long cane
+  or assistance dog 1100 mm, a guided vision impaired person 1200 mm, and "A wheelchair user
+  and a non-wheelchair using person side-by-side need 1500mm width."
+- §4 (p. 27): a 'footway' "refers to the (usually raised) 'pavement' adjacent to a road";
+  footways and footpaths "should generally be treated the same in terms of design".
+- §4.2 (p. 28): "under normal circumstances, a width of 2000mm is the minimum that should be
+  provided, as this allows enough space for two wheelchair users to pass, even if they are
+  using larger electric mobility scooters." Where that is not feasible, "a minimum width of
+  1500mm could be regarded as the minimum acceptable under most circumstances, as this should
+  enable a wheelchair user and a walker to pass each other." At an obstacle "the absolute
+  minimum width should be 1000mm, but the maximum length of such a restricted space should
+  be 6 metres." Unobstructed height should generally be at least 2300 mm.
+- §4.9 (pp. 38–39): a walkway in the carriageway during works "should have a minimum width
+  of 1200mm, and an absolute minimum width, unobstructed by, for example, barrier bases or
+  feet, of 1000mm." Beside scaffolding, and around temporary obstructions, the footway
+  minimum is 1200 mm "in lightly populated areas" and 1500 mm "in busier areas".
 - §6.1: blister paving warns vision impaired people "who, in the absence of a kerb upstand
   greater than 25mm high, may otherwise find it difficult to differentiate between where the
   footway ends and the carriageway begins."
 
 **Defects noticed:**
 
-- No evidence is cited for the numeric limits in §4.3 or §4.11; §1.2 refers to a research
+- §4.2's 2000 mm and 1500 mm are justified by who can pass whom, not by pedestrian volume,
+  and the guide gives no width that rises with flow.
+- No evidence is cited for the numeric limits in §4.2, §4.3, §4.9 or §4.11, and the §3.2
+  space needs are given without a source or a percentile; §1.2 refers to a research
   report that was not read.
 - §4.11's sentence on approach gradient is garbled ("the maximum gradient on the direct
   approach to the dropped kerb, the gradient should not exceed 1 in 12").

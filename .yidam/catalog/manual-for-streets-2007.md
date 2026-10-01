@@ -1,6 +1,6 @@
 ---
 name: Manual for Streets (2007)
-description: UK Department for Transport / CLG guidance on residential street design; Sections 7.4–7.5 read, on speed-influencing features and stopping sight distance.
+description: UK Department for Transport / CLG guidance on residential street design; Sections 7.4–7.5 read, on speed-influencing features and stopping sight distance, and §6.3.22–23 on footway width.
 type: standard
 obtained: true
 retrieved: 2026-09-30
@@ -45,5 +45,16 @@ Thomas Telford Publishing, 2007.
     width.
   - The box does not say which other factors were controlled, and gives no sample counts
     beyond the 20 areas.
+
+- §6.3.22 (p. 68, read later): "There is no maximum width for footways. In lightly used
+  streets (such as those with a purely residential function), the minimum unobstructed
+  width for pedestrians should generally be 2 m." Additional width "should be considered"
+  beside a heavily used carriageway or near schools and shops.
+- §6.3.23 (p. 68): footway widths "can be varied between different streets to take account
+  of pedestrian volumes and composition"; insufficient width "is inconvenient and may
+  encourage people to step into the carriageway". Figure 6.9 shows densities of 0.05, 0.20,
+  0.50 and 0.90 pedestrians per m², "Derived from Vorrang für Fussgänger".
+  - Neither paragraph gives a flow at which more than 2 m is needed, and neither cites an
+    observation of people stepping into the carriageway.
 
 Not read: the rest of the manual, and TRL Reports 332 and 661 themselves.
