@@ -2,12 +2,15 @@ class: design-standard
 label: AASHTO Green Book stopping sight distance
 description: |
   The AASHTO "A Policy on Geometric Design of Highways and Streets" prescription for stopping
-  sight distance: the sum of the distance travelled during a 2.5 s brake reaction time and the
-  braking distance at a deceleration of 3.4 m/s². [inference] The 2.5 s value is chosen to
-  cover most drivers, including older drivers facing a complex situation, rather than the
-  typical driver. [inference] It is conservative relative to the UK Manual for Streets' 1.5 s
-  for urban streets, and whether that conservatism raises the design speed of the street it
-  protects is [open].
+  sight distance. SSD = 1.47Vt + 1.075V²/a (V in mph, distances in feet): the distance
+  covered during a 2.5 s brake reaction time, plus the braking distance at 11.2 ft/s²
+  (3.4 m/s²). [verified] These values are read from a state DOT guideline that restates the
+  2018 policy ([MDOT 2025](../../catalog/mdot-sight-distance-2025.md)), not from the policy
+  itself, which is catalogued as `aashto-green-book-2018` but not obtained.
+  The 2.5 s value is chosen to cover most drivers, including older drivers facing a complex
+  situation, rather than the typical driver. [inference] It is 1 s longer than the UK Manual
+  for Streets' 1.5 s for streets, with a deceleration 1 m/s² gentler. [verified] Whether that conservatism raises the design speed of
+  the street it protects is [open].
 properties:
   document: AASHTO A Policy on Geometric Design of Highways and Streets, 7th edition (2018)
   clause: Chapter 3, stopping sight distance
@@ -19,5 +22,7 @@ links:
     relationship: assumes
   - target: ../jurisdiction/united-states.yml
     relationship: applies-in
+  - target: ../../catalog/mdot-sight-distance-2025.md
+    relationship: cites
   - target: ../design-standard.ont.yml
     relationship: instance-of

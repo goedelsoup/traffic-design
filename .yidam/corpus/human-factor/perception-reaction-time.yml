@@ -4,9 +4,18 @@ description: |
   The time from a hazard becoming visible to the driver's foot starting to brake. [inference]
   It is not one number: it depends on whether the event is expected, how conspicuous it is,
   and the driver's age and load. Typical values run from under 1 s for an expected signal to
-  about 1.5 s for an unexpected obstacle. [inference] Design standards pick different
-  percentiles of this distribution (AASHTO 2.5 s, Manual for Streets 1.5 s), which is
-  most of why their sight distances differ. [inference]
+  about 1.5 s for an unexpected obstacle. [inference]
+  The values used in practice span a wide range [verified]:
+  - 0.67 s in the UK Highway Code's stopping distances;
+  - 0.9 s, the 90th percentile for a side-road hazard in a driving simulator (TRL 332, as
+    reported by the [Manual for Streets](../../catalog/manual-for-streets-2007.md));
+  - 1.5 s in the Manual for Streets;
+  - 2 s in the UK trunk-road manual;
+  - 2.5 s in the AASHTO Green Book ([MDOT 2025](../../catalog/mdot-sight-distance-2025.md)).
+
+  The standards also differ in assumed deceleration (0.25 g, 0.45 g, 11.2 ft/s²). The
+  reaction time accounts for most, but not all, of the difference in their sight distances.
+  [inference]
 properties:
   factor_kind: cognitive
   unit: s
@@ -16,5 +25,9 @@ links:
     relationship: constrains
   - target: ../behavior/stop-go-decision-at-yellow.yml
     relationship: constrains
+  - target: ../../catalog/manual-for-streets-2007.md
+    relationship: cites
+  - target: ../../catalog/mdot-sight-distance-2025.md
+    relationship: cites
   - target: ../human-factor.ont.yml
     relationship: instance-of
