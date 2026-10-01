@@ -64,11 +64,33 @@ Puffin crossings) in full.
   road."
 - §15.8.18: the suggested layouts "are based on signal‑controlled crossings but apply to
   Parallel and Zebra crossings as well."
+- Read later, for crossing width. §11.5.1: "The minimum prescribed width between the studs is
+  2.4 m but the actual width used will be dependent on site conditions. Crossings between
+  2.4 m and 5 m are typical, but the width may be increased up to a maximum of 10 m. This may
+  be beneficial where there are large numbers of pedestrians."
+- §15.6.1: "The minimum widths of the different controlled crossing types are prescribed in
+  S14‑2. This allows for the crossing width to be increased up to a maximum of 10 m at the
+  discretion of the designer." §15.6.2: "Wide crossings may also help prevent overcrowding
+  where the footway is narrow. Crossings over 10 m will not be considered for authorisation as
+  wider crossings can lead drivers to have difficulty seeing the other side, or being unaware
+  they are still on a crossing once they have passed the stop line."
+- §15.6.3: "The width of any refuge provided should be the same as the crossing. This is
+  particularly important for visually impaired people who may otherwise find it difficult to
+  navigate the crossing."
+- §15.7.5: "The width of a pedestrian crossing is determined by the pedestrian flow. An extra
+  0.5 m should be added to the minimum width of 2.4 m for each 125 pedestrians per hour above
+  600 averaged over the four peak hours, up to the statutory maximum width of 10 m."
+- §16.2.1: "The minimum width for a Zebra crossing is 2.4 m. The width used at individual
+  sites will vary according to the site circumstances, but where pedestrian flows are over 600
+  per hour a wider crossing may be helpful (see 15.7.5)."
 
 **Defects noticed:**
 
 - The manual gives no evidence for the 17.585 m standard length of the zig-zag area, and
   none on whether drivers stop or overtake in it less than they would without the marks.
+- The manual gives no evidence for the §15.7.5 width rule (600 pedestrians an hour, 0.5 m per
+  125 more) or for the §15.6.2 claim that crossings over 10 m confuse drivers; no study, count
+  or collision data is cited for either.
 - The manual reports no evaluation of on-crossing detection: no detection error rates, no
   change in pedestrians left on the crossing, no collision outcomes.
 - §11.10.2 calls L "the width of the carriageway" and §11.9.1 "lane width"; the worked example

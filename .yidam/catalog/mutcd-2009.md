@@ -221,8 +221,11 @@ No study of whether accessible signals change crossing outcomes is in this chapt
 - ¶03 (Support): "At non-intersection locations, crosswalk markings legally establish the
   crosswalk."
 - ¶04 (Standard): crosswalk lines "shall consist of solid white lines" and "shall not be less
-  than 6 inches or greater than 24 inches in width". ¶05 (Guidance): a gap between transverse
-  lines, or a crosswalk width, of not less than 6 feet.
+  than 6 inches or greater than 24 inches in width". ¶05 (Guidance): "If transverse lines are
+  used to mark a crosswalk, the gap between the lines should not be less than 6 feet. If
+  diagonal or longitudinal lines are used without transverse lines to mark a crosswalk, the
+  crosswalk should be not less than 6 feet wide." (¶05 re-read verbatim from the FHWA HTML of
+  Chapter 3B, 2026-10-01.)
 - ¶08 (Guidance): "Crosswalk lines should not be used indiscriminately. An engineering study
   should be performed before a marked crosswalk is installed at a location away from a traffic
   control signal or an approach controlled by a STOP or YIELD sign." It lists lanes, median,

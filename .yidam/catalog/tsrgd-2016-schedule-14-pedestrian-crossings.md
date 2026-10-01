@@ -72,6 +72,19 @@ Read later, for the zig-zag lines:
   cyclists and drivers of electric scooters being used in a trial to ride on the nearside of
   the lines".
 
+Read later, for crossing width:
+
+- **Part 2 sign table, item 55** (diagram 1055.1), the stud marks for, among others, a
+  "place suitable for pedestrians to cross at a signal (including portable) controlled
+  pedestrian facility". Note 4: "The minimum width of the crossing, other than a Toucan
+  crossing, may be reduced from 3000 mm to 2400 mm". Note 3: "The number of marks may be
+  varied according to the width of the road".
+- **Item 56** (diagram 1055.2), the same with an equestrian crossing point. Note 4: "The
+  minimum width of the crossing, not being a Toucan crossing, may be reduced from 3000 mm to
+  2400 mm".
+- The diagrams themselves, which carry the dimensions, are images and were not read; the
+  3000 mm figure is read here as the width drawn on the diagram.
+
 ## Defects noticed
 
 - **No general requirement located.** The schedule's text, as read, nowhere says in one place
