@@ -1,0 +1,48 @@
+class: design-standard
+label: Approved Document B, width and number of escape routes and exits
+description: |
+  England's building guidance sets the minimum clear width of an exit from the number of people
+  who may use it. [verified] Source:
+  [Approved Document B volume 2](../../catalog/mhclg-approved-document-b-volume-2-2019-2026.md)
+  §2.18, Table 2.3. The steps are 750 mm for up to 60 people, 850 mm for up to 110 and 1050 mm
+  for up to 220. Above that it is 5 mm per person. [verified] A room for up to 60 needs only
+  one exit, and one for up to 600 needs two. [verified] Source: Table 2.2. Where there are
+  several exits, the largest is discounted in case fire blocks it. [verified] Source: §2.21.
+  A door's width is "the clear width when the door is open". [verified] Source: Appendix D, D4.
+  The occupant number is either the design capacity or the floor area divided by a factor,
+  such as 1.0 m² per person for a common room or dining room. [verified] Source: D1,
+  Table D1.
+
+  **What the widths assume.** The table states no flow rate, clearance time or occupant type.
+  [verified] The stair formula alongside it does, counting 200 people per metre of stair width
+  as having left after 2.5 minutes. [verified] Source: §3.18. That is about 1.33 people per
+  metre per second. [inference] Above 220 people, 5 mm per person also gives 200 people per
+  metre. [inference] Whether the door widths were set to the same 2.5 minutes is not stated in
+  what was read. [open]
+  For the narrow steps, the measured flows suggest the width is generous for a mobile crowd.
+  [inference] Older volunteers' flow through openings narrower than 1.2 m fitted a straight
+  line in width. [verified] Source:
+  [lane formation in a bottleneck](../flow-phenomenon/bottleneck-lane-formation.yml). On that
+  line 60 people pass 750 mm in under a minute. [inference] What the step widths do not show is
+  how long a wheelchair, a walking frame or a person who needs help takes to pass. The
+  guidance hands that to Approved Document M, which has not been read. [verified]
+
+  **Force.** Approved documents give "one way to comply" with the Building Regulations 2010 for
+  England, and "There may be other ways". [verified] Source: Introduction.
+properties:
+  document: "Approved Document B (fire safety) volume 2: Buildings other than dwellings, 2019 edition incorporating 2020, 2022, 2025 and 2026 amendments"
+  clause: §§2.9, 2.18–2.21, Tables 2.2 and 2.3; Appendix D, D1 and D4
+  force: guidance
+links:
+  - target: ../jurisdiction/england.yml
+    relationship: applies-in
+  - target: ../mechanism/egress-width-bottleneck.yml
+    relationship: related-to
+  - target: ../flow-phenomenon/bottleneck-lane-formation.yml
+    relationship: related-to
+  - target: ../design-parameter/stair-effective-width.yml
+    relationship: related-to
+  - target: ../../catalog/mhclg-approved-document-b-volume-2-2019-2026.md
+    relationship: cites
+  - target: ../design-standard.ont.yml
+    relationship: instance-of

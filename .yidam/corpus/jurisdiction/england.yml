@@ -1,0 +1,36 @@
+class: jurisdiction
+label: England
+description: |
+  England, a nation of the [United Kingdom](united-kingdom.yml). Building work there must
+  comply with "the Building Regulations 2010", and the approved documents give "practical
+  guidance on common building situations about how to meet the requirements of the Building
+  Regulations 2010 for England". [verified] Source:
+  [Approved Document B volume 2](../../catalog/mhclg-approved-document-b-volume-2-2019-2026.md),
+  Introduction. So the exit widths a building in England is designed to sit inside the same
+  national guidance as its roads. [inference] Means of escape in buildings and the streets
+  outside them are the same flows of people under different rules. [inference]
+  The guidance is not binding in its detail. It is "one way to comply", and a designer may
+  agree another with the building control body. [verified] Source: Introduction.
+  On roads, the Road Traffic Regulation Act 1984 sets 30 mph on restricted roads, and
+  [Wales](wales.yml) reduced its own limit to 20 mph from 17 September 2023. [verified] Source:
+  [WSI 2022/800](../../catalog/wsi-2022-800-restricted-roads-20mph-wales.md), preamble and
+  article 2. No equivalent English order has been read, so England is taken to remain at
+  30 mph. [inference] That pair is the corpus's main natural comparison between the two limits.
+  [inference]
+properties:
+  level: subnational
+  drives_on: left
+links:
+  - target: ../design-standard/adb-volume-2-escape-route-and-exit-width.yml
+    relationship: adopts
+    claim_tag: verified
+  - target: united-kingdom.yml
+    relationship: related-to
+  - target: wales.yml
+    relationship: related-to
+  - target: ../../catalog/mhclg-approved-document-b-volume-2-2019-2026.md
+    relationship: cites
+  - target: ../../catalog/wsi-2022-800-restricted-roads-20mph-wales.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of
