@@ -1,0 +1,36 @@
+class: finding
+label: Fitzpatrick and Schneider 2005 — right-turn speed rises with corner radius
+description: |
+  At 18 Texas approaches with exclusive right-turn lanes and corner radii of 27 to 86 ft, the
+  85th-percentile free-flow speed near the middle of the turn ranged from 13 to 21 mph. "As
+  the corner radius increases, the speeds within the turn also increase." [verified]
+  Radius alone explains half the variation in mid-turn speed (R² 0.50), at 0.078 mph per ft:
+  about 0.8 mph more for every 10 ft of radius. At the start of the turn it explains more
+  (R² 0.73, 0.138 mph per ft). [verified] Source:
+  [TTI 0-4365-4](../../catalog/tti-0-4365-4.md).
+  The authors advise against predicting right-turn speeds with horizontal-curve equations.
+  [verified] A tighter corner does produce slower turns. A linear fit is reported, not the
+  square-root law that constant lateral acceleration would give, though 18 sites over a
+  threefold range of radius cannot tell the two apart. [inference]
+properties:
+  method: cross-sectional
+  effect_value: 0.078
+  effect_unit: mph of 85th-percentile mid-turn speed per ft of corner radius (radius-only model)
+  conditions: |
+    Exclusive right-turn lanes separated by a lane line or a raised island; free-flow turning
+    vehicles only; 4 to 174 vehicles per site. [verified] Only 1 of 1,976 observed turns
+    involved a pedestrian, so the speeds are turns made without a pedestrian present.
+    [verified] Simple kerb returns on shared lanes were not studied. [verified]
+  standing: verified
+links:
+  - target: ../mechanism/corner-radius-turning-speed.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../performance-measure/operating-speed.yml
+    relationship: quantifies
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/tti-0-4365-4.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

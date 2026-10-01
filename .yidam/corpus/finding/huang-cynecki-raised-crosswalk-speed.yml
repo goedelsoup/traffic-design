@@ -1,0 +1,35 @@
+class: finding
+label: Huang and Cynecki — vehicles are slower at raised crosswalks than at matched control sites
+description: |
+  Median speeds at three raised crosswalks were compared with matched control sites:
+  - Research Drive, Durham: 33.3 against 39.8 km/h, significant;
+  - Towerview Drive, Durham, which also has an overhead flasher: 18.5 against 38.4 km/h,
+    significant;
+  - Montgomery County, Maryland: 34.6 against 38.6 km/h, not significant, on 42 and 38
+    vehicles.
+
+  [verified] Source: [FHWA-RD-00-104](../../catalog/fhwa-rd-00-104.md).
+  The direction supports the deflection mechanism's speed step. With one clean significant
+  site and a treatment–control rather than before–after design, the size is uncertain.
+  [inference]
+properties:
+  method: cross-sectional
+  effect_value: -6.5
+  effect_unit: km/h median speed, raised crosswalk against control (Research Drive)
+  conditions: |
+    Durham, North Carolina, and Montgomery County, Maryland. About 1,800 to 2,600 vehicles per
+    Durham site. [verified] Different streets, not the same street before and after.
+    [verified]
+  standing: verified
+links:
+  - target: ../mechanism/raised-crosswalk-deflection.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../performance-measure/operating-speed.yml
+    relationship: quantifies
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/fhwa-rd-00-104.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
