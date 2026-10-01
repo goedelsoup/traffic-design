@@ -61,6 +61,15 @@ description: |
   Source: [Tanaka et al. 2025](../../catalog/tanaka-2025-japan-bicycle-mortality-by-age.md)
   Table 5. So a route used mostly by older riders carries more fatal risk per crash than the
   same route used by commuters. [inference] See the [older cyclist](older-cyclist.yml).
+
+  **Surface.** A cyclist can be hurt with nobody else involved. In British police data for
+  2021–2025, 116 of the 300 cyclists hurt where a poor or defective road surface was recorded
+  were in single-vehicle collisions, against 3,271 of all 77,741 cyclist casualties.
+  [verified] Source:
+  [STATS19 defective road surface](../../catalog/dft-stats19-2021-2025-defective-road-surface.md).
+  That is 39% against 4%. [inference] Lone falls reach police records less often, so both
+  figures understate them. [inference] See
+  [defective road surface](../context/defective-road-surface.yml).
 properties:
   protection: unprotected
   typical_speed: 4.7
@@ -87,5 +96,9 @@ links:
     relationship: cites
   - target: ../../catalog/singichetti-2021-congestion-pricing-safety-review.md
     relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-defective-road-surface.md
+    relationship: cites
+  - target: ../context/defective-road-surface.yml
+    relationship: related-to
   - target: ../road-user-type.ont.yml
     relationship: instance-of
