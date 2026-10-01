@@ -1,0 +1,40 @@
+class: finding
+label: Schumann et al. 2025 — shared e-scooter riders in Mannheim/Ludwigshafen valued a metre of cycle lane or track at 51–134% of a metre of route length, and most trips broke a one-way or pedestrian-area rule
+description: |
+  14,029 map-matched trips on Lime shared e-scooters, June–August 2021, were fitted with
+  path-size logit route choice models for four periods: weekday and weekend, each in low and
+  high e-scooter traffic. Longer routes were consistently less likely to be chosen. Cycle lanes
+  and cycle tracks consistently made routes more likely to be chosen. [verified] Source:
+  [Schumann et al. 2025](../../catalog/schumann-2025.md) Table 4.
+  As a value of distance, a metre of cycle lane cut perceived route length by 0.51–1.34 m, and
+  a metre of cycle track by 0.70–1.26 m. The smallest cut was in weekday high traffic.
+  [verified] Source: Table 5. Where the cut exceeds 1, the infrastructure more than repays the
+  extra distance. [inference]
+  Rule-breaking was the norm. "only 36% of all observed trips did not use a one-way road
+  illegally in a contraflow direction", and fewer than 30% of trips avoided pedestrian areas,
+  where e-scooters were banned. [verified] Source: Results and Discussion. So about 64% rode
+  against the flow somewhere. [inference]
+properties:
+  method: cross-sectional
+  effect_value: -0.51
+  effect_unit: value of distance for cycle lane (β_cycle-lane / β_length), the smallest cut in perceived route length per metre of cycle lane across the models with a length term (weekday high e-scooter traffic, Model 1)
+  conditions: |
+    Mannheim/Ludwigshafen, Germany, 1 June–31 August 2021; shared Lime e-scooters only, so
+    private riders are not represented. GPS fixed every 1–120 s; trips averaging under
+    0.5 m/s or over 6 m/s removed; 14,029 of 31,154 trips kept after map-matching and filtering.
+    [verified] Infrastructure classes come from OpenStreetMap, where only 36.5 km of 3,580 km
+    of road had a bicycle lane, against 404.3 km of bicycle track. [verified] Motor-traffic
+    volume, slope and rider characteristics are not in the models, and the period followed
+    Covid-19 restrictions. [verified] With so little lane in the network, the cycle-lane value
+    rests on few links. [inference] Ridden and pushed scooters are not distinguished.
+    [verified]
+  standing: verified
+links:
+  - target: ../mechanism/separated-network-draws-micromobility-routes.yml
+    relationship: supports
+  - target: ../jurisdiction/germany.yml
+    relationship: observed-in
+  - target: ../../catalog/schumann-2025.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

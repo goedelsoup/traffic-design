@@ -1,0 +1,34 @@
+class: behavior
+label: Micromobility route choice
+description: |
+  Which path a rider of a bicycle or e-scooter takes between an origin and a destination,
+  trading route length against the kind of street ridden. [inference] For shared e-scooters in
+  Mannheim/Ludwigshafen, longer routes were less likely to be chosen, while each metre of cycle
+  lane or cycle track made a route more attractive. The value-of-distance indicators put that
+  gain at 51% to 134% of a metre of route length. [verified] Source:
+  [Schumann et al. 2025](../../catalog/schumann-2025.md) Table 5. So a metre of cycle lane is
+  felt as half a metre or less, and in some models as less than nothing, so that adding cycle
+  lane outweighs the extra distance it costs. [inference]
+  Riders also broke rules on the way. Only 36% of trips avoided riding a one-way road
+  illegally against the flow, and trips averaged 209 m in pedestrian areas, where e-scooters
+  were not allowed. [verified] Source: Schumann et al. 2025, Results and Discussion. Pushed
+  scooters are not distinguished from ridden ones, so the pedestrian-area figure is an upper
+  bound on illegal riding. [verified] Pedestrian areas were favoured in weekday low e-scooter
+  traffic and avoided in high e-scooter traffic. [verified]
+  The authors read the preference as riders avoiding "potentially dangerous interactions with
+  motorised traffic". [verified] The models contain no motor-traffic volume, so that reading
+  is not tested in this study. [inference] The authors say the results are "consistent with
+  cycling-focused studies", which were not read here. [verified] Whether cyclists weight
+  separation as heavily is [open].
+properties:
+  behavior_kind: route-choice
+links:
+  - target: ../road-user-type/e-scooter-rider.yml
+    relationship: exhibited-by
+  - target: ../road-user-type/cyclist.yml
+    relationship: exhibited-by
+    claim_tag: inference
+  - target: ../../catalog/schumann-2025.md
+    relationship: cites
+  - target: ../behavior.ont.yml
+    relationship: instance-of
