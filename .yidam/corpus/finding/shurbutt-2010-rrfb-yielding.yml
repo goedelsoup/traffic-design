@@ -1,0 +1,49 @@
+class: finding
+label: Shurbutt and Van Houten 2010 — RRFBs raised driver yielding at multilane uncontrolled crosswalks from near zero to about 80–90%, held it for two years, and at the one night site from 5% to 85–100%
+description: |
+  Rectangular rapid-flashing beacons were added to marked crosswalks on multilane roads in St.
+  Petersburg, Florida, and at three sites elsewhere, and drivers able to stop were scored for
+  yielding. At 19 Florida sites, yielding averaged under 1.7% before and 79% seven days after;
+  the 17 sites followed for two years averaged 85% at 730 days. [verified] In a reversal design
+  at four sites, yielding averaged 18% at baseline, 82% with two beacons, 89% with four, and fell
+  back to 18% when the beacons were briefly switched off a year later. [verified] Source:
+  [Shurbutt and Van Houten 2010](../../catalog/shurbutt-van-houten-2010.md) pp. 9–10, 21,
+  Tables 1 and 5.
+  At the one site with night data, yielding was 5% at baseline, 85% with two beacons and 100%
+  with four; at follow-up, 97% over 60 night crossings. [verified] Source: pp. 9–10.
+  A standard yellow beacon did far less at the same sites: 11% to 16% overhead, and 0% to 15%
+  side-mounted, against 78–88% for RRFBs. [verified] Source: pp. 15, 33.
+  So a yellow, non-red device reached yielding near what NCHRP 562 found only for red
+  indications, on 35 mi/h multilane roads where its best non-red device managed about 63%.
+  [inference] The RRFB differs from the standard beacons in its LED "stutter flash" pattern
+  and in sitting on the crossing sign itself. [verified] Source: p. 5. Which of these carries
+  the effect is [open].
+properties:
+  method: before-after
+  effect_value: 85
+  effect_unit: percent of drivers yielding to pedestrians in the crosswalk 730 days after RRFB installation, 17 Florida sites (baseline under 1.7%)
+  conditions: |
+    US multilane crosswalks, mostly 4 lanes and 35 mi/h, ADT about 4,800–30,000; 19 of the 22
+    sites in one city. [verified] Experiment 1's sites all had median islands, advance yield
+    markings and no-pass lane lines. [verified] Only drivers beyond an ITE stopping landmark
+    were scored, and staged pedestrians crossed only once drivers yielded. Data were mostly
+    weekday daylight; night data come from one site, with crossings per phase not stated.
+    [verified] Yielding counts only when the beacon is activated; activation rates were not
+    measured. [verified] No crash data. [verified] The authors are the device's evaluators in
+    its pilot city, and the sites were chosen by the cities, so the result shows what RRFBs do
+    where cities installed them, not at a random crossing. [inference]
+  standing: verified
+links:
+  - target: ../mechanism/red-indication-compels-yielding.yml
+    relationship: contradicts
+    claim_tag: inference
+  - target: ../performance-measure/driver-yielding-rate.yml
+    relationship: quantifies
+  - target: ../facility/uncontrolled-pedestrian-crossing.yml
+    relationship: observed-at
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/shurbutt-van-houten-2010.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
