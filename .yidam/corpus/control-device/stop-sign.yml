@@ -4,12 +4,10 @@ description: |
   The regulatory sign that requires every driver on the approach to stop, whether or not
   anything is coming. In the US manual it is a red octagon with a white legend. It is used
   where "a full stop is always required", and no secondary legend is allowed on its face.
-  [verified] Source: [MUTCD 2009](../../catalog/mutcd-2009.md) §2B.05 ¶01–03. The shape is
-  meant to be recognised from the back or when snow-covered. [inference] The text read does not
-  say why it was chosen. [open]
+  [verified] Source: [MUTCD 2009](../../catalog/mutcd-2009.md) §2B.05 ¶01–03.
   It is the stricter of the two priority signs. The manual tells engineers to consider a
   [YIELD sign](yield-sign.yml) first where a stop is not always needed. [verified] Source:
-  §2B.06 ¶01. It says neither sign "should ... be used for speed control". [verified] Source:
+  §2B.06 ¶01. It says "YIELD or STOP signs should not be used for speed control." [verified] Source:
   §2B.04 ¶05.
   On a minor street it should be considered where the through road carries over 6,000
   vehicles a day, where the view is restricted, or after three correctable crashes in a year.
