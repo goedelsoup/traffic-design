@@ -21,6 +21,17 @@ description: |
   data would have a lower and flatter peak, which makes the density at its maximum poorly
   defined. [inference] This does not settle where the one-way peak lies, because the one-way
   run above 2.0 persons/m² had a bottleneck added. [verified] Source: p. 8.
+  At the far end, speed does not fall to zero. In video of a dense pilgrim crowd, local
+  densities passed 10 persons/m² and people kept moving; local flow fell by a factor of 3 or
+  more above 6 persons/m² and rose again to a second maximum at 9. [verified] Source:
+  [Helbing et al. 2007](../../catalog/helbing-2007-crowd-disaster.md) Fig. 1 and text.
+  Scaling those densities by 0.7 brought them onto Weidmann's curve, which the authors
+  attribute to smaller bodies. [verified] So a diagram that ends at a jam density, with
+  flow zero, misdescribes a crowd that is being pushed. [inference] That regime is the
+  [crowd turbulence](crowd-turbulence.yml) in which the crowd accident there began.
+  [verified] The densities were measured within a radius of about 1 m. The authors note
+  that many other measurements average over larger areas. [verified] Source: Data analysis.
+  So the values are not directly comparable with those above. [inference]
 properties:
   scale: macroscopic
   medium: pedestrian
@@ -35,6 +46,8 @@ links:
   - target: ../../catalog/seyfried-2005.md
     relationship: cites
   - target: ../../catalog/zhang-2012.md
+    relationship: cites
+  - target: ../../catalog/helbing-2007-crowd-disaster.md
     relationship: cites
   - target: ../flow-phenomenon.ont.yml
     relationship: instance-of
