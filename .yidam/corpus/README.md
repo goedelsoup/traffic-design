@@ -119,6 +119,7 @@ Sorted by: kind, then alphabetically.
 | [bicycle-box.yml](design-element/bicycle-box.yml) | design-element | Bicycle box (advanced stop line for cyclists) | 7 | 13v / 5i / 2o | — | 64 |
 | [bus-lane.yml](design-element/bus-lane.yml) | design-element | Bus lane | 12 | 12v / 8i / 3o | 2v / 1i / 0o | 80 |
 | [central-island.yml](design-element/central-island.yml) | design-element | Roundabout central island | 2 | 3v / 1i / 1o | — | 20 |
+| [choker.yml](design-element/choker.yml) | design-element | Choker | 7 | 11v / 7i / 3o | 2v / 3i / 0o | 66 |
 | [circulatory-roadway.yml](design-element/circulatory-roadway.yml) | design-element | Roundabout circulatory roadway | 2 | 1v / 2i / 0o | — | 17 |
 | [corner-curb.yml](design-element/corner-curb.yml) | design-element | Corner kerb return | 3 | 0v / 2i / 0o | — | 16 |
 | [cycle-path-chicane.yml](design-element/cycle-path-chicane.yml) | design-element | Cycle-path chicane (kerb extension and serpentine curve) | 7 | 12v / 6i / 3o | — | 66 |
@@ -179,7 +180,7 @@ Sorted by: kind, then alphabetically.
 | [kerbside-bus-stop.yml](facility/kerbside-bus-stop.yml) | facility | Kerbside bus stop | 6 | 11v / 6i / 1o | 0v / 1i / 0o | 65 |
 | [local-street-traffic-circle.yml](facility/local-street-traffic-circle.yml) | facility | Local-street traffic circle | 3 | 7v / 3i / 1o | 0v / 1i / 0o | 38 |
 | [mini-roundabout.yml](facility/mini-roundabout.yml) | facility | Mini-roundabout | 7 | 11v / 9i / 1o | 1v / 1i / 0o | 60 |
-| [one-way-street.yml](facility/one-way-street.yml) | facility | Urban one-way street | 8 | 7v / 15i / 2o | 0v / 4i / 0o | 68 |
+| [one-way-street.yml](facility/one-way-street.yml) | facility | Urban one-way street | 9 | 11v / 16i / 3o | 0v / 4i / 0o | 83 |
 | [pedestrian-footbridge.yml](facility/pedestrian-footbridge.yml) | facility | Pedestrian footbridge | 9 | 18v / 12i / 2o | 0v / 2i / 0o | 96 |
 | [railway-level-crossing.yml](facility/railway-level-crossing.yml) | facility | Railway level crossing | 3 | 8v / 6i / 1o | 0v / 1i / 0o | 42 |
 | [school-street.yml](facility/school-street.yml) | facility | School street (timed motor-vehicle restriction outside a school) | 5 | 8v / 4i / 1o | 0v / 1i / 0o | 47 |
