@@ -50,6 +50,7 @@ Sorted by: kind, then alphabetically.
 | [high-winds.yml](context/high-winds.yml) | context | High winds | 6 | 8v / 7i / 1o | 0v / 2i / 0o | 47 |
 | [low-sun-glare.yml](context/low-sun-glare.yml) | context | Low-sun glare | 4 | 6v / 6i / 1o | 0v / 2i / 0o | 39 |
 | [mass-public-event.yml](context/mass-public-event.yml) | context | Mass public event | 4 | 14v / 7i / 1o | 0v / 1i / 0o | 65 |
+| [oil-or-diesel-on-carriageway.yml](context/oil-or-diesel-on-carriageway.yml) | context | Oil or diesel on the carriageway | 10 | 12v / 18i / 3o | 0v / 2i / 0o | 72 |
 | [pandemic-movement-restriction.yml](context/pandemic-movement-restriction.yml) | context | Pandemic movement restriction | 3 | 2v / 4i / 2o | — | 30 |
 | [precipitation.yml](context/precipitation.yml) | context | Precipitation (rain and snow) | 7 | 3v / 6i / 0o | 0v / 4i / 0o | 48 |
 | [ramadan-fasting-month.yml](context/ramadan-fasting-month.yml) | context | Ramadan fasting month | 6 | 8v / 6i / 1o | 0v / 2i / 0o | 49 |
@@ -423,7 +424,7 @@ Sorted by: kind, then alphabetically.
 | [horse-rider.yml](road-user-type/horse-rider.yml) | road-user-type | Horse rider or handler | 2 | 11v / 5i / 2o | — | 40 |
 | [mobility-scooter-rider.yml](road-user-type/mobility-scooter-rider.yml) | road-user-type | Mobility scooter rider | 8 | 11v / 8i / 1o | 0v / 1i / 0o | 56 |
 | [motorcycle-delivery-rider.yml](road-user-type/motorcycle-delivery-rider.yml) | road-user-type | Motorcycle delivery rider | 4 | 9v / 6i / 3o | 1v / 0i / 0o | 51 |
-| [motorcyclist.yml](road-user-type/motorcyclist.yml) | road-user-type | Motorcyclist (rider of a motorized two-wheeler) | 11 | 9v / 6i / 3o | 0v / 1i / 0o | 70 |
+| [motorcyclist.yml](road-user-type/motorcyclist.yml) | road-user-type | Motorcyclist (rider of a motorized two-wheeler) | 13 | 10v / 6i / 3o | 0v / 1i / 0o | 79 |
 | [older-cyclist.yml](road-user-type/older-cyclist.yml) | road-user-type | Older cyclist | 8 | 9v / 7i / 2o | 0v / 3i / 0o | 56 |
 | [older-driver.yml](road-user-type/older-driver.yml) | road-user-type | Older driver | 14 | 14v / 10i / 1o | 0v / 2i / 0o | 92 |
 | [older-pedestrian.yml](road-user-type/older-pedestrian.yml) | road-user-type | Older pedestrian | 11 | 14v / 9i / 2o | 0v / 1i / 0o | 81 |
