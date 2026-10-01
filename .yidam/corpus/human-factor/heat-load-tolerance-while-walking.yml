@@ -1,0 +1,65 @@
+class: human-factor
+label: Heat load tolerance while walking
+description: |
+  How much extra heat, from the sun and the air, a person can carry while walking before the
+  trip becomes exhausting. It is a reserve, not a fixed speed or distance: walking already
+  uses part of the body's capacity, and heat uses more. [inference] A person who walks
+  slowly and with effort has little left over, so shade matters most to them. [inference]
+
+  **A model of the reserve.** One study sets it as the gap between half the body's maximum
+  energy capacity and the cost of walking. Half is the level a person "can continuously
+  perform physical activity" below, by an ASHRAE rule. [verified] Source:
+  [Tomasi et al. 2023](../../catalog/tomasi-2023-direct-sun-exposure-pedestrians.md), Maximum
+  energy capacity threshold. For walking it set this reserve at 2.1 met for a young adult and
+  0.5 met for "an elderly person with mobility impairment". [verified] The two profiles walk
+  at 1.342 and 0.794 m/s, and walking costs them 2.91 and 3.05 met. [verified] Source: Table
+  1. So the slower walker spends slightly more effort to walk at about 60% of the speed, and
+  keeps about a quarter of the reserve. [inference] The paper's abstract calls this "three
+  times higher". [verified] The stated numbers give about four. [inference]
+
+  **What the model says shade is worth.** Over 274 simulated clear-sky summer daytime hours
+  in an open area of Milan, sun was never too much for the older profile in only 59 hours.
+  [verified] A further 32 hours were passable with some shade. [verified] Source: Results.
+  At 10 am on 6 July, it gives the older walker at most 71% of a trip in the sun, and the
+  young adult no limit. [verified] Source: Results. In a modelled 15 m street canyon with
+  buildings as tall as it is wide, shading 70% of the path raised the older profile's
+  passable morning hours from 30% to 43%. [verified] Source: Application to urban design
+  practice.
+
+  **How far to trust it.** No pedestrian was measured. [verified] The model's own output
+  says a young adult should not walk even in shade in 105 of the 274 hours. [verified]
+  Source: Results. People do walk in Milan on summer afternoons, so the threshold is probably
+  set too low, or "exhausted" is stricter than its name. [inference] The model also leaves
+  out "behavioural adaptation". [verified] Source: Discussion. Slowing down, resting or
+  choosing the shady side are what people do instead. [inference] So its numbers rank
+  conditions and people; they do not predict who walks. [inference] Whether hot sun changes
+  how many people walk, how fast, or by which side of the street, is [open] here; see
+  [extreme heat](../context/extreme-heat.yml), where crash data suggest but do not measure a
+  fall in walking.
+properties:
+  factor_kind: motor
+  unit: met
+links:
+  - target: ../road-user-type/older-pedestrian.yml
+    relationship: constrains
+    claim_tag: inference
+  - target: ../road-user-type/pedestrian.yml
+    relationship: constrains
+    claim_tag: inference
+  - target: walking-speed.yml
+    relationship: related-to
+    claim_tag: verified
+    source: tomasi-2023-direct-sun-exposure-pedestrians
+  - target: walking-distance-without-rest.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../context/extreme-heat.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../design-element/footway.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/tomasi-2023-direct-sun-exposure-pedestrians.md
+    relationship: cites
+  - target: ../human-factor.ont.yml
+    relationship: instance-of
