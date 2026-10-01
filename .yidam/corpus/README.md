@@ -82,6 +82,7 @@ Sorted by: kind, then alphabetically.
 | [streetcar-track.yml](design-element/streetcar-track.yml) | design-element | Streetcar or train track in the riding surface | 3 | 4v / 2i / 0o | — | 28 |
 | [travel-lane.yml](design-element/travel-lane.yml) | design-element | Travel lane | 3 | 0v / 2i / 0o | — | 16 |
 | [calming-device-spacing.yml](design-parameter/calming-device-spacing.yml) | design-parameter | Calming device spacing | 7 | 5v / 0i / 0o | — | 38 |
+| [carriageway-width.yml](design-parameter/carriageway-width.yml) | design-parameter | Carriageway width | 3 | 4v / 4i / 1o | 0v / 1i / 0o | 30 |
 | [corner-radius.yml](design-parameter/corner-radius.yml) | design-parameter | Corner radius | 4 | 2v / 2i / 0o | — | 28 |
 | [entry-path-radius.yml](design-parameter/entry-path-radius.yml) | design-parameter | Roundabout entry path radius (R1) | 3 | 2v / 2i / 0o | — | 23 |
 | [hump-height.yml](design-parameter/hump-height.yml) | design-parameter | Hump height | 2 | 0v / 2i / 0o | — | 18 |
@@ -276,7 +277,7 @@ Sorted by: kind, then alphabetically.
 | [impact-speed.yml](performance-measure/impact-speed.yml) | performance-measure | Impact speed | 2 | 0v / 2i / 0o | — | 15 |
 | [intersection-crash-frequency.yml](performance-measure/intersection-crash-frequency.yml) | performance-measure | Intersection crash frequency | 3 | 2v / 2i / 0o | 0v / 1i / 0o | 25 |
 | [lane-throughput.yml](performance-measure/lane-throughput.yml) | performance-measure | Lane throughput (flow rate) | 7 | 6v / 0i / 0o | — | 40 |
-| [lateral-passing-clearance.yml](performance-measure/lateral-passing-clearance.yml) | performance-measure | Lateral passing clearance | 3 | 1v / 3i / 0o | — | 23 |
+| [lateral-passing-clearance.yml](performance-measure/lateral-passing-clearance.yml) | performance-measure | Lateral passing clearance | 4 | 7v / 6i / 0o | — | 39 |
 | [ninety-fifth-percentile-queue.yml](performance-measure/ninety-fifth-percentile-queue.yml) | performance-measure | 95th-percentile queue | 4 | 3v / 0i / 0o | — | 22 |
 | [operating-speed.yml](performance-measure/operating-speed.yml) | performance-measure | Operating speed (85th-percentile free-flow speed) | 3 | 1v / 2i / 0o | — | 21 |
 | [pedestrian-casualty-rate-per-vehicle-mile.yml](performance-measure/pedestrian-casualty-rate-per-vehicle-mile.yml) | performance-measure | Pedestrian casualty rate per vehicle-mile | 2 | 3v / 3i / 0o | — | 25 |

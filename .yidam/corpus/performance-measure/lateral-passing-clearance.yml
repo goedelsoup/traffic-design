@@ -10,6 +10,20 @@ description: |
   compared without knowing which gap was measured. [inference]
   More is better up to the point where the driver must cross into oncoming traffic to get it,
   so the measure is read with lane invasion beside it. [inference]
+  Austrian volunteer cyclists' ultrasonic sensors measure from the handlebar end. Over 11,399
+  passes the mean was 1.44 m in towns and 1.59 m on rural roads. 40% of urban passes met the
+  1.5 m legal minimum and 19% of rural passes met the 2.0 m one. [verified] Source:
+  [Fian et al. 2025](../../catalog/fian-2025-passing-distance-austria.md) Table 2, Fig. 3.
+  Passes of 0.30 m or less were discarded as implausible, and only passes the rider confirmed
+  were kept. [verified] Source: §2.1. So the closest passes are undercounted. [inference]
+  In towns, a painted lane did not buy room in these data. [inference] Passes averaged 1.07 m beside multi-purpose
+  (advisory) bike lanes (n = 35) and 0.87 m beside contraflow lanes (n = 4), against 1.43 m on
+  plain roadway (n = 6,888). [verified] Source: Table 5. Divided roads gave 1.68 m (n = 183).
+  [verified] Source: Table 4. The authors' Discussion nevertheless says cycle lanes go with
+  greater clearance, which their table does not show. [verified] The sensor does not record
+  where the cyclist rode before the pass. [verified] Source: §4. So a lane that holds the
+  cyclist near the traffic may explain the shortfall as well as driver behaviour does.
+  [inference] See [carriageway width](../design-parameter/carriageway-width.yml).
 properties:
   measure_family: safety-surrogate
   unit: m
@@ -18,6 +32,8 @@ links:
   - target: ../interaction/motor-vehicle-overtaking-cyclist.yml
     relationship: measures
   - target: ../../catalog/perez-zuriaga-2021.md
+    relationship: cites
+  - target: ../../catalog/fian-2025-passing-distance-austria.md
     relationship: cites
   - target: ../performance-measure.ont.yml
     relationship: instance-of

@@ -1,0 +1,30 @@
+class: design-parameter
+label: Carriageway width
+description: |
+  The width of the roadway available to vehicles across a road segment, edge to edge, as
+  distinct from the width of one [lane](lane-width.yml). [inference] On a two-lane road it
+  bounds the room a driver has to pass a cyclist without crossing into opposing traffic,
+  given the oncoming flow. [inference]
+  In 11,399 overtaking events recorded by Austrian volunteer cyclists, the median road segment
+  width was 6.5 m on rural roads and 7.0 m in towns, with an interquartile range of 1.0 and
+  2.0 m. [verified] Source:
+  [Fian et al. 2025](../../catalog/fian-2025-passing-distance-austria.md) Table 2. The paper
+  calls this "lane width" but defines it as road segment width. [verified] Source: §2.2.
+  Wider roads went with slightly larger passing clearance. Spearman's ρ was 0.164 on rural
+  roads and 0.062 in towns. [verified] Source: Table 6. A ρ of 0.164 corresponds to under 3%
+  of the variance in clearance in ranks. [inference] Speed limit and road class rose with
+  width, and the analysis was bivariate. [verified] Source: Table 6, Discussion. So width's
+  own effect is not separated from the higher-speed, higher-class roads it comes with.
+  [inference] How much clearance each extra metre buys is [open] here.
+properties:
+  symbol: w_road
+  unit: m
+  quantity_kind: width
+links:
+  - target: ../design-element/travel-lane.yml
+    relationship: parameter-of
+    claim_tag: inference
+  - target: ../../catalog/fian-2025-passing-distance-austria.md
+    relationship: cites
+  - target: ../design-parameter.ont.yml
+    relationship: instance-of
