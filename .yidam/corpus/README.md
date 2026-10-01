@@ -29,6 +29,7 @@ Sorted by: kind, then alphabetically.
 | [stop-go-decision-at-yellow.yml](behavior/stop-go-decision-at-yellow.yml) | behavior | Stop-or-go decision at yellow onset | 3 | 0v / 2i / 0o | — | 16 |
 | [darkness.yml](context/darkness.yml) | context | Darkness | 3 | 0v / 2i / 0o | — | 16 |
 | [emergency-evacuation.yml](context/emergency-evacuation.yml) | context | Emergency evacuation | 3 | 0v / 2i / 1o | — | 17 |
+| [wet-surface.yml](context/wet-surface.yml) | context | Wet riding surface | 3 | 2v / 1i / 1o | — | 20 |
 | [pedestrian-hybrid-beacon.yml](control-device/pedestrian-hybrid-beacon.yml) | control-device | Pedestrian hybrid beacon (HAWK) | 4 | 3v / 1i / 0o | — | 24 |
 | [pedestrian-signal-head.yml](control-device/pedestrian-signal-head.yml) | control-device | Pedestrian signal head | 4 | 2v / 0i / 0o | — | 23 |
 | [rectangular-rapid-flashing-beacon.yml](control-device/rectangular-rapid-flashing-beacon.yml) | control-device | Rectangular rapid flashing beacon (RRFB) | 3 | 2v / 1i / 0o | 0v / 1i / 0o | 22 |
@@ -51,7 +52,7 @@ Sorted by: kind, then alphabetically.
 | [median-refuge-island.yml](design-element/median-refuge-island.yml) | design-element | Median refuge island | 4 | 3v / 3i / 0o | — | 30 |
 | [raised-crosswalk.yml](design-element/raised-crosswalk.yml) | design-element | Raised crosswalk | 2 | 0v / 2i / 0o | — | 14 |
 | [roundabout-entry.yml](design-element/roundabout-entry.yml) | design-element | Roundabout entry | 3 | 2v / 1i / 0o | — | 21 |
-| [streetcar-track.yml](design-element/streetcar-track.yml) | design-element | Streetcar or train track in the riding surface | 2 | 1v / 1i / 0o | — | 17 |
+| [streetcar-track.yml](design-element/streetcar-track.yml) | design-element | Streetcar or train track in the riding surface | 3 | 4v / 2i / 0o | — | 28 |
 | [travel-lane.yml](design-element/travel-lane.yml) | design-element | Travel lane | 3 | 0v / 2i / 0o | — | 16 |
 | [calming-device-spacing.yml](design-parameter/calming-device-spacing.yml) | design-parameter | Calming device spacing | 4 | 3v / 0i / 0o | — | 27 |
 | [corner-radius.yml](design-parameter/corner-radius.yml) | design-parameter | Corner radius | 4 | 2v / 2i / 0o | — | 28 |
@@ -71,6 +72,7 @@ Sorted by: kind, then alphabetically.
 | [single-lane-roundabout.yml](facility/single-lane-roundabout.yml) | facility | Single-lane four-leg roundabout | 6 | 4v / 2i / 0o | — | 32 |
 | [station-egress-route.yml](facility/station-egress-route.yml) | facility | Station platform egress route | 3 | 0v / 2i / 0o | — | 17 |
 | [uncontrolled-pedestrian-crossing.yml](facility/uncontrolled-pedestrian-crossing.yml) | facility | Uncontrolled pedestrian crossing | 8 | 3v / 2i / 0o | — | 38 |
+| [bhuiyan-2023-melbourne-tram-incidents.yml](finding/bhuiyan-2023-melbourne-tram-incidents.yml) | finding | Bhuiyan et al. 2023 — Melbourne riders mostly skid on tram track, but hospitals mostly see wedged wheels | 5 | 9v / 1i / 0o | 0v / 2i / 0o | 41 |
 | [bottleneck-specific-flow-experiments.yml](finding/bottleneck-specific-flow-experiments.yml) | finding | Seyfried et al. — bottleneck flow grows linearly with width | 6 | 11v / 3i / 0o | — | 48 |
 | [elvik-bjornskau-2017-sin-meta-analysis.yml](finding/elvik-bjornskau-2017-sin-meta-analysis.yml) | finding | Elvik & Bjørnskau 2017 — accidents rise with about the square root of walking and cycling volume | 4 | 10v / 2i / 0o | 0v / 1i / 1o | 42 |
 | [elvik-goel-2019-sin-meta-analysis.yml](finding/elvik-goel-2019-sin-meta-analysis.yml) | finding | Elvik & Goel 2019 — the safety-in-numbers exponent is near 0.4 but varies widely and unexplained | 4 | 12v / 2i / 0o | 0v / 1i / 1o | 42 |
@@ -115,7 +117,8 @@ Sorted by: kind, then alphabetically.
 | [sugiyama-2008-jam-without-bottleneck.yml](finding/sugiyama-2008-jam-without-bottleneck.yml) | finding | Sugiyama et al. 2008 — 22 cars on a 230 m ring formed a jam with no bottleneck, travelling backward at about 20 km/h | 5 | 5v / 1i / 0o | 0v / 2i / 0o | 34 |
 | [tefft-impact-speed-fatality-risk.yml](finding/tefft-impact-speed-fatality-risk.yml) | finding | Tefft — pedestrian fatality risk by impact speed | 6 | 5v / 2i / 1o | 0v / 1i / 0o | 47 |
 | [teschke-2012-cycle-track-injury-risk.yml](finding/teschke-2012-cycle-track-injury-risk.yml) | finding | Teschke et al. 2012 — cycle tracks carried about one ninth the injury risk of major streets with parked cars | 5 | 6v / 2i / 0o | 0v / 1i / 0o | 44 |
-| [teschke-2012-streetcar-track-injury-risk.yml](finding/teschke-2012-streetcar-track-injury-risk.yml) | finding | Teschke et al. 2012 — streetcar or train tracks tripled the odds of cyclist injury | 5 | 4v / 1i / 2o | 0v / 0i / 1o | 37 |
+| [teschke-2012-streetcar-track-injury-risk.yml](finding/teschke-2012-streetcar-track-injury-risk.yml) | finding | Teschke et al. 2012 — streetcar or train tracks tripled the odds of cyclist injury | 6 | 4v / 2i / 1o | 0v / 1i / 0o | 41 |
+| [teschke-2016-track-crash-circumstances.yml](finding/teschke-2016-track-crash-circumstances.yml) | finding | Teschke et al. 2016 — 85 % of Toronto cyclists' track crashes were tyres caught in the flangeway | 5 | 10v / 2i / 1o | 0v / 2i / 0o | 47 |
 | [tti-0-4365-4-turn-speed-radius.yml](finding/tti-0-4365-4-turn-speed-radius.yml) | finding | Fitzpatrick and Schneider 2005 — right-turn speed rises with corner radius | 5 | 6v / 1i / 0o | 0v / 1i / 0o | 36 |
 | [tti-1769-3-lane-width-speed.yml](finding/tti-1769-3-lane-width-speed.yml) | finding | Fitzpatrick et al. 2000 — lane width predicts arterial speed only when posted speed is left out | 5 | 3v / 1i / 0o | 0v / 0i / 1o | 38 |
 | [tyrrell-2004-pedestrians-overestimate-visibility.yml](finding/tyrrell-2004-pedestrians-overestimate-visibility.yml) | finding | Tyrrell et al. 2004 — pedestrians overestimate how visible they are at night | 3 | 2v / 1i / 1o | 0v / 1i / 0o | 24 |
@@ -136,6 +139,7 @@ Sorted by: kind, then alphabetically.
 | [multiple-threat-conflict.yml](interaction/multiple-threat-conflict.yml) | interaction | Multiple-threat conflict | 4 | 1v / 2i / 0o | — | 24 |
 | [stop-go-rear-end-conflict.yml](interaction/stop-go-rear-end-conflict.yml) | interaction | Rear-end conflict between a stopping and a proceeding driver at yellow | 9 | 6v / 2i / 1o | — | 51 |
 | [turning-vehicle-pedestrian-conflict.yml](interaction/turning-vehicle-pedestrian-conflict.yml) | interaction | Turning vehicle–pedestrian conflict | 5 | 0v / 4i / 0o | — | 23 |
+| [australia.yml](jurisdiction/australia.yml) | jurisdiction | Australia | 2 | 2v / 1i / 0o | — | 17 |
 | [canada.yml](jurisdiction/canada.yml) | jurisdiction | Canada | 2 | 2v / 1i / 0o | — | 16 |
 | [germany.yml](jurisdiction/germany.yml) | jurisdiction | Germany | 2 | 1v / 1i / 0o | — | 15 |
 | [hungary.yml](jurisdiction/hungary.yml) | jurisdiction | Hungary | 2 | 1v / 1i / 0o | — | 15 |
@@ -162,7 +166,8 @@ Sorted by: kind, then alphabetically.
 | [marked-crosswalk-multiple-threat.yml](mechanism/marked-crosswalk-multiple-threat.yml) | mechanism | Marking alone on a multilane road sets up multiple-threat crashes | 6 | 4v / 4i / 0o | 0v / 3i / 0o | 44 |
 | [pedestrian-head-start.yml](mechanism/pedestrian-head-start.yml) | mechanism | A pedestrian head start establishes priority over turning vehicles | 6 | 2v / 2i / 1o | — | 36 |
 | [physical-separation-lowers-cyclist-injury.yml](mechanism/physical-separation-lowers-cyclist-injury.yml) | mechanism | A physical barrier between cyclists and motor traffic lowers cyclist injury risk | 3 | 4v / 4i / 1o | — | 38 |
-| [rail-groove-wheel-capture.yml](mechanism/rail-groove-wheel-capture.yml) | mechanism | Rail grooves in the riding surface catch bicycle wheels | 3 | 1v / 2i / 2o | — | 26 |
+| [rail-groove-wheel-capture.yml](mechanism/rail-groove-wheel-capture.yml) | mechanism | Rail grooves in the riding surface catch bicycle wheels | 5 | 6v / 4i / 3o | — | 44 |
+| [rail-surface-slip.yml](mechanism/rail-surface-slip.yml) | mechanism | A bicycle tyre slips on the smooth steel of a rail head, especially when wet | 5 | 4v / 3i / 1o | — | 37 |
 | [raised-crosswalk-deflection.yml](mechanism/raised-crosswalk-deflection.yml) | mechanism | Raised crosswalk deflection slows and yields | 8 | 2v / 1i / 3o | — | 40 |
 | [red-indication-compels-yielding.yml](mechanism/red-indication-compels-yielding.yml) | mechanism | A red indication compels drivers to stop where a yield rule does not | 5 | 4v / 4i / 0o | — | 44 |
 | [refuge-island-two-stage-crossing.yml](mechanism/refuge-island-two-stage-crossing.yml) | mechanism | A refuge island halves the gap a pedestrian needs | 8 | 3v / 6i / 0o | 0v / 1i / 0o | 45 |
