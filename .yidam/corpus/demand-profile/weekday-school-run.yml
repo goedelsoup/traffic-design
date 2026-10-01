@@ -28,6 +28,14 @@ description: |
   the survey says cut recorded short walks, so the walk share may be understated against
   earlier years. [verified] Source: NTS0613 cover sheet. Shares elsewhere, where school travel
   is organised differently, are [open].
+  Crash records near schools follow the same two pulses, with more in the afternoon. At GB
+  collisions coded at a [school crossing patrol](../control-scheme/school-crossing-patrol.yml)
+  site in 2021–2025, 274 pedestrians were hurt between 07:00 and 09:59 and 324 between 15:00
+  and 17:59, out of 806. [verified] Source:
+  [STATS19 school crossing patrol sites](../../catalog/dft-stats19-2021-2025-school-crossing-patrol-sites.md).
+  The windows are three hours wide, so they cannot show the one-hour sharpness of the trip
+  pulse. [inference] The afternoon excess may reflect children leaving in looser groups than
+  they arrive, which no source here measures, so it is [open].
 properties:
   period: peak-hour
   arrival_pattern: pulsed
@@ -40,5 +48,9 @@ links:
     relationship: composed-of
   - target: ../../catalog/dft-nts-2025-school-trips.md
     relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-school-crossing-patrol-sites.md
+    relationship: cites
+  - target: ../control-scheme/school-crossing-patrol.yml
+    relationship: related-to
   - target: ../demand-profile.ont.yml
     relationship: instance-of

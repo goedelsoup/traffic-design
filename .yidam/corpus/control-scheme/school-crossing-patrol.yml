@@ -1,0 +1,57 @@
+class: control-scheme
+label: School crossing patrol
+description: |
+  A uniformed person who stops traffic with a hand-held sign so that people can cross, usually
+  children near a school at the start and end of the school day. It is a rule carried by a
+  person: it holds only while the patrol is present and the sign is shown. [inference]
+  In Great Britain the power is statutory. When a vehicle approaches a place where a person is
+  crossing or seeking to cross, "a school crossing patrol wearing a uniform approved by the
+  national authority shall have power, by exhibiting a prescribed sign, to require the person
+  driving or propelling the vehicle to stop it". [verified] The vehicle "shall not be put in
+  motion again so as to reach the place in question so long as the sign continues to be
+  exhibited", and failing to comply is an offence. [verified] Source:
+  [RTRA 1984 s. 28](../../catalog/rtra-1984-s28-school-crossings.md). The sign is "Diagram
+  605.3 School crossing patrol sign". [verified] Source:
+  [TSRGD 2016 Schedule 14](../../catalog/tsrgd-2016-schedule-14-pedestrian-crossings.md)
+  Part 2 item 24. The statutory text speaks of "a person", not a child, so the power is not
+  limited to children. [inference]
+  Police records mark the sites, not the patrols on duty. In Great Britain in 2021–2025, 1,995
+  collisions were coded at a school crossing patrol, and 806 pedestrians were hurt in them.
+  [verified] Of those pedestrians, 598 (74.2%) were hurt between 07:00 and 09:59 or between
+  15:00 and 17:59, against 47.3% at Zebra crossings. [inference] Children aged 15 or under were
+  48.8% of them, against 20.6% at Zebras, and 69 (8.6%) were hurt at weekends, against 18.7%.
+  [inference] Only 18 were hurt in August. [verified] Source:
+  [STATS19 school crossing patrol sites](../../catalog/dft-stats19-2021-2025-school-crossing-patrol-sites.md).
+  So these sites carry school-run traffic, as their name says. [inference] Whether a patrol was
+  on duty at each crash is not recorded, so the data cannot say how often a patrol fails to
+  protect a crossing child. [inference]
+  Most crashes there do not hurt a pedestrian. Of the 1,995 collisions, 1,223 had no
+  pedestrian casualty, and 969 of those involved two vehicles. [verified] Source: the same
+  tally. A rule that stops traffic suddenly in a stream may produce rear-end crashes.
+  [inference] That these are rear-end shunts is [open], since the tally did not read
+  the first point of impact.
+  Severity was no higher than at Zebras: 24.3% of pedestrians hurt at patrol sites were killed
+  or seriously injured, against 25.0% at Zebras. [verified] Source: the same tally. The
+  effect of a patrol on crash numbers, against the same site without one, is [open].
+properties:
+  control_type: stop-control
+  right_of_way: |
+    While the patrol shows the sign, drivers must stop before the crossing place and stay
+    stopped until the sign is withdrawn; the people crossing proceed. [verified] Source:
+    RTRA 1984 s. 28(2). When no patrol is present, the street's ordinary rules apply.
+    [inference]
+links:
+  - target: ../../catalog/rtra-1984-s28-school-crossings.md
+    relationship: cites
+  - target: ../../catalog/tsrgd-2016-schedule-14-pedestrian-crossings.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-school-crossing-patrol-sites.md
+    relationship: cites
+  - target: ../demand-profile/weekday-school-run.yml
+    relationship: related-to
+  - target: ../road-user-type/child-pedestrian.yml
+    relationship: related-to
+  - target: ../control-device/belisha-beacon.yml
+    relationship: related-to
+  - target: ../control-scheme.ont.yml
+    relationship: instance-of
