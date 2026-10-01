@@ -1,0 +1,54 @@
+class: scenario
+label: A city-centre footway through a Nordic winter
+description: |
+  An urban footway in a Nordic city, used by commuters on foot. Snow and ice lie on it on
+  some winter days and not on others. The question it poses is how many walkers will be
+  injured in falls, how that number varies between summer and winter and from day to day,
+  and how much winter maintenance can change it. The footway and its demand are supposed,
+  so the basis is hypothetical. [inference]
+properties:
+  prediction: |
+    Suppose 3,000 people each walk 0.5 km of the footway on an average day, 1,500 km a day.
+    The figures below are illustrations, not measurements. [inference]
+    Oslo's 2016 rates for women aged 25–34 were 13.47 injuries per million km walked in
+    winter (November to March) and 5.70 in summer. [verified] Source:
+    [Elvik & Bjørnskau 2019](../../catalog/elvik-2019-oslo-falls.md) §5. At 1,500 km a day,
+    those rates give about 0.020 injuries a day in winter, about one every 50 days. That is
+    about 3 over a 151-day winter, against about 1.8 over the 214 days from April to October.
+    [inference] One age and gender group stands in for a mixed crowd here. The paper reports
+    other groups only in figures that were not read numerically, so the mix effect is [open].
+    Single monthly cells carried standard errors of about 40%. [verified] Source: §3.
+    Day to day, snow sets the count. Finnish commuter slip injuries were 3.2 times as many on
+    days with at least 1 cm of snow cover as on days without, in Helsinki, and up to 5.5 times
+    elsewhere. [verified] Source: [Hippi & Kangas 2022](../../catalog/hippi-2022.md) §3.6.
+    Those are counts without exposure. [verified] So a snowy day's risk per walk is at least
+    as high as the ratio suggests, unless people walk more on snowy days. [inference] The
+    worst days come at temperatures near or just below freezing, often after a zero crossing
+    or fresh snow, not on the coldest days. [verified] Source: §§3.3–3.6. How large a share
+    of a winter's injuries falls on such days is [open].
+    These injuries happen without any vehicle. Road-crash statistics, which count only crashes
+    with a vehicle, will miss them. [verified] Source: Elvik & Bjørnskau, Introduction. In Oslo
+    such falls outnumbered pedestrians struck by vehicles about 30 to 1. [inference] (6,109
+    against 200 [verified].) A safety review of this footway that counts only collisions sees
+    a small fraction of its injuries. [inference]
+    Maintenance is the design lever. In the Oslo estimate, halving the occurrence of winter
+    surfaces cut injuries by at most about 23% for women and 15% for men, assuming no change in
+    how people walk. [verified] Source: §5. The authors call these the maximum possible
+    reductions, since walkers may walk more or less cautiously. [verified] Source: §5. Warnings
+    alone did not lower Finland's annual count over 2005–2022. [verified] Source:
+    [Ruuhela et al. 2025](../../catalog/ruuhela-2025.md) Results. What a given ploughing or
+    gritting standard achieves on a given footway is [open].
+  basis: hypothetical
+links:
+  - target: ../facility/urban-footway.yml
+    relationship: configures
+  - target: ../context/snow-and-ice-on-footways.yml
+    relationship: under
+  - target: ../../catalog/elvik-2019-oslo-falls.md
+    relationship: cites
+  - target: ../../catalog/hippi-2022.md
+    relationship: cites
+  - target: ../../catalog/ruuhela-2025.md
+    relationship: cites
+  - target: ../scenario.ont.yml
+    relationship: instance-of
