@@ -1,0 +1,44 @@
+class: vehicle-type
+label: Tram
+description: |
+  A rail vehicle that runs on [track in or beside the street](../design-element/streetcar-track.yml),
+  also called a streetcar or light-rail vehicle. It cannot steer around a pedestrian; it can
+  only brake. [inference] The paper read notes that trams, unlike trains, are not operated in
+  "a prevailingly separate, dedicated area". [verified] Source:
+  [Lopot et al. 2023](../../catalog/lopot-2023-tram-pedestrian-crash-tests.md) §4.
+
+  **Front-end shape.** A European technical report, CEN/TR 17420:2020, sets shape criteria
+  for new tram fronts. As the paper reports them, the foremost point of the floor plan should
+  be at most 350 mm above the top of the rail, and the front should lean back by at least 10°.
+  [verified] Source: §4, Fig. 11. The report itself was not read. [verified] The paper
+  describes the history as a move from near-vertical fronts with protruding couplers to
+  inclined fronts with a low-edged windscreen. [verified] Source: Abstract. `front_height`
+  is left unset, because 350 mm is a limit, not a measured tram. [inference]
+
+  **What a frontal strike does to the head, in a dummy.** In Prague, a standing Hybrid III
+  50th-percentile male dummy was struck once per condition by four tram types at 5–20 km/h.
+  [verified] Source: §5. In the primary impact, head injury criterion (HIC15) rose with speed
+  for every type and stayed below 300 in all 32 runs. The highest predicted probability of a
+  serious (AIS 3+) head injury was 0.09, for an older tram at 20 km/h. [verified] Source:
+  §6.1, Tables 2–5. Side-on, the older trams never touched the head. [verified] Source: §6.2.
+  The modern 15T scored HIC15 221.9 at 10 km/h frontal, against 48.8 for the modern 14T and
+  56.4 for the older T3R.PLF. [verified] Source: Table 3. The authors conclude that the
+  modern trams' stiffer windscreens made them likely to cause more serious head injuries.
+  [verified] Source: §8. That rests on one run per cell, so differences between types are not
+  tested. [inference]
+  The test leaves most of the harm out. Only the primary impact was scored, though the older
+  trams threw the dummy "violently forward" into a secondary impact. [verified] Source: §6.1.
+  The dummy is male, adult and standing still, and is validated only for frontal impact.
+  [verified] Source: §7.3. Being run over by the wheels is not tested. [verified] So these
+  numbers bound the first blow at low speed, not the death or injury risk of a tram strike.
+  [inference] How that risk changes above 20 km/h is [open].
+  A tram's driver is in the role of a [driver](../road-user-type/driver.yml): one person
+  controlling a vehicle that endangers others. [inference]
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: carries
+    claim_tag: inference
+  - target: ../../catalog/lopot-2023-tram-pedestrian-crash-tests.md
+    relationship: cites
+  - target: ../vehicle-type.ont.yml
+    relationship: instance-of
