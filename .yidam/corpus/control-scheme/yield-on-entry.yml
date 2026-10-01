@@ -9,6 +9,15 @@ description: |
   it, the guide counts no vehicle–pedestrian conflict in which the driver must also look for a
   gap at the same time. All 8 at a four-leg roundabout are "Uncontrolled with no driver gap
   seeking". [verified] Source: Exhibit 7.11.
+  The rule does not need a built island. At a
+  [mini-roundabout](../facility/mini-roundabout.yml) the island is a white circle of one to
+  four metres that larger vehicles drive over, and "Vehicles entering the junction must give
+  way to vehicles approaching from the right". [verified] Source:
+  [DfT/CSS mini-roundabout guidance](../../catalog/dft-css-2006-mini-roundabouts-good-practice.md)
+  §2.1. That is this rule mirrored for left-hand traffic. [inference] Without a kerbed island to deflect them, compliance rests on approach speed and on
+  drivers seeing circulating traffic. [inference] The guidance names the failure: cyclists
+  are "particularly vulnerable when circulating and entering vehicles fail to yield".
+  [verified] Source: §3.11.
 properties:
   control_type: yield-control
   right_of_way: |
@@ -19,5 +28,9 @@ links:
     relationship: communicated-by
   - target: ../../catalog/nchrp-1043.md
     relationship: cites
+  - target: ../../catalog/dft-css-2006-mini-roundabouts-good-practice.md
+    relationship: cites
+  - target: ../facility/mini-roundabout.yml
+    relationship: related-to
   - target: ../control-scheme.ont.yml
     relationship: instance-of

@@ -1,0 +1,60 @@
+class: facility
+label: Mini-roundabout
+description: |
+  A junction controlled by a painted circle rather than a built island. [inference] In the British
+  guidance, vehicles "circulate around a white, reflectorised, central circular road marking
+  (central island) of between one and four metres in diameter". The dome is "no more than
+  125mm", so it "can be driven over by larger vehicles". [verified] Source:
+  [DfT/CSS mini-roundabout guidance](../../catalog/dft-css-2006-mini-roundabouts-good-practice.md)
+  §2.1. Entering traffic gives way to traffic already circulating, as at a
+  [single-lane roundabout](single-lane-roundabout.yml), but within the footprint of an
+  ordinary junction. [inference] The guidance puts that traffic on the right: "Vehicles
+  entering the junction must give way to vehicles approaching from the right". [verified] Source: §2.1. The guidance counts about 5,000 in the UK.
+  [verified] Source: foreword.
+  It depends on low approach speeds. [inference] The guidance quotes the Traffic Signs Manual:
+  "Mini-roundabouts should only be used when all approaches are subject to a speed limit of 30mph
+  or less." It adds that they "should not be installed on high speed roads, i.e. 85th
+  percentile speed of 35 mph or more." [verified] Source: §3.6, note 7; §4.2.1. Where a
+  driver at the give-way line could see more than 30 m along the side road, "the speed
+  reducing effect of the mini-roundabout was significantly reduced." [verified] Source: §3.6.
+  So, unlike most junctions, a wider view of side traffic can make it less safe, because a
+  driver who sees the way is clear does not slow down. [inference]
+  The guidance's safety claims carry no source. [inference] It says a 3-arm mini-roundabout has a mean
+  accident rate "similar to that of priority T-junctions", and lower severity than "30 mph
+  T-junctions". [verified] Source: §2.4. It gives no numbers or reference. [verified]
+  British police data for 2021–2023 are consistent with the severity half. [inference] On urban 30 mph
+  roads, 17.7% of collisions at mini-roundabouts were fatal or serious, against 22.1% at
+  give-way T-junctions and 15.8% at roundabouts. [verified] Source:
+  [STATS19, urban 30 mph junction types](../../catalog/dft-stats19-2021-2023-urban-30mph-junction-types.md).
+  The data have no junction counts or traffic flows, so the rate half cannot be checked here.
+  [inference]
+  Who gets hurt differs too. [inference] Cyclists were 20.7% of casualties at mini-roundabouts, near the
+  22.0% at roundabouts and above the 17.4% at T-junctions. Pedestrians were 11.5%, between
+  the 8.0% at roundabouts and the 18.6% at T-junctions. [verified] Source: as above. The
+  guidance itself names the cyclist risk: "Cyclists are particularly vulnerable when
+  circulating and entering vehicles fail to yield". [verified] Where many cyclists used a
+  mini-roundabout, "at least three quarters of the accidents involved cyclists", and at least
+  two sites were replaced by signals. [verified] Source: §3.11, §4.2.7. So the same give-way that
+  slows cars is where cyclists are let down, when a driver does not yield. [inference] Whether a
+  mini-roundabout is safer for cyclists than the T-junction it replaces, per cyclist through
+  it, is [open].
+properties:
+  facility_type: roundabout
+  setting: urban
+links:
+  - target: ../control-scheme/yield-on-entry.yml
+    relationship: governed-by
+    claim_tag: verified
+  - target: ../design-element/central-island.yml
+    relationship: composed-of
+    claim_tag: inference
+  - target: single-lane-roundabout.yml
+    relationship: related-to
+  - target: ../road-user-type/cyclist.yml
+    relationship: related-to
+  - target: ../../catalog/dft-css-2006-mini-roundabouts-good-practice.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2023-urban-30mph-junction-types.md
+    relationship: cites
+  - target: ../facility.ont.yml
+    relationship: instance-of
