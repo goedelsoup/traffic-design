@@ -27,6 +27,17 @@ description: |
   authors read as "generalized caution rather than displaced speeding". [verified] Source:
   Results. Whether drivers slow for the whole street or only near the camera is therefore
   not established by a causal design. [inference]
+  The question of whole street or near the camera has a partial answer in
+  [work zones](../context/active-work-zone.yml). There a mobile radar and camera unit, with
+  signs 500 ft and 1000 ft ahead, fined speeds more than 11 mph over the limit. [verified]
+  Connected-car speeds through three freeway work zones of 3–10 mi showed the drop
+  concentrated within about a mile either side of the unit. Average compliance across the
+  zone rose by under 3 percentage points against the limit and by under 4 against the
+  tolerance. [verified] Source:
+  [Mathew et al. 2022](../../catalog/mathew-2022-work-zone-speed-enforcement.md) §3, §7,
+  Table 2. That points to a local effect around a mobile unit, not a zone-wide one.
+  [inference] The unit was signed, not hidden, and it was not fixed. [verified] Source: §3.
+  So the result need not carry over to New York's fixed cameras. [inference]
   Plates that are false, obscured or stolen escape it. A 2024 city audit estimated
   "$108 million in lost revenue" from this in the prior year. [verified] Source: Discussion.
 properties:
@@ -39,6 +50,8 @@ links:
   - target: ../control-device/speed-limit-sign.yml
     relationship: communicated-by
   - target: ../../catalog/stagoff-belfort-2025.md
+    relationship: cites
+  - target: ../../catalog/mathew-2022-work-zone-speed-enforcement.md
     relationship: cites
   - target: ../control-scheme.ont.yml
     relationship: instance-of
