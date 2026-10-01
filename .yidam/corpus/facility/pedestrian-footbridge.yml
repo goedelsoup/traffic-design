@@ -39,7 +39,11 @@ description: |
   [inference]
   The densities at which decks went unstable, around 1–2 ped/m², are far below crush
   densities, so a footbridge can become hazardous while the crowd on it still walks freely.
-  [inference] What crowd size a given footbridge can carry before it sways cannot be read
+  [inference] They are also at or below 1.75 P/m², the density at which
+  [Weidmann's speed–density function](../model/weidmann-speed-density-function.yml) puts
+  peak walking flow. [inference] So the walking capacity used to size a footway is not a
+  safe operating point for a long, light deck. [inference] See
+  [a festival crowd dispersing over a footbridge](../scenario/festival-crowd-dispersing-over-a-footbridge.yml). What crowd size a given footbridge can carry before it sways cannot be read
   from its width or level of service; it needs the bridge's damping and the walkers'
   σ̄, and how σ̄ varies with crowd density and walking speed is [open] in the source read.
 properties:
@@ -55,5 +59,8 @@ links:
     claim_tag: inference
   - target: ../../catalog/belykh-2021-millennium-bridge-instability.md
     relationship: cites
+  - target: ../model/weidmann-speed-density-function.yml
+    relationship: related-to
+    claim_tag: inference
   - target: ../facility.ont.yml
     relationship: instance-of
