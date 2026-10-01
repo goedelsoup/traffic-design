@@ -1,0 +1,49 @@
+class: design-standard
+label: MUTCD 2009 pedestrian hybrid beacon
+description: |
+  The 2009 MUTCD added the pedestrian hybrid beacon, which FHWA's HAWK study calls "similar to
+  the HAWK" developed in Tucson. [verified] Source:
+  [FHWA-HRT-10-042](../../catalog/fitzpatrick-park-2010.md) p. 4. Using one is optional: it
+  "may be considered" where signal warrants are not met, or are met but no signal is installed
+  (Option). If used, it "shall only be installed at a marked crosswalk", with signs and markings, a stop line, pedestrian signal heads at each end and pedestrian
+  actuation (Standard). [verified] Source: [MUTCD 2009](../../catalog/mutcd-2009.md) §4F.01
+  ¶02–03, §4F.02 ¶03.
+  Its face is one yellow centred below two red indications. It stays dark between calls. On a
+  call it shows flashing yellow, then steady yellow, then steady red while pedestrians see
+  WALK, then alternating flashing red during the clearance interval, then dark again
+  (Standard). [verified] Source: §4F.02 ¶02, §4F.03 ¶01–03. The steady yellow "should" last
+  3–6 s; the flashing yellow is left to engineering judgment (Guidance). [verified] Source:
+  §4F.03 ¶05–07.
+  Whether one is needed "should" be judged from major-street hourly volume against hourly
+  pedestrian crossings, read on curves for crosswalk length, separately for speeds up to and
+  over 35 mph (Guidance). [verified] Source: §4F.01 ¶06–08. The curves themselves are images
+  and were not read. [verified] The beacon "should" be at least 100 ft from STOP- or
+  YIELD-controlled side streets (Guidance). [verified] Source: §4F.02 ¶04. The Tucson HAWKs
+  whose crash record supported the device were all at such side streets.
+  [verified] Source: [FHWA-HRT-10-042](../../catalog/fitzpatrick-park-2010.md) p. 4. So the
+  standard steers the device away from the setting in which its safety effect was measured.
+  [inference]
+  The clearance interval inherits the pedestrian signal timing of Chapter 4E, which "should" use
+  3.5 ft/s. [inference] See [the walking-speed standard](mutcd-pedestrian-walking-speed.yml).
+  This edition is superseded by the 11th; the 11th edition's beacon chapter was not read, so
+  what changed is [open].
+properties:
+  document: Manual on Uniform Traffic Control Devices, 2009 edition
+  clause: Chapter 4F, Sections 4F.01–4F.03
+  force: permissive
+links:
+  - target: ../control-scheme/pedestrian-actuated-red-indication.yml
+    relationship: prescribes
+  - target: ../design-parameter/yellow-change-interval.yml
+    relationship: prescribes
+  - target: ../human-factor/walking-speed.yml
+    relationship: assumes
+    claim_tag: inference
+  - target: ../jurisdiction/united-states.yml
+    relationship: applies-in
+  - target: ../../catalog/mutcd-2009.md
+    relationship: cites
+  - target: ../../catalog/fitzpatrick-park-2010.md
+    relationship: cites
+  - target: ../design-standard.ont.yml
+    relationship: instance-of
