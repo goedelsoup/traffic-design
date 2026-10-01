@@ -36,6 +36,17 @@ description: |
   aligned is [open]. The paper also has internal errors: Table 1's speed labels, the crossing
   times and the collision ranges are misprinted (see the catalog entry). [verified] No design
   value is recorded, because no source read gives one. [verified]
+  The judgement is not only visual. In a virtual-reality test, 50 older adults sat 1 m from a
+  road edge and pressed a button when a car or truck, seen and/or heard for 3 s and then
+  hidden, would reach them. [verified] Source:
+  [DeLucia et al. 2025](../../catalog/delucia-2025-amd-ttc.md) Method. Error was highest from
+  sound alone and lowest from sight alone, and adding sound to sight did not reduce it.
+  [verified] A vehicle 15 dB louder was judged to arrive sooner. [verified] Source: Results.
+  So, judged by ear, loudness stands in for nearness. [inference] Those with macular
+  degeneration in both eyes were as accurate on average as those with normal vision, but
+  more variable; see [pedestrian with low vision](../road-user-type/pedestrian-with-low-vision.yml).
+  [verified] Source: Results. This test measured judged arrival, not crossing, with one
+  vehicle and no other traffic. [verified] Source: Discussion.
 properties:
   factor_kind: perceptual
   unit: s
@@ -45,6 +56,8 @@ links:
   - target: ../behavior/pedestrian-gap-acceptance.yml
     relationship: constrains
   - target: ../../catalog/stafford-2022.md
+    relationship: cites
+  - target: ../../catalog/delucia-2025-amd-ttc.md
     relationship: cites
   - target: ../human-factor.ont.yml
     relationship: instance-of

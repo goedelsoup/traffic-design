@@ -1,0 +1,48 @@
+class: road-user-type
+label: Pedestrian with low vision
+description: |
+  A [pedestrian](pedestrian.yml) whose sight is impaired but not lost, who still uses what
+  vision remains to judge traffic. The study read took older adults with age-related macular
+  degeneration in both eyes, a disease that damages central vision. [verified] Source:
+  [DeLucia et al. 2025](../../catalog/delucia-2025-amd-ttc.md) Method, Participants.
+  Like any pedestrian, they are unprotected. [inference] What the role may add is a
+  different way of judging when a vehicle will arrive. [inference]
+  In virtual reality, 25 people with the disease (one later excluded) and 25 with normal
+  vision judged when a car
+  or truck, seen and/or heard for 3 s from 1 m off the road edge, would reach them.
+  [verified] Source: Method; Results. Their mean absolute error did not differ by group
+  (p = .224). [verified] Source: Results. Across sight, sound and both, the low-vision group's
+  judgements were more variable from trial to trial, with a mean SD of 1.03 s against 0.81 s
+  (p = .045). [verified] Source: Results. With sight only, they leaned more on distance and
+  the vehicle's apparent size, a small effect. [verified] Source: Abstract. So on this test
+  they were about as accurate on average, by partly different cues, and less consistent.
+  [inference] The paper's abstract confines the extra variability to the audiovisual
+  condition, which does not fit the combined result; see the catalog entry. [verified]
+  Sound did not let them do better. Adding sound to sight gave no gain in either group, and
+  error was highest from sound alone. [verified] Source: Results. A vehicle 15 dB louder was
+  judged to arrive sooner. [verified] Source: Results. A quieter vehicle may therefore seem
+  later than it is to anyone judging by ear. [inference] How much that matters for a
+  low-vision pedestrian and a quiet electric car was not tested. [open]
+  The sample is the milder end of the condition. Those who needed a sighted guide or a dog
+  were not eligible. Mean better-eye acuity was 20/37, and some participants saw as well as
+  the controls. [verified] Source: Method; Discussion. The low-vision group was ten years
+  older and heard less well. [verified] Source: Limitations. Their measured walking speed
+  averaged 0.997 m/s against 1.179 m/s, but the paper does not test that difference.
+  [verified] Source: Table 1. The six with the most severe foveal damage differed most in
+  their cues, but six is too few to say. [verified] Source: Discussion. How people with
+  severe loss, who rely on hearing, a cane or a dog, judge traffic is [open] here, as is
+  any crash rate for the role. [open]
+properties:
+  protection: unprotected
+links:
+  - target: ../human-factor/time-to-arrival-judgement.yml
+    relationship: constrained-by
+    claim_tag: verified
+    source: delucia-2025-amd-ttc
+  - target: ../human-factor/walking-speed.yml
+    relationship: constrained-by
+    claim_tag: inference
+  - target: ../../catalog/delucia-2025-amd-ttc.md
+    relationship: cites
+  - target: ../road-user-type.ont.yml
+    relationship: instance-of
