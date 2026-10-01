@@ -1,13 +1,13 @@
 ---
 name: Manual for Streets (2007)
-description: UK Department for Transport / CLG guidance on residential street design; Sections 7.4–7.5 read, on speed-influencing features and stopping sight distance, and §6.3.22–23 on footway width.
+description: UK Department for Transport / CLG guidance on residential street design; Sections 7.4–7.8 read, on speed-influencing features, stopping sight distance and junction visibility splays, and §6.3.22–23 on footway width.
 type: standard
 obtained: true
 retrieved: 2026-09-30
 location:
   - kind: url
     value: https://assets.publishing.service.gov.uk/media/5a7e0035ed915d74e6223743/pdfmanforstreets.pdf
-    description: full PDF from GOV.UK (Sections 7.4–7.6 read)
+    description: full PDF from GOV.UK (Sections 7.4–7.8 and 6.3.22–23 read)
 ---
 
 Department for Transport and Communities and Local Government, *Manual for Streets*. London:
@@ -57,4 +57,42 @@ Thomas Telford Publishing, 2007.
   - Neither paragraph gives a flow at which more than 2 m is needed, and neither cites an
     observation of people stepping into the carriageway.
 
-Not read: the rest of the manual, and TRL Reports 332 and 661 themselves.
+- §7.5, Table 7.1 (p. 91, read later), "Derived SSDs for streets (figures rounded)": at 30,
+  40 and 48 km/h the SSD is 20, 31 and 40 m, and "SSD adjusted for bonnet length" is 23, 33
+  and 43 m. At 60 km/h they are 56 and 59 m.
+- §7.6.3 (p. 91): eye height "is assumed to range from 1.05 m (for car drivers) to 2 m (for
+  lorry drivers)", and drivers "need to be able to see obstructions 2 m high down to a point
+  600 mm above the carriageway", to "ensure small children can be seen".
+- §7.7, visibility splays at junctions (p. 92, read later).
+  - §7.7.2: the X distance is measured back along the minor arm "from the ‘give way’ line (or
+    an imaginary ‘give way’ line if no such markings are provided)".
+  - §7.7.3: the Y distance "represents the distance that a driver who is about to exit from
+    the minor arm can see to his left and right along the main alignment", measured "along the
+    nearside kerb line of the main arm".
+  - §7.7.6: "An X distance of 2.4 m should normally be used in most built-up situations, as
+    this represents a reasonable maximum distance between the front of the car and the
+    driver’s eye."
+  - §7.7.7: "A minimum figure of 2 m may be considered in some very lightly-trafficked and
+    slow-speed situations", though "the front of some vehicles will protrude slightly into the
+    running carriageway of the major arm".
+  - §7.7.8: "Using an X distance in excess of 2.4 m is not generally required in built-up
+    areas."
+  - §7.7.9: "Longer X distances enable drivers to look for gaps as they approach the junction.
+    This increases junction capacity for the minor arm, and so may be justified in some
+    circumstances, but it also increases the possibility that drivers on the minor approach
+    will fail to take account of other road users, particularly pedestrians and cyclists.
+    Longer X distances may also result in more shunt accidents on the minor arm." It goes on
+    that TRL Report No. 184 "found that accident risk increased with greater minor-road sight
+    distance". The
+    footnote gives Summersgill, Kennedy and Baynes (1996), *Accidents at Three-arm Priority
+    Junctions on Urban Single-carriageway Roads*.
+  - §7.7.10: "The Y distance should be based on values for SSD (Table 7.1)."
+- §7.8 (p. 94, read later).
+  - §7.8.3: "The absence of wide visibility splays at private driveways will encourage drivers
+    to emerge more cautiously."
+  - §7.8.5: "Parking in visibility splays in built-up areas is quite common, yet it does not
+    appear to create significant problems in practice."
+  - Neither §7.7.9 nor §7.8.3 nor §7.8.5 gives counts or a study design; §7.8.3 and §7.8.5
+    cite nothing.
+
+Not read: the rest of the manual, and TRL Reports 184, 332 and 661 themselves.
