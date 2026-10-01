@@ -23,7 +23,7 @@ Sorted by: kind, then alphabetically.
 | [car-following.yml](behavior/car-following.yml) | behavior | Car following | 6 | 4v / 2i / 1o | 0v / 1i / 0o | 35 |
 | [child-school-route-choice.yml](behavior/child-school-route-choice.yml) | behavior | Child school route choice | 5 | 6v / 5i / 1o | 0v / 1i / 0o | 38 |
 | [crossing-location-choice.yml](behavior/crossing-location-choice.yml) | behavior | Crossing-location choice | 9 | 5v / 8i / 1o | 2v / 1i / 0o | 55 |
-| [crowd-spacing.yml](behavior/crowd-spacing.yml) | behavior | Interpersonal spacing in crowds | 6 | 4v / 3i / 0o | — | 32 |
+| [crowd-spacing.yml](behavior/crowd-spacing.yml) | behavior | Interpersonal spacing in crowds | 8 | 5v / 3i / 0o | — | 41 |
 | [cyclist-red-light-running.yml](behavior/cyclist-red-light-running.yml) | behavior | Cyclist running a red light | 6 | 11v / 6i / 3o | 0v / 1i / 0o | 56 |
 | [driver-phone-use.yml](behavior/driver-phone-use.yml) | behavior | Driver phone use while driving | 3 | 10v / 4i / 2o | 1v / 0i / 0o | 41 |
 | [driver-yielding.yml](behavior/driver-yielding.yml) | behavior | Driver yielding to pedestrians | 5 | 4v / 3i / 0o | — | 31 |
@@ -256,6 +256,7 @@ Sorted by: kind, then alphabetically.
 | [free-flow-speed-distribution.yml](flow-phenomenon/free-flow-speed-distribution.yml) | flow-phenomenon | Free-flow speed distribution on a street | 2 | 0v / 2i / 1o | — | 17 |
 | [pedestrian-counterflow-lanes.yml](flow-phenomenon/pedestrian-counterflow-lanes.yml) | flow-phenomenon | Lane formation and capacity loss in pedestrian counterflow | 5 | 15v / 7i / 3o | 0v / 1i / 0o | 70 |
 | [pedestrian-merge-congestion.yml](flow-phenomenon/pedestrian-merge-congestion.yml) | flow-phenomenon | Congestion before a pedestrian merge | 4 | 11v / 7i / 2o | 0v / 1i / 0o | 53 |
+| [pedestrian-social-group-formation.yml](flow-phenomenon/pedestrian-social-group-formation.yml) | flow-phenomenon | Social-group walking formations | 9 | 6v / 8i / 1o | — | 57 |
 | [pedestrian-speed-density-relation.yml](flow-phenomenon/pedestrian-speed-density-relation.yml) | flow-phenomenon | Pedestrian fundamental diagram | 11 | 15v / 7i / 2o | 0v / 1i / 0o | 90 |
 | [platoon-dispersion.yml](flow-phenomenon/platoon-dispersion.yml) | flow-phenomenon | Platoon dispersion between signals | 6 | 8v / 4i / 2o | 0v / 3i / 0o | 48 |
 | [roundabout-entry-queue.yml](flow-phenomenon/roundabout-entry-queue.yml) | flow-phenomenon | Roundabout entry queue | 5 | 3v / 1i / 0o | — | 28 |

@@ -1,0 +1,57 @@
+class: flow-phenomenon
+label: Social-group walking formations
+description: |
+  Friends, couples and families walk together, and the shapes they keep change how a stream
+  of pedestrians moves. [inference] A model of a crowd as isolated walkers leaves this out.
+  [inference]
+
+  **How common.** On video of two public places in Toulouse, 55% of pedestrians were walking
+  in a group at low density, 0.03 ped/m², and 70% at moderate density, 0.25 ped/m², on a
+  Saturday shopping walkway. [verified] Source:
+  [Moussaïd et al. 2010](../../catalog/moussaid-2010-pedestrian-social-groups.md) Results,
+  Methods.
+
+  **Slower with size.** Walking speed fell linearly with group size, with fitted lines of
+  −0.04x + 1.26 m/s at low density and −0.08x + 1.24 m/s at moderate density. [verified]
+  Source: Results, Figure 2. Read from those lines, a person alone walks about 1.22 and
+  1.16 m/s, and a group of four about 1.10 and 0.92 m/s. [inference] So at moderate density a
+  group of four walks about a fifth slower than one person. [inference]
+
+  **Abreast, then bent.** At low density group members walked side by side, at 90° to the
+  direction of walking, about 0.8 m apart. [verified] Source: Results, Table 1. At moderate
+  density they closed to about 0.55 to 0.65 m, and groups of three and four bent forward into
+  V and U shapes. [verified] Source: Table 1. The authors' model reproduces the shapes, and
+  in it the communicating shape lowers crowd speed by an average of 17%. [verified] Source:
+  Discussion, Figure 6. That is a simulation, against an unclear baseline. [inference]
+
+  **What it means for a design.** Three people abreast at low density span about 1.6 m
+  between the outer two people's centres, before their own shoulders. [inference] On a footway
+  near the 2 m minimum in [footway clear width](../design-parameter/footway-clear-width.yml)
+  that leaves little room for anyone to pass, so the group slows the people behind it.
+  [inference] A group of four at 0.92 m/s is slower than the 1.07 m/s design value in
+  [walking speed](../human-factor/walking-speed.yml), used to time crossings. [inference] Those speeds
+  were measured on walkways, not on crossings. [verified] Source: Methods. How much groups
+  lower footway or crossing capacity in the field is [open] here; the paper gives no widths,
+  and each density comes from one site and day.
+properties:
+  scale: mesoscopic
+  medium: pedestrian
+links:
+  - target: ../behavior/crowd-spacing.yml
+    relationship: emerges-from
+  - target: ../demand-profile/high-street-retail-footfall.yml
+    relationship: driven-by
+  - target: pedestrian-speed-density-relation.yml
+    relationship: related-to
+  - target: pedestrian-counterflow-lanes.yml
+    relationship: related-to
+  - target: ../design-parameter/footway-clear-width.yml
+    relationship: related-to
+  - target: ../human-factor/walking-speed.yml
+    relationship: related-to
+  - target: ../context/mass-public-event.yml
+    relationship: related-to
+  - target: ../../catalog/moussaid-2010-pedestrian-social-groups.md
+    relationship: cites
+  - target: ../flow-phenomenon.ont.yml
+    relationship: instance-of
