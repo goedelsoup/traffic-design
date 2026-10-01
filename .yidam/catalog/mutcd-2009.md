@@ -1,6 +1,6 @@
 ---
-name: MUTCD 2009 edition, Chapters 4E and 4F, with Sections 2B.04–2B.09, 2B.54, 3B.18, 4D.04 and 4D.26
-description: The 2009 Manual on Uniform Traffic Control Devices, Chapter 4E (pedestrian control features) — pedestrian walking speeds for signal timing, countdown pedestrian signals and accessible pedestrian signals — Chapter 4F (pedestrian hybrid beacons), the turn-on-red provisions of Sections 2B.54 and 4D.04, the yellow change and red clearance provisions of Section 4D.26, and the crosswalk-marking provisions of Section 3B.18; superseded by the 11th edition.
+name: MUTCD 2009 edition, Chapters 4E and 4F, with Sections 2B.04–2B.09, 2B.54, 3B.18, 4C.05, 4D.04 and 4D.26
+description: The 2009 Manual on Uniform Traffic Control Devices, Chapter 4E (pedestrian control features) — pedestrian walking speeds for signal timing, countdown pedestrian signals and accessible pedestrian signals — Chapter 4F (pedestrian hybrid beacons), the turn-on-red provisions of Sections 2B.54 and 4D.04, the yellow change and red clearance provisions of Section 4D.26, the crosswalk-marking provisions of Section 3B.18, and the pedestrian volume signal warrant of Section 4C.05; superseded by the 11th edition.
 type: standard
 obtained: true
 retrieved: 2026-09-30
@@ -20,6 +20,9 @@ location:
   - kind: url
     value: https://mutcd.fhwa.dot.gov/htm/2009/part3/part3b.htm
     description: FHWA HTML of Chapter 3B (only Section 3B.18, crosswalk markings, read 2026-10-01; Figures 3B-17, 3B-19 and 3B-20 are images and were not read)
+  - kind: url
+    value: https://mutcd.fhwa.dot.gov/htm/2009/part4/part4c.htm
+    description: FHWA HTML of Chapter 4C (Section 4C.05, Warrant 4, read 2026-10-01, with the long descriptions of Figures 4C-5 and 4C-7 at fig4c_05_longdesc.htm and fig4c_07_longdesc.htm; Figures 4C-6 and 4C-8 were not read)
 ---
 
 Federal Highway Administration, *Manual on Uniform Traffic Control Devices*, 2009 edition,
@@ -231,3 +234,34 @@ No study of whether accessible signals change crossing outcomes is in this chapt
 - ¶13–15 (Option, Guidance): diagonal or longitudinal (high-visibility) lines 12–24 in wide,
   gaps 12–60 in, avoiding wheel paths, gap at most 2.5 times line width.
 - The section cites no study for the ¶09 thresholds.
+
+**Pedestrian volume signal warrant: Section 4C.05 (read 2026-10-01, ¶01–08):**
+- ¶01 (Support): the warrant "is intended for application where the traffic volume on a major
+  street is so heavy that pedestrians experience excessive delay in crossing the major
+  street."
+- ¶02 (Standard): the need for a signal "shall be considered" if an engineering study finds
+  either that, for each of any 4 hours of an average day, major-street vehicles per hour
+  (both approaches) against pedestrians per hour crossing the major street (all crossings)
+  fall above the curve of Figure 4C-5, or that for 1 hour (any four consecutive 15-minute
+  periods) the point falls above the curve of Figure 4C-7.
+- Figure 4C-5 (long description, "approximate" values): 400 vph with 400 pph, 500 with 350,
+  600 with 300, 700 with 225, 800 with 200, 900 with 150, 1000 with 125, and 107 pph from
+  1100 to 1400 vph; "107 pph applies as the lower threshold volume."
+- Figure 4C-7 (long description): 400 vph with 650 pph, 500 with 575, 600 with 500, 700 with
+  420, 800 with 375, 900 with 325, 1000 with 280, 1100 with 225, 1200 with 200, 1300 with
+  175, 1400 with 150, and 133 pph from 1500 to 1800 vph; "133 pph applies as the lower
+  threshold volume."
+- ¶03 (Option): where the speed limit or 85th-percentile speed exceeds 35 mph, or in an
+  isolated community under 10,000 population, the 70% Figures 4C-6 and 4C-8 may be used.
+- ¶04 (Standard): not applied where the nearest signal or STOP sign controlling the street
+  is less than 300 feet away, unless the new signal will not restrict progressive movement.
+- ¶05 (Standard): a signal installed under this warrant shall have pedestrian signal heads.
+- ¶06 (Guidance): at an intersection it should be traffic-actuated with pedestrian detection;
+  at a non-intersection crossing it should be pedestrian-actuated and at least 100 feet from
+  STOP- or YIELD-controlled side streets.
+- ¶07 (Option): the pedestrian criterion "may be reduced as much as 50 percent if the
+  15th-percentile crossing speed of pedestrians is less than 3.5 feet per second."
+- ¶08 (Option): a signal may not be needed if adjacent coordinated signals "consistently
+  provide gaps of adequate length for pedestrians to cross the street."
+- The section cites no study for the curves, and the long description of Figure 4C-7 heads
+  its table "Pedestrian Four-Hour Volume" although the figure is the peak-hour curve.

@@ -1,0 +1,57 @@
+class: design-standard
+label: MUTCD 2009 pedestrian volume signal warrant (Warrant 4)
+description: |
+  The test in the 2009 US traffic control device manual for whether pedestrian numbers alone
+  justify considering a traffic signal. Its stated purpose is the case where major-street
+  traffic is "so heavy that pedestrians experience excessive delay in crossing". [verified]
+  Source: [MUTCD 2009](../../catalog/mutcd-2009.md) §4C.05 ¶01.
+  The test pairs two hourly counts: vehicles on the major street, both directions, and
+  pedestrians crossing it, all crossings. [verified] A signal "shall be considered" when, in
+  each of any four hours of an average day, the pair plots above a curve, or when one peak
+  hour plots above a higher curve. [verified] Source: ¶02. The four-hour curve runs from 400
+  pedestrians an hour at 400 vehicles an hour to 200 at 800 and 125 at 1,000, with a floor
+  of 107 pedestrians an hour from 1,100 vehicles up. [verified] The peak-hour curve runs from
+  650 pedestrians at 400 vehicles to a floor of 133 from 1,500 vehicles up. [verified]
+  Source: long descriptions of Figures 4C-5 and 4C-7, which call the values approximate.
+  So the busier the road, the fewer pedestrians it takes, which fits the purpose of
+  limiting delay. [inference] Delay itself is never measured: the warrant counts people and
+  vehicles and uses the pair as its stand-in. [inference] The section cites no study
+  for either curve. [verified]
+  Meeting the warrant obliges a study, not a signal. [verified] Source: ¶02. A signal installed
+  under it must have pedestrian signal heads and should be traffic-actuated at an
+  intersection, or pedestrian-actuated at a midblock crossing. [verified] Source: ¶05–06. The
+  warrant does not apply within 300 feet of another signal or STOP sign controlling the
+  street, unless progression is unaffected. [verified] Source: ¶04. Where the major street is
+  faster than 35 mph, or the place is an isolated community under 10,000 people, 70% curves
+  may be used. [verified] Source: ¶03.
+  The pedestrian threshold may be cut by up to half where the 15th-percentile crossing speed
+  is below 3.5 ft/s, about 1.07 m/s. [verified] Source: ¶07. That is the same speed the manual
+  uses for pedestrian clearance time, so slow walkers lower the bar for a signal as well as
+  lengthening its clearance. [inference] See [walking speed](../human-factor/walking-speed.yml)
+  and the [clearance walking speed](mutcd-pedestrian-walking-speed.yml).
+  The thresholds are hourly and refer to "an average day". [verified] The 8-hour weekday
+  counts agencies take for signal timing span enough hours, but one day stands for the
+  average day only as well as the expansion error recorded in the
+  [daily pedestrian demand](../demand-profile/signalised-intersection-daily-pedestrians.yml)
+  profile allows. [inference] At the floor, four hours need at least 428 pedestrians
+  crossing, more than eight times the mean daily total at that profile's suburban Arizona
+  sites. [inference] Whether the 11th edition kept these curves was not read here. [open]
+properties:
+  document: Manual on Uniform Traffic Control Devices, 2009 edition (FHWA)
+  clause: Section 4C.05, Warrant 4, Pedestrian Volume
+  force: mandatory
+links:
+  - target: ../human-factor/walking-speed.yml
+    relationship: assumes
+    claim_tag: verified
+    source: mutcd-2009
+  - target: ../jurisdiction/united-states.yml
+    relationship: applies-in
+  - target: mutcd-pedestrian-walking-speed.yml
+    relationship: related-to
+  - target: ../demand-profile/signalised-intersection-daily-pedestrians.yml
+    relationship: related-to
+  - target: ../../catalog/mutcd-2009.md
+    relationship: cites
+  - target: ../design-standard.ont.yml
+    relationship: instance-of
