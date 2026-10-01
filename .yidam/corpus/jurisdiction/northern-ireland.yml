@@ -1,0 +1,59 @@
+class: jurisdiction
+label: Northern Ireland
+description: |
+  Northern Ireland, part of the [United Kingdom](united-kingdom.yml) whose injury collisions
+  are recorded by its own police service and published apart from Great Britain's. [verified] The DfT's
+  STATS19 files cover "road collisions in Great Britain". [verified] Source:
+  [PSNI collisions by speed limit](../../catalog/psni-2021-2025-northern-ireland-collisions-by-speed-limit.md).
+  So a GB finding in this corpus says nothing directly about Northern Ireland. [inference]
+
+  **What its data can and cannot show.** Since April 2010, junction detail, crossing
+  facilities, light, weather, road surface and the pedestrian's location and movement have
+  been recorded "for fatal and serious injury collisions only". [verified] Source: Data Guide
+  2025, p.12. In 2021–2025 those fields were blank for all 20,563 slight collisions. [verified]
+  So most GB analyses of where pedestrians were struck, such as
+  [crossing elsewhere](../interaction/vehicle-meets-pedestrian-crossing-elsewhere.yml), can be
+  repeated there only for the fatal and serious sixth of collisions. [inference]
+
+  **Where people die: the 60 mph road.** In 2021–2025, 8,382 of 24,646 injury collisions
+  had a 60 mph limit, and so did 182 of the 280 fatal ones. [verified] That is 34% of
+  collisions and 65% of fatal ones. In Great Britain the shares were 12% and 32%. [inference]
+  Of all 301 people killed in Northern Ireland, 200 died at 60 mph. [verified] Only 164
+  collisions were at 20 mph. [verified] That is 0.7%, against 17% in Great Britain.
+  [inference] The comparison
+  has no traffic or road length, so it shows a different road mix, not a higher risk on any
+  one road. [inference]
+
+  **Pedestrians.** Pedestrians were 2,904 of 38,396 casualties and 68 of the dead. [verified]
+  That is 7.6% of casualties, about half the GB share of 14.5%. [inference] But 27 of the 68
+  pedestrian deaths were at 60 mph, against 190 of 1,924 in Great Britain. [verified] That is
+  40% against 10%. [inference] Per pedestrian casualty, the fatal share at a given limit was
+  close in the two: at 60 mph 11.6% against 10.6%, and at 30 mph 1.4% against 1.5%.
+  [inference] So the difference is mostly where pedestrians are hit, not how badly at a given
+  limit. [inference] That fits [impact tolerance](../human-factor/pedestrian-impact-tolerance.yml)
+  falling with speed. [inference] A pedestrian on a [two-lane rural road](../facility/two-lane-rural-road.yml)
+  with no footway is the case this points to; footway provision is not in the data. [open]
+
+  **A puzzle.** At each of the 30 and 60 mph limits, a smaller share of Northern Ireland's
+  collisions were fatal than Great Britain's: 0.50% against 0.87%, and 2.2% against 3.8%.
+  [inference] Whether that reflects safer roads, or more slight collisions being reported, is
+  [open]. The guides were not compared on that. [verified] Source: the catalog entry's defects.
+properties:
+  level: subnational
+  drives_on: left
+links:
+  - target: united-kingdom.yml
+    relationship: related-to
+  - target: ../facility/two-lane-rural-road.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../human-factor/pedestrian-impact-tolerance.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../interaction/vehicle-meets-pedestrian-crossing-elsewhere.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/psni-2021-2025-northern-ireland-collisions-by-speed-limit.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

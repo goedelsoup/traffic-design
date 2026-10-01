@@ -332,12 +332,13 @@ Sorted by: kind, then alphabetically.
 | [japan.yml](jurisdiction/japan.yml) | jurisdiction | Japan | 2 | 1v / 1i / 0o | — | 15 |
 | [netherlands.yml](jurisdiction/netherlands.yml) | jurisdiction | Netherlands | 3 | 2v / 1i / 0o | — | 21 |
 | [new-york-city.yml](jurisdiction/new-york-city.yml) | jurisdiction | New York City | 10 | 4v / 4i / 1o | 0v / 1i / 0o | 51 |
+| [northern-ireland.yml](jurisdiction/northern-ireland.yml) | jurisdiction | Northern Ireland | 6 | 10v / 11i / 2o | 0v / 3i / 0o | 59 |
 | [norway.yml](jurisdiction/norway.yml) | jurisdiction | Norway | 2 | 2v / 1i / 0o | — | 16 |
 | [scotland.yml](jurisdiction/scotland.yml) | jurisdiction | Scotland | 9 | 9v / 4i / 2o | — | 53 |
 | [south-australia.yml](jurisdiction/south-australia.yml) | jurisdiction | South Australia | 3 | 2v / 0i / 0o | — | 20 |
 | [south-korea.yml](jurisdiction/south-korea.yml) | jurisdiction | South Korea | 2 | 2v / 2i / 0o | — | 21 |
 | [spain.yml](jurisdiction/spain.yml) | jurisdiction | Spain | 2 | 2v / 1i / 0o | — | 17 |
-| [united-kingdom.yml](jurisdiction/united-kingdom.yml) | jurisdiction | United Kingdom | 2 | 0v / 2i / 0o | — | 16 |
+| [united-kingdom.yml](jurisdiction/united-kingdom.yml) | jurisdiction | United Kingdom | 4 | 1v / 3i / 0o | — | 25 |
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 5 | 1v / 3i / 0o | — | 28 |
 | [victoria.yml](jurisdiction/victoria.yml) | jurisdiction | Victoria | 9 | 8v / 6i / 2o | 0v / 1i / 0o | 65 |
 | [wales.yml](jurisdiction/wales.yml) | jurisdiction | Wales | 6 | 5v / 6i / 1o | 1v / 0i / 0o | 39 |

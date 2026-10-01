@@ -6,11 +6,20 @@ description: |
   governs trunk roads. [inference] The two documents assume different driver and speed
   conditions for the same quantities, which makes the UK an internal case of standards
   disagreeing. [inference]
+  Its injury collision data are split too. The DfT's STATS19 files cover "road collisions in
+  Great Britain", and [Northern Ireland](northern-ireland.yml)'s police publish their own.
+  [verified] Source:
+  [PSNI collisions by speed limit](../../catalog/psni-2021-2025-northern-ireland-collisions-by-speed-limit.md).
+  So the GB tallies elsewhere in this corpus are not UK-wide. [inference]
 properties:
   level: national
   drives_on: left
 links:
   - target: ../design-standard/manual-for-streets-stopping-sight-distance.yml
     relationship: adopts
+  - target: northern-ireland.yml
+    relationship: related-to
+  - target: ../../catalog/psni-2021-2025-northern-ireland-collisions-by-speed-limit.md
+    relationship: cites
   - target: ../jurisdiction.ont.yml
     relationship: instance-of
