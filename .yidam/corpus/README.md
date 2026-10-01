@@ -312,6 +312,7 @@ Sorted by: kind, then alphabetically.
 | [crosswalk-crossing.yml](maneuver/crosswalk-crossing.yml) | maneuver | Crossing at a crosswalk | 5 | 0v / 3i / 0o | — | 22 |
 | [escalator-boarding.yml](maneuver/escalator-boarding.yml) | maneuver | Boarding an escalator | 3 | 8v / 7i / 3o | — | 45 |
 | [far-side-turn-across-oncoming.yml](maneuver/far-side-turn-across-oncoming.yml) | maneuver | Far-side turn across oncoming traffic | 4 | 7v / 5i / 2o | 1v / 1i / 0o | 46 |
+| [filtering-past-stationary-traffic.yml](maneuver/filtering-past-stationary-traffic.yml) | maneuver | Filtering past stationary traffic | 12 | 13v / 8i / 2o | 2v / 3i / 0o | 83 |
 | [freeway-lane-change.yml](maneuver/freeway-lane-change.yml) | maneuver | Freeway lane change | 5 | 7v / 6i / 2o | 2v / 1i / 0o | 47 |
 | [overtake-cyclist.yml](maneuver/overtake-cyclist.yml) | maneuver | Overtake a cyclist | 4 | 3v / 1i / 0o | — | 21 |
 | [proceed-through-on-yellow.yml](maneuver/proceed-through-on-yellow.yml) | maneuver | Proceeding through on yellow | 6 | 2v / 1i / 0o | — | 24 |
@@ -397,7 +398,7 @@ Sorted by: kind, then alphabetically.
 | [e-scooter-rider.yml](road-user-type/e-scooter-rider.yml) | road-user-type | E-scooter rider | 5 | 6v / 5i / 2o | — | 47 |
 | [horse-rider.yml](road-user-type/horse-rider.yml) | road-user-type | Horse rider or handler | 2 | 11v / 5i / 2o | — | 40 |
 | [motorcycle-delivery-rider.yml](road-user-type/motorcycle-delivery-rider.yml) | road-user-type | Motorcycle delivery rider | 4 | 9v / 6i / 3o | 1v / 0i / 0o | 51 |
-| [motorcyclist.yml](road-user-type/motorcyclist.yml) | road-user-type | Motorcyclist (rider of a motorized two-wheeler) | 6 | 6v / 5i / 3o | 0v / 1i / 0o | 46 |
+| [motorcyclist.yml](road-user-type/motorcyclist.yml) | road-user-type | Motorcyclist (rider of a motorized two-wheeler) | 8 | 8v / 5i / 3o | 0v / 1i / 0o | 57 |
 | [older-cyclist.yml](road-user-type/older-cyclist.yml) | road-user-type | Older cyclist | 6 | 7v / 7i / 1o | 0v / 3i / 0o | 44 |
 | [older-driver.yml](road-user-type/older-driver.yml) | road-user-type | Older driver | 12 | 12v / 9i / 1o | 0v / 2i / 0o | 80 |
 | [older-pedestrian.yml](road-user-type/older-pedestrian.yml) | road-user-type | Older pedestrian | 9 | 13v / 9i / 1o | 0v / 1i / 0o | 72 |
