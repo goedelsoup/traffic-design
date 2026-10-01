@@ -1,0 +1,40 @@
+class: road-user-type
+label: Horse rider or handler
+description: |
+  A person riding, leading or driving a horse on a public road. The role carries a second
+  mind: the horse can react to a passing vehicle on its own. [inference] Riders mostly use
+  roads to link off-road routes, according to the authors. [verified] Source:
+  [Pollard and Grewar 2020](../../catalog/pollard-grewar-2020-equestrian-road-safety.md) §4.1.2.
+  Of 4,107 road incidents reported to the British Horse Society from 2010 to 2020, 89.9%
+  involved a ridden horse and 74.4% happened in rural areas. [verified] The driver was
+  reported to have passed too close in 84.2% and to have been speeding in 40.1%. [verified] A
+  collision occurred in 20.9%, and where the struck area was given, 63.0% of collisions hit
+  the horse's rear. [verified] Source: §3, Table 1. So the typical collision is a vehicle
+  overtaking from behind, which makes passing the defining manoeuvre for this role, as it is
+  for the [cyclist](cyclist.yml). [inference] A rider or handler was killed in 21 incidents
+  and a horse in 130. [verified] Source: Table 1.
+  Within these incidents, close passing went with collision, and speed with the horse's
+  death. Against incidents with speeding alone, passing too close had 18.3 times the odds of
+  a collision (6.5–51.6). Perceived speeding raised the odds that the horse died by 2.3
+  (1.2–4.6). [verified] Source: Tables 2 and 3. These compare collisions with near-misses
+  that someone chose to report, so they are not risks per ride. [inference] Incidents with
+  neither speeding nor close passing also had 6.9 times the collision odds of speeding alone.
+  [verified] So the 18.3 partly reflects an unusual reference group. [inference]
+  Loose horses, with no rider or handler, had 75 times the odds of a fatal outcome.
+  [verified] Source: Table 3. Collisions were more likely on 20–40 mph roads than on 60 mph
+  roads (OR 1.9–3.2). [verified] Source: Table 2. Why lower-speed roads see more contact
+  is [open]: traffic volume and passing room were not recorded.
+  The Society advises drivers to pass "wide (2 m distance) and slow (maximum of 15 mph or
+  24 km/h)". [verified] Source: §2. No source read measures the clearance drivers actually
+  leave a horse, or how a horse reacts at a given gap and speed. [open]
+  High-visibility clothing was worn in 91.2% of incidents and went with lower collision odds
+  (OR 0.2). [verified] Source: Tables 1 and 2. Riders who wear it may also report more
+  near-misses, which alone would lower that ratio, so it does not show that the clothing
+  prevents collisions. [inference]
+properties:
+  protection: unprotected
+links:
+  - target: ../../catalog/pollard-grewar-2020-equestrian-road-safety.md
+    relationship: cites
+  - target: ../road-user-type.ont.yml
+    relationship: instance-of
