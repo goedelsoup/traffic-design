@@ -35,6 +35,14 @@ description: |
     failures to yield, and the video conflicts dropped a season later. [verified] Source:
     [Fyhri et al. 2017](../finding/fyhri-2017-seasonal-cyclist-overlooks.yml). This is
     self-reported, cyclists only, one city, and is not tested for walkers. [verified]
+  - The "see them more often" step has a candidate in
+    [driver attention to cyclists](../human-factor/driver-attention-to-cyclists.yml). A New
+    Zealand cohort found a higher crash rate in Auckland, where cycling is rarest relative to
+    driving, but the difference was not significant once all covariates were added: hazard
+    ratio 0.74 (0.52–1.06) for the rest of the country. [verified] Source:
+    [Tin Tin et al. 2014](../../catalog/tin-tin-2014.md), Table 3. Region stands in for many
+    things besides how often drivers see cyclists, so this does not isolate the pathway.
+    [inference]
   The walking volume itself is usually an estimate. At signalised intersections it is
   typically an 8-hour count expanded to a daily figure, and in Ontario that missed a year of
   continuous counts by a mean of 19–31% even with the region's own factors. [verified] Source:
@@ -69,6 +77,8 @@ links:
   - target: ../../catalog/fyhri-2017.md
     relationship: cites
   - target: ../../catalog/sobreira-hellinga-2025.md
+    relationship: cites
+  - target: ../../catalog/tin-tin-2014.md
     relationship: cites
   - target: ../mechanism.ont.yml
     relationship: instance-of

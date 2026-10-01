@@ -1,0 +1,61 @@
+class: human-factor
+label: Driver attention to cyclists
+description: |
+  How much of a driver's visual search goes to a cyclist, as distinct from how visible the
+  cyclist is. The literature separates physical conspicuity, "distinction of an object due to
+  its physical characteristics", from attention conspicuity, "distinction of an object based on
+  the observer's interest and experience". [verified] Source:
+  [Tin Tin et al. 2014](../../catalog/tin-tin-2014.md), Introduction. This node is about the
+  second, on the driver's side. It is cognitive: it concerns where search is directed, not
+  whether the eye could resolve the target. [inference]
+  In a driving simulator, 80 young UK drivers turned right out of a T-junction while a car,
+  motorcycle or pedal cycle approached at the same 15 mph. [verified] When the vehicle was far
+  (about 9 s away), drivers gave a smaller share of fixations and gaze to the side it came from
+  if it was a pedal cycle. When it was near or medium, they gave the pedal cycle more.
+  [verified] They also crossed the 20 m approach zone in 7.32 s with a near pedal cycle, against
+  10.32 s with a near car and 9.52 s with a near motorcycle. [verified] Four drivers had a near
+  crash (time to contact under 2 s) with a pedal cycle, one with a motorcycle and none with a
+  car, a difference the authors report as marginal (p = .074). [verified] Drivers who cycle
+  often searched no differently from those who do not. [verified] Source:
+  [Robbins & Chapman 2018](../../catalog/robbins-chapman-2018.md), Results and Discussion.
+  Because speed and distance were matched, the lower attention to far cycles is attributable
+  to the vehicle type itself. [inference] The authors' reading is that drivers judge a distant
+  cycle a lower threat and look away from it too soon. [verified] A cyclist travelling faster
+  than drivers expect, such as on an e-bike, would then be the case it fails. [inference]
+  A Stop sign raised attention to the approaching vehicle compared with a Give Way sign.
+  [verified] So a control that makes drivers stop gives search more time, which fits the
+  authors' citation of slower approaches improving search toward cycles. [inference] That
+  cited study was not read. [verified]
+  Making the cyclist easier to see may not fix this. In a New Zealand cohort of 2,590 cyclists
+  followed for a median 6.4 years, the most consistently conspicuous group, by self-reported
+  fluorescent clothing, lights and reflectors, had the same rate of crashes involving a motor
+  vehicle, with no detectable difference, as a group conspicuous only at night: fully adjusted hazard ratio 1.03 (0.68–1.54).
+  [verified] Crash risk was higher in Auckland, where people cycle least relative to driving.
+  Elsewhere the hazard ratio was 0.59 (0.42–0.82) adjusted for hours cycled, but 0.74
+  (0.52–1.06) once all covariates were added. [verified] Source: Tin Tin et al. 2014,
+  Table 3. The authors read the regional pattern as attention conspicuity, the
+  [safety-in-numbers](../mechanism/safety-in-numbers.yml) idea that drivers attend to cyclists
+  where cyclists are common. [verified] The region proxy also differs in traffic, speed and road
+  type, so that reading is not tested by the study. [inference]
+  The two sources disagree on one point. The cohort suggests experience of seeing cyclists
+  matters, and the simulator found that drivers' own cycling did not. [inference] They measure
+  different things: exposure to cyclists on the road against personal riding. [inference]
+  The evidence is thin. [inference] It is one simulator with one junction geometry and drivers
+  aged 19–45, and one cohort of sport-event entrants with self-reported aid use. [verified] Both
+  papers also print results as significant that their own statistics do not support (see the
+  catalog entries). [inference] No design value is recorded, because neither source gives one.
+  [verified] How attention to cyclists varies with traffic volume, age or speed is [open].
+properties:
+  factor_kind: cognitive
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: constrains
+  - target: ../behavior/gap-acceptance.yml
+    relationship: constrains
+    claim_tag: inference
+  - target: ../../catalog/robbins-chapman-2018.md
+    relationship: cites
+  - target: ../../catalog/tin-tin-2014.md
+    relationship: cites
+  - target: ../human-factor.ont.yml
+    relationship: instance-of

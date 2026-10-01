@@ -171,6 +171,7 @@ Sorted by: kind, then alphabetically.
 | [roundabout-entry-queue.yml](flow-phenomenon/roundabout-entry-queue.yml) | flow-phenomenon | Roundabout entry queue | 5 | 3v / 1i / 0o | — | 28 |
 | [stair-bottleneck-flow.yml](flow-phenomenon/stair-bottleneck-flow.yml) | flow-phenomenon | Bottleneck flow at an egress stair | 4 | 2v / 4i / 2o | — | 29 |
 | [stop-and-go-wave.yml](flow-phenomenon/stop-and-go-wave.yml) | flow-phenomenon | Stop-and-go wave (phantom jam) | 6 | 8v / 3i / 1o | — | 49 |
+| [driver-attention-to-cyclists.yml](human-factor/driver-attention-to-cyclists.yml) | human-factor | Driver attention to cyclists | 5 | 14v / 9i / 1o | 0v / 1i / 0o | 61 |
 | [pedestrian-distraction.yml](human-factor/pedestrian-distraction.yml) | human-factor | Pedestrian distraction (mobile device, music, conversation) | 4 | 6v / 2i / 0o | — | 35 |
 | [pedestrian-impact-tolerance.yml](human-factor/pedestrian-impact-tolerance.yml) | human-factor | Pedestrian impact tolerance | 2 | 0v / 2i / 0o | — | 16 |
 | [perception-reaction-time.yml](human-factor/perception-reaction-time.yml) | human-factor | Perception-reaction time | 8 | 4v / 5i / 0o | — | 53 |
@@ -222,7 +223,7 @@ Sorted by: kind, then alphabetically.
 | [refuge-island-two-stage-crossing.yml](mechanism/refuge-island-two-stage-crossing.yml) | mechanism | A refuge island halves the gap a pedestrian needs | 8 | 3v / 6i / 0o | 0v / 1i / 0o | 45 |
 | [roundabout-conflict-point-reduction.yml](mechanism/roundabout-conflict-point-reduction.yml) | mechanism | The central island removes high-speed-difference conflicts | 4 | 5v / 3i / 0o | — | 33 |
 | [roundabout-geometric-speed-control.yml](mechanism/roundabout-geometric-speed-control.yml) | mechanism | Entry geometry holds roundabout speeds down | 4 | 4v / 4i / 0o | — | 39 |
-| [safety-in-numbers.yml](mechanism/safety-in-numbers.yml) | mechanism | Safety in numbers — more walking and cycling, lower risk per walker or cyclist | 8 | 12v / 5i / 4o | 0v / 0i / 1o | 74 |
+| [safety-in-numbers.yml](mechanism/safety-in-numbers.yml) | mechanism | Safety in numbers — more walking and cycling, lower risk per walker or cyclist | 9 | 13v / 6i / 4o | 0v / 0i / 1o | 84 |
 | [separated-network-draws-micromobility-routes.yml](mechanism/separated-network-draws-micromobility-routes.yml) | mechanism | Separated bicycle infrastructure draws micromobility riders onto longer routes | 5 | 4v / 5i / 0o | — | 39 |
 | [single-vehicle-wave-damping.yml](mechanism/single-vehicle-wave-damping.yml) | mechanism | One vehicle holding a steady speed damps stop-and-go waves behind it | 7 | 8v / 2i / 1o | — | 51 |
 | [speed-recovery-between-devices.yml](mechanism/speed-recovery-between-devices.yml) | mechanism | Speed recovery between calming devices | 9 | 5v / 5i / 0o | — | 58 |
