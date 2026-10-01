@@ -204,7 +204,7 @@ Sorted by: kind, then alphabetically.
 | [entry-circulating-merge-conflict.yml](interaction/entry-circulating-merge-conflict.yml) | interaction | Entry–circulating merge conflict | 6 | 3v / 2i / 1o | — | 29 |
 | [motor-vehicle-overtaking-cyclist.yml](interaction/motor-vehicle-overtaking-cyclist.yml) | interaction | Motor vehicle overtaking a cyclist | 5 | 5v / 2i / 1o | — | 35 |
 | [multiple-threat-conflict.yml](interaction/multiple-threat-conflict.yml) | interaction | Multiple-threat conflict | 4 | 1v / 2i / 0o | — | 24 |
-| [right-turning-truck-vulnerable-user-conflict.yml](interaction/right-turning-truck-vulnerable-user-conflict.yml) | interaction | Right-turning truck–pedestrian or two-wheeler conflict | 6 | 8v / 4i / 1o | 3v / 1i / 0o | 54 |
+| [right-turning-truck-vulnerable-user-conflict.yml](interaction/right-turning-truck-vulnerable-user-conflict.yml) | interaction | Right-turning truck–pedestrian or two-wheeler conflict | 6 | 8v / 5i / 1o | 3v / 1i / 0o | 55 |
 | [stop-go-rear-end-conflict.yml](interaction/stop-go-rear-end-conflict.yml) | interaction | Rear-end conflict between a stopping and a proceeding driver at yellow | 9 | 6v / 2i / 1o | — | 51 |
 | [turning-vehicle-pedestrian-conflict.yml](interaction/turning-vehicle-pedestrian-conflict.yml) | interaction | Turning vehicle–pedestrian conflict | 6 | 1v / 5i / 1o | — | 31 |
 | [two-lane-overtaking.yml](interaction/two-lane-overtaking.yml) | interaction | Overtaking through the opposing lane on a two-lane road | 3 | 9v / 5i / 1o | 1v / 0i / 0o | 42 |
@@ -280,7 +280,7 @@ Sorted by: kind, then alphabetically.
 | [pedestrian-fatality-risk.yml](performance-measure/pedestrian-fatality-risk.yml) | performance-measure | Pedestrian fatality risk given a crash | 6 | 2v / 3i / 0o | 0v / 1i / 0o | 35 |
 | [pedestrian-mortality-rate.yml](performance-measure/pedestrian-mortality-rate.yml) | performance-measure | Pedestrian mortality rate per person-year | 2 | 1v / 2i / 0o | — | 22 |
 | [pedestrian-vehicle-crash-frequency.yml](performance-measure/pedestrian-vehicle-crash-frequency.yml) | performance-measure | Pedestrian–vehicle crash frequency | 4 | 1v / 2i / 0o | 0v / 1i / 0o | 26 |
-| [post-encroachment-time.yml](performance-measure/post-encroachment-time.yml) | performance-measure | Post-encroachment time | 4 | 3v / 2i / 1o | 0v / 1i / 0o | 32 |
+| [post-encroachment-time.yml](performance-measure/post-encroachment-time.yml) | performance-measure | Post-encroachment time | 5 | 4v / 3i / 1o | 0v / 1i / 0o | 38 |
 | [specific-flow.yml](performance-measure/specific-flow.yml) | performance-measure | Specific flow | 2 | 0v / 2i / 0o | — | 15 |
 | [stair-exit-flow.yml](performance-measure/stair-exit-flow.yml) | performance-measure | Stair exit flow | 3 | 2v / 1i / 0o | 0v / 1i / 0o | 21 |
 | [stair-travel-speed.yml](performance-measure/stair-travel-speed.yml) | performance-measure | Stair travel speed | 4 | 2v / 2i / 0o | 0v / 1i / 0o | 24 |
@@ -298,6 +298,7 @@ Sorted by: kind, then alphabetically.
 | [cyclists-at-german-zebra-crossing.yml](scenario/cyclists-at-german-zebra-crossing.yml) | scenario | Cyclists meeting pedestrians at a zebra crossing on a two-lane German street | 5 | 4v / 6i / 5o | — | 46 |
 | [freeway-lane-drop-in-rain.yml](scenario/freeway-lane-drop-in-rain.yml) | scenario | Freeway lane drop at the evening peak in rain | 11 | 5v / 11i / 1o | 0v / 1i / 0o | 70 |
 | [multilane-rrfb-crossing-at-night.yml](scenario/multilane-rrfb-crossing-at-night.yml) | scenario | Multilane uncontrolled crosswalk with an RRFB, after dark | 8 | 5v / 4i / 1o | — | 51 |
+| [near-side-truck-turn-at-signal.yml](scenario/near-side-truck-turn-at-signal.yml) | scenario | Large truck making the near-side turn at a signalized intersection in the peak | 5 | 6v / 6i / 1o | — | 44 |
 | [patna-midblock-mixed-traffic-crossing.yml](scenario/patna-midblock-mixed-traffic-crossing.yml) | scenario | Unsignalized mid-block crossing of a six-lane arterial in Indian mixed traffic | 6 | 6v / 11i / 2o | 0v / 1i / 0o | 59 |
 | [school-zone-camera-crossing.yml](scenario/school-zone-camera-crossing.yml) | scenario | Uncontrolled crossing on a school-zone street with a speed camera | 7 | 6v / 7i / 3o | — | 55 |
 | [signalized-intersection-evening-peak.yml](scenario/signalized-intersection-evening-peak.yml) | scenario | Signalized intersection in the evening peak after dark | 10 | 1v / 3i / 2o | — | 45 |
