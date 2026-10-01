@@ -192,9 +192,10 @@ Sorted by: kind, then alphabetically.
 | [single-file-bicycle-flow-breakdown.yml](flow-phenomenon/single-file-bicycle-flow-breakdown.yml) | flow-phenomenon | Single-file bicycle flow breakdown | 3 | 5v / 10i / 2o | 0v / 1i / 0o | 52 |
 | [stair-bottleneck-flow.yml](flow-phenomenon/stair-bottleneck-flow.yml) | flow-phenomenon | Bottleneck flow at an egress stair | 4 | 2v / 4i / 2o | — | 29 |
 | [stop-and-go-wave.yml](flow-phenomenon/stop-and-go-wave.yml) | flow-phenomenon | Stop-and-go wave (phantom jam) | 7 | 10v / 3i / 2o | — | 58 |
-| [alcohol-impairment.yml](human-factor/alcohol-impairment.yml) | human-factor | Alcohol impairment of lane keeping | 4 | 11v / 6i / 2o | 1v / 0i / 0o | 51 |
+| [alcohol-impairment.yml](human-factor/alcohol-impairment.yml) | human-factor | Alcohol impairment of lane keeping | 5 | 13v / 8i / 2o | 1v / 0i / 0o | 61 |
 | [child-pedestrian-crossing-skill.yml](human-factor/child-pedestrian-crossing-skill.yml) | human-factor | Child pedestrian road-crossing skill | 6 | 10v / 7i / 2o | — | 62 |
 | [driver-attention-to-cyclists.yml](human-factor/driver-attention-to-cyclists.yml) | human-factor | Driver attention to cyclists | 5 | 14v / 9i / 1o | 0v / 1i / 0o | 61 |
+| [driver-sleep-loss.yml](human-factor/driver-sleep-loss.yml) | human-factor | Driver sleep loss | 3 | 10v / 3i / 1o | 1v / 0i / 0o | 44 |
 | [pedestrian-distraction.yml](human-factor/pedestrian-distraction.yml) | human-factor | Pedestrian distraction (mobile device, music, conversation) | 4 | 6v / 2i / 0o | — | 35 |
 | [pedestrian-impact-tolerance.yml](human-factor/pedestrian-impact-tolerance.yml) | human-factor | Pedestrian impact tolerance | 2 | 0v / 2i / 0o | — | 16 |
 | [perception-reaction-time.yml](human-factor/perception-reaction-time.yml) | human-factor | Perception-reaction time | 8 | 4v / 5i / 0o | — | 53 |
