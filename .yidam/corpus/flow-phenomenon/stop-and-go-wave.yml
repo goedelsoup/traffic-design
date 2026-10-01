@@ -25,6 +25,12 @@ description: |
   On real roads, bottlenecks, lane changes and grades start most of these waves. The ring
   experiments show that the trigger is not their origin: in dense enough traffic, ordinary
   fluctuation suffices. [inference]
+  A wave also discharges less than a standing queue does. At a Dutch lane drop, the flow
+  downstream of a wave was 5,220–5,400 veh/h over three lanes, against 5,700–6,040 veh/h once
+  the jam settled into a standing queue at the bottleneck. [verified] Source:
+  [Yuan et al. 2017](../../catalog/yuan-2017.md) pp. 12–13. So a wave that reaches a
+  bottleneck costs throughput twice: in the wave itself, and in the lower
+  [capacity drop](bottleneck-capacity-drop.yml) outflow while it lasts. [inference]
 properties:
   scale: macroscopic
   medium: vehicular
@@ -36,6 +42,8 @@ links:
   - target: ../../catalog/stern-2018.md
     relationship: cites
   - target: ../../catalog/treiber-hennecke-helbing-2000.md
+    relationship: cites
+  - target: ../../catalog/yuan-2017.md
     relationship: cites
   - target: ../flow-phenomenon.ont.yml
     relationship: instance-of

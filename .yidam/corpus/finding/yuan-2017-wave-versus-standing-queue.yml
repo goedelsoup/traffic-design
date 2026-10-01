@@ -1,0 +1,44 @@
+class: finding
+label: Yuan et al. 2017 — at a Dutch four-to-three lane drop, a stop-and-go wave discharged 5,220–5,400 veh/h and a standing queue 5,700–6,040 veh/h
+description: |
+  On the northbound A4 near The Hague, the road narrows from four lanes to three. On two
+  afternoons in May 2009, one-minute loop-detector data recorded congestion of two kinds.
+  [verified] Downstream of a stop-and-go wave, the flow held for about 20 minutes "at
+  approximately 5400 veh/h on 18 May and 5220 veh/h on 28 May". When the wave reached the
+  lane drop, "the jam soon transforms into a standing queue and the outflow increases up to
+  6040 veh/h and 5700 veh/h respectively". [verified] Source:
+  [Yuan et al. 2017](../../catalog/yuan-2017.md) pp. 12–13.
+  On each day the wave's outflow was lower: by 640 veh/h (about 11%) on 18 May and by
+  480 veh/h (about 8%) on 28 May. [inference] Per lane of the three-lane section, the range
+  is about 1,740–2,010 veh/h. [inference]
+  The two days also differ from each other. The standing queue discharged 340 veh/h less on
+  28 May [inference], which the authors put down to drivers who "leave a larger gap than
+  necessary" that day. [verified]
+  In congestion the shoulder lane carried the least flow, about 23–30% of the total, because
+  its vehicles kept the largest spacing. [verified] Source: pp. 15–16.
+properties:
+  method: cross-sectional
+  effect_value: 5400
+  effect_unit: veh/h outflow over three lanes downstream of a stop-and-go wave on 18 May 2009, against 6,040 veh/h from a standing queue at the same lane drop (5,220 against 5,700 on 28 May)
+  conditions: |
+    One site, a four-to-three lane drop on the A4 northbound near Exit 8, the Netherlands.
+    Ten detector locations about 500 m apart; one-minute aggregates; two weekday afternoons,
+    18 and 28 May 2009. [verified] It is classed cross-sectional because the paper compares
+    states observed on the same road without any change to the road; there was no
+    intervention. [inference] Read from the accepted manuscript, without its Table 1 of
+    state values and without its figures. The pre-breakdown maximum flow is not given in the
+    text, so the drop against free-flow capacity is not computable here. [verified] Two days
+    at one site cannot show how general the gap between the two discharge rates is.
+    [inference]
+  standing: verified
+links:
+  - target: ../performance-measure/lane-throughput.yml
+    relationship: quantifies
+  - target: ../facility/freeway-lane-drop.yml
+    relationship: observed-at
+  - target: ../jurisdiction/netherlands.yml
+    relationship: observed-in
+  - target: ../../catalog/yuan-2017.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
