@@ -1,5 +1,5 @@
 ---
-name: MUTCD 2009 edition, Chapters 4E and 4F, with Sections 2B.54 and 4D.04
+name: MUTCD 2009 edition, Chapters 4E and 4F, with Sections 2B.04–2B.09, 2B.54 and 4D.04
 description: The 2009 Manual on Uniform Traffic Control Devices, Chapter 4E (pedestrian control features) — pedestrian walking speeds for signal timing, countdown pedestrian signals and accessible pedestrian signals — Chapter 4F (pedestrian hybrid beacons), and the turn-on-red provisions of Sections 2B.54 and 4D.04; superseded by the 11th edition.
 type: standard
 obtained: true
@@ -13,7 +13,7 @@ location:
     description: FHWA HTML of Chapter 4F (read 2026-10-01; Figures 4F-1 to 4F-3 are images and were not read)
   - kind: url
     value: https://mutcd.fhwa.dot.gov/htm/2009/part2/part2b.htm
-    description: FHWA HTML of Chapter 2B (only Section 2B.54 read, 2026-10-01; Figure 2B-27 is an image and was not read)
+    description: FHWA HTML of Chapter 2B (Section 2B.54 read 2026-10-01; Sections 2B.04–2B.09 read 2026-10-01; Figures 2B-1 and 2B-27 are images and were not read)
   - kind: url
     value: https://mutcd.fhwa.dot.gov/htm/2009/part4/part4d.htm
     description: FHWA HTML of Chapter 4D (only Section 4D.04 ¶03, the meanings of steady red indications, read 2026-10-01)
@@ -133,3 +133,47 @@ No study of whether accessible signals change crossing outcomes is in this chapt
   right-turn lane, and a RIGHT (LEFT) ON RED ARROW AFTER STOP sign where turns on a red arrow
   are permitted.
 - The section gives no threshold for "unacceptable" pedestrian conflicts.
+
+**STOP and YIELD control: Sections 2B.04–2B.09 (read 2026-10-01):**
+- 2B.04 ¶01 (Support): with no signs, the Uniform Vehicle Code rule is that a driver "must
+  yield the right-of-way to any vehicle or pedestrian already in the intersection", and of two
+  vehicles arriving together "the driver of the vehicle on the left" yields "to the vehicle on
+  the right".
+- 2B.04 ¶02 (Guidance): intersection control by engineering judgment, considering
+  "Vehicular, bicycle, and pedestrian traffic volumes on all approaches", approach number and
+  angle, speeds, sight distance and crash experience.
+- 2B.04 ¶04 (Guidance): YIELD or STOP should be considered at two minor streets with more than
+  three approaches where entering vehicles, bicycles and pedestrians average "more than 2,000
+  units per day", where sight lines do not allow the normal rule, or with "five or more crashes
+  that involve the failure to yield" in 3 years (or three in 2 years).
+- 2B.04 ¶05 (Guidance): "YIELD or STOP signs should not be used for speed control."
+- 2B.04 ¶07–09: control the lower-volume road in most cases; where volumes are similar,
+  considerations include "Controlling the direction that conflicts the most with established
+  pedestrian crossing activity or school walking routes".
+- 2B.05 ¶01–02 (Standard): where "a full stop is always required", a STOP sign (R1-1), an
+  octagon with white legend on red. ¶04–06: an ALL WAY plaque (R1-3P) where all approaches stop
+  and only then; "2-WAY, 3-WAY, 4-WAY" plaques "shall not be used".
+- 2B.06 ¶01 (Guidance): where a full stop is not always necessary, "consideration should first
+  be given to using less restrictive measures such as YIELD signs". ¶02: minor-street STOP
+  where through volume exceeds "6,000 vehicles per day", where view is restricted, or with
+  "three or more crashes" correctable by a STOP sign in 12 months (or five in 2 years).
+- 2B.07 ¶01 (Support): "Safety concerns associated with multi-way stops include pedestrians,
+  bicyclists, and all road users expecting other road users to stop. Multi-way stop control is
+  used where the volume of traffic on the intersecting roads is approximately equal."
+- 2B.07 ¶03–04 (Guidance): decide by engineering study; criteria: an interim measure where a
+  signal is justified; "Five or more reported crashes in a 12-month period" correctable by a
+  multi-way stop; major-street entering volume "at least 300 vehicles per hour for any 8 hours
+  of an average day" and minor-street "vehicular, pedestrian, and bicycle volume ... at least
+  200 units per hour for the same 8 hours, with an average delay to minor-street vehicular
+  traffic of at least 30 seconds per vehicle during the highest hour"; 70% of those volumes
+  where the major-street 85th-percentile speed exceeds 40 mph; or the crash and first two
+  volume criteria all met to 80%.
+- 2B.07 ¶05 (Option): other criteria include "The need to control vehicle/pedestrian
+  conflicts near locations that generate high pedestrian volumes".
+- 2B.08 ¶02 (Support): vehicles at a YIELD sign "need to slow down to a speed that is
+  reasonable for the existing conditions or stop when necessary".
+- 2B.09 ¶02–03 (Standard): YIELD signs at every roundabout entrance; otherwise "YIELD signs
+  shall not be placed on all of the approaches to an intersection".
+- None of these sections states who goes first when several vehicles stop at a multi-way stop;
+  that is left to state law, which was not read. The sections give no evidence for any of the
+  thresholds.
