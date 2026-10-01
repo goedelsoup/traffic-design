@@ -1,0 +1,69 @@
+class: control-scheme
+label: Protected left-turn phasing
+description: |
+  A signal phase in which drivers turning across the opposing traffic have a green arrow while
+  opposing traffic and the crossing pedestrians they would meet are held. In right-hand
+  traffic this is the left turn. [inference] Under protected-only phasing, that arrow is the
+  only time the turn may be made. Under protected/permissive phasing, an arrow comes before or
+  after a period in which drivers may turn on a green ball but must yield. [verified] Source:
+  [FHWA-HRT-18-044](../../catalog/fhwa-hrt-18-044.md) Ch. 1. Taking the turn out of the
+  permissive period removes the
+  [gap choice against oncoming traffic](../maneuver/far-side-turn-across-oncoming.yml) and the
+  conflict with pedestrians crossing on the same green. [inference]
+
+  **Crashes after conversion.** An Empirical Bayes before–after study gave protection to left
+  turns at 27 signals in Chicago, 7 in New York City and 114 in Toronto. Most were converted
+  from permissive-only to protected/permissive. [verified] Across all three cities, the
+  crash modification factors were:
+  - 0.942 for vehicle–vehicle injury crashes (SE 0.028), significant;
+  - 1.023 for all vehicle–vehicle crashes (SE 0.016), not significant;
+  - 1.091 for vehicle–pedestrian crashes (SE 0.066), not significant.
+  [verified] Source: Table 35. The pedestrian factor's 95% interval is about 0.96 to 1.22.
+  [inference] So the data cannot tell a small benefit to pedestrians from a moderate harm.
+  [inference] Only New York's sites, mostly protected-only and in a city that bans right turn
+  on red, pointed down for pedestrians: 0.718 (SE 0.196), on 7 sites. [verified] Source:
+  Table 33. The study pooled the two forms. [verified] A permissive period left in place keeps
+  the pedestrian conflict for part of every cycle, and that may be why the pooled result is
+  flat. [inference]
+
+  **Pedestrian volume.** Site by site, the pedestrian factor fell as the number of daily
+  crossings rose. The fitted curve drops below 1.0 at about 5,500 crossings a day. [verified]
+  Source: Figure 17, Table 36. On that curve, it is about 1.3 at 1,000 crossings a day and
+  about 0.8 at 20,000. [inference] The authors say this curve "should not be considered
+  robust", because no standard error could be put on it. [verified] For more pedestrian
+  crashes at quiet sites, they offer a guess they call "only speculative": pedestrians crossing
+  against the signal during the arrow, or drivers turning fast as the arrow ends. [verified]
+  Source: p.60. Neither is observed. [open]
+
+  **For a design.** The evidence favours protection for turning-vehicle crashes and leaves its
+  effect on pedestrians unsettled. [inference] Compare the
+  [leading pedestrian interval](leading-pedestrian-interval.yml), which the same report found
+  cut pedestrian crashes by about 13%. [verified] Source: catalog entry. Whether
+  protected-only phasing, kept apart from protected/permissive, reduces pedestrian crashes is
+  [open] here.
+properties:
+  control_type: signal-phasing
+  right_of_way: |
+    During the green arrow, turning drivers have the right of way, and opposing traffic and
+    conflicting pedestrians face red or DON'T WALK. Under protected/permissive phasing, they
+    may also turn on a green ball outside the arrow but must yield to opposing traffic and
+    pedestrians. [inference]
+links:
+  - target: ../control-device/vehicle-signal-head.yml
+    relationship: communicated-by
+  - target: ../maneuver/far-side-turn-across-oncoming.yml
+    relationship: related-to
+  - target: ../interaction/turning-vehicle-pedestrian-conflict.yml
+    relationship: related-to
+  - target: leading-pedestrian-interval.yml
+    relationship: related-to
+  - target: right-turn-on-red.yml
+    relationship: related-to
+  - target: ../jurisdiction/new-york-city.yml
+    relationship: related-to
+  - target: ../facility/four-leg-signalized-intersection.yml
+    relationship: related-to
+  - target: ../../catalog/fhwa-hrt-18-044.md
+    relationship: cites
+  - target: ../control-scheme.ont.yml
+    relationship: instance-of

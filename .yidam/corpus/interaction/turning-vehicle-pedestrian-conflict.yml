@@ -13,6 +13,12 @@ description: |
   right-turning trucks were with e-bike riders and 11 with pedestrians. [verified] Source:
   [Zhu 2025](../../catalog/zhu-2025-nanjing-right-turn-trucks.md) Table 2. How far that mix
   holds where e-bikes are fewer is [open].
+  Separating the turn in time is not proven to help pedestrians. Where 148 signals in three
+  cities gave left turns a protected arrow, the pedestrian crash modification factor was 1.091
+  (SE 0.066), not significant. [verified] Source:
+  [FHWA-HRT-18-044](../../catalog/fhwa-hrt-18-044.md) Table 35. Most sites kept a permissive
+  period, so the conflict remained for part of each cycle. [inference] See
+  [protected left-turn phasing](../control-scheme/protected-left-turn-phasing.yml).
 properties:
   interaction_type: crossing
   is_conflict: depends
@@ -25,6 +31,10 @@ links:
     relationship: located-at
   - target: ../design-element/raised-crosswalk.yml
     relationship: located-at
+  - target: ../control-scheme/protected-left-turn-phasing.yml
+    relationship: related-to
+  - target: ../../catalog/fhwa-hrt-18-044.md
+    relationship: cites
   - target: ../../catalog/zhu-2025-nanjing-right-turn-trucks.md
     relationship: cites
   - target: ../interaction.ont.yml
