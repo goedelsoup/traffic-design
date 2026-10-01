@@ -318,7 +318,7 @@ Sorted by: kind, then alphabetically.
 | [turn-across-crosswalk.yml](maneuver/turn-across-crosswalk.yml) | maneuver | Turn across a crosswalk | 5 | 2v / 4i / 1o | — | 34 |
 | [u-turn.yml](maneuver/u-turn.yml) | maneuver | U-turn | 6 | 8v / 5i / 3o | 2v / 2i / 0o | 50 |
 | [advance-yield-line-clears-sightline.yml](mechanism/advance-yield-line-clears-sightline.yml) | mechanism | An advance yield line moves the yielding car back so it does not hide the pedestrian | 5 | 3v / 4i / 2o | 0v / 2i / 0o | 40 |
-| [car-following-instability.yml](mechanism/car-following-instability.yml) | mechanism | Above a critical density, car following amplifies small speed fluctuations into a jam | 6 | 3v / 4i / 1o | 0v / 1i / 0o | 44 |
+| [car-following-instability.yml](mechanism/car-following-instability.yml) | mechanism | Above a critical density, car following amplifies small speed fluctuations into a jam | 8 | 5v / 5i / 2o | 0v / 1i / 0o | 56 |
 | [conflicting-flow-limits-entry-capacity.yml](mechanism/conflicting-flow-limits-entry-capacity.yml) | mechanism | Circulating flow limits roundabout entry capacity | 8 | 10v / 3i / 0o | — | 59 |
 | [corner-radius-turning-speed.yml](mechanism/corner-radius-turning-speed.yml) | mechanism | Corner radius bounds turning speed | 6 | 3v / 3i / 2o | — | 42 |
 | [darkness-detection-delay.yml](mechanism/darkness-detection-delay.yml) | mechanism | Darkness delays detection of pedestrians | 7 | 4v / 5i / 1o | — | 45 |
@@ -352,6 +352,7 @@ Sorted by: kind, then alphabetically.
 | [intelligent-driver-model.yml](model/intelligent-driver-model.yml) | model | Intelligent Driver Model (IDM) | 6 | 13v / 1i / 1o | 0v / 1i / 0o | 56 |
 | [mobil-lane-changing.yml](model/mobil-lane-changing.yml) | model | MOBIL lane-changing model | 4 | 9v / 3i / 1o | 1v / 0i / 0o | 52 |
 | [nist-tn-1839-stair-exit-flow-correlation.yml](model/nist-tn-1839-stair-exit-flow-correlation.yml) | model | NIST TN 1839 stair exit-flow correlation | 4 | 5v / 1i / 0o | 0v / 1i / 0o | 28 |
+| [optimal-velocity-model.yml](model/optimal-velocity-model.yml) | model | Optimal Velocity Model (OVM) | 8 | 22v / 10i / 1o | — | 80 |
 | [pouw-2024-stair-speed-mixture.yml](model/pouw-2024-stair-speed-mixture.yml) | model | Pouw et al. two-Gaussian stair speed distribution | 6 | 3v / 1i / 1o | 0v / 3i / 0o | 35 |
 | [single-file-required-length.yml](model/single-file-required-length.yml) | model | Single-file required-length relation | 6 | 4v / 2i / 0o | 0v / 2i / 0o | 33 |
 | [social-force-model.yml](model/social-force-model.yml) | model | Social force model | 11 | 15v / 3i / 6o | 0v / 3i / 1o | 95 |
