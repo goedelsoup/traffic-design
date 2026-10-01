@@ -1,0 +1,105 @@
+class: control-scheme
+label: Transit signal priority (green extension)
+description: |
+  A signal control rule that changes the timing when a bus approaches, so the bus waits less.
+  [inference] In the simplest form, green extension, the signal holds green a few seconds
+  longer for a bus that would otherwise just miss it. [inference] On one arterial, green was
+  extended "when a transit vehicle was detected or expected to arrive at a traffic signal a
+  few seconds after the end of the green indication". [verified] Source:
+  [Rakha and Ahn 2006](../../catalog/rakha-2006-route-1-transit-signal-priority.md) p. 5.
+  A bus that arrived on red got nothing. [verified] Source: p. 5. Other forms, such as an
+  early green or a bus-only phase, are not covered by the source read here. [inference]
+
+  **Where it was tested.** The corridor ran 12.9 km through 27 coordinated-actuated signals
+  with a 180 s cycle, and most of the cycle went to the main road. [verified] Source:
+  pp. 3–4. The field system gave a fixed 10 s extension, and only when no pedestrian phase or
+  emergency pre-emption was running. [verified] Source: p. 5. Buses carried the priority
+  emitter switched on or off by the week, and 256 bus trips were timed by GPS in spring 2005.
+  [verified] Source: pp. 7–8.
+
+  **What it did for buses in the field.** Northbound, average trip time was 28:13 with
+  priority against 29:04 without; southbound, 26:39 against 27:48. [verified] Source:
+  Table 4, p. 14. Only the southbound difference was significant (p 0.03; northbound p 0.31).
+  [verified] Source: p. 13. In the northbound morning peak the bus was slower with priority,
+  30:54 against 30:08, on 18 trips each. [verified] Source: Table 5. The report's
+  abstract headlines "overall travel-time improvements in the order of 3% to 6%"; most of
+  the period-by-period differences behind it were not significant. [verified] Source:
+  Abstract; p. 13. Delay over the last 100 m before the stop bar fell more clearly:
+  northbound, from 8.62 s to 7.47 s across all periods, and from 11.66 s to 8.94 s at midday.
+  [verified] Source: p. 17. Southbound showed "no clear benefit". [verified] Source: p. 17.
+  That delay was measured only at approaches without a near-side stop, 12 and 11 of the 27.
+  [verified] Source: p. 17. Dwell time at stops did not change with priority. [verified]
+  Source: p. 14.
+
+  **What it did to everyone else, in simulation.** In a calibrated microsimulation of the
+  morning peak hour, priority "marginally increased the travel time for all four trips (less
+  than 1%)", for cars and buses in both directions, with no significant difference.
+  [verified] Source: pp. 19–20. Side-street queues did not grow significantly, except under
+  a 10-minute bus headway (p 0.0038). [verified] Source: pp. 20, 23. Total delay was 651.56
+  veh-h without priority and 658.23 with. [verified] Source: Table 7, p. 21. The model's
+  extension was 5 s, half the field's 10 s. [verified] Source: p. 5. So the simulated
+  side-street cost is probably a lower bound for the field system. [inference]
+
+  **Where it fails.** At a stop on the near side of the signal, a bus that dwells inside the
+  detection zone can call an extension it then cannot use. [inference] In the simulation,
+  average bus delay with near-side stops went from 13.44 to 13.83 min per bus with priority,
+  while with mid-block stops it fell from 13.73 to 13.51. [verified] Source: Table 11, p. 25.
+  Neither difference in bus travel time was significant. [verified] Source: p. 24. The
+  authors still recommend "not implementing TSP in the vicinity of near-side stops that are
+  located within the detection zone of a TSP system". [verified] Source: p. 28. They also
+  advise against it "when the approach volume-to-capacity ratios are greater than 80%".
+  [verified] Source: p. 28. No analysis in the report tests that threshold. [verified]
+  The field results point the same way, with the northbound morning peak losing time.
+  [inference] The authors give a reason: even when the extension is granted, queues on
+  heavily congested approaches can keep the bus from reaching the signal. [verified]
+  Source: pp. 27–28.
+
+  **What a designer can take from this.** Green extension is weak on a long-cycle main road: most of the cycle is green already, so few buses arrive at the
+  moment it helps. [verified] Source: p. 28 (the authors' reading). Put the stop on the far
+  side of the signal, or outside the detection zone, if the bus is to get priority.
+  [inference] Granting it to every bus regardless of schedule can also push early buses
+  further ahead, which bears on [bus bunching](../flow-phenomenon/bus-bunching.yml).
+  [inference] The report notes that priority was granted "regardless of the bus schedules,
+  even when a transit vehicle is ahead of schedule". [verified] Source: p. 28. Whether
+  priority on a shorter cycle, or as an early green, would show larger gains is [open]: one
+  corridor was read. See also [fixed-time signal control](fixed-time-signal-control.yml),
+  the [city bus](../vehicle-type/city-bus.yml) and the
+  [kerbside bus stop](../facility/kerbside-bus-stop.yml).
+properties:
+  control_type: signal-phasing
+  right_of_way: |
+    When a bus with a priority emitter is detected within range during green, and is expected
+    to reach the signal just after green ends, the green is held for a fixed extension. The
+    time is taken from the following phases, not added to the cycle, and those phases keep
+    their minimum durations. [verified] Source: p. 5 (simulation logic). In the field system a
+    request was not served during a pedestrian phase or an emergency pre-emption. [verified]
+    Source: p. 5.
+links:
+  - target: ../control-device/vehicle-signal-head.yml
+    relationship: communicated-by
+    claim_tag: inference
+  - target: fixed-time-signal-control.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../vehicle-type/city-bus.yml
+    relationship: related-to
+    claim_tag: verified
+    source: rakha-2006-route-1-transit-signal-priority
+  - target: ../facility/kerbside-bus-stop.yml
+    relationship: related-to
+    claim_tag: verified
+    source: rakha-2006-route-1-transit-signal-priority
+  - target: ../flow-phenomenon/bus-bunching.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../performance-measure/control-delay.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../performance-measure/volume-to-capacity-ratio.yml
+    relationship: related-to
+    claim_tag: verified
+    source: rakha-2006-route-1-transit-signal-priority
+  - target: ../../catalog/rakha-2006-route-1-transit-signal-priority.md
+    relationship: cites
+  - target: ../control-scheme.ont.yml
+    relationship: instance-of
