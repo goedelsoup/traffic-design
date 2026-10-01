@@ -1,0 +1,65 @@
+class: scenario
+label: Festival crowd dispersing over a long footbridge
+description: |
+  A hypothetical light footbridge, 200 m long with a 4 m clear deck, that is the main way out
+  of a riverfront event after a midnight firework display. The question it poses is which
+  limit binds first: the walking capacity of the deck, or the number of people on it at which
+  a deck of this kind can start to sway sideways.
+properties:
+  prediction: |
+    **Walking capacity.** By Weidmann's speed–density function the deck's flow peaks at about
+    1.23 persons/(m·s), or about 4.9 persons/s and 17,600 an hour over 4 m, at 1.75 P/m².
+    [inference] Source:
+    [Weidmann 1993](../../catalog/weidmann-1993-transporttechnik-der-fussganger.md) pp. 63–64.
+    At that density the 800 m² deck holds about 1,400 people. [inference]
+
+    **Sway.** Decks that swayed under crowds did so at about 1.1 ped/m² (Clifton), 1.3–1.5
+    (London Millennium) and up to 2.1 (Toda Park). [verified] Source:
+    [Belykh et al. 2021](../../catalog/belykh-2021-millennium-bridge-instability.md) Table 1.
+    All three lie at or below the density of peak flow. [inference] So a deck of this kind
+    run at its walking capacity is in the range where real decks have swayed, and the
+    walking capacity cannot be taken as the design limit. [inference] Holding density to
+    1.1 P/m² would, by the same function, cost only about 10% of peak flow, about 1.1
+    persons/(m·s). [inference]
+
+    **Crowd size, not density, is the trigger in the paper's account.** The deck becomes
+    unstable at a critical number of walkers set by its own damping. [verified] Source:
+    Analytical prediction, Eq. 2. A New Year's dispersal at one city riverfront reached
+    4,238 pedestrians in an hour past one sensor. [inference] Source:
+    [the New Year's Eve dispersal](../demand-profile/new-years-eve-midnight-dispersal.yml).
+    Spread evenly over that hour across this deck, it would be about 0.29 persons/(m·s) at
+    near-free speed, a crossing time of about 150 s, and about 175 people on the deck at any
+    moment. [inference] That is more than the 145 with which the 275 m Pedro e Inês
+    footbridge reached 1.2 m/s². [verified] Source: Table 1. So even a flow far below walking
+    capacity can put a critical number on a long deck. [inference] Whether this deck's own
+    critical number is above or below 175 cannot be predicted without its lateral damping,
+    and is [open]. Real dispersal arrives in surges within the hour, so the peak number on the
+    deck will exceed the hourly average. [inference]
+
+    **What a design check needs.** Width and level of service do not settle the question.
+    [inference] Either the deck is given enough lateral damping, which the authors argue is
+    the only reliable cure, or access is managed, as the Clifton Suspension Bridge is closed at
+    peak festival times. [verified] Source: Discussion; Observational evidence. A metered
+    entry that holds the number on the deck below a measured critical number would be the
+    operational form of the second. [inference] Whether metering a dispersing crowd at a
+    bridgehead creates a dangerous queue on the approach is [open].
+  basis: hypothetical
+links:
+  - target: ../facility/pedestrian-footbridge.yml
+    relationship: configures
+  - target: ../demand-profile/new-years-eve-midnight-dispersal.yml
+    relationship: loaded-by
+  - target: ../context/mass-public-event.yml
+    relationship: under
+  - target: ../model/weidmann-speed-density-function.yml
+    relationship: predicted-by
+  - target: ../performance-measure/specific-flow.yml
+    relationship: evaluated-by
+  - target: ../performance-measure/pedestrian-density.yml
+    relationship: evaluated-by
+  - target: ../../catalog/weidmann-1993-transporttechnik-der-fussganger.md
+    relationship: cites
+  - target: ../../catalog/belykh-2021-millennium-bridge-instability.md
+    relationship: cites
+  - target: ../scenario.ont.yml
+    relationship: instance-of
