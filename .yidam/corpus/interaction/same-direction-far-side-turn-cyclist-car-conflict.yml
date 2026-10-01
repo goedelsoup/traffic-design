@@ -1,0 +1,64 @@
+class: interaction
+label: Cyclist and car both making the far-side turn at a signal
+description: |
+  At a signalized intersection where cyclists turn across the opposing traffic in one
+  movement, they leave on the same green as the cars turning the same way. Left turns in
+  right-hand traffic are an example. A bunch of cyclists that waited at the stop line spreads
+  sideways as it turns, and its outer riders move into the cars' path. [inference] The
+  schema has no type for a sideways encroachment by a parallel stream. It is typed here as a
+  merge. [inference]
+
+  **What one study measured.** Drones filmed two four-phase signalized intersections in
+  Guangxi during the weekday evening peak, 3 h at each. One had a left-turn waiting area for
+  cars and one did not. [verified] Source:
+  [Feng et al. 2023](../../catalog/feng-2023-left-turn-non-motorized-expansion-conflicts.md)
+  §2.2. The authors give the cause: "some non-motorized vehicles encroach on motor vehicles in
+  the same direction". [verified] Their measure of the spread is the width per rider at the
+  bunch's widest point, divided by the 0.8 m per rider of a standing queue. It ran 2.10 to 2.70
+  without the waiting area and 2.0 to 2.42 with it. [verified] Source: §3, Conclusions.
+  A conflict was a time to collision under 1.6 s, the cut-off used by "Domestic scholars"
+  where 2.0 s is used internationally. [verified] Source: §4.1. The three example conflicts in
+  Table 7 had cars at 1.3 to 2.9 m/s and riders at 3.8 to 5.0 m/s, 2.5 to 4 m apart.
+  [verified] So these are slow, close encounters in which the rider is the faster party.
+  [inference] Which party would have struck which is not said. [open]
+
+  **The fitted model.** Conflicts per cycle were fitted as 0.162 per left-turning rider, plus
+  1.012 per rider abreast, plus 4.210 per unit of spread, minus 20.003. Adjusted R² was 0.932.
+  [verified] Source: Eq 9, Table 10. On 36 further samples, with 85 to 143 riders a cycle,
+  observed conflicts ran 8 to 20 per cycle and the mean relative error was 6.3%. [verified]
+  Source: Table 12. On this fit, going from the least to the most spread observed (2.0 to
+  2.7) adds about 3 conflicts a cycle at a fixed flow. [inference] The intercept makes the fit
+  negative at light flow. At 50 riders, 3 abreast and a spread of 2.0 it gives about −0.4.
+  [inference] It is a description of two busy sites, not a law for quiet ones. [inference]
+
+  **What a design can take from it.** The authors say the waiting area "can significantly
+  reduce the conflict". [verified] They give no conflict counts by site and no test for
+  it. [verified] The two sites also differ in city, timing and in how cyclists are separated
+  from cars: one by markings, one physically. [verified] Source: Table 1. Whether a waiting
+  area, a two-stage turn box or a separate cyclist phase lowers this conflict is [open] here.
+  The paper does not split bicycles from e-bikes. [verified] Faster
+  [e-bike riders](../road-user-type/e-bike-rider.yml) would close a gap sooner, and so they
+  may raise the count at the same spread. [inference] No link from these TTC conflicts to
+  crashes is shown. [verified] See
+  [time to collision](../performance-measure/time-to-collision.yml) for how thresholds differ
+  between studies.
+properties:
+  interaction_type: merging
+  is_conflict: depends
+links:
+  - target: ../maneuver/far-side-turn-across-oncoming.yml
+    relationship: between
+  - target: ../design-element/travel-lane.yml
+    relationship: located-at
+  - target: ../road-user-type/cyclist.yml
+    relationship: related-to
+  - target: ../road-user-type/e-bike-rider.yml
+    relationship: related-to
+  - target: ../performance-measure/time-to-collision.yml
+    relationship: related-to
+  - target: ../facility/four-leg-signalized-intersection.yml
+    relationship: related-to
+  - target: ../../catalog/feng-2023-left-turn-non-motorized-expansion-conflicts.md
+    relationship: cites
+  - target: ../interaction.ont.yml
+    relationship: instance-of
