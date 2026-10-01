@@ -25,6 +25,13 @@ description: |
   [verified] If walking falls on hot days, as the authors suggest without measuring it, each
   remaining walker's risk rises more than the per-day figures show. [inference] How much
   walking and cycling change in extreme heat is [open].
+  Heat also costs some walkers more than others. In one physiological model, the reserve an
+  older walker with impaired mobility has against heat is 0.5 met, against 2.1 for a young
+  adult. [verified] Source:
+  [Tomasi et al. 2023](../../catalog/tomasi-2023-direct-sun-exposure-pedestrians.md), Maximum
+  energy capacity threshold. The model measured no pedestrians, so it says who heat should
+  burden most, not who stops walking. [inference] See
+  [heat load tolerance while walking](../human-factor/heat-load-tolerance-while-walking.yml).
 properties:
   context_kind: weather
 links:
@@ -38,6 +45,11 @@ links:
     relationship: conditions
     claim_tag: inference
   - target: ../../catalog/hsu-2026.md
+    relationship: cites
+  - target: ../human-factor/heat-load-tolerance-while-walking.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/tomasi-2023-direct-sun-exposure-pedestrians.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
