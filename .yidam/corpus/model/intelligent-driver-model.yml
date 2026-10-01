@@ -19,6 +19,13 @@ description: |
   quantities is [open].
   It is a model of following only. Lane changes, which Stern et al. name as the further
   trigger on multi-lane roads, are outside it. [verified]
+  Its authors' group supplied the missing decision as a separate rule, the
+  [MOBIL lane-changing model](mobil-lane-changing.yml), which evaluates a change through the
+  IDM's own accelerations. [verified] Source:
+  [Kesting, Treiber & Helbing 2007](../../catalog/kesting-treiber-helbing-2007-mobil.md)
+  pp. 5–9. Because the safety test caps the new follower's braking, the pair stays
+  collision-free if the IDM is. [verified] Source: p. 4. The lateral movement is still
+  absent, since the change is instantaneous. [verified] Source: p. 9.
 properties:
   model_family: microscopic-simulation
   formulation: |
@@ -42,6 +49,8 @@ links:
     relationship: validated-by
     claim_tag: inference
   - target: ../../catalog/treiber-hennecke-helbing-2000.md
+    relationship: cites
+  - target: ../../catalog/kesting-treiber-helbing-2007-mobil.md
     relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of
