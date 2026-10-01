@@ -1,6 +1,6 @@
 ---
 name: "Department for Transport 2020 — Cycle Infrastructure Design (LTN 1/20)"
-description: "National guidance for England and Northern Ireland on cycle infrastructure design; read for its basis (§1.1–1.3), when to protect cyclists from motor traffic (§4.4.1–4.4.6) and cycle lane and track widths (§5.5, Tables 5-2 and 5-3), the buffer between a cycle track and the carriageway (§6.2.1–6.2.13, Table 6-1), and contraflow cycling (§6.4.21–6.4.23, §7.3.4–7.3.5)."
+description: "National guidance for England and Northern Ireland on cycle infrastructure design; read for its basis (§1.1–1.3), when to protect cyclists from motor traffic (§4.4.1–4.4.6) and cycle lane and track widths (§5.5, Tables 5-2 and 5-3), the buffer between a cycle track and the carriageway (§6.2.1–6.2.13, Table 6-1), and contraflow cycling (§6.4.21–6.4.23, §7.3.4–7.3.5); later the cycle design vehicle (§5.4.1, Table 5-1) and refuges at cycle crossings (§10.4.7)."
 type: standard
 obtained: true
 retrieved: 2026-10-01
@@ -24,6 +24,18 @@ Chapter 1 (§1.1–1.5), §4.3–4.4, §5.4.3–5.5.4 with Tables 5-2 and 5-3, �
 Table 6-1, §6.4.21–6.4.23 and
 §7.3.4–7.3.5. Page numbers are the
 printed ones.
+
+Later read: §5.4.1 with Table 5-1, and §10.4.7.
+
+- **Cycle design vehicle, §5.4.1 and Table 5-1 (p. 42).** The cycle design vehicle "is
+  assumed as 2.8m long and 1.2m wide." Table 5-1 lists it at 2.8 (max) m long and 1.2 (max)
+  m wide; a tandem 2.4 m by 0.65 m.
+- **Refuges, §10.4.7 (p. 100).** "Refuges can be used to divide the crossing movement into
+  stages (Figure 10.4). Refuges should be free of clutter, and at least 3.0m long (in the
+  direction of travel for the cyclist) to protect users, including the cycle design vehicle,
+  wheelchairs and mobility scooters. The refuge should be wide enough to accommodate the
+  cycle design vehicle". The rest of the sentence runs across a page break and did not
+  extract cleanly; it was not read.
 
 - **Force, §1.1.1 (p. 6).** "Local authorities are responsible for setting design standards for
   their roads. This national guidance provides a recommended basis for those standards". Local
