@@ -1,0 +1,50 @@
+class: road-user-type
+label: Older pedestrian
+description: |
+  A person aged about 65 or over moving on foot. They are unprotected, like any pedestrian,
+  and on average they walk more slowly and tolerate impact less well than younger adults.
+  [inference] They are modelled as a role of their own because where they die differs from
+  where younger pedestrians die. [inference]
+  Across 380 US metropolitan areas in 2017–2018, 2,127 of 10,529 pedestrians killed, 20%,
+  were 65 or older, and a further 29% were 50 to 64. [verified] Each fatality location was
+  compared with two road locations matched on county, roadway type and population density.
+  [verified] Source: [Burford et al. 2026](../../catalog/burford-2026-older-pedestrian-fatality-locations.md)
+  2.1; Table 1. Compared with the quarter of locations with the fewest health services,
+  pharmacies, senior and community centres and libraries within 1 km, the densest quarter
+  had 3.44 times the odds (2.61–4.52) of being where someone 65 or over was killed.
+  [verified] For people under 50 the same contrast gave 1.10 (0.91–1.32). [verified] Source:
+  Table 2, models 2b and 2d. A high density of assisted living and nursing facilities gave
+  1.64 (1.38–1.95) for the over-65s and no association for those under 50. [verified]
+  Source: Table 3.
+  The study had no pedestrian counts. [verified] Source: 2.3; 6. So these odds may mean that
+  more older people walk near such places, that each crossing there is riskier for them, or
+  both, and the design cannot tell which. [inference] Adding the number of older residents
+  nearby lowered the 65+ estimate to 2.86 but did not remove it. [verified] Source: Table 2,
+  model 3d. That residents do not explain it suggests the destinations draw older walkers
+  from elsewhere. [inference] With 500 m buffers the dose–response was not evident for the
+  older groups. [verified] Source: Results. So the association depends on how far around a
+  site the destinations are counted. [inference]
+  Their crossing is slower. At Seattle intersections, crossers who looked 65 or over took
+  0.87 s more per lane than those who looked 18–24. [verified] Source:
+  [Thompson et al. 2013](../../catalog/thompson-2013.md) Table 2. A clearance interval set at
+  the [design walking speed](../design-standard/mutcd-pedestrian-walking-speed.yml) of
+  1.07 m/s leaves more than 15% of over-60s in the crosswalk when it ends, on the
+  [walking speed](../human-factor/walking-speed.yml) samples read. [inference]
+  For a design check this means a crossing near a hospital, clinic cluster, pharmacy or care
+  home should be timed and laid out for older walkers, with a slower clearance speed or a
+  refuge. [inference] Whether doing so lowers deaths there is not tested in any source read.
+  [open]
+properties:
+  protection: unprotected
+links:
+  - target: ../human-factor/walking-speed.yml
+    relationship: constrained-by
+  - target: ../human-factor/pedestrian-impact-tolerance.yml
+    relationship: constrained-by
+    claim_tag: inference
+  - target: ../../catalog/burford-2026-older-pedestrian-fatality-locations.md
+    relationship: cites
+  - target: ../../catalog/thompson-2013.md
+    relationship: cites
+  - target: ../road-user-type.ont.yml
+    relationship: instance-of
