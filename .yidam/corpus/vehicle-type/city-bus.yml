@@ -35,10 +35,24 @@ description: |
   Source: §3.4. See the [kerbside bus stop](../facility/kerbside-bus-stop.yml). Whether a
   different interior layout would shorten those times is [open]: the study tested one bus
   design.
+  Its own motion hurts the people inside it. In Great Britain, 2021–2025, police recorded
+  9,573 bus or coach passenger casualties, and for 5,554 of them the bus's first point of
+  impact was "Did not impact". [verified] Source:
+  [STATS19, bus and coach passengers](../../catalog/dft-stats19-2021-2025-bus-and-coach-passengers.md).
+  The bus was going ahead, slowing or stopping, or moving off for most of these. [verified]
+  So braking and pulling away injure more passengers than collisions do. [inference] The code
+  covers coaches as well as city buses. [verified] See the
+  [bus or coach passenger](../road-user-type/bus-or-coach-passenger.yml).
 links:
   - target: ../road-user-type/driver.yml
     relationship: carries
     claim_tag: inference
+  - target: ../road-user-type/bus-or-coach-passenger.yml
+    relationship: carries
+    claim_tag: verified
+    source: dft-stats19-2021-2025-bus-and-coach-passengers
+  - target: ../../catalog/dft-stats19-2021-2025-bus-and-coach-passengers.md
+    relationship: cites
   - target: ../../catalog/morency-2018-bus-vs-car-injury.md
     relationship: cites
   - target: ../../catalog/lim-2021-wheeled-mobility-transit.md
