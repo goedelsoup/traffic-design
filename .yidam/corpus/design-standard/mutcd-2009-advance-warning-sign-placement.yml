@@ -1,0 +1,37 @@
+class: design-standard
+label: MUTCD 2009 — advance placement of warning signs (Table 2C-4)
+description: |
+  The 2009 MUTCD's table of how far ahead of a hazard a warning sign should stand, by posted or
+  85th-percentile speed. [verified] It is offered "as an aid", and its distances "are for
+  guidance purposes and should be applied with engineering judgment". [verified] Source:
+  [MUTCD 2009](../../catalog/mutcd-2009.md) Section 2C.05 ¶02–03.
+  The values are built from a perception-response time and a deceleration, less a sign
+  legibility distance. [verified] They assume 2.5 s to respond where the driver may need to
+  stop or slow for a curve, and 14.0 to 14.5 s where the driver must slow and change lane in
+  heavy traffic. [verified] Source: Table 2C-4 notes 2–4. The notes attribute those times to
+  the 2005 AASHTO Policy's sight-distance exhibits. [verified]
+  The table's notes disagree on one input. Note 1 says the deceleration columns allow 250 ft
+  of legibility, while note 3 gives 180 ft for the stop column. [verified] Source: Table 2C-4
+  notes 1 and 3. Reworking the 60 mph stop value from note 3's inputs gives a figure near the
+  400 ft listed, so 180 ft appears to be the value used there. [inference]
+  The edition is superseded by the 11th; whether that edition changed the table was not
+  checked. [open]
+properties:
+  document: Manual on Uniform Traffic Control Devices, 2009 edition
+  clause: Section 2C.05 and Table 2C-4 (placement of warning signs)
+  force: guidance
+links:
+  - target: ../design-parameter/advance-warning-sign-distance.yml
+    relationship: prescribes
+    claim_tag: verified
+    source: mutcd-2009
+  - target: ../human-factor/perception-reaction-time.yml
+    relationship: assumes
+    claim_tag: verified
+    source: mutcd-2009
+  - target: ../jurisdiction/united-states.yml
+    relationship: applies-in
+  - target: ../../catalog/mutcd-2009.md
+    relationship: cites
+  - target: ../design-standard.ont.yml
+    relationship: instance-of

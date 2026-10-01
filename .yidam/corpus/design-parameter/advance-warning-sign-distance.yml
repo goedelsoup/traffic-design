@@ -1,0 +1,40 @@
+class: design-parameter
+label: Advance warning sign placement distance
+description: |
+  How far before a hazard a warning sign stands — a curve, a lane drop, a stop a driver cannot
+  yet see. It must leave room to read the sign, decide and then slow or change lane before the
+  hazard. [inference]
+  The 2009 MUTCD tabulates it by approach speed for two kinds of hazard. [verified] Where a
+  driver must slow and change lane in heavy traffic, as at a lane drop, it gives 460 ft at
+  30 mph, 1,100 ft at 60 mph and 1,350 ft at 75 mph. [verified] Where the driver may have to
+  stop, as before a hidden STOP sign or signal, it gives 100 ft at up to 35 mph, 400 ft at
+  60 mph and 650 ft at 75 mph. [verified] Source:
+  [MUTCD 2009](../../catalog/mutcd-2009.md) Table 2C-4. In metres, the stop case is about
+  30 m up to 56 km/h and 120 m at 97 km/h; the lane-change case is about 140 m at 48 km/h and
+  335 m at 97 km/h. [inference]
+  Both cases are a sight distance minus the distance at which the sign can be read. The
+  lane-change case allows a perception-response time of 14.0 to 14.5 s, the stop case 2.5 s,
+  and each subtracts 180 ft of legibility. [verified] Source: Table 2C-4 notes 2 and 3. At
+  60 mph, 2.5 s of travel and braking at 11.2 ft/s² take about 566 ft; less 180 ft that is
+  386 ft, close to the 400 ft listed. [inference] So the stop values are stopping sight
+  distance moved forward by the sign's reading distance, and they inherit its assumptions.
+  [inference] See [stopping sight distance](stopping-sight-distance.yml).
+  The 14 s case is almost six times the 2.5 s case because a lane change in traffic needs a
+  search for a gap, not only a brake. [inference] The manual also warns that a sign placed too
+  far ahead may be forgotten, "especially in urban areas", but gives no upper distance.
+  [verified] Source: Section 2C.05 ¶03. How much drivers forget with distance is [open].
+properties:
+  unit: m
+  quantity_kind: length
+  typical_min: 30
+  typical_max: 410
+links:
+  - target: ../design-element/travel-lane.yml
+    relationship: parameter-of
+  - target: stopping-sight-distance.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/mutcd-2009.md
+    relationship: cites
+  - target: ../design-parameter.ont.yml
+    relationship: instance-of
