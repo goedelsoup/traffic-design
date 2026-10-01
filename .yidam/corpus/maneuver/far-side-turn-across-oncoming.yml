@@ -30,6 +30,14 @@ description: |
   The study tested young drivers at a standing start, each facing one car that appeared
   suddenly. [verified] Source: Method. It cannot say how older drivers, rolling turns or
   a stream of oncoming vehicles would change the share of gaps accepted. [open]
+  When the choice goes wrong on the road, the oncoming vehicle is often a two-wheeler. In Great
+  Britain, 2021–2025, police recorded 13,297 two-vehicle junction injury collisions between a
+  vehicle turning right and an opposing vehicle going ahead. In 3,184 of them the vehicle
+  going ahead was a motorcycle, and in 3,344 a pedal cycle. [verified] Source:
+  [STATS19, far-side turn against opposing traffic](../../catalog/dft-stats19-2021-2025-far-side-turn-opposing.md).
+  The simulator's single oncoming car is thus not the typical road user met in a crash.
+  [inference] See
+  [far-side turner meets an oncoming vehicle](../interaction/far-side-turn-opposing-through-conflict.yml).
 properties:
   maneuver_kind: left-turn
 links:
@@ -41,6 +49,10 @@ links:
     relationship: enabled-by
     claim_tag: inference
   - target: ../../catalog/zgonnikov-2024-left-turn-gap.md
+    relationship: cites
+  - target: ../interaction/far-side-turn-opposing-through-conflict.yml
+    relationship: related-to
+  - target: ../../catalog/dft-stats19-2021-2025-far-side-turn-opposing.md
     relationship: cites
   - target: ../maneuver.ont.yml
     relationship: instance-of
