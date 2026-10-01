@@ -26,8 +26,10 @@ Sorted by: kind, then alphabetically.
 | [stop-go-decision-at-yellow.yml](behavior/stop-go-decision-at-yellow.yml) | behavior | Stop-or-go decision at yellow onset | 3 | 0v / 2i / 0o | — | 16 |
 | [darkness.yml](context/darkness.yml) | context | Darkness | 3 | 0v / 2i / 0o | — | 16 |
 | [emergency-evacuation.yml](context/emergency-evacuation.yml) | context | Emergency evacuation | 3 | 0v / 2i / 1o | — | 17 |
+| [pedestrian-signal-head.yml](control-device/pedestrian-signal-head.yml) | control-device | Pedestrian signal head | 4 | 2v / 0i / 0o | — | 23 |
 | [vehicle-signal-head.yml](control-device/vehicle-signal-head.yml) | control-device | Vehicle signal head | 2 | 0v / 2i / 0o | — | 15 |
 | [fixed-time-signal-control.yml](control-scheme/fixed-time-signal-control.yml) | control-scheme | Fixed-time signal control | 3 | 0v / 3i / 0o | — | 19 |
+| [leading-pedestrian-interval.yml](control-scheme/leading-pedestrian-interval.yml) | control-scheme | Leading pedestrian interval | 5 | 4v / 0i / 0o | — | 27 |
 | [evacuation-surge.yml](demand-profile/evacuation-surge.yml) | demand-profile | Platform evacuation surge | 2 | 0v / 3i / 0o | — | 16 |
 | [weekday-pm-peak.yml](demand-profile/weekday-pm-peak.yml) | demand-profile | Weekday evening peak hour | 3 | 0v / 3i / 0o | — | 19 |
 | [corner-curb.yml](design-element/corner-curb.yml) | design-element | Corner kerb return | 2 | 0v / 2i / 0o | — | 14 |
@@ -35,26 +37,35 @@ Sorted by: kind, then alphabetically.
 | [raised-crosswalk.yml](design-element/raised-crosswalk.yml) | design-element | Raised crosswalk | 2 | 0v / 2i / 0o | — | 14 |
 | [travel-lane.yml](design-element/travel-lane.yml) | design-element | Travel lane | 3 | 0v / 2i / 0o | — | 16 |
 | [calming-device-spacing.yml](design-parameter/calming-device-spacing.yml) | design-parameter | Calming device spacing | 4 | 3v / 0i / 0o | — | 27 |
-| [corner-radius.yml](design-parameter/corner-radius.yml) | design-parameter | Corner radius | 2 | 0v / 2i / 0o | — | 18 |
+| [corner-radius.yml](design-parameter/corner-radius.yml) | design-parameter | Corner radius | 4 | 2v / 2i / 0o | — | 28 |
 | [hump-height.yml](design-parameter/hump-height.yml) | design-parameter | Hump height | 2 | 0v / 2i / 0o | — | 18 |
 | [lane-width.yml](design-parameter/lane-width.yml) | design-parameter | Lane width | 2 | 0v / 1i / 1o | — | 17 |
+| [leading-pedestrian-interval-duration.yml](design-parameter/leading-pedestrian-interval-duration.yml) | design-parameter | Leading pedestrian interval duration | 6 | 3v / 0i / 1o | — | 32 |
 | [stair-effective-width.yml](design-parameter/stair-effective-width.yml) | design-parameter | Stair effective width | 2 | 0v / 2i / 0o | — | 19 |
 | [stopping-sight-distance.yml](design-parameter/stopping-sight-distance.yml) | design-parameter | Stopping sight distance | 2 | 0v / 2i / 0o | — | 19 |
 | [yellow-change-interval.yml](design-parameter/yellow-change-interval.yml) | design-parameter | Yellow change interval | 2 | 0v / 2i / 0o | — | 18 |
 | [aashto-green-book-stopping-sight-distance.yml](design-standard/aashto-green-book-stopping-sight-distance.yml) | design-standard | AASHTO Green Book stopping sight distance | 5 | 2v / 1i / 1o | — | 28 |
 | [manual-for-streets-stopping-sight-distance.yml](design-standard/manual-for-streets-stopping-sight-distance.yml) | design-standard | Manual for Streets stopping sight distance | 5 | 5v / 0i / 1o | — | 35 |
+| [mutcd-leading-pedestrian-interval.yml](design-standard/mutcd-leading-pedestrian-interval.yml) | design-standard | MUTCD leading pedestrian interval | 6 | 1v / 1i / 0o | 0v / 1i / 0o | 33 |
 | [mutcd-pedestrian-walking-speed.yml](design-standard/mutcd-pedestrian-walking-speed.yml) | design-standard | MUTCD pedestrian clearance walking speed | 6 | 3v / 1i / 1o | — | 35 |
 | [four-leg-signalized-intersection.yml](facility/four-leg-signalized-intersection.yml) | facility | Four-leg signalized intersection | 6 | 0v / 2i / 0o | — | 24 |
 | [station-egress-route.yml](facility/station-egress-route.yml) | facility | Station platform egress route | 3 | 0v / 2i / 0o | — | 17 |
 | [bottleneck-specific-flow-experiments.yml](finding/bottleneck-specific-flow-experiments.yml) | finding | Seyfried et al. — bottleneck flow grows linearly with width | 4 | 3v / 1i / 1o | — | 28 |
 | [ewing-1999-hump-spacing-recovery.yml](finding/ewing-1999-hump-spacing-recovery.yml) | finding | Ewing 1999 — speeds between humps rise with spacing but stay below pre-calming levels | 6 | 3v / 3i / 0o | 0v / 1i / 0o | 41 |
+| [fayish-gross-2010-lpi-crash-reduction.yml](finding/fayish-gross-2010-lpi-crash-reduction.yml) | finding | Fayish and Gross 2010 — LPIs cut pedestrian crashes by about 59% in State College | 6 | 5v / 1i / 0o | 0v / 2i / 0o | 37 |
 | [gazis-1960-amber-observations.yml](finding/gazis-1960-amber-observations.yml) | finding | Gazis et al. 1960 — almost every observed amber left a dilemma zone | 5 | 2v / 1i / 1o | 0v / 2i / 0o | 38 |
+| [hrt-18-044-lpi-crash-reduction.yml](finding/hrt-18-044-lpi-crash-reduction.yml) | finding | FHWA-HRT-18-044 — LPIs cut pedestrian crashes by about 13% across three cities | 7 | 5v / 1i / 0o | 0v / 2i / 0o | 42 |
+| [hu-2023-front-end-height-fatality.yml](finding/hu-2023-front-end-height-fatality.yml) | finding | Hu, Monfort and Cicchino — tall front ends raise pedestrian fatality risk by about 45% | 4 | 3v / 2i / 0o | — | 35 |
+| [huang-cynecki-raised-crosswalk-speed.yml](finding/huang-cynecki-raised-crosswalk-speed.yml) | finding | Huang and Cynecki — vehicles are slower at raised crosswalks than at matched control sites | 5 | 3v / 1i / 0o | 0v / 1i / 0o | 35 |
+| [huang-cynecki-raised-crosswalk-yielding.yml](finding/huang-cynecki-raised-crosswalk-yielding.yml) | finding | Huang and Cynecki — a raised crosswalk alone did not raise yielding | 4 | 4v / 1i / 0o | 0v / 1i / 0o | 31 |
 | [mfs-visibility-width-speed-correlation.yml](finding/mfs-visibility-width-speed-correlation.yml) | finding | Manual for Streets — visibility and carriageway width correlate with speed | 5 | 2v / 2i / 2o | 0v / 0i / 1o | 35 |
 | [nchrp-504-no-lane-width-relationship.yml](finding/nchrp-504-no-lane-width-relationship.yml) | finding | NCHRP 504 — no apparent relationship between lane width and free-flow speed | 5 | 2v / 1i / 1o | 0v / 0i / 1o | 30 |
 | [nchrp-731-stopping-probability-band.yml](finding/nchrp-731-stopping-probability-band.yml) | finding | NCHRP 731 — drivers 2.5 to 5.2 s from the stop line split between stopping and going | 5 | 2v / 1i / 1o | 0v / 2i / 0o | 30 |
 | [nhtsa-2022-pedestrian-deaths-in-dark.yml](finding/nhtsa-2022-pedestrian-deaths-in-dark.yml) | finding | NHTSA 2022 — 78% of US pedestrian deaths occur in the dark | 4 | 4v / 2i / 0o | 0v / 1i / 0o | 29 |
 | [olson-rothery-amber-response.yml](finding/olson-rothery-amber-response.yml) | finding | Olson and Rothery — stopping probability rises with distance and ignores amber length | 6 | 4v / 1i / 1o | 0v / 3i / 0o | 40 |
-| [tefft-impact-speed-fatality-risk.yml](finding/tefft-impact-speed-fatality-risk.yml) | finding | Tefft — pedestrian fatality risk by impact speed | 5 | 4v / 1i / 1o | — | 34 |
+| [roudsari-2004-ltv-pedestrian-mortality.yml](finding/roudsari-2004-ltv-pedestrian-mortality.yml) | finding | Roudsari et al. 2004 — light trucks kill struck pedestrians at about 3.4 times the rate of cars | 4 | 3v / 1i / 0o | — | 30 |
+| [tefft-impact-speed-fatality-risk.yml](finding/tefft-impact-speed-fatality-risk.yml) | finding | Tefft — pedestrian fatality risk by impact speed | 5 | 4v / 2i / 1o | 0v / 1i / 0o | 37 |
+| [tti-0-4365-4-turn-speed-radius.yml](finding/tti-0-4365-4-turn-speed-radius.yml) | finding | Fitzpatrick and Schneider 2005 — right-turn speed rises with corner radius | 5 | 6v / 1i / 0o | 0v / 1i / 0o | 36 |
 | [tti-1769-3-lane-width-speed.yml](finding/tti-1769-3-lane-width-speed.yml) | finding | Fitzpatrick et al. 2000 — lane width predicts arterial speed only when posted speed is left out | 5 | 3v / 1i / 0o | 0v / 0i / 1o | 38 |
 | [tyrrell-2004-pedestrians-overestimate-visibility.yml](finding/tyrrell-2004-pedestrians-overestimate-visibility.yml) | finding | Tyrrell et al. 2004 — pedestrians overestimate how visible they are at night | 3 | 2v / 1i / 1o | 0v / 1i / 0o | 24 |
 | [tyrrell-2009-retroreflective-placement.yml](finding/tyrrell-2009-retroreflective-placement.yml) | finding | Tyrrell et al. 2009 — reflective markings on the limbs, not a vest, extend night detection | 3 | 4v / 2i / 0o | 0v / 1i / 0o | 38 |
@@ -64,30 +75,38 @@ Sorted by: kind, then alphabetically.
 | [pedestrian-impact-tolerance.yml](human-factor/pedestrian-impact-tolerance.yml) | human-factor | Pedestrian impact tolerance | 2 | 0v / 2i / 0o | — | 16 |
 | [perception-reaction-time.yml](human-factor/perception-reaction-time.yml) | human-factor | Perception-reaction time | 5 | 1v / 3i / 0o | — | 33 |
 | [walking-speed.yml](human-factor/walking-speed.yml) | human-factor | Walking speed | 3 | 0v / 2i / 0o | — | 19 |
+| [stop-go-rear-end-conflict.yml](interaction/stop-go-rear-end-conflict.yml) | interaction | Rear-end conflict between a stopping and a proceeding driver at yellow | 6 | 2v / 1i / 1o | — | 30 |
 | [turning-vehicle-pedestrian-conflict.yml](interaction/turning-vehicle-pedestrian-conflict.yml) | interaction | Turning vehicle–pedestrian conflict | 5 | 0v / 4i / 0o | — | 23 |
 | [united-kingdom.yml](jurisdiction/united-kingdom.yml) | jurisdiction | United Kingdom | 2 | 0v / 2i / 0o | — | 16 |
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 3 | 0v / 2i / 0o | — | 18 |
 | [crosswalk-crossing.yml](maneuver/crosswalk-crossing.yml) | maneuver | Crossing at a crosswalk | 3 | 0v / 2i / 0o | — | 15 |
+| [proceed-through-on-yellow.yml](maneuver/proceed-through-on-yellow.yml) | maneuver | Proceeding through on yellow | 6 | 2v / 1i / 0o | — | 24 |
+| [stop-at-signal.yml](maneuver/stop-at-signal.yml) | maneuver | Stopping at a signal | 4 | 1v / 1i / 0o | — | 18 |
 | [turn-across-crosswalk.yml](maneuver/turn-across-crosswalk.yml) | maneuver | Turn across a crosswalk | 3 | 0v / 2i / 0o | — | 17 |
-| [corner-radius-turning-speed.yml](mechanism/corner-radius-turning-speed.yml) | mechanism | Corner radius bounds turning speed | 3 | 0v / 4i / 0o | — | 23 |
+| [corner-radius-turning-speed.yml](mechanism/corner-radius-turning-speed.yml) | mechanism | Corner radius bounds turning speed | 6 | 3v / 3i / 2o | — | 42 |
 | [darkness-detection-delay.yml](mechanism/darkness-detection-delay.yml) | mechanism | Darkness delays detection of pedestrians | 6 | 3v / 4i / 1o | — | 36 |
 | [driver-indecision-at-yellow.yml](mechanism/driver-indecision-at-yellow.yml) | mechanism | Drivers differ in when they stop at yellow (Type II dilemma zone) | 6 | 2v / 2i / 1o | — | 37 |
 | [egress-width-bottleneck.yml](mechanism/egress-width-bottleneck.yml) | mechanism | Effective width caps egress flow | 6 | 3v / 2i / 2o | — | 32 |
 | [lane-narrowing-speed-reduction.yml](mechanism/lane-narrowing-speed-reduction.yml) | mechanism | Lane narrowing lowers chosen speed | 6 | 3v / 1i / 2o | — | 39 |
-| [raised-crosswalk-deflection.yml](mechanism/raised-crosswalk-deflection.yml) | mechanism | Raised crosswalk deflection slows and yields | 5 | 0v / 2i / 1o | — | 25 |
+| [pedestrian-head-start.yml](mechanism/pedestrian-head-start.yml) | mechanism | A pedestrian head start establishes priority over turning vehicles | 6 | 2v / 2i / 1o | — | 36 |
+| [raised-crosswalk-deflection.yml](mechanism/raised-crosswalk-deflection.yml) | mechanism | Raised crosswalk deflection slows and yields | 8 | 2v / 1i / 3o | — | 40 |
 | [speed-recovery-between-devices.yml](mechanism/speed-recovery-between-devices.yml) | mechanism | Speed recovery between calming devices | 6 | 2v / 4i / 0o | — | 35 |
 | [yellow-interval-dilemma-zone.yml](mechanism/yellow-interval-dilemma-zone.yml) | mechanism | Yellow interval creates a dilemma zone | 8 | 5v / 2i / 1o | — | 44 |
+| [fastest-path-speed-radius.yml](model/fastest-path-speed-radius.yml) | model | Fastest-path speed–radius relation | 6 | 3v / 1i / 0o | 0v / 2i / 0o | 43 |
 | [gazis-herman-maradudin-dilemma-zone.yml](model/gazis-herman-maradudin-dilemma-zone.yml) | model | Gazis–Herman–Maradudin dilemma zone model | 5 | 3v / 1i / 0o | — | 31 |
 | [social-force-model.yml](model/social-force-model.yml) | model | Social force model | 6 | 6v / 1i / 3o | 0v / 2i / 0o | 51 |
 | [impact-speed.yml](performance-measure/impact-speed.yml) | performance-measure | Impact speed | 2 | 0v / 2i / 0o | — | 15 |
 | [operating-speed.yml](performance-measure/operating-speed.yml) | performance-measure | Operating speed (85th-percentile free-flow speed) | 3 | 1v / 2i / 0o | — | 21 |
+| [pedestrian-fatality-risk.yml](performance-measure/pedestrian-fatality-risk.yml) | performance-measure | Pedestrian fatality risk given a crash | 5 | 1v / 1i / 0o | 0v / 1i / 0o | 26 |
+| [pedestrian-vehicle-crash-frequency.yml](performance-measure/pedestrian-vehicle-crash-frequency.yml) | performance-measure | Pedestrian–vehicle crash frequency | 4 | 1v / 2i / 0o | 0v / 1i / 0o | 26 |
 | [post-encroachment-time.yml](performance-measure/post-encroachment-time.yml) | performance-measure | Post-encroachment time | 2 | 0v / 1i / 1o | — | 16 |
 | [specific-flow.yml](performance-measure/specific-flow.yml) | performance-measure | Specific flow | 2 | 0v / 2i / 0o | — | 15 |
 | [driver.yml](road-user-type/driver.yml) | road-user-type | Driver | 3 | 0v / 2i / 0o | — | 16 |
 | [pedestrian.yml](road-user-type/pedestrian.yml) | road-user-type | Pedestrian | 3 | 0v / 2i / 0o | — | 17 |
 | [signalized-intersection-evening-peak.yml](scenario/signalized-intersection-evening-peak.yml) | scenario | Signalized intersection in the evening peak after dark | 9 | 0v / 2i / 1o | — | 35 |
 | [station-platform-evacuation.yml](scenario/station-platform-evacuation.yml) | scenario | Station platform evacuation | 6 | 0v / 2i / 0o | — | 27 |
-| [passenger-car.yml](vehicle-type/passenger-car.yml) | vehicle-type | Passenger car | 3 | 0v / 3i / 0o | 0v / 1i / 0o | 20 |
+| [full-size-pickup.yml](vehicle-type/full-size-pickup.yml) | vehicle-type | Full-size pickup truck | 5 | 4v / 1i / 1o | — | 34 |
+| [passenger-car.yml](vehicle-type/passenger-car.yml) | vehicle-type | Passenger car | 5 | 2v / 4i / 0o | 0v / 1i / 0o | 34 |
 <!-- /REGEN -->
 
 ## Semantic index status
