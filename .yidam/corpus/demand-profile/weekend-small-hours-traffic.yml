@@ -1,0 +1,51 @@
+class: demand-profile
+label: Weekend small-hours motor traffic
+description: |
+  Motor traffic in the first five hours of Saturday and Sunday, the tail of Friday and Saturday
+  nights. Volumes are the lowest of the week, but the people driving are a different mix from
+  the daytime stream. [inference]
+  On British roads in 2025, the hourly traffic index fell to 9.4 on Saturday and 10.0 on
+  Sunday between 02:00 and 03:00, against 195.9 for Tuesday 08:00–09:00. [verified] The 2025 values
+  average about 100, so 100 appears to mark the average hour. [inference] Source:
+  [TRA0307](../../catalog/dft-tra0307-traffic-by-time-of-day.md). By this corpus's
+  arithmetic, Saturday and Sunday 00:00–05:00 together carried 0.76% of the week's traffic.
+  [inference]
+  Joined to police-recorded injury collisions for 2021–2025, those ten hours had 12,166
+  collisions where the traffic share predicts 3,818, a ratio of 3.19. [verified] Weekday
+  nights over the same hours had a ratio of 1.67, and weekday 05:00–07:00 had 0.58.
+  [verified] Source:
+  [collisions per traffic by hour](../../catalog/dft-stats19-2021-2025-collisions-per-traffic-by-hour.md).
+  The worst hour of the week was Sunday 02:00–03:00, at 3.89 times the average. [verified]
+  Weekend small-hours collisions were also more often fatal: 3.44% against 1.47%
+  for all hours, much as on weekday nights at 3.52%, and half involved one vehicle only.
+  [verified] So night, not the weekend, marks the severity; the weekend adds frequency.
+  [inference]
+  Darkness and low flow are shared with weekday nights, so they cannot by themselves explain a
+  ratio nearly twice as high. [inference] The likelier differences lie in who drives and in
+  what state, such as after drinking or without sleep, and in speed on empty roads. [inference]
+  These data cannot separate those causes. [open] The ratio also mixes pedestrian and cyclist
+  collisions with a motor-only traffic index, so it is an indicator of risk, not a rate per
+  kilometre. [inference]
+properties: {}
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: composed-of
+    claim_tag: inference
+  - target: ../context/darkness.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../human-factor/alcohol-impairment.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../human-factor/driver-sleep-loss.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: weekend-late-night-footfall.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/dft-tra0307-traffic-by-time-of-day.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-collisions-per-traffic-by-hour.md
+    relationship: cites
+  - target: ../demand-profile.ont.yml
+    relationship: instance-of
