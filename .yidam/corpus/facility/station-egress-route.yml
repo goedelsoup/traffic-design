@@ -5,6 +5,16 @@ description: |
   exit — along which everyone on the platform must leave in an emergency. [inference] Its
   evacuation time is set by its narrowest effective width relative to the arriving load,
   which on most stations is the stair. [inference]
+  Where escalators share the vertical leg, their capacity is not the linear speed figure that
+  guidelines often use. In one simulation fitted to field peaks, a queue boarding a 1.0 m
+  escalator at 0.5 m/s moves about 1.9 persons/s with a 0.25 s gap between boarders, against
+  2.5 by the linear rule. [inference] Source:
+  [Gnendiger, Chraibi and Tordeux 2023](../../catalog/gnendiger-2023-escalator-capacity.md)
+  Eq (16). See [boarding an escalator](../maneuver/escalator-boarding.yml). Raising the
+  conveyor speed buys less than proportionally, and capacity is capped at persons-per-step
+  divided by the gap. [verified] Source: Eq (17). Whether escalators run, stop or reverse in
+  an evacuation, and how a stopped escalator compares with a stair of the same width, are
+  [open] in the sources read.
 properties:
   facility_type: egress-route
   setting: indoor
@@ -13,5 +23,7 @@ links:
     relationship: composed-of
   - target: ../context/emergency-evacuation.yml
     relationship: subject-to
+  - target: ../../catalog/gnendiger-2023-escalator-capacity.md
+    relationship: cites
   - target: ../facility.ont.yml
     relationship: instance-of

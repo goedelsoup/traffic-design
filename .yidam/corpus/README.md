@@ -119,7 +119,7 @@ Sorted by: kind, then alphabetically.
 | [school-street.yml](facility/school-street.yml) | facility | School street (timed motor-vehicle restriction outside a school) | 3 | 7v / 3i / 1o | 0v / 1i / 0o | 36 |
 | [shared-space-street.yml](facility/shared-space-street.yml) | facility | Shared-space street | 4 | 8v / 4i / 1o | 1v / 1i / 0o | 44 |
 | [single-lane-roundabout.yml](facility/single-lane-roundabout.yml) | facility | Single-lane four-leg roundabout | 7 | 5v / 2i / 1o | — | 40 |
-| [station-egress-route.yml](facility/station-egress-route.yml) | facility | Station platform egress route | 3 | 0v / 2i / 0o | — | 17 |
+| [station-egress-route.yml](facility/station-egress-route.yml) | facility | Station platform egress route | 4 | 1v / 3i / 1o | — | 29 |
 | [two-lane-rural-road.yml](facility/two-lane-rural-road.yml) | facility | Two-lane rural road | 4 | 2v / 3i / 0o | — | 29 |
 | [uncontrolled-pedestrian-crossing.yml](facility/uncontrolled-pedestrian-crossing.yml) | facility | Uncontrolled pedestrian crossing | 8 | 3v / 2i / 0o | — | 38 |
 | [urban-footway.yml](facility/urban-footway.yml) | facility | Urban footway (sidewalk) | 6 | 7v / 6i / 1o | 1v / 0i / 0o | 49 |
@@ -245,6 +245,7 @@ Sorted by: kind, then alphabetically.
 | [united-kingdom.yml](jurisdiction/united-kingdom.yml) | jurisdiction | United Kingdom | 2 | 0v / 2i / 0o | — | 16 |
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 3 | 0v / 2i / 0o | — | 18 |
 | [crosswalk-crossing.yml](maneuver/crosswalk-crossing.yml) | maneuver | Crossing at a crosswalk | 5 | 0v / 3i / 0o | — | 22 |
+| [escalator-boarding.yml](maneuver/escalator-boarding.yml) | maneuver | Boarding an escalator | 3 | 8v / 7i / 3o | — | 45 |
 | [far-side-turn-across-oncoming.yml](maneuver/far-side-turn-across-oncoming.yml) | maneuver | Far-side turn across oncoming traffic | 4 | 7v / 5i / 2o | 1v / 1i / 0o | 46 |
 | [freeway-lane-change.yml](maneuver/freeway-lane-change.yml) | maneuver | Freeway lane change | 5 | 7v / 6i / 2o | 2v / 1i / 0o | 47 |
 | [overtake-cyclist.yml](maneuver/overtake-cyclist.yml) | maneuver | Overtake a cyclist | 4 | 3v / 1i / 0o | — | 21 |
