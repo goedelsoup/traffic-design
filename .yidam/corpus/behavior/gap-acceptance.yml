@@ -11,8 +11,17 @@ description: |
   - the follow-up headway, the time between successive queued drivers entering the same gap.
   [inference] With no conflicting flow, "the maximum entry flow is given by 3,600 seconds per
   hour divided by the follow-up headway". [verified] The HCM 2010 intercept of 1,130 pc/h
-  therefore implies a follow-up headway of about 3.2 s. [inference] What critical headway the
-  regression's slope implies is [open], because no source read states the relation.
+  therefore implies a follow-up headway of about 3.2 s. [inference] The field study behind it
+  states the relation: intercept 3,600/tf and slope (tc − tf/2)/3,600. With the measured
+  tf = 3.2 s and tc = 5.1 s these give 1,125 and 0.0010, against the regression's 1,129 and
+  0.0010. [verified] At US single-lane sites in 2003 the critical headway ranged from 4.2 to
+  5.9 s (weighted mean 5.0 s), and the follow-up headway from 2.6 to 4.3 s by site. [verified]
+  Source: [NCHRP Report 572](../../catalog/nchrp-572.md) pp. 42–45 and 59.
+  Critical headway fell as conflicting flow rose (r = −0.63). The authors note this may be an
+  artefact of shorter headways being on offer at high flows. [verified] Follow-up headway rose
+  with exiting flow at single-lane sites (r = +0.56): "some entering drivers tend to hesitate
+  during an exiting vehicle event". [verified] An exiting car that the entering driver cannot
+  yet read as exiting therefore costs entry capacity. [inference]
   It varies with geometry and with drivers:
   - "entries that are more perpendicular requiring slower speeds and thus longer headways".
     [verified]
@@ -34,6 +43,8 @@ links:
   - target: ../../catalog/nchrp-672.md
     relationship: cites
   - target: ../../catalog/nchrp-1043.md
+    relationship: cites
+  - target: ../../catalog/nchrp-572.md
     relationship: cites
   - target: ../behavior.ont.yml
     relationship: instance-of

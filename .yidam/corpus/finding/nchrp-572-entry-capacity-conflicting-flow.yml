@@ -1,0 +1,56 @@
+class: finding
+label: NCHRP 572 — single-lane roundabout entry capacity falls exponentially with conflicting flow at US sites
+description: |
+  Video of queued minutes at US roundabout entries, recorded at 31 sites in spring and summer
+  2003, was regressed against the flow circulating past each entry. For single-lane entries, the
+  maximum entering flow fell from about 18 veh/min with no conflicting flow, along
+  y = 18.286e^(−0.0677x) in veh/min (R² = 0.54). The recommended form is
+  c = 1,130·exp(−0.0010·vc), c in veh/h and vc in pcu/h. [verified] For the critical lane of a
+  two-lane entry the recommended slope is shallower, c = 1,130·exp(−0.0007·vc). [verified]
+  Source: [NCHRP Report 572](../../catalog/nchrp-572.md) pp. 58–62.
+  The fitted constants match gap acceptance. A follow-up headway of 3.2 s and a critical
+  headway of 5.1 s give an intercept of 3,600/3.2 ≈ 1,125 and a slope of
+  (5.1 − 3.2/2)/3,600 ≈ 0.0010, against the regression's 1,129 and 0.0010. [verified]
+  So the field curve is what the gap mechanism predicts from headways measured at the same
+  entries. [inference]
+  Each further 100 pcu/h of conflicting flow removes about 9.5% of the remaining single-lane
+  capacity: about 1,020 veh/h at 100, 685 at 500 and 415 at 1,000 pcu/h. [inference] These are
+  computed here from Eq. 4-4.
+  Conflicting flow dominates the rest. Its standardised coefficient in the single-lane multiple
+  regression is −0.741. No geometric term exceeds 0.233 in magnitude, and only flare width is
+  significant at 0.99. [verified]
+properties:
+  method: cross-sectional
+  effect_value: -0.0010
+  effect_unit: exponent per pcu/h of conflicting flow in single-lane entry capacity, c = 1,130·exp(−0.0010·vc) veh/h
+  conditions: |
+    US roundabouts filmed in 2003, 3–9 years old. Capacity is the entering flow in minutes with a
+    queue present throughout, confirmed on video or from the headways. Table 46 lists 18
+    single-lane entries; the number of queued minutes behind the regression is not stated in
+    the pages read. Minute-by-minute R² is about 0.5, and the model overestimates capacity at
+    high circulating flows. [verified] Too few US
+    multilane entries ran at capacity to fit separate models for each lane configuration.
+    [verified] International models fitted elsewhere overpredicted capacity at all but two
+    sites. [verified] So the constants describe US drivers of 2003, not drivers in general.
+    [inference] The current HCM uses a 2015 recalibration, which was not read. [verified]
+    Source: [NCHRP Research Report 1043](../../catalog/nchrp-1043.md) §8.7. Method is recorded as cross-sectional
+    because capacity is compared across minutes and entries with different conflicting flows,
+    not before and after a change. [inference]
+  standing: verified
+links:
+  - target: ../mechanism/conflicting-flow-limits-entry-capacity.yml
+    relationship: supports
+    claim_tag: verified
+    source: nchrp-572
+  - target: ../performance-measure/entry-lane-capacity.yml
+    relationship: quantifies
+  - target: ../facility/single-lane-roundabout.yml
+    relationship: observed-at
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/nchrp-572.md
+    relationship: cites
+  - target: ../../catalog/nchrp-1043.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
