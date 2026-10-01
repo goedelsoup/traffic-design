@@ -4,9 +4,13 @@ description: |
   In an EB before-after study of 27 sites, a pedestrian hybrid beacon with advance YIELD or
   STOP markings and signs gave a pedestrian-crash CMF of 0.244 (S.E. 0.128, p <0.001).
   Pedestrian crashes went from 10 before to 4 after. [verified] The authors call it "quite
-  consistent with the 69 percent reduction reported by Fitzpatrick and Park" for Tucson,
-  which was not read. [verified] Source:
-  [NCHRP Research Report 841](../../catalog/nchrp-841.md) Table 4-4 and p.30.
+  consistent with the 69 percent reduction reported by Fitzpatrick and Park" for Tucson.
+  [verified] Source: [NCHRP Research Report 841](../../catalog/nchrp-841.md) Table 4-4 and
+  p.30. That 69% is the index 0.309 (se 0.156) on the wider street-name crash set, from 4
+  crashes against 12.8 expected. [verified] Source:
+  [FHWA-HRT-10-042](../../catalog/fitzpatrick-park-2010.md) Table 14; see
+  [that finding](fitzpatrick-park-2010-hawk-crashes.yml). Both studies are mostly Tucson
+  beacons, so the agreement is partly the same sites seen twice. [inference]
   Total crashes at the same sites gave a CMF of 0.820 (p 0.021). Rear-end and sideswipe
   crashes gave 0.876, with p 0.264. [verified] So the beacon did not trade pedestrian crashes
   for a measurable rise in rear-end crashes. [inference]
@@ -48,6 +52,8 @@ links:
   - target: ../jurisdiction/united-states.yml
     relationship: observed-in
   - target: ../../catalog/nchrp-841.md
+    relationship: cites
+  - target: ../../catalog/fitzpatrick-park-2010.md
     relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of

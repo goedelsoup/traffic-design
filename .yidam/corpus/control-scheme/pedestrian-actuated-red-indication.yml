@@ -6,6 +6,16 @@ description: |
   signal and the HAWK signal beacon. Their yielding rates were statistically similar, all
   above 97% on average. [verified] Source: [NCHRP Report 562](../../catalog/nchrp-562.md) Table 21 and p.49.
   It turns a yielding decision into a stop at a red light. [inference]
+  The pedestrian hybrid beacon ends its red with alternating flashing red during the pedestrian
+  clearance interval. In Tucson drivers may then go after a full stop once pedestrians have
+  crossed their lane, so drivers wait only as long as pedestrians actually need. [verified]
+  Source: [FHWA-HRT-10-042](../../catalog/fitzpatrick-park-2010.md) pp. 2–3. The cost is a
+  second decision: Tucson received complaints that drivers in a dispersing queue went through
+  the flashing red without stopping, and police enforced at the beacons. [verified] Source:
+  pp. 3–4. So the scheme compels the first stop by a red and leaves the restart to drivers'
+  judgement. [inference] Its sequence is a Standard in the 2009 MUTCD. [verified] Source:
+  [MUTCD 2009](../../catalog/mutcd-2009.md) §4F.03; see
+  [the standard](../design-standard/mutcd-2009-pedestrian-hybrid-beacon.yml).
 properties:
   control_type: signal-phasing
   right_of_way: |
@@ -15,6 +25,10 @@ links:
   - target: ../control-device/pedestrian-hybrid-beacon.yml
     relationship: communicated-by
   - target: ../../catalog/nchrp-562.md
+    relationship: cites
+  - target: ../../catalog/fitzpatrick-park-2010.md
+    relationship: cites
+  - target: ../../catalog/mutcd-2009.md
     relationship: cites
   - target: ../control-scheme.ont.yml
     relationship: instance-of

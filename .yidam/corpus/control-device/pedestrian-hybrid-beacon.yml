@@ -10,6 +10,17 @@ description: |
   rests on a handful of crashes, and about 90% of the sites studied were in Tucson.
   [verified] Source: [NCHRP Research Report 841](../../catalog/nchrp-841.md) Table 4-4 and
   p.49. See [that finding](../finding/nchrp-841-phb-pedestrian-crashes.yml).
+  An earlier EB study of 21 Tucson HAWKs found 4 pedestrian crashes after installation against
+  12.8 expected, an index of 0.309 (se 0.156). [verified] Source:
+  [FHWA-HRT-10-042](../../catalog/fitzpatrick-park-2010.md) Table 14. See
+  [that finding](../finding/fitzpatrick-park-2010-hawk-crashes.yml). Both studies draw mostly
+  on Tucson, so the beacon's crash effect rests largely on one city. [inference]
+  Its face is two red lenses side by side over one yellow. [verified] The 2009 MUTCD requires
+  that layout, a marked crosswalk and pedestrian actuation if the beacon is used. [verified]
+  Source: [MUTCD 2009](../../catalog/mutcd-2009.md) §4F.01–4F.02; see
+  [the standard](../design-standard/mutcd-2009-pedestrian-hybrid-beacon.yml). Tucson first
+  mounted the heads vertically, like a signal, and changed the layout after critics said a dark
+  vertical head looked like a broken signal. [verified] Source: FHWA-HRT-10-042 p. 9.
 properties:
   device_kind: beacon
   modality: visual
@@ -19,6 +30,10 @@ links:
   - target: ../../catalog/nchrp-562.md
     relationship: cites
   - target: ../../catalog/nchrp-841.md
+    relationship: cites
+  - target: ../../catalog/fitzpatrick-park-2010.md
+    relationship: cites
+  - target: ../../catalog/mutcd-2009.md
     relationship: cites
   - target: ../control-device.ont.yml
     relationship: instance-of
