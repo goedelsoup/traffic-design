@@ -1,0 +1,42 @@
+class: flow-phenomenon
+label: Crowd turbulence
+description: |
+  Irregular mass motion in an extremely dense crowd. People are pushed involuntarily in all
+  directions, and those who fall may be trampled. [verified] It was described from video of
+  the crowd in front of the 44 m wide entrance of the Jamarat Bridge in Mina, during the Hajj
+  on 12 January 2006, when a crowd accident occurred. [verified] Source:
+  [Helbing et al. 2007](../../catalog/helbing-2007-crowd-disaster.md) Data analysis.
+  It was the second of two sudden changes. Smooth flow turned into stop-and-go waves at about
+  11:53, when the outflow fell below 0.8 persons per metre per second. At 12:19 it turned
+  into turbulence, when the "pressure" passed 0.02 s⁻². [verified] Source: Figs 2b, 3c.
+  Pressure here is local density times the variance of local velocity. [verified] Source:
+  Eq. 9. The accident began about 10 minutes after the turbulence did, and more than 30
+  minutes after the flow fell below 0.8. [verified] Source: Summary. So both changes gave
+  some warning. [inference]
+  Density alone did not mark the danger. Local densities exceeded 10 persons/m², and the
+  highest local densities were about twice the average. [verified] Speed never fell to zero.
+  Flow fell by a factor of 3 or more above 6 persons/m², then rose to a second maximum at
+  9 persons/m². [verified] Source: Fig. 1 and text. This upper branch is missing from the
+  [pedestrian fundamental diagram](pedestrian-speed-density-relation.yml) as usually drawn.
+  [inference] The site was flat and open, without significant counterflow. [verified] So
+  turbulence needs no stairs, narrow door or opposing stream, only a dense crowd pressing
+  forward toward a bottleneck. [inference] The authors attribute that bottleneck to flows
+  merging from several directions. [verified] Source: Fig. 2c caption.
+  The evidence is one event at one site. [verified] The two thresholds are each one crossing
+  in one time series, and the authors state that they depend on the measurement radius.
+  [verified] Source: Summary. Whether 0.8 persons/(m·s) and 0.02 s⁻² carry over to other
+  crowds, body sizes or camera set-ups is [open]. The changes made for the next Hajj
+  included one-way streets and plaza, no space for crowds to accumulate, automated counting
+  and scheduled arrivals, and that Hajj was safe. [verified] Source: Implications. One
+  following year with many changes at once cannot show which of them worked. [inference]
+properties:
+  scale: mesoscopic
+  medium: pedestrian
+links:
+  - target: ../behavior/crowd-spacing.yml
+    relationship: emerges-from
+    claim_tag: inference
+  - target: ../../catalog/helbing-2007-crowd-disaster.md
+    relationship: cites
+  - target: ../flow-phenomenon.ont.yml
+    relationship: instance-of
