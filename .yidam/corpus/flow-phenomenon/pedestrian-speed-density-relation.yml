@@ -32,6 +32,18 @@ description: |
   [verified] The densities were measured within a radius of about 1 m. The authors note
   that many other measurements average over larger areas. [verified] Source: Data analysis.
   So the values are not directly comparable with those above. [inference]
+  Field crowds that are not all trying to get somewhere fill the space below the curve. At a
+  festival square in Lyon, the fastest speeds at each density formed an envelope broadly
+  compatible with Weidmann's formula, but many points fell between zero and it, from people
+  strolling with a group or halted. [verified] Source:
+  [Dufour et al. 2025](../../catalog/dufour-2025-lyon-festival-crowd.md) Supplement §D.
+  In one sequence, mean speed was about 1 m/s at 0.4 ped/m², and the authors ascribe the
+  reduced speed at low density to standing people and social groups. [verified] Source:
+  Supplement §C. Weidmann's curve with the paper's parameters gives about 1.3 m/s there.
+  [inference] So under a [mass public event](../context/mass-public-event.yml) the
+  diagram is an upper bound on speed, not a prediction of it, and a capacity read from it
+  overstates what the space delivers. [inference] How far below the bound such a crowd
+  sits, as a function of its mix of walkers and standers, is [open].
 properties:
   scale: macroscopic
   medium: pedestrian
@@ -48,6 +60,8 @@ links:
   - target: ../../catalog/zhang-2012.md
     relationship: cites
   - target: ../../catalog/helbing-2007-crowd-disaster.md
+    relationship: cites
+  - target: ../../catalog/dufour-2025-lyon-festival-crowd.md
     relationship: cites
   - target: ../flow-phenomenon.ont.yml
     relationship: instance-of
