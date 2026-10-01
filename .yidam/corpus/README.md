@@ -24,6 +24,7 @@ Sorted by: kind, then alphabetically.
 | [crowd-spacing.yml](behavior/crowd-spacing.yml) | behavior | Interpersonal spacing in crowds | 6 | 4v / 3i / 0o | — | 32 |
 | [driver-yielding.yml](behavior/driver-yielding.yml) | behavior | Driver yielding to pedestrians | 5 | 4v / 3i / 0o | — | 31 |
 | [gap-acceptance.yml](behavior/gap-acceptance.yml) | behavior | Gap acceptance at a yield-controlled entry | 6 | 10v / 4i / 0o | — | 50 |
+| [micromobility-route-choice.yml](behavior/micromobility-route-choice.yml) | behavior | Micromobility route choice | 4 | 6v / 3i / 1o | 0v / 1i / 0o | 34 |
 | [passing-clearance-choice.yml](behavior/passing-clearance-choice.yml) | behavior | Passing-clearance choice | 4 | 2v / 2i / 0o | — | 22 |
 | [pedestrian-gap-acceptance.yml](behavior/pedestrian-gap-acceptance.yml) | behavior | Pedestrian gap acceptance at an uncontrolled crossing | 5 | 5v / 3i / 0o | — | 33 |
 | [pedestrian-scanning-before-crossing.yml](behavior/pedestrian-scanning-before-crossing.yml) | behavior | Pedestrian scanning before crossing (looking left and right) | 5 | 5v / 1i / 1o | — | 33 |
@@ -51,7 +52,7 @@ Sorted by: kind, then alphabetically.
 | [central-island.yml](design-element/central-island.yml) | design-element | Roundabout central island | 2 | 3v / 1i / 1o | — | 20 |
 | [circulatory-roadway.yml](design-element/circulatory-roadway.yml) | design-element | Roundabout circulatory roadway | 2 | 1v / 2i / 0o | — | 17 |
 | [corner-curb.yml](design-element/corner-curb.yml) | design-element | Corner kerb return | 2 | 0v / 2i / 0o | — | 14 |
-| [cycle-track.yml](design-element/cycle-track.yml) | design-element | Cycle track | 2 | 2v / 1i / 1o | — | 18 |
+| [cycle-track.yml](design-element/cycle-track.yml) | design-element | Cycle track | 4 | 5v / 2i / 1o | — | 32 |
 | [egress-stair.yml](design-element/egress-stair.yml) | design-element | Egress stair | 4 | 4v / 4i / 1o | — | 31 |
 | [marked-crosswalk.yml](design-element/marked-crosswalk.yml) | design-element | Marked crosswalk | 2 | 3v / 1i / 0o | — | 21 |
 | [median-refuge-island.yml](design-element/median-refuge-island.yml) | design-element | Median refuge island | 4 | 3v / 3i / 0o | — | 30 |
@@ -81,6 +82,7 @@ Sorted by: kind, then alphabetically.
 | [two-lane-rural-road.yml](facility/two-lane-rural-road.yml) | facility | Two-lane rural road | 3 | 1v / 2i / 0o | — | 22 |
 | [uncontrolled-pedestrian-crossing.yml](facility/uncontrolled-pedestrian-crossing.yml) | facility | Uncontrolled pedestrian crossing | 8 | 3v / 2i / 0o | — | 38 |
 | [barbosa-1995-speed-between-measures.yml](finding/barbosa-1995-speed-between-measures.yml) | finding | Barbosa 1995 — speed between calming measures follows the crossing speed of the one before | 5 | 5v / 1i / 0o | 0v / 1i / 0o | 35 |
+| [basch-2023-bike-lane-obstruction.yml](finding/basch-2023-bike-lane-obstruction.yml) | finding | Basch et al. 2023 — when a parked vehicle or garbage blocked a Manhattan protected bike lane, 88% of riders went round it through the traffic lane | 3 | 6v / 3i / 0o | — | 34 |
 | [bhagavathula-2021-crosswalk-lighting-plateau.yml](finding/bhagavathula-2021-crosswalk-lighting-plateau.yml) | finding | Bhagavathula et al. 2021 — night detection of a crossing mannequin stops improving above about 10 lux vertical at midblock and 14 lux horizontal at intersections, and older drivers detect about 60 m closer | 4 | 7v / 2i / 1o | 0v / 1i / 0o | 42 |
 | [bhuiyan-2023-melbourne-tram-incidents.yml](finding/bhuiyan-2023-melbourne-tram-incidents.yml) | finding | Bhuiyan et al. 2023 — Melbourne riders mostly skid on tram track, but hospitals mostly see wedged wheels | 5 | 9v / 1i / 0o | 0v / 2i / 0o | 41 |
 | [bottleneck-specific-flow-experiments.yml](finding/bottleneck-specific-flow-experiments.yml) | finding | Seyfried et al. — bottleneck flow grows linearly with width | 6 | 11v / 3i / 0o | — | 48 |
@@ -126,6 +128,7 @@ Sorted by: kind, then alphabetically.
 | [retting-2002-change-interval-retiming.yml](finding/retting-2002-change-interval-retiming.yml) | finding | Retting, Chapline and Williams 2002 — re-timing yellow and all-red to ITE cut injury crashes 12% and pedestrian/bicyclist crashes 37% | 5 | 2v / 2i / 0o | 0v / 1i / 0o | 39 |
 | [retting-2008-longer-yellow-red-light-running.yml](finding/retting-2008-longer-yellow-red-light-running.yml) | finding | Retting, Ferguson and Farmer 2008 — a yellow about 1 s longer cut the odds of red light running by 36% | 4 | 3v / 1i / 0o | — | 30 |
 | [roudsari-2004-ltv-pedestrian-mortality.yml](finding/roudsari-2004-ltv-pedestrian-mortality.yml) | finding | Roudsari et al. 2004 — light trucks kill struck pedestrians at about 3.4 times the rate of cars | 4 | 3v / 1i / 0o | — | 30 |
+| [schumann-2025-e-scooter-route-choice.yml](finding/schumann-2025-e-scooter-route-choice.yml) | finding | Schumann et al. 2025 — shared e-scooter riders in Mannheim/Ludwigshafen valued a metre of cycle lane or track at 51–134% of a metre of route length, and most trips broke a one-way or pedestrian-area rule | 4 | 7v / 3i / 0o | — | 40 |
 | [seyfried-2005-single-file-speed-density.yml](finding/seyfried-2005-single-file-speed-density.yml) | finding | Seyfried et al. 2005 — single-file walkers need 0.36 m plus 1.06 s of speed | 5 | 5v / 1i / 0o | — | 34 |
 | [shurbutt-2010-rrfb-yielding.yml](finding/shurbutt-2010-rrfb-yielding.yml) | finding | Shurbutt and Van Houten 2010 — RRFBs raised driver yielding at multilane uncontrolled crosswalks from near zero to about 80–90%, held it for two years, and at the one night site from 5% to 85–100% | 6 | 10v / 2i / 1o | 0v / 1i / 0o | 49 |
 | [smith-2002-single-hump-speed-decay.yml](finding/smith-2002-single-hump-speed-decay.yml) | finding | Smith et al. 2002 — a single temporary hump's speed reduction was gone 300–400 ft downstream | 5 | 5v / 1i / 0o | 0v / 1i / 0o | 36 |
@@ -163,7 +166,7 @@ Sorted by: kind, then alphabetically.
 | [turning-vehicle-pedestrian-conflict.yml](interaction/turning-vehicle-pedestrian-conflict.yml) | interaction | Turning vehicle–pedestrian conflict | 5 | 0v / 4i / 0o | — | 23 |
 | [australia.yml](jurisdiction/australia.yml) | jurisdiction | Australia | 2 | 2v / 1i / 0o | — | 17 |
 | [canada.yml](jurisdiction/canada.yml) | jurisdiction | Canada | 2 | 2v / 1i / 0o | — | 16 |
-| [germany.yml](jurisdiction/germany.yml) | jurisdiction | Germany | 2 | 1v / 1i / 0o | — | 15 |
+| [germany.yml](jurisdiction/germany.yml) | jurisdiction | Germany | 3 | 3v / 1i / 0o | — | 21 |
 | [hungary.yml](jurisdiction/hungary.yml) | jurisdiction | Hungary | 2 | 1v / 1i / 0o | — | 15 |
 | [japan.yml](jurisdiction/japan.yml) | jurisdiction | Japan | 2 | 1v / 1i / 0o | — | 15 |
 | [netherlands.yml](jurisdiction/netherlands.yml) | jurisdiction | Netherlands | 3 | 2v / 1i / 0o | — | 21 |
@@ -199,6 +202,7 @@ Sorted by: kind, then alphabetically.
 | [roundabout-conflict-point-reduction.yml](mechanism/roundabout-conflict-point-reduction.yml) | mechanism | The central island removes high-speed-difference conflicts | 4 | 5v / 3i / 0o | — | 33 |
 | [roundabout-geometric-speed-control.yml](mechanism/roundabout-geometric-speed-control.yml) | mechanism | Entry geometry holds roundabout speeds down | 4 | 4v / 4i / 0o | — | 39 |
 | [safety-in-numbers.yml](mechanism/safety-in-numbers.yml) | mechanism | Safety in numbers — more walking and cycling, lower risk per walker or cyclist | 7 | 11v / 3i / 3o | 0v / 0i / 1o | 64 |
+| [separated-network-draws-micromobility-routes.yml](mechanism/separated-network-draws-micromobility-routes.yml) | mechanism | Separated bicycle infrastructure draws micromobility riders onto longer routes | 5 | 4v / 5i / 0o | — | 39 |
 | [single-vehicle-wave-damping.yml](mechanism/single-vehicle-wave-damping.yml) | mechanism | One vehicle holding a steady speed damps stop-and-go waves behind it | 7 | 8v / 2i / 1o | — | 51 |
 | [speed-recovery-between-devices.yml](mechanism/speed-recovery-between-devices.yml) | mechanism | Speed recovery between calming devices | 9 | 5v / 5i / 0o | — | 58 |
 | [yellow-interval-dilemma-zone.yml](mechanism/yellow-interval-dilemma-zone.yml) | mechanism | Yellow interval creates a dilemma zone | 10 | 8v / 2i / 2o | — | 59 |
@@ -234,6 +238,7 @@ Sorted by: kind, then alphabetically.
 | [volume-to-capacity-ratio.yml](performance-measure/volume-to-capacity-ratio.yml) | performance-measure | Volume-to-capacity ratio | 3 | 3v / 1i / 0o | 0v / 1i / 0o | 23 |
 | [cyclist.yml](road-user-type/cyclist.yml) | road-user-type | Cyclist | 6 | 5v / 4i / 1o | — | 49 |
 | [driver.yml](road-user-type/driver.yml) | road-user-type | Driver | 3 | 0v / 2i / 0o | — | 16 |
+| [e-scooter-rider.yml](road-user-type/e-scooter-rider.yml) | road-user-type | E-scooter rider | 3 | 3v / 3i / 1o | — | 29 |
 | [pedestrian.yml](road-user-type/pedestrian.yml) | road-user-type | Pedestrian | 3 | 0v / 2i / 0o | — | 17 |
 | [freeway-lane-drop-in-rain.yml](scenario/freeway-lane-drop-in-rain.yml) | scenario | Freeway lane drop at the evening peak in rain | 11 | 5v / 11i / 1o | 0v / 1i / 0o | 70 |
 | [multilane-rrfb-crossing-at-night.yml](scenario/multilane-rrfb-crossing-at-night.yml) | scenario | Multilane uncontrolled crosswalk with an RRFB, after dark | 8 | 5v / 4i / 1o | — | 51 |
