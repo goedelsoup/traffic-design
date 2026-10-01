@@ -16,6 +16,15 @@ description: |
   [NCHRP Research Report 841](../../catalog/nchrp-841.md) Table 4-23.
   The setting is urban because the study sites were in US cities, such as Milwaukee, Cleveland
   and Cambridge. [inference]
+  The British Zebra crossing is a marked form of it, with a flashing
+  [Belisha beacon](../control-device/belisha-beacon.yml) at each end. [inference] In Great
+  Britain in 2021–2025, 23.4% of pedestrians hurt at Zebra crossings in daylight were killed or
+  seriously injured, against 32.0% at signalled light crossings and 28.0% where there was no
+  crossing facility within 50 m. [verified] Source:
+  [STATS19 crossing type and darkness](../../catalog/dft-stats19-2021-2025-crossing-type-darkness.md).
+  Zebras sit more often on 20 mph roads, so the lower severity may reflect speed rather than the
+  crossing type. [inference] See
+  [a Zebra crossing after dark](../scenario/zebra-crossing-on-a-lit-street-after-dark.yml).
 properties:
   facility_type: midblock-crossing
   setting: urban
@@ -34,5 +43,9 @@ links:
     relationship: cites
   - target: ../../catalog/nchrp-841.md
     relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-crossing-type-darkness.md
+    relationship: cites
+  - target: ../control-device/belisha-beacon.yml
+    relationship: related-to
   - target: ../facility.ont.yml
     relationship: instance-of
