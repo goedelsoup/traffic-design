@@ -1,0 +1,61 @@
+class: road-user-type
+label: Child cyclist
+description: |
+  A child riding a bicycle, alone or with others, on a street, footway or path. [inference]
+  Young riders and teenage riders differ, so the role covers two stages. A young child rides
+  near home, often out of a driveway or from the kerb. An older child rides further, on through
+  roads and at junctions, much as an adult does. [inference]
+
+  **Where they get hurt.** US police reports for 2016–2020 held 148,828 injured cyclists under
+  40, and 41% were under 20. [verified] Source:
+  [Swedler et al. 2024](../../catalog/swedler-2024-child-pedestrian-cyclist-injury.md)
+  Results. Among those under 20, 81% were boys. [verified] The pattern for riders aged 0–9
+  stands apart, by share of injured cyclists in each age group:
+
+  | Circumstance | 0–9 | 10–19 | 20–29 |
+  |---|---:|---:|---:|
+  | Cyclist rode out mid-block without yielding | 26.2% | 5.0% | 2.6% |
+  | Cyclist failed to yield at a junction | 13.9% | 18.9% | 11.0% |
+  | Motorist turning | 6.0% | 11.7% | 19.3% |
+  | Away from a junction | 53.1% | 29.1% | 33.3% |
+
+  [verified] Source: Table 2. So for the youngest riders the typical crash is riding into the
+  road between junctions. For teenagers it moves to the junction, and for adults to a turning
+  vehicle. [inference] The young rider's mid-block crash mirrors the "dart-out" crash of the
+  young child on foot. See [child pedestrian](child-pedestrian.yml). [inference]
+
+  **How badly.** Among injured riders under 20, being hit by a truck or bus rather than a car
+  carried a fatality risk ratio of 8.03. A rural crash carried 2.39 against an urban one.
+  [verified] Source: Table 3. Injured riders aged 0–9 were more likely to die than injured
+  riders aged 20–29 (RR 1.33, 95% CI 1.04 to 1.65). [verified] Vans, utility vehicles and
+  light trucks were involved in 44.4% of injuries to riders aged 0–9, against 23.2% at 20–29.
+  [verified] Source: Table 2. A taller front end striking a small body may explain part of
+  that. [inference] See [sport utility vehicle](../vehicle-type/sport-utility-vehicle.yml).
+
+  **What the data cannot say.** There is no measure of how much children ride. Rates are per
+  head of population. [verified] Source: Methods and Limitations. So the higher injury
+  rate at 10–19 may reflect more riding, not riskier riding. [inference] The data are
+  police-reported crashes on public roads. The authors cite hospital data in which about 71% of
+  cyclist crashes happen off the roadway. [verified] Source: Limitations. Whether
+  separated paths, lower speeds or training cut the mid-block crash for young riders is
+  [open] in this corpus. So is how a young child's balance and speed judgement bound what
+  they can do in traffic.
+properties:
+  protection: unprotected
+links:
+  - target: ../vehicle-type/conventional-bicycle.yml
+    relationship: moves-in
+    claim_tag: inference
+  - target: cyclist.yml
+    relationship: related-to
+  - target: child-pedestrian.yml
+    relationship: related-to
+  - target: ../vehicle-type/sport-utility-vehicle.yml
+    relationship: related-to
+  - target: ../interaction/right-turning-truck-vulnerable-user-conflict.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/swedler-2024-child-pedestrian-cyclist-injury.md
+    relationship: cites
+  - target: ../road-user-type.ont.yml
+    relationship: instance-of
