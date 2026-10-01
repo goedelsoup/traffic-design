@@ -1,6 +1,6 @@
 ---
 name: "Department for Transport 2020 — Cycle Infrastructure Design (LTN 1/20)"
-description: "National guidance for England and Northern Ireland on cycle infrastructure design; read for its basis (§1.1–1.3), when to protect cyclists from motor traffic (§4.4.1–4.4.6) and cycle lane and track widths (§5.5, Tables 5-2 and 5-3)."
+description: "National guidance for England and Northern Ireland on cycle infrastructure design; read for its basis (§1.1–1.3), when to protect cyclists from motor traffic (§4.4.1–4.4.6) and cycle lane and track widths (§5.5, Tables 5-2 and 5-3), and contraflow cycling (§6.4.21–6.4.23, §7.3.4–7.3.5)."
 type: standard
 obtained: true
 retrieved: 2026-10-01
@@ -20,7 +20,8 @@ steering group, per the title page verso.
 
 ## What was read
 
-Chapter 1 (§1.1–1.5), §4.3–4.4 and §5.4.3–5.5.4 with Tables 5-2 and 5-3. Page numbers are the
+Chapter 1 (§1.1–1.5), §4.3–4.4, §5.4.3–5.5.4 with Tables 5-2 and 5-3, §6.4.21–6.4.23 and
+§7.3.4–7.3.5. Page numbers are the
 printed ones.
 
 - **Force, §1.1.1 (p. 6).** "Local authorities are responsible for setting design standards for
@@ -61,6 +62,25 @@ printed ones.
 - **Table 5-3 (p. 43), "Additional width at fixed objects".** Kerbs up to 60 mm, none; kerbs
   61–150 mm, 200 mm; vertical feature 151–600 mm, 250 mm; above 600 mm, 500 mm. §5.5.4: people
   "will naturally be wary of riding immediately next to walls and kerbs."
+
+- **Contraflow lanes, §6.4.21–6.4.23 (p. 64).** "There should be a general presumption in favour
+  of cycling in both directions in one way streets, unless there are safety, operational or cost
+  reasons why it is not feasible." "Cycle lanes and tracks may operate in the opposite direction
+  to motor traffic, although contraflow cycling is also permissible with signs but without a
+  marked lane or cycle track". "Contraflow cycle lanes should normally be mandatory, although an
+  advisory lane may be considered where the speed limit is 20mph and the motor traffic flow is
+  1,000 PCU per day or less." "The entrance to the street for cyclists in the contraflow
+  direction should always be protected by an island to give protection against turning
+  vehicles (see Figure 6.25) where traffic speed and flow is higher."
+- **Contraflow without a lane, §7.3.4–7.3.5 (p. 78).** Permitting contraflow cycling "should
+  always be considered. On quiet low speed streets, there may be no need for a cycle lane".
+  "Where there is good visibility cyclists and on-coming drivers should be able to negotiate
+  passage safely." "Where speed is low in urban areas, contraflow cycling without a dedicated
+  cycle lane has been found to be successful even on narrow streets with on-street car
+  parking." Recommended minimum carriageway widths: "2.6m with no car parking", "3.9m based on
+  car passing cycle, no car parking", "4.6m with car parking on one side of the road", "6.6m
+  with car parking on both sides of the road". §7.3.5 gives no source for "found to be
+  successful" and does not define "low".
 
 ## Defects noticed
 

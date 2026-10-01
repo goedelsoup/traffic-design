@@ -16,6 +16,14 @@ description: |
   width, and the analysis was bivariate. [verified] Source: Table 6, Discussion. So width's
   own effect is not separated from the higher-speed, higher-class roads it comes with.
   [inference] How much clearance each extra metre buys is [open] here.
+  Width also decides whether two-way cycling fits on a one-way street without a marked lane.
+  [inference] England's design note recommends minimum carriageway widths for
+  [contraflow cycling](../control-scheme/contraflow-cycling.yml) of 2.6 m with no parking and
+  3.9 m for a car to pass a cycle. With parking, the minimums are 4.6 m on one side and 6.6 m on
+  both. [verified] Source:
+  [LTN 1/20](../../catalog/dft-2020-ltn-1-20-cycle-infrastructure-design.md) §7.3.5, p. 78.
+  Each side of parking adds about 2 m to the minimum. [inference] The note gives no derivation
+  for these figures. [verified]
 properties:
   symbol: w_road
   unit: m
@@ -25,6 +33,10 @@ links:
     relationship: parameter-of
     claim_tag: inference
   - target: ../../catalog/fian-2025-passing-distance-austria.md
+    relationship: cites
+  - target: ../control-scheme/contraflow-cycling.yml
+    relationship: parameter-of
+  - target: ../../catalog/dft-2020-ltn-1-20-cycle-infrastructure-design.md
     relationship: cites
   - target: ../design-parameter.ont.yml
     relationship: instance-of
