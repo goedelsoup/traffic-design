@@ -41,6 +41,7 @@ Sorted by: kind, then alphabetically.
 | [child-protection-zone.yml](context/child-protection-zone.yml) | context | Child protection zone (school zone) | 7 | 7v / 9i / 1o | 0v / 3i / 0o | 63 |
 | [clock-change-transition.yml](context/clock-change-transition.yml) | context | Clock change between standard and daylight saving time | 6 | 11v / 6i / 1o | 0v / 2i / 0o | 57 |
 | [darkness.yml](context/darkness.yml) | context | Darkness | 15 | 9v / 12i / 1o | — | 100 |
+| [defective-road-surface.yml](context/defective-road-surface.yml) | context | Poor or defective carriageway surface | 10 | 8v / 12i / 1o | 0v / 1i / 1o | 58 |
 | [emergency-evacuation.yml](context/emergency-evacuation.yml) | context | Emergency evacuation | 3 | 0v / 2i / 1o | — | 17 |
 | [extreme-heat.yml](context/extreme-heat.yml) | context | Extreme heat | 5 | 10v / 4i / 1o | 0v / 3i / 0o | 43 |
 | [flooded-carriageway.yml](context/flooded-carriageway.yml) | context | Flooded carriageway | 6 | 8v / 5i / 2o | 1v / 3i / 0o | 44 |
@@ -403,7 +404,7 @@ Sorted by: kind, then alphabetically.
 | [volume-to-capacity-ratio.yml](performance-measure/volume-to-capacity-ratio.yml) | performance-measure | Volume-to-capacity ratio | 3 | 3v / 1i / 0o | 0v / 1i / 0o | 23 |
 | [alcohol-impaired-pedestrian.yml](road-user-type/alcohol-impaired-pedestrian.yml) | road-user-type | Alcohol-impaired pedestrian | 9 | 18v / 8i / 2o | 0v / 1i / 0o | 75 |
 | [child-pedestrian.yml](road-user-type/child-pedestrian.yml) | road-user-type | Child pedestrian | 13 | 16v / 7i / 2o | 0v / 1i / 0o | 94 |
-| [cyclist.yml](road-user-type/cyclist.yml) | road-user-type | Cyclist | 12 | 10v / 9i / 1o | — | 91 |
+| [cyclist.yml](road-user-type/cyclist.yml) | road-user-type | Cyclist | 14 | 11v / 11i / 1o | — | 104 |
 | [driver.yml](road-user-type/driver.yml) | road-user-type | Driver | 10 | 5v / 4i / 0o | 1v / 0i / 0o | 53 |
 | [e-bike-rider.yml](road-user-type/e-bike-rider.yml) | road-user-type | E-bike rider | 5 | 12v / 9i / 6o | — | 70 |
 | [e-scooter-rider.yml](road-user-type/e-scooter-rider.yml) | road-user-type | E-scooter rider | 5 | 6v / 5i / 2o | — | 47 |
