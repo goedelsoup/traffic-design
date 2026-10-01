@@ -1,0 +1,64 @@
+id: idm-ring
+summary: The first built calculator is an IDM ring simulation, run as a Python script through yidam run, writing a signal table to .yidam/computed/
+context: |
+  After phase 9 the user asked whether connector, calculator or featurizer work made sense yet.
+  The review checked each declared calculator against what the corpus holds:
+  - impact-energy has its inputs, but computes nothing the corpus is uncertain about.
+  - stopping-sight-distance, clearance-interval and ped-crossing-time lack inputs. No scenario
+    or facility carries a design speed, a crossing width, a lane count or a grade.
+  - finding-dispersion would average effect values in mixed units.
+  - egress-time, cmf-composition and surrogate-safety lack inputs or an upstream connector.
+  One question was open that a calculator could settle. The intelligent-driver-model node's
+  validated-by edge to Sugiyama et al.'s ring experiment was [open]: no source read here tests
+  whether the Table I freeway parameters reproduce the ring quantitatively. Every input the
+  test needs is already on two nodes.
+
+  The review recommended no connector yet. Hand-reading still keeps up, connectors need offline
+  fixtures, and each one sends its queries to an outside service. It recommended no featurizer
+  or index either, because yidam query and pack suffice at about 121 nodes.
+decision: |
+  Declare and build one new calculator, idm-ring, in .yidam/capabilities.toml:
+  - run: an argv, `python3 .yidam/capabilities/idm-ring.py`, standard library only.
+  - reads: the script, model/intelligent-driver-model.yml and
+    finding/sugiyama-2008-jam-without-bottleneck.yml.
+  - writes: .yidam/computed/idm-ring.yml only. verb: compute.
+
+  The output is a signal table (format_version 1) keyed to model/intelligent-driver-model:
+  - six signals for the Table I run with 22 cars, each prefixed idm_ring_ so no other
+    calculator can collide with them;
+  - the 23-car run and the sensitivity runs beside the signals.
+  The figures stay in .yidam/computed/ and are not written onto any node. A finding with
+  method simulation, written by hand in an Investigation phase, carries what they mean.
+
+  The declared calculators stay declared and not built. No crates/Cargo.toml workspace is
+  created.
+rationale: |
+  The argv arm, not the typed gluon arm, because the gluon arm sits behind a cargo feature
+  outside the default build. A capability written in it could not be run by the binary
+  install.sh downloads. Python, not sh, because the simulation needs floating-point
+  arithmetic and complex numbers. The cost is that whoever runs the step needs a python3 on
+  PATH. That is a statement about who can run this repository, and the same kind the gluon
+  choice would have made.
+
+  The parameters are constants in the script, each commented with the node and source that
+  states it. The model node holds them as prose in `formulation`, and parsing that prose would
+  be a second parser of a kind the run contract exists to prevent. The script still reads both
+  nodes. They sit in `reads` so that editing either makes the step stale, and the script
+  refuses to run if either is missing from $YIDAM_GRAPH. Moving the parameters into
+  structured properties on the model node is a schema change for the elector, and is not made
+  here.
+
+  Choices no source fixes are named in the output's method block:
+  - the integration step and duration;
+  - the initial state, the model's own equilibrium with a seeded perturbation of up to
+    ±0.1 m, because Sugiyama et al. say only "almost evenly spaced";
+  - the onset threshold and the fit window.
+  Onset depends on the perturbation, so the output reports it but nothing should rest on it.
+  The car length (Table I's 5 m) and the perturbation are varied as sensitivity runs. Halving
+  the step from 0.05 s to 0.02 s moved the 22-car wave speed from −12.7 to −13.4 km/h. It moved
+  no other figure by more than 0.1 km/h, apart from onset.
+
+  The wave speed is fitted to the phase of the first Fourier mode of speed around the ring, not
+  to the position of the slowest car. In a prototype, the slowest car's identity jumped between
+  cars of near-equal speed and gave speeds of +423 and +2.7 km/h for runs whose mode phase gave
+  about −12.
