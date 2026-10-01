@@ -1,0 +1,44 @@
+class: mechanism
+label: Circulating flow limits roundabout entry capacity
+description: |
+  Under yield-on-entry, an entry can admit only as many vehicles as the gaps in the circulating
+  stream let through. "The capacity of a roundabout entry decreases as the conflicting flow
+  increases." [verified] Source: [NCHRP Report 672](../../catalog/nchrp-672.md) §4.2.1. "High conflicting volumes
+  reduce the opportunity for vehicles to enter the roundabout, thereby reducing the capacity of
+  a particular entry." [verified] Source: [NCHRP Research Report 1043](../../catalog/nchrp-1043.md) §8.6.2.
+  "In general, the primary conflicting flow is the circulating flow that passes directly in
+  front of the subject entry." [verified] That flow is made of the other approaches' movements
+  that have not yet exited, so each entry's capacity depends on the turning movements at the
+  others. Left turns and U-turns, which pass the most entries, load the most of them.
+  [inference]
+  Pedestrians who take their priority at the crosswalk act as more conflicting traffic when
+  circulating flow is low. When it is high, they "typically pass between queued vehicles …
+  resulting in negligible additional impact". [verified] Source: NCHRP 672 §4.5.4. Drivers do
+  not reliably yield there either, and "actual practice tends to be more ambiguous". [verified]
+  The mechanism holds while circulating traffic keeps its priority. At high entering and
+  conflicting flows, limited priority and priority reversal take over, and "a simplified
+  gap-acceptance model may not give reliable results". [verified]
+properties:
+  pathway: |
+    Yield-on-entry gives circulating traffic priority → entering drivers wait for gaps
+    (gap acceptance) → more circulating flow means fewer and shorter gaps → fewer entering
+    vehicles per hour → the entry queue grows, and with it control delay, once demand nears
+    the reduced capacity. [verified] The links are stated in the sources read. Their exact
+    rate is the HCM's empirical regression, fitted at US sites in 2003. [verified]
+  direction_of_effect: decreases
+  standing: verified
+links:
+  - target: ../control-scheme/yield-on-entry.yml
+    relationship: acts-on
+  - target: ../design-element/roundabout-entry.yml
+    relationship: acts-on
+  - target: ../behavior/gap-acceptance.yml
+    relationship: produces
+  - target: ../flow-phenomenon/roundabout-entry-queue.yml
+    relationship: drives
+  - target: ../../catalog/nchrp-672.md
+    relationship: cites
+  - target: ../../catalog/nchrp-1043.md
+    relationship: cites
+  - target: ../mechanism.ont.yml
+    relationship: instance-of

@@ -1,0 +1,28 @@
+class: flow-phenomenon
+label: Roundabout entry queue
+description: |
+  The line of vehicles that forms at a roundabout entry when arrivals outpace the gaps drivers
+  accept in circulating traffic. [inference] "Queues at roundabouts tend to move continuously,
+  unlike those at signalized intersections, and they tend to be shorter than stop-controlled
+  movements." [verified] Source: [NCHRP Research Report 1043](../../catalog/nchrp-1043.md) §8.3.4.
+  Its length and the delay in it grow slowly while demand is well below capacity, and steeply as
+  the volume-to-capacity ratio nears 1. Above about 0.85–0.90, operation "enters a more
+  unstable range in which conditions could deteriorate rapidly". [verified] Source:
+  [NCHRP Report 672](../../catalog/nchrp-672.md) §4.5.5.
+  Oversaturation also feeds back around the ring. Traffic held at an over-capacity entry does
+  not circulate past the downstream entries, so "the actual circulating flow downstream … will
+  be less than the demand", which raises their capacity. [verified] Source: NCHRP 1043 §8.2.4.
+properties:
+  scale: mesoscopic
+  medium: vehicular
+links:
+  - target: ../behavior/gap-acceptance.yml
+    relationship: emerges-from
+  - target: ../interaction/entry-circulating-merge-conflict.yml
+    relationship: emerges-from
+  - target: ../../catalog/nchrp-672.md
+    relationship: cites
+  - target: ../../catalog/nchrp-1043.md
+    relationship: cites
+  - target: ../flow-phenomenon.ont.yml
+    relationship: instance-of

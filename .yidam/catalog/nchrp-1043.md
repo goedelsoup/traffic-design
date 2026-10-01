@@ -1,6 +1,6 @@
 ---
 name: NCHRP Research Report 1043 — Guide for Roundabouts (2023)
-description: "The current US roundabout guide, superseding NCHRP Report 672; Chapter 7 (conflict points, crash types, conversion CMFs), Chapter 9 §9.2–9.4 (speed targets, fastest paths), Exhibit 2.2, §2.4.2 and §12.2.1 read."
+description: "The current US roundabout guide, superseding NCHRP Report 672; Chapter 7 (conflict points, crash types, conversion CMFs), Chapter 8 §8.2–8.3, 8.6.2 and 8.7 (operations), Chapter 9 §9.2–9.4 (speed targets, fastest paths), Exhibit 2.2, §2.4.2 and §12.2.1 read."
 type: report
 obtained: true
 retrieved: 2026-09-30
@@ -102,6 +102,65 @@ PMC PDF route returned an HTML challenge page, as for Jacobsen 2003, and neither
     greater than for urban and suburban single-lane roundabouts."
   - "CMFs are empirical and estimated using statistical methods". The exhibit gives no
     standard errors, and the study designs behind each CMF are not described.
+- **Operational features** (§8.2.1, pp.8-3 to 8-4).
+  - "Drivers slow down because of the intersection's geometric configuration."
+  - "Drivers must yield the right-of-way to circulating vehicles and accept gaps in the
+    circulating traffic stream. Therefore, traffic patterns and gap-acceptance characteristics
+    directly influence a roundabout's operational performance."
+  - On pedestrians: "actual practice tends to be more ambiguous, with a mixture of drivers
+    yielding and pedestrians waiting for gaps".
+- **Drivers** (§8.2.4, p.8-5). Under high entering and conflicting flows, "limited priority …
+  priority reversal … and other behaviors may occur. A simplified gap-acceptance model may not
+  give reliable results." On oversaturation: "the actual circulating flow downstream of the entry
+  over capacity will be less than the demand. The reduction in actual circulating flow may,
+  therefore, increase the capacity of the affected downstream entries." Also: "truck drivers often straddle lanes, even in multilane
+  roundabouts designed to allow trucks to stay in their lane".
+- **Geometry** (§8.2.5, pp.8-5 to 8-6).
+  - "more perpendicular entries requiring slower speeds and longer headways for acceptable
+    gaps".
+  - "Recent US-based research suggests that while aggregate changes in geometry are
+    statistically significant, minor changes in geometry are masked by the large variation in
+    behavior from driver to driver".
+- **Volume-to-capacity ratio** (§8.3.1, p.8-6).
+  - It "directly assesses a given design's sufficiency".
+  - Ratios "in the range of 0.85 to 0.90 represent an approximate threshold for satisfactory
+    operation".
+  - The authors "have found anecdotally that building to a volume-to-capacity ratio of 0.85,
+    particularly for a design year 20 years into the future, often results in more lanes being
+    added to a roundabout than may be necessary or appropriate for the context".
+- **Delay** (§8.3.2, p.8-7).
+  - "Control delay is that portion of delay equal to the time that a driver spends
+    decelerating to a queue, queuing, waiting for an acceptable gap in the circulating flow
+    while at the front of the queue, and accelerating out of the queue."
+  - "For pedestrians, control delay is the portion of delay waiting to cross the street. It
+    depends on the traffic control for the crossing, the volume of conflicting vehicular traffic,
+    and the propensity for drivers to yield to pedestrians if uncontrolled."
+  - Geometric delay "can be more significant for turning movements at those intersections and
+    for all movements through a roundabout".
+- **Queues** (§8.3.4, p.8-8).
+  - "Queues at roundabouts tend to move continuously, unlike those at signalized intersections,
+    and they tend to be shorter than stop-controlled movements."
+  - "Exceeding available storage is not necessarily a fatal flaw". If queues in the subject lane
+    exceed the storage for adjacent lanes, "the adjacent lane may be starved by the queue in the
+    subject lane".
+- **Planning capacity** (§8.6.2, pp.8-12 to 8-14).
+  - "High conflicting volumes reduce the opportunity for vehicles to enter the roundabout,
+    thereby reducing the capacity of a particular entry."
+  - Exhibit 8.5's practical capacities "assume a volume-to-capacity ratio of 0.90". It notes:
+    "Conclusions not valid at planning level for conflicting flow rates above 1,250 veh/hr for a
+    single-lane circulatory roadway".
+  - Exhibit 8.6, by the sum of peak-period entering and conflicting flows:
+    - "700 or less": a single-lane roundabout with a traversable or non-traversable central
+      island "is likely sufficient".
+    - "901 to 1,300": a single-lane roundabout with a non-traversable central island "may be
+      sufficient".
+    - Above that, a two-lane entry is needed.
+- **The HCM method** (§8.7, pp.8-16 to 8-17).
+  - It "is based on a 2015 FHWA-sponsored update of the original NCHRP Report 572 study".
+  - "This Guide presents an overview of the HCM method but not the formulas".
+  - The HCM's scope limitations include "Priority reversal under extremely high flows" and "High
+    pedestrian or bicyclist activity levels", and "Flared entry lanes, such as an entry that
+    widens from one approach lane to two entry lanes over a short distance".
 - **Design speeds** (Exhibit 9.2, p.9-4): "Design for target vehicular speeds (e.g., 15 mph to
   25 mph [25 km/h to 40 km/h]) throughout the roundabout, with maximum entering design speeds
   of 25 mph to 30 mph (40 km/h to 48 km/h), depending on lane configuration."

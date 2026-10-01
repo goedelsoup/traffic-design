@@ -1,0 +1,22 @@
+class: performance-measure
+label: Entry-lane capacity
+description: |
+  The greatest flow a roundabout entry lane can admit at a given conflicting flow, in passenger
+  cars per hour. It is set by how many gaps in circulating traffic entering drivers accept.
+  [verified] Source: [NCHRP Report 672](../../catalog/nchrp-672.md) §4.2.1 and §4.5.2. At zero conflicting flow it
+  equals 3,600 s divided by the follow-up headway. [verified]
+  It is a property of the entry, its conflicting flow and its drivers, not a fixed number.
+  [inference] The HCM 2010 model recommends "local calibration … to best reflect local driver
+  behavior". [verified]
+properties:
+  measure_family: efficiency
+  unit: pc/h per entry lane
+  better_when: higher
+links:
+  - target: ../interaction/entry-circulating-merge-conflict.yml
+    relationship: measures
+    claim_tag: inference
+  - target: ../../catalog/nchrp-672.md
+    relationship: cites
+  - target: ../performance-measure.ont.yml
+    relationship: instance-of
