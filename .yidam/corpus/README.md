@@ -22,6 +22,7 @@ Sorted by: kind, then alphabetically.
 |---|---|---|---|---|---|---|
 | [car-following.yml](behavior/car-following.yml) | behavior | Car following | 6 | 4v / 2i / 1o | 0v / 1i / 0o | 35 |
 | [child-school-route-choice.yml](behavior/child-school-route-choice.yml) | behavior | Child school route choice | 5 | 6v / 5i / 1o | 0v / 1i / 0o | 38 |
+| [crossing-location-choice.yml](behavior/crossing-location-choice.yml) | behavior | Crossing-location choice | 8 | 5v / 7i / 1o | 2v / 0i / 0o | 49 |
 | [crowd-spacing.yml](behavior/crowd-spacing.yml) | behavior | Interpersonal spacing in crowds | 6 | 4v / 3i / 0o | — | 32 |
 | [driver-phone-use.yml](behavior/driver-phone-use.yml) | behavior | Driver phone use while driving | 3 | 10v / 4i / 2o | 1v / 0i / 0o | 41 |
 | [driver-yielding.yml](behavior/driver-yielding.yml) | behavior | Driver yielding to pedestrians | 5 | 4v / 3i / 0o | — | 31 |
@@ -53,7 +54,7 @@ Sorted by: kind, then alphabetically.
 | [blister-tactile-paving.yml](control-device/blister-tactile-paving.yml) | control-device | Blister tactile paving | 4 | 9v / 5i / 2o | 0v / 1i / 0o | 55 |
 | [countdown-pedestrian-signal.yml](control-device/countdown-pedestrian-signal.yml) | control-device | Countdown pedestrian signal | 6 | 8v / 9i / 3o | — | 65 |
 | [dynamic-speed-feedback-sign.yml](control-device/dynamic-speed-feedback-sign.yml) | control-device | Dynamic speed feedback sign | 4 | 6v / 4i / 1o | 0v / 1i / 0o | 43 |
-| [pedestrian-guardrail.yml](control-device/pedestrian-guardrail.yml) | control-device | Pedestrian guardrail | 4 | 11v / 5i / 1o | 0v / 2i / 0o | 43 |
+| [pedestrian-guardrail.yml](control-device/pedestrian-guardrail.yml) | control-device | Pedestrian guardrail | 6 | 13v / 7i / 1o | 0v / 2i / 0o | 54 |
 | [pedestrian-hybrid-beacon.yml](control-device/pedestrian-hybrid-beacon.yml) | control-device | Pedestrian hybrid beacon (HAWK) | 6 | 7v / 2i / 0o | — | 39 |
 | [pedestrian-signal-head.yml](control-device/pedestrian-signal-head.yml) | control-device | Pedestrian signal head | 6 | 5v / 1i / 0o | — | 34 |
 | [rectangular-rapid-flashing-beacon.yml](control-device/rectangular-rapid-flashing-beacon.yml) | control-device | Rectangular rapid flashing beacon (RRFB) | 6 | 8v / 3i / 1o | 0v / 1i / 0o | 52 |
@@ -97,7 +98,7 @@ Sorted by: kind, then alphabetically.
 | [cycle-track.yml](design-element/cycle-track.yml) | design-element | Cycle track | 5 | 6v / 4i / 2o | — | 43 |
 | [egress-stair.yml](design-element/egress-stair.yml) | design-element | Egress stair | 4 | 4v / 4i / 1o | — | 31 |
 | [footway.yml](design-element/footway.yml) | design-element | Footway (sidewalk) | 5 | 3v / 4i / 0o | — | 34 |
-| [marked-crosswalk.yml](design-element/marked-crosswalk.yml) | design-element | Marked crosswalk | 4 | 7v / 2i / 0o | — | 38 |
+| [marked-crosswalk.yml](design-element/marked-crosswalk.yml) | design-element | Marked crosswalk | 5 | 8v / 4i / 0o | — | 45 |
 | [median-refuge-island.yml](design-element/median-refuge-island.yml) | design-element | Median refuge island | 4 | 3v / 3i / 0o | — | 30 |
 | [on-street-parking-lane.yml](design-element/on-street-parking-lane.yml) | design-element | On-street parking lane | 2 | 3v / 4i / 1o | — | 24 |
 | [raised-crosswalk.yml](design-element/raised-crosswalk.yml) | design-element | Raised crosswalk | 2 | 0v / 2i / 0o | — | 14 |
