@@ -8,11 +8,23 @@ description: |
   [wheelchair user](wheelchair-user.yml) is modelled here as a role of its own. [inference]
   Pedestrians are bounded by walking speed and by how much impact the body can tolerate, and in crowds their flow is governed by interpersonal spacing rather
   than by rules. [inference]
+  Where pedestrians die is concentrated on the larger roads. Of 10,529 US pedestrian
+  fatality locations in 2017–2018, 14.5% were on primary roads or ramps and 35.5% on
+  secondary roads, against 3.2% and 5.5% of matched control locations drawn from the same
+  metropolitan road networks. [verified] Source:
+  [Burford et al. 2026](../../catalog/burford-2026-older-pedestrian-fatality-locations.md)
+  Table 1. So half the deaths fell on the roughly one-eleventh of locations that are primary
+  or secondary roads. [inference] The study has no pedestrian counts, so how much of this is
+  exposure rather than risk per crossing is not known. [open] Age changes where the risk
+  lies: the [older pedestrian](older-pedestrian.yml) is killed disproportionately near
+  health services and care homes, which is why that role is modelled separately. [inference]
 properties:
   protection: unprotected
   typical_speed: 1.3
 links:
   - target: ../../catalog/kraemer-benton-2015.md
+    relationship: cites
+  - target: ../../catalog/burford-2026-older-pedestrian-fatality-locations.md
     relationship: cites
   - target: ../human-factor/walking-speed.yml
     relationship: constrained-by
