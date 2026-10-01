@@ -1,0 +1,73 @@
+class: control-device
+label: Zig-zag controlled-area marking
+description: |
+  White zig-zag lines painted along the kerb, and usually the centre, on each approach to a
+  British Zebra, Parallel, Puffin or stand-alone signal-controlled crossing. They mark a
+  controlled area in which drivers may not stop or overtake. [inference] The point is to keep
+  the approach clear, so that a parked or overtaking vehicle does not hide a person stepping
+  onto the crossing. [inference]
+
+  **What the rule says.** Zig-zag lines "must be placed on the approaches to each side of" the
+  crossings listed. [verified] Source:
+  [TSRGD 2016 Schedule 14](../../catalog/tsrgd-2016-schedule-14-pedestrian-crossings.md)
+  Part 6, direction 41. In the area a driver "must not cause it, or any part of it, to stop",
+  with exceptions for cycles, giving way, emergency vehicles, buses past the crossing and
+  turning. [verified] Source: Part 5, paras 3–4. A motor vehicle in the area heading for the
+  crossing must not pass ahead of the foremost vehicle going the same way, nor of one stopped
+  to give way. [verified] Source: Part 5, para 6(1).
+
+  **How long.** The standard pattern is "eight 2 m marks", giving a marked area of 17.585 m
+  from the Give Way or Stop line to the terminal line. [verified] Source:
+  [Traffic Signs Manual Chapter 6](../../catalog/dft-2019-traffic-signs-manual-chapter-6.md)
+  §15.8.1, §15.8.8. It may be lengthened to 18 marks "where visibility is poor or the speed of
+  traffic is high", or cut to two marks of at least 1 m where the site is constrained.
+  [verified] Source: §15.8.8–15.8.9; TSRGD Part 2, items 51–52. At 30 mph, about 13.4 m/s, a
+  driver crosses the standard area in about 1.3 s. [inference] So it holds back parked
+  vehicles from the last 1.3 s or so of approach, not from the whole stopping distance.
+  [inference] The manual gives no evidence for the 17.585 m length. [verified] Source: the
+  catalog entry's defects.
+
+  **Who is hurt there.** In Great Britain in 2021–2025, police recorded 542 pedestrian
+  casualties crossing in the zig-zag lines: 355 in the approach lines, 187 in the exit lines.
+  On the crossing itself there were 15,540, and 5,473 crossing elsewhere within 50 m.
+  [verified] Source:
+  [STATS19 pedestrians in the zig-zags](../../catalog/dft-stats19-2021-2025-zig-zag-pedestrians.md).
+  So the zig-zags hold about 2.5% of the casualties at and near crossings. [inference]
+  54 of the 542 were masked by a parked or stationary vehicle, against 843 of 15,540 on the
+  crossing and 838 of 5,473 elsewhere within 50 m. [verified] That is 10%, 5% and 15%.
+  [inference] 13 of the 542 were killed, against 225 on the crossing. [verified] That is 2.4%
+  against 1.4%, a difference resting on 13 deaths. [inference] 150 of the 536 of known age
+  in the zig-zags were under 16, against 3,630 of 15,307 on the crossing. [verified] That is
+  28% against 24%. [inference]
+
+  **What this can and cannot show.** People cross in the zig-zags rather than on the stripes,
+  and are hit there, in small numbers. [inference] Masking is twice as common there as on the
+  crossing, so a vehicle stopped in the controlled area, lawfully or not, may still be hiding
+  some of them. [inference] Nothing counts people crossing in the zig-zags, or crossings
+  with and without them, so whether the marking lowers casualties is [open] in this corpus.
+  The guide does not say whether "approach" means the side the striking vehicle came from.
+  [verified] Source: the catalog entry's defects.
+properties:
+  device_kind: marking
+  modality: visual
+links:
+  - target: ../control-scheme/pedestrian-priority-at-uncontrolled-crosswalk.yml
+    relationship: related-to
+  - target: ../control-scheme/pedestrian-actuated-red-indication.yml
+    relationship: related-to
+  - target: ../facility/signal-controlled-midblock-crossing.yml
+    relationship: related-to
+  - target: ../facility/uncontrolled-pedestrian-crossing.yml
+    relationship: related-to
+  - target: belisha-beacon.yml
+    relationship: related-to
+  - target: ../design-element/on-street-parking-lane.yml
+    relationship: related-to
+  - target: ../../catalog/tsrgd-2016-schedule-14-pedestrian-crossings.md
+    relationship: cites
+  - target: ../../catalog/dft-2019-traffic-signs-manual-chapter-6.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-zig-zag-pedestrians.md
+    relationship: cites
+  - target: ../control-device.ont.yml
+    relationship: instance-of
