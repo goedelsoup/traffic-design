@@ -1,0 +1,62 @@
+class: vehicle-type
+label: Agricultural vehicle (tractor and farm machinery on the public road)
+description: |
+  A tractor or other farm machine driven on the public road between fields, farms and
+  depots, often with a trailer. [inference] It is slow, so traffic behind it queues and
+  overtakes, and it turns off into field entrances and farm tracks that have no junction
+  layout. [inference] It is seasonal, so the same road carries more of it at harvest.
+  [inference]
+
+  **Where and when it is hurt or hurts.** In British police data for 2021–2025, 1,917 injury
+  collisions involved an agricultural vehicle; 1,660 were rural and 1,024 were on roads with a
+  60 mph limit. Across all 513,801 collisions, 168,429 were rural and 62,703 had a 60 mph
+  limit. [verified] Source:
+  [STATS19 agricultural vehicles](../../catalog/dft-stats19-2021-2025-agricultural-vehicles.md).
+  That is 87% rural against 33%, and 53% at 60 mph against 12%. [inference] The collisions
+  peak in August at 242, against 94 in January, while all collisions vary far less, 42,591
+  against 39,815. [verified] That is a 2.6-fold swing against 1.07, which fits harvest
+  traffic. [inference] Nothing counts farm vehicles on the road by month, so the swing in
+  exposure is not measured. [verified] Source: the catalog entry's defects.
+
+  **Severity.** 88 of the 1,917 collisions were fatal, against 7,553 of all 513,801.
+  [verified] That is 4.6% against 1.5%. [inference] Much of the gap may be the rural, 60 mph
+  setting rather than the vehicle, and these data cannot separate the two. [inference]
+  Of the 94 people killed, 41 were car occupants, 27 motorcyclists and 13 in the agricultural
+  vehicle. [verified] Motorcyclists were 240 of the 2,473 casualties. [verified] So they were
+  about 10% of those hurt but 29% of those killed. [inference]
+
+  **Turning right while being overtaken.** 339 of the 1,937 agricultural vehicles were
+  turning right, against 80,521 of all 937,265 vehicles. [verified] That is 17.5% against
+  8.6%. [inference] In 144 of those collisions another vehicle was overtaking a moving
+  vehicle on its offside: 79 cars and 53 motorcycles among the overtakers. In 105 of the 144
+  the agricultural vehicle was first struck on its offside. [verified] Those 144 collisions
+  killed 9 people, 8 of them motorcyclists. [verified] The picture is of a queue overtaking a
+  slow vehicle that has begun to turn across the lane the overtakers are in, struck on the
+  side it is turning towards. [inference] The records do not say whether the turn was
+  signalled or seen. [verified] Source: the catalog entry's defects. See
+  [overtaking on a two-lane road](../interaction/two-lane-overtaking.yml) and the
+  [turn across oncoming traffic](../maneuver/far-side-turn-across-oncoming.yml).
+
+  **What these data cannot show.** No mass, length, width or speed is recorded, and the guide
+  does not define the class, so the vehicle's dimensions are [open] here. [verified] Source:
+  the catalog entry's defects. 620 of the 1,937 towed a single trailer. [verified] Whether a
+  farm vehicle is more often in a collision per kilometre than a car is [open], since nothing
+  counts its distance driven.
+properties: {}
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: carries
+  - target: ../facility/two-lane-rural-road.yml
+    relationship: related-to
+  - target: ../interaction/two-lane-overtaking.yml
+    relationship: related-to
+  - target: ../maneuver/far-side-turn-across-oncoming.yml
+    relationship: related-to
+  - target: ../road-user-type/motorcyclist.yml
+    relationship: related-to
+  - target: tractor-semitrailer.yml
+    relationship: related-to
+  - target: ../../catalog/dft-stats19-2021-2025-agricultural-vehicles.md
+    relationship: cites
+  - target: ../vehicle-type.ont.yml
+    relationship: instance-of

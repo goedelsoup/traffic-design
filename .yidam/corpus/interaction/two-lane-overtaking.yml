@@ -28,6 +28,13 @@ description: |
   Second hand, overtaking crashes are a small share of crashes on rural two-lane roads but a
   larger share of deaths. In Germany they were about 6% of 73,916 crashes and 9% of
   casualties. [verified] Source: Introduction, citing others.
+  The vehicle overtaken can also be the hazard, when it turns across the overtaker's path.
+  [inference] In British police data for 2021–2025, 144 injury collisions had an
+  agricultural vehicle turning right while another vehicle overtook a moving vehicle; 104
+  were on 60 mph roads, and 9 people were killed, 8 of them motorcyclists. [verified] Source:
+  [STATS19 agricultural vehicles](../../catalog/dft-stats19-2021-2025-agricultural-vehicles.md).
+  So the exposure includes the slow vehicle's turns, not only the oncoming lane. [inference]
+  See the [agricultural vehicle](../vehicle-type/agricultural-vehicle.yml).
 properties:
   interaction_type: passing
   is_conflict: depends
@@ -38,5 +45,9 @@ links:
     source: shi-2026-overtaking
   - target: ../../catalog/shi-2026-overtaking.md
     relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-agricultural-vehicles.md
+    relationship: cites
+  - target: ../vehicle-type/agricultural-vehicle.yml
+    relationship: related-to
   - target: ../interaction.ont.yml
     relationship: instance-of
