@@ -1,0 +1,21 @@
+class: performance-measure
+label: Stair exit flow
+description: |
+  The number of people leaving a stair at its exit door per second, in persons/s. NIST TN 1839
+  takes the mean over the middle 90 % of a stair's evacuees, P5-95 / (t95 − t5), to leave out
+  the slow start and the stragglers. [verified] Source:
+  [NIST TN 1839](../../catalog/nist-tn-1839.md) eq. (8). Unlike specific flow it is not
+  divided by width. [verified] It equals the stair's capacity only when a queue stands at the
+  stair; otherwise it measures how fast people arrive. [inference]
+properties:
+  measure_family: efficiency
+  unit: persons/s
+  better_when: higher
+links:
+  - target: ../flow-phenomenon/stair-bottleneck-flow.yml
+    relationship: measures
+    claim_tag: inference
+  - target: ../../catalog/nist-tn-1839.md
+    relationship: cites
+  - target: ../performance-measure.ont.yml
+    relationship: instance-of

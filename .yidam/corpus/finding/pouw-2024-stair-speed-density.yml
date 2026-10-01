@@ -1,0 +1,39 @@
+class: finding
+label: Pouw et al. — on a stair, the walker ahead slows people and the walker beside does not
+description: |
+  On the Eindhoven staircase, a nearest neighbour to the side left walking speed at about
+  0.75 m/s at any lateral distance. A nearest neighbour ahead or behind cut speed once the gap
+  fell below about 1.5 m, roughly as v = 0.16 d + 0.5. [verified] Source:
+  [Pouw et al. 2024](../../catalog/pouw-2024-stairways.md) p.16, Fig. 9 and Eq. (19). This fit
+  pools ascent and descent. [verified] As density rose, the mean nearest-neighbour distance
+  approached about 0.6 m, the length of two treads. [verified] p.15.
+  Over 0.56 to 1.43 ped/m², slow descenders kept about 0.6 m/s while fast descenders slowed
+  from about 1.0 m/s towards them. [verified] pp.17–18. With equal weights, the fitted mean
+  descending speed falls from about 0.77 m/s at 0.56 ped/m² to 0.58 at 1.43. [inference] That
+  is computed here from Eq. (23).
+  Density here is people per union of 0.75 m-radius circles, not people per m² of stair.
+  [verified] p.11. Densities above 1.5 ped/m² were rarely observed. [verified] p.20. These are
+  moderate everyday densities, and they say nothing about a stair at capacity. [inference]
+properties:
+  method: naturalistic
+  effect_value: 1.5
+  effect_unit: m, longitudinal nearest-neighbour distance below which stair walking speed falls
+  conditions: |
+    Everyday use of one 3.2 m staircase at Eindhoven Central Station, 2021–2022; densities up
+    to about 1.5 ped/m² on a personal-space definition (R = 0.75 m); detector validated up to
+    1.55 ped/m². The p.16 running text states the 1.5 m threshold the wrong way round; the
+    figure caption, Eq. (19) and conclusions agree with the reading here. [verified]
+  standing: verified
+links:
+  - target: ../mechanism/density-limits-walking-speed.yml
+    relationship: supports
+  - target: ../performance-measure/stair-travel-speed.yml
+    relationship: quantifies
+  - target: ../performance-measure/pedestrian-density.yml
+    relationship: quantifies
+  - target: ../../catalog/pouw-2024-stairways.md
+    relationship: cites
+  - target: ../jurisdiction/netherlands.yml
+    relationship: observed-in
+  - target: ../finding.ont.yml
+    relationship: instance-of

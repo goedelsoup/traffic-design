@@ -1,0 +1,35 @@
+class: model
+label: Pouw et al. two-Gaussian stair speed distribution
+description: |
+  A probabilistic fundamental diagram for one staircase. At each density, stair walking speed
+  is a 50:50 mixture of a slow and a fast Gaussian, and each component's mean and spread is
+  fitted as a function of density. It is fitted separately for ascent and descent. [verified]
+  Source: [Pouw et al. 2024](../../catalog/pouw-2024-stairways.md) Eqs. (22)–(24). The
+  authors offer it for simulating stair flows and for performance-based design at stated
+  probabilities. [verified]
+  It holds over the densities observed, about 0.56 to 1.43 ped/m² on the authors' personal-space
+  definition. Extrapolating it to evacuation densities is [open].
+properties:
+  model_family: statistical
+  formulation: |
+    P(v) ~ ½ N(μs, σs) + ½ N(μf, σf). Descending: μf = 0.33ρ² − 1.02ρ + 1.39, σf = −0.11ρ + 0.29,
+    μs = −0.08ρ + 0.67, σs = −0.06ρ + 0.14. Ascending: μf = 0.18ρ² − 0.55ρ + 1.02,
+    σf = −0.14ρ + 0.35, μs = 0.01ρ + 0.48, σs = −0.02ρ + 0.10. ρ in ped/m², speeds in m/s.
+    [verified] The descending mean is about 0.77 m/s at ρ = 0.56 and 0.58 at ρ = 1.43, computed
+    here. [inference]
+links:
+  - target: ../mechanism/density-limits-walking-speed.yml
+    relationship: represents
+    claim_tag: inference
+  - target: ../performance-measure/stair-travel-speed.yml
+    relationship: predicts
+  - target: ../human-factor/walking-speed.yml
+    relationship: parameterized-by
+    claim_tag: inference
+  - target: ../finding/pouw-2024-stair-speed-density.yml
+    relationship: validated-by
+    claim_tag: inference
+  - target: ../../catalog/pouw-2024-stairways.md
+    relationship: cites
+  - target: ../model.ont.yml
+    relationship: instance-of
