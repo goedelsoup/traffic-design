@@ -8,11 +8,25 @@ description: |
   alongside-the-street position is what distinguishes it from an off-street bike path.
   [inference] Teschke et al. did not separate one-way from two-way cycle tracks, and they name
   that as a limitation. [verified] Whether the two behave alike is [open].
+  Its users are not only cyclists. In Manhattan's protected bike lanes, 40% of the vehicles
+  counted were motorized, mostly e-bikes, with some e-scooters, mopeds and motorcycles.
+  [verified] Source: [Basch et al. 2023](../../catalog/basch-2023.md) Table 1. Shared e-scooter
+  riders in Mannheim/Ludwigshafen chose longer routes to stay on cycle tracks. [verified] Source:
+  [Schumann et al. 2025](../../catalog/schumann-2025.md) Table 5. A track therefore attracts
+  riders from parallel streets. [inference] See
+  [separated networks draw routes](../mechanism/separated-network-draws-micromobility-routes.yml).
+  The barrier protects only while the track is clear. When a vehicle or garbage blocked a
+  Manhattan protected lane, 88% of riders went round it through the traffic lane. [verified]
+  See the [finding](../finding/basch-2023-bike-lane-obstruction.yml).
 properties:
   element_kind: separation
   primary_function: carry cyclists alongside a major street behind a physical barrier
 links:
   - target: ../../catalog/teschke-2012.md
+    relationship: cites
+  - target: ../../catalog/basch-2023.md
+    relationship: cites
+  - target: ../../catalog/schumann-2025.md
     relationship: cites
   - target: ../design-element.ont.yml
     relationship: instance-of
