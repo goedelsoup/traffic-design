@@ -1,0 +1,42 @@
+class: interaction
+label: Overtaking through the opposing lane on a two-lane road
+description: |
+  A motor vehicle passes a slower one on a road with one lane each way by crossing into the
+  opposing lane and returning. It is a passing interaction with the vehicle overtaken. It
+  becomes a head-on conflict when an oncoming vehicle arrives before the overtaker gets back.
+  [inference] The exposure is the time spent in the opposing lane. [inference]
+  On a straight of a mountain highway in Yunnan, completed overtakings took a mean 10.2 s
+  (85th percentile 12.5 s) and covered a mean 201.2 m (85th percentile 252.0 m). Of that,
+  7.2 s on average was spent fully in the opposing lane. [verified] Source:
+  [Shi et al. 2026](../../catalog/shi-2026-overtaking.md) Table 3. Only manoeuvres finished
+  inside a window of about 300 m were timed, so these figures understate longer overtakings.
+  [inference]
+  The overtaker started 25.9 m behind on average, at 68.2 km/h against 56.9 km/h.
+  [verified] Source: Table 3. Cars made 81.7% of overtakings and heavy vehicles 18.3%, and
+  heavy vehicles were 44.1% of those overtaken. [verified] Source: Table 4. A heavy vehicle
+  overtaking took longer, and a higher starting speed made it shorter. [verified] Source:
+  Table 7; §4.3. Those are associations from 93 manoeuvres. [verified]
+  What it asks of sight distance follows from these. [inference] Suppose an oncoming
+  vehicle approaches at the 60 km/h design speed (16.7 m/s). Over a 10.2 s overtaking it
+  covers about 170 m, so the road must be visibly clear for about 370 m ahead. At the 85th
+  percentile, 12.5 s and 252 m, that becomes about 460 m. [inference] Neither figure allows
+  any margin. The oncoming vehicle's speed was not measured. [verified]
+  When oncoming traffic was present, drivers finished sooner. The fitted duration was about
+  16% shorter, but the paper's own interval for that term includes no change. [verified]
+  Source: Table 7. Whether drivers hurry, abort or hold back is [open]. The study recorded no
+  conflicts or crashes. [verified]
+  Second hand, overtaking crashes are a small share of crashes on rural two-lane roads but a
+  larger share of deaths. In Germany they were about 6% of 73,916 crashes and 9% of
+  casualties. [verified] Source: Introduction, citing others.
+properties:
+  interaction_type: passing
+  is_conflict: depends
+links:
+  - target: ../design-element/travel-lane.yml
+    relationship: located-at
+    claim_tag: verified
+    source: shi-2026-overtaking
+  - target: ../../catalog/shi-2026-overtaking.md
+    relationship: cites
+  - target: ../interaction.ont.yml
+    relationship: instance-of
