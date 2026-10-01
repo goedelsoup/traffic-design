@@ -1,0 +1,48 @@
+class: flow-phenomenon
+label: Platoon dispersion between signals
+description: |
+  A signal releases traffic in a tight bunch, and the bunch spreads out as it travels to the
+  next junction. Platoons are "continuously elongated in the process of driving downstream",
+  because of "the differences of driving behaviors and operating conditions in the fleet".
+  [verified] Source:
+  [Cheng & Chen 2023](../../catalog/cheng-2023-platoon-dispersion-mixed-traffic.md)
+  Introduction. It matters to design because signal coordination times the downstream green
+  to the platoon's arrival. A platoon that has spread out arrives over a longer stretch of
+  time, and part of it meets red. [inference]
+  The standard description is Robertson's model. In it, the downstream flow in each interval
+  is a weighted mix of the upstream departures one lag earlier and the downstream flow in
+  the interval before. The weight is F = 1/(1 + α·β·Ta), where Ta is the mean travel time
+  between the junctions. [verified] Source: Eqs. (1)–(2). The TRANSYT-7F user guide fixes β
+  at 0.8 and gives α as 0.25, 0.35 or 0.5. [verified] By the formula, a longer link or a
+  larger α gives a smaller F, so more smoothing. [inference]
+  Those defaults do not hold everywhere. On one four-lane street in Kunming where non-motor
+  vehicles made up 33–67% of each platoon, fitted α ranged between 0.25 and 0.4, and β
+  between 0.7 and 0.8. [verified] Recalibrating cut the error in predicted downstream
+  arrivals by 2.55–8.83% over three scenarios. [verified] Source: §Conclusions and Tables 1–2.
+  The parameters moved most around a 50% non-motor share. [verified] The authors' account of
+  why reads α the wrong way round, so the mechanism is unsettled. [inference] With a high
+  non-motor share, downstream arrivals were reported as bimodal. [verified]
+  The gain from recalibrating is small, and it rests on one link. [inference] The data
+  include no platoon with fewer than a third non-motor vehicles. [verified] So how far
+  ordinary motor-traffic platoons depart from the defaults is not shown by the source
+  held. [open] Pedestrian platoons released by a crossing signal are a separate case,
+  and nothing held measures how they spread. [open]
+properties:
+  scale: mesoscopic
+  medium: mixed
+links:
+  - target: ../behavior/speed-choice.yml
+    relationship: emerges-from
+    claim_tag: inference
+  - target: signal-queue-discharge.yml
+    relationship: related-to
+  - target: free-flow-speed-distribution.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../control-scheme/fixed-time-signal-control.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/cheng-2023-platoon-dispersion-mixed-traffic.md
+    relationship: cites
+  - target: ../flow-phenomenon.ont.yml
+    relationship: instance-of
