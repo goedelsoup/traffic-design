@@ -69,6 +69,7 @@ Sorted by: kind, then alphabetically.
 | [yield-sign.yml](control-device/yield-sign.yml) | control-device | Yield sign | 4 | 4v / 3i / 0o | — | 28 |
 | [all-way-stop-control.yml](control-scheme/all-way-stop-control.yml) | control-scheme | All-way stop control | 3 | 4v / 3i / 3o | — | 35 |
 | [automated-speed-enforcement.yml](control-scheme/automated-speed-enforcement.yml) | control-scheme | Automated speed enforcement | 4 | 10v / 9i / 1o | — | 57 |
+| [contraflow-cycling.yml](control-scheme/contraflow-cycling.yml) | control-scheme | Contraflow cycling on a one-way street | 7 | 21v / 5i / 1o | — | 82 |
 | [cordon-congestion-charge.yml](control-scheme/cordon-congestion-charge.yml) | control-scheme | Cordon congestion charge | 3 | 11v / 8i / 2o | — | 62 |
 | [detector-extended-pedestrian-clearance.yml](control-scheme/detector-extended-pedestrian-clearance.yml) | control-scheme | Detector-extended pedestrian clearance | 4 | 9v / 7i / 1o | 0v / 1i / 0o | 58 |
 | [exclusive-pedestrian-phase.yml](control-scheme/exclusive-pedestrian-phase.yml) | control-scheme | Exclusive pedestrian phase (scramble) | 6 | 20v / 6i / 1o | — | 80 |
@@ -116,7 +117,7 @@ Sorted by: kind, then alphabetically.
 | [travel-lane.yml](design-element/travel-lane.yml) | design-element | Travel lane | 3 | 0v / 2i / 0o | — | 16 |
 | [advance-warning-sign-distance.yml](design-parameter/advance-warning-sign-distance.yml) | design-parameter | Advance warning sign placement distance | 4 | 5v / 5i / 1o | 0v / 1i / 0o | 40 |
 | [calming-device-spacing.yml](design-parameter/calming-device-spacing.yml) | design-parameter | Calming device spacing | 7 | 5v / 0i / 0o | — | 38 |
-| [carriageway-width.yml](design-parameter/carriageway-width.yml) | design-parameter | Carriageway width | 3 | 4v / 4i / 1o | 0v / 1i / 0o | 30 |
+| [carriageway-width.yml](design-parameter/carriageway-width.yml) | design-parameter | Carriageway width | 5 | 6v / 6i / 1o | 0v / 1i / 0o | 42 |
 | [corner-radius.yml](design-parameter/corner-radius.yml) | design-parameter | Corner radius | 4 | 2v / 2i / 0o | — | 28 |
 | [cycle-lane-width.yml](design-parameter/cycle-lane-width.yml) | design-parameter | Cycle lane width | 5 | 6v / 5i / 2o | 0v / 1i / 0o | 50 |
 | [entry-path-radius.yml](design-parameter/entry-path-radius.yml) | design-parameter | Roundabout entry path radius (R1) | 3 | 2v / 2i / 0o | — | 23 |
