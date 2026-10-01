@@ -31,6 +31,13 @@ description: |
   [inference] Wider paths let riders overtake and ride abreast, which the ring did not
   allow, so this is a floor on what a real path carries. [inference] Field capacity of
   bicycle paths is not in the sources read. [open]
+  A later ring experiment at Zurich widened the lane to 2.5 m and 3.75 m. There, "any
+  potential build-up of longitudinal congestion tends to be 'absorbed' laterally", with faster
+  riders passing on the inner side. [verified] Source:
+  [Riehl et al. 2026](../../catalog/riehl-2026-bikez-eth.md) Technical Validation. That fits
+  the reading of this relation as a floor. [inference] The paper reports no flows or densities
+  at either width, so where breakdown sets in once riders can pass is still [open]; see
+  [cycle lane width](../design-parameter/cycle-lane-width.yml).
   The 5.5 m/s desired speed sits above the 4.7 m/s typical
   [cyclist](../road-user-type/cyclist.yml) speed on US paths, and the paper attributes it
   only to "special measurements". [verified] Source: Results. So the scaling inherits that
@@ -47,6 +54,8 @@ links:
     relationship: emerges-from
     claim_tag: inference
   - target: ../../catalog/zhang-2014-single-file.md
+    relationship: cites
+  - target: ../../catalog/riehl-2026-bikez-eth.md
     relationship: cites
   - target: ../flow-phenomenon.ont.yml
     relationship: instance-of
