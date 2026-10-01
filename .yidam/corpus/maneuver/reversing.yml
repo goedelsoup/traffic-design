@@ -34,7 +34,14 @@ description: |
   [walking speed](../human-factor/walking-speed.yml) and lower
   [impact tolerance](../human-factor/pedestrian-impact-tolerance.yml) would fit the excess,
   but the data cannot separate them from how often older people walk behind parked cars.
-  [inference] Whether rear cameras, rear automatic braking or kerbside parking layout
+  [inference]
+  The other slow manoeuvre, [moving off from rest](moving-off-from-rest.yml), does not show
+  the same age pattern. 546 of the 6,903 pedestrians struck by a vehicle moving off were over
+  75, and 74 were killed. [verified] Source:
+  [STATS19 moving off](../../catalog/dft-stats19-2021-2025-moving-off-pedestrians.md). That is
+  8% over 75 against 20% when reversing, and 1.1% killed against 1.5%. [inference] So low
+  speed alone does not explain the older walkers' share behind a reversing vehicle; where they
+  stand relative to it may. [inference] Whether rear cameras, rear automatic braking or kerbside parking layout
   changes these numbers was not tested in any source read. [open]
 properties:
   maneuver_kind: reverse
@@ -43,6 +50,10 @@ links:
     relationship: related-to
   - target: ../../catalog/dft-stats19-2021-2025-private-drive-pedestrians.md
     relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-moving-off-pedestrians.md
+    relationship: cites
+  - target: moving-off-from-rest.yml
+    relationship: related-to
   - target: ../road-user-type/driver.yml
     relationship: performed-by
   - target: ../design-element/travel-lane.yml
