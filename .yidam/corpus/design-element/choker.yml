@@ -1,0 +1,66 @@
+class: design-element
+label: Choker
+description: |
+  A narrowing of the carriageway between junctions, made by building the kerb out on one or
+  both sides. [inference] Chen and Manley, mapping features from OpenStreetMap, define
+  chokers as "typically horizontal curb extensions designed to restrict vehicle speeds and
+  enhance pedestrian safety". [verified] Source:
+  [Chen & Manley 2026](../../catalog/chen-manley-2026-goods-vehicle-speeding-british-cities.md)
+  Methods. At a [corner](corner-curb.yml) the same build-out shortens a crossing; between
+  junctions it acts on speed by narrowing the [carriageway](../design-parameter/carriageway-width.yml).
+  [inference] The proposed pathway is [lane narrowing lowers chosen speed](../mechanism/lane-narrowing-speed-reduction.yml),
+  whose field evidence is split. [inference]
+
+  **Evidence on speeding.** In October 2023 GPS data from light and heavy goods vehicles in 13
+  British city regions, links with a choker on them or within 50 m had fewer points above the
+  posted limit. [verified] The incidence rate ratio was 0.856 per GPS point and 0.827 per
+  link, after adjusting for speed limit, road form and network measures. [verified] That is
+  about 14% fewer speeding points per point observed. [inference] The association held on 30
+  and 40 mph roads. [verified] A propensity-score check also found chokers counteracting
+  speeding. [verified] Source: Results.
+  Vertical calming, humps, cushions and tables merged, had a ratio of 0.726 per point.
+  [verified] So in these data a choker was associated with a smaller cut in speeding than a
+  [speed hump](speed-hump.yml). [inference] Wider links had more speeding, 1.219 per point for
+  each standard deviation of width, except on 40 mph roads. [verified] Source: Results. That
+  is consistent with narrowing working, though it is across links, not a before-and-after.
+  [inference]
+
+  **A warning about islands.** In the same data, islands, a class that includes pedestrian
+  refuge islands, went with more speeding: 1.236 per point and 1.717 per link. [verified] The
+  authors note that islands "often predict elevated speeding on lower speed limits of 20 and
+  30 mph roads". [verified] Source: Results. Islands may simply sit on wider, busier roads,
+  so this does not show that a [median refuge island](median-refuge-island.yml) raises
+  speeds. [inference] Whether a narrowing at the kerb and one at the centre line differ in
+  effect is [open].
+
+  **Limits.** The data are one month of goods vehicles, from volunteer-mapped features, in a
+  cross-sectional design; the authors say it means they "lack true causality". [verified]
+  Source: Discussion, via the catalog entry's defects. The outcome is the share of points
+  over the limit, not the speed itself, and no crossing or collision outcome was measured.
+  [verified] Whether cars respond to a choker as goods vehicles do is [open]. So is the
+  narrowed width at which the effect appears, which the study does not record. [open]
+properties:
+  element_kind: horizontal-geometry
+  primary_function: lower vehicle speed between junctions by narrowing the carriageway with a kerb build-out
+links:
+  - target: ../design-parameter/carriageway-width.yml
+    relationship: has-parameter
+    claim_tag: inference
+  - target: ../mechanism/lane-narrowing-speed-reduction.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: speed-hump.yml
+    relationship: related-to
+    claim_tag: verified
+    source: chen-manley-2026-goods-vehicle-speeding-british-cities
+  - target: median-refuge-island.yml
+    relationship: related-to
+    claim_tag: verified
+    source: chen-manley-2026-goods-vehicle-speeding-british-cities
+  - target: corner-curb.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/chen-manley-2026-goods-vehicle-speeding-british-cities.md
+    relationship: cites
+  - target: ../design-element.ont.yml
+    relationship: instance-of
