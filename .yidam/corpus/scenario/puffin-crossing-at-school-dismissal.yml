@@ -41,7 +41,15 @@ properties:
     at the slower setting such a walker who steps off late is still on the crossing when the
     extension runs out. [inference] How fast young children cross, alone or held by the hand, is
     not in any source read. [open] A group moves at the pace of its slowest member, so the
-    child's speed may set the group's. [inference]
+    child's speed may set the group's. [inference] Near Montreal parks, where a signal required
+    more than 1 m/s to finish in time, 46% of children did not, against 13% where it required
+    less; and when the accompanying adult started the crossing, the odds of the child finishing
+    in time were about half. [verified] Source:
+    [Cloutier et al. 2022](../../catalog/cloutier-2022-child-pedestrian-compliance.md) §4.2,
+    Table 4; see [child pedestrian](../road-user-type/child-pedestrian.yml). Here a late
+    starter needs only 0.70–0.78 m/s, below that threshold, but those children were timed
+    against a green and clearance they could see, not a nearside detector extension.
+    [inference]
     **What detection buys.** The extension runs only while someone is on the crossing and gaps
     out when the last person leaves. [verified] Source: Table 18-2; see
     [detector-extended clearance](../control-scheme/detector-extended-pedestrian-clearance.yml).
@@ -74,6 +82,8 @@ links:
   - target: ../../catalog/dft-2019-traffic-signs-manual-chapter-6.md
     relationship: cites
   - target: ../../catalog/nchrp-562.md
+    relationship: cites
+  - target: ../../catalog/cloutier-2022-child-pedestrian-compliance.md
     relationship: cites
   - target: ../../catalog/dft-2021-tactile-paving.md
     relationship: cites

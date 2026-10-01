@@ -1,0 +1,49 @@
+class: road-user-type
+label: Child pedestrian
+description: |
+  A child of primary-school age walking, usually with an adult and on a short trip to a fixed
+  destination such as a school or a park. [inference] Whether the child walks alone is a stage,
+  not a constant. In England in 2025, 4% of children aged 5–10 travelled to school alone,
+  against 47% of those aged 11–16. [verified] Source:
+  [National Travel Survey](../../catalog/dft-nts-2025-school-trips.md) NTS0613c, 2025. So
+  below about 11 a crossing mostly serves a child and an adult together. [inference]
+  At 17 crosswalks next to Montreal parks, 84% of 731 children aged about 4–12 were with an
+  adult, and 71% of all were holding a hand or within reach. Adult and child started crossing
+  together in 57% of cases and the adult led in 34%. [verified] Source:
+  [Cloutier et al. 2022](../../catalog/cloutier-2022-child-pedestrian-compliance.md) §4.1,
+  Table 3. Who leads matters. When the adult started the crossing, the odds that the child
+  finished in time were about half (OR 0.53) and the odds of the child looking at traffic
+  fell by a similar amount (OR 0.47). [verified] Source: Table 4. A child who leads looks more
+  but changes pace more. [verified] So the adult's presence moves the traffic task to the adult,
+  and the child attends less. [inference]
+  Signal timing is the clearest lever. Where the signal required more than 1 m/s to finish in
+  time, 46% of children did not, against 13% where it required 1 m/s or less; the adjusted odds
+  of finishing in time were 0.30. [verified] Source: §4.2, Table 4. UK guidance times
+  clearance at 1.2 m/s, or optionally 1.0 m/s. [verified] Source:
+  [Traffic Signs Manual ch. 6](../../catalog/dft-2019-traffic-signs-manual-chapter-6.md)
+  §18.6.1–18.6.2; see [walking speed](../human-factor/walking-speed.yml).
+  So a crossing timed at the usual design speed leaves a large share of children short.
+  [inference] At signals with a countdown display, 93% finished in time, against 70% at signals
+  with no pedestrian signal; the sites were not assigned at random. [verified] Source: §4.2. How
+  fast children walk while crossing was not measured in this study and is [open] in this corpus.
+  Children change pace. Of those who did, 84% accelerated towards the park, and three-quarters
+  of those running after crossing were already running in the street. [verified] Source: §5.4.
+  Only a third met all four of the authors' measures: finishing in time, walking straight,
+  keeping pace and looking at traffic. [verified] Source: §4. These children were going to
+  parks in summer; how the same behaviour runs on the school run, when timing is tighter, is
+  [open]. Their protection in a crash is not covered by adult injury curves; see
+  [a school-zone crossing](../scenario/school-zone-camera-crossing.yml).
+properties:
+  protection: unprotected
+links:
+  - target: ../human-factor/walking-speed.yml
+    relationship: constrained-by
+    claim_tag: inference
+  - target: ../../catalog/dft-nts-2025-school-trips.md
+    relationship: cites
+  - target: ../../catalog/cloutier-2022-child-pedestrian-compliance.md
+    relationship: cites
+  - target: ../../catalog/dft-2019-traffic-signs-manual-chapter-6.md
+    relationship: cites
+  - target: ../road-user-type.ont.yml
+    relationship: instance-of

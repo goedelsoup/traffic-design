@@ -326,6 +326,7 @@ Sorted by: kind, then alphabetically.
 | [time-to-collision.yml](performance-measure/time-to-collision.yml) | performance-measure | Time-to-collision | 5 | 5v / 2i / 0o | 0v / 1i / 0o | 41 |
 | [velocity-standard-deviation.yml](performance-measure/velocity-standard-deviation.yml) | performance-measure | Velocity standard deviation across vehicles | 3 | 2v / 1i / 0o | — | 21 |
 | [volume-to-capacity-ratio.yml](performance-measure/volume-to-capacity-ratio.yml) | performance-measure | Volume-to-capacity ratio | 3 | 3v / 1i / 0o | 0v / 1i / 0o | 23 |
+| [child-pedestrian.yml](road-user-type/child-pedestrian.yml) | road-user-type | Child pedestrian | 5 | 9v / 4i / 2o | 0v / 1i / 0o | 49 |
 | [cyclist.yml](road-user-type/cyclist.yml) | road-user-type | Cyclist | 8 | 8v / 6i / 1o | — | 68 |
 | [driver.yml](road-user-type/driver.yml) | road-user-type | Driver | 6 | 2v / 3i / 0o | 1v / 0i / 0o | 32 |
 | [e-bike-rider.yml](road-user-type/e-bike-rider.yml) | road-user-type | E-bike rider | 5 | 12v / 9i / 6o | — | 70 |
@@ -343,7 +344,7 @@ Sorted by: kind, then alphabetically.
 | [multilane-rrfb-crossing-at-night.yml](scenario/multilane-rrfb-crossing-at-night.yml) | scenario | Multilane uncontrolled crosswalk with an RRFB, after dark | 8 | 5v / 4i / 1o | — | 51 |
 | [near-side-truck-turn-at-signal.yml](scenario/near-side-truck-turn-at-signal.yml) | scenario | Large truck making the near-side turn at a signalized intersection in the peak | 5 | 6v / 6i / 1o | — | 44 |
 | [patna-midblock-mixed-traffic-crossing.yml](scenario/patna-midblock-mixed-traffic-crossing.yml) | scenario | Unsignalized mid-block crossing of a six-lane arterial in Indian mixed traffic | 6 | 6v / 11i / 2o | 0v / 1i / 0o | 59 |
-| [puffin-crossing-at-school-dismissal.yml](scenario/puffin-crossing-at-school-dismissal.yml) | scenario | A Puffin crossing outside a primary school at dismissal | 8 | 12v / 9i / 4o | — | 81 |
+| [puffin-crossing-at-school-dismissal.yml](scenario/puffin-crossing-at-school-dismissal.yml) | scenario | A Puffin crossing outside a primary school at dismissal | 9 | 13v / 10i / 4o | — | 91 |
 | [school-zone-camera-crossing.yml](scenario/school-zone-camera-crossing.yml) | scenario | Uncontrolled crossing on a school-zone street with a speed camera | 7 | 6v / 7i / 3o | — | 55 |
 | [signalised-crossing-outside-a-hospital.yml](scenario/signalised-crossing-outside-a-hospital.yml) | scenario | A four-lane signalised crossing outside a hospital | 9 | 4v / 14i / 2o | — | 72 |
 | [signalized-intersection-evening-peak.yml](scenario/signalized-intersection-evening-peak.yml) | scenario | Signalized intersection in the evening peak after dark | 10 | 1v / 3i / 2o | — | 45 |
