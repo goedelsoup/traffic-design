@@ -1,0 +1,45 @@
+class: design-standard
+label: LTN 1/20 cycle lane and track widths
+description: |
+  The UK Department for Transport's Local Transport Note 1/20 (2020) sets a desirable minimum
+  and an absolute minimum width for cycle lanes and tracks, banded by peak hour cycle flow.
+  [verified] Source:
+  [LTN 1/20](../../catalog/dft-2020-ltn-1-20-cycle-infrastructure-design.md) Table 5-2.
+  For one-way protected space, the desirable minimum is 2.0 m below 200 cyclists an hour, 2.2 m
+  at 200–800 and 2.5 m above 800. [verified] For two-way protected space it is 3.0 m up to
+  1,000 cyclists an hour and 4.0 m above. [verified] A painted cycle lane has a desirable 2.0 m
+  at any flow, because cyclists can use the carriageway to overtake. [verified] The absolute
+  minimum, 1.5 to 3.0 m, is "only" for "sections where there is a physical constraint on an
+  existing road". [verified] Source: §5.5.2.
+  Edges take width as well. A kerb 61–150 mm high calls for 200 mm more, and a vertical feature
+  above 600 mm calls for 500 mm more, because riders are wary of riding next to walls and kerbs.
+  [verified] Source: Table 5-3; §5.5.4.
+  The table's footnote bases the widths on a saturation flow of one cyclist per second per
+  metre. [verified] At that rate even a 1.5 m track carries 5,400 cyclists an hour, several
+  times the top flow band. [inference] So the widths buy passing and meeting room, not capacity.
+  [inference] That fits the corpus's ring experiments, where width above 2.5 m worked as passing
+  room. [inference] See [cycle lane width](../design-parameter/cycle-lane-width.yml).
+  The two-way absolute minimum of 2.0 m equals the width of the Valencia tracks where meeting
+  riders kept 0.76–0.84 m apart when a kerb bounded the track. [inference] See the
+  [cycle track](../design-element/cycle-track.yml). Whether the LTN widths change crash rates,
+  as opposed to comfort, is [open]: the document gives no derivation for Table 5-2.
+  The note covers England and Northern Ireland; Scotland and Wales have their own guidance.
+  [verified] Source: §1.3.1. It is national guidance that "provides a recommended basis" for
+  the standards local authorities set, and it binds mainly through funding. [verified] Source:
+  §1.1.1–1.1.2.
+properties:
+  document: Cycle Infrastructure Design, Local Transport Note 1/20 (Department for Transport, 2020)
+  clause: Section 5.5, Tables 5-2 and 5-3
+  force: guidance
+links:
+  - target: ../design-parameter/cycle-lane-width.yml
+    relationship: prescribes
+  - target: ../jurisdiction/united-kingdom.yml
+    relationship: applies-in
+  - target: ../design-element/cycle-track.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/dft-2020-ltn-1-20-cycle-infrastructure-design.md
+    relationship: cites
+  - target: ../design-standard.ont.yml
+    relationship: instance-of
