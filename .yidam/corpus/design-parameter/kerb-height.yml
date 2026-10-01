@@ -12,6 +12,17 @@ description: |
   workbook, Curb sheet. So from 4 to 12 cm the peak shoulder load more than doubled.
   [inference] The review notes that the approach speed at the kerb was "not reported in any
   publication", and kerb descent was not studied. [verified] Source: §3.3.1, §4.1.
+  UK guidance asks for a dropped kerb flush with the road at crossings, or at most 6 mm
+  proud; see [Inclusive Mobility](../design-standard/inclusive-mobility-2021-dropped-kerb.yml).
+  [verified] Source: [Inclusive Mobility](../../catalog/dft-2021-inclusive-mobility.md)
+  §4.11. That is well below the 4 cm lowest kerb in the biomechanics studies, so the
+  laboratory data say how hard an undropped kerb is, not where between 6 mm and 4 cm the
+  difficulty starts. [inference] The same guide caps the dropped kerb's approach ramp at
+  1 in 12, about 4.8°. [inference] In one overground study, 10 wheelchair users slowed only
+  modestly at a similar grade, from 1.29 m/s on the level to 1.22 m/s at 4°. [verified] Source:
+  [Rouvier et al. 2022](../../catalog/rouvier-2022-wheelchair-barrier-biomechanics.md) S3
+  workbook, Slope sheet. So replacing a kerb step with a 1 in 12 ramp trades a high peak load
+  for a short, moderate climb. [inference]
   What height a typical user can climb unaided, and how often a kerb without a ramp turns a
   wheelchair user onto the carriageway, is not in any source read. [open]
 properties:
@@ -22,6 +33,8 @@ links:
   - target: ../design-element/corner-curb.yml
     relationship: parameter-of
   - target: ../../catalog/rouvier-2022-wheelchair-barrier-biomechanics.md
+    relationship: cites
+  - target: ../../catalog/dft-2021-inclusive-mobility.md
     relationship: cites
   - target: ../design-parameter.ont.yml
     relationship: instance-of
