@@ -26,6 +26,16 @@ description: |
   pp. 5–9. Because the safety test caps the new follower's braking, the pair stays
   collision-free if the IDM is. [verified] Source: p. 4. The lateral movement is still
   absent, since the change is instantaneous. [verified] Source: p. 9.
+  Its fixed desired headway misplaces how disturbances grow along an open-road platoon. In a
+  25-car experiment behind a steady leader, each car's speed spread grew concavely down the
+  line, fast near the front and slowly behind. The IDM, run with T = 1.6 s, grew "in a convex
+  way". [verified] Source:
+  [Jiang et al. 2014](../../catalog/jiang-2014-car-following-platoon-experiment.md)
+  Discussion. Letting T wander at random between 0.5 and 1.9 s gave growth "not only
+  qualitatively but also quantitatively in good agreement with the experimental ones".
+  [verified] So a single T per driver is a simplification that matters for platoon stability,
+  not only for calibration. [inference] See
+  [growth of speed oscillations along a platoon](../flow-phenomenon/platoon-oscillation-growth.yml).
 properties:
   model_family: microscopic-simulation
   formulation: |
@@ -52,5 +62,9 @@ links:
     relationship: cites
   - target: ../../catalog/kesting-treiber-helbing-2007-mobil.md
     relationship: cites
+  - target: ../../catalog/jiang-2014-car-following-platoon-experiment.md
+    relationship: cites
+  - target: ../flow-phenomenon/platoon-oscillation-growth.yml
+    relationship: related-to
   - target: ../model.ont.yml
     relationship: instance-of
