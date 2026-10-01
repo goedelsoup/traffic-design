@@ -1,0 +1,38 @@
+class: behavior
+label: Child school route choice
+description: |
+  Which path a child takes on foot between home and school. [inference] It decides which
+  crossings, kerbs and footpaths carry the school run, so a design that assumes the road
+  network's shortest path may put its crossing where the children are not. [inference]
+  In Scotland, 233 children aged 10–11 were GPS-tracked walking to school in 2015–2016. On
+  average 47.3% of each walked track lay within 20 m of the shortest path over the road network,
+  against 62.6% to 67.6% for walking routes from Google, Mapbox and OSRM. [verified] Source:
+  [Shin et al. 2026](../../catalog/shin-2026-children-school-routes-routing-engines.md),
+  Results. The road shortest path averaged 0.95 km against 0.76 km walked. [verified] Source:
+  Table 2. So the children walked shorter than the road network allows, by about 200 m, which
+  points to footpaths and cut-throughs that a road-only network leaves out. [inference] In the
+  paper's own example, the engines all sent the child to the school's main gate, and "the child
+  opted for the pedestrian gate". [verified] Source: Fig. 2.
+  So even the best engine missed about a third of the walked track. [inference] For 155 of the
+  233 children, at least one engine's overlap differed from another's by 5 points or more.
+  [verified] Source: Table 3. Overlap
+  did not differ significantly by sex, area deprivation, or urban or rural setting. [verified]
+  The paper reports its baseline as 45.0% in the abstract and 47.3% in the Results, and its
+  GPS tracks were trimmed at both ends, so the size of the shortfall is uncertain. [inference]
+  Whether the children walked alone or with an adult was not recorded. [verified] So whether
+  the two choose differently is [open], as is what the unmatched third of the route follows:
+  quieter streets, friends or habit.
+properties:
+  behavior_kind: route-choice
+links:
+  - target: ../road-user-type/child-pedestrian.yml
+    relationship: exhibited-by
+  - target: ../demand-profile/weekday-school-run.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../behavior/micromobility-route-choice.yml
+    relationship: related-to
+  - target: ../../catalog/shin-2026-children-school-routes-routing-engines.md
+    relationship: cites
+  - target: ../behavior.ont.yml
+    relationship: instance-of
