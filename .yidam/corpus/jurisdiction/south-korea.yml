@@ -1,0 +1,21 @@
+class: jurisdiction
+label: South Korea
+description: |
+  The Republic of Korea, whose Road Traffic Act sets child protection zones around schools,
+  kindergartens and private academies (hagwons). [verified] Source:
+  [Ryu et al. 2025](../../catalog/ryu-2025.md) Introduction. The Act was amended in force from
+  25 March 2020 (the "Minsik Law"): tripled fines and stricter speed and parking enforcement in
+  the zones, and aggravated punishment for negligent driving that kills or injures there.
+  [verified] Source: Introduction. See
+  [child protection zone](../context/child-protection-zone.yml).
+  The text of the Act itself was not read, so these provisions are as the paper reports them.
+  [inference] The side of the road traffic keeps to is recorded without a source read.
+  [inference]
+properties:
+  level: national
+  drives_on: right
+links:
+  - target: ../../catalog/ryu-2025.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

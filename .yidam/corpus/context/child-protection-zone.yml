@@ -1,0 +1,39 @@
+class: context
+label: Child protection zone (school zone)
+description: |
+  A stretch of road near places children walk to, inside which the law lowers the speed limit
+  and tightens rules for drivers. The condition is the land use next to the road, and the legal
+  regime that follows from it, not anything in the road's geometry. [inference]
+  In Korea, the zone is "a designated section of roadway near facilities with frequent child
+  foot traffic", including kindergartens, elementary schools and hagwons. The Act permits
+  speed limits of 30 km/h or less, and parking and stopping are banned in marked sections.
+  [verified] Before 2020 the limit "could range from 30 to 50 km/hr" by local guideline. The
+  2020 amendment "standardized this limit to 30 km/hr nationwide". [verified] Before it, fines
+  matched those on ordinary roads and "the duty of care at crosswalks without traffic signals
+  lacked clear definition". The amendment tripled fines and added aggravated punishment.
+  [verified] Source: [Ryu et al. 2025](../../catalog/ryu-2025.md) Introduction and Discussion.
+  A zone is several measures at once: a lower limit, enforcement, parking bans and a legal duty
+  at uncontrolled crosswalks. [inference] An evaluation of a zone therefore cannot tell which
+  of them did the work. [inference] In Korea, speed cameras and more no-stopping areas followed
+  after 2020. [verified] Source: Limitations. So later effects mix these with the amendment.
+  [inference]
+  How much the zone lowers severity is weakly known; see
+  [that finding](../finding/ryu-2025-korea-child-pedestrian-severity.yml).
+  If drivers do slow to 30 km/h, the severity of a pedestrian crash should fall, by the
+  speed–severity curves recorded under
+  [pedestrian fatality risk given a crash](../performance-measure/pedestrian-fatality-risk.yml).
+  [inference] Whether Korean drivers keep to 30 km/h in the zones is not in any source read.
+  [open]
+properties:
+  context_kind: land-use
+links:
+  - target: ../facility/uncontrolled-pedestrian-crossing.yml
+    relationship: conditions
+    claim_tag: inference
+  - target: ../behavior/speed-choice.yml
+    relationship: conditions
+    claim_tag: inference
+  - target: ../../catalog/ryu-2025.md
+    relationship: cites
+  - target: ../context.ont.yml
+    relationship: instance-of
