@@ -1,0 +1,70 @@
+class: control-scheme
+label: Exclusive pedestrian phase (scramble)
+description: |
+  A signal phasing in which all vehicle movements are held on red while every crosswalk at the
+  intersection shows WALK at once. In its scramble form pedestrians may also cross
+  diagonally. South Australia defines the scramble as "a specific type of exclusive
+  pedestrian phase in which crossings on all legs of the intersection operate simultaneously
+  including diagonal crossings". [verified] Source:
+  [DPTI Operational Instruction 14.1](../../catalog/dpti-2019-scramble.md) §1. Its rule is
+  that "There shall be no vehicle-pedestrian conflicts". [verified] Source: §4.
+  It is the opposite of concurrent phasing, where pedestrians walk beside parallel traffic
+  and meet turning vehicles. [inference] It removes the
+  [turning-vehicle conflict](../interaction/turning-vehicle-pedestrian-conflict.yml) by
+  separating the two in time, where a
+  [leading pedestrian interval](leading-pedestrian-interval.yml) only gives pedestrians a
+  head start. [inference]
+
+  **What it costs.** Every movement waits longer for its turn. [inference] The instruction says both
+  vehicle and pedestrian delays "usually increase" compared with concurrent phasing.
+  [verified] Source: §2.1. In a VISSIM study of idealised four-leg intersections, total time
+  lost per road user was lowest under concurrent phasing "in almost all simulated cases".
+  [verified] Source: [Grigonis et al. 2023](../../catalog/grigonis-2023.md) Results. When
+  vehicle flows were low, up to 800, 1,600 and 2,400 vehicles/h for 1+1, 2+2 and 3+2 lane
+  intersections, concurrent phasing and the scramble differed little. [verified] Source: Results;
+  Conclusion 6. Without diagonals, pedestrians took "almost a one-third longer" to cross
+  than with them. [verified] Source: Results. At higher vehicle flows the exclusive phase
+  without diagonals lost less time overall than the scramble. [verified] Source: Results;
+  Conclusion 5. Its signal plans gave the scramble 13 s of pedestrian red clearance against
+  5 s without diagonals. [verified] Source: Building and evaluating the model. That makes
+  its pedestrian phase about 21 s against 13 s. [inference] That study used default
+  parameters and was not calibrated to any site. [verified]
+  The field figures read are second hand. A Toronto scramble raised peak vehicle delay from
+  15.6 s to 37.6 s, and two Calgary scrambles from 17.8 s to 31.2 s and from 12.8 s to
+  27.3 s. [verified] Source: Grigonis et al. Introduction, citing an undated Toronto paper
+  that was not read.
+
+  **What it does to behaviour.** The longer red is expected to tempt pedestrians to cross
+  against it. The instruction says pedestrians are "much more likely to disobey the red
+  display during the vehicle phases when vehicle flows are light". [verified] Source: §4.
+  It gives no data for that. [verified] So the scheme suits places where heavy vehicle flows
+  both make concurrent crossing hard and deter crossing on red. [inference] That matches its
+  traffic condition: flows high enough that "turning vehicles have insufficient gaps to
+  filter through the pedestrian movements". [verified] Source: §2.1.
+  The diagonal also changes what blind pedestrians can use. The instruction says scrambles
+  "can be confusing and difficult" for them, and has audio-tactile units respond only to the
+  parallel crosswalk. [verified] Source: §2.1, §3. With all traffic stopped, the sound of
+  parallel traffic no longer marks the walk interval. [inference] See
+  [the accessible pedestrian signal](../control-device/accessible-pedestrian-signal.yml).
+  Whether a scramble reduces pedestrian crashes, and by how much, is [open]: no crash study
+  has been read.
+properties:
+  control_type: signal-phasing
+  right_of_way: |
+    During the pedestrian phase, pedestrians have the right of way on every crosswalk and, in
+    a scramble, diagonally; all vehicle movements face red. [verified] During vehicle phases
+    pedestrians face red on every crosswalk. [verified] Source: DPTI 14.1 §4. Whether turns
+    on red are allowed during the pedestrian phase is a matter for the local rule; the US
+    manual lists an exclusive pedestrian phase among the conditions for considering a NO TURN
+    ON RED sign. [verified] Source: [MUTCD 2009](../../catalog/mutcd-2009.md) §2B.54 ¶03.
+links:
+  - target: ../control-device/pedestrian-signal-head.yml
+    relationship: communicated-by
+  - target: ../../catalog/dpti-2019-scramble.md
+    relationship: cites
+  - target: ../../catalog/grigonis-2023.md
+    relationship: cites
+  - target: ../../catalog/mutcd-2009.md
+    relationship: cites
+  - target: ../control-scheme.ont.yml
+    relationship: instance-of

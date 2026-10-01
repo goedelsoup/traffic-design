@@ -1,0 +1,47 @@
+class: design-standard
+label: South Australia DPTI conditions for scramble pedestrian crossings
+description: |
+  South Australia's rule for when a signalised intersection may get a scramble, an exclusive
+  pedestrian phase with diagonal crossing, and how it must run. [verified] Source:
+  [DPTI Operational Instruction 14.1](../../catalog/dpti-2019-scramble.md) §1.
+  Three kinds of condition are set. [verified]
+  - **Traffic.** Flows must be high enough that "turning vehicles have insufficient gaps to
+    filter through the pedestrian movements", or pedestrian safety must be compromised. As a
+    minimum guide, about 300 pedestrians an hour for a 120 s cycle, and at least 10% of them
+    wanting the diagonal for four one-hour periods a day. Not on Major Traffic or Freight
+    Routes. [verified] Source: §2.1.
+  - **Geometry.** A standard cross or T intersection, with no corner islands, no more than
+    four approaches, no multiple turn lanes and no diagonal over 36 m. [verified] Source:
+    §2.2. At new signals, not if the practical degree of saturation would exceed 0.9.
+    [verified] Source: §2.3.
+  - **Operation.** Full-time only, all pedestrian signals together, timed for the diagonal,
+    with no vehicle-pedestrian conflicts. Diagonals are not marked, and a countdown timer
+    "should be considered". [verified] Source: §3–4.
+  The 300 an hour is ten pedestrians a cycle: 120 s cycles give 30 an hour, so the guide
+  asks for about ten pedestrians waiting each time the scramble runs. [inference]
+  The ban on part-time operation is a human-factors rule. A pedestrian who has learned that
+  the corner allows diagonal crossing "could mistakenly cross diagonally when the signal
+  operation has reverted to normal parallel use". [verified] Source: §4. Version 3 of 2019
+  removed the part-time option that earlier versions had. [verified] Source: amendment
+  record.
+  The instruction gives no source for its numbers. [verified] A simulation of idealised
+  intersections found the scramble cost little extra delay only where vehicle flows were low.
+  [verified] Source: [Grigonis et al. 2023](../../catalog/grigonis-2023.md) Conclusion 6.
+  The instruction's traffic condition instead calls for flows high enough to deter crossing
+  on red. [verified] The two point in different directions, and neither has crash data.
+  [inference] What the national Australian documents it cites say is [open].
+properties:
+  document: DPTI South Australia, Operational Instruction 14.1, Scramble Pedestrian Crossings, version 3 (2019)
+  clause: Sections 2.1–2.3 (constraints), 3 (installation) and 4 (operation)
+  force: guidance
+links:
+  - target: ../control-scheme/exclusive-pedestrian-phase.yml
+    relationship: prescribes
+  - target: ../jurisdiction/south-australia.yml
+    relationship: applies-in
+  - target: ../../catalog/dpti-2019-scramble.md
+    relationship: cites
+  - target: ../../catalog/grigonis-2023.md
+    relationship: cites
+  - target: ../design-standard.ont.yml
+    relationship: instance-of

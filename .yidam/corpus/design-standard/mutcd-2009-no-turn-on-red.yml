@@ -16,6 +16,13 @@ description: |
   involving children, older pedestrians, or persons with disabilities". The last is "More than
   three right-turn-on-red accidents reported in a 12-month period for the particular
   approach". [verified] Source: §2B.54 ¶03.
+  The exclusive-phase condition matters because a turn on red would otherwise run while every
+  crosswalk shows WALK. [inference] See
+  [the exclusive pedestrian phase](../control-scheme/exclusive-pedestrian-phase.yml).
+  The manual makes that a matter for consideration, not a rule. [verified] Source: §2B.54
+  ¶03. South Australia's scramble instruction requires that "There shall be no
+  vehicle-pedestrian conflicts" during the phase. [verified] Source:
+  [DPTI Operational Instruction 14.1](../../catalog/dpti-2019-scramble.md) §4.
   These conditions are Guidance, and only the sign's form is a Standard. [verified] Source:
   §2B.54 ¶01, ¶03. No number is given for an "unacceptable" level of pedestrian conflicts.
   [verified] So the only countable trigger is the crash count. [inference]
@@ -43,6 +50,8 @@ links:
   - target: ../../catalog/mutcd-2009.md
     relationship: cites
   - target: ../../catalog/nhtsa-1995-rtor.md
+    relationship: cites
+  - target: ../../catalog/dpti-2019-scramble.md
     relationship: cites
   - target: ../design-standard.ont.yml
     relationship: instance-of
