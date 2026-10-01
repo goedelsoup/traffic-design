@@ -8,13 +8,24 @@ description: |
   "post notices indicating a camera is in use". [verified] Source:
   [Stagoff-Belfort et al. 2025](../../catalog/stagoff-belfort-2025.md), Results. There the sign
   announces both the limit and the fact that it is enforced. [inference]
+  Without cameras, the sign can still shift speed a little. Where Edinburgh signed most of its
+  streets at 20 mph, with publicity and enforcement but no physical measures, mean speed on 66
+  streets fell 1.34 mph after a year, to 22.29 mph. [verified] Source:
+  [Nightingale et al. 2021](../../catalog/nightingale-2021-edinburgh-20mph.md) Table 3. See the
+  [signed area-wide low speed limit](../control-scheme/signed-area-wide-low-speed-limit.yml).
+  So signs with publicity moved mean speed by about 2 km/h. [inference] How that compares with
+  cameras or physical measures on the same streets was not tested. [open]
 properties:
   device_kind: sign
   modality: visual
 links:
   - target: ../control-scheme/automated-speed-enforcement.yml
     relationship: communicates
+  - target: ../control-scheme/signed-area-wide-low-speed-limit.yml
+    relationship: communicates
   - target: ../../catalog/stagoff-belfort-2025.md
+    relationship: cites
+  - target: ../../catalog/nightingale-2021-edinburgh-20mph.md
     relationship: cites
   - target: ../control-device.ont.yml
     relationship: instance-of
