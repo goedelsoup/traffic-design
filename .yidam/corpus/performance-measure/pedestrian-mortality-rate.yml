@@ -1,0 +1,22 @@
+class: performance-measure
+label: Pedestrian mortality rate per person-year
+description: |
+  Pedestrian deaths in a population divided by the person-years that population lived, usually
+  per 100 000 person-years. US studies take deaths from FARS or from death certificates (CDC
+  WISQARS) and population from a census or survey. [verified] Source:
+  [Kraemer and Benton 2015](../../catalog/kraemer-benton-2015.md) Methods.
+  It is a population measure, not a measure of a site or a design. It mixes how much a group
+  travels on foot, where, and when, with how dangerous each crossing is, so a higher rate does
+  not by itself show a higher risk per crossing. [inference] It pairs with
+  [pedestrian fatality risk given a crash](pedestrian-fatality-risk.yml), which conditions on
+  a crash having happened, and with
+  [crash frequency](pedestrian-vehicle-crash-frequency.yml) at a site. [inference]
+properties:
+  measure_family: safety-outcome
+  unit: deaths per 100 000 person-years
+  better_when: lower
+links:
+  - target: ../../catalog/kraemer-benton-2015.md
+    relationship: cites
+  - target: ../performance-measure.ont.yml
+    relationship: instance-of
