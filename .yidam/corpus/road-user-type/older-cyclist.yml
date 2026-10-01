@@ -1,0 +1,44 @@
+class: road-user-type
+label: Older cyclist
+description: |
+  A person aged about 70 or over riding a bicycle. [inference] The role is set apart less by
+  how often its riders crash than by how often a crash kills them. [inference] In Japan, the
+  authors report, "20% of older adults who returned their drivers’ licence began using
+  bicycles". [verified] They analysed police casualty counts and death registrations for
+  2010–2020 by ten-year age group. [verified] Source:
+  [Tanaka et al. 2025](../../catalog/tanaka-2025-japan-bicycle-mortality-by-age.md) §1–§2.
+  Per head of population, riders aged 80 and over were the least often recorded as
+  casualties, at 0.64 times the rate at ages 40–49. [verified] Per casualty, they were the
+  most likely to die, at 15.18 times that rate (95% CI 12.72–18.11). [verified] Source:
+  Tables 1 and 5. In the raw counts, about 4.6% of casualties aged 80+ died, against about
+  0.33% at 40–49. [inference] Riders aged 70 and over account for 4543 of the 8254 deaths,
+  about 55%. [inference] Deaths per casualty showed no significant trend over the decade.
+  [verified] Source: §3.2.2.
+  For design, that points to severity rather than frequency. [inference] An older rider's
+  crash is more often fatal, so separating older riders from fast motor traffic, and
+  forgiving surfaces and edges, may matter more for them than for other cyclists. [inference]
+  The source does not test any measure of that kind. [verified]
+  The low casualty rate cannot be read as safer riding. The rates are per head of population,
+  and the authors note that exposure data are not reported for this age group. [verified]
+  Source: §4.1. Whether older riders crash less per kilometre ridden, or ride less, is not
+  settled by the source held. [open] The death and casualty counts also come from different
+  registries. Deaths per casualty may therefore be biased, in a direction the source does
+  not show. [inference]
+properties:
+  protection: unprotected
+links:
+  - target: ../vehicle-type/conventional-bicycle.yml
+    relationship: moves-in
+    claim_tag: inference
+  - target: cyclist.yml
+    relationship: related-to
+  - target: older-pedestrian.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: older-driver.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/tanaka-2025-japan-bicycle-mortality-by-age.md
+    relationship: cites
+  - target: ../road-user-type.ont.yml
+    relationship: instance-of
