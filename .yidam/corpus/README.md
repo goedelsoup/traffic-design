@@ -44,6 +44,7 @@ Sorted by: kind, then alphabetically.
 | [pedestrian-priority-at-uncontrolled-crosswalk.yml](control-scheme/pedestrian-priority-at-uncontrolled-crosswalk.yml) | control-scheme | Pedestrian priority at an uncontrolled crosswalk | 3 | 2v / 2i / 0o | — | 22 |
 | [yield-on-entry.yml](control-scheme/yield-on-entry.yml) | control-scheme | Yield on entry | 3 | 3v / 1i / 0o | — | 23 |
 | [evacuation-surge.yml](demand-profile/evacuation-surge.yml) | demand-profile | Platform evacuation surge | 2 | 0v / 3i / 0o | — | 16 |
+| [freeway-weekday-pm-peak.yml](demand-profile/freeway-weekday-pm-peak.yml) | demand-profile | Freeway weekday evening peak hour | 3 | 7v / 8i / 1o | — | 40 |
 | [weekday-am-peak.yml](demand-profile/weekday-am-peak.yml) | demand-profile | Weekday morning peak hour | 3 | 4v / 3i / 0o | — | 28 |
 | [weekday-pm-peak.yml](demand-profile/weekday-pm-peak.yml) | demand-profile | Weekday evening peak hour | 6 | 4v / 6i / 0o | 0v / 1i / 0o | 42 |
 | [advance-yield-line.yml](design-element/advance-yield-line.yml) | design-element | Advance yield or stop line | 2 | 3v / 1i / 0o | — | 21 |
@@ -234,6 +235,7 @@ Sorted by: kind, then alphabetically.
 | [cyclist.yml](road-user-type/cyclist.yml) | road-user-type | Cyclist | 6 | 5v / 4i / 1o | — | 49 |
 | [driver.yml](road-user-type/driver.yml) | road-user-type | Driver | 3 | 0v / 2i / 0o | — | 16 |
 | [pedestrian.yml](road-user-type/pedestrian.yml) | road-user-type | Pedestrian | 3 | 0v / 2i / 0o | — | 17 |
+| [freeway-lane-drop-in-rain.yml](scenario/freeway-lane-drop-in-rain.yml) | scenario | Freeway lane drop at the evening peak in rain | 11 | 5v / 11i / 1o | 0v / 1i / 0o | 70 |
 | [multilane-rrfb-crossing-at-night.yml](scenario/multilane-rrfb-crossing-at-night.yml) | scenario | Multilane uncontrolled crosswalk with an RRFB, after dark | 8 | 5v / 4i / 1o | — | 51 |
 | [signalized-intersection-evening-peak.yml](scenario/signalized-intersection-evening-peak.yml) | scenario | Signalized intersection in the evening peak after dark | 9 | 0v / 2i / 1o | — | 35 |
 | [station-platform-evacuation.yml](scenario/station-platform-evacuation.yml) | scenario | Station platform evacuation | 9 | 1v / 5i / 2o | — | 47 |
