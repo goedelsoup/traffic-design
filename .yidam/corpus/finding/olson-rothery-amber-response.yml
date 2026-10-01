@@ -1,0 +1,40 @@
+class: finding
+label: Olson and Rothery — stopping probability rises with distance and ignores amber length
+description: |
+  At five Detroit-area intersections in 25, 40 and 55 mph zones, with about 300 free-flowing
+  vehicles each, the probability of stopping at amber onset rose steadily with distance from
+  the intersection. At the 40 mph Mound site it was 0.06 at 92 ft, 0.42 at 172 ft and 0.94
+  at 252 ft. [verified]
+  "Driver behavior does not seem to change as a function of different amber phase durations";
+  the results lend no support to the idea that drivers treat a long amber as an extension of
+  green. At the shorter amber, "of the 28 percent who did not stop … and who could not have
+  cleared the intersection, 82 percent were in this 100-ft dilemma zone." [verified] Source:
+  [Olson and Rothery](../../catalog/olson-rothery-hrb330.md).
+  The gradual stopping curve is evidence for the Type II mechanism, and the 82% for the Type I
+  mechanism. [inference] H.J. Klar's published discussion dissents: an amber longer than
+  needed leads drivers to "ride the amber", which raises rear-end risk. That dissent is an
+  argument, not data. [verified]
+properties:
+  method: naturalistic
+  effect_value: 82
+  effect_unit: percent of non-stopping drivers unable to clear who were in the 100-ft dilemma zone
+  conditions: |
+    Five intersections, about 300 usable observations each. [verified] Year of
+    publication not confirmed from the text. [open]
+  standing: verified
+links:
+  - target: ../mechanism/yellow-interval-dilemma-zone.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../mechanism/driver-indecision-at-yellow.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../facility/four-leg-signalized-intersection.yml
+    relationship: observed-at
+    claim_tag: inference
+  - target: ../../catalog/olson-rothery-hrb330.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

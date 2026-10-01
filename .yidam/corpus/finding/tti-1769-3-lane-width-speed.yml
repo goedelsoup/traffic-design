@@ -1,0 +1,38 @@
+class: finding
+label: Fitzpatrick et al. 2000 — lane width predicts arterial speed only when posted speed is left out
+description: |
+  On 36 straight four-lane suburban arterial sections in Texas, mean 85th-percentile speed
+  rose with inside lane width:
+  - less than 3.5 m: 61 km/h;
+  - 3.5 to 3.7 m: 67 km/h;
+  - more than 3.7 m: 73 km/h.
+
+  When posted speed limit was among the candidate variables, "the only significant variable
+  was posted speed limit". Without it, lane width was the only significant variable, at
+  15.050 km/h per metre (p = 0.0012, R² 27.0%, adjusted 24.9%). Lane width and posted speed
+  correlate at 0.54. [verified] Source: [TTI report 1769-3](../../catalog/tti-1769-3.md).
+  Wider lanes go with higher speed limits as well as higher speeds, so the data cannot tell
+  whether width sets speed, whether posted speed does, or whether both follow the road's
+  function. [inference] The correlation is consistent with the lane-narrowing mechanism but
+  does not establish it.
+properties:
+  method: cross-sectional
+  effect_value: 15.05
+  effect_unit: km/h of 85th-percentile speed per metre of average lane width (model without posted speed)
+  conditions: |
+    Texas suburban arterials, straight sections, free-flowing vehicles, late 1990s data.
+    [verified] A cross-section across sites, not a before–after change on one street.
+    [verified]
+  standing: verified
+links:
+  - target: ../mechanism/lane-narrowing-speed-reduction.yml
+    relationship: supports
+    claim_tag: open
+  - target: ../performance-measure/operating-speed.yml
+    relationship: quantifies
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/tti-1769-3.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

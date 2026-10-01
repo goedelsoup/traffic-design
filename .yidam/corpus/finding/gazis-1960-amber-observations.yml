@@ -1,0 +1,38 @@
+class: finding
+label: Gazis et al. 1960 — almost every observed amber left a dilemma zone
+description: |
+  Gazis, Herman and Maradudin observed signalized intersections, mostly near Detroit, and
+  reported:
+  - "out of approximately 70 intersections studied, only one had an amber phase long enough
+    to prevent an appreciable dilemma zone";
+  - a mean brake-reaction delay of 1.14 s;
+  - "an average of eleven out of every thousand cars were very much in the middle of the
+    intersection when the red signal started".
+
+  They also saw no "distinct possibility of an accident" in any observed case. [verified]
+  Source: [Gazis, Herman and Maradudin 1960](../../catalog/gazis-herman-maradudin-1960.md),
+  read from a third-party scan.
+  It supports the Type I dilemma-zone mechanism as far as red-light entry. It gives no direct
+  evidence of the conflicts or crashes the mechanism is said to cause. [inference]
+properties:
+  method: naturalistic
+  effect_value: 11
+  effect_unit: cars per 1,000 in the middle of the intersection at the start of red
+  conditions: |
+    Intersections within about fifteen miles of the GM Technical Center, with some in the
+    Washington DC area and Los Angeles; 1950s US traffic and signal practice. [verified] The
+    sampling of drivers and the amber durations at each site were not recorded here. [open]
+  standing: verified
+links:
+  - target: ../mechanism/yellow-interval-dilemma-zone.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../facility/four-leg-signalized-intersection.yml
+    relationship: observed-at
+    claim_tag: inference
+  - target: ../../catalog/gazis-herman-maradudin-1960.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

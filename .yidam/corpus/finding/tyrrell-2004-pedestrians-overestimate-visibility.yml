@@ -1,0 +1,24 @@
+class: finding
+label: Tyrrell et al. 2004 — pedestrians overestimate how visible they are at night
+description: |
+  Pedestrians on a closed circuit at night signalled when they believed an approaching driver
+  could first recognize them. They "overestimated their visibility and dramatically
+  underestimated the benefit of conspicuity treatments". [verified] Source:
+  [Tyrrell et al. 2004](../../catalog/tyrrell-2004.md); only the abstract was read.
+  It supports the darkness mechanism's claim of a gap between how visible pedestrians think
+  they are and how visible they are. That the gap leads pedestrians to take less care, and so
+  to crashes, is not tested here. [inference]
+properties:
+  method: controlled-experiment
+  conditions: |
+    10 younger and 10 older participants walking in place on the far shoulder of a closed
+    road circuit. [verified] The size of the overestimate is not in the abstract. [open]
+  standing: verified
+links:
+  - target: ../mechanism/darkness-detection-delay.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../../catalog/tyrrell-2004.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
