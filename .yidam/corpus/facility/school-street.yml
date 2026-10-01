@@ -20,13 +20,24 @@ description: |
   The study measured travel mode from children's hands-up surveys. It did not count traffic,
   measure speed or record injuries. Whether risk moved to the streets at the boundary was not
   examined. [verified] Source: Discussion. So what a school street does to conflicts outside
-  the gate, and on the street where parents now park, is [open]. Schools that adopted schemes
+  the gate, and on the street where parents now park, is [open]. The nearest evidence is from a
+  wider closure. Around London's 2020 low traffic neighbourhoods, which close a whole area to
+  through traffic, boundary-road injuries did not change relative to the rest of London (ratio
+  1.05, p = 0.35). [verified] Source:
+  [Goodman et al. 2021](../../catalog/goodman-2021-london-ltn-injuries.md) Table 1. A school
+  street displaces parking and stopping rather than through traffic, so that result does not
+  settle its boundary. [inference] See the
+  [low traffic neighbourhood](../control-scheme/low-traffic-neighbourhood.yml). Schools that adopted schemes
   may already have been rising in active travel, which the authors call possible "confounding
   by indication". [verified] Source: Discussion.
 properties:
   facility_type: segment
   setting: urban
 links:
+  - target: ../control-scheme/low-traffic-neighbourhood.yml
+    relationship: related-to
+  - target: ../../catalog/goodman-2021-london-ltn-injuries.md
+    relationship: cites
   - target: ../context/child-protection-zone.yml
     relationship: subject-to
     claim_tag: inference
