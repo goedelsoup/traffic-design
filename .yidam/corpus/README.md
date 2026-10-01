@@ -178,6 +178,7 @@ Sorted by: kind, then alphabetically.
 | [perception-reaction-time.yml](human-factor/perception-reaction-time.yml) | human-factor | Perception-reaction time | 8 | 4v / 5i / 0o | — | 53 |
 | [time-to-arrival-judgement.yml](human-factor/time-to-arrival-judgement.yml) | human-factor | Time-to-arrival judgement | 4 | 15v / 5i / 1o | — | 50 |
 | [walking-speed.yml](human-factor/walking-speed.yml) | human-factor | Walking speed | 7 | 9v / 6i / 1o | — | 61 |
+| [cyclist-pedestrian-zebra-conflict.yml](interaction/cyclist-pedestrian-zebra-conflict.yml) | interaction | Cyclist–pedestrian conflict at a zebra crossing | 5 | 6v / 6i / 1o | — | 43 |
 | [door-opening-into-cyclist.yml](interaction/door-opening-into-cyclist.yml) | interaction | Vehicle door opening into a cyclist's path | 5 | 11v / 7i / 1o | 0v / 1i / 0o | 48 |
 | [entry-circulating-merge-conflict.yml](interaction/entry-circulating-merge-conflict.yml) | interaction | Entry–circulating merge conflict | 6 | 3v / 2i / 1o | — | 29 |
 | [motor-vehicle-overtaking-cyclist.yml](interaction/motor-vehicle-overtaking-cyclist.yml) | interaction | Motor vehicle overtaking a cyclist | 5 | 5v / 2i / 1o | — | 35 |
@@ -186,7 +187,7 @@ Sorted by: kind, then alphabetically.
 | [turning-vehicle-pedestrian-conflict.yml](interaction/turning-vehicle-pedestrian-conflict.yml) | interaction | Turning vehicle–pedestrian conflict | 5 | 0v / 4i / 0o | — | 23 |
 | [australia.yml](jurisdiction/australia.yml) | jurisdiction | Australia | 2 | 2v / 1i / 0o | — | 17 |
 | [canada.yml](jurisdiction/canada.yml) | jurisdiction | Canada | 2 | 2v / 1i / 0o | — | 16 |
-| [germany.yml](jurisdiction/germany.yml) | jurisdiction | Germany | 3 | 3v / 1i / 0o | — | 21 |
+| [germany.yml](jurisdiction/germany.yml) | jurisdiction | Germany | 4 | 4v / 2i / 0o | — | 28 |
 | [hungary.yml](jurisdiction/hungary.yml) | jurisdiction | Hungary | 2 | 1v / 1i / 0o | — | 15 |
 | [india.yml](jurisdiction/india.yml) | jurisdiction | India | 2 | 2v / 4i / 0o | — | 22 |
 | [japan.yml](jurisdiction/japan.yml) | jurisdiction | Japan | 2 | 1v / 1i / 0o | — | 15 |
@@ -200,6 +201,7 @@ Sorted by: kind, then alphabetically.
 | [overtake-cyclist.yml](maneuver/overtake-cyclist.yml) | maneuver | Overtake a cyclist | 4 | 3v / 1i / 0o | — | 21 |
 | [proceed-through-on-yellow.yml](maneuver/proceed-through-on-yellow.yml) | maneuver | Proceeding through on yellow | 6 | 2v / 1i / 0o | — | 24 |
 | [ride-along-segment.yml](maneuver/ride-along-segment.yml) | maneuver | Ride along a road segment | 5 | 2v / 2i / 0o | — | 25 |
+| [ride-through-pedestrian-crossing.yml](maneuver/ride-through-pedestrian-crossing.yml) | maneuver | Ride through a pedestrian crossing | 4 | 2v / 3i / 0o | 0v / 1i / 0o | 25 |
 | [roundabout-circulation.yml](maneuver/roundabout-circulation.yml) | maneuver | Roundabout circulation | 4 | 1v / 1i / 0o | — | 19 |
 | [roundabout-entry-merge.yml](maneuver/roundabout-entry-merge.yml) | maneuver | Roundabout entry merge | 4 | 1v / 2i / 0o | — | 19 |
 | [stop-at-signal.yml](maneuver/stop-at-signal.yml) | maneuver | Stopping at a signal | 4 | 1v / 1i / 0o | — | 18 |
