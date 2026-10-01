@@ -30,6 +30,15 @@ description: |
   is [open]. The study had one site and no crash data, and its measures are surrogates.
   Compare [driver yielding at uncontrolled crosswalks](../performance-measure/driver-yielding-rate.yml),
   which the same kind of marking does not by itself secure. [inference]
+  If entry speed drives not yielding, slowing riders before the crossing is one lever.
+  [inference] On a campus test lane, warning signs did not lower riders' mean speed at a
+  marked crossing. A kerb extension and a 3 m radius curve did, from 4.21 to 3.27 m/s in fast
+  runs. [verified] Source:
+  [Zhu et al. 2023](../../catalog/zhu-2023-cycling-speed-calming-uwb.md) Tables 1–2. That
+  is below the mean entry speed of the mostly yielding cluster here. [inference] The two
+  studies differ in site, riders and setting, and the test lane counted no yielding. So
+  whether a [cycle-path chicane](../design-element/cycle-path-chicane.yml) raises yielding at
+  a zebra is [open].
 properties:
   interaction_type: crossing
   is_conflict: depends
@@ -42,5 +51,9 @@ links:
     relationship: located-at
   - target: ../../catalog/nassereddine-2025.md
     relationship: cites
+  - target: ../../catalog/zhu-2023-cycling-speed-calming-uwb.md
+    relationship: cites
+  - target: ../design-element/cycle-path-chicane.yml
+    relationship: related-to
   - target: ../interaction.ont.yml
     relationship: instance-of
