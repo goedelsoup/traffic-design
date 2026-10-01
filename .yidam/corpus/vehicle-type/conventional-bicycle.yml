@@ -25,6 +25,11 @@ description: |
   Tables 15–16, pp. 78–79. These are dry, level, solo riders who knew they were being tested.
   [verified] Source: pp. 44, 66.
 
+  A [cargo bicycle](cargo-bicycle.yml) is a separate node. Long-john wheelbases of 1.81–1.85 m
+  are as long as this node's 95th-percentile overall length, so a space sized to 1.80 m does
+  not hold one. [inference] Source for the wheelbases:
+  [Paudel & Yap 2024](../../catalog/paudel-yap-2024-cargo-bikes.md) Table 1.
+
   No source for the mass has been read, so `mass` is left unset. [open] `front_height` does not
   apply as it does to a car, because the bicycle's front wheel and the rider, not a bonnet
   edge, strike a pedestrian. [inference]
@@ -34,6 +39,8 @@ links:
   - target: ../road-user-type/cyclist.yml
     relationship: carries
   - target: ../../catalog/fhwa-hrt-04-103.md
+    relationship: cites
+  - target: ../../catalog/paudel-yap-2024-cargo-bikes.md
     relationship: cites
   - target: ../vehicle-type.ont.yml
     relationship: instance-of
