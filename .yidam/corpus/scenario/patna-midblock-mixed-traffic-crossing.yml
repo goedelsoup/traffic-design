@@ -1,0 +1,59 @@
+class: scenario
+label: Unsignalized mid-block crossing of a six-lane arterial in Indian mixed traffic
+description: |
+  Pedestrians crossing the Old Bypass Road in Patna at a mid-block point with no signal and no
+  footbridge, among two-wheelers, auto-rickshaws, cars and a few trucks and buses, in weekday
+  daylight. The question it poses is how much time separates a crosser from the vehicle they
+  cross in front of, and which levers move it: the gap they take, the fleet mix, or how fast
+  they walk. The sites are real and were observed, so the basis is a real site; the
+  what-if figures below apply the study's regression to changed inputs. [inference]
+properties:
+  prediction: |
+    The safety margin is the time between pedestrian and vehicle at the conflict point.
+    In a regression on 722 filmed crossings, it rose 0.383 s per second of gap taken, 0.032 s
+    per km/h of vehicle speed and 0.428 s per m/s of walking speed. At the same gap and speeds,
+    it was 0.964 s lower for a two-wheeler, 0.897 s for a three-wheeler and 0.602 s for a car
+    than for a truck or bus. [verified] Source:
+    [Suman et al. 2026](../../catalog/suman-2026.md) Table 9, Model 6.
+    Weighted by the observed mix, the vehicle-type terms lower the average margin by about
+    0.77 s against an all-heavy-vehicle stream. [inference] Moving 10 percentage points of the
+    stream from cars to two-wheelers would lower the average margin by about 0.04 s.
+    [inference] So, for the average crosser, a plausible shift in fleet mix matters little; the
+    second lost belongs to the individual encounter with a two-wheeler. [inference]
+    The gap matters more per unit. Two extra seconds of accepted gap add about 0.77 s, the
+    whole fleet-mix offset. [inference] A crosser walking 0.5 m/s slower keeps about 0.21 s
+    less. [inference] These are averages. The model's standard error of estimate is 1.409 s.
+    [verified] Source: Table 10. That is larger than any vehicle-type effect, so individual
+    margins scatter widely around the averages. [inference]
+    Absolute margins for a given gap and speed are not stated here. The paper does not report
+    the range of gaps and speeds it observed, so plugging in values risks extrapolation.
+    [inference] The mean margin was 3.6 s for women and 3.0 s for men. [verified] Source:
+    Discussion.
+    Pedestrians here took rolling gaps: 26% started before the stream had cleared. [verified]
+    Source: Table 6. At one four-lane US site in NCHRP 562, 60% of accepted gaps were rolling
+    gaps. [verified] Source: [NCHRP Report 562](../../catalog/nchrp-562.md) pp. 53–54. The
+    two figures count different things, a share of crossers against a share of accepted gaps,
+    so they cannot be ranked. [inference]
+    Mean walking speed was about 0.95 m/s. [verified] Source: Table 6. That is below the
+    1.07 m/s used for US signal clearance, recorded under
+    [walking speed](../human-factor/walking-speed.yml). [inference] A gap-acceptance model
+    calibrated on US walking speeds would therefore overstate how fast these crossers clear a
+    lane. [inference]
+    Two transfers are untested. The regression is from one arterial, so whether the
+    vehicle-type offsets hold on other Indian roads is [open]. Whether a signal, a refuge or
+    a hybrid beacon would change the margins here is not answered by any source read. [open]
+  basis: real-site
+links:
+  - target: ../facility/uncontrolled-pedestrian-crossing.yml
+    relationship: configures
+  - target: ../demand-profile/indian-arterial-mixed-traffic.yml
+    relationship: loaded-by
+  - target: ../performance-measure/post-encroachment-time.yml
+    relationship: evaluated-by
+    claim_tag: inference
+  - target: ../../catalog/suman-2026.md
+    relationship: cites
+  - target: ../../catalog/nchrp-562.md
+    relationship: cites
+  - target: ../scenario.ont.yml
+    relationship: instance-of
