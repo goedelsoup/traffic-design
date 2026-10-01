@@ -11,6 +11,19 @@ description: |
   that have not yet exited, so each entry's capacity depends on the turning movements at the
   others. Left turns and U-turns, which pass the most entries, load the most of them.
   [inference]
+  Field data show the decline directly. At US single-lane entries filmed in 2003, queued-minute
+  capacity fell along c = 1,130·exp(−0.0010·vc) (R² ≈ 0.5). The constants agree with the
+  follow-up headway (3.2 s) and critical headway (5.1 s) measured at the same entries.
+  [verified] Source: [NCHRP Report 572](../../catalog/nchrp-572.md) pp. 58–59;
+  [finding](../finding/nchrp-572-entry-capacity-conflicting-flow.yml). So the mechanism's
+  intermediate step, gap acceptance, accounts for the observed rate and not only its direction.
+  [inference]
+  Conflicting flow outweighs geometry. Its standardised regression coefficient is −0.741, and
+  the next largest term is 0.233. The authors conclude that "the fine details of geometric
+  design—lane width, for example—appear to be secondary and less significant than variations in
+  driver behavior at a given site and between sites". [verified] For a design question, entry
+  lane count and the turning pattern that sets conflicting flow matter more than entry detail.
+  [inference]
   Pedestrians who take their priority at the crosswalk act as more conflicting traffic when
   circulating flow is low. When it is high, they "typically pass between queued vehicles …
   resulting in negligible additional impact". [verified] Source: NCHRP 672 §4.5.4. Drivers do
@@ -39,6 +52,8 @@ links:
   - target: ../../catalog/nchrp-672.md
     relationship: cites
   - target: ../../catalog/nchrp-1043.md
+    relationship: cites
+  - target: ../../catalog/nchrp-572.md
     relationship: cites
   - target: ../mechanism.ont.yml
     relationship: instance-of
