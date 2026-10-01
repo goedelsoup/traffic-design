@@ -41,6 +41,12 @@ description: |
   For design, the 2009 MUTCD made the device a Standard wherever the flashing interval
   exceeds 7 s, while the one large collision study, on reanalysis, found harm. [inference] The two have not been reconciled in
   any source read. [open]
+  A countdown also fixes the clearance. UK guidance says "on-crossing detection cannot be used
+  with pedestrian countdown as this requires a fixed blackout period". [verified] Source:
+  [Traffic Signs Manual ch. 6](../../catalog/dft-2019-traffic-signs-manual-chapter-6.md)
+  §11.11.2. So choosing a countdown gives up
+  [detector-extended clearance](../control-scheme/detector-extended-pedestrian-clearance.yml),
+  which would hold traffic for a slow pedestrian still on the crossing. [inference]
 properties:
   device_kind: signal
   modality: visual
@@ -52,6 +58,8 @@ links:
   - target: ../../catalog/camden-2012.md
     relationship: cites
   - target: ../../catalog/richmond-2014.md
+    relationship: cites
+  - target: ../../catalog/dft-2019-traffic-signs-manual-chapter-6.md
     relationship: cites
   - target: ../control-device.ont.yml
     relationship: instance-of
