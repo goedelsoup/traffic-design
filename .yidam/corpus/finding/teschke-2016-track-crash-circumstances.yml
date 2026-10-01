@@ -1,0 +1,47 @@
+class: finding
+label: Teschke et al. 2016 — 85 % of Toronto cyclists' track crashes were tyres caught in the flangeway
+description: |
+  Of 276 cyclists treated in three Toronto emergency departments, 87 had crashes that directly
+  involved streetcar or train tracks. [verified] In 74 of them (85.1 %) the tyre was caught in
+  the flangeway, and in 13 (14.9 %) it slipped on the rail. None collided with a streetcar or
+  train, or with anyone else. [verified] Source:
+  [Teschke et al. 2016](../../catalog/teschke-2016.md), Results and Table 1.
+  The typical crash began with a sudden move to avoid a car, a door, another cyclist or a
+  pedestrian, which "resulted in unanticipated track crossings or crossings at shallower angles
+  than planned". [verified] So the groove catches the wheel when the rider is forced across the
+  track, not only when the rider misjudges it. [inference]
+  Compared with other crashes, track crashes were more likely on major streets with parked cars
+  and no bike infrastructure. Streets without parked cars had OR 0.44 (0.22, 0.86). [verified]
+  They were far more likely in a left turn at an intersection: OR 43.4, with a 95 % interval of
+  7.54 to 838 from only 14 left-turn crashes. [verified] Table 3. The authors read the parking
+  result as room to manoeuvre. [verified] Lower odds on painted lanes, residential streets and
+  paths mostly reflect fewer tracks there. [verified]
+  More than half of 37 tyres on commonly sold bikes were narrower than the 34.5 mm Toronto
+  flangeway; the injured riders' own tyres were not measured, so the effect of tyre width is
+  [open]. No track crashes between intersections lay along lines with their own right of way.
+  [verified]
+properties:
+  method: cross-sectional
+  effect_value: 85.1
+  effect_unit: percent of track-involved cyclist injuries in which the tyre was caught in the flangeway
+  conditions: |
+    Adults treated in three central Toronto emergency departments, May 2008 to November 2009;
+    crash circumstances from structured interviews soon after the injury, so the classification
+    rests on the cyclist's account. [verified] The comparison is track crashes against other
+    injury crashes, not against riding without a crash, so the odds ratios describe which
+    crashes involve track, not the risk of riding there. [inference] Girder-rail flangeways in
+    Toronto are 34.5–37.5 mm wide; tee-rail flangeways vary. [verified]
+  standing: verified
+links:
+  - target: ../mechanism/rail-groove-wheel-capture.yml
+    relationship: supports
+    claim_tag: open
+  - target: ../mechanism/rail-surface-slip.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../jurisdiction/canada.yml
+    relationship: observed-in
+  - target: ../../catalog/teschke-2016.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

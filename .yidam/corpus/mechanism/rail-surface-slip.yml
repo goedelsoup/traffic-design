@@ -1,0 +1,37 @@
+class: mechanism
+label: A bicycle tyre slips on the smooth steel of a rail head, especially when wet
+description: |
+  A tyre crossing or running onto the exposed top of a rail can lose grip and slide out, with
+  no wheel caught in the groove. [inference] It is the less injurious of the two ways track
+  brings cyclists down, and the more frequent in what riders themselves report:
+  - in a Melbourne survey, skids were 70.8 % of 383 tram-related incidents and wedging 24.0 %;
+    73 % of skids were on a slippery or wet road; [verified]
+  - in Victorian hospital records, slips were 11 % of about 885 presentations and wedging 85 %;
+    [verified] Source: [Bhuiyan et al. 2023](../finding/bhuiyan-2023-melbourne-tram-incidents.yml).
+  - in Toronto emergency cases, 13 of 87 track crashes (14.9 %) were slips, just over half of
+    them in rain, snow or fog. [verified] Source:
+    [Teschke et al. 2016](../finding/teschke-2016-track-crash-circumstances.yml).
+
+  So a skid is common and usually minor, and a wedge is rarer and more often an injury.
+  [inference] Filling the groove with a rubber insert would leave this pathway untouched,
+  because the rail head stays exposed; whether inserts reduce injury at all is untested. [open]
+  The survey was of user-group members recruited online and may over-represent experienced
+  riders. [verified]
+properties:
+  pathway: |
+    Cyclist crosses or rides onto the rail → the tyre meets smooth steel, often wet → grip falls
+    below what the lean or steering input needs → the wheel slides out and the rider falls.
+    [inference]
+  direction_of_effect: increases
+  standing: inference
+links:
+  - target: ../design-element/streetcar-track.yml
+    relationship: acts-on
+  - target: ../context/wet-surface.yml
+    relationship: acts-on
+  - target: ../../catalog/bhuiyan-2023-atrf.md
+    relationship: cites
+  - target: ../../catalog/teschke-2016.md
+    relationship: cites
+  - target: ../mechanism.ont.yml
+    relationship: instance-of

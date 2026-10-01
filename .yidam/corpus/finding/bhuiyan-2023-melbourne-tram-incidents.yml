@@ -1,0 +1,41 @@
+class: finding
+label: Bhuiyan et al. 2023 — Melbourne riders mostly skid on tram track, but hospitals mostly see wedged wheels
+description: |
+  287 Melbourne cyclists reported 383 tram-related incidents over five years: 70.8 % were skids
+  on the track, 24.0 % were wheels wedged in it, and none were collisions with a tram.
+  [verified] In the Victorian hospital records for 2006 to 2021, the shares reverse: of about 885
+  cyclist presentations, 85 % were wedges, 11 % slips and 4 % collisions with a tram, almost one
+  wedge a week. [verified] Source: [Bhuiyan et al. 2023](../../catalog/bhuiyan-2023-atrf.md)
+  pp.7–8, Tables 5 and 8.
+  Wedges were more often injurious in the survey too: 55 % of riders who had wedged reported an
+  injury from their worst one, against 34 % for skids. [verified] p.8. Read together, wedging is
+  the pathway that fills hospitals, and skidding is the more common but milder one. [inference]
+  The survey's 0 tram collisions against 4 % in hospital data may mean that riders hit by trams
+  stop cycling and so were not recruited, as the authors suggest. [verified] p.9.
+  Riders who did more of their cycling on roads with track were more likely to report an
+  incident; the model's pseudo-R² was 0.11 or less. [verified] pp.6–7, 10.
+properties:
+  method: cross-sectional
+  effect_value: 85
+  effect_unit: percent of tram-related cyclist hospital presentations in Victoria, 2006–2021, attributed to tyres wedged in the track
+  conditions: |
+    Online survey, 1 August to 5 September 2022, recruited through inner-city bicycle user
+    groups, so frequent and experienced riders are probably over-represented. [verified]
+    Incident counts are respondents' five-year recollections, and the authors note some
+    inconsistency in totals. [verified] Hospital data are from the Victorian Injury
+    Surveillance Unit, which suppresses categories under five. [verified] A conference paper.
+    [verified]
+  standing: verified
+links:
+  - target: ../mechanism/rail-groove-wheel-capture.yml
+    relationship: supports
+    claim_tag: open
+  - target: ../mechanism/rail-surface-slip.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../jurisdiction/australia.yml
+    relationship: observed-in
+  - target: ../../catalog/bhuiyan-2023-atrf.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
