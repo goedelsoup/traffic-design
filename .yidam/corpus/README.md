@@ -121,6 +121,7 @@ Sorted by: kind, then alphabetically.
 | [leading-pedestrian-interval-duration.yml](design-parameter/leading-pedestrian-interval-duration.yml) | design-parameter | Leading pedestrian interval duration | 6 | 3v / 0i / 1o | — | 32 |
 | [stair-effective-width.yml](design-parameter/stair-effective-width.yml) | design-parameter | Stair effective width | 3 | 3v / 3i / 1o | — | 30 |
 | [stopping-sight-distance.yml](design-parameter/stopping-sight-distance.yml) | design-parameter | Stopping sight distance | 3 | 2v / 3i / 0o | — | 31 |
+| [walk-interval-duration.yml](design-parameter/walk-interval-duration.yml) | design-parameter | Walk interval duration | 9 | 5v / 9i / 1o | — | 56 |
 | [yellow-change-interval.yml](design-parameter/yellow-change-interval.yml) | design-parameter | Yellow change interval | 3 | 2v / 3i / 1o | — | 30 |
 | [aashto-green-book-stopping-sight-distance.yml](design-standard/aashto-green-book-stopping-sight-distance.yml) | design-standard | AASHTO Green Book stopping sight distance | 5 | 2v / 1i / 1o | — | 28 |
 | [inclusive-mobility-2021-dropped-kerb.yml](design-standard/inclusive-mobility-2021-dropped-kerb.yml) | design-standard | Inclusive Mobility dropped kerb | 4 | 6v / 2i / 1o | — | 34 |
@@ -346,7 +347,7 @@ Sorted by: kind, then alphabetically.
 | [ninety-fifth-percentile-queue.yml](performance-measure/ninety-fifth-percentile-queue.yml) | performance-measure | 95th-percentile queue | 4 | 3v / 0i / 0o | — | 22 |
 | [operating-speed.yml](performance-measure/operating-speed.yml) | performance-measure | Operating speed (85th-percentile free-flow speed) | 5 | 2v / 3i / 0o | — | 32 |
 | [pedestrian-casualty-rate-per-vehicle-mile.yml](performance-measure/pedestrian-casualty-rate-per-vehicle-mile.yml) | performance-measure | Pedestrian casualty rate per vehicle-mile | 3 | 4v / 6i / 0o | — | 37 |
-| [pedestrian-crossing-time.yml](performance-measure/pedestrian-crossing-time.yml) | performance-measure | Pedestrian crossing time | 3 | 1v / 3i / 0o | 0v / 1i / 0o | 27 |
+| [pedestrian-crossing-time.yml](performance-measure/pedestrian-crossing-time.yml) | performance-measure | Pedestrian crossing time | 5 | 3v / 6i / 0o | 0v / 1i / 0o | 38 |
 | [pedestrian-density.yml](performance-measure/pedestrian-density.yml) | performance-measure | Pedestrian density | 4 | 2v / 1i / 0o | 0v / 1i / 0o | 25 |
 | [pedestrian-fatality-risk.yml](performance-measure/pedestrian-fatality-risk.yml) | performance-measure | Pedestrian fatality risk given a crash | 7 | 4v / 4i / 0o | 0v / 1i / 0o | 45 |
 | [pedestrian-mortality-rate.yml](performance-measure/pedestrian-mortality-rate.yml) | performance-measure | Pedestrian mortality rate per person-year | 2 | 1v / 2i / 0o | — | 22 |
