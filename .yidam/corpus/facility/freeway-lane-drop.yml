@@ -1,0 +1,23 @@
+class: facility
+label: Freeway lane drop
+description: |
+  A stretch of motorway where the number of through lanes falls, here from four to three, so
+  that the lanes downstream must carry what four carried upstream. It is a fixed bottleneck:
+  when demand exceeds what the narrower section discharges, a queue forms upstream of it.
+  [inference] The one held instance is the northbound A4 near Exit 8 (The Hague): a four-lane
+  section narrowing to three lanes, with loop detectors about 500 m apart. [verified] Source:
+  [Yuan et al. 2017](../../catalog/yuan-2017.md) p. 10. The setting is recorded as suburban
+  because the site lies on the edge of The Hague conurbation; the paper does not classify it.
+  [inference]
+  What it discharges once congested depends on the kind of congestion that reaches it; see
+  [bottleneck capacity drop](../flow-phenomenon/bottleneck-capacity-drop.yml). [inference]
+properties:
+  facility_type: segment
+  setting: suburban
+links:
+  - target: ../design-element/travel-lane.yml
+    relationship: composed-of
+  - target: ../../catalog/yuan-2017.md
+    relationship: cites
+  - target: ../facility.ont.yml
+    relationship: instance-of
