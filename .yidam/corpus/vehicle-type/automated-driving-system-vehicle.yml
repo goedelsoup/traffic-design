@@ -1,0 +1,44 @@
+class: vehicle-type
+label: Automated driving system vehicle
+description: |
+  A passenger car whose driving is done by an automated driving system, with or without a
+  person in the driver's seat to take over. [inference] Its envelope is that of the
+  [passenger car](passenger-car.yml); what differs is who, or what, controls it, so it is
+  modelled as a vehicle type because the design question is how traffic behaves when some of
+  its cars have no [driver](../road-user-type/driver.yml). [inference] No mass is recorded,
+  because the source read gives none. [verified]
+  The Waymo Driver is "a level 4 Automated Driving System (ADS) as defined in SAE J3016".
+  [verified] In Phoenix and San Francisco from 2018 to August 2023, with no human behind the
+  wheel, it drove 3,868,506 miles with no bodily injury liability claims, against 1.11 per
+  million miles for privately insured cars registered in the same zip codes. [verified] Its
+  property damage claims were 0.78 per million miles against 3.26. [verified] With a safety
+  driver monitoring, over 35,228,320 miles, the figures were 0.09 against 1.09 and 0.17
+  against 3.17. [verified] Source:
+  [Di Lillo et al. 2024](../../catalog/di-lillo-2024-waymo-liability-claims.md) §5.
+  There are several reasons to read these as less than a measured effect of automation. [inference] The
+  driverless injury result rests on zero claims, and one claim would have made it not
+  significant. [inference] The same fleet driven by hand, by Waymo's own specialists, had
+  2.22 property damage claims per million miles against 3.34, which the authors call
+  significant. [verified] Source: §5. So part of the gap is fleet, vehicle or route rather
+  than automation. [inference] The baseline is matched on where a car is registered, not
+  where it crashed, and may include freeway miles the service largely does not drive.
+  [verified] Source: §§4 and 6. Three of the six authors list Waymo, the operator under
+  study, and the claims data are not public. [verified] Source: affiliations; data
+  availability statement.
+  Claims are not split by who was harmed, so nothing here says how such a vehicle behaves
+  towards pedestrians or cyclists at a crossing. [inference] Whether a street designed for
+  human drivers' [perception-reaction time](../human-factor/perception-reaction-time.yml)
+  behaves differently when the cars on it do not share that limit is [open].
+links:
+  - target: passenger-car.yml
+    relationship: related-to
+  - target: ../road-user-type/driver.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../human-factor/perception-reaction-time.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/di-lillo-2024-waymo-liability-claims.md
+    relationship: cites
+  - target: ../vehicle-type.ont.yml
+    relationship: instance-of
