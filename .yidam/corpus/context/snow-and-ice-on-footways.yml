@@ -1,0 +1,52 @@
+class: context
+label: Snow and ice on footways
+description: |
+  Snow, slush, packed snow or ice on the surface people walk on. For pedestrians, its main
+  effect is that they fall without any vehicle involved. [inference] It is distinct from
+  [precipitation](precipitation.yml), which describes the weather falling, and from a
+  [wet surface](wet-surface.yml), which is about tyre grip. [inference]
+  In Oslo in 2016, risk per km walked was "more than twice as high" in winter as in summer.
+  Winter here means November to March, the only months with snow or ice surfaces. [verified]
+  Source: [Elvik & Bjørnskau 2019](../../catalog/elvik-2019-oslo-falls.md) §4. Left without
+  the falls on winter surfaces, the winter rate fell below summer's in almost all age groups.
+  The authors read this as more cautious walking in winter. [verified] Source: §4.
+  So the surface does the harm, while walkers already partly offset it. [inference] Walking
+  could not be split by surface, so this is a seasonal contrast, and the risk on a given icy
+  footway is [open].
+  Among Finnish commuters walking to work, slip injuries were over three times as many on days
+  with at least 1 cm of snow cover. The ratio ran from 3.2 in Helsinki to 5.5 in Kouvola.
+  [verified] Source: [Hippi & Kangas 2022](../../catalog/hippi-2022.md) §3.6. That compares
+  counts without exposure. [verified] How much less people walk on snowy days is [open], and
+  the ratio per km walked would be higher if they walk less. [inference]
+  The worst days are near freezing, not in deep cold. Peak injury days averaged −3.3 °C in
+  Helsinki and −0.7 °C in Joensuu. On 38.0–65.3% of them the temperature crossed zero during
+  the day, and on 50.7–72.3% of them at least 0.3 mm of precipitation fell. [verified] Source:
+  §§3.3–3.5. The worst day in 14 winters followed almost 30 cm of snow at about −1 °C.
+  [verified] Source: §3.6. So what predicts a bad day is snow or melt-and-freeze, not
+  temperature alone. [inference]
+  Who is hurt differs. In Oslo the winter-to-summer ratio for women fell from 3.78 at ages
+  13–17 to 1.53 at 75 and over. Women's risk was 1.49 times men's on snow or ice, against
+  1.29 overall. [verified] Source: §§4, 6. The authors speculate that older women adapt more,
+  for example by not walking when it is slippery. [verified] Source: §4.
+  Warnings alone have not moved the total. Finland has warned of very slippery sidewalks since
+  2004, yet commuting-on-foot injuries showed "no trend" over 2005–2022, at about 11,054 a
+  year. [verified] Source: [Ruuhela et al. 2025](../../catalog/ruuhela-2025.md) Results.
+  Halving the occurrence of winter surfaces would cut injuries by at most about 23% for women
+  and 15% for men. That figure assumes no change in behaviour. [verified] Source:
+  [Elvik & Bjørnskau 2019](../../catalog/elvik-2019-oslo-falls.md) §5. How much a given
+  standard of winter maintenance actually achieves is [open].
+properties:
+  context_kind: surface-condition
+links:
+  - target: ../facility/urban-footway.yml
+    relationship: conditions
+    claim_tag: verified
+    source: elvik-2019-oslo-falls
+  - target: ../../catalog/elvik-2019-oslo-falls.md
+    relationship: cites
+  - target: ../../catalog/hippi-2022.md
+    relationship: cites
+  - target: ../../catalog/ruuhela-2025.md
+    relationship: cites
+  - target: ../context.ont.yml
+    relationship: instance-of
