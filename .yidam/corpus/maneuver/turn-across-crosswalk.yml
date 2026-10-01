@@ -6,6 +6,13 @@ description: |
   far-side turn across opposing traffic. [inference] The driver's attention is split between
   the path, oncoming vehicles and the crosswalk, and the corner geometry sets the speed of
   the turn. [inference]
+  Under [right turn on red](../control-scheme/right-turn-on-red.yml) the near-side turn is
+  also made against a red, after a stop, while the crosswalk beside it may be in use. [inference]
+  In US fatal-crash data for 1982–1992, 407 of the 926 fatal crashes with a vehicle turning
+  right where that rule applied involved a pedestrian, on red or green alike. [verified]
+  Source: [NHTSA report to Congress](../../catalog/nhtsa-1995-rtor.md) Table 1. So when
+  this manoeuvre killed, the crash more often involved a pedestrian than any other road
+  user or a crash with another vehicle. [inference]
 properties:
   maneuver_kind: right-turn
 links:
@@ -13,5 +20,7 @@ links:
     relationship: performed-by
   - target: ../design-element/corner-curb.yml
     relationship: enabled-by
+  - target: ../../catalog/nhtsa-1995-rtor.md
+    relationship: cites
   - target: ../maneuver.ont.yml
     relationship: instance-of
