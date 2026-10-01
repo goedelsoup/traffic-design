@@ -1,0 +1,47 @@
+class: finding
+label: Pérez-Zuriaga et al. 2021 — drivers left cyclists a mean 1.84 m on Spanish rural roads and a quarter passed closer than the 1.5 m law, least room where opposing traffic was heaviest
+description: |
+  Sport cyclists rode instrumented bicycles, alone and in groups of 4 and 10, along five
+  two-lane rural road segments near Valencia. Laser rangefinders recorded 1,580 overtakings.
+  Passenger cars left a mean lateral clearance of 1.84 m (SD 0.48, N = 1,359) and passed at a
+  mean 65.2 km/h. [verified] Source:
+  [Pérez-Zuriaga et al. 2021](../../catalog/perez-zuriaga-2021.md) Table 3.
+  24% of car overtakings left less than the legal 1.5 m: 20% for a single rider, 22% for groups
+  in line and 29% for groups two abreast. [verified] Source: §3.4.
+  Clearance for a single rider was lowest on the segment with the heaviest traffic (−0.33 m
+  against the widest segment) and on the segment with a red-coloured shoulder (−0.15 m).
+  Drivers who slowed and followed before passing left 0.24 m more. [verified] Source: Table 4.
+  For a single rider that puts the modelled clearance at about 1.95 m on the widest segment and
+  1.62 m on the busiest. [inference] These are computed here from the Table 4 coefficients.
+  These results fit the reading that drivers pass closer when the opposing lane is not
+  available to them. [inference] Opposing traffic was not counted at each pass, so that reading
+  rests on segment AADT and on the authors' interpretation. [verified] Source: §2.5 and §4.
+properties:
+  method: naturalistic
+  effect_value: 1.84
+  effect_unit: mean lateral clearance in m, overtaking passenger car mirror to cyclist handlebar, all segments and configurations
+  conditions: |
+    Valencian Region, Spain; five level two-lane rural segments with lanes of 3.0–3.5 m,
+    shoulders of 0–2.0 m, limits of 60–100 km/h and AADT of 4,733–16,310. Riders were sport
+    cyclists riding as they normally would. Groups of 10 rode on weekends and the rest on
+    weekdays. Clearance subtracts 0.27 m for handlebar and mirror from the measured body
+    distance, and for groups the smallest clearance of the two instrumented bicycles is kept.
+    [verified] The paper does not say whether drivers could tell the bicycles were
+    instrumented; with the sensors on the bicycles and no roadside presence, most probably
+    could not. [inference] Method is recorded as naturalistic because the drivers' behaviour was
+    unprompted, although the riders' configurations were set by the experimenters. [inference]
+  standing: verified
+links:
+  - target: ../mechanism/oncoming-traffic-compresses-passing-clearance.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../performance-measure/lateral-passing-clearance.yml
+    relationship: quantifies
+  - target: ../facility/two-lane-rural-road.yml
+    relationship: observed-at
+  - target: ../jurisdiction/spain.yml
+    relationship: observed-in
+  - target: ../../catalog/perez-zuriaga-2021.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

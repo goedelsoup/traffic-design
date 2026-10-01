@@ -1,0 +1,25 @@
+class: interaction
+label: Motor vehicle overtaking a cyclist
+description: |
+  A motor vehicle passing a cyclist travelling the same way in the same carriageway. The two
+  paths run side by side for the length of the pass, so what decides the outcome is the
+  lateral gap and the speed difference, not a crossing point. [inference] It is a conflict
+  only when the gap is too small for a wobble or a sideswipe to be absorbed, and no study read
+  here sets that gap from crash data, so is_conflict is "depends". [open]
+  The overtaking driver can also be put in conflict with oncoming traffic: on the narrowest
+  Valencian segment (3.5 m lane, no shoulder) 97–100% of overtakings invaded the opposing lane.
+  [verified] Source: [Pérez-Zuriaga et al. 2021](../../catalog/perez-zuriaga-2021.md) Table 6. Riding two abreast changed how drivers passed: more of
+  them slowed and followed first, and more of them left less than 1.5 m (29% against 22% for
+  groups in line). [verified] Source: §3.4–3.5.
+properties:
+  interaction_type: passing
+  is_conflict: depends
+links:
+  - target: ../maneuver/overtake-cyclist.yml
+    relationship: between
+  - target: ../design-element/travel-lane.yml
+    relationship: located-at
+  - target: ../../catalog/perez-zuriaga-2021.md
+    relationship: cites
+  - target: ../interaction.ont.yml
+    relationship: instance-of

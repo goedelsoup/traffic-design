@@ -1,0 +1,22 @@
+class: behavior
+label: Passing-clearance choice
+description: |
+  The lateral gap a driver chooses to leave when passing a cyclist. [inference] It is a
+  spacing choice, made under a legal minimum where one exists (1.5 m in Spain) and traded
+  against the room available and the risk from oncoming traffic. [inference]
+  On Valencian two-lane rural roads, passenger-car drivers left a mean of 1.84 m (SD 0.48)
+  between mirror and handlebar, and 24% left less than 1.5 m. [verified] Source:
+  [Pérez-Zuriaga et al. 2021](../../catalog/perez-zuriaga-2021.md) Table 3 and §3.4. Drivers who slowed and followed before
+  passing a single rider left about 0.24 m more than those who passed at speed. [verified]
+  Source: Table 4.
+properties:
+  behavior_kind: spacing
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: exhibited-by
+  - target: ../maneuver/overtake-cyclist.yml
+    relationship: realized-in
+  - target: ../../catalog/perez-zuriaga-2021.md
+    relationship: cites
+  - target: ../behavior.ont.yml
+    relationship: instance-of

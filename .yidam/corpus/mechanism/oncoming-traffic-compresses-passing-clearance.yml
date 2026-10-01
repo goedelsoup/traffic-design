@@ -1,0 +1,42 @@
+class: mechanism
+label: Oncoming traffic and a narrow half-carriageway compress the clearance drivers leave cyclists
+description: |
+  A driver passing a cyclist on a two-lane road gets lateral room from the shoulder and the
+  rest of their own lane, and beyond that only by moving into the opposing lane. When oncoming
+  traffic is heavy, or the driver will not wait, the pass is squeezed into the room on their own
+  side. [inference] On Valencian rural roads, clearance was lowest on the segment with by far
+  the highest traffic (AADT 16,310), where the authors read drivers as "leaving a small
+  clearance to minimize the risk of a head-on crash", and highest on the widest segment.
+  [verified] Source: [Pérez-Zuriaga et al. 2021](../../catalog/perez-zuriaga-2021.md) §3.2 and §4.
+  Width alone does not set the outcome. On the two narrowest half-carriageways, 3.5 m with no
+  shoulder and 4.2 m, drivers invaded the opposing lane in 97–100% and 79–100% of passes
+  depending on the group, and these segments had better 1.5 m compliance than the
+  medium-width ones. [verified] Source: Table 1, Table 6 and §4. So drivers on narrow roads who can see the opposing lane is clear take
+  it, and the squeeze comes from opposing traffic and from a half-carriageway wide enough to
+  tempt a pass without moving out. [inference] A red-coloured shoulder also cut clearance
+  (−0.145 m for a single rider against the widest road). [verified] Source: Table 4. Why is
+  unsettled; drivers may read the coloured strip as the cyclist's space and keep to its edge.
+  [open]
+  The evidence is one study on five level segments, and opposing traffic was not counted at
+  each pass, so the role of oncoming vehicles is inferred from AADT and from the authors'
+  reading. [inference]
+properties:
+  pathway: |
+    Cyclist ahead on a two-lane road → driver needs lateral room to pass → room on own side is
+    the shoulder plus the lane remainder; more room requires entering the opposing lane →
+    oncoming traffic, or unwillingness to slow and wait, closes that option → driver passes
+    within own half-carriageway at reduced clearance. Slowing first (accelerative strategy)
+    reopens the option and restores clearance. [inference]
+  direction_of_effect: decreases
+  standing: inference
+links:
+  - target: ../design-element/travel-lane.yml
+    relationship: acts-on
+  - target: ../design-parameter/lane-width.yml
+    relationship: acts-on
+  - target: ../behavior/passing-clearance-choice.yml
+    relationship: produces
+  - target: ../../catalog/perez-zuriaga-2021.md
+    relationship: cites
+  - target: ../mechanism.ont.yml
+    relationship: instance-of

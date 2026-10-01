@@ -5,8 +5,8 @@ type: paper
 obtained: true
 retrieved: 2026-10-01
 location:
-  - kind: doi
-    value: 10.6084/m9.figshare.5404945.v1
+  - kind: url
+    value: https://doi.org/10.6084/m9.figshare.5404945.v1
     description: figshare record for the ICSC 2017 contribution (PDF read in full)
   - kind: url
     value: https://ndownloader.figshare.com/files/9311512

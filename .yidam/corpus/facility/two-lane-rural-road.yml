@@ -1,0 +1,22 @@
+class: facility
+label: Two-lane rural road
+description: |
+  A rural road with one lane in each direction, often with a paved shoulder, on which faster
+  motor traffic and cyclists share the carriageway and overtaking uses the opposing lane.
+  [inference] On the five Valencian segments studied by Pérez-Zuriaga et al., lanes were
+  3.0–3.5 m, shoulders 0–2.0 m, speed limits 60–100 km/h and AADT 4,733–16,310. [verified]
+  Source: [Pérez-Zuriaga et al. 2021](../../catalog/perez-zuriaga-2021.md) Table 1.
+  How much room a driver leaves a cyclist there depends on the shoulder, the opposing traffic
+  and the centre-line marking together, not on lane width alone; see
+  [passing clearance](../mechanism/oncoming-traffic-compresses-passing-clearance.yml).
+  [inference]
+properties:
+  facility_type: segment
+  setting: rural
+links:
+  - target: ../design-element/travel-lane.yml
+    relationship: composed-of
+  - target: ../../catalog/perez-zuriaga-2021.md
+    relationship: cites
+  - target: ../facility.ont.yml
+    relationship: instance-of

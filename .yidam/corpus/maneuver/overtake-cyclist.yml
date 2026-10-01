@@ -1,0 +1,21 @@
+class: maneuver
+label: Overtake a cyclist
+description: |
+  A driver coming up behind a cyclist in the same direction, moving out, passing and moving
+  back in. [inference] On two-lane roads it often uses part or all of the opposing lane.
+  [verified] Source: [Pérez-Zuriaga et al. 2021](../../catalog/perez-zuriaga-2021.md) Table 6.
+  Drivers do it in one of three ways: "flying" (passing at a roughly constant speed),
+  "accelerative" (slowing and following before passing) or "piggy backing" (following another
+  overtaking car through). [verified] Source: §2.5. Flying was the most common on every
+  segment studied. [verified] Source: §3.5.
+properties:
+  maneuver_kind: overtake
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: performed-by
+  - target: ../design-element/travel-lane.yml
+    relationship: enabled-by
+  - target: ../../catalog/perez-zuriaga-2021.md
+    relationship: cites
+  - target: ../maneuver.ont.yml
+    relationship: instance-of
