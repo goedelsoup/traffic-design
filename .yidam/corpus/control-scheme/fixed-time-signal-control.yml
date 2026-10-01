@@ -5,6 +5,15 @@ description: |
   demand. [inference] It is predictable, and it coordinates easily along a corridor; it wastes
   green when demand fluctuates, and its concurrent phases usually let turning vehicles cross
   a crosswalk whose pedestrians have a walk indication at the same time. [inference]
+  Its main setting is the cycle length. [inference] The classic rule,
+  [Webster's](../model/webster-optimum-cycle-length.yml), picks the cycle that minimises
+  vehicle delay. [verified] Source:
+  [FHWA Signal Timing Manual](../../catalog/fhwa-hop-08-024-signal-timing-manual.md) p.6-32.
+  The HCM quick estimate is bounded by a local maximum, "such as 150 seconds", and a suggested
+  minimum of 60 seconds. [verified] Source: pp.6-33 to 6-34. Across that range, a pedestrian
+  arriving at random with a 7 s walk waits on average from about 23 s to about 68 s.
+  [inference] So the cycle length is the main lever on pedestrian waiting time. The vehicle
+  optimum pulls it longer whenever the junction is busy. [inference]
 properties:
   control_type: signal-phasing
   right_of_way: |
@@ -15,5 +24,9 @@ links:
     relationship: communicated-by
   - target: ../design-parameter/yellow-change-interval.yml
     relationship: has-parameter
+  - target: ../../catalog/fhwa-hop-08-024-signal-timing-manual.md
+    relationship: cites
+  - target: ../model/webster-optimum-cycle-length.yml
+    relationship: related-to
   - target: ../control-scheme.ont.yml
     relationship: instance-of

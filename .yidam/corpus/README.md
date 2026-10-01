@@ -68,7 +68,7 @@ Sorted by: kind, then alphabetically.
 | [cordon-congestion-charge.yml](control-scheme/cordon-congestion-charge.yml) | control-scheme | Cordon congestion charge | 3 | 11v / 8i / 2o | — | 62 |
 | [detector-extended-pedestrian-clearance.yml](control-scheme/detector-extended-pedestrian-clearance.yml) | control-scheme | Detector-extended pedestrian clearance | 4 | 9v / 7i / 1o | 0v / 1i / 0o | 58 |
 | [exclusive-pedestrian-phase.yml](control-scheme/exclusive-pedestrian-phase.yml) | control-scheme | Exclusive pedestrian phase (scramble) | 6 | 20v / 6i / 1o | — | 80 |
-| [fixed-time-signal-control.yml](control-scheme/fixed-time-signal-control.yml) | control-scheme | Fixed-time signal control | 3 | 0v / 3i / 0o | — | 19 |
+| [fixed-time-signal-control.yml](control-scheme/fixed-time-signal-control.yml) | control-scheme | Fixed-time signal control | 5 | 2v / 6i / 0o | — | 32 |
 | [leading-pedestrian-interval.yml](control-scheme/leading-pedestrian-interval.yml) | control-scheme | Leading pedestrian interval | 5 | 4v / 0i / 0o | — | 27 |
 | [low-traffic-neighbourhood.yml](control-scheme/low-traffic-neighbourhood.yml) | control-scheme | Low traffic neighbourhood | 6 | 6v / 5i / 1o | 0v / 2i / 0o | 49 |
 | [pedestrian-actuated-red-indication.yml](control-scheme/pedestrian-actuated-red-indication.yml) | control-scheme | Pedestrian-actuated red indication | 5 | 4v / 3i / 0o | — | 34 |
@@ -333,6 +333,7 @@ Sorted by: kind, then alphabetically.
 | [pouw-2024-stair-speed-mixture.yml](model/pouw-2024-stair-speed-mixture.yml) | model | Pouw et al. two-Gaussian stair speed distribution | 6 | 3v / 1i / 1o | 0v / 3i / 0o | 35 |
 | [single-file-required-length.yml](model/single-file-required-length.yml) | model | Single-file required-length relation | 6 | 4v / 2i / 0o | 0v / 2i / 0o | 33 |
 | [social-force-model.yml](model/social-force-model.yml) | model | Social force model | 11 | 15v / 3i / 6o | 0v / 3i / 1o | 95 |
+| [webster-optimum-cycle-length.yml](model/webster-optimum-cycle-length.yml) | model | Webster optimum cycle length | 7 | 9v / 7i / 1o | 0v / 1i / 0o | 52 |
 | [weidmann-speed-density-function.yml](model/weidmann-speed-density-function.yml) | model | Weidmann's speed–density function | 8 | 12v / 5i / 0o | — | 57 |
 | [control-delay.yml](performance-measure/control-delay.yml) | performance-measure | Control delay | 5 | 5v / 2i / 1o | — | 37 |
 | [cyclist-injury-risk.yml](performance-measure/cyclist-injury-risk.yml) | performance-measure | Cyclist injury risk by route type | 2 | 2v / 1i / 0o | — | 22 |
