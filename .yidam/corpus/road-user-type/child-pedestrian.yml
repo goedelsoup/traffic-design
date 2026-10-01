@@ -56,6 +56,16 @@ description: |
   Results and Table 2. So a school crossing placed on the road network's direct line may miss
   the footpath the children actually use. [inference] See
   [child school route choice](../behavior/child-school-route-choice.yml).
+  The youngest children are hurt in a different kind of crash from older walkers. In US
+  police-reported pedestrian injuries for 2016–2020, "43% of children 0–9 were injured in
+  dart-out crashes, compared to 19% of children 10–19, and 8% and 7% of adults 20–29 and
+  30–39". [verified] Source:
+  [Swedler et al. 2024](../../catalog/swedler-2024-child-pedestrian-cyclist-injury.md)
+  Results, Table 2. So for a young child the hazard is less the marked crossing than any
+  stretch of kerb they can run from. [inference] The data carry no exposure, so they do not
+  say whether young children dart out more or simply walk more where they can. [verified]
+  Young riders show a similar pattern of mid-block ride-outs. [inference] See
+  [child cyclist](child-cyclist.yml).
   On the footway, several wheeled robots "could reach all body parts" of a small child, where
   in an adult the hull strikes the lower leg. [verified] In crash tests a 60 kg service robot
   at 3.1 m/s gave a 15 kg child dummy a 32.4% probability of serious chest injury, against no
@@ -85,6 +95,10 @@ links:
   - target: ../vehicle-type/school-bus.yml
     relationship: related-to
   - target: ../../catalog/nhtsa-813819.md
+    relationship: cites
+  - target: child-cyclist.yml
+    relationship: related-to
+  - target: ../../catalog/swedler-2024-child-pedestrian-cyclist-injury.md
     relationship: cites
   - target: ../vehicle-type/sidewalk-service-robot.yml
     relationship: related-to
