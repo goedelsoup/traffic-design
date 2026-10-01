@@ -1,6 +1,6 @@
 ---
 name: "Department for Transport 2020 — Cycle Infrastructure Design (LTN 1/20)"
-description: "National guidance for England and Northern Ireland on cycle infrastructure design; read for its basis (§1.1–1.3), when to protect cyclists from motor traffic (§4.4.1–4.4.6) and cycle lane and track widths (§5.5, Tables 5-2 and 5-3), and contraflow cycling (§6.4.21–6.4.23, §7.3.4–7.3.5)."
+description: "National guidance for England and Northern Ireland on cycle infrastructure design; read for its basis (§1.1–1.3), when to protect cyclists from motor traffic (§4.4.1–4.4.6) and cycle lane and track widths (§5.5, Tables 5-2 and 5-3), the buffer between a cycle track and the carriageway (§6.2.1–6.2.13, Table 6-1), and contraflow cycling (§6.4.21–6.4.23, §7.3.4–7.3.5)."
 type: standard
 obtained: true
 retrieved: 2026-10-01
@@ -20,7 +20,8 @@ steering group, per the title page verso.
 
 ## What was read
 
-Chapter 1 (§1.1–1.5), §4.3–4.4, §5.4.3–5.5.4 with Tables 5-2 and 5-3, §6.4.21–6.4.23 and
+Chapter 1 (§1.1–1.5), §4.3–4.4, §5.4.3–5.5.4 with Tables 5-2 and 5-3, §6.2.1–6.2.16 with
+Table 6-1, §6.4.21–6.4.23 and
 §7.3.4–7.3.5. Page numbers are the
 printed ones.
 
@@ -62,6 +63,26 @@ printed ones.
 - **Table 5-3 (p. 43), "Additional width at fixed objects".** Kerbs up to 60 mm, none; kerbs
   61–150 mm, 200 mm; vertical feature 151–600 mm, 250 mm; above 600 mm, 500 mm. §5.5.4: people
   "will naturally be wary of riding immediately next to walls and kerbs."
+- **Buffer, §6.2.1, §6.2.6 (pp. 51, 53).** Fully kerbed cycle tracks are "protected from
+  motor traffic by a full-height kerb, preferably with some buffer space between the cycle
+  track and carriageway"; stepped tracks are "typically protected from the carriageway by a
+  lower height kerb and usually directly next to it". For intermediate and footway-level
+  tracks, "A buffer or verge strip should again be provided between the cycle track and
+  carriageway where possible."
+- **What the buffer is for, §6.2.10–6.2.13 (pp. 54–55).** "If the buffer is of a hard surface
+  and of sufficient width, it provides a place for pedestrians to wait to cross. A width of
+  1.5m will be sufficient to accommodate users of wheelchairs and mobility scooters." (footnote
+  27, Inclusive Mobility, DfT, 2002). "The buffer or verge also helps protect cyclists from the
+  air turbulence created by passing motor traffic and from debris thrown up from the
+  carriageway." "Minimum recommended separation widths are given in Table 6-1, based on the
+  speed limit." Wider buffers "may also be used for kerbside loading and car parking areas,
+  with the buffer providing a zone within which a car door can be opened". "regular dropped
+  kerbs should be provided along the buffer strip".
+- **Table 6-1 (p. 54), "Minimum recommended horizontal separation between carriageway and
+  cycle tracks".** Speed limit (mph); desirable minimum horizontal separation (m); absolute
+  minimum horizontal separation (m): 30, 0.5, 0; 40, 1.0, 0.5; 50, 2.0, 1.5; 60, 2.5, 2.0;
+  70, 3.5, 3.0. Footnote: "*Separation strip should be at least 0.5m alongside kerbside
+  parking and 1.5m where wheelchair access is required."
 
 - **Contraflow lanes, §6.4.21–6.4.23 (p. 64).** "There should be a general presumption in favour
   of cycling in both directions in one way streets, unless there are safety, operational or cost
@@ -93,5 +114,9 @@ printed ones.
 - **Figure 4.1 not read.** Its thresholds are in an image; only the §4.4.4 text was read.
 - **Borrowed thresholds.** The protection thresholds come from CROW, TfL and NACTO guidance and
   from satisfaction surveys, not from crash outcomes, per §4.4.5. None of those sources was read.
+- **Table 6-1 is not derived.** No source, measurement or method is given for the
+  separations; the text says only that they are "based on the speed limit", and names
+  turbulence and debris as reasons without quantifying either. When the absolute rather than
+  the desirable minimum may be used is not stated for this table.
 - **Guidance, not law.** §1.1.1 makes local authorities the standard setters; the document's
   force is through funding (§1.1.2) and "due consideration".
