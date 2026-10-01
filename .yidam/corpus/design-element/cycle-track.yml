@@ -33,6 +33,15 @@ description: |
   [LTN 1/20](../../catalog/dft-2020-ltn-1-20-cycle-infrastructure-design.md) Table 6-1. It
   gives no evidence for the values. [verified] See the
   [buffer standard](../design-standard/ltn-1-20-cycle-track-buffer-separation.yml).
+  Whether building one raises cycling on its street is less clear than that it draws riders.
+  [inference] In Paris and Lyon, 15 streets given new or improved cycle lanes, some of them
+  physically separated, were each compared with a control street for six months before and
+  after. [verified] Counts rose on both, and the pooled immediate difference was 68 a day
+  (95% CI −36 to 172). [verified] Source:
+  [Xiao et al. 2022](../../catalog/xiao-2022-paris-lyon-cycle-infrastructure-its.md) Results.
+  Of the five Paris streets analysed, only two got a separated lane. [verified] Source:
+  Table 1 and Methods. So the study tests cycle lanes of mixed kinds over a short period, not
+  separated tracks as such. [inference] See [France](../jurisdiction/france.yml).
 properties:
   element_kind: separation
   primary_function: carry cyclists alongside a major street behind a physical barrier
@@ -49,5 +58,11 @@ links:
     relationship: cites
   - target: ../design-standard/ltn-1-20-cycle-track-buffer-separation.yml
     relationship: related-to
+  - target: ../jurisdiction/france.yml
+    relationship: related-to
+    claim_tag: verified
+    source: xiao-2022-paris-lyon-cycle-infrastructure-its
+  - target: ../../catalog/xiao-2022-paris-lyon-cycle-infrastructure-its.md
+    relationship: cites
   - target: ../design-element.ont.yml
     relationship: instance-of

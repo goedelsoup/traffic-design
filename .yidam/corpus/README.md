@@ -123,7 +123,7 @@ Sorted by: kind, then alphabetically.
 | [circulatory-roadway.yml](design-element/circulatory-roadway.yml) | design-element | Roundabout circulatory roadway | 2 | 1v / 2i / 0o | — | 17 |
 | [corner-curb.yml](design-element/corner-curb.yml) | design-element | Corner kerb return | 3 | 0v / 2i / 0o | — | 16 |
 | [cycle-path-chicane.yml](design-element/cycle-path-chicane.yml) | design-element | Cycle-path chicane (kerb extension and serpentine curve) | 7 | 12v / 6i / 3o | — | 66 |
-| [cycle-track.yml](design-element/cycle-track.yml) | design-element | Cycle track | 7 | 8v / 4i / 2o | — | 53 |
+| [cycle-track.yml](design-element/cycle-track.yml) | design-element | Cycle track | 9 | 11v / 6i / 2o | 1v / 0i / 0o | 68 |
 | [egress-stair.yml](design-element/egress-stair.yml) | design-element | Egress stair | 4 | 4v / 4i / 1o | — | 31 |
 | [footway.yml](design-element/footway.yml) | design-element | Footway (sidewalk) | 9 | 7v / 5i / 0o | — | 56 |
 | [marked-crosswalk.yml](design-element/marked-crosswalk.yml) | design-element | Marked crosswalk | 6 | 9v / 5i / 0o | — | 50 |
@@ -329,6 +329,7 @@ Sorted by: kind, then alphabetically.
 | [australia.yml](jurisdiction/australia.yml) | jurisdiction | Australia | 4 | 3v / 1i / 1o | — | 27 |
 | [canada.yml](jurisdiction/canada.yml) | jurisdiction | Canada | 2 | 2v / 1i / 0o | — | 16 |
 | [england.yml](jurisdiction/england.yml) | jurisdiction | England | 6 | 3v / 4i / 0o | 1v / 0i / 0o | 36 |
+| [france.yml](jurisdiction/france.yml) | jurisdiction | France | 4 | 8v / 4i / 0o | 0v / 2i / 0o | 41 |
 | [germany.yml](jurisdiction/germany.yml) | jurisdiction | Germany | 4 | 4v / 2i / 0o | — | 28 |
 | [hungary.yml](jurisdiction/hungary.yml) | jurisdiction | Hungary | 2 | 1v / 1i / 0o | — | 15 |
 | [india.yml](jurisdiction/india.yml) | jurisdiction | India | 2 | 2v / 4i / 0o | — | 22 |
