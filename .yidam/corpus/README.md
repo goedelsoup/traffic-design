@@ -107,6 +107,7 @@ Sorted by: kind, then alphabetically.
 | [islam-2023-pet-at-yellow-end.yml](finding/islam-2023-pet-at-yellow-end.yml) | finding | Islam et al. 2023 — post-encroachment time drops to 0.8 s as yellow turns red | 4 | 3v / 3i / 0o | 0v / 1i / 0o | 33 |
 | [jacobsen-2003-safety-in-numbers.yml](finding/jacobsen-2003-safety-in-numbers.yml) | finding | Jacobsen 2003 — risk per walker or cyclist falls as walking and cycling increase | 3 | 3v / 1i / 0o | 0v / 0i / 1o | 26 |
 | [johansson-2007-social-force-trajectory-fit.yml](finding/johansson-2007-social-force-trajectory-fit.yml) | finding | Johansson et al. 2007 — social force parameters fitted to video trajectories are poorly identified | 5 | 9v / 3i / 0o | 0v / 1i / 0o | 48 |
+| [kraemer-benton-2015-wheelchair-pedestrian-mortality.yml](finding/kraemer-benton-2015-wheelchair-pedestrian-mortality.yml) | finding | US wheelchair users died in pedestrian crashes at about a third above the population rate, 2006–2012 | 4 | 10v / 4i / 0o | — | 44 |
 | [lusk-2011-montreal-cycle-track-injury.yml](finding/lusk-2011-montreal-cycle-track-injury.yml) | finding | Lusk et al. 2011 — six two-way Montreal cycle tracks had 28% fewer injuries per cyclist than parallel streets, but the gain sat on the two tracks whose streets were safer anyway | 5 | 6v / 3i / 0o | 0v / 1i / 0o | 48 |
 | [mfs-visibility-width-speed-correlation.yml](finding/mfs-visibility-width-speed-correlation.yml) | finding | Manual for Streets — visibility and carriageway width correlate with speed | 5 | 4v / 3i / 2o | 0v / 0i / 1o | 45 |
 | [nchrp-1043-awsc-to-roundabout-cmf.yml](finding/nchrp-1043-awsc-to-roundabout-cmf.yml) | finding | Converting an all-way stop-controlled intersection to a roundabout shows no crash reduction | 6 | 3v / 3i / 1o | 0v / 3i / 0o | 40 |
@@ -232,6 +233,7 @@ Sorted by: kind, then alphabetically.
 | [pedestrian-crossing-time.yml](performance-measure/pedestrian-crossing-time.yml) | performance-measure | Pedestrian crossing time | 3 | 1v / 3i / 0o | 0v / 1i / 0o | 27 |
 | [pedestrian-density.yml](performance-measure/pedestrian-density.yml) | performance-measure | Pedestrian density | 4 | 2v / 1i / 0o | 0v / 1i / 0o | 25 |
 | [pedestrian-fatality-risk.yml](performance-measure/pedestrian-fatality-risk.yml) | performance-measure | Pedestrian fatality risk given a crash | 5 | 1v / 1i / 0o | 0v / 1i / 0o | 26 |
+| [pedestrian-mortality-rate.yml](performance-measure/pedestrian-mortality-rate.yml) | performance-measure | Pedestrian mortality rate per person-year | 2 | 1v / 2i / 0o | — | 22 |
 | [pedestrian-vehicle-crash-frequency.yml](performance-measure/pedestrian-vehicle-crash-frequency.yml) | performance-measure | Pedestrian–vehicle crash frequency | 4 | 1v / 2i / 0o | 0v / 1i / 0o | 26 |
 | [post-encroachment-time.yml](performance-measure/post-encroachment-time.yml) | performance-measure | Post-encroachment time | 4 | 3v / 2i / 1o | 0v / 1i / 0o | 32 |
 | [specific-flow.yml](performance-measure/specific-flow.yml) | performance-measure | Specific flow | 2 | 0v / 2i / 0o | — | 15 |
@@ -243,7 +245,8 @@ Sorted by: kind, then alphabetically.
 | [cyclist.yml](road-user-type/cyclist.yml) | road-user-type | Cyclist | 6 | 5v / 4i / 1o | — | 49 |
 | [driver.yml](road-user-type/driver.yml) | road-user-type | Driver | 3 | 0v / 2i / 0o | — | 16 |
 | [e-scooter-rider.yml](road-user-type/e-scooter-rider.yml) | road-user-type | E-scooter rider | 3 | 3v / 3i / 1o | — | 29 |
-| [pedestrian.yml](road-user-type/pedestrian.yml) | road-user-type | Pedestrian | 3 | 0v / 2i / 0o | — | 17 |
+| [pedestrian.yml](road-user-type/pedestrian.yml) | road-user-type | Pedestrian | 4 | 1v / 3i / 0o | — | 22 |
+| [wheelchair-user.yml](road-user-type/wheelchair-user.yml) | road-user-type | Wheelchair user | 3 | 4v / 1i / 2o | 0v / 1i / 0o | 27 |
 | [freeway-lane-drop-in-rain.yml](scenario/freeway-lane-drop-in-rain.yml) | scenario | Freeway lane drop at the evening peak in rain | 11 | 5v / 11i / 1o | 0v / 1i / 0o | 70 |
 | [multilane-rrfb-crossing-at-night.yml](scenario/multilane-rrfb-crossing-at-night.yml) | scenario | Multilane uncontrolled crosswalk with an RRFB, after dark | 8 | 5v / 4i / 1o | — | 51 |
 | [signalized-intersection-evening-peak.yml](scenario/signalized-intersection-evening-peak.yml) | scenario | Signalized intersection in the evening peak after dark | 9 | 0v / 2i / 1o | — | 35 |
