@@ -40,6 +40,13 @@ description: |
   vision, and motion sensitivity predicted the delay better than acuity. [verified] Source:
   [Wood et al. 2021](../../catalog/wood-2021-hazard-perception-eye-disease.md) Table 2 and
   Results. See [hazard perception](../human-factor/hazard-perception.yml). [inference]
+  At night the same pattern appears on a closed road. Twelve drivers aged 63–80 recognised a
+  reflectorised pedestrian at 129.1 m on low beam, against 251.5 m for younger drivers.
+  [verified] Once age was held constant, motion sensitivity still predicted the distance and
+  acuity did not. [verified] Source:
+  [Wood et al. 2014](../../catalog/wood-2014-seeing-pedestrians-at-night.md) Results and
+  Table 2. Part of that gap is the time to press a response pad. [verified] See
+  [night-time pedestrian recognition](../human-factor/night-pedestrian-recognition.yml).
   How large either effect is at a given junction is [open]. The same person later walks as an
   [older pedestrian](older-pedestrian.yml), so one design serves both roles. [inference]
 properties:
@@ -65,5 +72,9 @@ links:
     relationship: cites
   - target: ../human-factor/hazard-perception.yml
     relationship: related-to
+  - target: ../human-factor/night-pedestrian-recognition.yml
+    relationship: related-to
+  - target: ../../catalog/wood-2014-seeing-pedestrians-at-night.md
+    relationship: cites
   - target: ../road-user-type.ont.yml
     relationship: instance-of
