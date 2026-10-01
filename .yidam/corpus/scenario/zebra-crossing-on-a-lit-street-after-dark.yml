@@ -1,0 +1,58 @@
+class: scenario
+label: Zebra crossing on a lit 20 or 30 mph street, after dark
+description: |
+  A Zebra crossing with flashing yellow globes at each end, across a street lit by street
+  lights with a 20 mph or 30 mph limit, used after dark. Drivers must give way to a
+  pedestrian on the crossing, and nothing but the markings and the
+  [Belisha beacon](../control-device/belisha-beacon.yml) marks it. The question is how much
+  worse it does at night than by day, and whether the speed limit changes that.
+properties:
+  prediction: |
+    Most pedestrians hurt at such a crossing will be hurt by day; about three in ten will be
+    hurt in darkness. [inference] At GB Zebra crossings in 2021–2025, 2,405 of 7,951
+    pedestrian casualties (30.2%) were in darkness. [verified] Source:
+    [STATS19 crossing type and darkness](../../catalog/dft-stats19-2021-2025-crossing-type-darkness.md).
+    That share alone gives no risk per crossing, because no count of night crossings exists.
+    [inference]
+    When a pedestrian is hurt, the injury is more often serious at night, and more so at
+    30 mph. [inference] At Zebras on 20 mph roads, 22.4% of pedestrian casualties were
+    killed or seriously injured in daylight against 24.7% in lit darkness. [verified] On
+    30 mph roads the figures were 23.8% and 31.0%. [verified] Source: the same tally. So the
+    night penalty in severity was about 2 points at 20 mph and about 7 points at 30 mph.
+    [inference] That fits the idea that impact speed sets the outcome, which rises with the
+    limit; see [pedestrian impact tolerance](../human-factor/pedestrian-impact-tolerance.yml).
+    [inference] The tally cannot separate the limit from what goes with it, such as street
+    type and traffic. [inference]
+    Older pedestrians carry the most severe outcomes at any hour. At Zebras, 42.3% of
+    casualties aged 65 and over were killed or seriously injured in daylight and 48.7% in
+    darkness, against 21.2% and 27.8% for those aged 16–64. [verified] Source: the same tally.
+    So a crossing used by older people at night is the worst case among those here.
+    [inference]
+    Unlit darkness is worse but rare. Of Zebra casualties in darkness, 111 were where lights
+    were unlit or absent, and 45 of them (40.5%) were killed or seriously injured. [verified]
+    Source: the same tally. The count is too small to separate from the speed mix of unlit
+    sites, so the effect of lighting at a Zebra is [open].
+    The same street with a signalled light crossing would not be safer by this measure. At
+    light crossings, 32.0% of pedestrian casualties were killed or seriously injured by day
+    and 42.3% in lit darkness. [verified] Source: the same tally. Light crossings are more
+    often on 30 mph and 40 mph roads, so this is not a like-for-like comparison. [inference]
+  basis: hypothetical
+links:
+  - target: ../facility/uncontrolled-pedestrian-crossing.yml
+    relationship: configures
+  - target: ../control-scheme/pedestrian-priority-at-uncontrolled-crosswalk.yml
+    relationship: configures
+  - target: ../context/darkness.yml
+    relationship: under
+  - target: ../performance-measure/pedestrian-fatality-risk.yml
+    relationship: evaluated-by
+  - target: ../../catalog/dft-stats19-2021-2025-crossing-type-darkness.md
+    relationship: cites
+  - target: ../control-device/belisha-beacon.yml
+    relationship: related-to
+  - target: ../human-factor/pedestrian-impact-tolerance.yml
+    relationship: related-to
+  - target: multilane-rrfb-crossing-at-night.yml
+    relationship: related-to
+  - target: ../scenario.ont.yml
+    relationship: instance-of
