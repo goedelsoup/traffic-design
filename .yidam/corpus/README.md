@@ -22,7 +22,7 @@ Sorted by: kind, then alphabetically.
 |---|---|---|---|---|---|---|
 | [car-following.yml](behavior/car-following.yml) | behavior | Car following | 6 | 4v / 2i / 1o | 0v / 1i / 0o | 35 |
 | [child-school-route-choice.yml](behavior/child-school-route-choice.yml) | behavior | Child school route choice | 5 | 6v / 5i / 1o | 0v / 1i / 0o | 38 |
-| [crossing-location-choice.yml](behavior/crossing-location-choice.yml) | behavior | Crossing-location choice | 8 | 5v / 7i / 1o | 2v / 0i / 0o | 49 |
+| [crossing-location-choice.yml](behavior/crossing-location-choice.yml) | behavior | Crossing-location choice | 9 | 5v / 8i / 1o | 2v / 1i / 0o | 55 |
 | [crowd-spacing.yml](behavior/crowd-spacing.yml) | behavior | Interpersonal spacing in crowds | 6 | 4v / 3i / 0o | — | 32 |
 | [driver-phone-use.yml](behavior/driver-phone-use.yml) | behavior | Driver phone use while driving | 3 | 10v / 4i / 2o | 1v / 0i / 0o | 41 |
 | [driver-yielding.yml](behavior/driver-yielding.yml) | behavior | Driver yielding to pedestrians | 5 | 4v / 3i / 0o | — | 31 |
@@ -282,6 +282,7 @@ Sorted by: kind, then alphabetically.
 | [spain.yml](jurisdiction/spain.yml) | jurisdiction | Spain | 2 | 2v / 1i / 0o | — | 17 |
 | [united-kingdom.yml](jurisdiction/united-kingdom.yml) | jurisdiction | United Kingdom | 2 | 0v / 2i / 0o | — | 16 |
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 5 | 1v / 3i / 0o | — | 28 |
+| [crossing-away-from-crosswalk.yml](maneuver/crossing-away-from-crosswalk.yml) | maneuver | Crossing away from a crosswalk | 10 | 7v / 8i / 1o | 1v / 0i / 0o | 58 |
 | [crosswalk-crossing.yml](maneuver/crosswalk-crossing.yml) | maneuver | Crossing at a crosswalk | 5 | 0v / 3i / 0o | — | 22 |
 | [escalator-boarding.yml](maneuver/escalator-boarding.yml) | maneuver | Boarding an escalator | 3 | 8v / 7i / 3o | — | 45 |
 | [far-side-turn-across-oncoming.yml](maneuver/far-side-turn-across-oncoming.yml) | maneuver | Far-side turn across oncoming traffic | 4 | 7v / 5i / 2o | 1v / 1i / 0o | 46 |
