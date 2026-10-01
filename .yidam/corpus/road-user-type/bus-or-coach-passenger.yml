@@ -1,0 +1,61 @@
+class: road-user-type
+label: Bus or coach passenger
+description: |
+  A person riding in a bus or coach, or getting on or off one. The vehicle encloses them, but
+  a standing passenger is held only by their own grip and balance, so the bus's braking and
+  pulling away act on them directly. [inference]
+
+  **How they are hurt, in one country's data.** In Great Britain, 2021–2025, police recorded
+  9,573 bus or coach passenger casualties: 16 killed, 1,318 seriously injured and 8,239
+  slightly injured. [verified] Source:
+  [STATS19, bus and coach passengers](../../catalog/dft-stats19-2021-2025-bus-and-coach-passengers.md).
+  Of these, 5,769 were seated, 2,553 standing, 474 alighting and 353 boarding. [verified] The
+  killed-or-serious share was 11.0% for seated passengers, 18.6% for standing passengers,
+  20.0% for those alighting and 21.5% for those boarding. [inference] Ten of the 16 killed were
+  standing and three boarding. [verified]
+
+  **Most were hurt without the bus hitting anything.** For 5,554 of the casualties, the bus's
+  first point of impact was recorded as "Did not impact". [verified] That is 58% of passenger
+  casualties, and 15 of the 16 deaths. [inference] Of the 2,553 standing casualties, 2,192
+  were hurt with no impact, which is 86%, against 43% of seated casualties. [inference] Where
+  the bus did not impact, it was going ahead for 2,173 casualties, slowing or stopping for
+  1,360 and moving off for 1,241. [verified] So the commonest injury to a bus passenger is a
+  fall or a jolt from the bus's own speed changes, not a crash. [inference] The data do not
+  say what made the bus brake or what it braked for. [verified] Source: the catalog entry's
+  defects.
+
+  **Who.** Of 8,715 passenger casualties with age known, 2,550 were aged 65 or over.
+  [verified] That is 29% overall, 38% of standing casualties and 55% of boarding casualties,
+  against 23% of seated ones. [inference] Fourteen of the 16 killed were aged 65 or over; of
+  the 15 killed with no impact, all but one were aged 67 to 97. [verified] So the passengers
+  hurt by the bus's own motion are older than those hurt in its collisions: 36% aged 65 or
+  over, against 20%. [inference] Why is [open] here. Weaker balance and grip, and more
+  harm from the same fall, would each produce it. [inference]
+
+  **What a design can act on.** The no-impact casualties point to the driving and the time
+  given to passengers, not to the street outside: whether the bus pulls away before a
+  passenger is seated, and how hard it brakes. [inference] Bus-stop layout acts on boarding
+  and alighting; see the [kerbside bus stop](../facility/kerbside-bus-stop.yml) and
+  [moving off from rest](../maneuver/moving-off-from-rest.yml). Whether bus lanes, or fewer
+  conflicts that force hard braking, cut these injuries is [open]: none of this is measured
+  here. The data carry no passenger-kilometres and no count of standing
+  travel, so the risk per trip, seated against standing, is [open]. Bus and coach share one
+  code. [verified] Source: the catalog entry's defects.
+properties:
+  protection: enclosed
+links:
+  - target: ../vehicle-type/city-bus.yml
+    relationship: moves-in
+    claim_tag: inference
+  - target: ../facility/kerbside-bus-stop.yml
+    relationship: related-to
+  - target: ../maneuver/moving-off-from-rest.yml
+    relationship: related-to
+  - target: ../interaction/cyclist-bus-passenger-conflict-at-floating-bus-stop.yml
+    relationship: related-to
+  - target: ../road-user-type/older-pedestrian.yml
+    relationship: related-to
+  - target: ../../catalog/dft-stats19-2021-2025-bus-and-coach-passengers.md
+    relationship: cites
+  - target: ../road-user-type.ont.yml
+    relationship: instance-of
