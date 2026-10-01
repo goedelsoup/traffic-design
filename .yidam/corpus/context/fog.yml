@@ -1,0 +1,39 @@
+class: context
+label: Fog
+description: |
+  Water droplets in the air that cut contrast more for distant objects than for near ones. So
+  the road just ahead stays visible while the road further on fades. [verified] Source:
+  [Pretto et al. 2012](../../catalog/pretto-2012-fog-speed-perception.md) Introduction. It is
+  distinct from [precipitation](precipitation.yml), which falls, and from
+  [darkness](darkness.yml), which lowers light rather than contrast with distance. [inference]
+  The common view was that low contrast makes speed look slower, so drivers speed in fog. In
+  a 230° panoramic simulator, simulated fog with a visibility range of 30 m or 10 m made a
+  scene look faster than it was. Drivers asked to hold a target speed drove slower: 77.3 and
+  70.9 km/h against 85.1 km/h in clear conditions. [verified] Source: Results, experiments 1
+  and 2; Materials and methods. Severe fog cut the produced speed by about 17%. [inference]
+  The same global contrast loss spread evenly over the scene, as through a fogged windscreen,
+  did the reverse: drivers drove at 93.6 and 101.3 km/h. [verified] Source: Results,
+  experiment 2. That is about 19% faster under the severe level. [inference] An artificial
+  "anti-fog", with contrast worst close by, raised speed to 104.4 km/h against 67.9 km/h clear,
+  while fog lowered it to 53.1 km/h. [verified] Source: Results, experiment 4. So it is where
+  in the scene contrast is lost, not how much, that sets perceived speed. [inference]
+  The test scene was a straight, empty single-lane road with no roadside objects, and each
+  experiment used 10 or 12 drivers aged 21–35. [verified] Source: Materials and methods,
+  Discussion. Even in clear conditions the drivers in experiment 2 averaged 85.1 km/h against
+  targets of 40, 60 and 90 km/h. [verified] Those average 63.3 km/h. [inference] So the direction of the fog effect is supported, but
+  not its size on a real road. [inference] Whether a lead vehicle's tail lights in fog undo the
+  slowing, and whether lighter fog gives a smaller effect, the study does not test. [open]
+properties:
+  context_kind: weather
+links:
+  - target: ../behavior/speed-choice.yml
+    relationship: conditions
+    claim_tag: verified
+    source: pretto-2012-fog-speed-perception
+  - target: ../behavior/car-following.yml
+    relationship: conditions
+    claim_tag: open
+  - target: ../../catalog/pretto-2012-fog-speed-perception.md
+    relationship: cites
+  - target: ../context.ont.yml
+    relationship: instance-of
