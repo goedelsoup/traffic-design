@@ -6,11 +6,19 @@ description: |
   once, so how long clearance takes is set by bottleneck capacity rather than by whether
   capacity exceeds demand, and no hourly volume is recorded. [inference] An illustrative load
   for one platform is 2,000 persons, which is not an observation. [inference]
+  The nearest observed surge in the corpus is the
+  [dispersal after midnight on New Year's Eve](new-years-eve-midnight-dispersal.yml), where
+  hourly counts on a city riverfront reached 14 to 53 times the ordinary night's. [inference]
+  Even there the outflow spread over one to two hours, so a planned event's dispersal is a
+  slower surge than an evacuation, and its counts are not a substitute for the evacuation
+  load. [inference]
 properties:
   period: evacuation
   arrival_pattern: surge
 links:
   - target: ../road-user-type/pedestrian.yml
     relationship: composed-of
+  - target: new-years-eve-midnight-dispersal.yml
+    relationship: related-to
   - target: ../demand-profile.ont.yml
     relationship: instance-of
