@@ -1,0 +1,40 @@
+class: finding
+label: Thompson et al. 2013 — at 20 high-injury Seattle intersections, texting pedestrians took 0.55 s longer per lane to cross and were four times as likely not to look both ways
+description: |
+  Observers at Seattle's 20 intersections with the most pedestrian injuries recorded 1,102
+  crossers in summer 2012, choosing the first to reach the kerb after a one-minute timer.
+  [verified] Undistracted crossers took 10.4 s on average, over an average of 3.4 lanes.
+  Adjusted for age and gender, texting added 0.55 s per lane (95% CI 0.36–0.75), which the
+  authors put at 1.87 s or 18.0% for the average crossing. [verified] Source:
+  [Thompson et al. 2013](../../catalog/thompson-2013.md) Results and Table 2.
+  Texting crossers were four times as likely not to look left and right (OR 4.00), and 3.85
+  times as likely to fail at least one of three cautionary behaviours. [verified] Tables 3–4.
+  Music listeners crossed 0.16 s per lane faster, but looked less. [verified]
+  Age mattered more than texting for time: crossers who looked 65 or older took 0.87 s more
+  per lane than those who looked 18–24. [verified] Across 3.4 lanes, that is about 3.0 s.
+  [inference]
+properties:
+  method: cross-sectional
+  effect_value: 0.55
+  effect_unit: s added per lane crossed by a texting pedestrian, against an undistracted one, adjusted for estimated age and gender
+  conditions: |
+    Seattle, Washington, summer 2012; the 20 intersections with the most pedestrian injuries
+    in the previous three years; one daylight hour per site. [verified] The paper does not
+    state that every site was signalized, but signal compliance was recorded for 96.7% of
+    crossers. [inference] Age was estimated by eye, and the sample favours working-age
+    adults. [verified] Cross-sectional: each crosser was observed once, and distraction was
+    not assigned. [inference] The text gives 80.0% obeying the lights and Table 1 gives
+    84.6%. [verified]
+  standing: verified
+links:
+  - target: ../performance-measure/pedestrian-crossing-time.yml
+    relationship: quantifies
+  - target: ../facility/four-leg-signalized-intersection.yml
+    relationship: observed-at
+    claim_tag: inference
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/thompson-2013.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

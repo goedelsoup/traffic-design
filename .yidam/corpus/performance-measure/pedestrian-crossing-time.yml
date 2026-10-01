@@ -1,0 +1,27 @@
+class: performance-measure
+label: Pedestrian crossing time
+description: |
+  The time a pedestrian spends in the carriageway, from kerb to kerb. Thompson et al. timed it
+  "from the time both feet entered the street, to the time both feet stepped onto the
+  sidewalk". Undistracted crossers at Seattle intersections averaged 10.4 s over an average
+  of 3.4 lanes. [verified] Source: [Thompson et al. 2013](../../catalog/thompson-2013.md).
+  It is the pedestrian's exposure to the
+  [turning-vehicle conflict](../interaction/turning-vehicle-pedestrian-conflict.yml): the
+  longer the crossing, the more turning vehicles can arrive while the pedestrian is in the
+  crosswalk. [inference] It is also what a signal's pedestrian clearance interval must cover,
+  which is why it is set from the
+  [walking speed](../human-factor/walking-speed.yml) of slow walkers. [inference]
+  Shorter is better for exposure, unless it is shortened by hurrying or by skipping the look
+  before crossing. [inference]
+properties:
+  measure_family: safety-surrogate
+  unit: s
+  better_when: lower
+links:
+  - target: ../interaction/turning-vehicle-pedestrian-conflict.yml
+    relationship: measures
+    claim_tag: inference
+  - target: ../../catalog/thompson-2013.md
+    relationship: cites
+  - target: ../performance-measure.ont.yml
+    relationship: instance-of

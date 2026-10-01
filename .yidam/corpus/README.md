@@ -26,6 +26,7 @@ Sorted by: kind, then alphabetically.
 | [gap-acceptance.yml](behavior/gap-acceptance.yml) | behavior | Gap acceptance at a yield-controlled entry | 6 | 10v / 4i / 0o | — | 50 |
 | [passing-clearance-choice.yml](behavior/passing-clearance-choice.yml) | behavior | Passing-clearance choice | 4 | 2v / 2i / 0o | — | 22 |
 | [pedestrian-gap-acceptance.yml](behavior/pedestrian-gap-acceptance.yml) | behavior | Pedestrian gap acceptance at an uncontrolled crossing | 5 | 5v / 3i / 0o | — | 33 |
+| [pedestrian-scanning-before-crossing.yml](behavior/pedestrian-scanning-before-crossing.yml) | behavior | Pedestrian scanning before crossing (looking left and right) | 5 | 5v / 1i / 1o | — | 33 |
 | [speed-choice.yml](behavior/speed-choice.yml) | behavior | Driver speed choice | 4 | 0v / 3i / 1o | — | 19 |
 | [stop-go-decision-at-yellow.yml](behavior/stop-go-decision-at-yellow.yml) | behavior | Stop-or-go decision at yellow onset | 3 | 0v / 2i / 0o | — | 16 |
 | [darkness.yml](context/darkness.yml) | context | Darkness | 5 | 2v / 3i / 0o | — | 31 |
@@ -132,6 +133,7 @@ Sorted by: kind, then alphabetically.
 | [teschke-2012-cycle-track-injury-risk.yml](finding/teschke-2012-cycle-track-injury-risk.yml) | finding | Teschke et al. 2012 — cycle tracks carried about one ninth the injury risk of major streets with parked cars | 5 | 6v / 2i / 0o | 0v / 1i / 0o | 44 |
 | [teschke-2012-streetcar-track-injury-risk.yml](finding/teschke-2012-streetcar-track-injury-risk.yml) | finding | Teschke et al. 2012 — streetcar or train tracks tripled the odds of cyclist injury | 6 | 4v / 2i / 1o | 0v / 1i / 0o | 41 |
 | [teschke-2016-track-crash-circumstances.yml](finding/teschke-2016-track-crash-circumstances.yml) | finding | Teschke et al. 2016 — 85 % of Toronto cyclists' track crashes were tyres caught in the flangeway | 5 | 10v / 2i / 1o | 0v / 2i / 0o | 47 |
+| [thompson-2013-distracted-crossing.yml](finding/thompson-2013-distracted-crossing.yml) | finding | Thompson et al. 2013 — at 20 high-injury Seattle intersections, texting pedestrians took 0.55 s longer per lane to cross and were four times as likely not to look both ways | 5 | 8v / 3i / 0o | 0v / 1i / 0o | 40 |
 | [tti-0-4365-4-turn-speed-radius.yml](finding/tti-0-4365-4-turn-speed-radius.yml) | finding | Fitzpatrick and Schneider 2005 — right-turn speed rises with corner radius | 5 | 6v / 1i / 0o | 0v / 1i / 0o | 36 |
 | [tti-1769-3-lane-width-speed.yml](finding/tti-1769-3-lane-width-speed.yml) | finding | Fitzpatrick et al. 2000 — lane width predicts arterial speed only when posted speed is left out | 5 | 3v / 1i / 0o | 0v / 0i / 1o | 38 |
 | [tyrrell-2004-pedestrians-overestimate-visibility.yml](finding/tyrrell-2004-pedestrians-overestimate-visibility.yml) | finding | Tyrrell et al. 2004 — pedestrians overestimate how visible they are at night | 3 | 2v / 1i / 1o | 0v / 1i / 0o | 24 |
@@ -147,9 +149,10 @@ Sorted by: kind, then alphabetically.
 | [roundabout-entry-queue.yml](flow-phenomenon/roundabout-entry-queue.yml) | flow-phenomenon | Roundabout entry queue | 5 | 3v / 1i / 0o | — | 28 |
 | [stair-bottleneck-flow.yml](flow-phenomenon/stair-bottleneck-flow.yml) | flow-phenomenon | Bottleneck flow at an egress stair | 4 | 2v / 4i / 2o | — | 29 |
 | [stop-and-go-wave.yml](flow-phenomenon/stop-and-go-wave.yml) | flow-phenomenon | Stop-and-go wave (phantom jam) | 6 | 8v / 3i / 1o | — | 49 |
+| [pedestrian-distraction.yml](human-factor/pedestrian-distraction.yml) | human-factor | Pedestrian distraction (mobile device, music, conversation) | 4 | 6v / 2i / 0o | — | 35 |
 | [pedestrian-impact-tolerance.yml](human-factor/pedestrian-impact-tolerance.yml) | human-factor | Pedestrian impact tolerance | 2 | 0v / 2i / 0o | — | 16 |
 | [perception-reaction-time.yml](human-factor/perception-reaction-time.yml) | human-factor | Perception-reaction time | 8 | 4v / 5i / 0o | — | 53 |
-| [walking-speed.yml](human-factor/walking-speed.yml) | human-factor | Walking speed | 6 | 7v / 4i / 1o | — | 51 |
+| [walking-speed.yml](human-factor/walking-speed.yml) | human-factor | Walking speed | 7 | 9v / 6i / 1o | — | 61 |
 | [entry-circulating-merge-conflict.yml](interaction/entry-circulating-merge-conflict.yml) | interaction | Entry–circulating merge conflict | 6 | 3v / 2i / 1o | — | 29 |
 | [motor-vehicle-overtaking-cyclist.yml](interaction/motor-vehicle-overtaking-cyclist.yml) | interaction | Motor vehicle overtaking a cyclist | 4 | 2v / 1i / 1o | — | 25 |
 | [multiple-threat-conflict.yml](interaction/multiple-threat-conflict.yml) | interaction | Multiple-threat conflict | 4 | 1v / 2i / 0o | — | 24 |
@@ -215,6 +218,7 @@ Sorted by: kind, then alphabetically.
 | [lateral-passing-clearance.yml](performance-measure/lateral-passing-clearance.yml) | performance-measure | Lateral passing clearance | 3 | 1v / 3i / 0o | — | 23 |
 | [ninety-fifth-percentile-queue.yml](performance-measure/ninety-fifth-percentile-queue.yml) | performance-measure | 95th-percentile queue | 4 | 3v / 0i / 0o | — | 22 |
 | [operating-speed.yml](performance-measure/operating-speed.yml) | performance-measure | Operating speed (85th-percentile free-flow speed) | 3 | 1v / 2i / 0o | — | 21 |
+| [pedestrian-crossing-time.yml](performance-measure/pedestrian-crossing-time.yml) | performance-measure | Pedestrian crossing time | 3 | 1v / 3i / 0o | 0v / 1i / 0o | 27 |
 | [pedestrian-density.yml](performance-measure/pedestrian-density.yml) | performance-measure | Pedestrian density | 4 | 2v / 1i / 0o | 0v / 1i / 0o | 25 |
 | [pedestrian-fatality-risk.yml](performance-measure/pedestrian-fatality-risk.yml) | performance-measure | Pedestrian fatality risk given a crash | 5 | 1v / 1i / 0o | 0v / 1i / 0o | 26 |
 | [pedestrian-vehicle-crash-frequency.yml](performance-measure/pedestrian-vehicle-crash-frequency.yml) | performance-measure | Pedestrian–vehicle crash frequency | 4 | 1v / 2i / 0o | 0v / 1i / 0o | 26 |
