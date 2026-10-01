@@ -1,0 +1,45 @@
+class: maneuver
+label: Boarding an escalator
+description: |
+  A pedestrian stepping from level floor onto a moving escalator and matching its speed, then
+  standing for the ride. [inference] The boarding step is the smallest unit here: in a
+  queue, each passenger waits until there is room, and the escalator moves on while they do.
+  [inference] The field flows in the source are all upward. [verified] Source: Table 1.
+  The node is therefore classed as an ascent, and whether a down escalator boards the same
+  way is [open].
+
+  **Why the speed rule overstates capacity.** Many guidelines and norms treat escalator
+  capacity as linear in conveyor speed, a 'theoretical' capacity that observed flows never
+  reach. [verified] Source:
+  [Gnendiger, Chraibi and Tordeux 2023](../../catalog/gnendiger-2023-escalator-capacity.md)
+  Introduction. Their simulation of a queue boarding a standing-only escalator gives
+  capacity ≃ O₀·v/(d_step + T·v). O₀ is persons per step (2 on a 1.0 m escalator, 1 on a
+  0.6 m one), d_step = 0.4 m, v is the conveyor speed, and T is a time gap between boarding
+  passengers. [verified] Source: Eq (16). Because T·v grows with speed, raising the speed
+  adds less and less capacity, and capacity can never exceed O₀/T. [verified] Source: Eq (17).
+  On a 1.0 m escalator at 0.5 m/s, the formula gives 2.5 persons/s with no gap, 1.90 with
+  T = 0.25 s and 2.11 with T = 0.15 s. [inference] At 0.75 m/s with T = 0.25 s it gives 2.55,
+  about a third below the linear 3.75. [inference]
+  Nine published maximum observed flows on 1 m escalators run from 1.70 to 1.80 persons/s at
+  0.50 m/s and from 2.03 to 2.25 at 0.75 m/s. [verified] Source: Table 1. They were counted
+  over 10 to 60 s, so they are short peaks. [verified] The 2.57 persons/s observed at
+  0.65 m/s already exceeds the formula's 2.45 with T = 0.20 s. [inference] So the field data
+  put T at or below about 0.15 s if every observed flow is taken as valid, not at least
+  0.15 s as the paper states. [inference] See the catalog entry's defects.
+
+  **Limits.** T is fitted, not observed at a real entrance. [verified] Agents only stand;
+  walking on the escalator is excluded. [verified] Source: Conclusions. How walkers, luggage
+  or older passengers change T is [open]. What boarding gap real queues show, measured
+  directly, is [open] in the sources read.
+  Boarding is a stepping transition like that onto a [stair](../design-element/egress-stair.yml),
+  where people also slow well below level speed. [inference] For the design consequence see
+  the [station egress route](../facility/station-egress-route.yml).
+properties:
+  maneuver_kind: ascent
+links:
+  - target: ../road-user-type/pedestrian.yml
+    relationship: performed-by
+  - target: ../../catalog/gnendiger-2023-escalator-capacity.md
+    relationship: cites
+  - target: ../maneuver.ont.yml
+    relationship: instance-of
