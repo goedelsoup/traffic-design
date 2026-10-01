@@ -18,12 +18,20 @@ description: |
   No typical speed is recorded. Schumann et al. drop trips averaging over 6 m/s, which they
   call the legal speed limit, but report no speeds of their own. [verified] How fast riders
   travel in practice is [open].
+  The German cap is 20 km/h, as compiled by
+  [Gulino et al. 2025](../../catalog/gulino-2025.md) Appendix Table 2. [verified] That is
+  5.6 m/s, so the 6 m/s filter lets through trips averaging somewhat above the cap. [inference]
+  The rider stands on an [electric kick scooter](../vehicle-type/electric-kick-scooter.yml).
+  In German crash samples of light electric vehicles, a group that includes powered bicycles,
+  most crashes were loss of control or solo falls. [verified] Source: Gulino et al. §4.2–4.3.
 properties:
   protection: unprotected
 links:
   - target: ../../catalog/schumann-2025.md
     relationship: cites
   - target: ../../catalog/basch-2023.md
+    relationship: cites
+  - target: ../../catalog/gulino-2025.md
     relationship: cites
   - target: ../road-user-type.ont.yml
     relationship: instance-of
