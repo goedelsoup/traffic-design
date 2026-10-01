@@ -41,6 +41,14 @@ description: |
   [Robinson et al. 2026](../../catalog/robinson-2026-suv-ltv-injury-severity-meta-analysis.md)
   Table 2; see [sport utility vehicle](../vehicle-type/sport-utility-vehicle.yml). A taller
   front end striking a shorter body nearer the head is the plausible reason. [inference]
+  A child can also be killed by the vehicle that takes them to school. Of 77 school-age
+  pedestrians killed in US school-transport crashes in 2015–2024, 55% were 5 to 10 years old,
+  and 41 were struck by a school bus. [verified] Source:
+  [NHTSA 813 819](../../catalog/nhtsa-813819.md) p. 5, Table 5. In 23 of those 41 the bus was
+  starting in the road or turning. [verified] So at a school-bus stop the threat is not only
+  passing traffic but the bus moving off past a child near it. [inference] See
+  [school bus](../vehicle-type/school-bus.yml). The counts hold no exposure and do not record
+  where the child stood. [verified]
   Where the child walks is not where the road network says. Scottish children aged 10–11,
   GPS-tracked on the walk to school, kept on average 47.3% of their track within 20 m of the
   road-network shortest path, which averaged 0.95 km against 0.76 km walked. [verified] Source:
@@ -67,6 +75,10 @@ links:
   - target: ../behavior/child-school-route-choice.yml
     relationship: related-to
   - target: ../../catalog/shin-2026-children-school-routes-routing-engines.md
+    relationship: cites
+  - target: ../vehicle-type/school-bus.yml
+    relationship: related-to
+  - target: ../../catalog/nhtsa-813819.md
     relationship: cites
   - target: ../road-user-type.ont.yml
     relationship: instance-of
