@@ -485,7 +485,8 @@ Sorted by: kind, then alphabetically.
 | [full-size-pickup.yml](vehicle-type/full-size-pickup.yml) | vehicle-type | Full-size pickup truck | 5 | 4v / 1i / 1o | — | 34 |
 | [light-goods-vehicle.yml](vehicle-type/light-goods-vehicle.yml) | vehicle-type | Light goods vehicle (van) | 8 | 4v / 8i / 3o | — | 50 |
 | [mobility-scooter.yml](vehicle-type/mobility-scooter.yml) | vehicle-type | Mobility scooter | 6 | 9v / 3i / 1o | — | 43 |
-| [motorized-two-wheeler.yml](vehicle-type/motorized-two-wheeler.yml) | vehicle-type | Motorized two-wheeler (motorcycle, scooter, moped) | 3 | 5v / 5i / 2o | — | 30 |
+| [motorized-three-wheeler.yml](vehicle-type/motorized-three-wheeler.yml) | vehicle-type | Motorized three-wheeler (auto-rickshaw, tuk-tuk) | 10 | 10v / 4i / 2o | 4v / 3i / 0o | 68 |
+| [motorized-two-wheeler.yml](vehicle-type/motorized-two-wheeler.yml) | vehicle-type | Motorized two-wheeler (motorcycle, scooter, moped) | 5 | 6v / 5i / 3o | 1v / 0i / 0o | 42 |
 | [passenger-car.yml](vehicle-type/passenger-car.yml) | vehicle-type | Passenger car | 6 | 3v / 4i / 0o | 0v / 1i / 0o | 40 |
 | [pedelec.yml](vehicle-type/pedelec.yml) | vehicle-type | Pedelec (pedal-assist e-bike) | 3 | 1v / 5i / 1o | — | 23 |
 | [school-bus.yml](vehicle-type/school-bus.yml) | vehicle-type | School bus | 6 | 13v / 10i / 2o | — | 59 |

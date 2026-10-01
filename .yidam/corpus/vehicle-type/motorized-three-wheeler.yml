@@ -1,0 +1,68 @@
+class: vehicle-type
+label: Motorized three-wheeler (auto-rickshaw, tuk-tuk)
+description: |
+  A small three-wheeled motor vehicle that carries a few passengers or goods for hire, known
+  as an autorickshaw, tuk-tuk, qing-qi or ching-chi. In Pakistan it serves "short-distance
+  commuting and small-scale products delivery" for people on low incomes. [verified] Source:
+  [Ur Rehman et al. 2025](../../catalog/ur-rehman-2025-rawalpindi-rickshaw-motorcycle-crashes.md),
+  Introduction. It sits between the [motorized two-wheeler](motorized-two-wheeler.yml) and the
+  [passenger car](passenger-car.yml): wider and steadier than the first, lighter and less
+  enclosed than the second. [inference] Like a [taxi](taxi-or-private-hire-car.yml), it
+  is driven for hire. [inference]
+
+  **In the traffic stream.** On a six-lane arterial in Patna, motorized three-wheelers, mainly
+  auto-rickshaws, were 191 of 723 vehicles passing three mid-block crossings, about a quarter.
+  [verified] Pedestrians crossing in front of one kept a safety margin 0.897 s smaller than
+  in front of a truck or bus at the same gap and speeds, close to the 0.964 s for
+  two-wheelers. [verified] Source: [Suman et al. 2026](../../catalog/suman-2026.md), Tables 3
+  and 9; see [that finding](../finding/suman-2026-patna-safety-margin.yml). So for a crossing
+  pedestrian it behaves more like a two-wheeler than like a car. [inference]
+
+  **Crashes with motorcycles.** In Rawalpindi in 2019–2021, the rescue service recorded 1,241
+  crashes in which a three-wheeled rickshaw hit a motorcycle. [verified] The rickshaw driver
+  was badly hurt in 281 (22.65%) and not hurt in 220 (17.72%). [verified] 1,066 (85.89%) were
+  put down to over speeding. [verified] Source: Ur Rehman et al. 2025, Table 2. Over speeding
+  raised the probability of major injury by 0.0371. [verified] Source: Table 3. The data
+  cover only the rickshaw driver's injuries, not the motorcyclist's. [verified] Source:
+  Conclusions. So they say nothing yet about how dangerous these vehicles are to the riders
+  they hit. [inference]
+
+  **How protective it is, unresolved.** The same paper calls these vehicles of "low
+  crashworthiness", lacking "airbags and seatbelts", and then credits their "enclosed metal
+  frames" for lowering the driver's injuries. [verified] Source: Introduction; Roadway
+  characteristics. It pictures two types, ching-chi and autorickshaws, and its data do not
+  say which type crashed. [verified] Source: the catalog entry's defects. With no
+  exposure in any source read, its crash risk per trip or per kilometre is [open]. No source
+  read gives its mass, length or front height, so all are left unset. [open]
+properties: {}
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: carries
+    claim_tag: inference
+  - target: motorized-two-wheeler.yml
+    relationship: related-to
+    claim_tag: verified
+    source: suman-2026
+  - target: ../road-user-type/motorcyclist.yml
+    relationship: related-to
+    claim_tag: verified
+    source: ur-rehman-2025-rawalpindi-rickshaw-motorcycle-crashes
+  - target: taxi-or-private-hire-car.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: passenger-car.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../demand-profile/indian-arterial-mixed-traffic.yml
+    relationship: related-to
+    claim_tag: verified
+    source: suman-2026
+  - target: ../finding/suman-2026-patna-safety-margin.yml
+    relationship: related-to
+    claim_tag: verified
+  - target: ../../catalog/ur-rehman-2025-rawalpindi-rickshaw-motorcycle-crashes.md
+    relationship: cites
+  - target: ../../catalog/suman-2026.md
+    relationship: cites
+  - target: ../vehicle-type.ont.yml
+    relationship: instance-of
