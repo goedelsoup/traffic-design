@@ -340,7 +340,7 @@ Sorted by: kind, then alphabetically.
 | [time-to-collision.yml](performance-measure/time-to-collision.yml) | performance-measure | Time-to-collision | 5 | 5v / 2i / 0o | 0v / 1i / 0o | 41 |
 | [velocity-standard-deviation.yml](performance-measure/velocity-standard-deviation.yml) | performance-measure | Velocity standard deviation across vehicles | 3 | 2v / 1i / 0o | — | 21 |
 | [volume-to-capacity-ratio.yml](performance-measure/volume-to-capacity-ratio.yml) | performance-measure | Volume-to-capacity ratio | 3 | 3v / 1i / 0o | 0v / 1i / 0o | 23 |
-| [child-pedestrian.yml](road-user-type/child-pedestrian.yml) | road-user-type | Child pedestrian | 5 | 9v / 4i / 2o | 0v / 1i / 0o | 49 |
+| [child-pedestrian.yml](road-user-type/child-pedestrian.yml) | road-user-type | Child pedestrian | 7 | 10v / 5i / 2o | 0v / 1i / 0o | 61 |
 | [cyclist.yml](road-user-type/cyclist.yml) | road-user-type | Cyclist | 8 | 8v / 6i / 1o | — | 68 |
 | [driver.yml](road-user-type/driver.yml) | road-user-type | Driver | 6 | 2v / 3i / 0o | 1v / 0i / 0o | 32 |
 | [e-bike-rider.yml](road-user-type/e-bike-rider.yml) | road-user-type | E-bike rider | 5 | 12v / 9i / 6o | — | 70 |
@@ -375,6 +375,7 @@ Sorted by: kind, then alphabetically.
 | [motorized-two-wheeler.yml](vehicle-type/motorized-two-wheeler.yml) | vehicle-type | Motorized two-wheeler (motorcycle, scooter, moped) | 3 | 5v / 5i / 2o | — | 30 |
 | [passenger-car.yml](vehicle-type/passenger-car.yml) | vehicle-type | Passenger car | 6 | 3v / 4i / 0o | 0v / 1i / 0o | 40 |
 | [pedelec.yml](vehicle-type/pedelec.yml) | vehicle-type | Pedelec (pedal-assist e-bike) | 3 | 1v / 5i / 1o | — | 23 |
+| [sport-utility-vehicle.yml](vehicle-type/sport-utility-vehicle.yml) | vehicle-type | Sport utility vehicle | 7 | 10v / 3i / 2o | 0v / 1i / 0o | 55 |
 | [tractor-semitrailer.yml](vehicle-type/tractor-semitrailer.yml) | vehicle-type | Tractor-semitrailer (combination truck) | 4 | 12v / 6i / 1o | — | 51 |
 | [tram.yml](vehicle-type/tram.yml) | vehicle-type | Tram | 3 | 12v / 5i / 1o | 0v / 1i / 0o | 44 |
 <!-- /REGEN -->

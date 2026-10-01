@@ -1,0 +1,55 @@
+class: vehicle-type
+label: Sport utility vehicle
+description: |
+  A sport utility vehicle (SUV) is a passenger vehicle that is taller, wider and heavier than a
+  sedan or hatchback. Crash studies often group it with pickups and small vans as a "light truck
+  vehicle". [verified] No international legal definition of an SUV exists, and most crash
+  studies do not say how they drew the line. [verified] Source:
+  [Robinson et al. 2026](../../catalog/robinson-2026-suv-ltv-injury-severity-meta-analysis.md),
+  Introduction and Discussion. So this node is a class of vehicles, not a model, and its
+  `mass`, `length` and `front_height` are left unset. [open]
+  The meta-analysis pooled 24 real-world crash studies with 682,509 pedestrian and cyclist
+  victims. Being struck by an SUV or light truck rather than a passenger car raised the odds of
+  death by 44% for adult or all-age samples (OR 1.44, 95% CI 1.33–1.56). The rise was 82% for
+  children (OR 1.82, 1.57–2.11). The odds of being killed or seriously injured (KSI) rose by 24%
+  and 28%. [verified] Source: Table 2. Child pedestrians showed the largest effect, with a fatal
+  OR of 1.93 (1.80–2.06). In two US datasets, children aged 0–9 had a fatal OR of 2.30
+  (2.09–2.53). [verified] Source: Table 2 and Results.
+  The authors found no evidence of heterogeneity between studies that used SUVs and studies
+  that used the wider light-truck class. [verified] Source: Results. So the SUV result and the pickup result in
+  [full-size pickup](full-size-pickup.yml) look like one effect. [inference] Only 3% of victims
+  died, so the fatal odds ratios approximate risk ratios. Among KSI outcomes, where 21% of
+  victims fell, the odds ratios overstate the risk ratios. [inference]
+  The likely mechanism is front-end geometry, not size alone. A taller, blunter front strikes
+  the victim higher on the body and throws them forward rather than carrying them on the hood.
+  [verified] Source: Robinson et al., Introduction, citing earlier work. This matches the hood
+  leading-edge result in
+  [Hu, Monfort and Cicchino](../finding/hu-2023-front-end-height-fatality.yml). [inference]
+  The evidence has three limits:
+  - 44 of 55 contrasts are from the USA and 48 are crude. [verified]
+  - It covers only how bad a crash is for the person struck, not how often SUVs strike people.
+    [verified]
+  - The 45% SUV share of US crashes is an observed figure; the 20% European share is the
+    authors' assumption. [verified]
+  With those shares, the authors attribute 17% of adult and 27% of child pedestrian and cyclist
+  deaths in US car crashes to SUVs, against about 8% and 14% in Europe. [verified] Source:
+  Table 3. For a design whose fleet mix is known, the useful quantity is the change in
+  [pedestrian fatality risk](../performance-measure/pedestrian-fatality-risk.yml) per crash,
+  not crash frequency. How a local SUV share changes the expected harm at a given crossing is
+  [open].
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: carries
+  - target: full-size-pickup.yml
+    relationship: related-to
+  - target: passenger-car.yml
+    relationship: related-to
+  - target: ../finding/hu-2023-front-end-height-fatality.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../performance-measure/pedestrian-fatality-risk.yml
+    relationship: related-to
+  - target: ../../catalog/robinson-2026-suv-ltv-injury-severity-meta-analysis.md
+    relationship: cites
+  - target: ../vehicle-type.ont.yml
+    relationship: instance-of

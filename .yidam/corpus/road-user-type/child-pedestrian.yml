@@ -33,6 +33,14 @@ description: |
   parks in summer; how the same behaviour runs on the school run, when timing is tighter, is
   [open]. Their protection in a crash is not covered by adult injury curves; see
   [a school-zone crossing](../scenario/school-zone-camera-crossing.yml).
+  The vehicle that strikes a child matters more than it does for an adult. In pooled crash
+  data, being struck by an SUV or light truck rather than a passenger car raised a child
+  pedestrian's odds of death by 93% (OR 1.93, 95% CI 1.80–2.06). For adult or all-age samples
+  the rise was 42% (OR 1.42), and the age difference was significant (p<0.001). Among
+  children aged 0–9 in two US datasets the fatal OR was 2.30. [verified] Source:
+  [Robinson et al. 2026](../../catalog/robinson-2026-suv-ltv-injury-severity-meta-analysis.md)
+  Table 2; see [sport utility vehicle](../vehicle-type/sport-utility-vehicle.yml). A taller
+  front end striking a shorter body nearer the head is the plausible reason. [inference]
 properties:
   protection: unprotected
 links:
@@ -44,6 +52,10 @@ links:
   - target: ../../catalog/cloutier-2022-child-pedestrian-compliance.md
     relationship: cites
   - target: ../../catalog/dft-2019-traffic-signs-manual-chapter-6.md
+    relationship: cites
+  - target: ../vehicle-type/sport-utility-vehicle.yml
+    relationship: related-to
+  - target: ../../catalog/robinson-2026-suv-ltv-injury-severity-meta-analysis.md
     relationship: cites
   - target: ../road-user-type.ont.yml
     relationship: instance-of
