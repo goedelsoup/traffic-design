@@ -1,0 +1,51 @@
+class: facility
+label: Freeway weaving section
+description: |
+  A stretch of motorway where an entry ramp joins and an exit ramp leaves close together, so
+  that entering vehicles must move across to the through lanes while leaving vehicles move the
+  other way, within the same short length. [inference] The two streams cross paths by
+  changing lanes. The weaving length is the distance they have to do it in. [inference] It is
+  a bottleneck set by a task, where a lane drop is a bottleneck set by width. See
+  [freeway lane drop](freeway-lane-drop.yml). [inference]
+
+  **What one drone study saw.** Video of seven weaving sections in China gave 12,707 complete
+  trajectories. The sections were 200 to 630 m long, each with three mainline lanes.
+  [verified] Source: [Yuan et al. 2025](../../catalog/yuan-2025-weaving-driving-style-drone.md)
+  Table 1. Vehicles were sorted by speed and acceleration into aggressive (23.5%), moderate
+  (58.9%) and conservative (17.6%) driving. [verified] The mix differed sharply between
+  sites. At one 200 m section, 65.7% of vehicles drove aggressively. At the 500 m and 630 m
+  sections, under 2% did, and about two thirds drove conservatively. [verified] Source:
+  Table 3. Merging vehicles drove aggressively more often than through vehicles, at 32.8%
+  against 18.2%. [verified] Source: Table 4.
+
+  **Does length matter?** The authors suggest 300 m as a possible turning point. Below it,
+  one style tended to dominate. [verified] The two longer sites differed from the five
+  shorter ones only at p = 0.088, and the authors call the 300 m point preliminary.
+  [verified] Source: Table 5 and the limitations. The two longer sites also had the lowest
+  design speed, 80 km/h, and under 3% heavy vehicles. Three of the shorter sites were
+  designed for 100 to 120 km/h, with 18 to 21% heavy vehicles. [verified] Source: Table 1.
+  So the calmer driving at long sections may come from length, lower speed or fewer lorries.
+  This study cannot tell them apart. [inference] The paper says AASHTO has recommended about
+  300 m between successive ramps. [verified] That guidance was not read here and is [open].
+
+  **What it leaves open.** The study counted no conflicts or crashes. [verified] Source: the
+  catalog entry's defects. Driving style was measured inside the section, so a site that
+  forces many lane changes will look more aggressive by that measure alone. [inference]
+  How weaving length, the share of vehicles weaving and lane balance set capacity and crash
+  risk is [open] in this corpus. Night, rain and other countries were outside the data.
+  [verified]
+properties:
+  facility_type: segment
+links:
+  - target: ../design-element/travel-lane.yml
+    relationship: composed-of
+  - target: freeway-lane-drop.yml
+    relationship: related-to
+  - target: ../behavior/speed-choice.yml
+    relationship: related-to
+  - target: ../road-user-type/driver.yml
+    relationship: related-to
+  - target: ../../catalog/yuan-2025-weaving-driving-style-drone.md
+    relationship: cites
+  - target: ../facility.ont.yml
+    relationship: instance-of
