@@ -1,0 +1,9 @@
+format_version: 1
+phase: wheelchair-pedestrian-mortality
+type: Investigation
+input:
+  commit: abe30607a12b6ac335143a81de1cf75aa2195d0d
+  manifest_sha256: 9edde998ad670c6c1b017b283e4cf5f7d394d1bcd45b2792cafe8c87043be093
+  config_sha256: d7049a4b9d98a8d0cf843310fd7becc0202d354b4c69ceccc7f8dedbb0e1e41b
+  kuten: inquiry
+  kuten_revision: 2
