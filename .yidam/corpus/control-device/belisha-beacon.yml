@@ -1,0 +1,58 @@
+class: control-device
+label: Belisha beacon (flashing yellow globe at a Zebra crossing)
+description: |
+  A flashing yellow globe on a black-and-white banded post at each end of a Zebra crossing. It
+  tells drivers that a crossing with pedestrian priority is there; it does not tell them
+  whether anyone is waiting. [inference]
+  In Great Britain it is Diagram 4007, a "Yellow or fluorescent yellow globe to indicate
+  presence of a Parallel, or Zebra crossing". [verified] "A globe must be internally
+  illuminated by a flashing light" unless steady light is authorised in writing, and the post
+  "must be coloured in alternate black and white bands with the lowest band being coloured
+  black". [verified] The globe may carry "a backing board or other device designed to improve
+  the conspicuousness of the globe", or "a light to illuminate the crossing". [verified]
+  Source: [TSRGD 2016 Schedule 14](../../catalog/tsrgd-2016-schedule-14-pedestrian-crossings.md)
+  Part 2 item 27; Part 4 para 13.
+  So the regulations treat it as a device for being seen, and they allow a separate light to
+  make the pedestrian seen. [inference] That is the same split as at the
+  [rectangular rapid flashing beacon](rectangular-rapid-flashing-beacon.yml), whose flashing
+  lights do not illuminate the pedestrian. [inference]
+  It is not always required. A yellow globe "is not required" at a Zebra or Parallel crossing
+  "which only crosses a cycle track". [verified] Source: Schedule 14 Part 1 para 25(3). A Zebra
+  crossing across a minor road in Wales near a junction with a major road also needs no
+  globe, where both roads have speed limits of 20 mph or lower. [verified] Source: para 25A.
+  So the regulations drop the beacon where speeds are low and the crossing sits at a junction
+  mouth. [inference] Whether drivers yield less at those crossings is [open].
+  Police records give no beacon field, but they do separate Zebra crossings from signalled
+  ones. Across Great Britain in 2021–2025, 30.2% of pedestrian casualties at Zebra crossings
+  were in darkness, against 31.8% at pedestrian light crossings and 27.2% where there was no
+  crossing facility within 50 m. [verified] Of pedestrians hurt at Zebra crossings, 23.4% in
+  daylight and 28.9% in darkness were killed or seriously injured. At light crossings the
+  shares were 32.0% and 42.2%. [verified] On 30 mph roads alone they were 23.8% and 30.8% at
+  Zebras, and 31.7% and 41.6% at light crossings. [verified] Source:
+  [STATS19 crossing type and darkness](../../catalog/dft-stats19-2021-2025-crossing-type-darkness.md).
+  So darkness raised the serious share at Zebras by a factor of about 1.24, against about 1.32
+  at light crossings. [inference] Zebras are also more often on 20 mph roads: about 38% of
+  their pedestrian casualties against about 23% at light crossings. [inference] That mix
+  rather than the beacon may explain the lower severity. [inference] None of this measures
+  the beacon itself, since Zebras other than the exempt ones are meant to have one, and the files have
+  no count of crossings by day or by night. [inference] Whether a flashing globe adds anything
+  at night that a lit crossing would not is [open].
+properties:
+  device_kind: beacon
+  modality: visual
+links:
+  - target: ../control-scheme/pedestrian-priority-at-uncontrolled-crosswalk.yml
+    relationship: communicates
+    claim_tag: inference
+  - target: ../../catalog/tsrgd-2016-schedule-14-pedestrian-crossings.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-crossing-type-darkness.md
+    relationship: cites
+  - target: rectangular-rapid-flashing-beacon.yml
+    relationship: related-to
+  - target: ../context/darkness.yml
+    relationship: related-to
+  - target: ../facility/uncontrolled-pedestrian-crossing.yml
+    relationship: related-to
+  - target: ../control-device.ont.yml
+    relationship: instance-of

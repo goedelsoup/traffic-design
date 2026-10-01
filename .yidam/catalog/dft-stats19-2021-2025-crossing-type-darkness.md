@@ -1,0 +1,66 @@
+---
+name: "Department for Transport — road safety open data (STATS19), collision and casualty files 2021–2025, pedestrian casualties by crossing facility and light conditions"
+description: "Police-recorded pedestrian casualties in Great Britain, 2021–2025, in collisions coded at a Zebra crossing, a pedestrian light crossing, a pedestrian phase at a traffic signal, a central refuge, or no crossing facility within 50 m; split by daylight and darkness and by severity."
+type: dataset
+obtained: true
+retrieved: 2026-10-01
+location:
+  - kind: url
+    value: https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-collision-last-5-years.csv
+    description: collision file, last 5 years, as read
+  - kind: url
+    value: https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-casualty-last-5-years.csv
+    description: casualty file, last 5 years, as read
+  - kind: url
+    value: https://assets.publishing.service.gov.uk/media/6ab2a71d997a4b2950cced58/dft-road-casualty-statistics-road-safety-open-dataset-data-guide-2025.xlsx
+    description: open dataset data guide 2025 (code lists), as read
+  - kind: url
+    value: https://www.gov.uk/government/statistical-data-sets/road-safety-open-data
+    description: gov.uk statistical data set page
+---
+
+Department for Transport, *Road safety open data*, the collision and casualty files for the
+last 5 years; the same release as
+[crashes in high winds](dft-stats19-2021-2025-high-winds.md).
+
+**What was read:** every collision row's `pedestrian_crossing`, `light_conditions` and
+`speed_limit`; every casualty row's `casualty_class` and `casualty_severity`. Pedestrians are
+casualty class 3. Counts are by this catalog's own tally.
+
+Code labels, from the data guide, sheet 1: crossing 13 "Zebra crossing"; 14 "Pedestrian light
+crossing (pelican or puffin or toucan or similar)"; 15 "Pedestrian phase at traffic signal";
+17 "Central refuge - no other controls"; 0 "No physical crossing facility within 50m". The
+guide marks this field "New field added with the 2024 data - data collected in or converted to
+the 2024 STATS19 specification". Light 1 "Daylight"; darkness is codes 4 "Darkness - lights
+lit", 5 "Darkness - lights unlit", 6 "Darkness - no lighting" and 7 "Darkness - lighting
+unknown". Killed or seriously injured (KSI) is casualty severity 1 or 2.
+
+| Crossing code | Daylight casualties | KSI | Darkness casualties | KSI | Darkness share |
+|---|---:|---:|---:|---:|---:|
+| 13 Zebra | 5,546 | 1,295 (23.4%) | 2,405 | 696 (28.9%) | 30.2% |
+| 14 Light crossing | 6,743 | 2,156 (32.0%) | 3,137 | 1,325 (42.2%) | 31.8% |
+| 15 Phase at signal | 5,331 | 1,623 (30.4%) | 2,815 | 1,122 (39.9%) | 34.6% |
+| 17 Central refuge | 2,668 | 895 (33.5%) | 1,019 | 410 (40.2%) | 27.6% |
+| 0 None within 50 m | 42,404 | 11,875 (28.0%) | 15,835 | 6,088 (38.4%) | 27.2% |
+
+One code 14 casualty had light conditions missing. Pedestrians killed at Zebra crossings: 31
+in daylight, 32 in darkness; at light crossings 104 and 108.
+
+- **Speed limit of the Zebra and light-crossing casualties:** Zebra, 20 mph 3,012, 30 mph
+  4,837, 40 mph 89, higher 13; light crossing, 20 mph 2,261, 30 mph 6,896, 40 mph 653,
+  higher 71.
+- **On 30 mph roads only:** Zebra, daylight 3,381 with 803 KSI (23.8%), darkness 1,456 with
+  448 (30.8%); light crossing, daylight 4,737 with 1,502 (31.7%), darkness 2,158 with 898
+  (41.6%).
+
+## Defects noticed
+
+- **No beacon field.** The files say a crossing was a Zebra, not whether its globes were lit,
+  working or present; Zebras exempt from globes are counted with the rest.
+- **Converted codes.** For 2021–2023 the crossing field is converted from the older
+  `pedestrian_crossing_physical_facilities_historic` field rather than collected under the
+  2024 specification.
+- **No exposure.** There is no count of pedestrians crossing in daylight or darkness, so the
+  darkness share is the make-up of casualties, not a rate.
+- **Severity is the police record.** The KSI split uses `casualty_severity`, not the adjusted
+  severity columns.
