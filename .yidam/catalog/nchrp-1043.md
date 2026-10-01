@@ -1,0 +1,103 @@
+---
+name: NCHRP Research Report 1043 — Guide for Roundabouts (2023)
+description: "The current US roundabout guide, superseding NCHRP Report 672; Chapter 7 (conflict points, crash types, conversion CMFs), Chapter 9 §9.2–9.4 (speed targets, fastest paths), Exhibit 2.2, §2.4.2 and §12.2.1 read."
+type: report
+obtained: true
+retrieved: 2026-09-30
+location:
+  - kind: url
+    value: https://doi.org/10.17226/27069
+    description: DOI, from the PDF's title page
+  - kind: url
+    value: https://nap.nationalacademies.org/27069
+    description: National Academies Press landing page, as printed on the PDF's cover sheet
+  - kind: url
+    value: https://portal.ct.gov/dmv/-/media/dot/highway-design/roundabout/guide-for-roundabouts-nchrp-research-report-1043.pdf
+    description: the full 429-page PDF as downloaded (Connecticut DOT copy of the NAP PDF, cover sheet included)
+---
+
+National Academies of Sciences, Engineering, and Medicine. 2023. *Guide for Roundabouts*.
+NCHRP Research Report 1043. Washington, DC: The National Academies Press.
+https://doi.org/10.17226/27069. ISBN 978-0-309-69840-5. Prepared by Kittelson & Associates,
+Sunrise Transportation Strategies, Texas A&M Transportation Institute, Kimley-Horn and
+Associates, and Accessible Design for the Blind. Bibliographic details are from the PDF's cover
+sheet and title page.
+
+Much of what was read is secondary: the guide adapts results from the HSM, from Gross, Persaud
+and Lyon (FHWA-SA-10-032), from NCHRP Reports 572, 672 and 888, and from Steyn et al.
+(FHWA-SA-15-072). None of those primaries was read. Persaud et al. 2001 (TRR 1751,
+doi 10.3141/1751-01) and Retting et al. 2001 (AJPH 91(4):628–631, PMC1446639) were sought. The
+PMC PDF route returned an HTML challenge page, as for Jacobsen 2003, and neither was read.
+
+**What was read:**
+- **Foreword** (by Amir N. Hanna, unnumbered page): the report "supersedes NCHRP Report 672: Roundabouts: An Informational
+  Guide—Second Edition".
+- **Definition** (§1, p.1-1): "entering traffic must yield to circulating traffic".
+  Roundabouts "are designed to control motor vehicle speeds throughout the roundabout,
+  typically 15 mph to 25 mph (24 km/h to 40 km/h)".
+- **Features** (Exhibit 2.2, p.2-3):
+  - "The central island is the center of a roundabout around which traffic circulates."
+  - A splitter island "forms part of the geometry to slow entering traffic".
+  - "5. Yield at entry: Entering vehicles must yield to any circulating traffic coming from
+    the left before entering the circulatory roadway."
+- **Priority** (§2.4.2, p.2-17): "Roundabouts treat all entering movements with equal priority
+  … Each approach must yield to circulating traffic, regardless of whether the approach is a
+  local street or major arterial."
+- **Conflict points** (§7.2.1, pp.7-4 to 7-6).
+  - A four-leg single-lane stop-controlled or signalized intersection "has been traditionally
+    described as having 32 conflict points for motor vehicles: 16 crossing, 8 merging, and 8
+    diverging".
+  - At a single-lane four-leg roundabout, "The 16 crossing conflicts and 8 merging conflicts
+    for motor vehicles reduce to 4 crossing or merging conflicts with similar velocities …
+    the central island eliminates the more severe crossing conflicts for left-turning
+    vehicles", and "The 8 diverging conflicts reduce to 4".
+  - Exhibit 7.4 totals them as 32 against 8.
+  - "Lower relative velocities result in less severe crashes. Empirical data from multiple
+    studies … confirm … up to an 87 percent reduction in injury crashes compared with two-way
+    stop-control intersections and 78 percent compared with signalized intersections (1, 2, 6,
+    7)."
+- **Pedestrian conflict points** (Exhibit 7.11, p.7-12). "Total vehicle–pedestrian conflict
+  points": 24 at TWSC, AWSC and signalized intersections, and 8 at a roundabout. The
+  signalized count assumes protected major-street left turns.
+- **Crash types** (Exhibit 7.12, p.7-14; adapted from NCHRP Research Report 888).
+  - Single-vehicle crashes "account for 33.4 percent of fatal and injury crashes, which is
+    higher than the accompanying 23.1 percent share of PDO crashes".
+  - Fixed-object crashes are 171 (17.9%) of 954 fatal and injury crashes.
+  - Fatal and injury crashes were observed at 321 roundabouts.
+- **Fatal crashes** (§7.3.1, p.7-14). The source is a review of the 46 US roundabout fatal
+  crashes from 2005 to 2013: "Eighty-five (85) percent of fatal crashes at roundabouts
+  involved a vehicle striking a fixed object (76 percent were vehicles hitting the curb)."
+- **Pedestrians and bicyclists** (§7.3.2 and Exhibit 7.14, p.7-15). The prose and the
+  exhibit disagree.
+  - The prose says the shares are "0.4 percent for bicyclists and 1.1 percent for
+    pedestrians".
+  - Exhibit 7.14 gives bicyclist 74 (1.1%) and pedestrian 25 (0.4%), of 6,771 crashes at 355
+    sites.
+  - The counts in the exhibit fit its own percentages, so the prose appears to have swapped
+    them.
+- **Conversion CMFs** (§7.4 and Exhibit 7.15, p.7-16). Rows are setting, then all crashes
+  and injury crashes.
+  - TWSC to a single-lane or two-lane roundabout, All: 0.56 and 0.18 (HSM).
+  - AWSC to a single-lane or two-lane roundabout, All: 1.03, injury NA (HSM). The prose says
+    "For the conversions from AWSC, there is no apparent safety performance effect."
+  - Signalized to a single-lane or two-lane roundabout:
+    - All: 0.52 and 0.22 (HSM); 0.79 and 0.34 (Gross et al.).
+    - Urban: 0.99 and 0.40 (HSM); 1.15 and 0.45 (Gross et al.).
+    - Suburban: 0.58 and 0.26 (Gross et al.).
+    - 4-approach: 0.76 and 0.34; 3-approach: 1.07 and 0.37 (both Gross et al.).
+  - Signalized to a single-lane roundabout, All: 0.74 and 0.45 (Gross et al.).
+  - The prose says "The safety benefit is greater for single-lane roundabouts than for
+    two-lane configurations".
+- **Design speeds** (Exhibit 9.2, p.9-4): "Design for target vehicular speeds (e.g., 15 mph to
+  25 mph [25 km/h to 40 km/h]) throughout the roundabout, with maximum entering design speeds
+  of 25 mph to 30 mph (40 km/h to 48 km/h), depending on lane configuration."
+- **Entry path radius** (§9.4, p.9-6).
+  - "Low speed on entry reduces crash frequency and severity".
+  - Maximum recommended entering design speeds are 25 mph (40 km/h) at single-lane
+    roundabouts, which "results in an R1 value of approximately 175 ft (52 m)" at e = +0.02.
+  - At multilane entries the maximum is 30 mph (48 km/h), an R1 of "approximately 280 ft
+    (85 m)".
+- **Fastest paths** (§9.4.1, p.9-6). Fastest-path speeds "are higher than the average speeds
+  exhibited at a roundabout". NCHRP Report 572 "documented that fastest paths can reasonably
+  represent anticipated 85th-percentile speeds for free-flowing vehicles".
+- **Yield sign** (§12.2.1, p.12-3): the "yield sign (R1-2) at the roundabout entrance".
