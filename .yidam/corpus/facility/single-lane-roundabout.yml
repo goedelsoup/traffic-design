@@ -20,6 +20,14 @@ description: |
   [Harris et al. 2013](../../catalog/harris-2013.md) Abstract and Table 1. That result is
   for the small circle, not for this form. What a full single-lane roundabout does for
   cyclists is not settled by the sources held. [open]
+  One lane per entry also caps what the form carries. A five-arm single-lane roundabout 43 m
+  across, with 2550 vehicles in its morning peak hour, had two arms at level of service F by
+  the Slovak capacity method. [verified] The longest 95th-percentile queue was 312.4 m.
+  [verified] Source: [Čulík et al. 2025](../../catalog/culik-2025-turbo-roundabout-conversion.md)
+  §2.1, §3.1, §3.5 and Table 6. The authors' remedy was a
+  [turbo roundabout](turbo-roundabout.yml), not a plain two-lane ring. [verified] Simulated delay
+  at the same site fell on every arm after that change, but only in a model; it was not
+  built. [verified]
 properties:
   facility_type: roundabout
   leg_count: 4
@@ -36,5 +44,9 @@ links:
     relationship: cites
   - target: ../../catalog/harris-2013.md
     relationship: cites
+  - target: ../../catalog/culik-2025-turbo-roundabout-conversion.md
+    relationship: cites
+  - target: turbo-roundabout.yml
+    relationship: related-to
   - target: ../facility.ont.yml
     relationship: instance-of
