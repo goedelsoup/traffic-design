@@ -1,0 +1,43 @@
+class: interaction
+label: Trail user crossing a street at a trail junction
+description: |
+  A pedestrian or cyclist on an off-road trail crossing a through street where the trail
+  meets it, against drivers who have no signal to stop. [inference] Cyclists cross in the
+  marked crosswalk at riding speed, which a rule written for pedestrians at the kerb may not
+  fit. [inference]
+  At nine crossings of a New Orleans greenway, all on 35 mph streets with medians, crosswalk
+  markings, yield signs and push-button rectangular rapid flashing beacons, observers recorded
+  861 cyclists and 318 pedestrians. [verified] Source:
+  [Anderson et al. 2019](../../catalog/anderson-2019-greenway-crossings.md) §2.1, §3,
+  Table 1. Cyclists pressed the beacon in 10.5% and 15.5% of crossings on the two days, and
+  pedestrians in 22.8% and 22.2%. [verified] Source: §3. Without the beacon, 6.63% of cyclist
+  crossings and 9.14% of pedestrian crossings were unsafe: begun without regard for traffic,
+  or halted part-way. [verified] Source: §2.2, Table 2. So on the trail the beacon is mostly
+  not used, and the crossing is mostly the plain marked one. [inference]
+  Pressing the beacon was not followed by more drivers stopping. For pedestrians the odds that
+  some vehicle in a lane failed to stop were unchanged (OR 1.04, 0.37–2.91). For cyclists they
+  were five times higher (OR 5.12, 2.86–9.16). [verified] Source: Table 4. The authors suggest
+  cyclists press only when traffic is too heavy to cross without stopping. [verified] Source:
+  §4. So the cyclist OR is likely to reflect when they press, not what the beacon does to
+  drivers. [inference] Among surveyed users, 53.8% of cyclists and 24.1% of pedestrians
+  reported a past crossing where a car forced evasive action. [verified] Source: Table 3.
+  There were no before-installation data, so whether the beacons changed anything at all here
+  is [open].
+properties:
+  interaction_type: crossing
+  is_conflict: depends
+links:
+  - target: ../maneuver/crosswalk-crossing.yml
+    relationship: between
+    claim_tag: inference
+  - target: ../design-element/marked-crosswalk.yml
+    relationship: located-at
+    claim_tag: verified
+    source: anderson-2019-greenway-crossings
+  - target: ../design-element/median-refuge-island.yml
+    relationship: located-at
+    claim_tag: inference
+  - target: ../../catalog/anderson-2019-greenway-crossings.md
+    relationship: cites
+  - target: ../interaction.ont.yml
+    relationship: instance-of
