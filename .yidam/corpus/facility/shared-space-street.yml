@@ -1,0 +1,44 @@
+class: facility
+label: Shared-space street
+description: |
+  An urban street rebuilt so that kerbs, barriers and formal priority give way to one level
+  surface that people on foot and in vehicles share. UK guidance defines it as a street
+  "designed to improve pedestrian movement and comfort by reducing the dominance of motor
+  vehicles and enabling all users to share the space". [verified] Source:
+  [Kaparias et al. 2013](../../catalog/kaparias-2013-exhibition-road-conflicts.md) p. 2,
+  citing guidance not read. In practice such streets are still split into a traffic zone and
+  a pedestrian zone, and vehicles rarely exceed walking pace outside the traffic zone.
+  [verified] Source: §3.1. So the sharing is concentrated where pedestrians cross the
+  traffic zone. [inference]
+  On Exhibition Road in London, a dual carriageway rebuilt as a single surface, video at five
+  locations gave 128 pedestrian–vehicle conflicts in 25 hours before and 104 in 25 hours
+  after. Crossing pedestrians rose from 2,735 to 3,898 an hour summed over the locations.
+  [verified] Source: Table 3. Conflicts per 1,000 crossing pedestrians fell from 9.36 to
+  5.34. Most of the fall was in slight conflicts (7.53 to 3.90). Serious ones went from 1.82
+  to 1.43 per 1,000. [verified] Source: Table 3c; the serious total is [inference] from its
+  rows.
+  Where the fall happened matters. [inference] The largest drop, 13.88 to 1.49, was where the
+  street became access-only and traffic fell from 538 to 72 vehicles an hour. [verified]
+  Source: Table 3. At the two most shared single-surface locations, the rate rose from 10.20
+  to 18.75 at one and was about level (12.07 to 11.65) at the other. Serious conflicts there
+  went from none to three. [verified] Source: Table 3. So the site-wide gain came from
+  removing traffic and simplifying one crossing, not from sharing as such. [inference]
+  The before video was from a summer holiday and the after video from the first month of
+  the new layout. No statistical test was made. [verified] Source: §4.2. Whether shared space
+  is safer for older or disabled pedestrians, the groups whose concerns the
+  authors cite, is [open]: they were not studied. [verified] Source: §1, §5.
+properties:
+  facility_type: shared-space
+  setting: urban
+links:
+  - target: ../design-element/travel-lane.yml
+    relationship: composed-of
+    claim_tag: inference
+  - target: ../design-element/marked-crosswalk.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: kaparias-2013-exhibition-road-conflicts
+  - target: ../../catalog/kaparias-2013-exhibition-road-conflicts.md
+    relationship: cites
+  - target: ../facility.ont.yml
+    relationship: instance-of
