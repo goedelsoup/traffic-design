@@ -1,0 +1,40 @@
+class: vehicle-type
+label: Tractor-semitrailer (combination truck)
+description: |
+  A truck tractor pulling a semitrailer, the long, heavy vehicle of freeways and freight
+  routes. In the US fleet of the late 1990s, nearly all combination trucks were 13.7 m or
+  longer, and most weighed 27,300 kg or more. [verified] Source:
+  [NCHRP Report 505](../../catalog/nchrp-505.md) p. 18. The report uses a 19.8 m (65 ft)
+  tractor-semitrailer for its clearance-time tables, which is the `length` held here.
+  [verified] The `mass` is the average Interstate tractor-trailer in the eastern US, 54,452 lb
+  (about 24,700 kg); in the West it was 64,775 lb (about 29,380 kg). [verified] Table 30,
+  p. 55; the conversions are [inference]. Those weights come from an older study the report
+  cites, and today's fleet may differ. [inference]
+  It stops and starts differently from a car:
+  - **Braking.** Locking a combination truck's wheels can jackknife it beyond recovery, so
+    it must brake without locking, and conventional brakes use only 55–59% of the available
+    friction. [verified] Pp. 45–47. On a wet road at 60 mph, the report's model gives an
+    empty tractor-trailer 0.16 g with a poor driver, 0.26 g with the best and 0.32 g with
+    antilock brakes, against the 0.35 g the 2001 Green Book assumes for cars. [verified]
+    Table 26, p. 48. With the poor driver the braking distance is about 2.2 times the Green
+    Book's. [inference] Air brakes add a delay of about 0.5 s. [verified] P. 64.
+  - **Sight.** The driver's eye is at about 2.4 m, against 1.08 m for a car. [verified]
+    P. 49. This sees farther over a crest, but not past an obstruction on the inside of a
+    curve. [verified] P. 65.
+  - **Acceleration.** From a stop to 40 mph, a truck with 100 lb/hp averages 1.87 ft/s²
+    (0.57 m/s²) and one with 400 lb/hp 0.71 ft/s² (0.22 m/s²). [verified] Table 29, from
+    1970 data; the metric values are [inference]. In this study, the 85th-percentile ratio
+    on freeways was 169–207 lb/hp across three states. [verified] Table 31.
+  So in a queue discharging from a bottleneck, a truck both gains speed more slowly and
+  occupies several car lengths, which is why capacity analyses count it as more than one car.
+  [inference] No passenger-car equivalent has been read here. [open]
+properties:
+  mass: 24700
+  length: 19.8
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: carries
+  - target: ../../catalog/nchrp-505.md
+    relationship: cites
+  - target: ../vehicle-type.ont.yml
+    relationship: instance-of
