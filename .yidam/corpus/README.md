@@ -261,12 +261,13 @@ Sorted by: kind, then alphabetically.
 | [india.yml](jurisdiction/india.yml) | jurisdiction | India | 2 | 2v / 4i / 0o | — | 22 |
 | [japan.yml](jurisdiction/japan.yml) | jurisdiction | Japan | 2 | 1v / 1i / 0o | — | 15 |
 | [netherlands.yml](jurisdiction/netherlands.yml) | jurisdiction | Netherlands | 3 | 2v / 1i / 0o | — | 21 |
+| [new-york-city.yml](jurisdiction/new-york-city.yml) | jurisdiction | New York City | 10 | 4v / 4i / 1o | 0v / 1i / 0o | 51 |
 | [norway.yml](jurisdiction/norway.yml) | jurisdiction | Norway | 2 | 2v / 1i / 0o | — | 16 |
 | [south-australia.yml](jurisdiction/south-australia.yml) | jurisdiction | South Australia | 3 | 2v / 0i / 0o | — | 20 |
 | [south-korea.yml](jurisdiction/south-korea.yml) | jurisdiction | South Korea | 2 | 2v / 2i / 0o | — | 21 |
 | [spain.yml](jurisdiction/spain.yml) | jurisdiction | Spain | 2 | 2v / 1i / 0o | — | 17 |
 | [united-kingdom.yml](jurisdiction/united-kingdom.yml) | jurisdiction | United Kingdom | 2 | 0v / 2i / 0o | — | 16 |
-| [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 3 | 0v / 2i / 0o | — | 18 |
+| [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 5 | 1v / 3i / 0o | — | 28 |
 | [crosswalk-crossing.yml](maneuver/crosswalk-crossing.yml) | maneuver | Crossing at a crosswalk | 5 | 0v / 3i / 0o | — | 22 |
 | [escalator-boarding.yml](maneuver/escalator-boarding.yml) | maneuver | Boarding an escalator | 3 | 8v / 7i / 3o | — | 45 |
 | [far-side-turn-across-oncoming.yml](maneuver/far-side-turn-across-oncoming.yml) | maneuver | Far-side turn across oncoming traffic | 4 | 7v / 5i / 2o | 1v / 1i / 0o | 46 |
