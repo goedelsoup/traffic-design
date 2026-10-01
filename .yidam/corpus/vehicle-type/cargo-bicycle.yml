@@ -21,7 +21,7 @@ description: |
 
   **Handling, from a model.** These results come from a linearised bicycle model with a rigid
   rider, not from riding trials. [verified] Source: §3, §6. Unloaded long-johns are not
-  self-stable at any speed. Adding cargo anywhere raises the speed at which a bike becomes
+  self-stable in the model. Adding cargo anywhere raises the speed at which a bike becomes
   self-stable. [verified] Source: §4, Fig. 6. The paper rates long-johns Poor at turning and
   manoeuvring and Good at braking and acceleration, and retrofitted bikes the reverse.
   [verified] Source: Table 3. It says long-johns need a larger turning radius and may not suit
