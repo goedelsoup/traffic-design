@@ -276,6 +276,7 @@ Sorted by: kind, then alphabetically.
 | [ride-through-pedestrian-crossing.yml](maneuver/ride-through-pedestrian-crossing.yml) | maneuver | Ride through a pedestrian crossing | 4 | 2v / 3i / 0o | 0v / 1i / 0o | 25 |
 | [roundabout-circulation.yml](maneuver/roundabout-circulation.yml) | maneuver | Roundabout circulation | 4 | 1v / 1i / 0o | — | 19 |
 | [roundabout-entry-merge.yml](maneuver/roundabout-entry-merge.yml) | maneuver | Roundabout entry merge | 4 | 1v / 2i / 0o | — | 19 |
+| [stair-descent.yml](maneuver/stair-descent.yml) | maneuver | Descending a stair | 8 | 9v / 7i / 1o | — | 57 |
 | [stop-at-signal.yml](maneuver/stop-at-signal.yml) | maneuver | Stopping at a signal | 4 | 1v / 1i / 0o | — | 18 |
 | [turn-across-crosswalk.yml](maneuver/turn-across-crosswalk.yml) | maneuver | Turn across a crosswalk | 5 | 2v / 4i / 1o | — | 34 |
 | [advance-yield-line-clears-sightline.yml](mechanism/advance-yield-line-clears-sightline.yml) | mechanism | An advance yield line moves the yielding car back so it does not hide the pedestrian | 5 | 3v / 4i / 2o | 0v / 2i / 0o | 40 |
@@ -334,7 +335,7 @@ Sorted by: kind, then alphabetically.
 | [post-encroachment-time.yml](performance-measure/post-encroachment-time.yml) | performance-measure | Post-encroachment time | 5 | 4v / 3i / 1o | 0v / 1i / 0o | 38 |
 | [specific-flow.yml](performance-measure/specific-flow.yml) | performance-measure | Specific flow | 2 | 0v / 2i / 0o | — | 15 |
 | [stair-exit-flow.yml](performance-measure/stair-exit-flow.yml) | performance-measure | Stair exit flow | 3 | 2v / 1i / 0o | 0v / 1i / 0o | 21 |
-| [stair-travel-speed.yml](performance-measure/stair-travel-speed.yml) | performance-measure | Stair travel speed | 4 | 2v / 2i / 0o | 0v / 1i / 0o | 24 |
+| [stair-travel-speed.yml](performance-measure/stair-travel-speed.yml) | performance-measure | Stair travel speed | 6 | 3v / 4i / 0o | 0v / 1i / 0o | 35 |
 | [time-to-collision.yml](performance-measure/time-to-collision.yml) | performance-measure | Time-to-collision | 5 | 5v / 2i / 0o | 0v / 1i / 0o | 41 |
 | [velocity-standard-deviation.yml](performance-measure/velocity-standard-deviation.yml) | performance-measure | Velocity standard deviation across vehicles | 3 | 2v / 1i / 0o | — | 21 |
 | [volume-to-capacity-ratio.yml](performance-measure/volume-to-capacity-ratio.yml) | performance-measure | Volume-to-capacity ratio | 3 | 3v / 1i / 0o | 0v / 1i / 0o | 23 |
