@@ -1,0 +1,26 @@
+class: design-element
+label: Speed hump
+description: |
+  A raised section across the carriageway, round- or flat-topped (a flat-topped one is a speed
+  table), that drivers must cross slowly for comfort. A speed cushion is a narrower hump that
+  wide-axled vehicles can straddle. [inference]
+  A single hump slows traffic only near itself. On three Iowa streets, a temporary rubber hump
+  cut mean speed by 4.3–8.2 mph at the device. 300–400 ft downstream the change was no longer
+  significant. [verified] Source: [Smith et al. 2002](../../catalog/smith-2002-iowa.md).
+  In York, the table slowed traffic most at the device, followed by the hump, the chicane and the
+  cushion. Hump and table decelerations were 0.82 and 0.74 m/s², and cushion decelerations about
+  0.33 m/s². [verified] Source: [Barbosa 1995](../../catalog/barbosa-1995.md).
+properties:
+  element_kind: vertical-deflection
+  primary_function: hold vehicle speed down along a street by making fast crossing uncomfortable
+links:
+  - target: ../design-parameter/hump-height.yml
+    relationship: has-parameter
+  - target: ../design-parameter/calming-device-spacing.yml
+    relationship: has-parameter
+  - target: ../../catalog/smith-2002-iowa.md
+    relationship: cites
+  - target: ../../catalog/barbosa-1995.md
+    relationship: cites
+  - target: ../design-element.ont.yml
+    relationship: instance-of
