@@ -38,6 +38,14 @@ description: |
   below the guide's 2000 mm normal minimum for a
   [footway's clear width](../design-parameter/footway-clear-width.yml), so works are allowed
   to take a footway below the width at which two wheelchair users can pass. [inference]
+  The US manual sets a higher floor as guidance: 60 inches, or passing spaces every 200 feet
+  where that cannot be kept. [verified] Its mandatory parts are that a walkway be kept and be
+  detectable, and that a closed footway be barred across its full width with a barrier a
+  cane can find. [verified] Source:
+  [MUTCD temporary pedestrian route](../design-standard/mutcd-temporary-pedestrian-route.yml).
+  The US manual expects a pedestrian denied a usable route to step off the kerb or cross
+  mid-block, and cites no study for it. [verified] How often that happens past a
+  work zone is [open].
 properties:
   context_kind: temporal
 links:
@@ -48,6 +56,8 @@ links:
   - target: ../../catalog/dft-2021-inclusive-mobility.md
     relationship: cites
   - target: ../design-parameter/footway-clear-width.yml
+    relationship: related-to
+  - target: ../design-standard/mutcd-temporary-pedestrian-route.yml
     relationship: related-to
   - target: ../../catalog/mathew-2022-work-zone-speed-enforcement.md
     relationship: cites
