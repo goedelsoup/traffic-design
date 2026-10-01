@@ -375,6 +375,7 @@ Sorted by: kind, then alphabetically.
 | [motorized-two-wheeler.yml](vehicle-type/motorized-two-wheeler.yml) | vehicle-type | Motorized two-wheeler (motorcycle, scooter, moped) | 3 | 5v / 5i / 2o | — | 30 |
 | [passenger-car.yml](vehicle-type/passenger-car.yml) | vehicle-type | Passenger car | 6 | 3v / 4i / 0o | 0v / 1i / 0o | 40 |
 | [pedelec.yml](vehicle-type/pedelec.yml) | vehicle-type | Pedelec (pedal-assist e-bike) | 3 | 1v / 5i / 1o | — | 23 |
+| [sport-utility-vehicle.yml](vehicle-type/sport-utility-vehicle.yml) | vehicle-type | Sport utility vehicle | 7 | 10v / 3i / 2o | 0v / 1i / 0o | 55 |
 | [tractor-semitrailer.yml](vehicle-type/tractor-semitrailer.yml) | vehicle-type | Tractor-semitrailer (combination truck) | 4 | 12v / 6i / 1o | — | 51 |
 | [tram.yml](vehicle-type/tram.yml) | vehicle-type | Tram | 3 | 12v / 5i / 1o | 0v / 1i / 0o | 44 |
 <!-- /REGEN -->
