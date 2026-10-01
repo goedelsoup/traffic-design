@@ -75,6 +75,8 @@ PMC PDF route returned an HTML challenge page, as for Jacobsen 2003, and neither
     sites.
   - The counts in the exhibit fit its own percentages, so the prose appears to have swapped
     them.
+  - The guide adds that "any understanding of the comparative volumes or exposure rates for
+    these users has not been established" (§7.3.1, p.7-15).
 - **Conversion CMFs** (§7.4 and Exhibit 7.15, p.7-16). Rows are setting, then all crashes
   and injury crashes.
   - TWSC to a single-lane or two-lane roundabout, All: 0.56 and 0.18 (HSM).
@@ -87,7 +89,11 @@ PMC PDF route returned an HTML challenge page, as for Jacobsen 2003, and neither
     - 4-approach: 0.76 and 0.34; 3-approach: 1.07 and 0.37 (both Gross et al.).
   - Signalized to a single-lane roundabout, All: 0.74 and 0.45 (Gross et al.).
   - The prose says "The safety benefit is greater for single-lane roundabouts than for
-    two-lane configurations".
+    two-lane configurations for urban and suburban roundabouts that were previously TWSC", and
+    "The safety benefits for rural installations studied, all of which were single lane, were
+    greater than for urban and suburban single-lane roundabouts."
+  - "CMFs are empirical and estimated using statistical methods". The exhibit gives no
+    standard errors, and the study designs behind each CMF are not described.
 - **Design speeds** (Exhibit 9.2, p.9-4): "Design for target vehicular speeds (e.g., 15 mph to
   25 mph [25 km/h to 40 km/h]) throughout the roundabout, with maximum entering design speeds
   of 25 mph to 30 mph (40 km/h to 48 km/h), depending on lane configuration."
@@ -97,6 +103,9 @@ PMC PDF route returned an HTML challenge page, as for Jacobsen 2003, and neither
     roundabouts, which "results in an R1 value of approximately 175 ft (52 m)" at e = +0.02.
   - At multilane entries the maximum is 30 mph (48 km/h), an R1 of "approximately 280 ft
     (85 m)".
+  - "If target speed performance is not achieved in the first design iteration, roundabout
+    size, location, or approach alignment and entry geometry (lane width, outside radius, and
+    entry angle) are the primary design influences to consider when revising."
 - **Fastest paths** (§9.4.1, p.9-6). Fastest-path speeds "are higher than the average speeds
   exhibited at a roundabout". NCHRP Report 572 "documented that fastest paths can reasonably
   represent anticipated 85th-percentile speeds for free-flowing vehicles".
