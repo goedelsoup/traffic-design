@@ -6,8 +6,15 @@ description: |
   landings divided by the time, which is a harmonic mean of local speeds and always below the
   arithmetic mean. [verified] Source: [NIST TN 1839](../../catalog/nist-tn-1839.md) Section 4.
   Pouw et al. take frame-by-frame speeds on the inclined part of one staircase. [verified]
-  Source: [Pouw et al. 2024](../../catalog/pouw-2024-stairways.md). Values from the two
-  definitions are not directly comparable. [inference]
+  Source: [Pouw et al. 2024](../../catalog/pouw-2024-stairways.md). Liang, Chen and Wang
+  divide 16 step diagonals, about 5.6 m of slope, by the time on two flights and leave the
+  landing turn out. [verified] Source:
+  [Liang, Chen and Wang 2026](../../catalog/liang-2026-elderly-stair-descent-smoke.md)
+  Eq. 6. Leaving out the landing turn should give a higher number than a whole-stair average
+  for the same walker. [inference] Values from these definitions are not directly comparable.
+  [inference] Their smoke-free mean of 0.716 m/s for adults aged 52–71 is well above the
+  0.44 m/s of the fire-drill average, and the definition alone may explain part of that gap.
+  [inference] See [descending a stair](../maneuver/stair-descent.yml).
 properties:
   measure_family: speed
   unit: m/s
@@ -20,5 +27,9 @@ links:
     relationship: cites
   - target: ../../catalog/pouw-2024-stairways.md
     relationship: cites
+  - target: ../../catalog/liang-2026-elderly-stair-descent-smoke.md
+    relationship: cites
+  - target: ../maneuver/stair-descent.yml
+    relationship: related-to
   - target: ../performance-measure.ont.yml
     relationship: instance-of
