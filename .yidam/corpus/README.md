@@ -34,7 +34,7 @@ Sorted by: kind, then alphabetically.
 | [stop-go-decision-at-yellow.yml](behavior/stop-go-decision-at-yellow.yml) | behavior | Stop-or-go decision at yellow onset | 3 | 0v / 2i / 0o | — | 16 |
 | [child-protection-zone.yml](context/child-protection-zone.yml) | context | Child protection zone (school zone) | 7 | 7v / 9i / 1o | 0v / 3i / 0o | 63 |
 | [clock-change-transition.yml](context/clock-change-transition.yml) | context | Clock change between standard and daylight saving time | 4 | 10v / 4i / 1o | 0v / 2i / 0o | 45 |
-| [darkness.yml](context/darkness.yml) | context | Darkness | 7 | 4v / 5i / 1o | — | 48 |
+| [darkness.yml](context/darkness.yml) | context | Darkness | 8 | 6v / 6i / 1o | — | 59 |
 | [emergency-evacuation.yml](context/emergency-evacuation.yml) | context | Emergency evacuation | 3 | 0v / 2i / 1o | — | 17 |
 | [extreme-heat.yml](context/extreme-heat.yml) | context | Extreme heat | 5 | 10v / 4i / 1o | 0v / 3i / 0o | 43 |
 | [fog.yml](context/fog.yml) | context | Fog | 4 | 6v / 6i / 1o | 1v / 0i / 1o | 39 |
@@ -217,6 +217,7 @@ Sorted by: kind, then alphabetically.
 | [alcohol-impairment.yml](human-factor/alcohol-impairment.yml) | human-factor | Alcohol impairment of lane keeping | 6 | 14v / 10i / 2o | 1v / 0i / 0o | 69 |
 | [cannabis-impairment.yml](human-factor/cannabis-impairment.yml) | human-factor | Cannabis impairment of lane keeping | 3 | 11v / 6i / 1o | 1v / 0i / 0o | 46 |
 | [child-pedestrian-crossing-skill.yml](human-factor/child-pedestrian-crossing-skill.yml) | human-factor | Child pedestrian road-crossing skill | 6 | 10v / 7i / 2o | — | 62 |
+| [disability-glare.yml](human-factor/disability-glare.yml) | human-factor | Disability glare from oncoming headlights | 3 | 8v / 3i / 2o | 1v / 0i / 0o | 42 |
 | [driver-attention-to-cyclists.yml](human-factor/driver-attention-to-cyclists.yml) | human-factor | Driver attention to cyclists | 5 | 14v / 9i / 1o | 0v / 1i / 0o | 61 |
 | [driver-phone-distraction.yml](human-factor/driver-phone-distraction.yml) | human-factor | Driver distraction by smartphone use | 4 | 6v / 6i / 1o | 2v / 0i / 0o | 42 |
 | [driver-sleep-loss.yml](human-factor/driver-sleep-loss.yml) | human-factor | Driver sleep loss | 3 | 10v / 3i / 1o | 1v / 0i / 0o | 44 |

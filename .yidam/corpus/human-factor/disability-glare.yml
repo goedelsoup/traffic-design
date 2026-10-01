@@ -1,0 +1,42 @@
+class: human-factor
+label: Disability glare from oncoming headlights
+description: |
+  Light from an oncoming vehicle's headlights scatters inside the driver's eye and lowers the
+  contrast of everything near it, so a pedestrian close to the glare source is harder to see.
+  [verified] Source: [Hwang et al. 2018](../../catalog/hwang-2018-headlight-glare-cataract.md)
+  Introduction. Cataract increases that scatter. [verified] Source: Introduction, citing
+  others. It is a limit of the eye under a particular lighting, so it belongs with the driver
+  rather than with the road. [inference]
+  In a night driving simulator at about 30 mph, a simulated oncoming headlight lengthened the
+  time to detect a pedestrian. Five drivers aged 28–39 with clear lenses went from 1.27 s
+  without glare to 1.59 s with it, which was not significant. With a lens simulating mild
+  cataract they went from 1.23 s to 3.40 s. [verified] Source: Table 2; Results. Five
+  patients with mild cataract aged 64–75 went from 1.81 s to 3.77 s. [verified] Source:
+  Table 2. With simulated cataract, glare delayed detection most for a pedestrian crossing
+  from the oncoming side, by 3.37 s. [verified] Source: Results.
+  The study scored any response later than 1.7 s as too late to stop for a crossing
+  pedestrian. On that score, late responses rose with glare from 11% to 44% with simulated
+  cataract, and from 40% to 91% for the patients. [verified] Source: Results. Misses rose
+  from 0.5% to 6% with simulated cataract. [verified]
+  Under glare the clear-sighted drivers took 1.59 s just to detect, close to the 1.5 s that the
+  Manual for Streets allows for the whole of
+  [perception-reaction time](perception-reaction-time.yml); with simulated mild cataract they
+  took more than twice that. [inference] With five people per group and the patients all older, how large the effect is
+  across drivers, and how much is cataract rather than age, is [open]. The study measured a
+  horn press, not braking, in a simulator. [verified] Source: Methods.
+  For a design, this falls where a pedestrian crosses an undivided, two-way street at night
+  near oncoming traffic. [inference] Whether a median, street lighting or lower-glare
+  headlamps restore detection time is [open]: no source read tests them. See
+  [darkness](../context/darkness.yml).
+properties:
+  factor_kind: perceptual
+  unit: s
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: constrains
+    claim_tag: verified
+    source: hwang-2018-headlight-glare-cataract
+  - target: ../../catalog/hwang-2018-headlight-glare-cataract.md
+    relationship: cites
+  - target: ../human-factor.ont.yml
+    relationship: instance-of

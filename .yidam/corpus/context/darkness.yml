@@ -29,6 +29,15 @@ description: |
   (2.46% against 1.83%). [verified] Source: [Ma et al. 2019](../../catalog/ma-2019.md)
   Table 1. See [low-sun glare](low-sun-glare.yml). So "daylight" as the comparison for
   darkness is itself not uniform. [inference]
+  Darkness is not uniform either: an oncoming car's headlights add glare. In a night driving
+  simulator, an oncoming headlight raised the time to detect a pedestrian from 1.23 s to
+  3.40 s for five drivers wearing a lens that simulated mild cataract, and from 1.81 s to
+  3.77 s for five older patients with mild cataract. [verified] Source:
+  [Hwang et al. 2018](../../catalog/hwang-2018-headlight-glare-cataract.md) Table 2. The same
+  drivers with clear lenses were not significantly slowed. [verified] Source: Results. See
+  [disability glare](../human-factor/disability-glare.yml). So for the older drivers who
+  commonly have cataract, the hazard at night may lie partly in oncoming lights rather than in
+  darkness alone. [inference]
 properties:
   context_kind: lighting
 links:
@@ -43,6 +52,8 @@ links:
   - target: ../../catalog/ma-2019.md
     relationship: cites
   - target: ../../catalog/carey-sarma-2017-dst-review.md
+    relationship: cites
+  - target: ../../catalog/hwang-2018-headlight-glare-cataract.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
