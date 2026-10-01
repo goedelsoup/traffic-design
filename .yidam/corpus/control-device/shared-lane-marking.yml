@@ -1,0 +1,87 @@
+class: control-device
+label: Shared lane marking (sharrow)
+description: |
+  A pavement marking placed in a lane that bicyclists share with motor traffic, never on a
+  shoulder or in a designated bicycle lane. [verified] Source:
+  [MUTCD 2009](../../catalog/mutcd-2009.md) §9C.07 ¶01, ¶03. Its shape is in Figure 9C-9,
+  which was not seen here. [verified] Unlike a bicycle lane it sets aside no space, and
+  nothing in the section gives riders priority. [inference]
+  The manual offers five purposes, all optional:
+  - to position riders clear of opening doors beside parallel parking;
+  - to position riders in lanes too narrow to share side by side;
+  - to show other road users where riders are likely to be;
+  - to encourage safe passing;
+  - to "Reduce the incidence of wrong-way bicycling."
+  [verified] Source: §9C.07 ¶01. The section cites no evaluation behind any of them. [verified]
+
+  **Placement.** It should not go on roads with a speed limit above 35 mph, about 56 km/h.
+  [verified] Its centre should be at least 11 ft (3.35 m) from the curb beside parallel
+  parking. On a street without parking and with an outside lane under 14 ft (4.27 m), it should
+  be at least 4 ft (1.22 m) from the curb. [verified] Markings should follow each intersection
+  and repeat at most every 250 ft (76 m). [verified] Source: §9C.07 ¶02–06. The 11 ft offset
+  is the device's answer to [dooring](../interaction/door-opening-into-cyclist.yml). It puts
+  the symbol beyond the swing of a parked car's door. [inference]
+  The marking cannot hold a rider there, so it works only if riders follow it and drivers then
+  pass wide. [inference] Those steps belong to
+  [passing-clearance choice](../behavior/passing-clearance-choice.yml).
+
+  **One natural experiment.** The marking was installed on one downtown street in Santa Ana,
+  California, with no accompanying education, outreach or enforcement. [verified] Riders were
+  counted at two mid-block sites in September 2015, February 2016 and early 2017, 54 hours in
+  all. [verified] Source:
+  [Sami et al. 2026](../../catalog/sami-2026-sharrows-santa-ana.md) Methods.
+  At the first site (TA-1), counts rose in both directions. [verified] Only the west-to-east
+  rise from 2015 to 2016 was significant, 0.986 to 1.734 (one-tailed p 0.045). It fell back to
+  1.500 in 2017. [verified]
+  Sidewalk riding at TA-1 rose from a mean of 0.639 to 1.25 (p 0.001) and stayed at 1.11 in
+  2017 (p 0.009). [verified] Wrong-way riding there rose from 0.444 to 1.020 (p 0.003), then fell
+  back to 0.569, not significantly above the baseline (p 0.173). [verified] Source: Tables 1–2.
+  Set against the directional totals, sidewalk riders went from about 30% to about 42% of
+  TA-1's count. [inference] That treats sidewalk riders as part of the directional counts, and
+  the paper does not say whether they are. [open]
+  At the second site (TA-2), no sidewalk or wrong-way comparison reached p < 0.05. Wrong-way
+  riding there fell from 2015 to 2016. [verified] Source: Table 3.
+  The authors conclude that the installation "was not associated with lasting ridership gains
+  or improved safe bicycling behavior". [verified] Source: Abstract.
+
+  **How far that evidence reaches.** The study has no control street. [verified] Its baseline
+  was in September and its follow-ups in February, so season is confounded with the marking.
+  [verified] The raw counts are no longer available. [verified] The paper never says what time
+  interval one count covers. [verified] Some of its table entries cannot be reconciled with its
+  own means, so single p-values deserve caution. [inference] Source: catalog defects. It recorded no rider positions in the lane, passing distances, crashes or motor
+  traffic. [verified] So it cannot test the purposes the manual gives except the last one.
+  [inference] On that one, wrong-way riding rose at one site and fell at the other.
+  [inference] That is no support for the stated purpose, from one corridor. It is not evidence
+  that the marking causes wrong-way riding. [inference]
+  Why sidewalk riding would rise is [open]. One possibility is that a marking in a shared lane
+  tells less confident riders that they are expected among motor traffic, and some leave it.
+  That reading is the authors' broader argument about perceived safety. The paper did not
+  measure perception. [inference] The separated alternative is a
+  [cycle track](../design-element/cycle-track.yml).
+
+  Whether the marking changes where riders sit in the lane, how close drivers pass, or crash
+  rates is [open] in this corpus.
+properties:
+  device_kind: marking
+  modality: visual
+links:
+  - target: ../design-element/travel-lane.yml
+    relationship: related-to
+  - target: ../design-element/on-street-parking-lane.yml
+    relationship: related-to
+  - target: ../interaction/door-opening-into-cyclist.yml
+    relationship: related-to
+  - target: ../behavior/passing-clearance-choice.yml
+    relationship: related-to
+  - target: ../design-element/cycle-track.yml
+    relationship: related-to
+  - target: ../design-element/footway.yml
+    relationship: related-to
+  - target: ../road-user-type/cyclist.yml
+    relationship: related-to
+  - target: ../../catalog/mutcd-2009.md
+    relationship: cites
+  - target: ../../catalog/sami-2026-sharrows-santa-ana.md
+    relationship: cites
+  - target: ../control-device.ont.yml
+    relationship: instance-of
