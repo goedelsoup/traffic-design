@@ -1,0 +1,59 @@
+class: vehicle-type
+label: School bus
+description: |
+  A bus carrying children to and from school or school activities, stopping where they board
+  and alight rather than at fixed transit stops. [inference] It differs from a
+  [city bus](city-bus.yml) in who it carries and where it stops. Its passengers are mostly
+  young children, and at its stops they get off into the road environment around it.
+  [inference]
+
+  **Who is killed around it.** In the US in 2015–2024, 962 fatal crashes involved a school
+  bus or a vehicle functioning as one, 0.3% of all fatal crashes. [verified] Source:
+  [NHTSA 813 819](../../catalog/nhtsa-813819.md) pp. 1–2. They killed 1,069 people. 748
+  (70%) were occupants of other vehicles, 162 (15%) pedestrians and 119 (11%) occupants of
+  the school transport vehicle. [verified] Source: Table 1. Of the 162 pedestrians, 117 were
+  struck by the school transport vehicle itself. [verified] That is 72%. [inference] So for
+  people outside it, the bus is more often the striking vehicle than the setting.
+  [inference]
+
+  **How school-age pedestrians were struck.** 77 school-age pedestrians were killed, and 55%
+  were 5 to 10 years old. [verified] Source: p. 5. School-bus body types struck 41 of them.
+  In 10 of those cases the bus was starting in the road, in 7 turning right and in 6 turning
+  left. [verified] Source: Table 5. So 23 of the 41, 56%, were struck as the bus moved off or
+  turned, low-speed manoeuvres rather than travel at speed. [inference] A small child standing
+  close to the front or side of a high-fronted bus may be out of the driver's sight as it
+  pulls away. [inference] The data do not record where the child was relative to the bus, so
+  this is untested. [open] Other vehicles struck 33, 26 of them going straight. [verified]
+  Whether those vehicles were passing a stopped bus is not coded. [verified] Source: catalog
+  defects.
+  The deaths followed the school day. 20 school-age pedestrians were killed between 7 and
+  7:59 a.m. and 19 between 3 and 3:59 p.m. [verified] Source: Table 4. Those two hours hold
+  39 of the 77, about half. [inference] See the [weekday school run](../demand-profile/weekday-school-run.yml).
+  66% were killed away from intersections. [verified] Source: p. 5. That fits stops set along
+  the road where children live, rather than at junctions. [inference]
+
+  **Limits.** These are deaths only, over ten years, with no count of buses, stops or children
+  boarding. [verified] Most cells hold under 15 deaths. [verified] FARS changed how it codes
+  vehicle type in 2020, and 2020 was a year of school closures. [verified] Source: p. 8,
+  Table 1 notes. The fact sheet gives no mass, length or front height for the vehicles.
+  [verified]
+
+  **For a design.** A stop where children cross in front of the bus, or wait beside the kerb
+  where it will pull away, puts them where the bus's own movements killed most of these
+  children. [inference] Siting stops so children need not cross the road, and keeping the
+  waiting place clear of the bus's front, would follow from these counts. [inference] Neither
+  measure is tested in any source read. [open]
+properties: {}
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: carries
+  - target: ../road-user-type/child-pedestrian.yml
+    relationship: related-to
+  - target: city-bus.yml
+    relationship: related-to
+  - target: ../demand-profile/weekday-school-run.yml
+    relationship: related-to
+  - target: ../../catalog/nhtsa-813819.md
+    relationship: cites
+  - target: ../vehicle-type.ont.yml
+    relationship: instance-of
