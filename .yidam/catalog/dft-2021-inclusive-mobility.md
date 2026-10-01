@@ -42,6 +42,13 @@ added the refuge-island paragraph of §4.10 (p. 43). Other sections were not rea
 - §4.3: pedestrian environments should have "no gradient in excess of 1 in 60"; otherwise
   not over 1 in 20; "1 in 12 should be the absolute maximum", with 1 in 10 over 1000 mm or
   less; crossfall preferably 1–2% "with 1 in 40 the maximum".
+  Further §4.3 text (pp. 28–29): "A level landing should be provided for every 500mm that the
+  route rises. The length of each landing should be equal to at least the width of the ramp."
+  Beyond 1 in 12, "Not only is the physical effort of getting up a steeper gradient beyond
+  many wheelchair users, but there is also a risk of the wheelchair toppling over." "Variable
+  crossfalls can cause problems for wheelchair users and people who have a mobility
+  impairment, so should be avoided wherever possible", which "may be an issue where a footway
+  has vehicle cross-overs". §4.3 cites no study for any of its values.
 - §3.2 (p. 19): a person walking without an aid can use a passageway "less than 700mm
   wide"; one stick needs 750 mm, two sticks, crutches or a walking frame 900 mm, a long cane
   or assistance dog 1100 mm, a guided vision impaired person 1200 mm, and "A wheelchair user
