@@ -71,7 +71,8 @@ description: |
   250 mcd/m²/lx. [verified] Source:
   [Guan et al. 2024](../../catalog/guan-2024-night-visibility-pavement-markings.md) §4. On the
   authors' fitted model, a line at the US dry minimum of 50 mcd/m²/lx is seen at roughly 55 to
-  64 m. That is less than 3.65 s of travel at 70 mph. [inference] See
+  64 m. [inference] The minimum is from
+  [MUTCD Part 3](../../catalog/mutcd-11th-2023-part-3-markings.md) §3A.05. [verified] That is less than 3.65 s of travel at 70 mph. [inference] See
   [longitudinal pavement marking](../control-device/longitudinal-pavement-marking.yml).
 properties:
   context_kind: lighting
@@ -108,5 +109,7 @@ links:
     relationship: cites
   - target: ../control-device/longitudinal-pavement-marking.yml
     relationship: related-to
+  - target: ../../catalog/mutcd-11th-2023-part-3-markings.md
+    relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
