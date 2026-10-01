@@ -62,6 +62,7 @@ Sorted by: kind, then alphabetically.
 | [advanced-stop-line-for-two-wheelers.yml](control-device/advanced-stop-line-for-two-wheelers.yml) | control-device | Advanced stop line for motorized two-wheelers | 6 | 8v / 6i / 3o | 0v / 1i / 0o | 57 |
 | [belisha-beacon.yml](control-device/belisha-beacon.yml) | control-device | Belisha beacon (flashing yellow globe at a Zebra crossing) | 7 | 8v / 8i / 1o | 0v / 1i / 0o | 58 |
 | [blister-tactile-paving.yml](control-device/blister-tactile-paving.yml) | control-device | Blister tactile paving | 4 | 9v / 5i / 2o | 0v / 1i / 0o | 55 |
+| [chevron-alignment-sign.yml](control-device/chevron-alignment-sign.yml) | control-device | Chevron alignment sign | 10 | 13v / 5i / 2o | 1v / 0i / 0o | 74 |
 | [countdown-pedestrian-signal.yml](control-device/countdown-pedestrian-signal.yml) | control-device | Countdown pedestrian signal | 6 | 8v / 9i / 3o | — | 65 |
 | [dynamic-speed-feedback-sign.yml](control-device/dynamic-speed-feedback-sign.yml) | control-device | Dynamic speed feedback sign | 4 | 6v / 4i / 1o | 0v / 1i / 0o | 43 |
 | [longitudinal-pavement-marking.yml](control-device/longitudinal-pavement-marking.yml) | control-device | Longitudinal pavement marking (lane, centre and edge lines) | 9 | 11v / 9i / 2o | — | 74 |
@@ -139,7 +140,7 @@ Sorted by: kind, then alphabetically.
 | [cycle-lane-width.yml](design-parameter/cycle-lane-width.yml) | design-parameter | Cycle lane width | 5 | 6v / 5i / 2o | 0v / 1i / 0o | 50 |
 | [entry-path-radius.yml](design-parameter/entry-path-radius.yml) | design-parameter | Roundabout entry path radius (R1) | 3 | 2v / 2i / 0o | — | 23 |
 | [footway-clear-width.yml](design-parameter/footway-clear-width.yml) | design-parameter | Footway clear width | 9 | 10v / 5i / 3o | — | 70 |
-| [horizontal-curve-radius.yml](design-parameter/horizontal-curve-radius.yml) | design-parameter | Horizontal curve radius | 7 | 6v / 7i / 1o | 0v / 1i / 0o | 54 |
+| [horizontal-curve-radius.yml](design-parameter/horizontal-curve-radius.yml) | design-parameter | Horizontal curve radius | 10 | 8v / 7i / 2o | 0v / 1i / 0o | 70 |
 | [hump-height.yml](design-parameter/hump-height.yml) | design-parameter | Hump height | 2 | 0v / 2i / 0o | — | 18 |
 | [intersection-sight-distance.yml](design-parameter/intersection-sight-distance.yml) | design-parameter | Intersection sight distance (junction visibility splay) | 14 | 13v / 11i / 2o | — | 99 |
 | [kerb-height.yml](design-parameter/kerb-height.yml) | design-parameter | Kerb height | 6 | 6v / 7i / 2o | — | 55 |
