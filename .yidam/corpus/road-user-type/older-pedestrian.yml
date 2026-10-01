@@ -38,6 +38,11 @@ description: |
   [verified] So reversing is about 18% of over-75 pedestrian casualties against 6% for all
   ages. [inference] A slow walker behind a car pulling out of a kerbside space is a case that a
   crossing-centred check misses. [inference]
+  They may also notice a reversing car late. In a seated video simulator, older adults took
+  2.62 s on average to notice a car shift into reverse by its lights alone. [verified]
+  Source: [Mason et al. 2022](../../catalog/mason-2022-reversing-vehicle-light-projection-older-pedestrians.md)
+  §5. With no younger group in the study, whether that is slower than younger walkers is
+  [open]; see [detection of a reversing vehicle](../human-factor/reversing-vehicle-detection.yml).
   In a crowd at a narrow opening, they pass more slowly. In a laboratory exit, volunteers aged
   52–81 took 0.21 s longer between passages than a young reference group at 0.5 m wide. The
   gap shrank to 0.04 s at 1.0 m. [verified] Source:
@@ -51,6 +56,10 @@ description: |
 properties:
   protection: unprotected
 links:
+  - target: ../human-factor/reversing-vehicle-detection.yml
+    relationship: constrained-by
+  - target: ../../catalog/mason-2022-reversing-vehicle-light-projection-older-pedestrians.md
+    relationship: cites
   - target: ../human-factor/walking-speed.yml
     relationship: constrained-by
   - target: ../human-factor/pedestrian-impact-tolerance.yml

@@ -34,7 +34,7 @@ description: |
   engine, and the car was seen only on video. [verified] Source: the catalog entry, §2 and §6.1. There was no younger
   group, so the study cannot say that older people notice later; it compares signals only.
   [verified] The statistics are reported inconsistently, as the catalog entry lists.
-  [verified] The detection time for walkers of any age, with sound and motion, in a real car
+  [inference] The detection time for walkers of any age, with sound and motion, in a real car
   park or at a real drive, is [open] in this corpus.
 properties:
   factor_kind: perceptual
