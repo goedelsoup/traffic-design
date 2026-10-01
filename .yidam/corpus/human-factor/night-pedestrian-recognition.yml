@@ -1,0 +1,89 @@
+class: human-factor
+label: Night-time recognition of pedestrians by drivers
+description: |
+  How far ahead a driver at night, on headlights alone, first recognises that a pedestrian is
+  there. [inference] It sets the start of
+  [perception-reaction time](perception-reaction-time.yml): the reaction clock cannot start
+  before recognition, so a short recognition distance leaves less road for the rest of the
+  stop. [inference]
+
+  **Distances on a closed road.** Thirty-two drivers drove an instrumented car on low beam
+  around a closed circuit at night, the Mt Cotton driver training centre in Queensland. They pressed a pad when they first recognised a
+  pedestrian walking in place on the shoulder, 400 m along a straight. [verified] Source:
+  [Wood et al. 2014](../../catalog/wood-2014-seeing-pedestrians-at-night.md) Methods. Mean
+  recognition distance was 190.3 m across all conditions. [verified] The 12 older drivers,
+  aged 63–80, recognised the pedestrian at 129.1 m, against 251.5 m for the 20 younger
+  drivers, aged 18–38 (F(1,30) = 33.38, p < .001). [verified] Source: Results, p. 8.
+  That is 51% of the younger distance. [inference]
+  At 60 km/h the authors convert the gap to 7.3 s more for the average younger driver to
+  respond. [verified] Source: Discussion, p. 11. Older drivers' 129.1 m is itself about 7.7 s
+  of travel at that speed. [inference]
+
+  **What the pedestrian wears.** Every pedestrian in that study wore a fluorescent vest with
+  retroreflective bands. [verified] Adding bands at the elbows, wrists, knees and ankles raised
+  the mean from 131.7 m to 249.0 m. [verified] Source: Results, p. 8. The gain was larger for
+  younger drivers. [verified] An earlier study on the same circuit, with the pedestrian
+  standing still, put a vest alone at 9.1 m and black clothing at 2.6 m. Bands at the ankles
+  and wrists reached 212.7 m. [verified] Source:
+  [Tyrrell et al. 2009](../../catalog/tyrrell-2009.md) §3; see
+  [retroreflective placement](../finding/tyrrell-2009-retroreflective-placement.yml).
+  So the 2014 distances are for an unusually well-marked pedestrian. Someone in ordinary dark
+  clothes would be recognised far later by drivers of any age. [inference]
+
+  **What predicts it.** Acuity, contrast sensitivity, motion sensitivity and selective
+  attention (UFOV subtest 3) all correlated with recognition distance. [verified] With age
+  held constant, only motion sensitivity still did (partial r = -0.44, against -0.72
+  unadjusted). [verified] Source: Table 2. Acuity, the function a licence test checks, fell
+  to a partial r of -0.02. [verified] This agrees with the older-driver crash data, in which
+  acuity worse than 20/40 predicted no crash outcome. [inference] See
+  [older driver](../road-user-type/older-driver.yml). The authors note that motion
+  sensitivity may matter here because the bands on moving limbs are what the driver sees.
+  Whether it predicts recognition of a pedestrian without reflective material is "unknown".
+  [verified] Source: Discussion, p. 12.
+  A visual task on a dashboard screen shortened recognition to 189.7 m, against 219.39 m with
+  a spoken task. [verified] Driver age did not interact with distraction. [verified] Source:
+  Results, pp. 8–9.
+
+  **How far this reaches.** The age gap includes the time to press a pad, which the authors
+  expect older drivers to do more slowly. [verified] The older drivers also did less of their
+  driving at night, 12.8% against 45.5%. [verified] Source: catalog. So the gap is not all
+  vision. [inference] The drivers knew pedestrians might appear, and the older ones were
+  volunteers likely fitter than their peers. [verified] Both point to shorter distances on
+  real roads. [inference] Street lighting, oncoming
+  [glare](disability-glare.yml) and a pedestrian stepping out were not tested. [verified]
+  How recognition distance compares with stopping distance on a lit urban street is [open].
+  For a design, the question is where a pedestrian meets a driver in
+  [darkness](../context/darkness.yml) at a speed whose stopping distance is near these
+  figures. [inference]
+properties:
+  factor_kind: perceptual
+  unit: m
+links:
+  - target: ../road-user-type/older-driver.yml
+    relationship: constrains
+    claim_tag: verified
+    source: wood-2014-seeing-pedestrians-at-night
+  - target: ../road-user-type/driver.yml
+    relationship: constrains
+    claim_tag: verified
+    source: wood-2014-seeing-pedestrians-at-night
+  - target: ../context/darkness.yml
+    relationship: related-to
+  - target: perception-reaction-time.yml
+    relationship: related-to
+  - target: disability-glare.yml
+    relationship: related-to
+  - target: hazard-perception.yml
+    relationship: related-to
+  - target: ../finding/tyrrell-2009-retroreflective-placement.yml
+    relationship: related-to
+  - target: ../finding/wood-2005-night-recognition.yml
+    relationship: related-to
+  - target: ../mechanism/darkness-detection-delay.yml
+    relationship: related-to
+  - target: ../../catalog/wood-2014-seeing-pedestrians-at-night.md
+    relationship: cites
+  - target: ../../catalog/tyrrell-2009.md
+    relationship: cites
+  - target: ../human-factor.ont.yml
+    relationship: instance-of
