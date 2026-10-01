@@ -44,6 +44,16 @@ description: |
   diagram is an upper bound on speed, not a prediction of it, and a capacity read from it
   overstates what the space delivers. [inference] How far below the bound such a crowd
   sits, as a function of its mix of walkers and standers, is [open].
+  Width scales out, location does not. In laboratory corridors 1.8, 2.4 and 3.0 m wide, the
+  diagrams "agree well", so specific flow behaved as independent of width below about 3.5
+  persons/m². [verified] Source:
+  [Zhang et al. 2011](../../catalog/zhang-2011-corridor-t-junction-fundamental-diagrams.md)
+  §4.2 and Abstract. The authors allow that it may depend on width in narrow corridors or
+  at very high density. [verified] In the same programme, walkers in the branches before a
+  T-junction merge moved slower at the same density than in a straight corridor, while the
+  merged stream matched it. [verified] Source: §4.5. So one diagram per facility type is not
+  enough. Where a measurement sits relative to a merge or an exit changes the curve.
+  [inference] See [congestion before a merge](pedestrian-merge-congestion.yml).
 properties:
   scale: macroscopic
   medium: pedestrian
@@ -62,6 +72,8 @@ links:
   - target: ../../catalog/helbing-2007-crowd-disaster.md
     relationship: cites
   - target: ../../catalog/dufour-2025-lyon-festival-crowd.md
+    relationship: cites
+  - target: ../../catalog/zhang-2011-corridor-t-junction-fundamental-diagrams.md
     relationship: cites
   - target: ../flow-phenomenon.ont.yml
     relationship: instance-of
