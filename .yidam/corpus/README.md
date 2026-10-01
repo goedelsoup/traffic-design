@@ -77,6 +77,7 @@ Sorted by: kind, then alphabetically.
 | [fitzpatrick-2006-pedestrian-accepted-gap.yml](finding/fitzpatrick-2006-pedestrian-accepted-gap.yml) | finding | NCHRP 562 — pedestrians' 85th-percentile accepted gap was 8.4 s, below the HCM critical gap | 4 | 4v / 1i / 0o | — | 31 |
 | [fitzpatrick-2006-yielding-by-treatment.yml](finding/fitzpatrick-2006-yielding-by-treatment.yml) | finding | NCHRP 562 — drivers yielded 97–99% at red-indication crossings, and 17–87% at other treatments | 6 | 4v / 0i / 0o | — | 38 |
 | [gazis-1960-amber-observations.yml](finding/gazis-1960-amber-observations.yml) | finding | Gazis et al. 1960 — almost every observed amber left a dilemma zone | 5 | 4v / 3i / 0o | 0v / 2i / 0o | 45 |
+| [helbing-2000-exit-clogging-simulation.yml](finding/helbing-2000-exit-clogging-simulation.yml) | finding | Helbing et al. 2000 — simulated crowds clog an exit when they rush | 5 | 8v / 3i / 1o | 0v / 1i / 0o | 49 |
 | [hrt-18-044-lpi-crash-reduction.yml](finding/hrt-18-044-lpi-crash-reduction.yml) | finding | FHWA-HRT-18-044 — LPIs cut pedestrian crashes by about 13% across three cities | 7 | 5v / 1i / 0o | 0v / 2i / 0o | 42 |
 | [hu-2023-front-end-height-fatality.yml](finding/hu-2023-front-end-height-fatality.yml) | finding | Hu, Monfort and Cicchino — tall front ends raise pedestrian fatality risk by about 45% | 4 | 3v / 2i / 0o | — | 35 |
 | [huang-cynecki-raised-crosswalk-speed.yml](finding/huang-cynecki-raised-crosswalk-speed.yml) | finding | Huang and Cynecki — vehicles are slower at raised crosswalks than at matched control sites | 5 | 3v / 1i / 0o | 0v / 1i / 0o | 35 |
@@ -84,6 +85,7 @@ Sorted by: kind, then alphabetically.
 | [idm-ring-table-i-simulation.yml](finding/idm-ring-table-i-simulation.yml) | finding | The IDM with Table I freeway parameters on Sugiyama's 230 m ring forms a backward wave at 11–14 km/h, but at about 8 km/h and without stopping cars | 5 | 5v / 4i / 0o | 0v / 1i / 0o | 54 |
 | [islam-2023-pet-at-yellow-end.yml](finding/islam-2023-pet-at-yellow-end.yml) | finding | Islam et al. 2023 — post-encroachment time drops to 0.8 s as yellow turns red | 4 | 3v / 3i / 0o | 0v / 1i / 0o | 33 |
 | [jacobsen-2003-safety-in-numbers.yml](finding/jacobsen-2003-safety-in-numbers.yml) | finding | Jacobsen 2003 — risk per walker or cyclist falls as walking and cycling increase | 3 | 3v / 1i / 0o | 0v / 0i / 1o | 26 |
+| [johansson-2007-social-force-trajectory-fit.yml](finding/johansson-2007-social-force-trajectory-fit.yml) | finding | Johansson et al. 2007 — social force parameters fitted to video trajectories are poorly identified | 5 | 9v / 3i / 0o | 0v / 1i / 0o | 48 |
 | [mfs-visibility-width-speed-correlation.yml](finding/mfs-visibility-width-speed-correlation.yml) | finding | Manual for Streets — visibility and carriageway width correlate with speed | 5 | 4v / 3i / 2o | 0v / 0i / 1o | 45 |
 | [nchrp-1043-awsc-to-roundabout-cmf.yml](finding/nchrp-1043-awsc-to-roundabout-cmf.yml) | finding | Converting an all-way stop-controlled intersection to a roundabout shows no crash reduction | 6 | 3v / 3i / 1o | 0v / 3i / 0o | 40 |
 | [nchrp-1043-signal-to-roundabout-cmf.yml](finding/nchrp-1043-signal-to-roundabout-cmf.yml) | finding | Converting a signalized intersection to a roundabout cuts injury crashes by roughly 55–80%, but not all crashes in urban settings | 6 | 4v / 2i / 0o | 0v / 3i / 0o | 47 |
@@ -133,6 +135,7 @@ Sorted by: kind, then alphabetically.
 | [turning-vehicle-pedestrian-conflict.yml](interaction/turning-vehicle-pedestrian-conflict.yml) | interaction | Turning vehicle–pedestrian conflict | 5 | 0v / 4i / 0o | — | 23 |
 | [canada.yml](jurisdiction/canada.yml) | jurisdiction | Canada | 2 | 2v / 1i / 0o | — | 16 |
 | [germany.yml](jurisdiction/germany.yml) | jurisdiction | Germany | 2 | 1v / 1i / 0o | — | 15 |
+| [hungary.yml](jurisdiction/hungary.yml) | jurisdiction | Hungary | 2 | 1v / 1i / 0o | — | 15 |
 | [japan.yml](jurisdiction/japan.yml) | jurisdiction | Japan | 2 | 1v / 1i / 0o | — | 15 |
 | [netherlands.yml](jurisdiction/netherlands.yml) | jurisdiction | Netherlands | 2 | 1v / 1i / 0o | — | 16 |
 | [united-kingdom.yml](jurisdiction/united-kingdom.yml) | jurisdiction | United Kingdom | 2 | 0v / 2i / 0o | — | 16 |
@@ -150,7 +153,7 @@ Sorted by: kind, then alphabetically.
 | [darkness-detection-delay.yml](mechanism/darkness-detection-delay.yml) | mechanism | Darkness delays detection of pedestrians | 6 | 3v / 4i / 1o | — | 36 |
 | [density-limits-walking-speed.yml](mechanism/density-limits-walking-speed.yml) | mechanism | Crowding forces walkers to slow down | 7 | 5v / 5i / 1o | 0v / 1i / 0o | 44 |
 | [driver-indecision-at-yellow.yml](mechanism/driver-indecision-at-yellow.yml) | mechanism | Drivers differ in when they stop at yellow (Type II dilemma zone) | 8 | 5v / 3i / 1o | — | 47 |
-| [egress-width-bottleneck.yml](mechanism/egress-width-bottleneck.yml) | mechanism | Effective width caps egress flow | 6 | 7v / 3i / 2o | — | 42 |
+| [egress-width-bottleneck.yml](mechanism/egress-width-bottleneck.yml) | mechanism | Effective width caps egress flow | 7 | 9v / 3i / 3o | — | 49 |
 | [lane-narrowing-speed-reduction.yml](mechanism/lane-narrowing-speed-reduction.yml) | mechanism | Lane narrowing lowers chosen speed | 6 | 3v / 1i / 2o | — | 39 |
 | [marked-crosswalk-multiple-threat.yml](mechanism/marked-crosswalk-multiple-threat.yml) | mechanism | Marking alone on a multilane road sets up multiple-threat crashes | 6 | 4v / 4i / 0o | 0v / 3i / 0o | 44 |
 | [pedestrian-head-start.yml](mechanism/pedestrian-head-start.yml) | mechanism | A pedestrian head start establishes priority over turning vehicles | 6 | 2v / 2i / 1o | — | 36 |
@@ -173,7 +176,7 @@ Sorted by: kind, then alphabetically.
 | [nist-tn-1839-stair-exit-flow-correlation.yml](model/nist-tn-1839-stair-exit-flow-correlation.yml) | model | NIST TN 1839 stair exit-flow correlation | 4 | 5v / 1i / 0o | 0v / 1i / 0o | 28 |
 | [pouw-2024-stair-speed-mixture.yml](model/pouw-2024-stair-speed-mixture.yml) | model | Pouw et al. two-Gaussian stair speed distribution | 6 | 3v / 1i / 1o | 0v / 3i / 0o | 35 |
 | [single-file-required-length.yml](model/single-file-required-length.yml) | model | Single-file required-length relation | 6 | 4v / 2i / 0o | 0v / 2i / 0o | 33 |
-| [social-force-model.yml](model/social-force-model.yml) | model | Social force model | 8 | 7v / 1i / 4o | 0v / 2i / 1o | 60 |
+| [social-force-model.yml](model/social-force-model.yml) | model | Social force model | 11 | 15v / 3i / 6o | 0v / 3i / 1o | 95 |
 | [control-delay.yml](performance-measure/control-delay.yml) | performance-measure | Control delay | 4 | 4v / 1i / 0o | — | 27 |
 | [cyclist-injury-risk.yml](performance-measure/cyclist-injury-risk.yml) | performance-measure | Cyclist injury risk by route type | 2 | 2v / 1i / 0o | — | 22 |
 | [driver-yielding-rate.yml](performance-measure/driver-yielding-rate.yml) | performance-measure | Driver yielding rate | 3 | 2v / 1i / 0o | 0v / 1i / 0o | 23 |
@@ -197,7 +200,7 @@ Sorted by: kind, then alphabetically.
 | [driver.yml](road-user-type/driver.yml) | road-user-type | Driver | 3 | 0v / 2i / 0o | — | 16 |
 | [pedestrian.yml](road-user-type/pedestrian.yml) | road-user-type | Pedestrian | 3 | 0v / 2i / 0o | — | 17 |
 | [signalized-intersection-evening-peak.yml](scenario/signalized-intersection-evening-peak.yml) | scenario | Signalized intersection in the evening peak after dark | 9 | 0v / 2i / 1o | — | 35 |
-| [station-platform-evacuation.yml](scenario/station-platform-evacuation.yml) | scenario | Station platform evacuation | 8 | 1v / 4i / 1o | — | 40 |
+| [station-platform-evacuation.yml](scenario/station-platform-evacuation.yml) | scenario | Station platform evacuation | 9 | 1v / 5i / 2o | — | 47 |
 | [conventional-bicycle.yml](vehicle-type/conventional-bicycle.yml) | vehicle-type | Conventional bicycle | 2 | 0v / 2i / 1o | — | 14 |
 | [full-size-pickup.yml](vehicle-type/full-size-pickup.yml) | vehicle-type | Full-size pickup truck | 5 | 4v / 1i / 1o | — | 34 |
 | [passenger-car.yml](vehicle-type/passenger-car.yml) | vehicle-type | Passenger car | 5 | 2v / 4i / 0o | 0v / 1i / 0o | 34 |
