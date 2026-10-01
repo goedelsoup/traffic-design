@@ -97,13 +97,14 @@ Sorted by: kind, then alphabetically.
 | [cycle-lane-width.yml](design-parameter/cycle-lane-width.yml) | design-parameter | Cycle lane width | 3 | 5v / 4i / 2o | 0v / 1i / 0o | 39 |
 | [entry-path-radius.yml](design-parameter/entry-path-radius.yml) | design-parameter | Roundabout entry path radius (R1) | 3 | 2v / 2i / 0o | — | 23 |
 | [hump-height.yml](design-parameter/hump-height.yml) | design-parameter | Hump height | 2 | 0v / 2i / 0o | — | 18 |
-| [kerb-height.yml](design-parameter/kerb-height.yml) | design-parameter | Kerb height | 3 | 2v / 3i / 1o | — | 27 |
+| [kerb-height.yml](design-parameter/kerb-height.yml) | design-parameter | Kerb height | 4 | 4v / 6i / 1o | — | 40 |
 | [lane-width.yml](design-parameter/lane-width.yml) | design-parameter | Lane width | 2 | 0v / 1i / 1o | — | 17 |
 | [leading-pedestrian-interval-duration.yml](design-parameter/leading-pedestrian-interval-duration.yml) | design-parameter | Leading pedestrian interval duration | 6 | 3v / 0i / 1o | — | 32 |
 | [stair-effective-width.yml](design-parameter/stair-effective-width.yml) | design-parameter | Stair effective width | 3 | 3v / 3i / 1o | — | 30 |
 | [stopping-sight-distance.yml](design-parameter/stopping-sight-distance.yml) | design-parameter | Stopping sight distance | 3 | 2v / 3i / 0o | — | 31 |
 | [yellow-change-interval.yml](design-parameter/yellow-change-interval.yml) | design-parameter | Yellow change interval | 3 | 2v / 3i / 1o | — | 30 |
 | [aashto-green-book-stopping-sight-distance.yml](design-standard/aashto-green-book-stopping-sight-distance.yml) | design-standard | AASHTO Green Book stopping sight distance | 5 | 2v / 1i / 1o | — | 28 |
+| [inclusive-mobility-2021-dropped-kerb.yml](design-standard/inclusive-mobility-2021-dropped-kerb.yml) | design-standard | Inclusive Mobility dropped kerb | 4 | 6v / 2i / 1o | — | 34 |
 | [manual-for-streets-stopping-sight-distance.yml](design-standard/manual-for-streets-stopping-sight-distance.yml) | design-standard | Manual for Streets stopping sight distance | 5 | 5v / 0i / 1o | — | 35 |
 | [mutcd-2009-marked-crosswalk-at-uncontrolled-location.yml](design-standard/mutcd-2009-marked-crosswalk-at-uncontrolled-location.yml) | design-standard | MUTCD 2009 — when a marked crosswalk alone should not be installed at an uncontrolled location | 5 | 9v / 3i / 1o | — | 47 |
 | [mutcd-2009-multi-way-stop.yml](design-standard/mutcd-2009-multi-way-stop.yml) | design-standard | MUTCD 2009 multi-way stop criteria | 4 | 6v / 1i / 2o | — | 35 |
