@@ -29,6 +29,13 @@ description: |
   Those who cross elsewhere perform
   [crossing away from a crosswalk](../maneuver/crossing-away-from-crosswalk.yml), which has
   its own gap and severity evidence. [inference]
+  A grade-separated crossing is the extreme case: the diversion includes a climb or a
+  descent. In British police data, 2021–2025, 168 pedestrians were hurt within 50 m of a
+  footbridge or subway, and 62 of them were crossing elsewhere in the carriageway. [verified]
+  Source:
+  [STATS19, pedestrians near a footbridge or subway](../../catalog/dft-stats19-2021-2025-pedestrians-near-footbridge-or-subway.md).
+  How many people cross at grade there, against those who use the bridge or subway, is not
+  counted. [verified] See [pedestrian footbridge](../facility/pedestrian-footbridge.yml).
 properties:
   behavior_kind: compliance
 links:
@@ -50,6 +57,10 @@ links:
   - target: ../../catalog/dft-2009-ltn-2-09-pedestrian-guardrailing.md
     relationship: cites
   - target: ../../catalog/al-bargi-2023-zebra-crossing-utilization.md
+    relationship: cites
+  - target: ../facility/pedestrian-footbridge.yml
+    relationship: related-to
+  - target: ../../catalog/dft-stats19-2021-2025-pedestrians-near-footbridge-or-subway.md
     relationship: cites
   - target: ../behavior.ont.yml
     relationship: instance-of
