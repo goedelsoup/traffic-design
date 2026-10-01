@@ -9,6 +9,12 @@ description: |
   [Pérez-Zuriaga et al. 2021](../../catalog/perez-zuriaga-2021.md) Table 3 and §3.4. Drivers who slowed and followed before
   passing a single rider left about 0.24 m more than those who passed at speed. [verified]
   Source: Table 4.
+  The same choice is made when passing a [horse rider](../road-user-type/horse-rider.yml), for
+  whom the British Horse Society advises a 2 m gap at no more than 15 mph. [verified] In 4,107 British equestrian
+  incident reports, the driver was said to have passed too close in 84.2%. [verified] Source:
+  [Pollard and Grewar 2020](../../catalog/pollard-grewar-2020-equestrian-road-safety.md) §2,
+  Table 1. Those are reporters' judgements, not measured gaps, so the clearance drivers leave
+  a horse is [open].
 properties:
   behavior_kind: spacing
 links:
@@ -17,6 +23,8 @@ links:
   - target: ../maneuver/overtake-cyclist.yml
     relationship: realized-in
   - target: ../../catalog/perez-zuriaga-2021.md
+    relationship: cites
+  - target: ../../catalog/pollard-grewar-2020-equestrian-road-safety.md
     relationship: cites
   - target: ../behavior.ont.yml
     relationship: instance-of
