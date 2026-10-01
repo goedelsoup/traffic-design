@@ -1,0 +1,54 @@
+class: model
+label: Brake-light cellular automaton for highway traffic
+description: |
+  A cellular automaton for one lane of highway traffic. Road and time are cut into cells and
+  steps, and each car's speed is updated by a few local rules. It extends the Nagel–Schreckenberg
+  model with three rules: a stopped car is slow to start; a driver anticipates where the car
+  ahead will be next; and a driver reacts to the brake light of a car ahead within a time
+  horizon. [verified] Source:
+  [Knospe et al. 2000](../../catalog/knospe-2000-brake-light-ca.md) pp. 1–2. It sits between
+  the [Intelligent Driver Model](intelligent-driver-model.yml), which is continuous, and a
+  macroscopic flow model. It is microscopic, but each update is a few integer comparisons,
+  so very large networks can be simulated. [inference]
+  The authors set the horizon h at 6 s, the lowest of the published estimates they cite
+  (6–11 s), and report that the model gave correct results only with h of at least 6 s.
+  [verified] Source: p. 2.
+  With the parameters fitted, the simulated fundamental diagram, speed–gap curves and headway
+  distributions resembled those of one highway loop data set. It showed free, synchronised
+  and stop-and-go states. [verified] Source: Figs 1–4. The comparison is visual, with no
+  error measure. [verified] Two of its matches are calibrated rather than predicted. The
+  free-flow slope fixes the top speed, and the stopped-car braking probability p0 = 0.5 was
+  chosen to give a jam moving upstream at about 12.75 km/h. [verified] Source: p. 4.
+  So the model's [stop-and-go wave](../flow-phenomenon/stop-and-go-wave.yml) speed is an
+  input, not evidence about that speed. [inference] It does reproduce a jam outflow below
+  the maximum free flow. [verified] Source: Fig. 1 inset. That is the form of
+  [capacity drop](../flow-phenomenon/bottleneck-capacity-drop.yml) at a standing jam.
+  [inference]
+  Two of its known artefacts matter for safety use. Headways below 1 s in free flow were
+  "significantly underestimated" until 25% faster vehicles were added. [verified] In
+  congested flow, a peak at 1 s is the model's own minimum headway, not a driver behaviour.
+  [verified] Source: p. 5. Headway outputs from it should therefore not be read as
+  close-following risk without that check. [inference] It has one lane, no lane changes and
+  no ramps. [verified]
+properties:
+  model_family: cellular-automaton
+  formulation: |
+    Cells of 1.5 m, steps of 1 s, cars 5 cells long. [verified] Each step, for each car:
+    choose the random-braking probability p0 if stopped, pb if the leader's brake light is on
+    within ts = min(v, h), else pd; accelerate by one cell/s unless a brake light within the
+    horizon forbids it; cut speed to the effective gap d + max(min(d_next, v_next) −
+    gapsecurity, 0); with probability p slow by one cell/s, setting the brake light if p = pb;
+    move. [verified] Parameters as fitted: vmax = 20 cells/s (108 km/h), pd = 0.1 (printed as p), p0 = 0.5,
+    pb = 0.94, gapsecurity = 7, h = 6 s. [verified] Source: Equation 1, Fig. 1 caption.
+links:
+  - target: ../mechanism/car-following-instability.yml
+    relationship: represents
+    claim_tag: inference
+  - target: ../performance-measure/lane-throughput.yml
+    relationship: predicts
+    claim_tag: verified
+    source: knospe-2000-brake-light-ca
+  - target: ../../catalog/knospe-2000-brake-light-ca.md
+    relationship: cites
+  - target: ../model.ont.yml
+    relationship: instance-of
