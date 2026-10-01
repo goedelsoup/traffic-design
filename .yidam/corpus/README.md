@@ -34,14 +34,14 @@ Sorted by: kind, then alphabetically.
 | [emergency-evacuation.yml](context/emergency-evacuation.yml) | context | Emergency evacuation | 3 | 0v / 2i / 1o | — | 17 |
 | [precipitation.yml](context/precipitation.yml) | context | Precipitation (rain and snow) | 5 | 2v / 4i / 0o | 0v / 3i / 0o | 35 |
 | [wet-surface.yml](context/wet-surface.yml) | context | Wet riding surface | 4 | 3v / 1i / 2o | — | 27 |
-| [pedestrian-hybrid-beacon.yml](control-device/pedestrian-hybrid-beacon.yml) | control-device | Pedestrian hybrid beacon (HAWK) | 4 | 3v / 1i / 0o | — | 24 |
+| [pedestrian-hybrid-beacon.yml](control-device/pedestrian-hybrid-beacon.yml) | control-device | Pedestrian hybrid beacon (HAWK) | 6 | 7v / 2i / 0o | — | 39 |
 | [pedestrian-signal-head.yml](control-device/pedestrian-signal-head.yml) | control-device | Pedestrian signal head | 4 | 2v / 0i / 0o | — | 23 |
 | [rectangular-rapid-flashing-beacon.yml](control-device/rectangular-rapid-flashing-beacon.yml) | control-device | Rectangular rapid flashing beacon (RRFB) | 5 | 4v / 2i / 0o | 0v / 1i / 0o | 38 |
 | [vehicle-signal-head.yml](control-device/vehicle-signal-head.yml) | control-device | Vehicle signal head | 2 | 0v / 2i / 0o | — | 15 |
 | [yield-sign.yml](control-device/yield-sign.yml) | control-device | Yield sign | 3 | 1v / 2i / 0o | — | 19 |
 | [fixed-time-signal-control.yml](control-scheme/fixed-time-signal-control.yml) | control-scheme | Fixed-time signal control | 3 | 0v / 3i / 0o | — | 19 |
 | [leading-pedestrian-interval.yml](control-scheme/leading-pedestrian-interval.yml) | control-scheme | Leading pedestrian interval | 5 | 4v / 0i / 0o | — | 27 |
-| [pedestrian-actuated-red-indication.yml](control-scheme/pedestrian-actuated-red-indication.yml) | control-scheme | Pedestrian-actuated red indication | 3 | 1v / 2i / 0o | — | 20 |
+| [pedestrian-actuated-red-indication.yml](control-scheme/pedestrian-actuated-red-indication.yml) | control-scheme | Pedestrian-actuated red indication | 5 | 4v / 3i / 0o | — | 34 |
 | [pedestrian-priority-at-uncontrolled-crosswalk.yml](control-scheme/pedestrian-priority-at-uncontrolled-crosswalk.yml) | control-scheme | Pedestrian priority at an uncontrolled crosswalk | 3 | 2v / 2i / 0o | — | 22 |
 | [yield-on-entry.yml](control-scheme/yield-on-entry.yml) | control-scheme | Yield on entry | 3 | 3v / 1i / 0o | — | 23 |
 | [evacuation-surge.yml](demand-profile/evacuation-surge.yml) | demand-profile | Platform evacuation surge | 2 | 0v / 3i / 0o | — | 16 |
@@ -72,6 +72,7 @@ Sorted by: kind, then alphabetically.
 | [yellow-change-interval.yml](design-parameter/yellow-change-interval.yml) | design-parameter | Yellow change interval | 2 | 0v / 2i / 0o | — | 18 |
 | [aashto-green-book-stopping-sight-distance.yml](design-standard/aashto-green-book-stopping-sight-distance.yml) | design-standard | AASHTO Green Book stopping sight distance | 5 | 2v / 1i / 1o | — | 28 |
 | [manual-for-streets-stopping-sight-distance.yml](design-standard/manual-for-streets-stopping-sight-distance.yml) | design-standard | Manual for Streets stopping sight distance | 5 | 5v / 0i / 1o | — | 35 |
+| [mutcd-2009-pedestrian-hybrid-beacon.yml](design-standard/mutcd-2009-pedestrian-hybrid-beacon.yml) | design-standard | MUTCD 2009 pedestrian hybrid beacon | 7 | 8v / 2i / 1o | 0v / 1i / 0o | 49 |
 | [mutcd-leading-pedestrian-interval.yml](design-standard/mutcd-leading-pedestrian-interval.yml) | design-standard | MUTCD leading pedestrian interval | 6 | 1v / 1i / 0o | 0v / 1i / 0o | 33 |
 | [mutcd-pedestrian-walking-speed.yml](design-standard/mutcd-pedestrian-walking-speed.yml) | design-standard | MUTCD pedestrian clearance walking speed | 7 | 5v / 2i / 0o | — | 43 |
 | [nchrp-1043-maximum-entering-design-speed.yml](design-standard/nchrp-1043-maximum-entering-design-speed.yml) | design-standard | NCHRP 1043 maximum entering design speed | 4 | 2v / 1i / 0o | — | 25 |
@@ -93,6 +94,7 @@ Sorted by: kind, then alphabetically.
 | [fhwa-2006-weather-freeway-parameters.yml](finding/fhwa-2006-weather-freeway-parameters.yml) | finding | FHWA 2006 — on three US metropolitan freeway networks, rain cut capacity by 10–11% at any intensity and snow by 12–20%, while jam density did not change | 4 | 5v / 3i / 0o | — | 42 |
 | [fitzpatrick-2006-pedestrian-accepted-gap.yml](finding/fitzpatrick-2006-pedestrian-accepted-gap.yml) | finding | NCHRP 562 — pedestrians' 85th-percentile accepted gap was 8.4 s, below the HCM critical gap | 4 | 4v / 1i / 0o | — | 31 |
 | [fitzpatrick-2006-yielding-by-treatment.yml](finding/fitzpatrick-2006-yielding-by-treatment.yml) | finding | NCHRP 562 — drivers yielded 97–99% at red-indication crossings, and 17–87% at other treatments | 6 | 4v / 0i / 0o | — | 38 |
+| [fitzpatrick-park-2010-hawk-crashes.yml](finding/fitzpatrick-park-2010-hawk-crashes.yml) | finding | Fitzpatrick and Park 2010 — Tucson HAWK beacons went with about a third of the expected pedestrian crashes | 6 | 12v / 5i / 1o | 0v / 2i / 0o | 61 |
 | [fyhri-2017-seasonal-cyclist-overlooks.yml](finding/fyhri-2017-seasonal-cyclist-overlooks.yml) | finding | Fyhri et al. 2017 — Oslo cyclists report fewer overlooks by drivers as the season fills up | 4 | 12v / 1i / 0o | 0v / 0i / 1o | 50 |
 | [gazis-1960-amber-observations.yml](finding/gazis-1960-amber-observations.yml) | finding | Gazis et al. 1960 — almost every observed amber left a dilemma zone | 5 | 4v / 3i / 0o | 0v / 2i / 0o | 45 |
 | [hayat-2025-i24-single-vehicle-wave-damping.yml](finding/hayat-2025-i24-single-vehicle-wave-damping.yml) | finding | Hayat et al. 2025 — one controlled car in one lane of a four-lane freeway halved speed variance behind it | 5 | 5v / 3i / 0o | 0v / 1i / 0o | 38 |
@@ -115,7 +117,7 @@ Sorted by: kind, then alphabetically.
 | [nchrp-731-brake-response-deceleration.yml](finding/nchrp-731-brake-response-deceleration.yml) | finding | NCHRP 731 — drivers stopping at yellow brake after 1.00 s and decelerate at 10.08 ft/s² on average | 4 | 4v / 2i / 0o | 0v / 1i / 0o | 36 |
 | [nchrp-731-stopping-probability-band.yml](finding/nchrp-731-stopping-probability-band.yml) | finding | NCHRP 731 — drivers 2.5 to 5.2 s from the stop line split between stopping and going | 5 | 3v / 2i / 0o | 0v / 2i / 0o | 36 |
 | [nchrp-841-advance-yield-line-crashes.yml](finding/nchrp-841-advance-yield-line-crashes.yml) | finding | NCHRP 841 — advance yield or stop lines with signs went with fewer pedestrian crashes before-after (CMF 0.636), less clearly across sites | 6 | 6v / 2i / 0o | 0v / 2i / 0o | 45 |
-| [nchrp-841-phb-pedestrian-crashes.yml](finding/nchrp-841-phb-pedestrian-crashes.yml) | finding | NCHRP 841 — pedestrian hybrid beacons with advance markings went with about a quarter of the expected pedestrian crashes | 6 | 11v / 3i / 0o | 0v / 2i / 0o | 53 |
+| [nchrp-841-phb-pedestrian-crashes.yml](finding/nchrp-841-phb-pedestrian-crashes.yml) | finding | NCHRP 841 — pedestrian hybrid beacons with advance markings went with about a quarter of the expected pedestrian crashes | 7 | 12v / 4i / 0o | 0v / 2i / 0o | 59 |
 | [nchrp-841-refuge-island-crashes.yml](finding/nchrp-841-refuge-island-crashes.yml) | finding | NCHRP 841 — a refuge island went with about 30% fewer pedestrian crashes in two designs, and about 26% fewer total crashes | 6 | 8v / 3i / 0o | 0v / 2i / 0o | 52 |
 | [nchrp-841-rrfb-pedestrian-crashes.yml](finding/nchrp-841-rrfb-pedestrian-crashes.yml) | finding | NCHRP 841 — the RRFB's pedestrian-crash CMF of 0.526 is a cross-sectional estimate with p 0.34 | 5 | 8v / 2i / 1o | 0v / 0i / 1o | 43 |
 | [nhtsa-2022-pedestrian-deaths-in-dark.yml](finding/nhtsa-2022-pedestrian-deaths-in-dark.yml) | finding | NHTSA 2022 — 78% of US pedestrian deaths occur in the dark | 4 | 4v / 2i / 0o | 0v / 1i / 0o | 29 |
