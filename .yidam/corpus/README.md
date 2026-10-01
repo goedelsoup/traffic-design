@@ -52,6 +52,7 @@ Sorted by: kind, then alphabetically.
 | [precipitation.yml](context/precipitation.yml) | context | Precipitation (rain and snow) | 7 | 3v / 6i / 0o | 0v / 4i / 0o | 48 |
 | [ramadan-fasting-month.yml](context/ramadan-fasting-month.yml) | context | Ramadan fasting month | 6 | 8v / 6i / 1o | 0v / 2i / 0o | 49 |
 | [snow-and-ice-on-footways.yml](context/snow-and-ice-on-footways.yml) | context | Snow and ice on footways | 5 | 10v / 5i / 3o | 1v / 0i / 0o | 52 |
+| [traffic-signal-outage.yml](context/traffic-signal-outage.yml) | context | Traffic signal outage | 11 | 9v / 8i / 3o | 0v / 2i / 0o | 66 |
 | [wet-surface.yml](context/wet-surface.yml) | context | Wet riding surface | 5 | 6v / 1i / 2o | — | 35 |
 | [accessible-pedestrian-signal.yml](control-device/accessible-pedestrian-signal.yml) | control-device | Accessible pedestrian signal | 5 | 11v / 4i / 2o | 0v / 1i / 0o | 56 |
 | [advanced-stop-line-for-two-wheelers.yml](control-device/advanced-stop-line-for-two-wheelers.yml) | control-device | Advanced stop line for motorized two-wheelers | 6 | 8v / 6i / 3o | 0v / 1i / 0o | 57 |
