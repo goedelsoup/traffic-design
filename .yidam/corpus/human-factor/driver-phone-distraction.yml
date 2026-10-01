@@ -24,6 +24,14 @@ description: |
   driven first, so practice and fatigue are mixed into the comparison. [verified] Source:
   Procedure. The paper cites a meta-analysis of 33 studies giving a mean 0.25 s increase for
   phone conversation; that review was not read. [verified] Source: Introduction.
+  How often drivers carry this cost is in
+  [driver phone use while driving](../behavior/driver-phone-use.yml). In daytime roadside
+  observation in Maputo, 9.3% of drivers were on a phone. Among them, texting or reading
+  was 40.5% of men's use and 36.1% of women's, and talking or listening was more common.
+  [verified] Source: [Maposse et al. 2025](../../catalog/maposse-2025-maputo-phone-use.md)
+  Tables 2–3. The simulator tested only reading, texting and image tasks, with no
+  conversation task. [verified] Source: McNabb and Gray, Procedure. So its 0.26–0.30 s
+  applies directly only to the reading and texting share of observed use. [inference]
 properties:
   factor_kind: cognitive
   unit: s
@@ -37,6 +45,8 @@ links:
     claim_tag: verified
     source: mcnabb-gray-2016-smartphone-driving
   - target: ../../catalog/mcnabb-gray-2016-smartphone-driving.md
+    relationship: cites
+  - target: ../../catalog/maposse-2025-maputo-phone-use.md
     relationship: cites
   - target: ../human-factor.ont.yml
     relationship: instance-of

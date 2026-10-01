@@ -1,0 +1,41 @@
+class: behavior
+label: Driver phone use while driving
+description: |
+  How often drivers talk on, listen to, read or type on a phone while the vehicle is moving,
+  and where they do it. It is the exposure side of
+  [driver distraction by smartphone use](../human-factor/driver-phone-distraction.yml): that
+  node gives the cost per use, this one how common the use is. [inference]
+  At nine urban sites in Maputo in 2021, observers coded every fifth vehicle entering a 15 m
+  zone on weekday mornings, middays and afternoons. Of 11,680 drivers, 9.3% were using a
+  phone (95% CI 8.8–9.8). [verified] Source:
+  [Maposse et al. 2025](../../catalog/maposse-2025-maputo-phone-use.md) §2.4, Table 2.
+  Use varied by setting:
+  - **Straight roads with a zebra crossing:** 12.9%, and 14.8% among car drivers. [verified]
+  - **Intersections:** 7.1%. [verified]
+  - **Beside roadside markets:** 7.5%. [verified]
+  Source: Table 2. So use on the straight roads was about 1.7–1.8 times that at the other two
+  site types. [inference] Car drivers used a phone most (10.3%) and drivers of motorised
+  three-wheelers least (3.3%). [verified] Source: Table 2. Among users, speaking or listening
+  was more common than texting or reading for both men (46.4% against 40.5%) and women (52.6%
+  against 36.1%). [verified] Source: Table 3.
+  The straight-road sites were also the ones with zebra crossings, so on those roads drivers
+  were on the phone more often where pedestrians cross. [inference] Why use was higher there
+  is [open]. The authors offer two untested readings: drivers take more care in complex
+  settings, or slow traffic gives them the chance to use the phone. [verified] Source:
+  Discussion.
+  The coding did not separate handheld from hands-free use. [verified] There were no evening,
+  night or Sunday observations, and drivers could hide their phones. [verified] Source:
+  §2.4; Discussion, limitations. Hidden use would make 9.3% an undercount of daytime use.
+  [inference] The authors expect less use at night, because of the risk of theft. [verified]
+  Source: Discussion, limitations. How it compares with other cities, and whether the site pattern holds
+  elsewhere, is [open].
+properties:
+  behavior_kind: attention
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: exhibited-by
+    claim_tag: verified
+  - target: ../../catalog/maposse-2025-maputo-phone-use.md
+    relationship: cites
+  - target: ../behavior.ont.yml
+    relationship: instance-of

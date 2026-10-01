@@ -22,6 +22,7 @@ Sorted by: kind, then alphabetically.
 |---|---|---|---|---|---|---|
 | [car-following.yml](behavior/car-following.yml) | behavior | Car following | 6 | 4v / 2i / 1o | 0v / 1i / 0o | 35 |
 | [crowd-spacing.yml](behavior/crowd-spacing.yml) | behavior | Interpersonal spacing in crowds | 6 | 4v / 3i / 0o | — | 32 |
+| [driver-phone-use.yml](behavior/driver-phone-use.yml) | behavior | Driver phone use while driving | 3 | 10v / 4i / 2o | 1v / 0i / 0o | 41 |
 | [driver-yielding.yml](behavior/driver-yielding.yml) | behavior | Driver yielding to pedestrians | 5 | 4v / 3i / 0o | — | 31 |
 | [e-bike-red-light-running.yml](behavior/e-bike-red-light-running.yml) | behavior | E-bike rider running a red light | 4 | 9v / 9i / 5o | 0v / 2i / 0o | 62 |
 | [gap-acceptance.yml](behavior/gap-acceptance.yml) | behavior | Gap acceptance at a yield-controlled entry | 6 | 10v / 4i / 0o | — | 50 |
@@ -222,7 +223,7 @@ Sorted by: kind, then alphabetically.
 | [child-pedestrian-crossing-skill.yml](human-factor/child-pedestrian-crossing-skill.yml) | human-factor | Child pedestrian road-crossing skill | 6 | 10v / 7i / 2o | — | 62 |
 | [disability-glare.yml](human-factor/disability-glare.yml) | human-factor | Disability glare from oncoming headlights | 3 | 8v / 3i / 2o | 1v / 0i / 0o | 42 |
 | [driver-attention-to-cyclists.yml](human-factor/driver-attention-to-cyclists.yml) | human-factor | Driver attention to cyclists | 5 | 14v / 9i / 1o | 0v / 1i / 0o | 61 |
-| [driver-phone-distraction.yml](human-factor/driver-phone-distraction.yml) | human-factor | Driver distraction by smartphone use | 4 | 6v / 6i / 1o | 2v / 0i / 0o | 42 |
+| [driver-phone-distraction.yml](human-factor/driver-phone-distraction.yml) | human-factor | Driver distraction by smartphone use | 5 | 8v / 7i / 1o | 2v / 0i / 0o | 52 |
 | [driver-sleep-loss.yml](human-factor/driver-sleep-loss.yml) | human-factor | Driver sleep loss | 3 | 10v / 3i / 1o | 1v / 0i / 0o | 44 |
 | [pedestrian-distraction.yml](human-factor/pedestrian-distraction.yml) | human-factor | Pedestrian distraction (mobile device, music, conversation) | 4 | 6v / 2i / 0o | — | 35 |
 | [pedestrian-impact-tolerance.yml](human-factor/pedestrian-impact-tolerance.yml) | human-factor | Pedestrian impact tolerance | 2 | 0v / 2i / 0o | — | 16 |
