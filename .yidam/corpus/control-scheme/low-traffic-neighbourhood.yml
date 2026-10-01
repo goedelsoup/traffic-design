@@ -1,0 +1,41 @@
+class: control-scheme
+label: Low traffic neighbourhood
+description: |
+  A rule that closes a group of residential streets to through motor traffic while every home
+  stays reachable by car. Modal filters (planters, bollards, or camera-enforced gates) stop
+  motor vehicles at chosen points and let pedestrians and cycles pass. [verified] Source:
+  [Goodman et al. 2021](../../catalog/goodman-2021-london-ltn-injuries.md) §1 and Figure 1. It
+  removes the cut-through, not the access, so traffic inside falls to what starts or ends
+  there. [inference]
+  In 72 London LTNs made in 2020, injuries recorded by police inside the areas fell relative to
+  the rest of London by a ratio of 0.51 (p<0.001), from a mean of 81 in October–December 2018
+  and 2019 to 35 in October–December 2020. [verified] Source: Table 1. Pedestrian injuries fell
+  most, from a mean of 30 to 3 (ratio 0.15), and car-occupant injuries from 21 to 6 (ratio 0.37).
+  Cyclist injuries barely moved, 18 to 17 (ratio 0.88, p = 0.77). [verified] Cycling inside the
+  LTNs rose by a median 69% in five monitored schemes, so per-trip cycling risk probably fell
+  more than the count. [inference]
+  The rule's feared cost is displacement onto the boundary. On boundary roads injuries did not
+  change relative to the rest of London (ratio 1.05, p = 0.35), and monitored motor traffic
+  there fell by a median 6% against 13% on London's largest major roads. [verified] Source:
+  Table 1; footnote 5. So in the first months the traffic removed from inside did not
+  show up as boundary injuries. [inference]
+  The post period was October–December 2020, under the Covid-19 pandemic and within months of
+  the schemes going in, and the pedestrian result rests on 3 injuries. [verified] Whether the effect lasts, and whether it holds
+  outside London's dense grid where boundary roads have less spare capacity, is [open].
+properties:
+  control_type: access-restriction
+  right_of_way: |
+    Motor vehicles may enter and leave the area but may not pass a modal filter; pedestrians
+    and cycles pass every filter. [verified]
+links:
+  - target: ../control-scheme/cordon-congestion-charge.yml
+    relationship: related-to
+  - target: ../facility/school-street.yml
+    relationship: related-to
+  - target: ../road-user-type/pedestrian.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/goodman-2021-london-ltn-injuries.md
+    relationship: cites
+  - target: ../control-scheme.ont.yml
+    relationship: instance-of
