@@ -12,6 +12,14 @@ description: |
   It excludes geometric delay, the time lost slowing for a roundabout's curves even with no
   traffic. [verified] A comparison of a roundabout with a signal on control delay alone
   therefore favours the roundabout by the geometric delay its curves add. [inference]
+  The same measure applies where a road is held for a passing train. At one
+  [level crossing](../facility/railway-level-crossing.yml), simulated mean delay on the three
+  approaches fell from 12.9–44.2 s/veh to 2.0–5.4 s/veh when the closure was cut from 172 s
+  to 54 s. [verified] Source:
+  [Zawodny et al. 2023](../../catalog/zawodny-2023-level-crossing-closure.md) Table 3. That is
+  a larger proportional fall than the closure's own 68.6%, as expected if delay grows with
+  the square of the time traffic is held. [inference] Whether the HCM's level-of-service
+  grades, written for intersections, fit closures this long is [open].
 properties:
   measure_family: efficiency
   unit: s/veh
@@ -22,6 +30,8 @@ links:
   - target: ../../catalog/nchrp-1043.md
     relationship: cites
   - target: ../../catalog/nchrp-672.md
+    relationship: cites
+  - target: ../../catalog/zawodny-2023-level-crossing-closure.md
     relationship: cites
   - target: ../performance-measure.ont.yml
     relationship: instance-of
