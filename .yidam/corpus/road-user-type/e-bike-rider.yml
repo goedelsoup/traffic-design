@@ -40,6 +40,20 @@ description: |
   For design, the role combines a cyclist's exposure with a higher speed and, among the
   injured, an older rider. [inference] No source read measures pedelec crashes by speed.
   [open]
+
+  **Signal compliance.** In Hangzhou, 4.26% of 99,407 observed e-bike riders ran red lights
+  at 16 unpoliced signalised intersections, and 21.17% rode with no helmet or one worn
+  incorrectly. [verified] Source:
+  [Xu et al. 2024](../../catalog/xu-2024-hangzhou-ebike-riding-practices.md) Table 5. The
+  red-light rate was lower at the morning peak and where a separate non-motorised lane
+  existed. See [e-bike red-light running](../behavior/e-bike-red-light-running.yml). In the
+  same study, 96.6% of 789 riders interviewed said they would use a helmet. [verified]
+  Source: Discussion. Stated and observed practice therefore differ for this role.
+  [inference]
+  The word "e-bike" does not name one vehicle across sources. The Hangzhou sample includes
+  "standard-exceeding e-bikes" and does not say whether they need pedalling. [verified]
+  Source: §2.2. So whether its rates carry over to the pedal-assisted rider described above
+  is [open].
 properties:
   protection: unprotected
   typical_speed: 6.0
@@ -49,6 +63,8 @@ links:
   - target: ../../catalog/riiser-2026.md
     relationship: cites
   - target: ../../catalog/ozman-2026.md
+    relationship: cites
+  - target: ../../catalog/xu-2024-hangzhou-ebike-riding-practices.md
     relationship: cites
   - target: ../road-user-type.ont.yml
     relationship: instance-of
