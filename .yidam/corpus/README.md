@@ -342,7 +342,7 @@ Sorted by: kind, then alphabetically.
 | [volume-to-capacity-ratio.yml](performance-measure/volume-to-capacity-ratio.yml) | performance-measure | Volume-to-capacity ratio | 3 | 3v / 1i / 0o | 0v / 1i / 0o | 23 |
 | [child-pedestrian.yml](road-user-type/child-pedestrian.yml) | road-user-type | Child pedestrian | 7 | 10v / 5i / 2o | 0v / 1i / 0o | 61 |
 | [cyclist.yml](road-user-type/cyclist.yml) | road-user-type | Cyclist | 8 | 8v / 6i / 1o | — | 68 |
-| [driver.yml](road-user-type/driver.yml) | road-user-type | Driver | 6 | 2v / 3i / 0o | 1v / 0i / 0o | 32 |
+| [driver.yml](road-user-type/driver.yml) | road-user-type | Driver | 8 | 3v / 3i / 0o | 1v / 0i / 0o | 41 |
 | [e-bike-rider.yml](road-user-type/e-bike-rider.yml) | road-user-type | E-bike rider | 5 | 12v / 9i / 6o | — | 70 |
 | [e-scooter-rider.yml](road-user-type/e-scooter-rider.yml) | road-user-type | E-scooter rider | 5 | 6v / 5i / 2o | — | 47 |
 | [horse-rider.yml](road-user-type/horse-rider.yml) | road-user-type | Horse rider or handler | 2 | 11v / 5i / 2o | — | 40 |
