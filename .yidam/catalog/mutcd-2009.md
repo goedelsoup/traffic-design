@@ -1,6 +1,6 @@
 ---
-name: MUTCD 2009 edition, Chapters 4E and 4F, with Sections 2B.04–2B.09, 2B.54 and 4D.04
-description: The 2009 Manual on Uniform Traffic Control Devices, Chapter 4E (pedestrian control features) — pedestrian walking speeds for signal timing, countdown pedestrian signals and accessible pedestrian signals — Chapter 4F (pedestrian hybrid beacons), and the turn-on-red provisions of Sections 2B.54 and 4D.04; superseded by the 11th edition.
+name: MUTCD 2009 edition, Chapters 4E and 4F, with Sections 2B.04–2B.09, 2B.54, 3B.18 and 4D.04
+description: The 2009 Manual on Uniform Traffic Control Devices, Chapter 4E (pedestrian control features) — pedestrian walking speeds for signal timing, countdown pedestrian signals and accessible pedestrian signals — Chapter 4F (pedestrian hybrid beacons), the turn-on-red provisions of Sections 2B.54 and 4D.04, and the crosswalk-marking provisions of Section 3B.18; superseded by the 11th edition.
 type: standard
 obtained: true
 retrieved: 2026-09-30
@@ -17,6 +17,9 @@ location:
   - kind: url
     value: https://mutcd.fhwa.dot.gov/htm/2009/part4/part4d.htm
     description: FHWA HTML of Chapter 4D (only Section 4D.04 ¶03, the meanings of steady red indications, read 2026-10-01)
+  - kind: url
+    value: https://mutcd.fhwa.dot.gov/htm/2009/part3/part3b.htm
+    description: FHWA HTML of Chapter 3B (only Section 3B.18, crosswalk markings, read 2026-10-01; Figures 3B-17, 3B-19 and 3B-20 are images and were not read)
 ---
 
 Federal Highway Administration, *Manual on Uniform Traffic Control Devices*, 2009 edition,
@@ -177,3 +180,27 @@ No study of whether accessible signals change crossing outcomes is in this chapt
 - None of these sections states who goes first when several vehicles stop at a multi-way stop;
   that is left to state law, which was not read. The sections give no evidence for any of the
   thresholds.
+
+**Crosswalk markings: Section 3B.18 (read 2026-10-01, ¶01–18):**
+- ¶03 (Support): "At non-intersection locations, crosswalk markings legally establish the
+  crosswalk."
+- ¶04 (Standard): crosswalk lines "shall consist of solid white lines" and "shall not be less
+  than 6 inches or greater than 24 inches in width". ¶05 (Guidance): a gap between transverse
+  lines, or a crosswalk width, of not less than 6 feet.
+- ¶08 (Guidance): "Crosswalk lines should not be used indiscriminately. An engineering study
+  should be performed before a marked crosswalk is installed at a location away from a traffic
+  control signal or an approach controlled by a STOP or YIELD sign." It lists lanes, median,
+  distance to signals, pedestrian volumes and delays, ADT, speed, geometry, consolidation of
+  crossings and street lighting.
+- ¶09 (Guidance): "New marked crosswalks alone, without other measures designed to reduce
+  traffic speeds, shorten crossing distances, enhance driver awareness of the crossing, and/or
+  provide active warning of pedestrian presence, should not be installed across uncontrolled
+  roadways where the speed limit exceeds 40 mph and either: The roadway has four or more lanes
+  of travel without a raised median or pedestrian refuge island and an ADT of 12,000 vehicles
+  per day or greater; or The roadway has four or more lanes of travel with a raised median or
+  pedestrian refuge island and an ADT of 15,000 vehicles per day or greater."
+- ¶11 (Guidance): warning signs for all marked crosswalks at non-intersection locations, and
+  parking prohibitions for visibility.
+- ¶13–15 (Option, Guidance): diagonal or longitudinal (high-visibility) lines 12–24 in wide,
+  gaps 12–60 in, avoiding wheel paths, gap at most 2.5 times line width.
+- The section cites no study for the ¶09 thresholds.
