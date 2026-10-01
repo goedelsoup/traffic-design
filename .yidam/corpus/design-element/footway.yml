@@ -26,6 +26,12 @@ description: |
   See [footway cycling](../behavior/footway-cycling.yml). A footway therefore also carries
   cyclists who judge the carriageway beside it unsafe, so its width and the kerbside conflicts
   depend partly on how the carriageway is designed. [inference]
+  Where there is no footway, people walk in the road. In British injury records for 2021–2025,
+  2,854 pedestrians were hurt walking along in the carriageway facing traffic and 2,686 with
+  their back to it. [verified] Source:
+  [STATS19 pedestrians walking along](../../catalog/dft-stats19-2021-2025-pedestrians-walking-along.md).
+  The files do not record whether a footway was there. [verified] See
+  [walking direction along the carriageway](../behavior/walking-direction-along-carriageway.yml).
 properties:
   element_kind: separation
   primary_function: keep people walking apart from vehicle traffic along a street
@@ -41,6 +47,10 @@ links:
   - target: ../behavior/footway-cycling.yml
     relationship: related-to
   - target: ../../catalog/dft-stats19-2021-2025-pedal-cycles-on-footway.md
+    relationship: cites
+  - target: ../behavior/walking-direction-along-carriageway.yml
+    relationship: related-to
+  - target: ../../catalog/dft-stats19-2021-2025-pedestrians-walking-along.md
     relationship: cites
   - target: ../design-element.ont.yml
     relationship: instance-of
