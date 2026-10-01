@@ -16,6 +16,10 @@ description: |
   Where the passenger car is the design vehicle, as on residential streets, it sets the
   smallest corner radius the geometry will allow, because its turning path is what the radius
   must accommodate. [inference]
+  This node describes the combustion-engine car. In Great Britain in 2019–2023, the
+  [battery electric car](battery-electric-car.yml) injured pedestrians at the same rate per
+  mile, and no more severely. [verified] Source: [Wadud 2025](../../catalog/wadud-2025.md)
+  Tables 1–2.
 properties:
   mass: 1500
   length: 4.5
@@ -29,6 +33,8 @@ links:
   - target: ../../catalog/hu-monfort-cicchino-2023.md
     relationship: cites
   - target: ../../catalog/roudsari-2004.md
+    relationship: cites
+  - target: ../../catalog/wadud-2025.md
     relationship: cites
   - target: ../vehicle-type.ont.yml
     relationship: instance-of
