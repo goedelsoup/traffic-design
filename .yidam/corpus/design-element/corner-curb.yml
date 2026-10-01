@@ -10,5 +10,7 @@ properties:
 links:
   - target: ../design-parameter/corner-radius.yml
     relationship: has-parameter
+  - target: ../design-parameter/kerb-height.yml
+    relationship: has-parameter
   - target: ../design-element.ont.yml
     relationship: instance-of
