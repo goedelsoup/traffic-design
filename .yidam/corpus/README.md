@@ -59,7 +59,7 @@ Sorted by: kind, then alphabetically.
 | [speed-limit-sign.yml](control-device/speed-limit-sign.yml) | control-device | Speed limit sign | 7 | 3v / 6i / 1o | — | 42 |
 | [stop-sign.yml](control-device/stop-sign.yml) | control-device | STOP sign | 3 | 5v / 1i / 1o | — | 30 |
 | [transverse-rumble-strip.yml](control-device/transverse-rumble-strip.yml) | control-device | Transverse rumble strip | 2 | 7v / 4i / 2o | — | 45 |
-| [vehicle-signal-head.yml](control-device/vehicle-signal-head.yml) | control-device | Vehicle signal head | 2 | 0v / 2i / 0o | — | 15 |
+| [vehicle-signal-head.yml](control-device/vehicle-signal-head.yml) | control-device | Vehicle signal head | 4 | 1v / 3i / 0o | — | 26 |
 | [yield-sign.yml](control-device/yield-sign.yml) | control-device | Yield sign | 4 | 4v / 3i / 0o | — | 28 |
 | [all-way-stop-control.yml](control-scheme/all-way-stop-control.yml) | control-scheme | All-way stop control | 3 | 4v / 3i / 3o | — | 35 |
 | [automated-speed-enforcement.yml](control-scheme/automated-speed-enforcement.yml) | control-scheme | Automated speed enforcement | 4 | 10v / 9i / 1o | — | 57 |
@@ -248,6 +248,7 @@ Sorted by: kind, then alphabetically.
 | [cyclist-pedestrian-zebra-conflict.yml](interaction/cyclist-pedestrian-zebra-conflict.yml) | interaction | Cyclist–pedestrian conflict at a zebra crossing | 5 | 6v / 7i / 1o | — | 46 |
 | [door-opening-into-cyclist.yml](interaction/door-opening-into-cyclist.yml) | interaction | Vehicle door opening into a cyclist's path | 5 | 11v / 7i / 1o | 0v / 1i / 0o | 48 |
 | [e-scooter-pedestrian-sidewalk-passing.yml](interaction/e-scooter-pedestrian-sidewalk-passing.yml) | interaction | E-scooter passing a pedestrian on a footway | 2 | 11v / 5i / 2o | — | 42 |
+| [emergency-vehicle-right-of-way-conflict.yml](interaction/emergency-vehicle-right-of-way-conflict.yml) | interaction | Emergency vehicle right-of-way conflict | 8 | 7v / 4i / 1o | 0v / 2i / 0o | 50 |
 | [entry-circulating-merge-conflict.yml](interaction/entry-circulating-merge-conflict.yml) | interaction | Entry–circulating merge conflict | 6 | 3v / 2i / 1o | — | 29 |
 | [motor-vehicle-overtaking-cyclist.yml](interaction/motor-vehicle-overtaking-cyclist.yml) | interaction | Motor vehicle overtaking a cyclist | 5 | 5v / 2i / 1o | — | 35 |
 | [multiple-threat-conflict.yml](interaction/multiple-threat-conflict.yml) | interaction | Multiple-threat conflict | 4 | 1v / 2i / 0o | — | 24 |
