@@ -152,6 +152,7 @@ Sorted by: kind, then alphabetically.
 | [tti-1769-3-lane-width-speed.yml](finding/tti-1769-3-lane-width-speed.yml) | finding | Fitzpatrick et al. 2000 — lane width predicts arterial speed only when posted speed is left out | 5 | 3v / 1i / 0o | 0v / 0i / 1o | 38 |
 | [tyrrell-2004-pedestrians-overestimate-visibility.yml](finding/tyrrell-2004-pedestrians-overestimate-visibility.yml) | finding | Tyrrell et al. 2004 — pedestrians overestimate how visible they are at night | 3 | 2v / 1i / 1o | 0v / 1i / 0o | 24 |
 | [tyrrell-2009-retroreflective-placement.yml](finding/tyrrell-2009-retroreflective-placement.yml) | finding | Tyrrell et al. 2009 — reflective markings on the limbs, not a vest, extend night detection | 3 | 4v / 2i / 0o | 0v / 1i / 0o | 38 |
+| [wadud-2025-ev-pedestrian-casualty-rate.yml](finding/wadud-2025-ev-pedestrian-casualty-rate.yml) | finding | Battery electric cars injured pedestrians at the same rate per mile as combustion cars in Great Britain, 2019–2023 | 4 | 11v / 2i / 0o | — | 39 |
 | [wood-2005-night-recognition.yml](finding/wood-2005-night-recognition.yml) | finding | Wood et al. 2005 — drivers recognize few pedestrians in black at night | 3 | 2v / 1i / 1o | 0v / 1i / 0o | 28 |
 | [yuan-2017-wave-versus-standing-queue.yml](finding/yuan-2017-wave-versus-standing-queue.yml) | finding | Yuan et al. 2017 — at a Dutch four-to-three lane drop, a stop-and-go wave discharged 5,220–5,400 veh/h and a standing queue 5,700–6,040 veh/h | 5 | 6v / 5i / 0o | — | 44 |
 | [zegeer-2005-marked-crosswalk-multilane-crashes.yml](finding/zegeer-2005-marked-crosswalk-multilane-crashes.yml) | finding | Zegeer et al. — on busy multilane roads, marked crosswalks alone had more pedestrian crashes than unmarked ones | 6 | 3v / 3i / 0o | 0v / 2i / 0o | 38 |
@@ -238,6 +239,7 @@ Sorted by: kind, then alphabetically.
 | [lateral-passing-clearance.yml](performance-measure/lateral-passing-clearance.yml) | performance-measure | Lateral passing clearance | 3 | 1v / 3i / 0o | — | 23 |
 | [ninety-fifth-percentile-queue.yml](performance-measure/ninety-fifth-percentile-queue.yml) | performance-measure | 95th-percentile queue | 4 | 3v / 0i / 0o | — | 22 |
 | [operating-speed.yml](performance-measure/operating-speed.yml) | performance-measure | Operating speed (85th-percentile free-flow speed) | 3 | 1v / 2i / 0o | — | 21 |
+| [pedestrian-casualty-rate-per-vehicle-mile.yml](performance-measure/pedestrian-casualty-rate-per-vehicle-mile.yml) | performance-measure | Pedestrian casualty rate per vehicle-mile | 2 | 3v / 3i / 0o | — | 25 |
 | [pedestrian-crossing-time.yml](performance-measure/pedestrian-crossing-time.yml) | performance-measure | Pedestrian crossing time | 3 | 1v / 3i / 0o | 0v / 1i / 0o | 27 |
 | [pedestrian-density.yml](performance-measure/pedestrian-density.yml) | performance-measure | Pedestrian density | 4 | 2v / 1i / 0o | 0v / 1i / 0o | 25 |
 | [pedestrian-fatality-risk.yml](performance-measure/pedestrian-fatality-risk.yml) | performance-measure | Pedestrian fatality risk given a crash | 6 | 2v / 3i / 0o | 0v / 1i / 0o | 35 |
@@ -261,10 +263,11 @@ Sorted by: kind, then alphabetically.
 | [patna-midblock-mixed-traffic-crossing.yml](scenario/patna-midblock-mixed-traffic-crossing.yml) | scenario | Unsignalized mid-block crossing of a six-lane arterial in Indian mixed traffic | 6 | 6v / 11i / 2o | 0v / 1i / 0o | 59 |
 | [signalized-intersection-evening-peak.yml](scenario/signalized-intersection-evening-peak.yml) | scenario | Signalized intersection in the evening peak after dark | 9 | 0v / 2i / 1o | — | 35 |
 | [station-platform-evacuation.yml](scenario/station-platform-evacuation.yml) | scenario | Station platform evacuation | 9 | 1v / 5i / 2o | — | 47 |
+| [battery-electric-car.yml](vehicle-type/battery-electric-car.yml) | vehicle-type | Battery electric car | 3 | 10v / 2i / 1o | — | 34 |
 | [conventional-bicycle.yml](vehicle-type/conventional-bicycle.yml) | vehicle-type | Conventional bicycle | 3 | 5v / 5i / 2o | — | 39 |
 | [full-size-pickup.yml](vehicle-type/full-size-pickup.yml) | vehicle-type | Full-size pickup truck | 5 | 4v / 1i / 1o | — | 34 |
 | [motorized-two-wheeler.yml](vehicle-type/motorized-two-wheeler.yml) | vehicle-type | Motorized two-wheeler (motorcycle, scooter, moped) | 3 | 5v / 5i / 2o | — | 30 |
-| [passenger-car.yml](vehicle-type/passenger-car.yml) | vehicle-type | Passenger car | 5 | 2v / 4i / 0o | 0v / 1i / 0o | 34 |
+| [passenger-car.yml](vehicle-type/passenger-car.yml) | vehicle-type | Passenger car | 6 | 3v / 4i / 0o | 0v / 1i / 0o | 40 |
 | [tractor-semitrailer.yml](vehicle-type/tractor-semitrailer.yml) | vehicle-type | Tractor-semitrailer (combination truck) | 3 | 10v / 5i / 1o | — | 40 |
 <!-- /REGEN -->
 
