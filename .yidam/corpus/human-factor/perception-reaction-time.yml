@@ -19,6 +19,14 @@ description: |
   [NCHRP 731 field study](../finding/nchrp-731-brake-response-deceleration.yml).
   The 2.5 s Green Book value is a design allowance for an unexpected hazard, not a typical
   response to a signal. [inference]
+  Cyclists fit the same pattern. Bicyclists warned that a STOP sign might appear somewhere on
+  a path course began braking a mean of 0.9 s after it appeared (SD 0.7; 85th percentile
+  1.3 s, N = 130). [verified] Source:
+  [FHWA-HRT-04-103](../../catalog/fhwa-hrt-04-103.md) Table 14, p. 76. The authors add 1.0 s
+  for a rider who does not expect to stop, reach 2.3 s, and judge the AASHTO bicycle value of
+  2.5 s adequate. [verified] That added second is carried over from a driver study, not
+  measured on cyclists, so the unexpected-hazard value for cyclists is still unmeasured.
+  [inference]
   The standards also differ in assumed deceleration (0.25 g, 0.45 g, 11.2 ft/s²). The
   reaction time accounts for most, but not all, of the difference in their sight distances.
   [inference]
@@ -31,11 +39,15 @@ links:
     relationship: constrains
   - target: ../behavior/stop-go-decision-at-yellow.yml
     relationship: constrains
+  - target: ../road-user-type/cyclist.yml
+    relationship: constrains
   - target: ../../catalog/manual-for-streets-2007.md
     relationship: cites
   - target: ../../catalog/mdot-sight-distance-2025.md
     relationship: cites
   - target: ../../catalog/nchrp-731.md
+    relationship: cites
+  - target: ../../catalog/fhwa-hrt-04-103.md
     relationship: cites
   - target: ../human-factor.ont.yml
     relationship: instance-of

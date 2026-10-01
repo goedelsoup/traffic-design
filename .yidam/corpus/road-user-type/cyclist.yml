@@ -8,14 +8,42 @@ description: |
   falls and collisions with other objects or road users. [verified] Source:
   [Teschke et al. 2012](../../catalog/teschke-2012.md). A design for cyclists must therefore
   address the surface and the edges of the route as well as separation from motor traffic.
-  [inference] No source for a representative cycling speed has been read, so `typical_speed`
-  is left unset. [open]
+  [inference]
+
+  **Speed.** On three flat US shared-use paths in 2003, 367 bicyclists passed a speed station
+  at a mean of 17 km/h (SD 6); the 15th percentile was 11 km/h and the 85th 22 km/h. Riders
+  who had registered for the study averaged 19 km/h and passers-by 16 km/h, a significant
+  difference. [verified] Source:
+  [FHWA-HRT-04-103](../../catalog/fhwa-hrt-04-103.md) Tables 12–13, pp. 74–75.
+  `typical_speed` is set to 4.7 m/s, the 17 km/h mean converted. [inference] It is a spot speed
+  on unconstrained, level paths, partly by riders who knew they were watched, so it is closer
+  to a free cruising speed than to an average over a trip. [inference]
+  Trip averages are lower. 76 German riders, instrumented for four weeks, averaged 12.6 km/h on
+  trips with a helmet and 10.2 km/h without, and age was the strongest predictor of speed
+  (standardised β −0.575; older riders slower). [verified] Source:
+  [Schleinitz et al. 2017](../../catalog/schleinitz-2017-icsc.md) p. 2. That sample mixed 48
+  pedelec riders with 28 conventional cyclists and had a mean age of about 53, and the paper
+  does not say whether stops count in the average. [verified] So the gap between 17 and about
+  11 km/h may reflect stops, age or the street network, and the two sources cannot say which.
+  [open]
+
+  **Reaction.** Bicyclists told that a STOP sign might appear somewhere on the course began
+  braking 0.9 s after it appeared on average, 1.3 s at the 85th percentile. [verified] Source:
+  FHWA-HRT-04-103 Table 14, p. 76. See
+  [perception-reaction time](../human-factor/perception-reaction-time.yml).
 properties:
   protection: unprotected
+  typical_speed: 4.7
 links:
   - target: ../vehicle-type/conventional-bicycle.yml
     relationship: moves-in
+  - target: ../human-factor/perception-reaction-time.yml
+    relationship: constrained-by
   - target: ../../catalog/teschke-2012.md
+    relationship: cites
+  - target: ../../catalog/fhwa-hrt-04-103.md
+    relationship: cites
+  - target: ../../catalog/schleinitz-2017-icsc.md
     relationship: cites
   - target: ../road-user-type.ont.yml
     relationship: instance-of
