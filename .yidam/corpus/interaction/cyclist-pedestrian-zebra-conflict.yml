@@ -1,0 +1,43 @@
+class: interaction
+label: Cyclist–pedestrian conflict at a zebra crossing
+description: |
+  A cyclist riding in the carriageway and a pedestrian crossing at a zebra crossing reach
+  the crossing at about the same time. [inference] The source treats yielding there as what
+  cyclists "should by law" do. [verified] Source: [Nassereddine 2025](../../catalog/nassereddine-2025.md)
+  Results. The German rule itself was not read. [verified] At one unsignalized German zebra crossing, 107 such meetings between a leading
+  cyclist and a pedestrian, with no vehicle involved, were drawn from 242.6 min of drone
+  video. 63 cyclists (59%) yielded and 44 (41%) did not. [verified] Source: Methods and
+  Table 3.
+  Of the cyclists who did not yield, 75% did not yield although the pedestrian was already on
+  the zebra, and 45% passed in a close interaction. [verified] Source: Results.
+  Of the cyclists who yielded, 29% did so before the pedestrian had started crossing.
+  [verified] Source: Results.
+  Two clusters separated the meetings. In one (n = 37) 11% yielded, 65% of meetings were
+  far, and the mean entry speed was 5.67 m/s. In the other (n = 70) 90% yielded, 3% were far,
+  and the mean entry speed was 4.96 m/s. [verified] Source: clustering table.
+  So non-yielding was mostly passing ahead of a pedestrian who was still some way from the
+  conflict point, at higher speed. [inference] This mirrors gap acceptance: the cyclist
+  treats the pedestrian's time to arrive as a gap to use. [inference] Even so, about 20 of the
+  44 non-yielders (45%) passed in close meetings. [inference]
+  The source's yielding model appears to have been fitted as a linear-probability model and
+  reported as odds ratios. So its effect sizes are not used here; only their directions are:
+  higher entry speed and a swerve went with not yielding, and slowing went with yielding.
+  [inference]
+  Whether the same rates hold at other sites, at other times of day or for following cyclists
+  is [open]. The study had one site and no crash data, and its measures are surrogates.
+  Compare [driver yielding at uncontrolled crosswalks](../performance-measure/driver-yielding-rate.yml),
+  which the same kind of marking does not by itself secure. [inference]
+properties:
+  interaction_type: crossing
+  is_conflict: depends
+links:
+  - target: ../maneuver/ride-through-pedestrian-crossing.yml
+    relationship: between
+  - target: ../maneuver/crosswalk-crossing.yml
+    relationship: between
+  - target: ../design-element/marked-crosswalk.yml
+    relationship: located-at
+  - target: ../../catalog/nassereddine-2025.md
+    relationship: cites
+  - target: ../interaction.ont.yml
+    relationship: instance-of
