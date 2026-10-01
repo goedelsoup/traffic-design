@@ -50,11 +50,12 @@ Sorted by: kind, then alphabetically.
 | [advanced-stop-line-for-two-wheelers.yml](control-device/advanced-stop-line-for-two-wheelers.yml) | control-device | Advanced stop line for motorized two-wheelers | 4 | 7v / 5i / 3o | 0v / 1i / 0o | 48 |
 | [blister-tactile-paving.yml](control-device/blister-tactile-paving.yml) | control-device | Blister tactile paving | 4 | 9v / 5i / 2o | 0v / 1i / 0o | 55 |
 | [countdown-pedestrian-signal.yml](control-device/countdown-pedestrian-signal.yml) | control-device | Countdown pedestrian signal | 6 | 8v / 9i / 3o | — | 65 |
+| [dynamic-speed-feedback-sign.yml](control-device/dynamic-speed-feedback-sign.yml) | control-device | Dynamic speed feedback sign | 4 | 6v / 4i / 1o | 0v / 1i / 0o | 43 |
 | [pedestrian-guardrail.yml](control-device/pedestrian-guardrail.yml) | control-device | Pedestrian guardrail | 4 | 11v / 5i / 1o | 0v / 2i / 0o | 43 |
 | [pedestrian-hybrid-beacon.yml](control-device/pedestrian-hybrid-beacon.yml) | control-device | Pedestrian hybrid beacon (HAWK) | 6 | 7v / 2i / 0o | — | 39 |
 | [pedestrian-signal-head.yml](control-device/pedestrian-signal-head.yml) | control-device | Pedestrian signal head | 6 | 5v / 1i / 0o | — | 34 |
 | [rectangular-rapid-flashing-beacon.yml](control-device/rectangular-rapid-flashing-beacon.yml) | control-device | Rectangular rapid flashing beacon (RRFB) | 6 | 8v / 3i / 1o | 0v / 1i / 0o | 52 |
-| [speed-limit-sign.yml](control-device/speed-limit-sign.yml) | control-device | Speed limit sign | 5 | 2v / 4i / 1o | — | 31 |
+| [speed-limit-sign.yml](control-device/speed-limit-sign.yml) | control-device | Speed limit sign | 7 | 3v / 6i / 1o | — | 42 |
 | [stop-sign.yml](control-device/stop-sign.yml) | control-device | STOP sign | 3 | 5v / 1i / 1o | — | 30 |
 | [transverse-rumble-strip.yml](control-device/transverse-rumble-strip.yml) | control-device | Transverse rumble strip | 2 | 7v / 4i / 2o | — | 45 |
 | [vehicle-signal-head.yml](control-device/vehicle-signal-head.yml) | control-device | Vehicle signal head | 2 | 0v / 2i / 0o | — | 15 |
