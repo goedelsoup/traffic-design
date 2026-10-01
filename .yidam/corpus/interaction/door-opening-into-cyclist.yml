@@ -31,6 +31,13 @@ description: |
   [overtaking](motor-vehicle-overtaking-cyclist.yml), which is commoner on faster rural roads.
   [verified] Source: Table 5. Whether a bike lane marked between parked cars and traffic reduces dooring or
   moves cyclists into the door zone is [open]; no source read here measures it.
+  Where there is no bike lane, the US manual offers a
+  [shared lane marking](../control-device/shared-lane-marking.yml) for this purpose. Beside
+  parallel parking, its centre should be at least 11 ft (3.35 m) from the curb. [verified]
+  Source: [MUTCD 2009](../../catalog/mutcd-2009.md) §9C.07 ¶01, ¶04. That offset tells the
+  rider where to ride; it does not keep them there. [inference] The one evaluation read here
+  recorded no rider positions, so whether the marking moves riders out of the door zone is
+  [open].
 properties:
   interaction_type: passing
   is_conflict: "yes"
@@ -43,6 +50,10 @@ links:
   - target: ../design-element/travel-lane.yml
     relationship: located-at
   - target: ../../catalog/chao-2025.md
+    relationship: cites
+  - target: ../control-device/shared-lane-marking.yml
+    relationship: related-to
+  - target: ../../catalog/mutcd-2009.md
     relationship: cites
   - target: ../interaction.ont.yml
     relationship: instance-of
