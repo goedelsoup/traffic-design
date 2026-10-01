@@ -20,7 +20,7 @@ Sorted by: kind, then alphabetically.
 -->
 | Instance | Class | Label | Links out | Claims | Edges | Lines |
 |---|---|---|---|---|---|---|
-| [crowd-spacing.yml](behavior/crowd-spacing.yml) | behavior | Interpersonal spacing in crowds | 4 | 0v / 2i / 0o | — | 17 |
+| [crowd-spacing.yml](behavior/crowd-spacing.yml) | behavior | Interpersonal spacing in crowds | 5 | 2v / 2i / 0o | — | 23 |
 | [driver-yielding.yml](behavior/driver-yielding.yml) | behavior | Driver yielding to pedestrians | 4 | 0v / 3i / 0o | — | 18 |
 | [speed-choice.yml](behavior/speed-choice.yml) | behavior | Driver speed choice | 4 | 0v / 3i / 1o | — | 19 |
 | [stop-go-decision-at-yellow.yml](behavior/stop-go-decision-at-yellow.yml) | behavior | Stop-or-go decision at yellow onset | 3 | 0v / 2i / 0o | — | 16 |
@@ -50,7 +50,7 @@ Sorted by: kind, then alphabetically.
 | [mutcd-pedestrian-walking-speed.yml](design-standard/mutcd-pedestrian-walking-speed.yml) | design-standard | MUTCD pedestrian clearance walking speed | 6 | 3v / 1i / 1o | — | 35 |
 | [four-leg-signalized-intersection.yml](facility/four-leg-signalized-intersection.yml) | facility | Four-leg signalized intersection | 6 | 0v / 2i / 0o | — | 24 |
 | [station-egress-route.yml](facility/station-egress-route.yml) | facility | Station platform egress route | 3 | 0v / 2i / 0o | — | 17 |
-| [bottleneck-specific-flow-experiments.yml](finding/bottleneck-specific-flow-experiments.yml) | finding | Seyfried et al. — bottleneck flow grows linearly with width | 4 | 3v / 1i / 1o | — | 28 |
+| [bottleneck-specific-flow-experiments.yml](finding/bottleneck-specific-flow-experiments.yml) | finding | Seyfried et al. — bottleneck flow grows linearly with width | 6 | 11v / 3i / 0o | — | 48 |
 | [ewing-1999-hump-spacing-recovery.yml](finding/ewing-1999-hump-spacing-recovery.yml) | finding | Ewing 1999 — speeds between humps rise with spacing but stay below pre-calming levels | 6 | 3v / 3i / 0o | 0v / 1i / 0o | 41 |
 | [fayish-gross-2010-lpi-crash-reduction.yml](finding/fayish-gross-2010-lpi-crash-reduction.yml) | finding | Fayish and Gross 2010 — LPIs cut pedestrian crashes by about 59% in State College | 6 | 5v / 1i / 0o | 0v / 2i / 0o | 37 |
 | [gazis-1960-amber-observations.yml](finding/gazis-1960-amber-observations.yml) | finding | Gazis et al. 1960 — almost every observed amber left a dilemma zone | 5 | 4v / 3i / 0o | 0v / 2i / 0o | 45 |
@@ -68,6 +68,7 @@ Sorted by: kind, then alphabetically.
 | [retting-2002-change-interval-retiming.yml](finding/retting-2002-change-interval-retiming.yml) | finding | Retting, Chapline and Williams 2002 — re-timing yellow and all-red to ITE cut injury crashes 12% and pedestrian/bicyclist crashes 37% | 5 | 2v / 2i / 0o | 0v / 1i / 0o | 39 |
 | [retting-2008-longer-yellow-red-light-running.yml](finding/retting-2008-longer-yellow-red-light-running.yml) | finding | Retting, Ferguson and Farmer 2008 — a yellow about 1 s longer cut the odds of red light running by 36% | 4 | 3v / 1i / 0o | — | 30 |
 | [roudsari-2004-ltv-pedestrian-mortality.yml](finding/roudsari-2004-ltv-pedestrian-mortality.yml) | finding | Roudsari et al. 2004 — light trucks kill struck pedestrians at about 3.4 times the rate of cars | 4 | 3v / 1i / 0o | — | 30 |
+| [seyfried-2005-single-file-speed-density.yml](finding/seyfried-2005-single-file-speed-density.yml) | finding | Seyfried et al. 2005 — single-file walkers need 0.36 m plus 1.06 s of speed | 5 | 5v / 1i / 0o | — | 34 |
 | [ssam-2008-conflict-crash-correlation.yml](finding/ssam-2008-conflict-crash-correlation.yml) | finding | FHWA SSAM 2008 — simulated conflicts rank intersections by crashes less well than traffic volume does | 4 | 3v / 1i / 0o | — | 35 |
 | [tefft-impact-speed-fatality-risk.yml](finding/tefft-impact-speed-fatality-risk.yml) | finding | Tefft — pedestrian fatality risk by impact speed | 6 | 5v / 2i / 1o | 0v / 1i / 0o | 47 |
 | [tti-0-4365-4-turn-speed-radius.yml](finding/tti-0-4365-4-turn-speed-radius.yml) | finding | Fitzpatrick and Schneider 2005 — right-turn speed rises with corner radius | 5 | 6v / 1i / 0o | 0v / 1i / 0o | 36 |
@@ -76,12 +77,14 @@ Sorted by: kind, then alphabetically.
 | [tyrrell-2009-retroreflective-placement.yml](finding/tyrrell-2009-retroreflective-placement.yml) | finding | Tyrrell et al. 2009 — reflective markings on the limbs, not a vest, extend night detection | 3 | 4v / 2i / 0o | 0v / 1i / 0o | 38 |
 | [wood-2005-night-recognition.yml](finding/wood-2005-night-recognition.yml) | finding | Wood et al. 2005 — drivers recognize few pedestrians in black at night | 3 | 2v / 1i / 1o | 0v / 1i / 0o | 28 |
 | [free-flow-speed-distribution.yml](flow-phenomenon/free-flow-speed-distribution.yml) | flow-phenomenon | Free-flow speed distribution on a street | 2 | 0v / 2i / 1o | — | 17 |
+| [pedestrian-speed-density-relation.yml](flow-phenomenon/pedestrian-speed-density-relation.yml) | flow-phenomenon | Pedestrian fundamental diagram | 5 | 2v / 1i / 1o | 0v / 1i / 0o | 30 |
 | [stair-bottleneck-flow.yml](flow-phenomenon/stair-bottleneck-flow.yml) | flow-phenomenon | Bottleneck flow at an egress stair | 3 | 0v / 2i / 0o | — | 17 |
 | [pedestrian-impact-tolerance.yml](human-factor/pedestrian-impact-tolerance.yml) | human-factor | Pedestrian impact tolerance | 2 | 0v / 2i / 0o | — | 16 |
 | [perception-reaction-time.yml](human-factor/perception-reaction-time.yml) | human-factor | Perception-reaction time | 6 | 2v / 4i / 0o | — | 41 |
 | [walking-speed.yml](human-factor/walking-speed.yml) | human-factor | Walking speed | 3 | 0v / 2i / 0o | — | 19 |
 | [stop-go-rear-end-conflict.yml](interaction/stop-go-rear-end-conflict.yml) | interaction | Rear-end conflict between a stopping and a proceeding driver at yellow | 9 | 6v / 2i / 1o | — | 51 |
 | [turning-vehicle-pedestrian-conflict.yml](interaction/turning-vehicle-pedestrian-conflict.yml) | interaction | Turning vehicle–pedestrian conflict | 5 | 0v / 4i / 0o | — | 23 |
+| [germany.yml](jurisdiction/germany.yml) | jurisdiction | Germany | 2 | 1v / 1i / 0o | — | 15 |
 | [united-kingdom.yml](jurisdiction/united-kingdom.yml) | jurisdiction | United Kingdom | 2 | 0v / 2i / 0o | — | 16 |
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 3 | 0v / 2i / 0o | — | 18 |
 | [crosswalk-crossing.yml](maneuver/crosswalk-crossing.yml) | maneuver | Crossing at a crosswalk | 3 | 0v / 2i / 0o | — | 15 |
@@ -90,8 +93,9 @@ Sorted by: kind, then alphabetically.
 | [turn-across-crosswalk.yml](maneuver/turn-across-crosswalk.yml) | maneuver | Turn across a crosswalk | 3 | 0v / 2i / 0o | — | 17 |
 | [corner-radius-turning-speed.yml](mechanism/corner-radius-turning-speed.yml) | mechanism | Corner radius bounds turning speed | 6 | 3v / 3i / 2o | — | 42 |
 | [darkness-detection-delay.yml](mechanism/darkness-detection-delay.yml) | mechanism | Darkness delays detection of pedestrians | 6 | 3v / 4i / 1o | — | 36 |
+| [density-limits-walking-speed.yml](mechanism/density-limits-walking-speed.yml) | mechanism | Crowding forces walkers to slow down | 6 | 4v / 4i / 1o | 0v / 1i / 0o | 39 |
 | [driver-indecision-at-yellow.yml](mechanism/driver-indecision-at-yellow.yml) | mechanism | Drivers differ in when they stop at yellow (Type II dilemma zone) | 8 | 5v / 3i / 1o | — | 47 |
-| [egress-width-bottleneck.yml](mechanism/egress-width-bottleneck.yml) | mechanism | Effective width caps egress flow | 6 | 3v / 2i / 2o | — | 32 |
+| [egress-width-bottleneck.yml](mechanism/egress-width-bottleneck.yml) | mechanism | Effective width caps egress flow | 6 | 7v / 3i / 2o | — | 42 |
 | [lane-narrowing-speed-reduction.yml](mechanism/lane-narrowing-speed-reduction.yml) | mechanism | Lane narrowing lowers chosen speed | 6 | 3v / 1i / 2o | — | 39 |
 | [pedestrian-head-start.yml](mechanism/pedestrian-head-start.yml) | mechanism | A pedestrian head start establishes priority over turning vehicles | 6 | 2v / 2i / 1o | — | 36 |
 | [raised-crosswalk-deflection.yml](mechanism/raised-crosswalk-deflection.yml) | mechanism | Raised crosswalk deflection slows and yields | 8 | 2v / 1i / 3o | — | 40 |
@@ -99,9 +103,11 @@ Sorted by: kind, then alphabetically.
 | [yellow-interval-dilemma-zone.yml](mechanism/yellow-interval-dilemma-zone.yml) | mechanism | Yellow interval creates a dilemma zone | 10 | 8v / 2i / 2o | — | 59 |
 | [fastest-path-speed-radius.yml](model/fastest-path-speed-radius.yml) | model | Fastest-path speed–radius relation | 6 | 3v / 1i / 0o | 0v / 2i / 0o | 43 |
 | [gazis-herman-maradudin-dilemma-zone.yml](model/gazis-herman-maradudin-dilemma-zone.yml) | model | Gazis–Herman–Maradudin dilemma zone model | 6 | 5v / 4i / 0o | 0v / 1i / 0o | 45 |
-| [social-force-model.yml](model/social-force-model.yml) | model | Social force model | 6 | 6v / 1i / 3o | 0v / 2i / 0o | 51 |
+| [single-file-required-length.yml](model/single-file-required-length.yml) | model | Single-file required-length relation | 6 | 4v / 2i / 0o | 0v / 2i / 0o | 33 |
+| [social-force-model.yml](model/social-force-model.yml) | model | Social force model | 8 | 7v / 1i / 4o | 0v / 2i / 1o | 60 |
 | [impact-speed.yml](performance-measure/impact-speed.yml) | performance-measure | Impact speed | 2 | 0v / 2i / 0o | — | 15 |
 | [operating-speed.yml](performance-measure/operating-speed.yml) | performance-measure | Operating speed (85th-percentile free-flow speed) | 3 | 1v / 2i / 0o | — | 21 |
+| [pedestrian-density.yml](performance-measure/pedestrian-density.yml) | performance-measure | Pedestrian density | 4 | 2v / 1i / 0o | 0v / 1i / 0o | 25 |
 | [pedestrian-fatality-risk.yml](performance-measure/pedestrian-fatality-risk.yml) | performance-measure | Pedestrian fatality risk given a crash | 5 | 1v / 1i / 0o | 0v / 1i / 0o | 26 |
 | [pedestrian-vehicle-crash-frequency.yml](performance-measure/pedestrian-vehicle-crash-frequency.yml) | performance-measure | Pedestrian–vehicle crash frequency | 4 | 1v / 2i / 0o | 0v / 1i / 0o | 26 |
 | [post-encroachment-time.yml](performance-measure/post-encroachment-time.yml) | performance-measure | Post-encroachment time | 4 | 3v / 2i / 1o | 0v / 1i / 0o | 32 |
