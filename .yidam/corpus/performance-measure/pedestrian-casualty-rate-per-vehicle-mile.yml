@@ -1,0 +1,25 @@
+class: performance-measure
+label: Pedestrian casualty rate per vehicle-mile
+description: |
+  Reported pedestrian casualties caused by a class of vehicle, divided by the distance that
+  class drives, usually per billion vehicle-miles. [verified] Source:
+  [Wadud 2025](../../catalog/wadud-2025.md), Methods. It compares vehicle types on exposure,
+  where [pedestrian–vehicle crash frequency](pedestrian-vehicle-crash-frequency.yml) compares
+  sites. [inference]
+  The denominator is the weak part. National traffic is usually split among vehicle classes by
+  their share of the fleet, which assumes every car drives the same distance on the same roads.
+  [verified] Source: Methods and Discussion. A class driven mostly in town, or as taxis, meets
+  more pedestrians per mile, so its rate mixes the vehicle's effect with where it is driven.
+  [inference] Rate ratios between classes are therefore exposure-adjusted, not
+  location-adjusted. [inference]
+  In Great Britain in 2019–2023, combustion-engine cars injured 58.88 pedestrians per billion
+  vehicle-miles. [verified] Source: Table 1.
+properties:
+  measure_family: safety-outcome
+  unit: pedestrian casualties per billion vehicle-miles
+  better_when: lower
+links:
+  - target: ../../catalog/wadud-2025.md
+    relationship: cites
+  - target: ../performance-measure.ont.yml
+    relationship: instance-of

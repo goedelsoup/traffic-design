@@ -1,0 +1,34 @@
+class: vehicle-type
+label: Battery electric car
+description: |
+  A passenger car driven only by electric motors from a battery, including cars used as taxis
+  and private hire vehicles. [inference] Two concerns set it apart from the combustion-engine
+  [passenger car](passenger-car.yml): "quieter driving and heavier weight". [verified] Source:
+  [Wadud 2025](../../catalog/wadud-2025.md), Abstract. No mass is recorded, because the source
+  read gives none. [verified]
+  Neither difference shows up in British pedestrian casualties since 2019. Per billion
+  vehicle-miles in 2019–2023, battery electric cars injured 57.82 pedestrians and
+  combustion-engine cars 58.88: a rate ratio of 0.99 (0.91–1.08). [verified] Among pedestrians
+  hit in single-vehicle collisions in 2019–2022, being hit by a battery electric car rather than
+  a combustion-engine car made no significant difference to the chance of serious or fatal
+  injury. [verified] Source: Table 1 and Table 2. See
+  [the finding](../finding/wadud-2025-ev-pedestrian-casualty-rate.yml).
+  Hybrids, which are also quiet at low speed, had about twice the combustion-engine rate
+  (2.04). [verified] Their injuries were less often severe. [verified] The author points to
+  heavy taxi use and urban mileage, which the exposure measure does not capture, so the
+  hybrid excess may lie in where they are driven, not in the vehicle. [verified] Source:
+  Discussion.
+  Quietness was addressed by regulation. From July 2019, new electric and hybrid models in the
+  UK had to sound an acoustic alert below 12 mph. [verified] The battery-electric rate fell from
+  137.19 in 2014–2018 to 57.82 in 2019–2023, against 73.57 to 58.88 for combustion cars.
+  [verified] Source: Table 3. The early electric rates rest on very little exposure, and the
+  author does not claim the fall is causal. [verified] The weight concern remains untested,
+  because the severity model has no vehicle mass. [inference] Whether a heavier electric car
+  would injure more severely, like for like, is [open].
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: carries
+  - target: ../../catalog/wadud-2025.md
+    relationship: cites
+  - target: ../vehicle-type.ont.yml
+    relationship: instance-of

@@ -1,0 +1,39 @@
+class: finding
+label: Battery electric cars injured pedestrians at the same rate per mile as combustion cars in Great Britain, 2019–2023
+description: |
+  Pedestrian casualties per billion vehicle-miles were 57.82 for battery electric cars and
+  58.88 for internal-combustion cars in 2019–2023, a negative-binomial rate ratio of 0.99
+  (0.91–1.08). [verified] Hybrids had 120.14, a ratio of 2.04 (1.73–2.40) to combustion cars.
+  [verified] Source: [Wadud 2025](../../catalog/wadud-2025.md) Results and Table 1. In a logit
+  of pedestrian injury severity for 2019–2022 (N = 53,090), the battery-electric coefficient
+  was −0.021 and not significant. The hybrid coefficient was −0.261, significant at 99%.
+  [verified] Source: Table 2. That is an odds ratio of about 0.98 for electric and 0.77 for
+  hybrid. [inference]
+  The rate counts all police-reported pedestrian casualties, slight, serious and fatal.
+  [verified] Its exposure assumes each propulsion type drives the same miles per car on the
+  same roads, apart from an adjustment to electric-car mileage from MoT odometer data.
+  [verified] Casualties of unknown propulsion were shared out in proportion to the known ones.
+  [verified] Source: Methods. If electric cars were driven more in towns than combustion cars,
+  their true per-mile rate on comparable roads would be lower than measured. If less, it would
+  be higher. [inference] The paper does not say which. [verified]
+properties:
+  method: cross-sectional
+  effect_value: 0.99
+  effect_unit: rate ratio, battery electric to combustion-engine cars, pedestrian casualties per vehicle-mile (negative binomial)
+  conditions: |
+    Great Britain, STATS19 summary table RAS0507, 2019–2023; cars, taxis and private hire
+    vehicles. [verified] Severity from STATS19 microdata, 2019–2022, single-vehicle collisions
+    only. [verified] Acoustic alerts became mandatory on new electric and hybrid models from
+    July 2019, so the period is post-regulation for new models. [verified] Source: Methods and
+    Discussion. The text gives the hybrid-to-electric ratio as 2.15; Table 1 gives 2.195.
+    [verified]
+  standing: verified
+links:
+  - target: ../performance-measure/pedestrian-casualty-rate-per-vehicle-mile.yml
+    relationship: quantifies
+  - target: ../jurisdiction/united-kingdom.yml
+    relationship: observed-in
+  - target: ../../catalog/wadud-2025.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
