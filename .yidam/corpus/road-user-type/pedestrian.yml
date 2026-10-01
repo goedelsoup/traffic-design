@@ -18,5 +18,7 @@ links:
     relationship: constrained-by
   - target: ../human-factor/pedestrian-impact-tolerance.yml
     relationship: constrained-by
+  - target: ../human-factor/time-to-arrival-judgement.yml
+    relationship: constrained-by
   - target: ../road-user-type.ont.yml
     relationship: instance-of
