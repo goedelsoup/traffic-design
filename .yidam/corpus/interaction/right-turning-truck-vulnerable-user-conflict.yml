@@ -1,0 +1,54 @@
+class: interaction
+label: Right-turning truck–pedestrian or two-wheeler conflict
+description: |
+  A large truck making the near-side turn at a signalized intersection in right-hand traffic,
+  and a pedestrian, cyclist or e-bike rider crossing or riding alongside on its inside. It is
+  a case of the [turning vehicle–pedestrian conflict](turning-vehicle-pedestrian-conflict.yml)
+  with a vehicle whose cab hides the inside of the turn. [inference]
+  Nanjing counted 37 right-turn crashes involving large trucks in 2021, with 24 deaths and
+  15 injuries, about 35% of its large-truck crashes. [verified] Source:
+  [Zhu 2025](../../catalog/zhu-2025-nanjing-right-turn-trucks.md) Introduction, citing
+  statistics that were not read. Cities there require large trucks to stop before the turn,
+  on a fine of 200 yuan and 3 points. [verified]
+  At four intersections in Jiangning District, video gave 288 such conflicts in two days of
+  peaks. [verified] Source: §2.1. Of the 171 coded in Table 2, 149 (87%) were with e-bike
+  riders and 11 each with pedestrians and cyclists. 26% of the trucks failed to yield, 64%
+  slowed and gave way and 10% stopped. [verified] Source: Table 2. So most of what the rule
+  asks for, a stop, was not done. [inference]
+  Mean post-encroachment times were 2.7–3.6 s by site, and the minimum time to collision
+  reached a few thousandths of a second. [verified] Source: Table 6.
+  In a logit of severity, four of 18 variables mattered at p < 0.05. Absent physical
+  separation of motor and non-motor traffic on the entry gave OR 1.82 (1.13–2.91). Stop-line
+  speed gave OR 1.32 (1.02–1.70) per unit, in a unit not stated. The yielding variable gave
+  OR 2.45 (1.14–5.29). Crossing inside the zebra gave OR 0.19 (0.05–0.70). [verified]
+  Source: Table 7. The intersections with green barriers and danger-zone signs did not differ
+  significantly. [verified] Source: §3.2.
+  The evidence is thin. [inference] Severity clusters were fitted separately for each group,
+  so "serious" means a different threshold in each. The coded sample is 171 of 288. The
+  yielding variable runs from failure to stop, so the sign of its odds ratio is ambiguous.
+  [verified] Source: Tables 2, 4 and 7. Whether separation and slower turns reduce truck
+  right-turn harm is therefore [open] on this source, though both fit the mechanism.
+  [inference]
+properties:
+  interaction_type: crossing
+  is_conflict: yes
+links:
+  - target: ../maneuver/turn-across-crosswalk.yml
+    relationship: between
+    claim_tag: verified
+    source: zhu-2025-nanjing-right-turn-trucks
+  - target: ../maneuver/crosswalk-crossing.yml
+    relationship: between
+    claim_tag: verified
+    source: zhu-2025-nanjing-right-turn-trucks
+  - target: ../design-element/corner-curb.yml
+    relationship: located-at
+    claim_tag: inference
+  - target: ../design-element/marked-crosswalk.yml
+    relationship: located-at
+    claim_tag: verified
+    source: zhu-2025-nanjing-right-turn-trucks
+  - target: ../../catalog/zhu-2025-nanjing-right-turn-trucks.md
+    relationship: cites
+  - target: ../interaction.ont.yml
+    relationship: instance-of
