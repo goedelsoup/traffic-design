@@ -68,6 +68,7 @@ Sorted by: kind, then alphabetically.
 | [leading-pedestrian-interval.yml](control-scheme/leading-pedestrian-interval.yml) | control-scheme | Leading pedestrian interval | 5 | 4v / 0i / 0o | — | 27 |
 | [pedestrian-actuated-red-indication.yml](control-scheme/pedestrian-actuated-red-indication.yml) | control-scheme | Pedestrian-actuated red indication | 5 | 4v / 3i / 0o | — | 34 |
 | [pedestrian-priority-at-uncontrolled-crosswalk.yml](control-scheme/pedestrian-priority-at-uncontrolled-crosswalk.yml) | control-scheme | Pedestrian priority at an uncontrolled crosswalk | 3 | 2v / 2i / 0o | — | 22 |
+| [ramp-metering.yml](control-scheme/ramp-metering.yml) | control-scheme | Ramp metering | 3 | 10v / 5i / 1o | 0v / 1i / 0o | 45 |
 | [right-turn-on-red.yml](control-scheme/right-turn-on-red.yml) | control-scheme | Right turn on red | 3 | 16v / 5i / 2o | — | 63 |
 | [signed-area-wide-low-speed-limit.yml](control-scheme/signed-area-wide-low-speed-limit.yml) | control-scheme | Signed area-wide low speed limit (30 km/h, 20 mph) | 3 | 7v / 6i / 1o | — | 38 |
 | [yield-on-entry.yml](control-scheme/yield-on-entry.yml) | control-scheme | Yield on entry | 3 | 3v / 1i / 0o | — | 23 |
@@ -208,7 +209,7 @@ Sorted by: kind, then alphabetically.
 | [zegeer-2005-marked-crosswalk-multilane-crashes.yml](finding/zegeer-2005-marked-crosswalk-multilane-crashes.yml) | finding | Zegeer et al. — on busy multilane roads, marked crosswalks alone had more pedestrian crashes than unmarked ones | 6 | 3v / 3i / 0o | 0v / 2i / 0o | 38 |
 | [zegeer-2005-multiple-threat-share.yml](finding/zegeer-2005-multiple-threat-share.yml) | finding | Zegeer et al. — multiple-threat crashes were 17.6% of crashes at marked crosswalks and none at unmarked ones | 5 | 3v / 1i / 0o | — | 28 |
 | [zegeer-2005-raised-median-crash-rate.yml](finding/zegeer-2005-raised-median-crash-rate.yml) | finding | Zegeer et al. — a raised median went with lower pedestrian crash rates at marked crosswalks | 5 | 4v / 1i / 0o | 0v / 2i / 0o | 31 |
-| [bottleneck-capacity-drop.yml](flow-phenomenon/bottleneck-capacity-drop.yml) | flow-phenomenon | Bottleneck capacity drop | 4 | 4v / 2i / 1o | 0v / 1i / 0o | 34 |
+| [bottleneck-capacity-drop.yml](flow-phenomenon/bottleneck-capacity-drop.yml) | flow-phenomenon | Bottleneck capacity drop | 5 | 6v / 4i / 1o | 0v / 1i / 0o | 44 |
 | [crossing-flow-stripe-formation.yml](flow-phenomenon/crossing-flow-stripe-formation.yml) | flow-phenomenon | Stripe formation in crossing pedestrian flows | 3 | 8v / 3i / 1o | 0v / 1i / 0o | 36 |
 | [crowd-turbulence.yml](flow-phenomenon/crowd-turbulence.yml) | flow-phenomenon | Crowd turbulence | 3 | 12v / 4i / 1o | 0v / 1i / 0o | 42 |
 | [free-flow-speed-distribution.yml](flow-phenomenon/free-flow-speed-distribution.yml) | flow-phenomenon | Free-flow speed distribution on a street | 2 | 0v / 2i / 1o | — | 17 |
