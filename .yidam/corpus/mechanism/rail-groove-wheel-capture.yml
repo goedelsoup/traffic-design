@@ -6,21 +6,39 @@ description: |
   [inference] The association is measured: streetcar or train tracks raised the adjusted odds
   of injury about threefold (OR 3.04, 95% CI 1.80, 5.11). [verified] Source:
   [Teschke et al. 2012](../../catalog/teschke-2012.md).
-  The pathway is not. Teschke et al. did not record how the injuries at tracks happened, so
-  whether they were wheel-capture falls, slips on wet rail, or collisions with motor vehicles
-  sharing the track lane is [open]. The crossing angle and groove width that would make
-  tracks safe are also [open].
+  The pathway is now observed, from injured cyclists' own accounts. In Toronto, 74 of 87
+  track crashes (85.1 %) were tyres caught in the flangeway; the rest were slips on the rail,
+  and none were collisions with a streetcar. [verified] Source:
+  [Teschke et al. 2016](../finding/teschke-2016-track-crash-circumstances.yml). Victorian
+  hospital records give the same 85 % for wedging, over about 885 presentations. [verified]
+  Source: [Bhuiyan et al. 2023](../finding/bhuiyan-2023-melbourne-tram-incidents.yml).
+  So the threefold odds at tracks is mainly wheel capture. [inference]
+  The capture usually follows a sudden swerve around a car, an opening door or another road
+  user, which forces a crossing at a shallow angle. [verified] Left turns across track were
+  heavily over-represented, OR 43.4 (7.54, 838) against other crash types. [verified] Space to
+  manoeuvre matters: streets without parked cars had less than half the odds. [verified]
+  The angle below which a wheel is caught has not been measured in any source read here; bike
+  shops advise "at least 45°, 90° optimally". [open] Most commonly sold tyres in Toronto were
+  narrower than the 34.5 mm flangeway, but injured riders' tyres were not measured, so how
+  much a tyre of 50 mm or more protects is [open]. Rubber groove inserts are untested.
+  [open] Riders also fall by slipping on the rail head, a separate pathway that a groove
+  fix would not reach; see
+  [rail-surface slip](rail-surface-slip.yml). [inference]
 properties:
   pathway: |
     Rail with an open flangeway in the riding surface → cyclist crosses at a shallow angle or
-    rides alongside → the front wheel enters the groove → loss of steering and a fall.
-    [inference]
+    rides alongside, often swerving around an obstacle → a wheel enters the groove → loss of
+    steering and a fall. [inference]
   direction_of_effect: increases
-  standing: open
+  standing: inference
 links:
   - target: ../design-element/streetcar-track.yml
     relationship: acts-on
   - target: ../../catalog/teschke-2012.md
+    relationship: cites
+  - target: ../../catalog/teschke-2016.md
+    relationship: cites
+  - target: ../../catalog/bhuiyan-2023-atrf.md
     relationship: cites
   - target: ../mechanism.ont.yml
     relationship: instance-of

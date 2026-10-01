@@ -1,0 +1,17 @@
+class: jurisdiction
+label: Australia
+description: |
+  Australia, where a survey of Melbourne cyclists and Victorian hospital records were used to
+  study cyclist crashes around trams. [verified] Melbourne has about 250 km of double tram track,
+  75 % of it in mixed traffic. [verified] Source:
+  [Bhuiyan et al. 2023](../../catalog/bhuiyan-2023-atrf.md) p.4. No Australian design standard
+  is held. Tagging a result with Australia records where it was observed, not a rule that
+  applies there. [inference]
+properties:
+  level: national
+  drives_on: left
+links:
+  - target: ../../catalog/bhuiyan-2023-atrf.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

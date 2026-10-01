@@ -1,0 +1,20 @@
+class: context
+label: Wet riding surface
+description: |
+  Rain, snow, fog or a damp road, which lowers the grip a tyre gets, and does so most on smooth
+  steel such as a rail head. [inference] Among Melbourne cyclists, 73 % of reported skids on tram
+  track happened on a slippery or wet road, against 21 % of wheels wedged in the groove.
+  [verified] Source: [Bhuiyan et al. 2023](../../catalog/bhuiyan-2023-atrf.md) p.8. In Toronto,
+  "just over half" of track slips happened in rain, snow or fog. [verified] Source:
+  [Teschke et al. 2016](../../catalog/teschke-2016.md), Results.
+  Neither study measured how often riders cross track when it is wet, so the risk of a skid per
+  wet crossing is not known. [open]
+properties:
+  context_kind: surface-condition
+links:
+  - target: ../../catalog/bhuiyan-2023-atrf.md
+    relationship: cites
+  - target: ../../catalog/teschke-2016.md
+    relationship: cites
+  - target: ../context.ont.yml
+    relationship: instance-of
