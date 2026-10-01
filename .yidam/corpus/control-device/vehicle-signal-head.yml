@@ -5,11 +5,22 @@ description: |
   current right-of-way assignment. [inference] It communicates the phasing plan but not its
   timing; drivers have to infer how much yellow remains, which is where the dilemma zone comes
   from. [inference]
+  Its assignment is not absolute. An emergency vehicle under warning lights may cross on red,
+  and in German ambulance video red lights were 38.7% of the 1,177 right-of-way situations
+  coded. [verified] Source:
+  [Prohn and Herbig 2023](../../catalog/prohn-2023-blue-light-driving-video.md), Results. The
+  green shown to cross traffic then tells drivers to go just when they must give way, so the
+  head works against the siren unless the signal is pre-empted. [inference] See the
+  [emergency vehicle right-of-way conflict](../interaction/emergency-vehicle-right-of-way-conflict.yml).
 properties:
   device_kind: signal
   modality: visual
 links:
   - target: ../control-scheme/fixed-time-signal-control.yml
     relationship: communicates
+  - target: ../interaction/emergency-vehicle-right-of-way-conflict.yml
+    relationship: related-to
+  - target: ../../catalog/prohn-2023-blue-light-driving-video.md
+    relationship: cites
   - target: ../control-device.ont.yml
     relationship: instance-of
