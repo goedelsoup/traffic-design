@@ -15,6 +15,11 @@ description: |
   ahead came closer than about 1.5 m. [verified] Source:
   [Pouw et al. 2024](../../catalog/pouw-2024-stairways.md) pp.15–16. On a stair, the tread
   length may set the shortest gap people accept. [inference]
+  In Toulouse, members of a walking group walked side by side, 0.78 m apart at 0.03 ped/m²
+  and 0.54 m apart at 0.25 ped/m².
+  [verified] Source:
+  [Moussaïd et al. 2010](../../catalog/moussaid-2010-pedestrian-social-groups.md) Table 1. See
+  [social-group walking formations](../flow-phenomenon/pedestrian-social-group-formation.yml).
 properties:
   behavior_kind: spacing
 links:
@@ -28,5 +33,9 @@ links:
     relationship: cites
   - target: ../../catalog/pouw-2024-stairways.md
     relationship: cites
+  - target: ../../catalog/moussaid-2010-pedestrian-social-groups.md
+    relationship: cites
+  - target: ../flow-phenomenon/pedestrian-social-group-formation.yml
+    relationship: related-to
   - target: ../behavior.ont.yml
     relationship: instance-of
