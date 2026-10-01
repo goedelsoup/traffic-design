@@ -8,7 +8,10 @@ description: |
   Once rescaled for lateral width, the single-file relation matched Weidmann's two-dimensional
   diagram between 1 and 5 persons/m². The authors read this as lateral friction and passing
   having little influence in that range. [verified] So the dominant constraint on crowd speed
-  is longitudinal headway, not jostling. [inference]
+  is longitudinal headway, not jostling. [inference] On a station stair, a neighbour beside a
+  walker left speed at about 0.75 m/s, while one ahead cut it below about 1.5 m of headway.
+  [verified] Source: [Pouw et al. 2024](../../catalog/pouw-2024-stairways.md) p.16. That fits
+  the headway reading at everyday densities up to about 1.5 ped/m². [inference]
   A walkway or stair that is narrower for the same arrivals packs people denser. The mechanism
   therefore turns a width choice into a walking speed. [inference] The step from density to a
   per-person speed is laboratory-measured with relaxed young subjects. How it shifts with age,
@@ -34,6 +37,8 @@ links:
   - target: ../flow-phenomenon/pedestrian-speed-density-relation.yml
     relationship: drives
   - target: ../../catalog/seyfried-2005.md
+    relationship: cites
+  - target: ../../catalog/pouw-2024-stairways.md
     relationship: cites
   - target: ../mechanism.ont.yml
     relationship: instance-of

@@ -6,14 +6,25 @@ description: |
   capacity is usually computed as specific flow times effective width, so this quantity is
   the design lever for egress time. [inference] Whether capacity grows smoothly with width or
   in steps as extra lanes of walkers form is the question the bottleneck findings address.
+  US codes size stairs by occupant load. The IBC and LSC require 5 mm of stair width per person,
+  with a minimum of 1118 mm, and the LSC requires 1422 mm where 2000 or more people are served.
+  [verified] Source: [NIST TN 1839](../../catalog/nist-tn-1839.md) pp.124–125. In the 30
+  code-compliant NIST stairs, effective widths were 756–1232 mm, and 62 % were 729–813 mm.
+  [verified] In those fire drills, width had no statistically significant effect on exit
+  flow once stair population and travel distance were included. The authors attribute this
+  to width being correlated with both, and they do not conclude that width does not matter.
+  [verified] With no queue at the exits, the drills did not load the width. [inference]
+  Whether width governs flow under a queue on a stair is [open].
 properties:
   symbol: W_e
   unit: m
   quantity_kind: width
-  typical_min: 1.1
+  typical_min: 0.75
   typical_max: 4
 links:
   - target: ../design-element/egress-stair.yml
     relationship: parameter-of
+  - target: ../../catalog/nist-tn-1839.md
+    relationship: cites
   - target: ../design-parameter.ont.yml
     relationship: instance-of

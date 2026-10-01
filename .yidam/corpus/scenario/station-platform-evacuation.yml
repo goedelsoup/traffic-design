@@ -10,7 +10,16 @@ properties:
     flow times effective width: 2,000 persons through 2 m of effective width at 1.9 per metre
     per second gives about 526 s, or roughly 9 minutes. [inference] On a stair the specific
     flow is lower than the level-bottleneck value used here, so this is an optimistic lower
-    bound. [inference]
+    bound. [inference] If the SFPE stair relation's peak of about 1.2 is read as persons per
+    metre of width per second, the same load takes about 833 s, or 14 minutes. [inference] That
+    unit is not stated in the source held, so this figure is [open]. Source:
+    [NIST TN 1839](../../catalog/nist-tn-1839.md) p.75. Time for the first arrivals to reach the
+    stair, and for stragglers, comes on top of this. In NIST's stairs, the first and last 5 % of
+    evacuees each took about a fifth of the stair's total evacuation time. [verified] Table 10.
+    On an everyday station stair, observed density times speed reached only about 0.8 per metre
+    per second at 1.4 ped/m², on a non-standard density. [inference] That figure is computed here
+    from [Pouw et al. 2024](../../catalog/pouw-2024-stairways.md) Eq. (23), and it is a
+    moderate everyday load, not capacity.
   basis: hypothetical
 links:
   - target: ../facility/station-egress-route.yml
@@ -23,5 +32,9 @@ links:
     relationship: predicted-by
   - target: ../performance-measure/specific-flow.yml
     relationship: evaluated-by
+  - target: ../../catalog/nist-tn-1839.md
+    relationship: cites
+  - target: ../../catalog/pouw-2024-stairways.md
+    relationship: cites
   - target: ../scenario.ont.yml
     relationship: instance-of

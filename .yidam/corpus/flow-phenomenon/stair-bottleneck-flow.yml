@@ -5,6 +5,16 @@ description: |
   passes through it. [inference] Once a queue has formed, the outflow is set by the stair's
   capacity — specific flow times effective width — and not by how many people are waiting,
   so evacuation time grows linearly with the load. [inference]
+  A queue does not always form. In NIST's fire drills in 14 US buildings, "there was no
+  queuing witnessed" at the stair exit doors. Exit flow rose with the number of people using
+  the stair and fell with the distance they travelled, as Fave = 0.42 (Ptotal / Dexit)^(1/3)
+  persons/s. [verified] Source: [NIST TN 1839](../../catalog/nist-tn-1839.md) pp.86, 125. In
+  that regime flow follows demand and descent speed rather than capacity. [inference]
+  NIST quotes the SFPE relation of stair flow to density, Favg = 1.26D − 0.33D², with D in
+  persons/m². [verified] p.75. Its maximum, about 1.20 at D ≈ 1.91, is computed here.
+  [inference] The page does not state its unit, so whether this is a flow per metre of width
+  is [open]. The capped flow of a queued stair has not been measured in any source held, so it
+  is [open].
 properties:
   scale: macroscopic
   medium: pedestrian
@@ -13,5 +23,7 @@ links:
     relationship: emerges-from
   - target: ../demand-profile/evacuation-surge.yml
     relationship: driven-by
+  - target: ../../catalog/nist-tn-1839.md
+    relationship: cites
   - target: ../flow-phenomenon.ont.yml
     relationship: instance-of
