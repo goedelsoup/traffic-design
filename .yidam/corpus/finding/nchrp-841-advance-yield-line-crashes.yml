@@ -1,0 +1,45 @@
+class: finding
+label: NCHRP 841 — advance yield or stop lines with signs went with fewer pedestrian crashes before-after (CMF 0.636), less clearly across sites
+description: |
+  At 69 sites that added advance YIELD or STOP markings and signs, an EB before-after study
+  gave these CMFs: [verified]
+  - pedestrian crashes 0.636 (S.E. 0.169, p 0.031), from 18 crashes before and 21 after;
+  - total crashes 0.886 (p 0.079);
+  - rear-end and sideswipe crashes 0.800 (p 0.008).
+  The cross-sectional model gave pedestrian crashes 0.863 (S.E. 0.290, p 0.6555). It found
+  no support for a CMF for any vehicle crash type. [verified]
+  The recommended pedestrian CMF, 0.750 (S.E. 0.230), is the mean of the two. [verified]
+  Source: [NCHRP Research Report 841](../../catalog/nchrp-841.md) Tables 4-4, 4-17, 4-22 and
+  4-23.
+  More crashes after than before reflects a longer after period, not an increase. The CMF
+  compares the after count with the EB expectation of 32.2. [verified] Source: Table 4-4 and
+  p.30.
+  The two designs disagree in strength. The before-after study controls for regression to
+  the mean. The cross-sectional one compares 540 treatment site-years with 3,867 reference
+  site-years that differ in other ways. [inference]
+properties:
+  method: before-after
+  effect_value: 0.636
+  effect_unit: crash modification factor, pedestrian crashes, advance YIELD or STOP markings and signs (EB)
+  conditions: |
+    69 US treatment sites; 21 pedestrian crashes in the after period against an EB
+    expectation of 32.2. [verified] In the cross-sectional dataset, treatment sites averaged
+    3.4 lanes and were 77.2% intersections. Sites with a refuge island, PHB or RRFB were
+    excluded. [verified] The installations also add a sign, so the line's effect is not
+    separated from the sign's. [inference]
+  standing: verified
+links:
+  - target: ../mechanism/advance-yield-line-clears-sightline.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../performance-measure/pedestrian-vehicle-crash-frequency.yml
+    relationship: quantifies
+  - target: ../facility/uncontrolled-pedestrian-crossing.yml
+    relationship: observed-at
+    claim_tag: inference
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/nchrp-841.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

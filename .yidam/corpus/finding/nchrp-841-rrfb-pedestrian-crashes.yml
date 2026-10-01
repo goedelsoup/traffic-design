@@ -1,0 +1,43 @@
+class: finding
+label: NCHRP 841 — the RRFB's pedestrian-crash CMF of 0.526 is a cross-sectional estimate with p 0.34
+description: |
+  NCHRP Research Report 841 gives the rectangular rapid flashing beacon a pedestrian-crash CMF
+  of 0.526 (S.E. 0.377, p 0.3354). It comes from one cross-sectional model: 130 treatment
+  site-years against 1,798 reference site-years. [verified] No before-after estimate was
+  possible: the RRFB-alone group had 9 sites. [verified] The authors say the CMF "should be
+  used with caution". They recommend it because "the direction of the effect is intuitive".
+  [verified] Source: [NCHRP Research Report 841](../../catalog/nchrp-841.md) Tables 4-12,
+  4-21 and 4-23, and pp.1, 25 and 45.
+  The same model's estimate for rear-end and sideswipe crashes "would indicate an increase in
+  crashes of 24 percent", which the authors did not adopt. [verified]
+  With a standard error of 0.377, the data are consistent with no effect, or with a halving of
+  pedestrian crashes. [inference] Whether an RRFB lowers pedestrian crashes is still open.
+  [open]
+  The treatment and reference sites carried similar traffic: a mean AADT of 16,250 against
+  15,958, and 3.5 lanes against 4.1. [verified] Source: Table 4-12. They differed in use.
+  52.3% of treatment site-years were school crossings, against 5.7% of reference site-years.
+  [verified] Source: Table 4-13. If school crossings differ in ways the model does not
+  capture, such as child pedestrians or crossing guards at some times, the CMF may carry
+  that difference along with the beacon's effect. [inference]
+properties:
+  method: cross-sectional
+  effect_value: 0.526
+  effect_unit: crash modification factor, pedestrian crashes, RRFB present (cross-sectional Poisson model)
+  conditions: |
+    The pedestrian crash model used all locations. The CMFs for refuge islands, advance
+    markings and PHBs were entered as offsets. [verified] About 75% of the RRFB sites were in
+    St. Petersburg, Florida (p.49). 52.3% of treatment site-years were school crossings
+    (Table 4-13). [verified]
+  standing: open
+links:
+  - target: ../performance-measure/pedestrian-vehicle-crash-frequency.yml
+    relationship: quantifies
+  - target: ../facility/uncontrolled-pedestrian-crossing.yml
+    relationship: observed-at
+    claim_tag: inference
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/nchrp-841.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

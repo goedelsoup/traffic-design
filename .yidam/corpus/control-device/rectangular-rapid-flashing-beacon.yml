@@ -1,0 +1,22 @@
+class: control-device
+label: Rectangular rapid flashing beacon (RRFB)
+description: |
+  A pair of pedestrian-activated yellow lights that flash rapidly beside the pedestrian
+  crossing sign. Unlike the pedestrian hybrid beacon, it shows drivers no red indication, so
+  it conveys the same yield rule more conspicuously rather than a stop. [inference]
+  NCHRP Research Report 841 says it "has typically been installed on roads with speed limits
+  between 25 and 35 mph", and that at 40 mph or higher a PHB "should be considered,
+  particularly when AADT is high". [verified] Its pedestrian crash estimate rests on 130
+  treatment site-years, about three-quarters of them in St. Petersburg, Florida. [verified]
+  Source: [NCHRP Research Report 841](../../catalog/nchrp-841.md) pp.49, 51 and Table 4-12.
+properties:
+  device_kind: beacon
+  modality: visual
+links:
+  - target: ../control-scheme/pedestrian-priority-at-uncontrolled-crosswalk.yml
+    relationship: communicates
+    claim_tag: inference
+  - target: ../../catalog/nchrp-841.md
+    relationship: cites
+  - target: ../control-device.ont.yml
+    relationship: instance-of
