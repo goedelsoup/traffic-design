@@ -1,0 +1,48 @@
+class: design-standard
+label: MUTCD 2009 turn-on-red rule and No Turn on Red sign conditions
+description: |
+  The US manual's two provisions on turning on red. The first makes the turn the default.
+  Unless a device prohibits it or a steady red arrow is shown, traffic facing a steady
+  circular red "is permitted to enter the intersection to turn right ... after stopping",
+  subject to "the rules applicable after making a stop at a STOP sign". [verified] Source:
+  [MUTCD 2009](../../catalog/mutcd-2009.md) §4D.04 ¶03, item C. That is a Standard.
+  [verified] So [right turn on red](../control-scheme/right-turn-on-red.yml) holds at every
+  signal that is not signed against it. [inference]
+  The second says when to sign against it. A NO TURN ON RED sign "should be considered when
+  an engineering study finds" any of six conditions. [verified] Source: §2B.54 ¶03. Two
+  concern seeing traffic from the left: sight distance and skew. One concerns geometry or
+  operations "that might result in unexpected conflicts". Two concern pedestrians: "An
+  exclusive pedestrian phase", and "An unacceptable number of pedestrian conflicts with right-turn-on-red maneuvers, especially
+  involving children, older pedestrians, or persons with disabilities". The last is "More than
+  three right-turn-on-red accidents reported in a 12-month period for the particular
+  approach". [verified] Source: §2B.54 ¶03.
+  These conditions are Guidance, and only the sign's form is a Standard. [verified] Source:
+  §2B.54 ¶01, ¶03. No number is given for an "unacceptable" level of pedestrian conflicts.
+  [verified] So the only countable trigger is the crash count. [inference]
+  That trigger is high against how rare these crashes are. [inference] In three states over
+  four years, RTOR crashes were 1,277 of 316,269 crashes at signalized intersections. [verified] Source:
+  [NHTSA report to Congress](../../catalog/nhtsa-1995-rtor.md) Table 5. Few approaches can
+  reach four in a year, so the crash rule will seldom be what removes the turn. [inference]
+  The number of signalized approaches in those states is not reported, so how few is [open].
+  The pedestrian conditions then rest on an engineering judgement the manual leaves open.
+  [inference]
+  The sign may apply only at set times, by a plaque or a blank-out sign, including "during one
+  or more portion(s) of a particular cycle". [verified] Source: §2B.54 ¶04–05. A blank-out
+  sign lit only while pedestrians have WALK would ban the turn when it conflicts with them
+  and allow it otherwise. [inference] No source read measures that. [open]
+  The 11th edition's wording has not been read. [verified]
+properties:
+  document: Manual on Uniform Traffic Control Devices, 2009 edition
+  clause: Section 4D.04 ¶03 (meaning of steady red indications) and Section 2B.54 (No Turn on Red signs)
+  force: guidance
+links:
+  - target: ../control-scheme/right-turn-on-red.yml
+    relationship: prescribes
+  - target: ../jurisdiction/united-states.yml
+    relationship: applies-in
+  - target: ../../catalog/mutcd-2009.md
+    relationship: cites
+  - target: ../../catalog/nhtsa-1995-rtor.md
+    relationship: cites
+  - target: ../design-standard.ont.yml
+    relationship: instance-of
