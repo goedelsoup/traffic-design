@@ -1,0 +1,43 @@
+class: context
+label: Active road work zone
+description: |
+  A stretch of road under construction or repair, with a reduced speed limit and often lane
+  closures, narrowed lanes or lost shoulders. It is a temporary condition laid over the
+  permanent design. [inference]
+  Drivers slow for it, but mostly not to the limit. Connected-car trajectories through five
+  freeway work zones in 2021 were analysed for 06:00–18:00 at speeds of 25–120 mph:
+  - **Within the work-zone limit:** 4.3–26.9% of speeds across the zones. [verified]
+  - **Within the limit plus 11 mph:** 24.7–84.6%. [verified]
+  Source: [Mathew et al. 2022](../../catalog/mathew-2022-work-zone-speed-enforcement.md)
+  Tables 2–3. On one 3 mi zone, speeds began to fall about a mile before the work zone and
+  were back to the normal 55 mph limit within a mile after it. [verified] Source: §7.1.
+  So [speed choice](../behavior/speed-choice.yml) responds to the work zone, but the
+  [speed limit sign](../control-device/speed-limit-sign.yml) alone sets few drivers' speeds.
+  [inference]
+  What slowed drivers most was the road itself. Inside the zones, speeds dropped where lanes
+  were reduced or narrowed with no shoulder. Compliance within the tolerance fell below 25% in
+  some stretches of a 10 mi zone, which the authors take to be stretches without work activity
+  or lane constraints. [verified] Source: §8, §9. That fits drivers reading the risk from the
+  [lane width](../design-parameter/lane-width.yml) and the visible works, not the posted
+  number. [inference]
+  Automated speed enforcement made little difference across the whole zone. With a camera
+  unit present, compliance with the limit rose by 0.9–2.7 percentage points, and within the
+  tolerance changed by −0.3 to +3.3 points. [verified] Source: Table 2. The speed drop was
+  largest within a mile either side of the unit. [verified] Source: §7.1, Table 1.
+  The Pennsylvania zones with enforcement had better compliance than the Indiana zones
+  without it, but the two states' zones also differed in length and limit. [verified] Source:
+  §9. So that gap cannot be credited to enforcement. [inference]
+  The data cover passenger cars only, by day, on freeways. [verified] Source: §6, §7. The study
+  did not observe pedestrians or cyclists. [verified] How urban work zones change how they
+  move is [open].
+properties:
+  context_kind: temporal
+links:
+  - target: ../behavior/speed-choice.yml
+    relationship: conditions
+    claim_tag: verified
+    source: mathew-2022-work-zone-speed-enforcement
+  - target: ../../catalog/mathew-2022-work-zone-speed-enforcement.md
+    relationship: cites
+  - target: ../context.ont.yml
+    relationship: instance-of
