@@ -13,8 +13,9 @@ description: |
   At four intersections in Jiangning District, video gave 288 such conflicts in two days of
   peaks. [verified] Source: §2.1. Of the 171 coded in Table 2, 149 (87%) were with e-bike
   riders and 11 each with pedestrians and cyclists. 26% of the trucks failed to yield, 64%
-  slowed and gave way and 10% stopped. [verified] Source: Table 2. So most of what the rule
-  asks for, a stop, was not done. [inference]
+  slowed and gave way and 10% stopped. [verified] Source: Table 2. So in most conflicts the
+  stop the rule asks for was not made. [inference] The count covers only turns that produced
+  a conflict, so it says less about compliance across all turns. [inference]
   Mean post-encroachment times were 2.7–3.6 s by site, and the minimum time to collision
   reached a few thousandths of a second. [verified] Source: Table 6.
   In a logit of severity, four of 18 variables mattered at p < 0.05. Absent physical
