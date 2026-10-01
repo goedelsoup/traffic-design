@@ -1,0 +1,60 @@
+class: demand-profile
+label: Pedestrian dispersal after midnight on New Year's Eve, at a city riverfront
+description: |
+  The crowd leaving a city riverfront in the first hours of 1 January. Its defining feature
+  is that a footway's busiest hour can fall at an hour that is nearly empty on every other
+  night, so a design hour taken from ordinary days misses it. [inference]
+  Three sensors on and beside the river in central Melbourne were read for the two New
+  Year's Eves the hourly dataset covers, 2024 and 2025, against 2–30 December of the same
+  year. Source:
+  [Melbourne Pedestrian Counting System, New Year's Eve extracts](../../catalog/melbourne-pedestrian-counting-system-new-years-eve.md).
+  Every figure below is arithmetic on those counts. [inference]
+  The first hour of 1 January 2026 counted 3,976 at the Flinders St–ACMI sensor, about 53
+  times its December mean of 75 for that hour; the year before it counted 1,483, about 14
+  times. [inference] It was that sensor's busiest hour from 1 January 2025 to 1 January 2026,
+  ahead of 3,645 on an evening in mid-November. [inference] On Southbank Promenade the busiest of the small hours was 4,238 in the
+  second hour of 1 January 2025, about 15 times the December mean, and 3,560 in the first
+  hour of 2026, about 9 times. [inference] Southbank carried 9,524 and 7,390 pedestrians in
+  the three hours after midnight, against December means of 1,079 and 627. [inference]
+  The peak came within one hour of midnight at every sensor in 2026, and Southbank's in the
+  second hour in 2025, so the outflow is a surge spread over one to two hours rather than a
+  single instant. [inference]
+  The evening before is a second, slower peak. Southbank's hour beginning 20:00 was the
+  busiest of New Year's Eve both years, 7,076 and 7,117, about 1.9 times its December mean.
+  [inference] It was not the sensor's busiest hour of 2025, which was 9,836 on a Sunday
+  morning in April, so the evening gathering is large but not unique. [inference] Its whole-day total, 62,751 and 57,585, exceeded every other December day.
+  [inference] So the evening gathers people over several hours and midnight releases them
+  in one or two. [inference]
+  The sensors also show where flow stops. At the ACMI sensor the hour before midnight in
+  2025 counted 62, down from 1,214 the hour before, and at Princes Bridge the 20:00 hour fell
+  to 224 in 2024 and 435 in 2025, under a sixth of its December mean. [inference] Whether
+  these are closures, held crowds standing still, or sensors blocked by people is not
+  recorded. [open] The dataset records no closures, event times or fireworks schedules,
+  so the attribution of the midnight peak to the New Year celebrations rests on the date
+  alone. [inference]
+  Direction is partly readable. At Princes Bridge in the first two hours of 2026 about three
+  in four pedestrians went in the sensor's first direction, which the location dataset lists
+  as north, towards the city side; at ACMI in the first hour about three in four went in the
+  second, listed as west. [inference] The mapping between the two datasets' direction
+  columns is not stated, so the compass headings are an assumption. [open]
+  For a design check this means a riverfront footway, bridge or station approach that
+  serves a recurring night event should be checked against the post-event hour, with the
+  surge reaching tens of times the ordinary night count, rather than against the day's
+  commuter peak. [inference] Whether hourly counts hide a sharper peak within the hour
+  cannot be read from hourly data. [open] The
+  [platform evacuation surge](evacuation-surge.yml) is the other surge profile in the
+  corpus; it differs in that the whole load is present at once and no hourly volume exists.
+  [inference]
+properties:
+  volume: 4238
+  period: event
+  arrival_pattern: surge
+links:
+  - target: ../road-user-type/pedestrian.yml
+    relationship: composed-of
+  - target: ../../catalog/melbourne-pedestrian-counting-system-new-years-eve.md
+    relationship: cites
+  - target: evacuation-surge.yml
+    relationship: related-to
+  - target: ../demand-profile.ont.yml
+    relationship: instance-of
