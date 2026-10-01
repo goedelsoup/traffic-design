@@ -185,6 +185,7 @@ Sorted by: kind, then alphabetically.
 | [single-file-bicycle-flow-breakdown.yml](flow-phenomenon/single-file-bicycle-flow-breakdown.yml) | flow-phenomenon | Single-file bicycle flow breakdown | 3 | 5v / 10i / 2o | 0v / 1i / 0o | 52 |
 | [stair-bottleneck-flow.yml](flow-phenomenon/stair-bottleneck-flow.yml) | flow-phenomenon | Bottleneck flow at an egress stair | 4 | 2v / 4i / 2o | — | 29 |
 | [stop-and-go-wave.yml](flow-phenomenon/stop-and-go-wave.yml) | flow-phenomenon | Stop-and-go wave (phantom jam) | 7 | 10v / 3i / 2o | — | 58 |
+| [alcohol-impairment.yml](human-factor/alcohol-impairment.yml) | human-factor | Alcohol impairment of lane keeping | 4 | 11v / 6i / 2o | 1v / 0i / 0o | 51 |
 | [child-pedestrian-crossing-skill.yml](human-factor/child-pedestrian-crossing-skill.yml) | human-factor | Child pedestrian road-crossing skill | 6 | 10v / 7i / 2o | — | 62 |
 | [driver-attention-to-cyclists.yml](human-factor/driver-attention-to-cyclists.yml) | human-factor | Driver attention to cyclists | 5 | 14v / 9i / 1o | 0v / 1i / 0o | 61 |
 | [pedestrian-distraction.yml](human-factor/pedestrian-distraction.yml) | human-factor | Pedestrian distraction (mobile device, music, conversation) | 4 | 6v / 2i / 0o | — | 35 |
@@ -280,7 +281,7 @@ Sorted by: kind, then alphabetically.
 | [velocity-standard-deviation.yml](performance-measure/velocity-standard-deviation.yml) | performance-measure | Velocity standard deviation across vehicles | 3 | 2v / 1i / 0o | — | 21 |
 | [volume-to-capacity-ratio.yml](performance-measure/volume-to-capacity-ratio.yml) | performance-measure | Volume-to-capacity ratio | 3 | 3v / 1i / 0o | 0v / 1i / 0o | 23 |
 | [cyclist.yml](road-user-type/cyclist.yml) | road-user-type | Cyclist | 7 | 6v / 5i / 1o | — | 56 |
-| [driver.yml](road-user-type/driver.yml) | road-user-type | Driver | 3 | 0v / 2i / 0o | — | 16 |
+| [driver.yml](road-user-type/driver.yml) | road-user-type | Driver | 6 | 2v / 3i / 0o | 1v / 0i / 0o | 32 |
 | [e-bike-rider.yml](road-user-type/e-bike-rider.yml) | road-user-type | E-bike rider | 4 | 9v / 8i / 5o | — | 54 |
 | [e-scooter-rider.yml](road-user-type/e-scooter-rider.yml) | road-user-type | E-scooter rider | 4 | 5v / 4i / 1o | — | 37 |
 | [motorcyclist.yml](road-user-type/motorcyclist.yml) | road-user-type | Motorcyclist (rider of a motorized two-wheeler) | 4 | 3v / 3i / 2o | 0v / 1i / 0o | 29 |

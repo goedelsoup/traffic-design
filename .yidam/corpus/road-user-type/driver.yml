@@ -5,6 +5,14 @@ description: |
   minutes later; the role, not the person, is what the design addresses. [inference] The
   vehicle protects the driver while making the driver a source of harm to others, which is why
   driver behavior dominates outcomes for unprotected users. [inference]
+  The role's capacities are not fixed even within one person. Alcohol aimed at 0.5 g/L raised
+  highway weaving by 2.5 cm on a placebo mean of 19.6 cm across
+  182 drivers. [verified] Source:
+  [Jongen et al. 2017](../../catalog/jongen-2017-sdlp-pooled.md) Table 2. In young drivers a
+  BAC near 0.2 g/L already raised it by about 1.1 cm. [verified] Source:
+  [Jongen et al. 2018](../../catalog/jongen-2018-novice-alcohol.md) §3.2. See
+  [alcohol impairment](../human-factor/alcohol-impairment.yml). A design that assumes a sober
+  driver's lane keeping assumes the best case of the role. [inference]
 properties:
   protection: enclosed
 links:
@@ -12,5 +20,13 @@ links:
     relationship: moves-in
   - target: ../human-factor/perception-reaction-time.yml
     relationship: constrained-by
+  - target: ../human-factor/alcohol-impairment.yml
+    relationship: constrained-by
+    claim_tag: verified
+    source: jongen-2017-sdlp-pooled
+  - target: ../../catalog/jongen-2017-sdlp-pooled.md
+    relationship: cites
+  - target: ../../catalog/jongen-2018-novice-alcohol.md
+    relationship: cites
   - target: ../road-user-type.ont.yml
     relationship: instance-of
