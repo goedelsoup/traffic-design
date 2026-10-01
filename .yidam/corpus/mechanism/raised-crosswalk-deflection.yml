@@ -1,15 +1,24 @@
 class: mechanism
 label: Raised crosswalk deflection slows and yields
 description: |
-  Vertical deflection at a crossing lowers approach speed and raises the rate at which drivers
-  yield. [inference] The speed reduction is well established for humps and tables; the yielding
-  effect is plausibly part speed (a slower driver has more time to see a pedestrian and stop)
-  and part conspicuity, in proportions that are [open].
+  Vertical deflection at a crossing lowers the speed of approaching vehicles. Median speeds at
+  raised crosswalks were 4 to 6.5 km/h lower than at matched control sites without other
+  devices; one of the two comparisons was significant. [verified] Source:
+  [FHWA-RD-00-104](../../catalog/fhwa-rd-00-104.md).
+  That it also raises yielding is not supported by the evidence read. The only raised
+  crosswalk tested alone showed 1.2% yielding against 1.0% at control. The large gain, 79% from
+  31%, was at a site that also had an overhead flasher, and its authors could not apportion
+  it. [verified] The yielding step is [open].
+  FHWA's STEP guidance gives a 45% pedestrian-crash reduction (CMF 0.55) for raised
+  crosswalks, cited to Elvik et al. 2004. That report does not contain the figure, so its basis
+  is [open]. Sources: [FHWA STEP Guide](../../catalog/fhwa-step-guide-2018.md),
+  [Elvik et al. 2004](../../catalog/elvik-2004-power-model.md).
 properties:
   pathway: |
     A raised crossing means vertical acceleration that is uncomfortable at speed → the driver
     slows before the crossing → at lower speed the stopping distance is shorter and the
-    pedestrian is in view for longer → yielding becomes easier and more likely. [inference]
+    pedestrian is in view for longer → yielding becomes easier. [inference] Whether it becomes
+    more likely, without other cues, is [open].
   direction_of_effect: decreases
   standing: inference
 links:
@@ -21,5 +30,11 @@ links:
     relationship: produces
   - target: ../behavior/driver-yielding.yml
     relationship: produces
+  - target: ../../catalog/fhwa-rd-00-104.md
+    relationship: cites
+  - target: ../../catalog/fhwa-step-guide-2018.md
+    relationship: cites
+  - target: ../../catalog/elvik-2004-power-model.md
+    relationship: cites
   - target: ../mechanism.ont.yml
     relationship: instance-of
