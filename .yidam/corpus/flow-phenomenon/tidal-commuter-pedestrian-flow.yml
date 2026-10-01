@@ -1,0 +1,58 @@
+class: flow-phenomenon
+label: Tidal commuter pedestrian flow
+description: |
+  On a footway between a station and the workplaces it serves, the morning and evening rushes
+  run in opposite directions. At each peak almost everyone walks the same way, while over the
+  whole day the two directions nearly balance. [inference] It is the pedestrian form of the
+  tidal flow familiar on commuter roads. [inference]
+
+  **How lopsided, at one station.** At Melbourne's Southern Cross Station sensor, on 37
+  Tuesdays to Thursdays in autumn 2025, a mean of 3,410 people passed westbound in the hour
+  from 8:00 and 132 eastbound. In the hour from 17:00, 2,934 passed eastbound and 195
+  westbound. [inference] Source:
+  [Melbourne Pedestrian Counting System, directional counts](../../catalog/melbourne-pedestrian-counting-system-directional-commuter-flow-2025.md).
+  So 96% walked one way in the morning peak and 94% the other way in the evening peak.
+  [inference] Over the day the means were 10,759 eastbound and 10,439 westbound. [inference]
+  The morning walkers going west and returning east fit commuters walking between the station
+  and workplaces on one side of it. [inference] The sensor's position relative to the station
+  is not described in the data. [verified] Source: the catalog entry's defects. The noon hour
+  was close to even, 738 eastbound and 663 westbound. [inference]
+
+  **Milder at a bridge.** At Princes Bridge, over 39 such days, 28% of walkers in the hour
+  from 8:00 went north, and 59% in the hour from 16:00. [inference] So the tide turns, but
+  the main direction carries only 72% of the morning peak and 59% of
+  the evening one. [inference] Over the day the means were 9,661
+  northbound and 11,634 southbound. [inference] More people crossed south than north, so some
+  walkers returned by another route or another mode. [inference] Why is [open].
+
+  **What it means for design.** At the station's peak the footway carries close to a one-way
+  stream. [inference] The laboratory capacity loss from counterflow, about 2.0 falling to 1.5
+  persons per metre per second, was measured with two crowds walking through each other.
+  See [counterflow lanes](pedestrian-counterflow-lanes.yml). [inference] With 4% walking against
+  the stream, the one-way capacity is likely the nearer guide, but how much a small
+  counterflow costs is [open]. A two-way hourly total hides the split. The station's total
+  in the hour from 8:00 was 3,542, and all but 132 of those walked west. [inference] See
+  [transit-hub commuter footfall](../demand-profile/transit-hub-commuter-footfall.yml).
+
+  **Limits.** Two sensors, one autumn, hourly counts only; the busiest quarter-hour and the
+  per-train surges are not in the data. [verified] Source: the catalog entry's defects.
+properties:
+  scale: macroscopic
+  medium: pedestrian
+links:
+  - target: ../demand-profile/transit-hub-commuter-footfall.yml
+    relationship: driven-by
+    claim_tag: inference
+  - target: ../demand-profile/weekday-am-peak.yml
+    relationship: driven-by
+    claim_tag: inference
+  - target: pedestrian-counterflow-lanes.yml
+    relationship: related-to
+  - target: pedestrian-speed-density-relation.yml
+    relationship: related-to
+  - target: ../jurisdiction/victoria.yml
+    relationship: related-to
+  - target: ../../catalog/melbourne-pedestrian-counting-system-directional-commuter-flow-2025.md
+    relationship: cites
+  - target: ../flow-phenomenon.ont.yml
+    relationship: instance-of
