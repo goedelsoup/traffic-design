@@ -18,6 +18,14 @@ description: |
   [walking distance without a rest](../human-factor/walking-distance-without-rest.yml). A
   footway can therefore meet every width rule and still be unusable end to end for some of
   the people the widths were set for. [inference]
+  The separation holds only while vehicles stay off it. In British injury records for
+  2021–2025, 406 pedestrians hurt on the footway or verge had been struck by a pedal cycle
+  alone that was itself recorded on the footway. [verified] Over the same five years, police
+  records place 3,040 injury-collision cycles on the footway. [verified] Source:
+  [STATS19 pedal cycles on the footway](../../catalog/dft-stats19-2021-2025-pedal-cycles-on-footway.md).
+  See [footway cycling](../behavior/footway-cycling.yml). A footway therefore also carries
+  cyclists who judge the carriageway beside it unsafe, so its width and the kerbside conflicts
+  depend partly on how the carriageway is designed. [inference]
 properties:
   element_kind: separation
   primary_function: keep people walking apart from vehicle traffic along a street
@@ -29,6 +37,10 @@ links:
   - target: ../human-factor/walking-distance-without-rest.yml
     relationship: related-to
   - target: ../../catalog/dft-2021-inclusive-mobility.md
+    relationship: cites
+  - target: ../behavior/footway-cycling.yml
+    relationship: related-to
+  - target: ../../catalog/dft-stats19-2021-2025-pedal-cycles-on-footway.md
     relationship: cites
   - target: ../design-element.ont.yml
     relationship: instance-of
