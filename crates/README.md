@@ -33,7 +33,12 @@ The capability column is read from `.yidam/capabilities.toml` and is an em dash 
 nothing declares the crate — a directory holding a Cargo manifest is a scaffold until
 something can invoke it, and this column is what tells the two apart.
 -->
-_Run `yidam crates-index` to populate._
+| Crate | Capability | Description |
+|---|---|---|
+| [cmf-clearinghouse](cmf-clearinghouse/) | — | Connector stub: FHWA Crash Modification Factors Clearinghouse (cmfclearinghouse.fhwa.dot.gov) |
+| [osm-facility](osm-facility/) | — | Connector stub: OpenStreetMap (Overpass API) |
+| [ped-dynamics-archive](ped-dynamics-archive/) | — | Connector stub: The Jülich Pedestrian Dynamics Data Archive (ped.fz-juelich.de/da) |
+| [trajectory-datasets](trajectory-datasets/) | — | Connector stub: The highD, inD and rounD drone trajectory datasets (levelXdata) |
 <!-- /REGEN -->
 
 ## Index status
@@ -45,5 +50,5 @@ Holds: a pointer, and deliberately. The index is a build artifact in no commit, 
        and gated by `yidam regen --check`. Run `yidam index-status` or `yidam doctor` for
        this machine's answer (#895).
 -->
-_Run `yidam regen` to populate._
+_The vector index is a build artifact and is in no commit — whether one exists, and how stale it is, is a fact about a working tree rather than about this revision. Run `yidam index-status` for this machine's answer, or `yidam doctor` for it alongside the rest._
 <!-- /REGEN -->
