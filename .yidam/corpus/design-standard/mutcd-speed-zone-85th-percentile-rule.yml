@@ -1,0 +1,62 @@
+class: design-standard
+label: MUTCD speed zones and the 85th-percentile rule, 2009 and 11th editions
+description: |
+  How the US manual says a non-statutory speed limit is to be set, and how that changed
+  between the 2009 and 2023 editions. Both editions require an engineering study before a
+  speed zone is set. [verified] Source: [MUTCD 2009](../../catalog/mutcd-2009.md) §2B.13 ¶01;
+  [MUTCD 11th edition](../../catalog/mutcd-11th-2023.md) §2B.21 ¶06. Both require the posted
+  limit to be a multiple of 5 mph. [verified] Source: §2B.13 ¶02; §2B.21 ¶13.
+
+  **2009: the limit follows the drivers.** The study "shall include an analysis of the current
+  speed distribution of free-flowing vehicles". [verified] Source: §2B.13 ¶01, a Standard.
+  The posted limit "should be within 5 mph of the 85th-percentile speed of free-flowing
+  traffic". [verified] Source: §2B.13 ¶12, Guidance. Pedestrian activity and crash history
+  appear only as "Other factors that may be considered". [verified] Source: §2B.13 ¶16,
+  Option. So the rule ties the limit to the speed most drivers already choose. [inference]
+  Where drivers go faster, the rule points to a higher limit. [inference] The section gives
+  no source for the 5 mph band. [verified] Source: the catalog entry.
+
+  **2023: the street decides first.** The Standard now says the study "shall consider the
+  roadway context". [verified] Source: §2B.21 ¶06. The speed distribution has left the
+  Standard. [inference] Speeds are one of six factors that "should be considered", alongside roadside
+  development, pedestrian and bicycle activity, geographic context and crash history.
+  [verified] Source: ¶07, Guidance, items A to F. On urban and suburban arterials, and rural main streets, "the
+  85th-percentile speed should not be used to set speed limits without consideration of all
+  factors". [verified] Source: ¶09. The 5 mph band survives only for a "freeway, expressway,
+  or rural highway (outside urbanized locations or conditions)", and only once the other
+  factors are found "non-mitigating". [verified] Source: ¶10. When drivers go "appreciably"
+  faster than the limit and the context does not support raising it, the study "should
+  consider whether changes to geometric features, enforcement, and/or other speed-reduction
+  countermeasures might improve compliance". [verified] Source: ¶08. So on streets with
+  people walking, the 2023 rule answers high speeds by asking for changes to the street,
+  where the 2009 rule raised the limit. [inference]
+
+  **What the manual leaves open.** Neither edition makes the 85th-percentile band a Standard.
+  [verified] Source: §2B.13 ¶12; §2B.21 ¶10. "Appreciably greater" is not defined. [verified]
+  Neither section cites a study. [verified] Source: the catalog entries. A limit set below
+  the speeds drivers choose relies on something else to bring speeds down. [inference] In
+  Edinburgh, signs with publicity and enforcement but no physical change cut mean speed by
+  1.34 mph in a year. [verified] Source: see the
+  [speed limit sign](../control-device/speed-limit-sign.yml). That is far less than a
+  lowered limit, so the 2023 rule's call for countermeasures matters. [inference] Whether US
+  speed zones set under the 2023 wording end up with lower operating speeds or fewer crashes
+  is [open] in this corpus. So is how many states have adopted the 11th edition's wording.
+properties:
+  document: Manual on Uniform Traffic Control Devices, 2009 edition and 11th edition (2023)
+  clause: Section 2B.13 (2009) and Section 2B.21 (11th edition), Speed Limit Sign (R2-1)
+  force: guidance
+links:
+  - target: ../jurisdiction/united-states.yml
+    relationship: applies-in
+  - target: ../control-device/speed-limit-sign.yml
+    relationship: related-to
+  - target: ../performance-measure/operating-speed.yml
+    relationship: related-to
+  - target: ../control-scheme/signed-area-wide-low-speed-limit.yml
+    relationship: related-to
+  - target: ../../catalog/mutcd-2009.md
+    relationship: cites
+  - target: ../../catalog/mutcd-11th-2023.md
+    relationship: cites
+  - target: ../design-standard.ont.yml
+    relationship: instance-of
