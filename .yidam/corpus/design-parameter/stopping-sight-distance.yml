@@ -22,6 +22,13 @@ description: |
   [MUTCD 2009](../../catalog/mutcd-2009.md) Table 2C-4 note 3. The sign thus moves the start
   of the stopping sight distance forward to the point where it can be read. [inference] See
   [advance warning sign distance](advance-warning-sign-distance.yml).
+  At a junction, the same figure can set how far a waiting driver must see along the major
+  road. Manual for Streets says the junction Y distance "should be based on values for SSD".
+  [verified] Source: [Manual for Streets](../../catalog/manual-for-streets-2007.md) §7.7.10.
+  The US method restated by Michigan DOT asks for more, sizing the view to a time gap. At
+  30 mph that is 335 ft for a left turn, against 200 ft of stopping sight distance.
+  [verified] Source: [MDOT sight distance guidelines](../../catalog/mdot-sight-distance-2025.md)
+  p. 42. See [intersection sight distance](intersection-sight-distance.yml).
 properties:
   symbol: SSD
   unit: m
@@ -35,5 +42,11 @@ links:
     relationship: cites
   - target: ../../catalog/mutcd-2009.md
     relationship: cites
+  - target: ../../catalog/manual-for-streets-2007.md
+    relationship: cites
+  - target: ../../catalog/mdot-sight-distance-2025.md
+    relationship: cites
+  - target: intersection-sight-distance.yml
+    relationship: related-to
   - target: ../design-parameter.ont.yml
     relationship: instance-of
