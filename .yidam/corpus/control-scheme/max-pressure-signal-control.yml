@@ -1,0 +1,81 @@
+class: control-scheme
+label: Max-pressure signal control
+description: |
+  A decentralized adaptive signal control. [inference] At each update, every movement is
+  weighed by its queue minus the turning-ratio average of the queues it feeds, and "the phase
+  with the maximum pressure is activated for the next time step". [verified] Source:
+  [Liu, Gayah & Levin 2024](../../catalog/liu-gayah-levin-2024-max-pressure-pedestrian-queues.md)
+  §3.1. Some versions need no forecast of demand and have "maximum stability": they "can
+  accommodate any demand that can be served by an admissible control strategy". [verified]
+  Source: §1. Unlike [fixed-time control](fixed-time-signal-control.yml), it has no cycle. Phases may
+  come "in an arbitrary order, which could be a barrier for implementation since doing so may
+  confuse travelers who expect regular cyclic structure". [verified] Source: §1.
+
+  **Pedestrians are the blind spot.** The original version counts only vehicles. If the
+  crosswalk beside a through phase is always served with it, turning vehicles must yield to
+  the walkers and lose capacity the controller does not see. [inference] In SUMO, on a 5×5
+  grid with 300 m links, the vehicle-only version "can stabilize vehicle demands under 500
+  veh/h/entry link". "Once the vehicle demand exceeds 600 veh/h/entry link, the number of vehicles
+  continues to increase". [verified]
+  Source: §4.1, §4.3.1. That is a simulation, not a field result. [inference]
+
+  **Two ways to add them.** One rule-based variant serves a waiting pedestrian once the first
+  arrival has waited longer than a threshold. "the threshold can be regarded as an
+  approximation of the largest delay that can be incurred by a pedestrian". [verified]
+  Source: §4.3.2. The other, PQ-MP, puts the number of people waiting at each crosswalk into
+  the pressure, scaled by a weight λ. It keeps the stability proof for vehicles and
+  pedestrians together. [verified] Source: §3.1, §5. The weight sets the trade-off. At 600
+  veh/h per entry link, "only the coefficients less than 0.002 can stabilize the network".
+  At 700, none of the tested weights could, while the rule-based variant could with a
+  threshold above 60 s. [verified] Source: §4.3.1. With 1.3 occupants per vehicle, PQ-MP gave
+  lower total person delay than the rule-based variant at every tested demand. The gap was
+  114 h at 400 veh/h per entry link and 20 h at 700. [verified] Source: §4.3.2. Both variants
+  increased pedestrian delay against the vehicle-only version, which serves every crosswalk
+  with its through phase. [verified] Source: §4.3.2.
+
+  **What it means for design.** A controller that weighs only vehicles under-serves turning
+  capacity whenever crosswalks run concurrently. A controller that weighs pedestrians lightly
+  can leave them waiting up to its threshold. [inference] The rule-based threshold that gave
+  the least person delay was 80 s. [verified] Source: §4.3.2. A 150 s fixed-time cycle with a
+  7 s walk can make a pedestrian wait up to 143 s, so 80 s is the shorter cap; neither figure
+  is a mean. [inference] How long people will wait before crossing against the signal is
+  [open]; see [pedestrian red-light crossing](../behavior/pedestrian-red-light-crossing.yml).
+  PQ-MP needs a count of people waiting at each corner. The authors call that "difficult or
+  even impossible to meet under the available infrastructures at most intersections".
+  [verified] Source: §4.3.4.
+
+  **A consistency check.** The simulated minimum pedestrian green was 18.76 s: the crossing
+  time plus 4 s, at 1.3 m/s. [verified] Source: §4.1. That implies a crossing about 19 m
+  long. [inference] The paper gives no lane width, so that length cannot be checked against
+  the three lanes each way. [open]
+properties:
+  control_type: signal-phasing
+  right_of_way: |
+    At each update, every 20 s in the simulation, the intersection's single highest-pressure
+    phase gets the green. [verified] Source: §4.1. In the simulated scheme, crosswalks run
+    with the parallel through phase or in an exclusive pedestrian phase, and turning vehicles
+    yield to pedestrians on a concurrent crosswalk. [verified] Source: §4.1.
+links:
+  - target: ../control-device/vehicle-signal-head.yml
+    relationship: communicated-by
+  - target: ../control-device/pedestrian-signal-head.yml
+    relationship: communicated-by
+  - target: ../design-parameter/walk-interval-duration.yml
+    relationship: has-parameter
+    claim_tag: inference
+  - target: fixed-time-signal-control.yml
+    relationship: related-to
+  - target: exclusive-pedestrian-phase.yml
+    relationship: related-to
+    claim_tag: verified
+    source: liu-gayah-levin-2024-max-pressure-pedestrian-queues
+  - target: ../interaction/turning-vehicle-pedestrian-conflict.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../behavior/pedestrian-red-light-crossing.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/liu-gayah-levin-2024-max-pressure-pedestrian-queues.md
+    relationship: cites
+  - target: ../control-scheme.ont.yml
+    relationship: instance-of
