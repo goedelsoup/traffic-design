@@ -1,0 +1,27 @@
+class: performance-measure
+label: Control delay
+description: |
+  The delay a road user incurs because of the intersection's traffic control. "Control delay is
+  that portion of delay equal to the time that a driver spends decelerating to a queue,
+  queuing, waiting for an acceptable gap in the circulating flow while at the front of the
+  queue, and accelerating out of the queue." [verified] Source:
+  [NCHRP Research Report 1043](../../catalog/nchrp-1043.md) §8.3.2. It is the HCM's service measure, and level of
+  service is graded on it. [verified] Source: [NCHRP Report 672](../../catalog/nchrp-672.md) §4.5.6–4.5.7.
+  For pedestrians it is the time spent waiting to cross. That depends on the crossing's control,
+  on conflicting traffic and on "the propensity for drivers to yield". [verified]
+  It excludes geometric delay, the time lost slowing for a roundabout's curves even with no
+  traffic. [verified] A comparison of a roundabout with a signal on control delay alone
+  therefore favours the roundabout by the geometric delay its curves add. [inference]
+properties:
+  measure_family: efficiency
+  unit: s/veh
+  better_when: lower
+links:
+  - target: ../flow-phenomenon/roundabout-entry-queue.yml
+    relationship: measures
+  - target: ../../catalog/nchrp-1043.md
+    relationship: cites
+  - target: ../../catalog/nchrp-672.md
+    relationship: cites
+  - target: ../performance-measure.ont.yml
+    relationship: instance-of

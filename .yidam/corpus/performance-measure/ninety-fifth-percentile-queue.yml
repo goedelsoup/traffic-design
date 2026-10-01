@@ -1,0 +1,22 @@
+class: performance-measure
+label: 95th-percentile queue
+description: |
+  The queue length in a lane that is exceeded 5% of the time, in vehicles. "The queue length
+  calculated for each lane should be checked against available storage." [verified] Source:
+  [NCHRP Report 672](../../catalog/nchrp-672.md) §4.5.9. A queue that exceeds its storage can
+  lengthen the queue in the adjacent lane, or the adjacent lane "may be starved by the queue in
+  the subject lane". [verified] Exceeding storage "is not necessarily a fatal flaw". [verified] Source:
+  [NCHRP Research Report 1043](../../catalog/nchrp-1043.md) §8.3.4. Source: [NCHRP Research Report 1043](../../catalog/nchrp-1043.md) §8.3.4.
+properties:
+  measure_family: efficiency
+  unit: vehicles
+  better_when: lower
+links:
+  - target: ../flow-phenomenon/roundabout-entry-queue.yml
+    relationship: measures
+  - target: ../../catalog/nchrp-672.md
+    relationship: cites
+  - target: ../../catalog/nchrp-1043.md
+    relationship: cites
+  - target: ../performance-measure.ont.yml
+    relationship: instance-of

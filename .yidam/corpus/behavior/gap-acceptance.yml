@@ -1,0 +1,39 @@
+class: behavior
+label: Gap acceptance at a yield-controlled entry
+description: |
+  A driver who must yield waits for a gap in the conflicting stream long enough to enter. Each
+  queued driver behind follows into the same gap if it is long enough. At a roundabout, "Drivers
+  must yield the right-of-way to circulating vehicles and accept gaps in the circulating
+  traffic stream". [verified] Sources: [NCHRP Report 672](../../catalog/nchrp-672.md) §4.2,
+  [NCHRP Research Report 1043](../../catalog/nchrp-1043.md) §8.2.1.
+  Two headways describe it:
+  - the critical headway, the shortest gap a driver will enter;
+  - the follow-up headway, the time between successive queued drivers entering the same gap.
+  [inference] With no conflicting flow, "the maximum entry flow is given by 3,600 seconds per
+  hour divided by the follow-up headway". [verified] The HCM 2010 intercept of 1,130 pc/h
+  therefore implies a follow-up headway of about 3.2 s. [inference] What critical headway the
+  regression's slope implies is [open], because no source read states the relation.
+  It varies with geometry and with drivers:
+  - "entries that are more perpendicular requiring slower speeds and thus longer headways".
+    [verified]
+  - "minor changes in geometry are masked by the large variation in behavior from driver to
+    driver". [verified]
+  - US capacities "have been generally lower than observed in other countries", and the guide
+    expects them to rise "as drivers become more familiar". [verified]
+  So gap acceptance is partly learned, and a capacity fitted in 2003 understates a mature
+  population of roundabout drivers by an unknown amount. [inference]
+  At high flows the behavior can break down into "limited priority" or "priority reversal".
+  [verified]
+properties:
+  behavior_kind: gap-acceptance
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: exhibited-by
+  - target: ../maneuver/roundabout-entry-merge.yml
+    relationship: realized-in
+  - target: ../../catalog/nchrp-672.md
+    relationship: cites
+  - target: ../../catalog/nchrp-1043.md
+    relationship: cites
+  - target: ../behavior.ont.yml
+    relationship: instance-of

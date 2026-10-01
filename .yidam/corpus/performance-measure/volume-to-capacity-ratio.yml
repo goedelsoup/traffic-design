@@ -1,0 +1,23 @@
+class: performance-measure
+label: Volume-to-capacity ratio
+description: |
+  An entry lane's demand flow divided by its capacity, x = v/c. It "directly assesses a given
+  design's sufficiency". [verified] Source:
+  [NCHRP Research Report 1043](../../catalog/nchrp-1043.md) §8.3.1.
+  Ratios of 0.85 to 0.90 "represent an approximate threshold for satisfactory operation".
+  [verified] The guide's authors also found that designing to 0.85 for a 20-year horizon "often
+  results in more lanes being added to a roundabout than may be necessary". [verified] The
+  threshold therefore sets the number of lanes, and with it the multilane safety penalty in
+  the crash factors. [inference]
+properties:
+  measure_family: efficiency
+  unit: dimensionless
+  better_when: lower
+links:
+  - target: ../flow-phenomenon/roundabout-entry-queue.yml
+    relationship: measures
+    claim_tag: inference
+  - target: ../../catalog/nchrp-1043.md
+    relationship: cites
+  - target: ../performance-measure.ont.yml
+    relationship: instance-of

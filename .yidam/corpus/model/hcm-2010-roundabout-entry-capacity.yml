@@ -1,0 +1,70 @@
+class: model
+label: HCM 2010 roundabout entry capacity, delay and queue
+description: |
+  The Highway Capacity Manual 2010 method for roundabouts with up to two lanes, as stated in
+  [NCHRP Report 672](../../catalog/nchrp-672.md) §4.5:
+  - Entry-lane capacity is an exponential function of the conflicting circulating flow. This
+    is one of a set of "simple, empirical regression models" based on "31 sites" and
+    "observations made at U.S. roundabouts in 2003".
+  - Control delay and the 95th-percentile queue follow from capacity and demand by the
+    unsignalized-intersection formulas.
+  - Level of service follows from delay, on the same thresholds as stop control.
+  [verified]
+  The current HCM uses a 2015 FHWA-sponsored update of these models. [verified] Source:
+  [NCHRP Research Report 1043](../../catalog/nchrp-1043.md) §8.7. That update, FHWA-SA-15-070, could not be
+  obtained, so its constants are [open]. So is how far its capacities exceed those of 2010.
+  [open]
+  Worked by hand on NCHRP 672's own example, a northbound entry of 451 pc/h facing 841 pc/h
+  circulating, with T = 0.25 h and pc/h used as veh/h:
+  - capacity 1,130e^(−0.841) ≈ 487 pc/h, so v/c ≈ 0.93;
+  - control delay ≈ 53 s/veh, which is LOS F;
+  - 95th-percentile queue ≈ 11 vehicles.
+  Lower the circulating flow to 500 pc/h and capacity rises to about 685 and v/c falls to
+  about 0.66. Delay drops to about 18 s/veh (LOS C) and the queue to about 5 vehicles.
+  [inference] These are computed here from Eqs. 4-3, 4-10 and 4-13, not printed in the
+  source.
+  Two consequences follow. A third less conflicting flow cuts delay to about a third, so a
+  design near v/c 0.9 is sensitive to small forecast errors. [inference] That fits the
+  guide's call for sensitivity analysis above 0.85. [verified] Also, the delay formula assumes
+  no queue at the start of the period, so it is unreliable once an entry is over capacity.
+  [verified]
+  It omits geometric delay, the time lost slowing for the curves even with no traffic, which
+  is "more significant … for all movements through a roundabout". [verified] It also excludes
+  priority reversal, heavy pedestrian activity and flared entries. [verified]
+properties:
+  model_family: analytical-procedure
+  formulation: |
+    Flows are first converted to passenger cars per hour: heavy vehicle 2.0, bicycle 0.5. The
+    conflicting flow vc,pce is the flow circulating immediately upstream of the entry.
+    [verified]
+    Entry-lane capacity in pc/h:
+    - one entry lane against one circulating lane: c = 1,130·exp(−1.0×10⁻³·vc) (Eq. 4-3);
+    - one-lane entry, or the right lane of a two-lane entry, against two circulating lanes:
+      c = 1,130·exp(−0.7×10⁻³·vc) (Eqs. 4-4 and 4-5);
+    - left lane of a two-lane entry against two circulating lanes:
+      c = 1,130·exp(−0.75×10⁻³·vc) (Eq. 4-6).
+    [verified]
+    With x = v/c and T the analysis period in hours:
+    - control delay, s/veh:
+      d = 3,600/c + 900T[x − 1 + √((x − 1)² + (3,600/c)x/(450T))] + 5·min(x, 1) (Eq. 4-10);
+    - 95th-percentile queue, vehicles:
+      Q95 = 900T[x − 1 + √((1 − x)² + (3,600/c)x/(150T))]·c/3,600 (Eq. 4-13).
+    [verified]
+    LOS A–F at 10, 15, 25, 35 and 50 s/veh; any lane with x > 1 is F. [verified]
+links:
+  - target: ../mechanism/conflicting-flow-limits-entry-capacity.yml
+    relationship: represents
+  - target: ../performance-measure/entry-lane-capacity.yml
+    relationship: predicts
+  - target: ../performance-measure/volume-to-capacity-ratio.yml
+    relationship: predicts
+  - target: ../performance-measure/control-delay.yml
+    relationship: predicts
+  - target: ../performance-measure/ninety-fifth-percentile-queue.yml
+    relationship: predicts
+  - target: ../../catalog/nchrp-672.md
+    relationship: cites
+  - target: ../../catalog/nchrp-1043.md
+    relationship: cites
+  - target: ../model.ont.yml
+    relationship: instance-of
