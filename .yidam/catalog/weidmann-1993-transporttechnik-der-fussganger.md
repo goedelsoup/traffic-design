@@ -1,0 +1,79 @@
+---
+name: "Weidmann 1993 — Transporttechnik der Fussgänger"
+description: "ETH Zurich IVT literature review (Schriftenreihe 90, 2nd edition, March 1993) that pools published pedestrian speeds and speed–density data into a mean free walking speed of 1.34 m/s, a Kladek-form speed–density function with jam density 5.4 P/m², and a maximum level-ground flow of about 1.23 P/(m·s) at 1.75 P/m² and 0.70 m/s; read in full, in German, from the ETH Research Collection scan."
+type: report
+obtained: true
+retrieved: 2026-10-01
+location:
+  - kind: url
+    value: https://doi.org/10.3929/ethz-b-000242008
+    description: ETH Research Collection record; the PDF sr90_2auflage.pdf (115 pages, scanned with OCR) was read
+---
+
+U. Weidmann, *Transporttechnik der Fussgänger: Transporttechnische Eigenschaften des
+Fussgängerverkehrs, Literaturauswertung*. Schriftenreihe des IVT Nr. 90, zweite, ergänzte
+Auflage. Institut für Verkehrsplanung, Transporttechnik, Strassen- und Eisenbahnbau, ETH
+Zürich, March 1993. Title, author, publisher and date are from DataCite; the series number and
+edition are from the title page.
+
+**What was read:** the whole report. It is a literature review, not a field study: every
+number below is pooled from cited sources. Quotations are translated from German; the
+original wording is given where it matters. The equations were read from page images
+because the OCR garbles them.
+
+- **Free speed.** "ln der untersuchten Literatur fanden sich 52 Angaben zur
+  Durchschnittsgeschwindigkeit des Menschen … Der Durchschnitt liegt bei 1.34 m/s
+  (4.83 km/h) bei einer Spannbreite von 0.97 bis 1.65 m/s". 28 of the 52 lay between 1.25
+  and 1.45 m/s; 17 values for crossing the street averaged 1.28 m/s. (§3.1, p. 43.)
+- **Stairs.** Compared with level walking, stair walking is on average 51% slower (upward
+  54%, downward 48%), "Ueberschlägig kann mit einer Halbierung der Horizontalgeschwindigkeit
+  gerechnet werden" (roughly, the horizontal speed can be taken as halved). (p. 52.)
+- **Speed and density, the data.** All studies agree that "der entscheidende
+  Geschwindigkeitsabfall im Bereich zwischen etwa 0.5 und 2.0 P/m2 eintritt". Linear fits
+  would predict a standstill at 3 to 4 P/m², which "nicht zutrifft". A mean curve was computed
+  from 25 sources: at 0.5 P/m² speed falls by nearly 10%, and "Bei 1.5 P/m2 sinkt die
+  Fussgängergeschwindigkeit auf gegen die Hälfte" (at 1.5 P/m² it falls to nearly half).
+  (§3.25.1, p. 52; Abb. 49.)
+- **Speed and density, the formula.** The function of Kladek, after Schnabel and Lohse 1980
+  [156], "aus der Dimensionierung von Individualverkehrsanlagen stammende" (taken from the
+  design of road traffic facilities), Eq. 15: v = v_f·[1 − exp(−γ·(1/D − 1/D_max))]. "Mit
+  VF,hf = 1.34 m/s und Dmax = 5.4 P/m2 sowie dem Kurvenverlauf gemäss Abschnitt 3.25 ergibt
+  sich die Eichkonstante zu γ = 1.913 P/m2", giving Eq. 16, v = 1.34·[1 − exp(−1.913·(1/D −
+  1/5.4))]. Abb. 58 plots it against a dashed "Praktischer Verlauf". (§4.31.1, p. 62.)
+- **Capacity.** Eq. 18 gives specific flow L_s = 1.34·D·[1 − exp(−1.913·(1/D − 1/5.4))].
+  "Die maximale Leistungsfähigkeit unter Normalbedingungen beziehungsweise der Arbeitspunkt
+  liegt demnach bei etwa 1.23 P/sm. Sie wird bei einer Fussgängerdichte von 1.75 P/m2 und bei
+  einer Fussgängergeschwindigkeit von 0.70 m/s erreicht. Verglichen mit den Literaturangaben
+  ist dies eher wenig." Several authors give 1.4 to 1.5 P/(s·m), most placing the density at
+  peak flow at about 1.8 to 2.0 P/m². Abb. 59 labels M_max = 1.225 P/sm. Above the working
+  point "sinken sowohl Geschwindigkeit als auch Leistungsfähigkeit, sodass hier
+  Rückstaugefahr besteht" (both fall, so queues threaten). (§4.31.1, pp. 63–64; Abb. 59.)
+- **Forced conditions.** These relations hold "unter Normalbedingungen, in welchen die
+  Fussgänger keinem äusseren Zwang unterliegen". In Oeding's experiments [125], walkers told
+  to walk briskly and close up reached 2.25 P/(s·m) at 1.5 P/m² and 1.5 m/s; merging two
+  streams onto a narrow path gave 3.1 P/(s·m) at 2.2 to 2.4 P/m² and about 1.5 m/s; with
+  hands on the shoulders of the person in front and their progress braked, 4.33 P/(m·s).
+  (§4.31.1, p. 64.)
+- **Counterflow.** Reported losses average about 8% in four sources and under 6% in one. Navin
+  and Wheeler [122] found the loss smallest, 4%, with equal opposing streams and 14.5% at a
+  90/10 split. (§4.31.2, p. 64.)
+- **Its own caveat.** "Der mutmassliche Verlauf wird durch die hier verwendete Formel von
+  Kladek noch nicht ganz befriedigend dargestellt, namentlich bei Treppen." (The formula does
+  not yet represent the presumed shape fully satisfactorily, especially on stairs.) (§5.2,
+  p. 91.)
+
+**Defects noticed:**
+
+- The scan's OCR garbles the equations and figures; Eqs. 15–20 had to be read from page images.
+- Eq. 16 gives about 0.81 m/s, 60% of free speed, at 1.5 P/m², where the text's mean curve
+  is "nearly half". So the fitted function and the pooled data it was calibrated on differ by
+  about 10 points of free speed there.
+- The 3.1 P/(s·m) merging experiment is said to correspond "weitgehend der theoretischen D-v-
+  Kurve", yet Eq. 16 gives about 0.5 m/s at 2.3 P/m², not 1.5 m/s. The sentence may refer to
+  some other curve; it is not explained.
+- The summary in §5.13.3 (p. 90) states "Experimentell wurde Leistungsfähigkeitsgrenze mit
+  4.33 P/sm bestimmt" without the forced, hands-on-shoulders conditions under which §4.31.1
+  reports it.
+- How the 25 speed–density sources were weighted, and whether they were one-way or two-way,
+  is not stated in §3.25.1.
+- It is a 1993 review of sources mostly from the 1960s to 1980s.
