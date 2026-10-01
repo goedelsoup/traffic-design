@@ -77,6 +77,7 @@ Sorted by: kind, then alphabetically.
 | [pedestrian-priority-at-uncontrolled-crosswalk.yml](control-scheme/pedestrian-priority-at-uncontrolled-crosswalk.yml) | control-scheme | Pedestrian priority at an uncontrolled crosswalk | 3 | 2v / 2i / 0o | — | 22 |
 | [ramp-metering.yml](control-scheme/ramp-metering.yml) | control-scheme | Ramp metering | 3 | 10v / 5i / 1o | 0v / 1i / 0o | 45 |
 | [right-turn-on-red.yml](control-scheme/right-turn-on-red.yml) | control-scheme | Right turn on red | 3 | 16v / 5i / 2o | — | 63 |
+| [school-crossing-patrol.yml](control-scheme/school-crossing-patrol.yml) | control-scheme | School crossing patrol | 7 | 8v / 8i / 2o | — | 57 |
 | [signed-area-wide-low-speed-limit.yml](control-scheme/signed-area-wide-low-speed-limit.yml) | control-scheme | Signed area-wide low speed limit (30 km/h, 20 mph) | 6 | 9v / 8i / 2o | — | 55 |
 | [yield-on-entry.yml](control-scheme/yield-on-entry.yml) | control-scheme | Yield on entry | 5 | 5v / 3i / 0o | — | 36 |
 | [evacuation-surge.yml](demand-profile/evacuation-surge.yml) | demand-profile | Platform evacuation surge | 3 | 0v / 5i / 0o | — | 24 |
@@ -92,7 +93,7 @@ Sorted by: kind, then alphabetically.
 | [weekday-am-peak.yml](demand-profile/weekday-am-peak.yml) | demand-profile | Weekday morning peak hour | 3 | 4v / 3i / 0o | — | 28 |
 | [weekday-evening-zebra-crossing-cyclists.yml](demand-profile/weekday-evening-zebra-crossing-cyclists.yml) | demand-profile | Weekday late-afternoon cyclists and pedestrians at a German zebra crossing | 5 | 6v / 7i / 2o | — | 45 |
 | [weekday-pm-peak.yml](demand-profile/weekday-pm-peak.yml) | demand-profile | Weekday evening peak hour | 7 | 5v / 7i / 1o | 0v / 1i / 0o | 51 |
-| [weekday-school-run.yml](demand-profile/weekday-school-run.yml) | demand-profile | Weekday school run | 5 | 6v / 5i / 2o | — | 44 |
+| [weekday-school-run.yml](demand-profile/weekday-school-run.yml) | demand-profile | Weekday school run | 7 | 7v / 6i / 3o | — | 56 |
 | [weekend-late-night-footfall.yml](demand-profile/weekend-late-night-footfall.yml) | demand-profile | Weekend late-night footfall | 7 | 1v / 12i / 2o | 0v / 1i / 0o | 44 |
 | [advance-yield-line.yml](design-element/advance-yield-line.yml) | design-element | Advance yield or stop line | 2 | 3v / 1i / 0o | — | 21 |
 | [central-island.yml](design-element/central-island.yml) | design-element | Roundabout central island | 2 | 3v / 1i / 1o | — | 20 |
