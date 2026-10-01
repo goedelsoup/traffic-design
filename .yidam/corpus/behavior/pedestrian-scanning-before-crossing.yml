@@ -1,0 +1,33 @@
+class: behavior
+label: Pedestrian scanning before crossing (looking left and right)
+description: |
+  Whether a pedestrian looks both ways along the road immediately before stepping off the
+  kerb. At 20 high-injury Seattle intersections, only 34.9% of 1,102 crossers turned their
+  head both ways. [verified] Source: [Thompson et al. 2013](../../catalog/thompson-2013.md)
+  Table 1. The criterion was strict: "a noticeable turn of the chin left and right". [verified]
+  Two things predicted not scanning:
+  - **Distraction.** Texting raised the odds of not looking fourfold (OR 4.00, 95% CI
+    2.04–7.84), and music, conversation and other distractions by 1.7–2.9 times. [verified]
+    Source: Table 3.
+  - **Obeying the signal.** Those who crossed on the walk signal were 2.8 times more likely
+    not to look than those who crossed against it. [verified]
+
+  The second suggests that at a signal, pedestrians hand the check to the signal, which the
+  turning-vehicle conflict exploits: a vehicle turning on a permitted phase crosses the
+  crosswalk during the walk signal. [inference] See
+  [the turning-vehicle–pedestrian conflict](../interaction/turning-vehicle-pedestrian-conflict.yml).
+  The study did not link scanning to injury. [verified] Whether failing to scan raises crash
+  risk at a signalized crossing is [open].
+properties:
+  behavior_kind: attention
+links:
+  - target: ../road-user-type/pedestrian.yml
+    relationship: exhibited-by
+  - target: ../human-factor/pedestrian-distraction.yml
+    relationship: shaped-by
+  - target: ../maneuver/crosswalk-crossing.yml
+    relationship: realized-in
+  - target: ../../catalog/thompson-2013.md
+    relationship: cites
+  - target: ../behavior.ont.yml
+    relationship: instance-of

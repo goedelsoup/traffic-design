@@ -1,0 +1,35 @@
+class: human-factor
+label: Pedestrian distraction (mobile device, music, conversation)
+description: |
+  Attention a pedestrian gives to something other than traffic while crossing, such as a
+  phone, music or a companion. At Seattle's 20 highest-injury intersections in 2012, 29.8%
+  of 1,102 observed crossers were doing something distracting: 11.2% listening to music,
+  7.3% texting and 6.2% on a handheld phone. [verified] Source:
+  [Thompson et al. 2013](../../catalog/thompson-2013.md) Table 1. Talking with a companion was
+  recorded separately (12.1%). [verified]
+  Its effects differ by kind:
+  - **Texting** slowed crossing by 0.55 s per lane and quadrupled the odds of not looking left
+    and right (OR 4.00). [verified]
+  - **Music** made crossers slightly faster (−0.16 s per lane), but less likely to look
+    (OR 1.69). [verified]
+  - **Phone calls** slowed crossers without changing whether they looked. [verified]
+
+  Source: Tables 2–3; see
+  [the finding](../finding/thompson-2013-distracted-crossing.yml). So the hazard is not one
+  quantity: texting both lengthens exposure in the roadway and removes the check before
+  entering it. [inference]
+  No design value applies, and the share is a property of the crowd and the year, not of the
+  person. [inference] The proportion was observed in daylight in one US city, and the
+  authors think observers' presence may have led them to undercount it. [verified]
+properties:
+  factor_kind: cognitive
+  unit: share of crossers
+links:
+  - target: ../road-user-type/pedestrian.yml
+    relationship: constrains
+  - target: ../behavior/pedestrian-scanning-before-crossing.yml
+    relationship: constrains
+  - target: ../../catalog/thompson-2013.md
+    relationship: cites
+  - target: ../human-factor.ont.yml
+    relationship: instance-of
