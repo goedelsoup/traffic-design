@@ -1,0 +1,25 @@
+class: maneuver
+label: Ride through a pedestrian crossing
+description: |
+  A cyclist riding straight on in the carriageway across the line of a pedestrian crossing,
+  where a pedestrian may be crossing or about to cross. [inference] At one German zebra
+  crossing the cyclists entered a 30 m zone at a mean 5.20 m/s, range 2.21–9.00, and 63%
+  reduced speed. [verified] Source: [Nassereddine 2025](../../catalog/nassereddine-2025.md)
+  Tables 2–3. The speed limit at the intersection was 50 km/h. [verified] Source: Methods.
+  A mean of 5.2 m/s is about 19 km/h, well under that limit. So the cyclist meets the
+  pedestrian at a lower speed than a car would, but not at walking speed. [inference]
+  What the manoeuvre costs the cyclist is the
+  [cyclist–pedestrian conflict at a zebra crossing](../interaction/cyclist-pedestrian-zebra-conflict.yml),
+  whether the cyclist gives way or not. [inference]
+properties:
+  maneuver_kind: through
+links:
+  - target: ../road-user-type/cyclist.yml
+    relationship: performed-by
+  - target: ../design-element/marked-crosswalk.yml
+    relationship: enabled-by
+    claim_tag: inference
+  - target: ../../catalog/nassereddine-2025.md
+    relationship: cites
+  - target: ../maneuver.ont.yml
+    relationship: instance-of

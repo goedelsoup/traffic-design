@@ -9,6 +9,11 @@ description: |
   call the legal speed limit, and riding e-scooters in pedestrian areas was illegal in that
   region in 2021. [verified] Source: [Schumann et al. 2025](../../catalog/schumann-2025.md),
   Methods and Discussion. The regulation itself was not read. [verified]
+  At one unsignalized zebra crossing in Germany, 59% of 107 leading cyclists yielded to a
+  crossing pedestrian in drone video from July 2019. [verified] Source:
+  [Nassereddine 2025](../../catalog/nassereddine-2025.md) Table 3. See the
+  [cyclist–pedestrian conflict at a zebra crossing](../interaction/cyclist-pedestrian-zebra-conflict.yml).
+  One site is not a national rate. [inference]
 properties:
   level: national
   drives_on: right
@@ -16,6 +21,8 @@ links:
   - target: ../../catalog/seyfried-2009.md
     relationship: cites
   - target: ../../catalog/schumann-2025.md
+    relationship: cites
+  - target: ../../catalog/nassereddine-2025.md
     relationship: cites
   - target: ../jurisdiction.ont.yml
     relationship: instance-of
