@@ -20,6 +20,12 @@ description: |
   [verified] 1,305 of the reversing casualties were on a footway or verge, against 10,930 of
   the rest. [verified] That is 23% against 12%. [inference] Cars struck 4,220 and small vans
   890. [verified] Source: as above.
+  378 of the 5,597 were in collisions at a private drive or entrance, and 108 of those were
+  on the footway, struck by a vehicle reversing out towards the road. [verified] Source:
+  [STATS19 pedestrians at a private drive](../../catalog/dft-stats19-2021-2025-private-drive-pedestrians.md).
+  So about one reversing casualty in fifteen is at a drive; see the
+  [private drive conflict](../interaction/private-drive-vehicle-pedestrian-conflict.yml).
+  [inference]
   The data cover only personal injury collisions on public roads reported to the police.
   [verified] Source: the page's scope statement, quoted in the catalog entry. So back-overs on
   private driveways and in off-street car parks are not counted, and the low count for small
@@ -33,6 +39,10 @@ description: |
 properties:
   maneuver_kind: reverse
 links:
+  - target: ../interaction/private-drive-vehicle-pedestrian-conflict.yml
+    relationship: related-to
+  - target: ../../catalog/dft-stats19-2021-2025-private-drive-pedestrians.md
+    relationship: cites
   - target: ../road-user-type/driver.yml
     relationship: performed-by
   - target: ../design-element/travel-lane.yml
