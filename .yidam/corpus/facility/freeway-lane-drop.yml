@@ -11,13 +11,23 @@ description: |
   [inference]
   What it discharges once congested depends on the kind of congestion that reaches it; see
   [bottleneck capacity drop](../flow-phenomenon/bottleneck-capacity-drop.yml). [inference]
+  A lane drop is not the only fixed bottleneck on a motorway. Where an entry ramp and an exit
+  ramp sit close together, the two streams must cross by changing lanes in a short length. See
+  [freeway weaving section](freeway-weaving-section.yml). [inference] At seven such sections,
+  the mix of driving styles varied widely from site to site. [verified] Source:
+  [Yuan et al. 2025](../../catalog/yuan-2025-weaving-driving-style-drone.md) Table 3. Whether a
+  weaving section loses discharge once congested, as a lane drop does, is [open] here.
 properties:
   facility_type: segment
   setting: suburban
 links:
   - target: ../design-element/travel-lane.yml
     relationship: composed-of
+  - target: freeway-weaving-section.yml
+    relationship: related-to
   - target: ../../catalog/yuan-2017.md
+    relationship: cites
+  - target: ../../catalog/yuan-2025-weaving-driving-style-drone.md
     relationship: cites
   - target: ../facility.ont.yml
     relationship: instance-of
