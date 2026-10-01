@@ -64,7 +64,7 @@ Sorted by: kind, then alphabetically.
 | [lane-width.yml](design-parameter/lane-width.yml) | design-parameter | Lane width | 2 | 0v / 1i / 1o | — | 17 |
 | [leading-pedestrian-interval-duration.yml](design-parameter/leading-pedestrian-interval-duration.yml) | design-parameter | Leading pedestrian interval duration | 6 | 3v / 0i / 1o | — | 32 |
 | [stair-effective-width.yml](design-parameter/stair-effective-width.yml) | design-parameter | Stair effective width | 3 | 3v / 3i / 1o | — | 30 |
-| [stopping-sight-distance.yml](design-parameter/stopping-sight-distance.yml) | design-parameter | Stopping sight distance | 2 | 0v / 2i / 0o | — | 19 |
+| [stopping-sight-distance.yml](design-parameter/stopping-sight-distance.yml) | design-parameter | Stopping sight distance | 3 | 2v / 3i / 0o | — | 31 |
 | [yellow-change-interval.yml](design-parameter/yellow-change-interval.yml) | design-parameter | Yellow change interval | 2 | 0v / 2i / 0o | — | 18 |
 | [aashto-green-book-stopping-sight-distance.yml](design-standard/aashto-green-book-stopping-sight-distance.yml) | design-standard | AASHTO Green Book stopping sight distance | 5 | 2v / 1i / 1o | — | 28 |
 | [manual-for-streets-stopping-sight-distance.yml](design-standard/manual-for-streets-stopping-sight-distance.yml) | design-standard | Manual for Streets stopping sight distance | 5 | 5v / 0i / 1o | — | 35 |
@@ -234,6 +234,7 @@ Sorted by: kind, then alphabetically.
 | [conventional-bicycle.yml](vehicle-type/conventional-bicycle.yml) | vehicle-type | Conventional bicycle | 3 | 5v / 5i / 2o | — | 39 |
 | [full-size-pickup.yml](vehicle-type/full-size-pickup.yml) | vehicle-type | Full-size pickup truck | 5 | 4v / 1i / 1o | — | 34 |
 | [passenger-car.yml](vehicle-type/passenger-car.yml) | vehicle-type | Passenger car | 5 | 2v / 4i / 0o | 0v / 1i / 0o | 34 |
+| [tractor-semitrailer.yml](vehicle-type/tractor-semitrailer.yml) | vehicle-type | Tractor-semitrailer (combination truck) | 3 | 10v / 5i / 1o | — | 40 |
 <!-- /REGEN -->
 
 ## Semantic index status
