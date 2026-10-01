@@ -1,0 +1,17 @@
+class: jurisdiction
+label: Spain
+description: |
+  Spain, where drivers overtaking cyclists must leave at least 1.5 m, and where instrumented
+  bicycles measured how often they did on two-lane rural roads in the Valencian Region.
+  [verified] Source: [Pérez-Zuriaga et al. 2021](../../catalog/perez-zuriaga-2021.md) §1 and §2.1. The authors
+  report that Spanish rules let drivers overtake cyclists across a solid centre line. [verified]
+  Source: §4. No Spanish design standard is held. Tagging a result with Spain records where it
+  was observed, not a rule that applies there. [inference]
+properties:
+  level: national
+  drives_on: right
+links:
+  - target: ../../catalog/perez-zuriaga-2021.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of
