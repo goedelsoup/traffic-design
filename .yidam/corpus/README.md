@@ -231,8 +231,9 @@ Sorted by: kind, then alphabetically.
 | [pedestrian-counterflow-lanes.yml](flow-phenomenon/pedestrian-counterflow-lanes.yml) | flow-phenomenon | Lane formation and capacity loss in pedestrian counterflow | 5 | 15v / 7i / 3o | 0v / 1i / 0o | 70 |
 | [pedestrian-merge-congestion.yml](flow-phenomenon/pedestrian-merge-congestion.yml) | flow-phenomenon | Congestion before a pedestrian merge | 4 | 11v / 7i / 2o | 0v / 1i / 0o | 53 |
 | [pedestrian-speed-density-relation.yml](flow-phenomenon/pedestrian-speed-density-relation.yml) | flow-phenomenon | Pedestrian fundamental diagram | 11 | 15v / 7i / 2o | 0v / 1i / 0o | 90 |
+| [platoon-dispersion.yml](flow-phenomenon/platoon-dispersion.yml) | flow-phenomenon | Platoon dispersion between signals | 6 | 8v / 4i / 2o | 0v / 3i / 0o | 48 |
 | [roundabout-entry-queue.yml](flow-phenomenon/roundabout-entry-queue.yml) | flow-phenomenon | Roundabout entry queue | 5 | 3v / 1i / 0o | — | 28 |
-| [signal-queue-discharge.yml](flow-phenomenon/signal-queue-discharge.yml) | flow-phenomenon | Queue discharge at a signal | 3 | 16v / 6i / 1o | 0v / 1i / 0o | 51 |
+| [signal-queue-discharge.yml](flow-phenomenon/signal-queue-discharge.yml) | flow-phenomenon | Queue discharge at a signal | 5 | 17v / 7i / 1o | 0v / 1i / 0o | 62 |
 | [single-file-bicycle-flow-breakdown.yml](flow-phenomenon/single-file-bicycle-flow-breakdown.yml) | flow-phenomenon | Single-file bicycle flow breakdown | 4 | 6v / 11i / 3o | 0v / 1i / 0o | 61 |
 | [stair-bottleneck-flow.yml](flow-phenomenon/stair-bottleneck-flow.yml) | flow-phenomenon | Bottleneck flow at an egress stair | 4 | 2v / 4i / 2o | — | 29 |
 | [stop-and-go-wave.yml](flow-phenomenon/stop-and-go-wave.yml) | flow-phenomenon | Stop-and-go wave (phantom jam) | 9 | 14v / 6i / 2o | — | 78 |
