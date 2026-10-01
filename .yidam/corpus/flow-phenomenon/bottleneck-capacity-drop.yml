@@ -16,6 +16,14 @@ description: |
   [the A4 finding](../finding/yuan-2017-wave-versus-standing-queue.yml). So what the
   bottleneck delivers after breakdown depends on the kind of congestion upstream, not only on
   its geometry. [inference]
+  If the drop is real, keeping a merge from breaking down should raise what it delivers.
+  [inference] When the Twin Cities switched off its
+  [ramp meters](../control-scheme/ramp-metering.yml) in 2000, peak freeway throughput fell by
+  an average 14% while volume fell 9%. [verified] Source:
+  [Cambridge Systematics 2001](../../catalog/cambridge-systematics-2001-twin-cities-ramp-meter-evaluation.md)
+  p. ES-5. The report credits metering with "better merging of ramp traffic". [verified]
+  Source: p. ES-6. That fits a capacity drop at the merges, though the study did not measure
+  queue discharge directly. [inference]
   The drop arises from how drivers accelerate out of the queue and the gaps they keep while
   doing so, which makes it a product of car-following. [inference] Yuan et al. leave the
   mechanism to future research, and why waves discharge less than standing queues is [open].
@@ -29,6 +37,8 @@ links:
   - target: ../../catalog/yuan-2017.md
     relationship: cites
   - target: ../../catalog/treiber-hennecke-helbing-2000.md
+    relationship: cites
+  - target: ../../catalog/cambridge-systematics-2001-twin-cities-ramp-meter-evaluation.md
     relationship: cites
   - target: ../flow-phenomenon.ont.yml
     relationship: instance-of
