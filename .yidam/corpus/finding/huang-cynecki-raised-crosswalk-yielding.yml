@@ -1,0 +1,31 @@
+class: finding
+label: Huang and Cynecki — a raised crosswalk alone did not raise yielding
+description: |
+  At the Montgomery County raised crosswalk, with no other device, drivers stopped for 1.2% of
+  staged pedestrians (n 169), against 1.0% (n 198) at the control site. The difference is not
+  significant. [verified]
+  At Towerview Drive, a raised crosswalk with a continuous overhead flasher, drivers stopped for
+  79.2% (n 159) against 31.4% (n 35). The authors say "it is not known what part of the
+  improvement was attributable to the raised crosswalk and what part was attributable to the
+  flasher". [verified] Source: [FHWA-RD-00-104](../../catalog/fhwa-rd-00-104.md).
+  The only test of a raised crosswalk on its own found no yielding effect. This counts against
+  the mechanism's yielding step, though it is one site. [inference]
+properties:
+  method: cross-sectional
+  effect_value: 0.2
+  effect_unit: percentage points of drivers yielding, raised crosswalk alone against control
+  conditions: |
+    One raised crosswalk without other devices, with staged pedestrians, in Montgomery County,
+    Maryland. [verified] The Durham Research Drive site was left out of the yielding analysis
+    because almost no pedestrians crossed at its control site. [verified]
+  standing: verified
+links:
+  - target: ../mechanism/raised-crosswalk-deflection.yml
+    relationship: contradicts
+    claim_tag: inference
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/fhwa-rd-00-104.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

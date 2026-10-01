@@ -1,0 +1,36 @@
+class: mechanism
+label: A pedestrian head start establishes priority over turning vehicles
+description: |
+  When pedestrians enter the crosswalk before turning vehicles are released, they are already
+  in the road and in the turning driver's view when the turn begins. That makes the driver
+  more likely to yield and lowers the crash rate. [inference] The MUTCD gives conflict
+  reduction as the purpose of the leading interval. [verified] Source:
+  [MUTCD 11th edition](../../catalog/mutcd-11th-2023.md).
+  The crash evidence agrees on direction and differs on size, from a 13% reduction across 105
+  sites to 59% at 10. [verified] Sources:
+  [FHWA-HRT-18-044](../../catalog/fhwa-hrt-18-044.md),
+  [Fayish and Gross](../../catalog/fayish-gross-2010.md).
+  That the reduction runs through greater driver yielding, rather than simply through
+  separating the two streams in time, has not been observed in the sources read. Van Houten et
+  al. 2000, which observed conflicts and yielding, has not been obtained. [open]
+properties:
+  pathway: |
+    WALK shown while turning traffic is held → pedestrians cover part of the crossing (at
+    least one lane) before the turn begins → the turning driver meets a pedestrian already in
+    the path and in view, not one stepping off the kerb → the driver yields; the two streams
+    are also partly separated in time. [inference]
+  direction_of_effect: increases
+  standing: inference
+links:
+  - target: ../control-scheme/leading-pedestrian-interval.yml
+    relationship: acts-on
+  - target: ../design-parameter/leading-pedestrian-interval-duration.yml
+    relationship: acts-on
+  - target: ../behavior/driver-yielding.yml
+    relationship: produces
+  - target: ../human-factor/walking-speed.yml
+    relationship: mediated-by
+  - target: ../../catalog/mutcd-11th-2023.md
+    relationship: cites
+  - target: ../mechanism.ont.yml
+    relationship: instance-of

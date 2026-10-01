@@ -1,0 +1,35 @@
+class: finding
+label: Hu, Monfort and Cicchino — tall front ends raise pedestrian fatality risk by about 45%
+description: |
+  In 17,897 police-reported single-vehicle pedestrian crashes in seven US states from 2017 to
+  2021, IIHS measured the front-end profile of each striking vehicle. Against vehicles with a
+  low (30 in or less), sloped front, the adjusted fatality risk was higher by:
+  - 43.6% for tall (over 40 in), blunt fronts (p 0.0025);
+  - 45.4% for tall, sloped fronts (p 0.036);
+  - 25.6% for medium-height, blunt fronts (p 0.020).
+
+  Medium-height sloped fronts did not differ. [verified] Source:
+  [Hu, Monfort and Cicchino](../../catalog/hu-monfort-cicchino-2023.md).
+  The speed-limit terms in the same model are far larger: 1,410% for a limit of 55 mph or more
+  against 25 mph or less. Vehicle shape is a real but second-order factor beside speed.
+  [inference] The report gives p-values but no confidence intervals. [verified]
+properties:
+  method: cross-sectional
+  effect_value: 1.436
+  effect_unit: relative fatality risk, tall and blunt against low and sloped front end
+  conditions: |
+    Connecticut, Florida, Maryland, Michigan, New Jersey, Ohio and Pennsylvania; pedestrians
+    16 or older struck by the vehicle front; vehicles without pedestrian AEB. Adjusted for
+    pre-crash movement, speed limit, weather, light, and driver and pedestrian age and sex.
+    [verified] Impact speed itself was not available; speed limit stands in for it.
+    [inference]
+  standing: verified
+links:
+  - target: ../performance-measure/pedestrian-fatality-risk.yml
+    relationship: quantifies
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/hu-monfort-cicchino-2023.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

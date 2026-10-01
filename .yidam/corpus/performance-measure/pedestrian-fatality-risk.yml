@@ -1,0 +1,26 @@
+class: performance-measure
+label: Pedestrian fatality risk given a crash
+description: |
+  The probability that a pedestrian struck by a vehicle dies of their injuries. Studies report
+  it as a share of crashes, as odds ratios between vehicle types, or as a curve over impact
+  speed. [verified] Sources: [Tefft 2011](../../catalog/tefft-2011.md),
+  [Roudsari et al. 2004](../../catalog/roudsari-2004.md),
+  [Hu, Monfort and Cicchino](../../catalog/hu-monfort-cicchino-2023.md).
+  It is conditional on a crash having happened, so it measures severity, not frequency. It
+  pairs with crash frequency to give expected deaths. [inference]
+properties:
+  measure_family: safety-outcome
+  unit: probability of death per pedestrian struck
+  better_when: lower
+links:
+  - target: ../interaction/turning-vehicle-pedestrian-conflict.yml
+    relationship: measures
+    claim_tag: inference
+  - target: ../../catalog/tefft-2011.md
+    relationship: cites
+  - target: ../../catalog/roudsari-2004.md
+    relationship: cites
+  - target: ../../catalog/hu-monfort-cicchino-2023.md
+    relationship: cites
+  - target: ../performance-measure.ont.yml
+    relationship: instance-of

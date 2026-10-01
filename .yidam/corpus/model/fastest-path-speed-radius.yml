@@ -1,0 +1,43 @@
+class: model
+label: Fastest-path speed–radius relation
+description: |
+  The relation NCHRP Report 672 uses to predict how fast a vehicle can travel a path of given
+  radius. It is built from the AASHTO curve formula V = √(15R(e + f)) with side-friction
+  values, and simplified to a power law for the two common cross slopes. It is a design
+  relation, not a fit to measured speeds. The guide warns that it may overpredict entry and
+  exit speeds on large radii, because it ignores acceleration and deceleration. [verified]
+  Source: [NCHRP Report 672](../../catalog/nchrp-672.md) §6.7.1.2 and Appendix D.
+  It was developed for roundabouts. Using it for a corner turn assumes drivers trade speed
+  against lateral friction in the same way. The TTI right-turn study advises against using
+  horizontal-curve equations for right turns. [verified] Source:
+  [TTI 0-4365-4](../../catalog/tti-0-4365-4.md).
+  At four of that study's sites, the corpus checked Eq. 6-1 against measured 85th-percentile
+  mid-turn speeds:
+  - 27 ft: 12.3 predicted, 14.0 observed;
+  - 33 ft: 13.3 predicted, 14.9 observed;
+  - 65 ft: 17.2 predicted, 21.0 observed;
+  - 86 ft: 19.2 predicted, 19.2 observed.
+
+  That puts it within about 0 to 4 mph, mostly underpredicting. The other 14 sites were not
+  compared. [inference]
+properties:
+  model_family: analytical-procedure
+  formulation: |
+    V = 3.4415 R^0.3861 for cross slope e = +0.02, and V = 3.4614 R^0.3673 for e = −0.02, with
+    V in mph and R in ft (Eqs. 6-1 and 6-2). These simplify V = √(15R(e + f)), where f is the
+    side-friction factor (Eq. D-1). [verified]
+links:
+  - target: ../mechanism/corner-radius-turning-speed.yml
+    relationship: represents
+    claim_tag: inference
+  - target: ../performance-measure/operating-speed.yml
+    relationship: predicts
+  - target: ../finding/tti-0-4365-4-turn-speed-radius.yml
+    relationship: validated-by
+    claim_tag: inference
+  - target: ../../catalog/nchrp-672.md
+    relationship: cites
+  - target: ../../catalog/tti-0-4365-4.md
+    relationship: cites
+  - target: ../model.ont.yml
+    relationship: instance-of

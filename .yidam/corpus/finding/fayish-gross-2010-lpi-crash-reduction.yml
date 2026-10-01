@@ -1,0 +1,37 @@
+class: finding
+label: Fayish and Gross 2010 — LPIs cut pedestrian crashes by about 59% in State College
+description: |
+  3 s leading pedestrian intervals were installed at 10 signalized intersections in downtown
+  State College, Pennsylvania, in March 2005. The before–after study compared them with 14
+  stop-controlled intersections and estimated θ = 0.41: "a 58.7% reduction in
+  pedestrian–vehicle crashes with a standard error of 6.4", with a 95% CI of 46.2% to 71.3%.
+  [verified] Source: [Fayish and Gross](../../catalog/fayish-gross-2010.md).
+  The treatment sites alone fell only 23% (24 crashes in 4 years before, 14 in 3 years after).
+  The comparison sites rose 74%. [verified] Most of the estimate therefore rests on the
+  comparison group's rise, at sites under different control. [inference] The authors note
+  that the design cannot account for regression to the mean, and that countdown signals were
+  added at two treatment sites at the same time. [verified]
+properties:
+  method: before-after
+  effect_value: 0.41
+  effect_unit: crash modification factor, pedestrian–vehicle crashes
+  conditions: |
+    10 two- and three-phase signalized intersections in a college town, 25 mph approaches,
+    100 to 1,000 pedestrians per hour at peak; data 2000–2008 excluding 2002. [verified] A
+    comparison-group design, not Empirical Bayes; 38 treatment-site crashes in all. [verified]
+  standing: verified
+links:
+  - target: ../mechanism/pedestrian-head-start.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../performance-measure/pedestrian-vehicle-crash-frequency.yml
+    relationship: quantifies
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../facility/four-leg-signalized-intersection.yml
+    relationship: observed-at
+    claim_tag: inference
+  - target: ../../catalog/fayish-gross-2010.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

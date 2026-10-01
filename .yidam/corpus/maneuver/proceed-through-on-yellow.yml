@@ -1,0 +1,24 @@
+class: maneuver
+label: Proceeding through on yellow
+description: |
+  A driver continuing through the intersection after yellow onset rather than stopping.
+  [inference] Drivers close to the stop line nearly all proceed, and the share falls with
+  distance. [verified] Sources: [Olson and Rothery](../../catalog/olson-rothery-hrb330.md)
+  and [NCHRP Report 731](../../catalog/nchrp-731.md). A driver who proceeds from too far out
+  enters on red. [verified] Source:
+  [Gazis, Herman and Maradudin 1960](../../catalog/gazis-herman-maradudin-1960.md).
+properties:
+  maneuver_kind: through
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: performed-by
+  - target: ../design-element/travel-lane.yml
+    relationship: enabled-by
+  - target: ../../catalog/olson-rothery-hrb330.md
+    relationship: cites
+  - target: ../../catalog/nchrp-731.md
+    relationship: cites
+  - target: ../../catalog/gazis-herman-maradudin-1960.md
+    relationship: cites
+  - target: ../maneuver.ont.yml
+    relationship: instance-of

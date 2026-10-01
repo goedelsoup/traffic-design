@@ -1,17 +1,30 @@
 class: mechanism
 label: Corner radius bounds turning speed
 description: |
-  A tighter corner radius physically limits how fast a vehicle can take the turn, lowering
-  its speed as it crosses the crosswalk. [inference] The upper bound follows from vehicle
-  dynamics; the speed drivers actually choose sits below it. [inference] Because a
-  pedestrian's fatality risk rises steeply with impact speed, this is one of the strongest
-  levers geometry has on pedestrian injury severity. [inference]
+  A tighter corner radius lowers the speed at which vehicles take the turn, so they are slower
+  where the turning path crosses the crosswalk. At 18 Texas right-turn lanes with radii of 27
+  to 86 ft, 85th-percentile mid-turn speed rose about 0.08 mph per ft of radius (R² 0.50),
+  between 13 and 21 mph. [verified] Source: [TTI 0-4365-4](../../catalog/tti-0-4365-4.md).
+  The friction-based design relation of [NCHRP 672](../../catalog/nchrp-672.md) gives similar
+  speeds at the sites checked. The TTI authors nonetheless advise against curve formulas for
+  right turns, so how far the turn is governed by lateral acceleration, rather than by the
+  driver's reading of the corner, is [open].
+  The evidence read covers exclusive right-turn lanes, almost always with no pedestrian
+  present. Turning speed at simple kerb returns, and in the presence of a pedestrian, is
+  [open].
+  Fatality risk for a struck pedestrian rises steeply with impact speed. [verified] Source:
+  [Tefft 2011](../../catalog/tefft-2011.md). A few mph of turning speed sits low on that
+  curve, where absolute risk is small. The corner radius therefore matters more for how often
+  drivers yield and how much time they have to stop than for survival at impact. [inference]
 properties:
   pathway: |
-    A smaller radius requires more lateral acceleration at a given speed (a = v²/r) → drivers
-    hold lateral acceleration to a comfortable level → the speed of the turn falls roughly as
-    the square root of the radius → the vehicle is slower at the conflict point, so a
-    pedestrian who is struck is struck at a lower impact speed. [inference]
+    A smaller radius requires more lateral acceleration at a given speed (a = v²/r), and
+    reads as a tighter turn → drivers slow to keep lateral acceleration and perceived risk
+    acceptable → the vehicle is slower at the conflict point. A struck pedestrian is struck at
+    a lower impact speed, and the driver has more time to see and yield. [inference] That
+    speed rises with radius is [verified]. The square-root form of constant lateral
+    acceleration is not established for right turns; the field data were fitted linearly.
+    [inference]
   direction_of_effect: decreases
   standing: inference
 links:
@@ -19,5 +32,11 @@ links:
     relationship: acts-on
   - target: ../behavior/speed-choice.yml
     relationship: produces
+  - target: ../../catalog/tti-0-4365-4.md
+    relationship: cites
+  - target: ../../catalog/nchrp-672.md
+    relationship: cites
+  - target: ../../catalog/tefft-2011.md
+    relationship: cites
   - target: ../mechanism.ont.yml
     relationship: instance-of

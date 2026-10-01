@@ -1,0 +1,26 @@
+class: performance-measure
+label: Pedestrian–vehicle crash frequency
+description: |
+  The number of reported crashes between a motor vehicle and a pedestrian at a site per year.
+  Treatment effects on it are usually given as a crash modification factor: the ratio of
+  crashes after treatment to those expected without it. [verified] Sources:
+  [Fayish and Gross](../../catalog/fayish-gross-2010.md),
+  [FHWA-HRT-18-044](../../catalog/fhwa-hrt-18-044.md).
+  It counts every pedestrian crash at the site, not only those with turning vehicles, so it
+  measures the turning conflict only in part. [inference] Pedestrian crashes are rare at a
+  single intersection, typically less than one a year, so estimates need many sites or years
+  and regression to the mean is a standing risk. [inference]
+properties:
+  measure_family: safety-outcome
+  unit: crashes per site-year
+  better_when: lower
+links:
+  - target: ../interaction/turning-vehicle-pedestrian-conflict.yml
+    relationship: measures
+    claim_tag: inference
+  - target: ../../catalog/fayish-gross-2010.md
+    relationship: cites
+  - target: ../../catalog/fhwa-hrt-18-044.md
+    relationship: cites
+  - target: ../performance-measure.ont.yml
+    relationship: instance-of

@@ -1,0 +1,27 @@
+class: control-scheme
+label: Leading pedestrian interval
+description: |
+  A signal phasing in which the crosswalk shows WALK for a few seconds while parallel through
+  and turning traffic is still held on red, so pedestrians enter the crosswalk before turning
+  vehicles are released. [verified] Source:
+  [MUTCD 11th edition](../../catalog/mutcd-11th-2023.md) §4I.06 ¶19.
+  Its purpose is to reduce conflicts between pedestrians and turning vehicles, which ordinary
+  concurrent phasing puts in the crosswalk together. [verified]
+properties:
+  control_type: signal-phasing
+  right_of_way: |
+    During the leading interval, pedestrians on the crosswalk have WALK and conflicting
+    parallel and turning vehicles face red. After it, vehicles get green and turning drivers
+    must yield to pedestrians already in the crosswalk. [verified] The MUTCD suggests
+    considering a ban on turns across the crosswalk during the interval. [verified]
+links:
+  - target: ../control-device/pedestrian-signal-head.yml
+    relationship: communicated-by
+  - target: ../control-device/vehicle-signal-head.yml
+    relationship: communicated-by
+  - target: ../design-parameter/leading-pedestrian-interval-duration.yml
+    relationship: has-parameter
+  - target: ../../catalog/mutcd-11th-2023.md
+    relationship: cites
+  - target: ../control-scheme.ont.yml
+    relationship: instance-of

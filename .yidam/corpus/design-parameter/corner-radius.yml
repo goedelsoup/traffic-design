@@ -4,7 +4,13 @@ description: |
   The radius of the kerb return at an intersection corner. [inference] A small radius tightens
   the turning path, lowers the speed a turning vehicle can take the corner at, and shortens the
   pedestrian crossing; a large radius lets large vehicles turn without mounting the kerb. It
-  trades pedestrian safety against the swept path of large vehicles. [inference]
+  trades pedestrian safety against the swept path of large vehicles. [inference] In right-turn
+  lanes, turning speed rises measurably with radius. [verified] Source:
+  [TTI 0-4365-4](../../catalog/tti-0-4365-4.md).
+  The MUTCD's leading-interval guidance names it: "in the case of a large corner radius", the
+  interval should let pedestrians "establish their position ahead of the turning traffic".
+  [verified] Source:
+  [MUTCD 11th edition](../../catalog/mutcd-11th-2023.md) §4I.06 ¶22.
 properties:
   symbol: R_c
   unit: m
@@ -14,5 +20,9 @@ properties:
 links:
   - target: ../design-element/corner-curb.yml
     relationship: parameter-of
+  - target: ../../catalog/tti-0-4365-4.md
+    relationship: cites
+  - target: ../../catalog/mutcd-11th-2023.md
+    relationship: cites
   - target: ../design-parameter.ont.yml
     relationship: instance-of

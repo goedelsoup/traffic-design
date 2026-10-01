@@ -1,0 +1,18 @@
+class: maneuver
+label: Stopping at a signal
+description: |
+  A driver decelerating to a stop at the stop line after the signal changes to yellow or red.
+  [inference] How hard the driver must brake depends on speed and distance at yellow onset. A
+  driver inside the kinematic dilemma zone cannot stop at a tolerable deceleration. [verified]
+  Source: [Gazis, Herman and Maradudin 1960](../../catalog/gazis-herman-maradudin-1960.md).
+properties:
+  maneuver_kind: stop
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: performed-by
+  - target: ../design-element/travel-lane.yml
+    relationship: enabled-by
+  - target: ../../catalog/gazis-herman-maradudin-1960.md
+    relationship: cites
+  - target: ../maneuver.ont.yml
+    relationship: instance-of

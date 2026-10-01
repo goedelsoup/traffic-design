@@ -12,6 +12,8 @@ description: |
   The headline value recorded is the 50% death-risk speed, 42 mph, which is about 68 km/h.
   [inference] The 2013 journal version is reported to give lower thresholds (40.6 mph at 50%);
   which version the corpus should rest on is [open] until it is read.
+  It supports only the last step of the corner-radius mechanism, that a slower impact is less
+  often fatal. It says nothing about whether radius changes turning speed. [inference]
 properties:
   method: cross-sectional
   effect_value: 68
@@ -24,6 +26,7 @@ properties:
 links:
   - target: ../mechanism/corner-radius-turning-speed.yml
     relationship: supports
+    claim_tag: inference
   - target: ../performance-measure/impact-speed.yml
     relationship: quantifies
   - target: ../jurisdiction/united-states.yml

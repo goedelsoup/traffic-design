@@ -1,0 +1,23 @@
+class: control-device
+label: Pedestrian signal head
+description: |
+  The signal showing a WALKING PERSON (WALK) or UPRAISED HAND (DON'T WALK) to pedestrians at a
+  crosswalk. The MUTCD requires one wherever a leading pedestrian interval or an exclusive
+  pedestrian phase is provided with all conflicting vehicles stopped. [verified] Source:
+  [MUTCD 11th edition](../../catalog/mutcd-11th-2023.md) §4D.02.
+  A purely visual head does not tell pedestrians with vision disabilities that a leading
+  interval has begun. They may start crossing when the vehicles start moving, when drivers do
+  not expect them, which is why the MUTCD pairs leading intervals with accessible pedestrian
+  signals. [verified]
+properties:
+  device_kind: signal
+  modality: visual
+links:
+  - target: ../control-scheme/leading-pedestrian-interval.yml
+    relationship: communicates
+  - target: ../control-scheme/fixed-time-signal-control.yml
+    relationship: communicates
+  - target: ../../catalog/mutcd-11th-2023.md
+    relationship: cites
+  - target: ../control-device.ont.yml
+    relationship: instance-of

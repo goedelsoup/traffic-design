@@ -1,0 +1,42 @@
+class: finding
+label: FHWA-HRT-18-044 — LPIs cut pedestrian crashes by about 13% across three cities
+description: |
+  An Empirical Bayes before–after evaluation of leading pedestrian intervals at 105 treated
+  sites (56 Chicago, 42 New York City, 7 Charlotte) gave a vehicle–pedestrian crash CMF of 0.87
+  (SE 0.05, significant at 95%). [verified] By city:
+  - Chicago: 0.81 (SE 0.070, significant);
+  - New York City: 0.91 (SE 0.062, not significant);
+  - Charlotte: 0.54 (SE 0.38, not significant).
+
+  The authors found the results "did not lead to any particular guidance on implementation".
+  [verified] Source: [FHWA-HRT-18-044](../../catalog/fhwa-hrt-18-044.md).
+  With far more sites and a method that adjusts for regression to the mean, this is the
+  stronger estimate. The State College 0.41 is better read as an outlier from a small sample
+  than as the expected effect. [inference] FHWA's countermeasure guidance uses this 13%
+  figure. [verified] Source: [FHWA PSC](../../catalog/fhwa-psc-lpi.md).
+properties:
+  method: before-after
+  effect_value: 0.87
+  effect_unit: crash modification factor, vehicle–pedestrian crashes
+  conditions: |
+    Large-city signalized intersections; New York City typically used 7 s intervals.
+    [verified] Effects were similar where right turn on red is mostly banned (New York City)
+    and mostly allowed (Chicago). [verified]
+  standing: verified
+links:
+  - target: ../mechanism/pedestrian-head-start.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../performance-measure/pedestrian-vehicle-crash-frequency.yml
+    relationship: quantifies
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../facility/four-leg-signalized-intersection.yml
+    relationship: observed-at
+    claim_tag: inference
+  - target: ../../catalog/fhwa-hrt-18-044.md
+    relationship: cites
+  - target: ../../catalog/fhwa-psc-lpi.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

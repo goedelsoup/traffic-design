@@ -1,0 +1,30 @@
+class: interaction
+label: Rear-end conflict between a stopping and a proceeding driver at yellow
+description: |
+  A leading driver stops at yellow onset while the driver behind, at a similar distance,
+  expected to go. The follower must brake hard or strike the leader. [inference] Drivers at
+  the same distance from the stop line do split between stopping and going: in NCHRP 731's
+  field study, the split ran from about 2.5 s to 5.2 s of travel time. [verified] Source:
+  [NCHRP Report 731](../../catalog/nchrp-731.md).
+  That the split produces rear-end conflicts is the stated rationale for dilemma-zone
+  protection. It is also H.J. Klar's argument that an over-long amber, which some drivers ride
+  and others stop at, raises "rear-end collision potential". [verified] Source: Klar's
+  discussion in [Olson and Rothery](../../catalog/olson-rothery-hrb330.md). It is an argument
+  there, not a measurement; no conflict or crash rate for this interaction has been read.
+  [open]
+properties:
+  interaction_type: rear-end
+  is_conflict: depends
+links:
+  - target: ../maneuver/stop-at-signal.yml
+    relationship: between
+  - target: ../maneuver/proceed-through-on-yellow.yml
+    relationship: between
+  - target: ../design-element/travel-lane.yml
+    relationship: located-at
+  - target: ../../catalog/nchrp-731.md
+    relationship: cites
+  - target: ../../catalog/olson-rothery-hrb330.md
+    relationship: cites
+  - target: ../interaction.ont.yml
+    relationship: instance-of
