@@ -41,6 +41,13 @@ description: |
   [Robinson et al. 2026](../../catalog/robinson-2026-suv-ltv-injury-severity-meta-analysis.md)
   Table 2; see [sport utility vehicle](../vehicle-type/sport-utility-vehicle.yml). A taller
   front end striking a shorter body nearer the head is the plausible reason. [inference]
+  Where the child walks is not where the road network says. Scottish children aged 10–11,
+  GPS-tracked on the walk to school, kept on average 47.3% of their track within 20 m of the
+  road-network shortest path, which averaged 0.95 km against 0.76 km walked. [verified] Source:
+  [Shin et al. 2026](../../catalog/shin-2026-children-school-routes-routing-engines.md),
+  Results and Table 2. So a school crossing placed on the road network's direct line may miss
+  the footpath the children actually use. [inference] See
+  [child school route choice](../behavior/child-school-route-choice.yml).
 properties:
   protection: unprotected
 links:
@@ -56,6 +63,10 @@ links:
   - target: ../vehicle-type/sport-utility-vehicle.yml
     relationship: related-to
   - target: ../../catalog/robinson-2026-suv-ltv-injury-severity-meta-analysis.md
+    relationship: cites
+  - target: ../behavior/child-school-route-choice.yml
+    relationship: related-to
+  - target: ../../catalog/shin-2026-children-school-routes-routing-engines.md
     relationship: cites
   - target: ../road-user-type.ont.yml
     relationship: instance-of
