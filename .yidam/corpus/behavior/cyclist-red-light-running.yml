@@ -1,0 +1,56 @@
+class: behavior
+label: Cyclist running a red light
+description: |
+  A rider of a pedal bicycle at a signalised intersection rides through while the signal for
+  their path shows red. [inference] It is the pedal-cycle counterpart of
+  [the e-bike rider running a red light](e-bike-red-light-running.yml). Like that behavior, it
+  decides whether the signal's separation of conflicting movements holds for this road user.
+  [inference]
+
+  **How common, in one city.** At eight four-leg intersections in Changsha, filmed for 96
+  hours in 2019 and again in 2021, 40.1% of traditional cyclists ran the red in 2019 and 29.3%
+  in 2021. [verified] Source:
+  [Ning et al. 2024](../../catalog/ning-2024-changsha-two-wheeler-red-light-running.md)
+  Table 2. E-bike riders were at 38.5% and 35.2%, and motorcyclists at 48.3% and 46.0%.
+  [verified] The denominator is every rider observed, including those who arrived on green.
+  [verified] Source: Method. So the share of cyclists who met a red and went through was
+  higher than 40% in 2019. [inference] After adjustment, motorcyclists had higher odds than
+  cyclists (1.34, 1.14–1.56). E-bike riders did not differ detectably (0.88, 0.73–1.07).
+  [verified] Source: Table 3. On these data, the motor does not make a rider more likely to run
+  the red. Engine size and speed might, at the motorcycle end. [inference]
+
+  **What moved it.** The 2019 and 2021 rounds fall either side of a national campaign on
+  helmets and seat belts that did not target red lights. The pedal-cycle drop, a ratio of 0.73
+  (0.63–0.85), was the largest of any group. [verified] Source: Table 2. The authors suggest
+  that slower riders are easier for police to stop. [verified] Source: Discussion. Two other
+  readings fit as well. Traditional bicycles fell from 17.9% of riders to 8.0% while e-bikes
+  rose from 17.3% to 29.8%. [verified] Source: Table 1. If the riders who switched to e-bikes
+  were the more hurried ones, the cyclists who were left would run fewer reds with no change in
+  any one person. [inference] The two rounds also bracket the COVID-19 period. [inference]
+  With one city and no comparison site, the campaign's share of the change is [open].
+  Running fell more at peak hours (ratio 0.89) than off peak (0.96), and more on weekdays
+  (0.88) than at weekends (0.96). [verified] Source: Table 2.
+
+  **Against other data.** Hangzhou recorded 4.26% of e-bike riders running the red, also over
+  all riders observed. [verified] Source: see
+  [the e-bike node](e-bike-red-light-running.yml). That is a tenth of the Changsha share.
+  Hangzhou does not define the act, and Changsha counts any rider whose path showed red.
+  [verified] Whether the gap is definition, site choice or city is [open].
+  No crash outcome was measured. [verified] How much risk a red-light run carries for a
+  cyclist, which depends on what is crossing at the time, is [open] here.
+properties:
+  behavior_kind: compliance
+links:
+  - target: ../road-user-type/cyclist.yml
+    relationship: exhibited-by
+  - target: ../maneuver/stop-at-signal.yml
+    relationship: realized-in
+    claim_tag: inference
+  - target: e-bike-red-light-running.yml
+    relationship: related-to
+  - target: pedestrian-red-light-crossing.yml
+    relationship: related-to
+  - target: ../../catalog/ning-2024-changsha-two-wheeler-red-light-running.md
+    relationship: cites
+  - target: ../behavior.ont.yml
+    relationship: instance-of
