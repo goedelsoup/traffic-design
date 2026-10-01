@@ -23,6 +23,12 @@ description: |
   gradient, surface material and drainage change the fall rate is [open]: no source read
   measures them.
   The setting is urban because the data come from Oslo and Finnish cities. [inference]
+  How many people use it, and when, depends on what lines it. On British high streets the
+  busiest 5 minutes of a weekday came at 12:05 where chain retail dominated and at 17:10 in
+  business districts. [verified] Source:
+  [Philp et al. 2022](../../catalog/philp-2022-footfall-archetypes.md) Table 2; see
+  [the footfall profile](../demand-profile/high-street-retail-footfall.yml). Those counts are
+  smartphones, so they time the peak but do not size it. [inference]
 properties:
   facility_type: segment
   setting: urban
@@ -36,6 +42,8 @@ links:
   - target: ../../catalog/hippi-2022.md
     relationship: cites
   - target: ../../catalog/ruuhela-2025.md
+    relationship: cites
+  - target: ../../catalog/philp-2022-footfall-archetypes.md
     relationship: cites
   - target: ../facility.ont.yml
     relationship: instance-of
