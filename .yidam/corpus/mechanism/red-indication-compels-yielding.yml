@@ -23,6 +23,15 @@ description: |
   Table 4-4. The study measured crashes, not yielding. It also cannot separate the red
   indication from the advance markings installed with it. So it fits this pathway without
   testing it. [inference]
+  A non-red device has since matched the red ones on yielding. At 19 multilane Florida
+  crosswalks, most at 35 mi/h, rectangular rapid-flashing beacons took yielding from under 1.7%
+  to 85% after two years; a standard yellow beacon at the same sites managed 16%. [verified]
+  Source: [Shurbutt and Van Houten 2010](../../catalog/shurbutt-van-houten-2010.md) pp. 21, 33.
+  So a red indication is one way to get drivers in every lane to stop, not the only one.
+  [inference] What red still adds is a legal duty that does not depend on the driver seeing a
+  pedestrian. An RRFB works only once activated, and at night it does not light the
+  pedestrian. [inference] Whether red and RRFB sites differ in crashes, as against yielding,
+  has not been compared in the sources read. [open]
 properties:
   pathway: |
     Pedestrian call → drivers shown a red indication → stopping becomes a legal requirement
@@ -39,6 +48,8 @@ links:
   - target: ../../catalog/nchrp-562.md
     relationship: cites
   - target: ../../catalog/nchrp-841.md
+    relationship: cites
+  - target: ../../catalog/shurbutt-van-houten-2010.md
     relationship: cites
   - target: ../mechanism.ont.yml
     relationship: instance-of
