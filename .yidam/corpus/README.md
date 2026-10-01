@@ -202,7 +202,7 @@ Sorted by: kind, then alphabetically.
 | [crossing-flow-stripe-formation.yml](flow-phenomenon/crossing-flow-stripe-formation.yml) | flow-phenomenon | Stripe formation in crossing pedestrian flows | 3 | 8v / 3i / 1o | 0v / 1i / 0o | 36 |
 | [crowd-turbulence.yml](flow-phenomenon/crowd-turbulence.yml) | flow-phenomenon | Crowd turbulence | 3 | 12v / 4i / 1o | 0v / 1i / 0o | 42 |
 | [free-flow-speed-distribution.yml](flow-phenomenon/free-flow-speed-distribution.yml) | flow-phenomenon | Free-flow speed distribution on a street | 2 | 0v / 2i / 1o | — | 17 |
-| [pedestrian-counterflow-lanes.yml](flow-phenomenon/pedestrian-counterflow-lanes.yml) | flow-phenomenon | Lane formation and capacity loss in pedestrian counterflow | 4 | 12v / 5i / 3o | 0v / 1i / 0o | 58 |
+| [pedestrian-counterflow-lanes.yml](flow-phenomenon/pedestrian-counterflow-lanes.yml) | flow-phenomenon | Lane formation and capacity loss in pedestrian counterflow | 5 | 15v / 7i / 3o | 0v / 1i / 0o | 70 |
 | [pedestrian-speed-density-relation.yml](flow-phenomenon/pedestrian-speed-density-relation.yml) | flow-phenomenon | Pedestrian fundamental diagram | 8 | 10v / 6i / 2o | 0v / 1i / 0o | 67 |
 | [roundabout-entry-queue.yml](flow-phenomenon/roundabout-entry-queue.yml) | flow-phenomenon | Roundabout entry queue | 5 | 3v / 1i / 0o | — | 28 |
 | [signal-queue-discharge.yml](flow-phenomenon/signal-queue-discharge.yml) | flow-phenomenon | Queue discharge at a signal | 3 | 16v / 6i / 1o | 0v / 1i / 0o | 51 |
@@ -282,6 +282,7 @@ Sorted by: kind, then alphabetically.
 | [speed-recovery-between-devices.yml](mechanism/speed-recovery-between-devices.yml) | mechanism | Speed recovery between calming devices | 9 | 5v / 5i / 0o | — | 58 |
 | [yellow-interval-dilemma-zone.yml](mechanism/yellow-interval-dilemma-zone.yml) | mechanism | Yellow interval creates a dilemma zone | 10 | 8v / 2i / 2o | — | 59 |
 | [brake-light-cellular-automaton.yml](model/brake-light-cellular-automaton.yml) | model | Brake-light cellular automaton for highway traffic | 4 | 12v / 4i / 0o | 1v / 1i / 0o | 54 |
+| [collision-free-speed-model.yml](model/collision-free-speed-model.yml) | model | Collision-free speed model | 7 | 13v / 6i / 1o | 0v / 1i / 0o | 66 |
 | [fastest-path-speed-radius.yml](model/fastest-path-speed-radius.yml) | model | Fastest-path speed–radius relation | 8 | 4v / 3i / 0o | 0v / 3i / 0o | 55 |
 | [gazis-herman-maradudin-dilemma-zone.yml](model/gazis-herman-maradudin-dilemma-zone.yml) | model | Gazis–Herman–Maradudin dilemma zone model | 6 | 5v / 4i / 0o | 0v / 1i / 0o | 45 |
 | [hcm-2010-roundabout-entry-capacity.yml](model/hcm-2010-roundabout-entry-capacity.yml) | model | HCM 2010 roundabout entry capacity, delay and queue | 8 | 10v / 2i / 2o | — | 70 |
