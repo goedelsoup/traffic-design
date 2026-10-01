@@ -1,6 +1,6 @@
 ---
 name: MUTCD 2009 edition, Chapters 4E and 4F, with Sections 2B.04–2B.09, 2B.54, 2C.05, 3B.18, 4C.05, 4D.04 and 4D.26
-description: The 2009 Manual on Uniform Traffic Control Devices, Chapter 4E (pedestrian control features) — pedestrian walking speeds for signal timing, countdown pedestrian signals and accessible pedestrian signals — Chapter 4F (pedestrian hybrid beacons), the turn-on-red provisions of Sections 2B.54 and 4D.04, the yellow change and red clearance provisions of Section 4D.26, the crosswalk-marking provisions of Section 3B.18, the pedestrian volume signal warrant of Section 4C.05, and the advance placement of warning signs in Section 2C.05; superseded by the 11th edition.
+description: The 2009 Manual on Uniform Traffic Control Devices, Chapter 4E (pedestrian control features) — pedestrian walking speeds for signal timing, countdown pedestrian signals and accessible pedestrian signals — Chapter 4F (pedestrian hybrid beacons), the turn-on-red provisions of Sections 2B.54 and 4D.04, the yellow change and red clearance provisions of Section 4D.26, the crosswalk-marking provisions of Section 3B.18, the pedestrian volume signal warrant of Section 4C.05, the advance placement of warning signs in Section 2C.05, and the setting of speed limits in Section 2B.13; superseded by the 11th edition.
 type: standard
 obtained: true
 retrieved: 2026-09-30
@@ -13,7 +13,7 @@ location:
     description: FHWA HTML of Chapter 4F (read 2026-10-01; Figures 4F-1 to 4F-3 are images and were not read)
   - kind: url
     value: https://mutcd.fhwa.dot.gov/htm/2009/part2/part2b.htm
-    description: FHWA HTML of Chapter 2B (Section 2B.54 read 2026-10-01; Sections 2B.04–2B.09 read 2026-10-01; Figures 2B-1 and 2B-27 are images and were not read)
+    description: FHWA HTML of Chapter 2B (Section 2B.54 read 2026-10-01; Sections 2B.04–2B.09 read 2026-10-01; Section 2B.13 read 2026-10-01; Figures 2B-1 and 2B-27 are images and were not read)
   - kind: url
     value: https://mutcd.fhwa.dot.gov/htm/2009/part4/part4d.htm
     description: FHWA HTML of Chapter 4D (Section 4D.04 ¶03, the meanings of steady red indications, and Section 4D.26 ¶01–17, yellow change and red clearance intervals, read 2026-10-01)
@@ -307,6 +307,28 @@ No study of whether accessible signals change crossing outcomes is in this chapt
   driving distractions, especially in urban areas." No distance is given for "too far".
 - Table note 1 says Condition B distances are adjusted for a 250 ft legibility distance, while
   note 3 gives 180 ft for the 0 mph column; the table does not reconcile the two.
+
+**Speed Limit Sign: Section 2B.13 (read 2026-10-01, ¶01–18):**
+- ¶01 (Standard): "Speed zones (other than statutory speed limits) shall only be established
+  on the basis of an engineering study that has been performed in accordance with traffic
+  engineering practices. The engineering study shall include an analysis of the current speed
+  distribution of free-flowing vehicles."
+- ¶02 (Standard): "The speed limits displayed shall be in multiples of 5 mph."
+- ¶06 (Support): maximum speed limits are set "Statutorily" by State law for a class of road,
+  or "As altered speed zones – based on engineering studies".
+- ¶12 (Guidance): "When a speed limit within a speed zone is posted, it should be within 5 mph
+  of the 85th-percentile speed of free-flowing traffic."
+- ¶13 (Guidance): speed studies on signalized approaches "should be taken outside the
+  influence area of the traffic control signal, which is generally considered to be
+  approximately 1/2 mile".
+- ¶14 (Support): "Advance warning signs and other traffic control devices to attract the
+  motorist's attention to a signalized intersection are usually more effective than a reduced
+  speed limit zone."
+- ¶16 (Option): "Other factors that may be considered" are road characteristics, shoulder
+  condition, grade, alignment and sight distance; "The pace"; "Roadside development and
+  environment"; "Parking practices and pedestrian activity"; and "Reported crash experience
+  for at least a 12-month period".
+- The section gives no source for the 5 mph band.
 
 **Shared Lane Marking: Section 9C.07 (read 2026-10-01, ¶01–07):**
 
