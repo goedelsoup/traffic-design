@@ -69,6 +69,7 @@ Sorted by: kind, then alphabetically.
 | [exclusive-pedestrian-phase.yml](control-scheme/exclusive-pedestrian-phase.yml) | control-scheme | Exclusive pedestrian phase (scramble) | 6 | 20v / 6i / 1o | — | 80 |
 | [fixed-time-signal-control.yml](control-scheme/fixed-time-signal-control.yml) | control-scheme | Fixed-time signal control | 3 | 0v / 3i / 0o | — | 19 |
 | [leading-pedestrian-interval.yml](control-scheme/leading-pedestrian-interval.yml) | control-scheme | Leading pedestrian interval | 5 | 4v / 0i / 0o | — | 27 |
+| [low-traffic-neighbourhood.yml](control-scheme/low-traffic-neighbourhood.yml) | control-scheme | Low traffic neighbourhood | 5 | 6v / 3i / 1o | 0v / 1i / 0o | 41 |
 | [pedestrian-actuated-red-indication.yml](control-scheme/pedestrian-actuated-red-indication.yml) | control-scheme | Pedestrian-actuated red indication | 5 | 4v / 3i / 0o | — | 34 |
 | [pedestrian-priority-at-uncontrolled-crosswalk.yml](control-scheme/pedestrian-priority-at-uncontrolled-crosswalk.yml) | control-scheme | Pedestrian priority at an uncontrolled crosswalk | 3 | 2v / 2i / 0o | — | 22 |
 | [ramp-metering.yml](control-scheme/ramp-metering.yml) | control-scheme | Ramp metering | 3 | 10v / 5i / 1o | 0v / 1i / 0o | 45 |
@@ -138,7 +139,7 @@ Sorted by: kind, then alphabetically.
 | [local-street-traffic-circle.yml](facility/local-street-traffic-circle.yml) | facility | Local-street traffic circle | 3 | 7v / 3i / 1o | 0v / 1i / 0o | 38 |
 | [pedestrian-footbridge.yml](facility/pedestrian-footbridge.yml) | facility | Pedestrian footbridge | 6 | 11v / 7i / 1o | 0v / 2i / 0o | 66 |
 | [railway-level-crossing.yml](facility/railway-level-crossing.yml) | facility | Railway level crossing | 3 | 8v / 6i / 1o | 0v / 1i / 0o | 42 |
-| [school-street.yml](facility/school-street.yml) | facility | School street (timed motor-vehicle restriction outside a school) | 3 | 7v / 3i / 1o | 0v / 1i / 0o | 36 |
+| [school-street.yml](facility/school-street.yml) | facility | School street (timed motor-vehicle restriction outside a school) | 5 | 8v / 4i / 1o | 0v / 1i / 0o | 47 |
 | [shared-space-street.yml](facility/shared-space-street.yml) | facility | Shared-space street | 4 | 8v / 4i / 1o | 1v / 1i / 0o | 44 |
 | [single-lane-roundabout.yml](facility/single-lane-roundabout.yml) | facility | Single-lane four-leg roundabout | 7 | 5v / 2i / 1o | — | 40 |
 | [station-egress-route.yml](facility/station-egress-route.yml) | facility | Station platform egress route | 4 | 1v / 3i / 1o | — | 29 |
