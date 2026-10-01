@@ -30,6 +30,7 @@ Sorted by: kind, then alphabetically.
 | [pedestrian-scanning-before-crossing.yml](behavior/pedestrian-scanning-before-crossing.yml) | behavior | Pedestrian scanning before crossing (looking left and right) | 5 | 5v / 1i / 1o | — | 33 |
 | [speed-choice.yml](behavior/speed-choice.yml) | behavior | Driver speed choice | 4 | 0v / 3i / 1o | — | 19 |
 | [stop-go-decision-at-yellow.yml](behavior/stop-go-decision-at-yellow.yml) | behavior | Stop-or-go decision at yellow onset | 3 | 0v / 2i / 0o | — | 16 |
+| [child-protection-zone.yml](context/child-protection-zone.yml) | context | Child protection zone (school zone) | 4 | 4v / 5i / 1o | 0v / 2i / 0o | 39 |
 | [darkness.yml](context/darkness.yml) | context | Darkness | 5 | 2v / 3i / 0o | — | 31 |
 | [emergency-evacuation.yml](context/emergency-evacuation.yml) | context | Emergency evacuation | 3 | 0v / 2i / 1o | — | 17 |
 | [precipitation.yml](context/precipitation.yml) | context | Precipitation (rain and snow) | 5 | 2v / 4i / 0o | 0v / 3i / 0o | 35 |
@@ -132,6 +133,7 @@ Sorted by: kind, then alphabetically.
 | [retting-2002-change-interval-retiming.yml](finding/retting-2002-change-interval-retiming.yml) | finding | Retting, Chapline and Williams 2002 — re-timing yellow and all-red to ITE cut injury crashes 12% and pedestrian/bicyclist crashes 37% | 5 | 2v / 2i / 0o | 0v / 1i / 0o | 39 |
 | [retting-2008-longer-yellow-red-light-running.yml](finding/retting-2008-longer-yellow-red-light-running.yml) | finding | Retting, Ferguson and Farmer 2008 — a yellow about 1 s longer cut the odds of red light running by 36% | 4 | 3v / 1i / 0o | — | 30 |
 | [roudsari-2004-ltv-pedestrian-mortality.yml](finding/roudsari-2004-ltv-pedestrian-mortality.yml) | finding | Roudsari et al. 2004 — light trucks kill struck pedestrians at about 3.4 times the rate of cars | 4 | 3v / 1i / 0o | — | 30 |
+| [ryu-2025-korea-child-pedestrian-severity.yml](finding/ryu-2025-korea-child-pedestrian-severity.yml) | finding | Ryu et al. 2025 — after Korea's 2020 child-protection-zone amendment, child pedestrians reaching emergency departments were less often severely injured | 4 | 5v / 6i / 0o | 0v / 1i / 0o | 40 |
 | [schumann-2025-e-scooter-route-choice.yml](finding/schumann-2025-e-scooter-route-choice.yml) | finding | Schumann et al. 2025 — shared e-scooter riders in Mannheim/Ludwigshafen valued a metre of cycle lane or track at 51–134% of a metre of route length, and most trips broke a one-way or pedestrian-area rule | 4 | 7v / 3i / 0o | — | 40 |
 | [seyfried-2005-single-file-speed-density.yml](finding/seyfried-2005-single-file-speed-density.yml) | finding | Seyfried et al. 2005 — single-file walkers need 0.36 m plus 1.06 s of speed | 5 | 5v / 1i / 0o | — | 34 |
 | [shurbutt-2010-rrfb-yielding.yml](finding/shurbutt-2010-rrfb-yielding.yml) | finding | Shurbutt and Van Houten 2010 — RRFBs raised driver yielding at multilane uncontrolled crosswalks from near zero to about 80–90%, held it for two years, and at the one night site from 5% to 85–100% | 6 | 10v / 2i / 1o | 0v / 1i / 0o | 49 |
@@ -177,6 +179,7 @@ Sorted by: kind, then alphabetically.
 | [japan.yml](jurisdiction/japan.yml) | jurisdiction | Japan | 2 | 1v / 1i / 0o | — | 15 |
 | [netherlands.yml](jurisdiction/netherlands.yml) | jurisdiction | Netherlands | 3 | 2v / 1i / 0o | — | 21 |
 | [norway.yml](jurisdiction/norway.yml) | jurisdiction | Norway | 2 | 2v / 1i / 0o | — | 16 |
+| [south-korea.yml](jurisdiction/south-korea.yml) | jurisdiction | South Korea | 2 | 2v / 2i / 0o | — | 21 |
 | [spain.yml](jurisdiction/spain.yml) | jurisdiction | Spain | 2 | 2v / 1i / 0o | — | 17 |
 | [united-kingdom.yml](jurisdiction/united-kingdom.yml) | jurisdiction | United Kingdom | 2 | 0v / 2i / 0o | — | 16 |
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 3 | 0v / 2i / 0o | — | 18 |
@@ -233,7 +236,7 @@ Sorted by: kind, then alphabetically.
 | [operating-speed.yml](performance-measure/operating-speed.yml) | performance-measure | Operating speed (85th-percentile free-flow speed) | 3 | 1v / 2i / 0o | — | 21 |
 | [pedestrian-crossing-time.yml](performance-measure/pedestrian-crossing-time.yml) | performance-measure | Pedestrian crossing time | 3 | 1v / 3i / 0o | 0v / 1i / 0o | 27 |
 | [pedestrian-density.yml](performance-measure/pedestrian-density.yml) | performance-measure | Pedestrian density | 4 | 2v / 1i / 0o | 0v / 1i / 0o | 25 |
-| [pedestrian-fatality-risk.yml](performance-measure/pedestrian-fatality-risk.yml) | performance-measure | Pedestrian fatality risk given a crash | 5 | 1v / 1i / 0o | 0v / 1i / 0o | 26 |
+| [pedestrian-fatality-risk.yml](performance-measure/pedestrian-fatality-risk.yml) | performance-measure | Pedestrian fatality risk given a crash | 6 | 2v / 3i / 0o | 0v / 1i / 0o | 35 |
 | [pedestrian-mortality-rate.yml](performance-measure/pedestrian-mortality-rate.yml) | performance-measure | Pedestrian mortality rate per person-year | 2 | 1v / 2i / 0o | — | 22 |
 | [pedestrian-vehicle-crash-frequency.yml](performance-measure/pedestrian-vehicle-crash-frequency.yml) | performance-measure | Pedestrian–vehicle crash frequency | 4 | 1v / 2i / 0o | 0v / 1i / 0o | 26 |
 | [post-encroachment-time.yml](performance-measure/post-encroachment-time.yml) | performance-measure | Post-encroachment time | 4 | 3v / 2i / 1o | 0v / 1i / 0o | 32 |
