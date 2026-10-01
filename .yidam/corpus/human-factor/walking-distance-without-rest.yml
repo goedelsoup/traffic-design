@@ -1,0 +1,42 @@
+class: human-factor
+label: Walking distance without a rest
+description: |
+  How far a person can walk before they must stop, sit or lean. For most adults it never
+  binds on a street, but for many people with an impairment it is shorter than a block, and
+  then it, not speed, decides whether a route is usable. [inference]
+  One national accessibility guide recommends limits without a rest of 150 m for wheelchair
+  users and for vision impaired people, 100 m for mobility impaired people without a walking
+  stick, and 50 m for walking stick and cane users. It calls these "average
+  recommendations", with "much variation between individuals", and says gradients, weather
+  and handrails also change them. [verified] Source:
+  [Inclusive Mobility](../../catalog/dft-2021-inclusive-mobility.md) §3.4, p.26.
+  It rests the limits on a survey of people with an impairment who could walk at all: about
+  30% could manage no more than 50 m without stopping or severe discomfort, and a further 20%
+  between 50 and 200 m. [verified] Source: §3.4. So about half of them could walk no more than
+  200 m without stopping. [inference] Standing is as limited: 9%
+  could stand for less than a minute without discomfort and a further 24% for one to five
+  minutes. [verified] Source: §3.4. Waiting for a signal or a bus is therefore a load in
+  itself, not just a delay. [inference]
+  The guide's answer is seating rather than shorter routes: seats no more than 50 m apart in
+  commonly used pedestrian areas, interchanges and stations. [verified] Source: §4.5, p.31.
+  That spacing matches the shortest limit in its own table. [inference] At the
+  [design walking speed](walking-speed.yml) of 1.07 m/s, 50 m takes under a minute.
+  [inference] The survey is undated and unreferenced in the guide, and how its results became
+  the table's limits is not stated. [verified] Source: §3.4. How these limits vary with age,
+  and whether a 50 m limit holds for older pedestrians without a diagnosed impairment, are
+  [open] in the source read.
+properties:
+  factor_kind: motor
+  unit: m
+  design_value: 50
+links:
+  - target: ../road-user-type/wheelchair-user.yml
+    relationship: constrains
+  - target: ../road-user-type/pedestrian-with-low-vision.yml
+    relationship: constrains
+  - target: walking-speed.yml
+    relationship: related-to
+  - target: ../../catalog/dft-2021-inclusive-mobility.md
+    relationship: cites
+  - target: ../human-factor.ont.yml
+    relationship: instance-of
