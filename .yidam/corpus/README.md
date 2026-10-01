@@ -217,6 +217,7 @@ Sorted by: kind, then alphabetically.
 | [walking-speed.yml](human-factor/walking-speed.yml) | human-factor | Walking speed | 7 | 9v / 6i / 1o | — | 61 |
 | [cyclist-pedestrian-zebra-conflict.yml](interaction/cyclist-pedestrian-zebra-conflict.yml) | interaction | Cyclist–pedestrian conflict at a zebra crossing | 5 | 6v / 7i / 1o | — | 46 |
 | [door-opening-into-cyclist.yml](interaction/door-opening-into-cyclist.yml) | interaction | Vehicle door opening into a cyclist's path | 5 | 11v / 7i / 1o | 0v / 1i / 0o | 48 |
+| [e-scooter-pedestrian-sidewalk-passing.yml](interaction/e-scooter-pedestrian-sidewalk-passing.yml) | interaction | E-scooter passing a pedestrian on a footway | 2 | 11v / 5i / 2o | — | 42 |
 | [entry-circulating-merge-conflict.yml](interaction/entry-circulating-merge-conflict.yml) | interaction | Entry–circulating merge conflict | 6 | 3v / 2i / 1o | — | 29 |
 | [motor-vehicle-overtaking-cyclist.yml](interaction/motor-vehicle-overtaking-cyclist.yml) | interaction | Motor vehicle overtaking a cyclist | 5 | 5v / 2i / 1o | — | 35 |
 | [multiple-threat-conflict.yml](interaction/multiple-threat-conflict.yml) | interaction | Multiple-threat conflict | 4 | 1v / 2i / 0o | — | 24 |
@@ -311,7 +312,7 @@ Sorted by: kind, then alphabetically.
 | [cyclist.yml](road-user-type/cyclist.yml) | road-user-type | Cyclist | 7 | 6v / 5i / 1o | — | 56 |
 | [driver.yml](road-user-type/driver.yml) | road-user-type | Driver | 6 | 2v / 3i / 0o | 1v / 0i / 0o | 32 |
 | [e-bike-rider.yml](road-user-type/e-bike-rider.yml) | road-user-type | E-bike rider | 4 | 9v / 8i / 5o | — | 54 |
-| [e-scooter-rider.yml](road-user-type/e-scooter-rider.yml) | road-user-type | E-scooter rider | 4 | 5v / 4i / 1o | — | 37 |
+| [e-scooter-rider.yml](road-user-type/e-scooter-rider.yml) | road-user-type | E-scooter rider | 5 | 6v / 5i / 2o | — | 47 |
 | [horse-rider.yml](road-user-type/horse-rider.yml) | road-user-type | Horse rider or handler | 2 | 11v / 5i / 2o | — | 40 |
 | [motorcycle-delivery-rider.yml](road-user-type/motorcycle-delivery-rider.yml) | road-user-type | Motorcycle delivery rider | 4 | 9v / 6i / 3o | 1v / 0i / 0o | 51 |
 | [motorcyclist.yml](road-user-type/motorcyclist.yml) | road-user-type | Motorcyclist (rider of a motorized two-wheeler) | 5 | 4v / 4i / 3o | 0v / 1i / 0o | 37 |
