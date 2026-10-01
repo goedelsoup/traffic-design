@@ -15,6 +15,14 @@ description: |
   also conditional on a crash, and on reaching hospital, so it belongs with this measure.
   [inference] It is not a fatality risk, and the two cannot be converted into each other
   without a source. [inference]
+  Crash tests with dummies stop shorter still, at a predicted injury probability from a
+  sensor reading. In Prague, a standing dummy struck by four [tram](../vehicle-type/tram.yml)
+  types at 5–20 km/h gave head injury criterion values whose predicted probability of a
+  serious (AIS 3+) head injury was at most 0.09. [verified] Source:
+  [Lopot et al. 2023](../../catalog/lopot-2023-tram-pedestrian-crash-tests.md) Tables 2–5.
+  That scores only the first blow to the head of one adult male dummy, not the throw, the fall
+  or the wheels. [verified] Source: §5–6, §7.3. So it is a lower bound on harm at those
+  speeds, not a fatality risk. [inference]
 properties:
   measure_family: safety-outcome
   unit: probability of death per pedestrian struck
@@ -30,6 +38,8 @@ links:
   - target: ../../catalog/roudsari-2004.md
     relationship: cites
   - target: ../../catalog/hu-monfort-cicchino-2023.md
+    relationship: cites
+  - target: ../../catalog/lopot-2023-tram-pedestrian-crash-tests.md
     relationship: cites
   - target: ../performance-measure.ont.yml
     relationship: instance-of
