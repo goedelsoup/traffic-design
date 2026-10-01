@@ -1,0 +1,80 @@
+class: design-element
+label: Bus lane
+description: |
+  A lane of carriageway reserved for buses, usually with some other vehicles also allowed.
+  [inference] It sits beside the general [travel lanes](travel-lane.yml), most often at the
+  kerb, so that buses pass queues and reach [kerbside stops](../facility/kerbside-bus-stop.yml)
+  without changing lane. [inference] Which vehicles are let in, and at what hours, differs
+  between places and is not recorded in this corpus. [open]
+
+  **What police records show in one country.** In Great Britain, 2021–2025, 3,838 injury
+  collisions had at least one vehicle coded in a "Bus lane or Busway": 26 fatal and 904
+  serious. [verified] Source:
+  [STATS19, bus-lane collisions](../../catalog/dft-stats19-2021-2025-bus-lane-collisions.md).
+  Of these, 3,719 were urban. [verified] Of the 4,491 vehicles in the lane, 1,957 were buses
+  or minibuses, 909 cars, 728 motorcycles, 567 pedal cycles and 154 taxis or private hire
+  cars. [verified] So more than half the vehicles in these collisions were not buses.
+  [inference] Whether each of them was allowed in the lane, the data cannot say. [verified] Source: the catalog entry's defects.
+
+  **Pedestrians.** The collisions hurt 777 pedestrians, 21 of them killed and 246 seriously.
+  A bus or minibus struck 464 of them, 16 fatally. [verified] Of the 777, 170 were on the
+  footway or verge, and 141 of those were struck by a bus or minibus. [verified] That is 22%
+  on the footway or verge, against 13.0% of all pedestrian casualties in the same years.
+  [inference] Source: [pedestrian location](../../catalog/dft-stats19-2021-2025-pedestrian-location.md).
+  A lane at the kerb puts large vehicles next to the footway, and stops put them there while
+  people wait. [inference] The bus was slowing or stopping in 48 of the 141 and moving off in
+  38. [verified] Whether these are mostly people struck at stops is [open]: the data give no
+  link to stop locations. See [bus or coach passenger](../road-user-type/bus-or-coach-passenger.yml)
+  and [moving off from rest](../maneuver/moving-off-from-rest.yml).
+
+  **The vehicle that crosses the lane.** In 1,548 collisions between two vehicles, exactly
+  one was in the lane. The other was turning left in 417, going ahead in 415 and turning right
+  in 330. [verified] Where the lane lies at the left-hand kerb, a vehicle turning left into a side
+  road or entrance cuts across it. [inference] With a motorcycle in the lane, the
+  other vehicle was turning left in 188 of 439 and turning right in 155; 2 were fatal and 123
+  serious. [verified] With a pedal cycle in the lane, it was turning left in 78 of 292,
+  turning right in 78 and going ahead in 67; none were fatal and 74 serious. [verified] So
+  turns across the lane make up most of the motorcycle collisions, and about half of the
+  cycle ones. [inference] A rider in a lane that moves while the next lane queues comes past
+  stationary traffic, where a turning driver may not look; compare
+  [filtering past stationary traffic](../maneuver/filtering-past-stationary-traffic.yml).
+  [inference] See [motorcyclist](../road-user-type/motorcyclist.yml) and
+  [cyclist](../road-user-type/cyclist.yml).
+
+  **What is not known here.** The data hold no lane lengths and no counts of vehicles using
+  the lanes, so no risk per kilometre or per trip. [verified] Bus lanes and busways share one
+  code. [verified] Source: the catalog entry's defects. Whether adding a bus lane changes
+  injury crashes on a street, and for whom, is [open] in this corpus.
+properties:
+  element_kind: separation
+  primary_function: reserve a lane for buses so they pass queuing traffic
+links:
+  - target: travel-lane.yml
+    relationship: related-to
+  - target: ../facility/kerbside-bus-stop.yml
+    relationship: related-to
+  - target: ../vehicle-type/city-bus.yml
+    relationship: related-to
+  - target: ../road-user-type/bus-or-coach-passenger.yml
+    relationship: related-to
+  - target: ../road-user-type/motorcyclist.yml
+    relationship: related-to
+    claim_tag: verified
+    source: dft-stats19-2021-2025-bus-lane-collisions
+  - target: ../road-user-type/cyclist.yml
+    relationship: related-to
+    claim_tag: verified
+    source: dft-stats19-2021-2025-bus-lane-collisions
+  - target: ../maneuver/moving-off-from-rest.yml
+    relationship: related-to
+  - target: ../maneuver/filtering-past-stationary-traffic.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../jurisdiction/united-kingdom.yml
+    relationship: related-to
+  - target: ../../catalog/dft-stats19-2021-2025-bus-lane-collisions.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-pedestrian-location.md
+    relationship: cites
+  - target: ../design-element.ont.yml
+    relationship: instance-of
