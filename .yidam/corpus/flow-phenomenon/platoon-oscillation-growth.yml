@@ -1,0 +1,69 @@
+class: flow-phenomenon
+label: Growth of speed oscillations along a platoon
+description: |
+  In a line of cars following a leader that holds a steady speed, each car's speed wobbles
+  more than the one ahead's. Far enough back, the wobble becomes a stop. [inference] It is the
+  open-road, one-pass form of the instability behind the
+  [stop-and-go wave](stop-and-go-wave.yml). On a ring the same cars meet the wave again and
+  again. Here the growth is read car by car down the line. [inference]
+
+  **What was measured.** On a 3.2 km open suburban road in Hefei, 25 cars followed a leader
+  held at set speeds of 7 to 50 km/h, with no overtaking, tracked by GPS every 0.1 s.
+  [verified] Source:
+  [Jiang et al. 2014](../../catalog/jiang-2014-car-following-platoon-experiment.md) Methods.
+  The standard deviation of each car's speed over time rose with its place in the line. At a
+  leader speed of 30 km/h it went from about 0.4 m/s at the front to about 1.8 m/s at car
+  25. At 40 km/h it went from about 0.45 to 1.9 m/s. [verified] Source: Figure 4, values read
+  from the image. So the last car's speed was about four times as unsteady as the leader's.
+  [inference] Rear cars swung by more than 20 km/h. With the leader at about 15 km/h some
+  stopped occasionally, and at about 7 km/h they stopped "from time to time". [verified]
+  Source: Results.
+
+  **The shape of the growth.** With a slow leader the spread grew "almost linearly with car
+  number". At higher speeds it grew "in a concave way", rising fast near the front and more
+  slowly further back. [verified] Source: Results, Figure 4. Four classical car-following
+  models, among them the [intelligent driver model](../model/intelligent-driver-model.yml)
+  and the [optimal velocity model](../model/optimal-velocity-model.yml), grew "in a convex
+  way" instead. [verified] Source: Discussion. The authors trace the difference to drivers
+  not holding one spacing for a given speed. A follower at a steady 25 km/h drifted from
+  about 15 m behind to more than 30 m. [verified] Source: Results. Letting each simulated
+  driver's desired headway wander between 0.5 and 1.9 s reproduced the concave growth.
+  [verified] Source: Discussion.
+
+  **What it means for a design check.** If the concave shape holds, most of the added
+  unsteadiness appears in the first ten or so cars behind a slow or uneven leader.
+  [inference] A longer queue behind it then adds stops at the back more than extra swing.
+  [inference] A model with a fixed headway puts the growth in the wrong place along the line.
+  If it is tuned to the front, it will overstate the swing at the back. [inference]
+  Jiang et al. measure the spread per car over time. Stern et al.'s
+  [velocity standard deviation](../performance-measure/velocity-standard-deviation.yml) pools
+  all cars, so the two sets of values are not directly comparable. [inference]
+
+  **Limits.** It was one road, on one day, with 25 recruited drivers and no speeds above about
+  50 km/h. The steady phase at 55 km/h lasted only about 2 minutes, and the authors say that
+  "the features of high-speed traffic flow have not been revealed". [verified] Source:
+  Conclusions. Below 45 km/h the leader had no cruise control, so the front of the line
+  inherited the leader's own wobble. [verified] Source: Methods. Their 600-car simulation
+  shows flow stable at 65 km/h and jams forming nearer the leader as it slows. That is a
+  model prediction the authors say still needs testing. [verified] Whether the concave
+  growth holds on freeways, in longer platoons, or for other driving populations is [open].
+properties:
+  scale: microscopic
+  medium: vehicular
+links:
+  - target: ../behavior/car-following.yml
+    relationship: emerges-from
+  - target: stop-and-go-wave.yml
+    relationship: related-to
+  - target: platoon-dispersion.yml
+    relationship: related-to
+  - target: ../model/intelligent-driver-model.yml
+    relationship: related-to
+  - target: ../model/optimal-velocity-model.yml
+    relationship: related-to
+  - target: ../performance-measure/velocity-standard-deviation.yml
+    relationship: related-to
+  - target: ../../catalog/jiang-2014-car-following-platoon-experiment.md
+    relationship: cites
+  - target: ../flow-phenomenon.ont.yml
+    relationship: instance-of
