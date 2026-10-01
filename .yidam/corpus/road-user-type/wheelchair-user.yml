@@ -25,6 +25,20 @@ description: |
   below it. [inference] They were measured over short laboratory runs, not across a street,
   so how fast a wheelchair user crosses a road is still [open]. A raised kerb without a ramp
   is a separate barrier; see [kerb height](../design-parameter/kerb-height.yml). [inference]
+
+  **In a crowd at a bottleneck.** In one laboratory experiment, a group of up to 25 people
+  walked through a bottleneck, and in one condition the two at the centre used manual
+  wheelchairs. [verified] Using a wheelchair "even tripled (t˜pass = 1.9 s) the median time to
+  pass through the bottleneck compared to the control condition (t˜pass = 0.6 s)". [verified]
+  The last person through took a median 23.2 s instead of 18.3 s. [verified] Source:
+  [Geoerg et al. 2024](../../catalog/geoerg-2024-heterogeneous-crowd-bottleneck.md) §3. That is
+  about 5 s, or a quarter, longer to clear the group. [inference] People behind the wheelchair
+  users were slowed, and those ahead "remained largely unaffected". [verified] Source: §4.
+  The two wheelchair users were trained experimenters, not everyday users, and the paper gives
+  no bottleneck width. [verified] Source: §2.2 and the catalog entry's defects. So the
+  delay a daily user would cause, at a door of a given width, is [open]. A
+  [pedestrian with luggage](pedestrian-with-luggage.yml) slowed the same bottleneck less.
+  [verified] Source: §3.
 properties:
   protection: unprotected
 links:
@@ -34,6 +48,15 @@ links:
   - target: ../../catalog/kraemer-benton-2015.md
     relationship: cites
   - target: ../../catalog/rouvier-2022-wheelchair-barrier-biomechanics.md
+    relationship: cites
+  - target: pedestrian-with-luggage.yml
+    relationship: related-to
+    claim_tag: verified
+    source: geoerg-2024-heterogeneous-crowd-bottleneck
+  - target: ../mechanism/egress-width-bottleneck.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/geoerg-2024-heterogeneous-crowd-bottleneck.md
     relationship: cites
   - target: ../road-user-type.ont.yml
     relationship: instance-of
