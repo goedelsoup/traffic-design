@@ -23,11 +23,21 @@ description: |
   [Zhu 2025](../../catalog/zhu-2025-nanjing-right-turn-trucks.md) §2.2.1, Table 4. So a TTC
   from one study cannot be read against another's threshold without knowing which moment
   was measured. [inference]
+  A study of left-turning cyclists and cars at two Guangxi signals took 1.6 s as the cut-off,
+  which it says "Domestic scholars" derived by an 85% cumulative frequency method, against
+  2.0 s used internationally. [verified] Source:
+  [Feng et al. 2023](../../catalog/feng-2023-left-turn-non-motorized-expansion-conflicts.md)
+  §4.1. See the
+  [same-direction turning conflict](../interaction/same-direction-far-side-turn-cyclist-car-conflict.yml).
 properties:
   measure_family: safety-surrogate
   unit: s
   better_when: higher
 links:
+  - target: ../interaction/same-direction-far-side-turn-cyclist-car-conflict.yml
+    relationship: related-to
+  - target: ../../catalog/feng-2023-left-turn-non-motorized-expansion-conflicts.md
+    relationship: cites
   - target: ../interaction/stop-go-rear-end-conflict.yml
     relationship: measures
     claim_tag: inference
