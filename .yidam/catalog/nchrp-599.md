@@ -1,6 +1,6 @@
 ---
 name: NCHRP Report 599 — Default Values for Highway Capacity and Level of Service Analyses
-description: "Zegeer et al. 2008, NCHRP Project 3-82; default HCM inputs checked against US field data; the summary of findings, the K-factor table and the section on peak hour factors at intersections (Table 19) read."
+description: "Zegeer et al. 2008, NCHRP Project 3-82; default HCM inputs checked against US field data; the summary of findings, the K-factor table, the peak hour factor sections for intersections (Table 19) and for freeways and highways (Table 17), the freeway heavy-vehicle table and the driver-population text read."
 type: report
 obtained: true
 retrieved: 2026-10-01
@@ -19,8 +19,10 @@ Washington, DC, 2008. NCHRP Project 3-82, ISBN 978-0-309-09931-8. Authors, title
 project number and ISBN are from the title page and imprint page (pp. 3–4 of the PDF). The
 DOI is from Crossref. Pages below are printed page numbers.
 
-**What was read:** the summary of recommended defaults (pp. 4–5), the K-factor discussion
-(pp. 16, 22), and the section "PHFs for Interrupted Flow Facilities" (pp. 47–51).
+**What was read:** the summary of recommended defaults (pp. 4–5, 7), the K-factor discussion
+(pp. 16, 22), the section "PHFs for Interrupted Flow Facilities" (pp. 47–51), the section
+"PHFs for Uninterrupted Flow Facilities" (pp. 37–43), Table 16 on freeway heavy vehicles
+(pp. 39–40), and the driver-population paragraph on basic freeway segments (p. 26).
 - **Definition** (p. 47). "The HCM defines PHF as 'a measure of traffic demand fluctuation
   within the peak hour.' This can be computed by dividing the peak hourly volume by the peak
   15-min flow rate within that peak hour." Approach or movement PHFs are "fundamentally
@@ -61,7 +63,40 @@ DOI is from Crossref. Pages below are printed page numbers.
   factors reflect the 100th highest hour" (p. 16); "where K30 factors are used, the resulting
   adjustment to a peak hour volume for analysis purposes will be higher."
 
-Not read: the uninterrupted-flow PHF section, heavy-vehicle, saturation-flow and pedestrian
+- **Freeway PHF data** (p. 40). Counts "collected in 15-min intervals—primarily in 2006",
+  mostly Tuesday to Thursday, from Caltrans, Florida, Idaho, Ohio and Wisconsin DOTs. Peak
+  hours were "the highest hourly volumes that occur within 2-hr periods including 7 to 9 a.m.,
+  11 a.m. to 1 p.m. (midday), and 4 to 6 p.m.", and PHFs were computed "for each direction".
+  There is no northeast-region data (Table 17).
+- **Freeway PHF distribution** (p. 41). "A total of 250 observations are included. The mean,
+  median, and mode of the data are 0.94, 0.95, and 0.96, respectively." Multilane highways:
+  24 observations, mean 0.87; two-lane highways: 93 observations, mean 0.82.
+- **Table 17** (p. 42), freeway observations and mean PHF.
+  - Time period: AM 91, 0.92; midday 70, 0.94; PM 88, 0.95.
+  - Hourly volume per lane: < 500, 19, 0.89; 501–1,000, 55, 0.93; 1,001–1,500, 109, 0.94;
+    1,501–2,000, 50, 0.95; 2,001+, 16, 0.95.
+  - Region: southwest 0.93, southeast 0.94, northwest 0.93, midwest 0.94.
+- **Freeway trends and recommendation** (pp. 42–43). "There is a consistent trend in the data by
+  time of day, with lower PHFs observed in the a.m. and higher PHFs observed in the p.m. There
+  is also a consistent increase in the mean freeway PHF as the volume per hour per lane
+  increases." "The recommended freeway PHF is 0.94". The multilane and two-lane means are not
+  adopted: "no change from the current default value of 0.92 is recommended".
+- **Summary disagrees with the chapter** (p. 4). The summary of findings for uninterrupted
+  flow says "PHF did not vary by geographic region, time of day, or metro area size" and that
+  the data "generally support the continued use of the existing HCM Default Values", which are
+  "0.88 (rural) and 0.92 (urban)". This contradicts the chapter's time-of-day trend and its
+  0.94 freeway recommendation.
+- **Freeway heavy vehicles** (Table 16, pp. 39–40). Default peak-period %HV by state and
+  population size, from HPMS. For areas over 250,000, state means run from 3% (Alaska, Hawaii)
+  to 14% (Arkansas, Indiana); for areas under 5,000 they run up to 36% (Nebraska). The HCM
+  defaults were 10% rural and 5% urban (p. 4). Heavy vehicles are those with "more than four
+  tires touching the pavement", which takes in trucks, buses and recreational vehicles (p. 35).
+- **Driver population** (pp. 7, 26). "In general, HCM analyses should assume a driver population
+  factor of 1.00", lower only for "sporting events or tourist routes". A 1997 Florida study put
+  the factor at 0.85 to 1.0, and the HCM 2000 uses 0.85 where "a significant portion of the
+  driver population consists of recreational drivers".
+
+Not read: heavy-vehicle sections other than Table 16, saturation-flow and pedestrian
 sections, and the appendixes. The table does not state whether "total intersection volume" is
 the peak-hour count; the volume bins sum to 2,507 observations while the time-period rows sum
 to 2,320.
