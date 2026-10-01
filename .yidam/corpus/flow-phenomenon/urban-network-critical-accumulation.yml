@@ -1,0 +1,61 @@
+class: flow-phenomenon
+label: Urban network congestion past a critical accumulation
+description: |
+  A district's road network as a whole moves the most traffic at one number of vehicles in
+  it. Below that number, more vehicles means more vehicle-km travelled; above it, more
+  vehicles means fewer, and the network is congested. [verified] Source:
+  [Loder et al. 2019](../../catalog/loder-2019-urban-network-traffic-capacity.md),
+  Introduction. The curve linking the two is the macroscopic fundamental diagram, and it is
+  "well-defined in roughly homogeneously congested networks" of under about 10 km². [verified]
+  No single queue shows it: it is the sum of many links' queues and spillbacks. [inference]
+
+  **How big, across cities.** In 107 regional networks of 41 cities, the critical point
+  averaged 653 vehicles per km² and capacity 12,236 vehicle-km per hour per km². [verified]
+  Congestion began at a mean network speed of 18.8 km/h. [verified] Source: Results, Fig. 2.
+  So a district can feel slow to a driver without being past its peak. [verified] Source:
+  Results.
+
+  **What sets it.** Road density, route redundancy, signal density and bus service explain
+  about 90% of the variation in the critical point between networks. [verified] The
+  elasticity of critical accumulation to lane-km per km² is 0.839 (95% CI 0.727–0.950).
+  [verified] Source: Results, Table 1. So doubling the lanes in a district less than doubles
+  the vehicles it can hold before congesting, a return that falls as roads are added.
+  [inference] The authors expected signals packed
+  closer and more bus-km to lower capacity, the buses acting as bottlenecks at stops and on
+  the move. [verified] Source: Results. Which fitted coefficient goes with which variable
+  could not be read from the table as obtained. [verified] Source: the catalog entry's
+  defects.
+
+  **What it does not settle.** The networks were compared at one time, so whether changing a
+  district's roads or signals moves its critical point as predicted is [open]. The data are
+  main-road loop detectors, mostly in Europe, with speeds scaled to a routing API. [verified]
+  For pedestrians, the authors note a trade-off: more intersections give walkers more right of
+  way, and concentrating cars on few routes spares other streets. [verified] Source: Results.
+  Whether keeping a district below its critical point, as a
+  [cordon charge](../control-scheme/cordon-congestion-charge.yml) or
+  [max-pressure signals](../control-scheme/max-pressure-signal-control.yml) aim to, costs or
+  helps people on foot is [open].
+properties:
+  scale: macroscopic
+  medium: vehicular
+links:
+  - target: ../demand-profile/weekday-pm-peak.yml
+    relationship: driven-by
+    claim_tag: inference
+  - target: signal-queue-discharge.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../vehicle-type/city-bus.yml
+    relationship: related-to
+    claim_tag: verified
+    source: loder-2019-urban-network-traffic-capacity
+  - target: ../control-scheme/cordon-congestion-charge.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../control-scheme/max-pressure-signal-control.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/loder-2019-urban-network-traffic-capacity.md
+    relationship: cites
+  - target: ../flow-phenomenon.ont.yml
+    relationship: instance-of
