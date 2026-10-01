@@ -1,0 +1,42 @@
+class: finding
+label: Bhagavathula et al. 2021 — night detection of a crossing mannequin stops improving above about 10 lux vertical at midblock and 14 lux horizontal at intersections, and older drivers detect about 60 m closer
+description: |
+  On a closed test road at night, 24 drivers pressed a button on first seeing a stationary
+  child-sized mannequin at a lit intersection or midblock crosswalk while driving at 56 km/h.
+  [verified] Raising the light level lengthened detection, but not beyond the medium level:
+  10 lux average vertical illuminance at midblock and 14 lux average horizontal illuminance at
+  the intersection. Above those levels there were no significant differences. [verified]
+  At the intersection, younger drivers (18–35) detected at a mean 192 m and older drivers
+  (65+) at 130 m without glare; with glare from an opposing vehicle's headlamps, 162 m and
+  102 m. [verified] Source: [Bhagavathula et al. 2021](../../catalog/bhagavathula-2021-ict.md)
+  pp. 29, 31, 40–42.
+  Glare at the lowest intersection level (8 lux) pulled mean detection below the 76.2 m stopping
+  sight distance in three of the four designs. [verified] An RRFB or flashing sign without
+  lighting gave the shortest detection distances of any midblock treatment, because neither
+  lights the pedestrian. [verified]
+  So the age gap is about 60 m either way, close to the 76 m the design assumes a driver needs
+  to stop. [inference] And the gain from light is front-loaded: most of what lighting does for
+  detection happens by 10–14 lux, so the payoff of brighter crossings is small. [inference]
+properties:
+  method: controlled-experiment
+  effect_value: 62.78
+  effect_unit: metres of mean detection distance lost by older (65+) against younger (18–35) drivers at a lit intersection without glare (192.39 − 129.61)
+  conditions: |
+    Virginia Smart Road, relatively clear weather, 12 younger and 12 older drivers in 2016 Ford
+    Explorers, repeated laps. The target was a stationary 1.2 m mannequin in gray scrubs, which
+    the authors expect to be detected later than an adult. No other traffic; signals off.
+    Lit levels only: 8–24 lux horizontal at the intersection, 2–20 lux vertical at midblock.
+    [verified] There is no unlit baseline, so the study does not measure lit against dark,
+    only more light against less. [verified] The per-condition means are plotted, not
+    tabulated, and were not read. [open]
+  standing: verified
+links:
+  - target: ../mechanism/darkness-detection-delay.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/bhagavathula-2021-ict.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
