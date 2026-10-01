@@ -3,7 +3,12 @@ label: Advanced stop line for motorized two-wheelers
 description: |
   A marked waiting area between the general stop line and the crosswalk at a signal, where
   riders of [motorized two-wheelers](../vehicle-type/motorized-two-wheeler.yml) wait on red in
-  front of the cars. It is the bicycle box applied to motorcycles and mopeds. [inference] In
+  front of the cars. It is the [bicycle box](../design-element/bicycle-box.yml) applied to
+  motorcycles and mopeds. [inference] For cyclists in Portland, video conflicts with
+  right-turning cars fell after boxes were installed, but no crashes were counted. [verified]
+  Source: [Dill, Monsere & McNeil 2010](../../catalog/dill-2010-bike-boxes-portland-draft.md)
+  Table 8. Motorcycles leave the line faster than bicycles and need no head start to clear a
+  turning car, so the cyclist result need not carry over. [inference] In
   Barcelona it is "a 4-meter grid painted immediately before the crosswalk, with vertical
   signalling". [verified] Source:
   [Santamariña-Rubio & Pérez 2021](../../catalog/santamarina-rubio-perez-2021-asl-methods.md)
@@ -40,6 +45,10 @@ links:
   - target: ../control-scheme/fixed-time-signal-control.yml
     relationship: communicates
     claim_tag: inference
+  - target: ../design-element/bicycle-box.yml
+    relationship: related-to
+  - target: ../../catalog/dill-2010-bike-boxes-portland-draft.md
+    relationship: cites
   - target: ../../catalog/santamarina-rubio-perez-2021-asl-methods.md
     relationship: cites
   - target: ../../catalog/malik-2023-delivery-riders.md
