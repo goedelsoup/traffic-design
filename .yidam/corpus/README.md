@@ -165,7 +165,8 @@ Sorted by: kind, then alphabetically.
 | [wales-20mph-restricted-roads-default.yml](design-standard/wales-20mph-restricted-roads-default.yml) | design-standard | Wales 20 mph default limit on restricted roads | 5 | 5v / 3i / 1o | 1v / 1i / 0o | 38 |
 | [bus-stop-bypass.yml](facility/bus-stop-bypass.yml) | facility | Bus stop bypass | 10 | 15v / 7i / 1o | — | 69 |
 | [four-leg-signalized-intersection.yml](facility/four-leg-signalized-intersection.yml) | facility | Four-leg signalized intersection | 6 | 0v / 2i / 0o | — | 24 |
-| [freeway-lane-drop.yml](facility/freeway-lane-drop.yml) | facility | Freeway lane drop | 3 | 1v / 3i / 0o | — | 23 |
+| [freeway-lane-drop.yml](facility/freeway-lane-drop.yml) | facility | Freeway lane drop | 5 | 2v / 4i / 1o | — | 33 |
+| [freeway-weaving-section.yml](facility/freeway-weaving-section.yml) | facility | Freeway weaving section | 6 | 10v / 5i / 1o | — | 51 |
 | [kerbside-bus-stop.yml](facility/kerbside-bus-stop.yml) | facility | Kerbside bus stop | 6 | 11v / 6i / 1o | 0v / 1i / 0o | 65 |
 | [local-street-traffic-circle.yml](facility/local-street-traffic-circle.yml) | facility | Local-street traffic circle | 3 | 7v / 3i / 1o | 0v / 1i / 0o | 38 |
 | [mini-roundabout.yml](facility/mini-roundabout.yml) | facility | Mini-roundabout | 7 | 11v / 9i / 1o | 1v / 1i / 0o | 60 |
