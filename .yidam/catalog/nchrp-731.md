@@ -18,7 +18,7 @@ University) and R. Retting (Sam Schwartz Engineering), *Guidelines for Timing Ye
 All-Red Intervals at Signalized Intersections*, NCHRP Report 731, Transportation Research
 Board, 2012. Authors are from the title page.
 
-**What was read:** Chapter 2 (background), the field-study chapter (pp.26–33), and the
+**What was read:** Chapter 2 (background), the field-study chapter (pp.23–33), and the
 references. The full-text copy is the third-party PDF listed above.
 - **Type I dilemma zone.** Gazis et al.'s kinematic zone, where neither stopping nor clearing
   is possible, arises when the change interval is too short. The report calls its traditional
@@ -39,6 +39,26 @@ references. The full-text copy is the third-party PDF listed above.
   lane's first-to-stop and last-to-go vehicles were coded. A stopping vehicle was excluded if
   it "Began braking prior to the onset of yellow". Brake-response time ran from yellow onset
   to the first frame with visible brake lights.
+- **Site selection and sample** (pp.23–24, Table 10).
+  - Regions: southeast Michigan, central Florida ("Orlando and The Villages area"), southern
+    California, and metropolitan Washington DC. "Behavioral data were collected at the 83
+    signalized intersection approaches between October 2009 and July 2010."
+  - "a full-factorial study design was neither practical nor feasible".
+  - No driver demographics were recorded. Instead, "several sites were selected near a major
+    Florida retirement community—The Villages—with the intent of having a larger sample of
+    elderly drivers". Others were chosen near theme parks and stadiums for "drivers unfamiliar
+    with the sites".
+  - Table 10 counts sites per category:
+
+  | factor | categories (sites) |
+  |---|---|
+  | state | MI 23, FL 20, CA 21, VA 11, MD 8 |
+  | speed limit | ≤40 mph 30; 45 mph 36; ≥50 mph 17 |
+  | area type | urban 6; suburban 70; rural 7 |
+  | yellow interval | ≤4.0 s 26; 4.1–4.5 s 29; 4.6–5.0 s 21; ≥5.1 s 7 |
+  | all-red | none 9; <1.0 s 29; 1.1–2.0 s 33; 2.1–3.0 s 10; >3.0 s 2 |
+  | grade | level (±3%) 78; down 2; up 3 |
+  | red-light camera | on approach 10; none 73 |
 - **Brake-response time and deceleration** (p.31, Table 12; first-to-stop vehicles).
 
   | | n | mean | SD | 15th | 50th | 85th |

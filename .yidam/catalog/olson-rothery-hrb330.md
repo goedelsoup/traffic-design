@@ -8,11 +8,16 @@ location:
   - kind: url
     value: https://onlinepubs.trb.org/Onlinepubs/hrbbulletin/330/330-005.pdf
     description: TRB online publications PDF (read)
+  - kind: url
+    value: https://onlinepubs.trb.org/Onlinepubs/hrbbulletin/330/330.pdf
+    description: the whole bulletin, 106 pages; front matter and contents read for the date
 ---
 
 P.L. Olson and R. Rothery (General Motors Research Laboratories), "Driver Response to Amber
-Phase of Traffic Signals." *Highway Research Board Bulletin* 330. The year is not printed in the
-text read.
+Phase of Traffic Signals." *Highway Research Board Bulletin* 330, "Driver Characteristics", Washington, D.C., 1962. The
+bulletin's front matter says it was "Presented at the 41st ANNUAL MEETING January 8-12, 1962".
+Its contents list "DRIVER RESPONSE TO AMBER PHASE OF TRAFFIC SIGNALS Paul L. Olson and Richard
+Rothery".
 
 **What was read:** the whole paper, with H.J. Klar's discussion.
 - **Setting.** Five intersections in 25, 40 and 55 mph zones, with about 300 usable

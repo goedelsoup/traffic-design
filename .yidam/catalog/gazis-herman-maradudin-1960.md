@@ -43,7 +43,18 @@ the OCR is garbled.
 - **Observations.**
   - Location: intersections within about fifteen miles of the GM Technical Center (Detroit
     area), with some in the Washington DC area and Los Angeles.
-  - The mean brake-reaction delay was 1.14 s.
+  - Sampling (p.127): "It was not our intention to make our data exhaustive". Table I is "a
+    sampling of the data obtained" at 16 intersections on Detroit-area arterials (Woodward,
+    Mound, Van Dyke, Chicago, the Mile roads and others). Speed limits run from 25 to 50 mph.
+    Observed ambers run from 2.7 to 6.8 s, mostly 3.4–4.5 s.
+  - Reaction time (p.128): the observer "would then arbitrarily choose a car" and timed amber
+    onset to brake light. "on the basis of 87 observations. The mean delay time was found to be
+    1.14 seconds."
+  - Red running (Table III) was counted "during rush hour traffic (4:30-6:00 P.M.)" on seven
+    approaches with ambers of 3.49–4.69 s. Between 0.1 and 1.2 cars per cycle ran the red, or
+    0.11–2.20% of cars.
+  - p.129: even assuming ½ g and a 0.75 s lag, "only four out of the 16 typical intersections
+    of Table I yield a dilemma zone smaller than one car-length".
   - p.130: "out of approximately 70 intersections studied, only one had an amber phase long
     enough to prevent an appreciable dilemma zone."
   - Also p.130: "in none of the observed cases did there appear to be any distinct possibility

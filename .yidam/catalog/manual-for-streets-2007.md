@@ -31,8 +31,19 @@ Thomas Telford Publishing, 2007.
   DMRB values may be appropriate.
 - §7.5.9: the 0.45 g figure is for a level road; a 10% gradient changes it by about 0.1 g.
 - §7.6.4: add 2.4 m to the SSD for the distance between the driver and the vehicle front.
-- §7.4 (speed-influencing features, with a box on research for MfS): improved forward
-  visibility and increased carriageway width were each found to correlate with higher vehicle
-  speeds, on links and at junctions (Figure 7.16). The full research is TRL Report 661.
+- §7.4 (speed-influencing features, with a box on research for MfS, printed p.88).
+  - "Research carried out in the preparation of MfS considered the influence of geometry on
+    vehicle speed and casualties in 20 residential and mixed-use areas in the UK."
+  - "Improved visibility and/or increased carriageway width were found to correlate with
+    increased vehicle speeds. Increased width for a given visibility, or vice versa, were found
+    to increase speed." This also held at junctions. The full research is TRL Report 661.
+  - Figure 7.16 plots fitted curves of speed against forward visibility (about 8–115 m), one
+    curve per carriageway width from 5 to 10 m. Values read from the rendered figure are
+    approximate. At 60 m visibility, the 85th-percentile speed is about 19 mph at 5 m width and
+    about 40 mph at 10 m. At about 115 m visibility it is about 27 and 55 mph. At 60 m, the
+    average speed runs from about 15 mph (5 m) to 30 mph (10 m), roughly 3 mph per metre of
+    width.
+  - The box does not say which other factors were controlled, and gives no sample counts
+    beyond the 20 areas.
 
 Not read: the rest of the manual, and TRL Reports 332 and 661 themselves.
