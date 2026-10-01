@@ -16,6 +16,14 @@ description: |
   unstable with lower maximum acceleration a, shorter safe time headway T and larger desired
   deceleration b. [verified] Source:
   [Treiber, Hennecke and Helbing](../../catalog/treiber-hennecke-helbing-2000.md).
+  Neither model needs a reaction delay to break down. In the
+  [Optimal Velocity Model](../model/optimal-velocity-model.yml) uniform flow is unstable once
+  the slope of the speed a driver wants against gap exceeds half the driver's sensitivity, with
+  no delay in the equation at all. [verified] Source:
+  [Bando et al. 2000](../../catalog/bando-2000-delay-of-vehicle-motion-ovm.md) §2. A follower
+  there still lags the leader by about a second. [verified] So a lag seen between real
+  vehicles does not show that reaction time drives the instability. [inference] Reaction time
+  may still add to it, but how much it does is [open].
   Which real driver traits set the critical density is [open]. Sugiyama's freeway critical
   density of about 25 veh/km cannot be compared with the ring densities, of 96 veh/km (22
   cars on 230 m) and 81–85 veh/km (21–22 cars on 260 m), because the rings ran at 30 km/h
@@ -40,5 +48,9 @@ links:
     relationship: cites
   - target: ../../catalog/treiber-hennecke-helbing-2000.md
     relationship: cites
+  - target: ../../catalog/bando-2000-delay-of-vehicle-motion-ovm.md
+    relationship: cites
+  - target: ../model/optimal-velocity-model.yml
+    relationship: related-to
   - target: ../mechanism.ont.yml
     relationship: instance-of
