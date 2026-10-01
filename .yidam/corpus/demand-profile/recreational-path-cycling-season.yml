@@ -1,0 +1,48 @@
+class: demand-profile
+label: Recreational path cycling across the week and season
+description: |
+  The daily cyclist volume on a path used mainly for leisure, from April to November. Its
+  defining feature is the reverse of a commuter route: the weekend is busier than the week,
+  and the summer far busier than spring and autumn. [verified] Source:
+  [Miranda-Moreno et al. 2013](../../catalog/miranda-moreno-2013-bicycle-patterns.md) §3.2,
+  Table 2. Compare the [commuter trail](summer-weekday-commuter-trail-cycling.yml), where
+  the working week dominates. [inference]
+  The sites are five suburban and rural paths on Quebec's Route Verte, counted hourly by
+  in-pavement loops in 2008–2011. They carried 112 to 359 cyclists on an average day.
+  [verified] Source: §2, Table 1, Table 5. The paper groups as "primarily recreational" only
+  sites with a very high weekend share. [verified] Source: §4.2. So these five are the
+  clearest cases, not a typical leisure path. [inference]
+  Across the week, the representative recreational profile runs 1.35 and 1.41 times the
+  average day on Saturday and Sunday, and 0.72 to 0.97 on weekdays. [verified] Source:
+  Table 3. A utilitarian profile is the mirror image: 0.71 and 0.66 at the weekend and 1.05 to
+  1.21 on weekdays. [verified] Source: Table 3. The five recreational sites' weekend-to-weekday ratios
+  averaged 1.97, against 0.65 for 15 utilitarian sites. [verified]
+  Source: Table 5. From the Table 3 factors the ratio comes out at about 1.6, not 1.97,
+  because that profile is drawn from a subset of sites. [inference]
+  Within the day, recreational weekdays look like weekends: one rise to a midday plateau and
+  a steep fall, with no commuting peaks. [verified] Source: Table 2. The ratio of morning to midday
+  cycling averaged 0.28 on recreational sites, against 1.97 on utilitarian ones. [verified]
+  Source: Table 5. The hourly factors in the copy read cannot be assigned to classes with
+  confidence; see the catalog entry. [verified]
+  The season swings hardest. On the Route Verte, July ran at 2.15 times the April–November
+  average and November at 0.14. [verified] Source: Table 4. That is about fifteen to one.
+  [inference] Utilitarian sites in Montreal went from 1.29 to 0.53, and in Vancouver from
+  1.30 to 1.04. [verified] Source: Table 4. The authors read this as recreational trips being
+  "more sensitive to cold weather". [verified] Source: §4.3.
+  For a design check this means a count on a leisure path depends on the day and month far
+  more than one on a commuter route. [inference] A weekday count in late autumn could
+  understate a summer Sunday many times over; how many times is not given, because the paper
+  does not combine day and month factors. [open] Whether the pattern holds for leisure paths
+  in a city, or in a warmer climate, is [open]. The counts were not corrected for loops
+  missing riders. [verified] Source: §2.2.
+properties:
+  period: daily
+links:
+  - target: ../road-user-type/cyclist.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: miranda-moreno-2013-bicycle-patterns
+  - target: ../../catalog/miranda-moreno-2013-bicycle-patterns.md
+    relationship: cites
+  - target: ../demand-profile.ont.yml
+    relationship: instance-of
