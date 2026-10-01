@@ -1,0 +1,33 @@
+class: model
+label: Single-file required-length relation
+description: |
+  Seyfried et al.'s fit of the length one walker occupies against walking speed in single
+  file. It gives speed as a function of density, and with it flow. It was fitted to five
+  laboratory cycles of 15 to 34 people in a 17.3 m ring. [verified] Source:
+  [Seyfried et al. 2005](../../catalog/seyfried-2005.md).
+  Extended to two dimensions with a lateral width c(v) = 0.46 + βv, it reproduces the shape of
+  Weidmann's diagram for 1–5 persons/m², for any β from 0.05 to 0.3 s. The authors call the
+  ends of that range unrealistic, so β is not determined. [verified] It is therefore a check on
+  the speed–density relation's shape, not a calibrated planning tool. [inference]
+properties:
+  model_family: analytical-procedure
+  formulation: |
+    d = 1/ρ = 0.36 + 1.06 v, with d in m, ρ in persons per metre of line and v in m/s, valid
+    for 0.1 < v < 1.0 m/s. [verified] Hence v(ρ) = (1/ρ − 0.36)/1.06, and line flow is ρ·v.
+    [inference] Two-dimensional density is ρ_2d = ρ_1d / c(v), with c(v) = 0.46 + βv.
+    [verified]
+links:
+  - target: ../mechanism/density-limits-walking-speed.yml
+    relationship: represents
+  - target: ../performance-measure/pedestrian-density.yml
+    relationship: predicts
+    claim_tag: inference
+  - target: ../human-factor/walking-speed.yml
+    relationship: parameterized-by
+  - target: ../finding/seyfried-2005-single-file-speed-density.yml
+    relationship: validated-by
+    claim_tag: inference
+  - target: ../../catalog/seyfried-2005.md
+    relationship: cites
+  - target: ../model.ont.yml
+    relationship: instance-of

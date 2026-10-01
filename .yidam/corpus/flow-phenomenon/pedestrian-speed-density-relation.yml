@@ -1,0 +1,30 @@
+class: flow-phenomenon
+label: Pedestrian fundamental diagram
+description: |
+  The aggregate relation between crowd density and mean walking speed, or, multiplied
+  together, specific flow. Each walker only keeps a gap, yet the crowd shows a flow that rises
+  with density and then saturates. [inference]
+  Its shape is contested above about 1.8 persons/m².
+  - Handbook diagrams (SFPE, Weidmann) put the flow maximum at about 1.8 m⁻².
+  - Diagrams built only from unidirectional streams (Hankin–Wright in the London Underground,
+    Mori–Tsukaguchi in Osaka) and Predtechenskii–Milinskii put it at much higher density.
+
+  [verified] Source: [Seyfried et al. 2009](../../catalog/seyfried-2009.md). Weidmann's
+  combination mixes uni- and bidirectional data. [verified] Source:
+  [Seyfried et al. 2005](../../catalog/seyfried-2005.md). Which shape governs a unidirectional
+  egress, and so what capacity a width delivers, is [open].
+properties:
+  scale: macroscopic
+  medium: pedestrian
+links:
+  - target: ../behavior/crowd-spacing.yml
+    relationship: emerges-from
+  - target: ../demand-profile/evacuation-surge.yml
+    relationship: driven-by
+    claim_tag: inference
+  - target: ../../catalog/seyfried-2009.md
+    relationship: cites
+  - target: ../../catalog/seyfried-2005.md
+    relationship: cites
+  - target: ../flow-phenomenon.ont.yml
+    relationship: instance-of

@@ -1,0 +1,15 @@
+class: jurisdiction
+label: Germany
+description: |
+  Germany, where the Jülich and Wuppertal laboratory experiments on pedestrian flow were run.
+  [verified] Source: [Seyfried et al. 2009](../../catalog/seyfried-2009.md). No German design
+  standard is held. Tagging a laboratory result with Germany records where the subjects came
+  from, not a rule that applies there. [inference]
+properties:
+  level: national
+  drives_on: right
+links:
+  - target: ../../catalog/seyfried-2009.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of
