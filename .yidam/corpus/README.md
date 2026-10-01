@@ -302,6 +302,7 @@ Sorted by: kind, then alphabetically.
 | [emergency-vehicle-right-of-way-conflict.yml](interaction/emergency-vehicle-right-of-way-conflict.yml) | interaction | Emergency vehicle right-of-way conflict | 8 | 7v / 4i / 1o | 0v / 2i / 0o | 50 |
 | [entry-circulating-merge-conflict.yml](interaction/entry-circulating-merge-conflict.yml) | interaction | Entry–circulating merge conflict | 6 | 3v / 2i / 1o | — | 29 |
 | [far-side-turn-opposing-through-conflict.yml](interaction/far-side-turn-opposing-through-conflict.yml) | interaction | Far-side turner meets an oncoming vehicle going straight on | 10 | 10v / 12i / 2o | 1v / 1i / 0o | 80 |
+| [lane-change-sideswipe-conflict.yml](interaction/lane-change-sideswipe-conflict.yml) | interaction | Lane changer meets a vehicle going ahead in the target lane | 8 | 10v / 11i / 3o | 1v / 1i / 0o | 75 |
 | [motor-vehicle-overtaking-cyclist.yml](interaction/motor-vehicle-overtaking-cyclist.yml) | interaction | Motor vehicle overtaking a cyclist | 5 | 5v / 2i / 1o | — | 35 |
 | [multiple-threat-conflict.yml](interaction/multiple-threat-conflict.yml) | interaction | Multiple-threat conflict | 4 | 1v / 2i / 0o | — | 24 |
 | [private-drive-vehicle-pedestrian-conflict.yml](interaction/private-drive-vehicle-pedestrian-conflict.yml) | interaction | Private drive vehicle–pedestrian conflict | 10 | 10v / 13i / 1o | — | 69 |
@@ -336,7 +337,7 @@ Sorted by: kind, then alphabetically.
 | [escalator-boarding.yml](maneuver/escalator-boarding.yml) | maneuver | Boarding an escalator | 3 | 8v / 7i / 3o | — | 45 |
 | [far-side-turn-across-oncoming.yml](maneuver/far-side-turn-across-oncoming.yml) | maneuver | Far-side turn across oncoming traffic | 6 | 8v / 6i / 2o | 1v / 1i / 0o | 58 |
 | [filtering-past-stationary-traffic.yml](maneuver/filtering-past-stationary-traffic.yml) | maneuver | Filtering past stationary traffic | 12 | 13v / 8i / 2o | 2v / 3i / 0o | 83 |
-| [freeway-lane-change.yml](maneuver/freeway-lane-change.yml) | maneuver | Freeway lane change | 5 | 7v / 6i / 2o | 2v / 1i / 0o | 47 |
+| [freeway-lane-change.yml](maneuver/freeway-lane-change.yml) | maneuver | Freeway lane change | 7 | 9v / 6i / 2o | 2v / 1i / 0o | 60 |
 | [moving-off-from-rest.yml](maneuver/moving-off-from-rest.yml) | maneuver | Moving off from rest | 13 | 10v / 13i / 2o | 1v / 1i / 0o | 77 |
 | [overtake-cyclist.yml](maneuver/overtake-cyclist.yml) | maneuver | Overtake a cyclist | 4 | 3v / 1i / 0o | — | 21 |
 | [proceed-through-on-yellow.yml](maneuver/proceed-through-on-yellow.yml) | maneuver | Proceeding through on yellow | 6 | 2v / 1i / 0o | — | 24 |

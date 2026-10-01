@@ -27,6 +27,15 @@ description: |
   [inference] Lane changes are among the triggers that start a
   [stop-and-go wave](../flow-phenomenon/stop-and-go-wave.yml) on a real road. [inference]
   How much of the Milan congestion they caused is not measured. [open]
+
+  **When it goes wrong.** In Great Britain, 2021–2025, police recorded 6,216 injury
+  collisions between exactly two vehicles in which one was changing lane and the other going
+  ahead from the same direction. Motorways held 1,429 of them, and in 557 of those the
+  changer was a goods vehicle over 3.5 tonnes or of unknown weight. [verified] Source:
+  [STATS19, lane-change collisions](../../catalog/dft-stats19-2021-2025-lane-change-collisions.md).
+  See [lane changer meets a vehicle going ahead](../interaction/lane-change-sideswipe-conflict.yml).
+  The data count crashes, not lane changes, so they say nothing of risk per lane change.
+  [verified] Source: the catalog entry's defects.
 properties:
   maneuver_kind: lane-change
 links:
@@ -42,6 +51,10 @@ links:
     relationship: enabled-by
     claim_tag: inference
   - target: ../../catalog/chaudhari-treiber-okhrin-2025-mitra.md
+    relationship: cites
+  - target: ../interaction/lane-change-sideswipe-conflict.yml
+    relationship: related-to
+  - target: ../../catalog/dft-stats19-2021-2025-lane-change-collisions.md
     relationship: cites
   - target: ../maneuver.ont.yml
     relationship: instance-of
