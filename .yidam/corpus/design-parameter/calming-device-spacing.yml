@@ -10,6 +10,11 @@ description: |
   "to keep 85th percentile operating speed between 25 and 30 mph". [verified] Source:
   [FHWA ePrimer](../../catalog/fhwa-traffic-calming-eprimer.md). The streets in Ewing's
   appendix range from 218 to 1,410 ft (about 66 to 430 m). [verified]
+  From single-hump speed profiles, Smith et al. derived 220–285 ft (about 67–87 m) for 25 mph
+  temporary humps in Iowa. This assumes each hump in a series is driven like the lone one.
+  [verified] Source: [Smith et al. 2002](../../catalog/smith-2002-iowa.md). In York, the peak
+  speed between measures came at 55–64% of the separation. [verified] Source:
+  [Barbosa 1995](../../catalog/barbosa-1995.md).
 properties:
   symbol: s
   unit: m
@@ -19,9 +24,15 @@ properties:
 links:
   - target: ../design-element/raised-crosswalk.yml
     relationship: parameter-of
+  - target: ../design-element/speed-hump.yml
+    relationship: parameter-of
   - target: ../../catalog/ewing-1999.md
     relationship: cites
   - target: ../../catalog/fhwa-traffic-calming-eprimer.md
+    relationship: cites
+  - target: ../../catalog/smith-2002-iowa.md
+    relationship: cites
+  - target: ../../catalog/barbosa-1995.md
     relationship: cites
   - target: ../design-parameter.ont.yml
     relationship: instance-of
