@@ -1,0 +1,61 @@
+class: finding
+label: Fitzpatrick and Park 2010 — Tucson HAWK beacons went with about a third of the expected pedestrian crashes
+description: |
+  At 21 Tucson intersections where a HAWK (pedestrian hybrid beacon) was installed, an empirical
+  Bayes before-after study found 4 pedestrian crashes in the after period against 12.83
+  predicted without the beacon: an index of effectiveness of 0.309 (se 0.156), a 69% reduction,
+  significant at 95%. [verified] Total crashes gave 0.812 (se 0.047) and severe crashes 0.870
+  (se 0.084, not significant). [verified] Source:
+  [FHWA-HRT-10-042](../../catalog/fitzpatrick-park-2010.md) Table 14, p. 37.
+  On the narrower intersection-related crash set the figures were 0.351 for pedestrian crashes
+  (2 observed against 5.51), 0.712 for total and 0.849 for severe. [verified] Source: Table 15,
+  p. 38. The headline "29 percent reduction in total crashes" and "69 percent reduction in
+  pedestrian crashes" therefore come from two different crash sets. [verified] Source: abstract
+  and pp. 39, 41–42. The authors chose each set on argument, not on fit: a beacon may draw
+  crossings from beyond the intersection, so the wider set suits pedestrian crashes. [verified]
+  Source: p. 39.
+  A rough 95% interval on the pedestrian index, 0.309 ± 1.96 × 0.156, runs from about 0.00 to
+  0.62. [inference] The study cannot tell a two-thirds cut from a two-fifths one.
+  [inference]
+  The rear-end share of crashes at the beacon sites was 60% before and 59% after. [verified]
+  Source: Table 5, p. 19. So stopping drivers for a red did not shift the crash mix toward
+  rear-end collisions. [inference] The authors suggest following drivers can see the red
+  without seeing the pedestrian hidden by the stopped car. [verified] Source: p. 43.
+  NCHRP Research Report 841 later estimated 0.244 for beacons with advance markings, about 90%
+  of them in Tucson. [verified] Source: [that finding](nchrp-841-phb-pedestrian-crashes.yml).
+  The two studies probably share sites and crash years, so their agreement is not independent
+  replication. [inference]
+properties:
+  method: before-after
+  effect_value: 0.309
+  effect_unit: EB index of effectiveness, pedestrian crashes, intersecting-street-name crash set (after/expected)
+  conditions: |
+    21 HAWK sites in Tucson, Arizona, each at a minor intersection or
+    major driveway with a STOP-controlled minor approach. Major roads had four (13) or six (8)
+    lanes, speed limits of 30–40 mi/h, about 39,800 vehicles and about 405 pedestrians a day.
+    [verified] Reference group: 102 unsignalized intersections within about 2 mi. Before
+    period 36 months; after periods 19.5–36 months, ending December 2007. [verified] Source:
+    pp. 9–12, Tables 2 and 3.
+    The sites were chosen for the beacon because they had more crashes: their intersection-related
+    rate before installation was 0.341 per million entering vehicles and pedestrians, against
+    0.166 at the reference intersections. [verified] Source: p. 16. EB corrects for the
+    regression to the mean this invites, if the reference SPF fits. [inference]
+    These HAWKs sit at STOP-controlled side streets; the 2009 MUTCD guidance would place a
+    pedestrian hybrid beacon at least 100 ft from one. [verified] Source: p. 4. How well the
+    result transfers to midblock beacons is [open].
+  standing: verified
+links:
+  - target: ../mechanism/red-indication-compels-yielding.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../performance-measure/pedestrian-vehicle-crash-frequency.yml
+    relationship: quantifies
+  - target: ../facility/uncontrolled-pedestrian-crossing.yml
+    relationship: observed-at
+    claim_tag: inference
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/fitzpatrick-park-2010.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
