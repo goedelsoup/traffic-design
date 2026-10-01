@@ -11,11 +11,20 @@ description: |
   marked sites, and more of the young and old on multilane roads. [verified]
   So marking concentrates crossings where drivers are not compelled to stop. Whether that is
   safe depends on how many lanes a pedestrian must cross past a yielding driver. [inference]
+  Away from intersections, the markings "legally establish the crosswalk", under the 2009
+  MUTCD. [verified] Source: [MUTCD 2009](../../catalog/mutcd-2009.md) §3B.18 ¶03. That manual
+  advises against new marked crosswalks alone only where a speed limit above 40 mph meets four
+  or more lanes and ADT of 12,000 or more (15,000 with a median). [verified] Source: §3B.18 ¶09. That is narrower
+  than the study's findings; see
+  [that guidance](../design-standard/mutcd-2009-marked-crosswalk-at-uncontrolled-location.yml).
+  [inference]
 properties:
   element_kind: crossing-treatment
   primary_function: delineate the pedestrian crossing path
 links:
   - target: ../../catalog/zegeer-2005.md
+    relationship: cites
+  - target: ../../catalog/mutcd-2009.md
     relationship: cites
   - target: ../design-element.ont.yml
     relationship: instance-of
