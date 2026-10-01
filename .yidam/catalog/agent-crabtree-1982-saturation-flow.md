@@ -10,7 +10,7 @@ location:
     description: Wayback copy of the UKnowledge PDF, as read (the live link is behind a bot challenge)
   - kind: url
     value: https://doi.org/10.13023/ktc.rr.1982.08
-    description: DOI
+    description: DOI (registered with DataCite, which confirms authors, title and year)
 ---
 
 K. R. Agent and J. D. Crabtree, *Analysis of Saturation Flow at Signalized Intersections*.
