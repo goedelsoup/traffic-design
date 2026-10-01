@@ -8,6 +8,13 @@ description: |
   [Manual for Streets](../../catalog/manual-for-streets-2007.md) Figure 7.16.
   It is a safety and place measure, not an efficiency one: lower is better up to the speed the
   street is meant to carry. Below that, a further reduction buys little. [inference]
+  On rural roads it varies along the alignment, not just between streets. On Chinese two-lane
+  secondary highways, small-car 85th percentile speed was 89 km/h on tangents and 64 km/h in
+  200 m radius curves. [verified] Source:
+  [Hu et al. 2024](../../catalog/hu-2024-curve-radius-operating-speed.md) Tables 4–5. See
+  [horizontal curve radius](../design-parameter/horizontal-curve-radius.yml). So a single
+  operating speed for a route hides the drop a tight curve demands, and the size of that drop
+  is what curve warning devices act on. [inference]
 properties:
   measure_family: speed
   unit: km/h
@@ -16,6 +23,10 @@ links:
   - target: ../flow-phenomenon/free-flow-speed-distribution.yml
     relationship: measures
   - target: ../../catalog/manual-for-streets-2007.md
+    relationship: cites
+  - target: ../design-parameter/horizontal-curve-radius.yml
+    relationship: related-to
+  - target: ../../catalog/hu-2024-curve-radius-operating-speed.md
     relationship: cites
   - target: ../performance-measure.ont.yml
     relationship: instance-of

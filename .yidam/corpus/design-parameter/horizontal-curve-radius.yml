@@ -1,0 +1,43 @@
+class: design-parameter
+label: Horizontal curve radius
+description: |
+  The radius of a bend in a road's plan alignment. [inference] The smaller it is, the more a
+  driver must slow to take it, so it sets [operating speed](../performance-measure/operating-speed.yml)
+  through the curve and the speed change demanded on the approach. [inference]
+  On two-lane secondary highways in two Chinese provinces, with free-flowing traffic,
+  85th percentile curve speed fitted V85 = 13.060 R^0.3 for small cars and V85 = 5.472 R^0.397
+  for large cars, with speed in km/h and radius in m. [verified] Each fit rests on seven radii
+  from 200 to 650 m. [verified] Source:
+  [Hu et al. 2024](../../catalog/hu-2024-curve-radius-operating-speed.md) Tables 5–6 and
+  Eqs. (7)–(8). By the small-car fit, halving the radius from 400 to 200 m lowers V85 from
+  about 79 to 64 km/h. [inference]
+  The authors set a critical radius of 600 m for small cars and 550 m for large cars, where
+  the fitted curve speed equals the tangent V85, and hold that beyond it drivers treat the
+  curve as straight. [verified] Source: §3.5 and §5. Their own check data do not show a
+  plateau, though: small-car V85 was 91 and 93 km/h at 700 and 800 m, above the 89 km/h tangent
+  value. [verified] Source: Tables 4 and 7. So the threshold marks where the fit crosses one
+  pooled tangent speed, not where radius stops mattering. [inference] The results are stated
+  to apply only to secondary roads in plain areas. [verified]
+  The speed change a curve demands also bears on crashes. On 51 US rural two-lane curves,
+  quarterly crashes rose with the difference between the posted and the advisory speed, by a
+  coefficient of 0.0432 per mph. [verified] Source:
+  [Hallmark et al. 2015](../../catalog/hallmark-2015-dsfs-rural-curves.md) Table 2. Read as a
+  log-linear model, that is about 54% more crashes for a 10 mph difference. [inference]
+  Whether a larger radius lowers crashes by the same route, through a smaller speed change,
+  was not tested by either source. [open]
+properties:
+  symbol: R
+  unit: m
+  quantity_kind: radius
+links:
+  - target: ../performance-measure/operating-speed.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../control-device/dynamic-speed-feedback-sign.yml
+    relationship: related-to
+  - target: ../../catalog/hu-2024-curve-radius-operating-speed.md
+    relationship: cites
+  - target: ../../catalog/hallmark-2015-dsfs-rural-curves.md
+    relationship: cites
+  - target: ../design-parameter.ont.yml
+    relationship: instance-of
