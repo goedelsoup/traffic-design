@@ -1,0 +1,45 @@
+class: demand-profile
+label: Saturday midday peak
+description: |
+  The weekend's busiest motor traffic, which comes around midday rather than at commuting
+  times, and is made of cars rather than goods vehicles. [inference] It matters to design
+  because it falls when shopping streets hold the most people on foot, which the weekday
+  peaks do not. [inference]
+  On all roads in Great Britain in 2025, the hourly traffic index on Saturday peaked at 186.2
+  at 12:00–13:00 and stayed above 166 from 10:00 to 15:00. At 08:00–09:00 it was 100.9.
+  [verified] Source:
+  [DfT TRA0307](../../catalog/dft-tra0307-tra0308-traffic-by-hour-and-day.md), 2025. The
+  Tuesday peaks were 195.9 at 08:00–09:00 and 209.8 at 16:00–17:00. [verified] So the Saturday
+  peak hour carries about nine-tenths of the weekday's busiest hour, at a time when weekday
+  traffic is lower, 149.4 on Tuesday. [inference] Sunday peaks at the same hour, at 176.3.
+  [verified]
+  The mix differs. Cars and taxis reached 198.1 on Saturday at 12:00–13:00, against 213.7 on
+  Tuesday at 17:00–18:00, while heavy goods vehicles were at 75.3 on Saturday at 12:00–13:00
+  against 219.0 on Tuesday. [verified] Source: TRA0308, 2025. So the Saturday peak is nearly
+  a weekday car peak with few lorries. [inference] In 2019 the Saturday 12:00–13:00 index was
+  180.3. [verified] So the pattern predates any post-pandemic shift. [inference]
+  It coincides with the walking peak on shopping streets, which on chain-retail streets came
+  on Saturday at 13:05. [verified] Source:
+  [Philp et al. 2022](../../catalog/philp-2022-footfall-archetypes.md) Table 2; see
+  [high-street footfall](../demand-profile/high-street-retail-footfall.yml). So a crossing
+  timed for the weekday car peaks can meet its heaviest pedestrian load and a near-peak car
+  load together on Saturday. [inference]
+  The indices are national averages over all road types, and the base appears to be the
+  average hour of the year. [inference] What the profile looks like on a single urban street,
+  and in counts per hour, is [open].
+properties:
+  period: peak-hour
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: composed-of
+  - target: ../demand-profile/high-street-retail-footfall.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../demand-profile/weekday-pm-peak.yml
+    relationship: related-to
+  - target: ../../catalog/philp-2022-footfall-archetypes.md
+    relationship: cites
+  - target: ../../catalog/dft-tra0307-tra0308-traffic-by-hour-and-day.md
+    relationship: cites
+  - target: ../demand-profile.ont.yml
+    relationship: instance-of
