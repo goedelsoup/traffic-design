@@ -27,6 +27,7 @@ Sorted by: kind, then alphabetically.
 | [driver-phone-use.yml](behavior/driver-phone-use.yml) | behavior | Driver phone use while driving | 3 | 10v / 4i / 2o | 1v / 0i / 0o | 41 |
 | [driver-yielding.yml](behavior/driver-yielding.yml) | behavior | Driver yielding to pedestrians | 5 | 4v / 3i / 0o | — | 31 |
 | [e-bike-red-light-running.yml](behavior/e-bike-red-light-running.yml) | behavior | E-bike rider running a red light | 4 | 9v / 9i / 5o | 0v / 2i / 0o | 62 |
+| [footway-cycling.yml](behavior/footway-cycling.yml) | behavior | Cycling on the footway | 9 | 17v / 8i / 3o | — | 68 |
 | [gap-acceptance.yml](behavior/gap-acceptance.yml) | behavior | Gap acceptance at a yield-controlled entry | 6 | 10v / 4i / 0o | — | 50 |
 | [micromobility-route-choice.yml](behavior/micromobility-route-choice.yml) | behavior | Micromobility route choice | 4 | 6v / 3i / 1o | 0v / 1i / 0o | 34 |
 | [passing-clearance-choice.yml](behavior/passing-clearance-choice.yml) | behavior | Passing-clearance choice | 5 | 4v / 2i / 1o | — | 30 |
@@ -105,7 +106,7 @@ Sorted by: kind, then alphabetically.
 | [corner-curb.yml](design-element/corner-curb.yml) | design-element | Corner kerb return | 3 | 0v / 2i / 0o | — | 16 |
 | [cycle-track.yml](design-element/cycle-track.yml) | design-element | Cycle track | 5 | 6v / 4i / 2o | — | 43 |
 | [egress-stair.yml](design-element/egress-stair.yml) | design-element | Egress stair | 4 | 4v / 4i / 1o | — | 31 |
-| [footway.yml](design-element/footway.yml) | design-element | Footway (sidewalk) | 5 | 3v / 4i / 0o | — | 34 |
+| [footway.yml](design-element/footway.yml) | design-element | Footway (sidewalk) | 7 | 5v / 5i / 0o | — | 46 |
 | [marked-crosswalk.yml](design-element/marked-crosswalk.yml) | design-element | Marked crosswalk | 5 | 8v / 4i / 0o | — | 45 |
 | [median-refuge-island.yml](design-element/median-refuge-island.yml) | design-element | Median refuge island | 4 | 3v / 3i / 0o | — | 30 |
 | [on-street-parking-lane.yml](design-element/on-street-parking-lane.yml) | design-element | On-street parking lane | 2 | 3v / 4i / 1o | — | 24 |
