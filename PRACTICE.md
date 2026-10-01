@@ -15,12 +15,12 @@ Reads: the git history (authored commits only — merges and `regen:` commits ar
 |---|---|---|---|---|---|
 | `e7bc97f` | 2026-09-30 | 1 | 0.0% | 0.0% | kuten `inquiry` declared, no profile vendored |
 | `c0109d3` | 2026-10-01 | 10 | 10.0% | 0.0% | phases diverges · vocabulary ok |
-| `6f54dd3` | 2026-10-01 | 19 | 10.5% | 0.0% | phases diverges · vocabulary ok |
+| `6835e8d` | 2026-10-01 | 20 | 10.0% | 0.0% | phases diverges · vocabulary ok |
 | `e12ddf8` | 2026-10-01 | 29 | 10.3% | 0.0% | phases diverges · vocabulary ok |
-| `f97ad8e` | 2026-10-01 | 38 | 10.5% | 0.0% | phases diverges · vocabulary ok |
+| `89346a7` | 2026-10-01 | 39 | 10.3% | 0.0% | phases diverges · vocabulary ok |
 | `68e1a34` | 2026-10-01 | 48 | 12.5% | 0.0% | phases ok · vocabulary ok |
-| `1465486` | 2026-10-01 | 57 | 14.0% | 0.0% | phases ok · vocabulary ok |
-| `2cde5af` | 2026-10-01 | 67 | 13.4% | 0.0% | phases ok · vocabulary ok |
+| `9013e66` | 2026-10-01 | 58 | 13.8% | 0.0% | phases ok · vocabulary ok |
+| `aa70bde` | 2026-10-01 | 68 | 13.2% | 0.0% | phases ok · vocabulary ok |
 
 The population is authored commits: merges and `regen:` commits are outside it, so the commit that carries this document is never counted by it. A `diverges` reading is a question for a person, not a defect — a kuten binds nobody. `yidam kuten check` reads today's corpus in full, including the corpus-state metrics no historical point can reconstruct.
 <!-- /REGEN -->
