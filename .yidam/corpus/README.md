@@ -155,7 +155,7 @@ Sorted by: kind, then alphabetically.
 | [fyhri-2017-seasonal-cyclist-overlooks.yml](finding/fyhri-2017-seasonal-cyclist-overlooks.yml) | finding | Fyhri et al. 2017 — Oslo cyclists report fewer overlooks by drivers as the season fills up | 4 | 12v / 1i / 0o | 0v / 0i / 1o | 50 |
 | [gazis-1960-amber-observations.yml](finding/gazis-1960-amber-observations.yml) | finding | Gazis et al. 1960 — almost every observed amber left a dilemma zone | 5 | 4v / 3i / 0o | 0v / 2i / 0o | 45 |
 | [hayat-2025-i24-single-vehicle-wave-damping.yml](finding/hayat-2025-i24-single-vehicle-wave-damping.yml) | finding | Hayat et al. 2025 — one controlled car in one lane of a four-lane freeway halved speed variance behind it | 5 | 5v / 3i / 0o | 0v / 1i / 0o | 38 |
-| [helbing-2000-exit-clogging-simulation.yml](finding/helbing-2000-exit-clogging-simulation.yml) | finding | Helbing et al. 2000 — simulated crowds clog an exit when they rush | 5 | 8v / 3i / 1o | 0v / 1i / 0o | 49 |
+| [helbing-2000-exit-clogging-simulation.yml](finding/helbing-2000-exit-clogging-simulation.yml) | finding | Helbing et al. 2000 — simulated crowds clog an exit when they rush | 6 | 10v / 4i / 0o | 0v / 1i / 0o | 57 |
 | [hrt-18-044-lpi-crash-reduction.yml](finding/hrt-18-044-lpi-crash-reduction.yml) | finding | FHWA-HRT-18-044 — LPIs cut pedestrian crashes by about 13% across three cities | 7 | 5v / 1i / 0o | 0v / 2i / 0o | 42 |
 | [hsu-2026-heat-pedestrian-severe-crashes.yml](finding/hsu-2026-heat-pedestrian-severe-crashes.yml) | finding | Extreme heat and severe pedestrian crashes in California (Hsu et al. 2026) | 4 | 7v / 3i / 0o | 0v / 1i / 0o | 40 |
 | [hu-2023-front-end-height-fatality.yml](finding/hu-2023-front-end-height-fatality.yml) | finding | Hu, Monfort and Cicchino — tall front ends raise pedestrian fatality risk by about 45% | 4 | 3v / 2i / 0o | — | 35 |
@@ -217,6 +217,7 @@ Sorted by: kind, then alphabetically.
 | [bottleneck-capacity-drop.yml](flow-phenomenon/bottleneck-capacity-drop.yml) | flow-phenomenon | Bottleneck capacity drop | 5 | 6v / 4i / 1o | 0v / 1i / 0o | 44 |
 | [crossing-flow-stripe-formation.yml](flow-phenomenon/crossing-flow-stripe-formation.yml) | flow-phenomenon | Stripe formation in crossing pedestrian flows | 3 | 8v / 3i / 1o | 0v / 1i / 0o | 36 |
 | [crowd-turbulence.yml](flow-phenomenon/crowd-turbulence.yml) | flow-phenomenon | Crowd turbulence | 3 | 12v / 4i / 1o | 0v / 1i / 0o | 42 |
+| [faster-is-slower-at-exit.yml](flow-phenomenon/faster-is-slower-at-exit.yml) | flow-phenomenon | Faster-is-slower at an exit | 5 | 8v / 3i / 1o | 0v / 2i / 0o | 42 |
 | [free-flow-speed-distribution.yml](flow-phenomenon/free-flow-speed-distribution.yml) | flow-phenomenon | Free-flow speed distribution on a street | 2 | 0v / 2i / 1o | — | 17 |
 | [pedestrian-counterflow-lanes.yml](flow-phenomenon/pedestrian-counterflow-lanes.yml) | flow-phenomenon | Lane formation and capacity loss in pedestrian counterflow | 5 | 15v / 7i / 3o | 0v / 1i / 0o | 70 |
 | [pedestrian-merge-congestion.yml](flow-phenomenon/pedestrian-merge-congestion.yml) | flow-phenomenon | Congestion before a pedestrian merge | 4 | 11v / 7i / 2o | 0v / 1i / 0o | 53 |

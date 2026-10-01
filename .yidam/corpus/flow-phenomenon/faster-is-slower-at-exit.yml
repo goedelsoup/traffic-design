@@ -1,0 +1,42 @@
+class: flow-phenomenon
+label: Faster-is-slower at an exit
+description: |
+  When people pressing to get through a narrow exit push harder, the exit can pass them more
+  slowly, not faster. [inference] The effect was first a simulation result: in
+  [Helbing et al. 2000](../finding/helbing-2000-exit-clogging-simulation.yml) a 1 m exit
+  clogged with arch-like blockings once desired speed passed about 1.5 m/s. [verified]
+  In a later experiment with people, ninety-five volunteers left a room through a 69 cm door
+  under three rules, from avoiding all contact to allowing soft pushing. The mean time
+  between successive exits rose as competitiveness rose, so the flow fell. [verified]
+  Source: [Pastor et al. 2015](../../catalog/pastor-2015-faster-is-slower.md) pp.5–6,
+  Fig. 1. With pushing allowed, people packed more densely in front of the door and left in
+  clusters. [verified] Source: p.6. That is normal
+  [crowd spacing](../behavior/crowd-spacing.yml) giving way under pressure. [inference]
+  What changes most is not the typical gap but the long ones. The mean gap was "only mildly
+  altered", while the tail of long gaps fattened: its power-law exponent fell from 6.8 with
+  no contact to 4.2 with soft pushing. [verified] Source: p.6, Fig. 1B. In a granular
+  analogue, a stronger push made grains flow faster between clogs but made each clog last
+  longer, and the second effect won. [verified] Source: pp.7–8. So the hazard of a pushing
+  crowd at an exit is the occasional long stoppage, not a uniformly slower flow. [inference]
+  The human test was mild. Approach speeds ranged from 0.41 to 0.72 m/s, about half the
+  simulated threshold, and nobody was under threat. [verified] Source: Fig. 1D. How large the
+  flow loss is cannot be read from the text, since the means are given only in a plot.
+  [verified] Whether the effect grows, saturates or reverses under the stronger pushing of a
+  real emergency is [open] in the sources read. The authors suggest an obstacle in front of
+  the exit might relieve the pressure, but did not test it. [verified] Source: pp.8–9.
+properties:
+  scale: macroscopic
+  medium: pedestrian
+links:
+  - target: ../behavior/crowd-spacing.yml
+    relationship: emerges-from
+    claim_tag: inference
+  - target: ../demand-profile/evacuation-surge.yml
+    relationship: driven-by
+    claim_tag: inference
+  - target: ../finding/helbing-2000-exit-clogging-simulation.yml
+    relationship: related-to
+  - target: ../../catalog/pastor-2015-faster-is-slower.md
+    relationship: cites
+  - target: ../flow-phenomenon.ont.yml
+    relationship: instance-of
