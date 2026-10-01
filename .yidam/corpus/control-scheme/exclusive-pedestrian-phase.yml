@@ -37,8 +37,16 @@ description: |
   **What it does to behaviour.** The longer red is expected to tempt pedestrians to cross
   against it. The instruction says pedestrians are "much more likely to disobey the red
   display during the vehicle phases when vehicle flows are light". [verified] Source: §4.
-  It gives no data for that. [verified] So the scheme suits places where heavy vehicle flows
-  both make concurrent crossing hard and deter crossing on red. [inference] That matches its
+  It gives no data for that. [verified] One Brisbane observation points the same way. At the
+  one site of six where a leg had very little traffic, 12.8% of pedestrians entered on steady
+  red, against 3.0–5.0% elsewhere. [verified] Source:
+  [King et al. 2009](../../catalog/king-2009.md) Table 2. Across the six sites, entering
+  against the red man carried about eight times the crash risk per crossing of legal
+  crossing. [verified] Source: Table 3. The paper does not describe any site as having an
+  exclusive pedestrian phase. [verified] See
+  [crossing against the signal](../behavior/pedestrian-red-light-crossing.yml).
+  So the scheme suits places where heavy vehicle flows both make concurrent crossing hard and
+  deter crossing on red. [inference] That matches its
   traffic condition: flows high enough that "turning vehicles have insufficient gaps to
   filter through the pedestrian movements". [verified] Source: §2.1.
   The diagonal also changes what blind pedestrians can use. The instruction says scrambles
@@ -63,6 +71,8 @@ links:
   - target: ../../catalog/dpti-2019-scramble.md
     relationship: cites
   - target: ../../catalog/grigonis-2023.md
+    relationship: cites
+  - target: ../../catalog/king-2009.md
     relationship: cites
   - target: ../../catalog/mutcd-2009.md
     relationship: cites
