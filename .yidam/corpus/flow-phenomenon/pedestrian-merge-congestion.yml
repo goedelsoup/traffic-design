@@ -1,0 +1,53 @@
+class: flow-phenomenon
+label: Congestion before a pedestrian merge
+description: |
+  Where two pedestrian streams join into one corridor, the walkers in the joining branches
+  move more slowly than the same density would allow in a plain corridor, and the merged
+  stream downstream does not. [inference] The experiments below show it at a T-junction.
+
+  **What was measured.** In laboratory runs at a T-junction with all three corridors 2.4 m
+  wide, the two branches gave matching fundamental diagrams. Above 0.5 persons/m², walkers
+  in them were "significantly" slower at the same density than walkers in the stem after the
+  merge. [verified] Source:
+  [Zhang et al. 2012](../../catalog/zhang-2012-t-junction-turning-merging.md) §3.2.1. In the
+  branches, specific flow stayed nearly constant from 1.5 to 3.5 persons/m². In the stem it
+  kept rising up to 2.5 persons/m². [verified] Source: §3.2.1. The stem matched a straight
+  one-way corridor. [verified] Source:
+  [Zhang et al. 2011](../../catalog/zhang-2011-corridor-t-junction-fundamental-diagrams.md)
+  §4.5. A 90° corner of the same width showed no difference before and after the turn, so
+  turning is not the cause. [verified] Source: Zhang et al. 2012, §3.2.1.
+  Density was highest near the junction and on the inner side of each branch near the
+  corners. [verified] Source: §3.2.2; Fig 6. Walkers cut the corner, and the inside of the
+  bend is where crowding concentrates. [inference]
+
+  **Why it matters for design.** A plateau in the branches means that packing more people
+  into them does not raise their flow. [inference] A fundamental diagram taken from a straight
+  corridor will then overstate what a branch feeding a merge delivers. [inference] The
+  authors put it as "no unique fundamental diagram ... for the complete system". [verified]
+  Source: §3.2.1. See [the pedestrian fundamental diagram](pedestrian-speed-density-relation.yml).
+  In the experiment the stem was no wider than each branch. [verified] Source: Table 3 of
+  Zhang et al. 2011. So it had to carry up to twice a branch's flow. [inference] The authors cannot
+  say whether the slowdown comes from the act of merging or from the queue that an
+  undersized stem causes. [verified] If it is the queue, the stem is acting as an
+  [egress bottleneck](../mechanism/egress-width-bottleneck.yml). Widening it to the sum of
+  the branch widths would then remove most of the effect. [inference] If it is the merging
+  itself, some loss would remain at any stem width. [inference] Which applies is [open]. No
+  T-junction with a wider stem was tested in the sources read.
+
+  **Limits.** The participants were young, paid and instructed, with free speed 1.55 m/s.
+  [verified] No statistical test backs "significantly". [verified] Flows and speeds appear
+  in figures, not in the text. [verified] So no number for the size of the loss is held
+  here. [open]
+properties:
+  scale: macroscopic
+  medium: pedestrian
+links:
+  - target: ../behavior/crowd-spacing.yml
+    relationship: emerges-from
+    claim_tag: inference
+  - target: ../../catalog/zhang-2012-t-junction-turning-merging.md
+    relationship: cites
+  - target: ../../catalog/zhang-2011-corridor-t-junction-fundamental-diagrams.md
+    relationship: cites
+  - target: ../flow-phenomenon.ont.yml
+    relationship: instance-of
