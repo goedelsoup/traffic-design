@@ -19,6 +19,15 @@ description: |
   [verified] Source: [Pretto et al. 2012](../../catalog/pretto-2012-fog-speed-perception.md)
   Results, experiment 2. So a driver who holds a speed by feel is steered by where in the
   scene contrast falls, not only by the road's layout. [inference]
+  Other traffic narrows the choice. On rural Maine roads, each unit rise in the log of the
+  5-minute count multiplied the odds of a vehicle exceeding the limit by 25 mph by 0.606,
+  0.410 and 0.503 on major collectors, minor arterials and principal arterials. [verified]
+  Source: [Shahlaee et al. 2022](../../catalog/shahlaee-2022-maine-covid-speeding.md)
+  Tables 4–6. On every class the volume effect is steeper at 20 and 25 mph over than at 10 mph
+  over. [inference] So a drop in demand that empties a road raises large excesses most;
+  during a
+  [pandemic movement restriction](../context/pandemic-movement-restriction.yml) speeding rose
+  beyond what the volume drop alone predicts. [inference]
 properties:
   behavior_kind: speed-choice
 links:
@@ -31,6 +40,8 @@ links:
   - target: ../../catalog/stagoff-belfort-2025.md
     relationship: cites
   - target: ../../catalog/pretto-2012-fog-speed-perception.md
+    relationship: cites
+  - target: ../../catalog/shahlaee-2022-maine-covid-speeding.md
     relationship: cites
   - target: ../behavior.ont.yml
     relationship: instance-of

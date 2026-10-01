@@ -1,0 +1,30 @@
+class: context
+label: Pandemic movement restriction
+description: |
+  A period in which public-health orders tell people to stay at home, so that travel demand
+  drops abruptly on an unchanged road network. [inference] It is an emergency condition that
+  acts mainly through demand rather than through the road surface, lighting or visibility.
+  [inference]
+  At 23 rural Maine count stations, the odds ratio for a vehicle exceeding the limit by
+  15 mph during the April–May 2020 stay-at-home order was 1.343 on major collectors, 1.316 on
+  minor arterials and 1.514 on non-Interstate principal arterials, with the 5-minute traffic
+  count already in the model. [verified] Source:
+  [Shahlaee et al. 2022](../../catalog/shahlaee-2022-maine-covid-speeding.md) Tables 4–6.
+  So emptier roads alone do not account for the rise, if the count term captures the volume
+  effect. [inference] Whether the remainder is less enforcement, lower perceived risk or a
+  different mix of drivers was not measured. [open]
+  The effect outlasted the order: in April–May 2021 the same odds ratio was still 1.267 on major
+  collectors and 1.174 on principal arterials, while minor arterials had fallen to 0.970.
+  [verified] Source: [Shahlaee et al. 2022](../../catalog/shahlaee-2022-maine-covid-speeding.md)
+  Tables 4–6. A speed habit formed on empty roads can therefore persist after volume
+  returns. [inference] Because February 2021 sits in the model's reference period and there
+  is no year term, how much of the 2021 excess is lasting habit is [open].
+properties:
+  context_kind: emergency
+links:
+  - target: ../behavior/speed-choice.yml
+    relationship: conditions
+  - target: ../../catalog/shahlaee-2022-maine-covid-speeding.md
+    relationship: cites
+  - target: ../context.ont.yml
+    relationship: instance-of
