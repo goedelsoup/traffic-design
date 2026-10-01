@@ -1,0 +1,44 @@
+class: demand-profile
+label: Weekend late-night footfall
+description: |
+  Pedestrian demand on a restaurant and bar street after 22:00 on Friday and Saturday nights.
+  [inference] On such a street the late evening is not a shoulder of the day. On weekend
+  nights it is a second peak. [inference]
+  At Melbourne's Chinatown-Lt Bourke St sensor in 2025, the median Saturday night, counted
+  from 22:00 to 03:00, carried 3,315 pedestrians. [inference] The median Monday night
+  carried 300.5, about an eleventh of that. [inference] On Saturdays the 22:00 hour (median
+  936) was almost as busy as the 20:00 hour (1,022), and the midnight hour still carried 723.
+  [inference] On Mondays the midnight hour carried 36. [inference] The 22:00–03:00 window
+  held 25.3% of Saturday's 24 hours and 21.1% of Friday's, against 6.5% on Mondays.
+  [inference] Thursday sat between, at 14.6%. [inference] Source:
+  [Melbourne counts, Chinatown extract](../../catalog/melbourne-pedestrian-counting-system-chinatown-night-2025.md).
+  A business-district sensor at King St and La Trobe St shows a much smaller weekend effect:
+  the Saturday night was about twice the Monday night, 620 against 301. [inference] Source:
+  same extract. So the late peak belongs to the land use, not to the city as a whole.
+  [inference] The extract has no land-use data; that location 20 is in a dining and bar
+  district is read from its name. [verified] Source: same extract, Defects.
+  For design, the hours matter in three ways. All of this demand falls in
+  [darkness](../context/darkness.yml), so lighting and conspicuity carry the weekend peak.
+  [inference] How much of it is
+  [alcohol-impaired](../human-factor/alcohol-impairment.yml) is not in the counts. [open] And a time-limited closure
+  or signal plan tuned to the weekday evening would end too early here. [inference] Whether
+  the drop between 00:00 and 02:00 is a steady thinning or a pulse at closing times cannot
+  be told from hourly counts. [open]
+properties:
+  period: daily
+links:
+  - target: ../road-user-type/pedestrian.yml
+    relationship: composed-of
+    claim_tag: inference
+  - target: high-street-retail-footfall.yml
+    relationship: related-to
+  - target: new-years-eve-midnight-dispersal.yml
+    relationship: related-to
+  - target: ../context/darkness.yml
+    relationship: related-to
+  - target: ../human-factor/alcohol-impairment.yml
+    relationship: related-to
+  - target: ../../catalog/melbourne-pedestrian-counting-system-chinatown-night-2025.md
+    relationship: cites
+  - target: ../demand-profile.ont.yml
+    relationship: instance-of
