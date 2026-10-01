@@ -21,6 +21,12 @@ description: |
   see [weekend late-night footfall](../demand-profile/weekend-late-night-footfall.yml). So
   night-time exposure is not spread evenly. It is concentrated on particular streets and
   nights, which a citywide share of deaths in the dark cannot show. [inference]
+  Per unit of motor traffic, British injury collisions in 2021–2025 ran at 1.67 times the
+  average hour on weekdays between 00:00 and 05:00, and 3.19 times on Saturday and Sunday over
+  the same hours. [verified] Source:
+  [collisions per traffic by hour](../../catalog/dft-stats19-2021-2025-collisions-per-traffic-by-hour.md).
+  Both are dark for most of the year, so the gap between them is not darkness. [inference] See
+  [weekend small-hours traffic](../demand-profile/weekend-small-hours-traffic.yml).
   Neither sheet separates lit from unlit roads, and neither has an exposure measure, so the
   share alone does not show how much riskier a dark crossing is. [inference]
   Police records from the Northern Territory of Australia do separate them. Against daylight,
@@ -88,5 +94,7 @@ links:
     relationship: cites
   - target: ../control-device/belisha-beacon.yml
     relationship: related-to
+  - target: ../../catalog/dft-stats19-2021-2025-collisions-per-traffic-by-hour.md
+    relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
