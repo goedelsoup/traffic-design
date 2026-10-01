@@ -15,6 +15,13 @@ description: |
   [signed area-wide low speed limit](../control-scheme/signed-area-wide-low-speed-limit.yml).
   So signs with publicity moved mean speed by about 2 km/h. [inference] How that compares with
   cameras or physical measures on the same streets was not tested. [open]
+  A [dynamic speed feedback sign](dynamic-speed-feedback-sign.yml) adds what the static sign
+  lacks: it answers the individual driver, and only one above a threshold. [inference] On 22
+  rural curves, such signs were followed by crash modification factors of 0.93 to 0.95.
+  [verified] Source: [Hallmark et al. 2015](../../catalog/hallmark-2015-dsfs-rural-curves.md)
+  Table 6. That evidence is about a single hazard, not a speed limit across an area, so it
+  does not show how feedback signs would compare with signs, cameras or physical measures on
+  residential streets. [inference]
 properties:
   device_kind: sign
   modality: visual
@@ -26,6 +33,10 @@ links:
   - target: ../../catalog/stagoff-belfort-2025.md
     relationship: cites
   - target: ../../catalog/nightingale-2021-edinburgh-20mph.md
+    relationship: cites
+  - target: dynamic-speed-feedback-sign.yml
+    relationship: related-to
+  - target: ../../catalog/hallmark-2015-dsfs-rural-curves.md
     relationship: cites
   - target: ../control-device.ont.yml
     relationship: instance-of
