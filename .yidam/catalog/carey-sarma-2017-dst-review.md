@@ -33,8 +33,9 @@ and article number are from Crossref. Funded by the Road Safety Authority of Ire
   occupant deaths 3%; evening pedestrian deaths by about a quarter, morning ones up about a
   third. Ferguson: of 901 fatal crashes avoidable in 1987–1991 by year-round DST, 727
   involved pedestrians. Sullivan and Flannagan: "4.1 times as many pedestrian fatalities in
-  darkness ... and 1.3 times as many motor vehicle collisions". Sullivan 2002, autumn
-  evenings: 65 fatal pedestrian crashes the week before the change and 227 the week after.
+  darkness ... and 1.3 times as many motor vehicle collisions". Sullivan 2002 (fatal
+  crashes, pedestrians and occupants), autumn evenings: "in the week before the transition
+  there were 65 crashes, in the following week there were 227".
   Sullivan 2003–2004: rear-end crashes "about 13 ... in the light (DST) to ... 37 in the dark
   (ST)".
 - **Ireland** (Table 1): Sarma & Carey 2016 found autumn evening pedestrian casualties 68%
