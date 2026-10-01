@@ -1,0 +1,48 @@
+class: finding
+label: Lusk et al. 2011 — six two-way Montreal cycle tracks had 28% fewer injuries per cyclist than parallel streets, but the gain sat on the two tracks whose streets were safer anyway
+description: |
+  Six two-way cycle tracks in Montreal were each compared with one or two parallel streets
+  that had no bicycle facility. Injuries came from ambulance records over 1999–2008, and
+  exposure from simultaneous two-hour bicycle counts. Pooled, the relative risk of injury per
+  cyclist on the tracks was 0.72 (95% CI 0.60–0.85). [verified] Source:
+  [Lusk et al. 2011](../../catalog/lusk-2011.md) Results and Table 2.
+  The six tracks differ widely: [verified]
+  - Brébeuf 0.42, Berri 0.48 and Maisonneuve 0.32 were significantly lower;
+  - Rachel 1.18, Christophe Colomb 1.01 and René Lévesque 1.01 were not different from their
+    reference streets.
+  The authors gauged each street's traffic danger by injuries to motor-vehicle occupants. On
+  that measure, Brébeuf and Maisonneuve were far safer than their references (0.09 and 0.22).
+  The other four were similar or worse (0.96–1.69). [verified] Source: Table 3.
+  So two of the three significant reductions coincide with much calmer host streets. Of the
+  four tracks on comparably dangerous streets, one (Berri) shows a clear reduction and three
+  show none. [inference] The pooled 0.72 therefore mixes the track's own effect with a choice
+  of quieter streets, and the study cannot separate them. [inference] The authors' own reading
+  is that the tracks "had less or a similar risk of injury" even on comparable streets.
+  [verified]
+properties:
+  method: cross-sectional
+  effect_value: 0.72
+  effect_unit: relative risk of injury per cyclist counted, cycle track against parallel reference street without bicycle facility (pooled over six tracks)
+  conditions: |
+    Montreal, six two-way cycle tracks on one side of the street, separated by raised medians,
+    parking lanes or delineator posts. Injuries recorded by emergency medical response,
+    1 April–15 November, 1999–2008, within 15 m of the centreline, reduced for cyclists
+    riding on cross streets. Exposure is the ratio of simultaneous 2-hour counts in mild
+    weather at commuting hours in 2009. There are no injury-severity data. [verified] The
+    count ratio comes from one year and one time of day, while the injuries span nine
+    seasons, so a shift in which route cyclists chose over time would bias the RR.
+    [inference] The reference streets had no bicycle facility, so the contrast is against
+    mixed traffic, not a painted lane. [verified]
+  standing: verified
+links:
+  - target: ../mechanism/physical-separation-lowers-cyclist-injury.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../performance-measure/cyclist-injury-risk.yml
+    relationship: quantifies
+  - target: ../jurisdiction/canada.yml
+    relationship: observed-in
+  - target: ../../catalog/lusk-2011.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
