@@ -1,0 +1,74 @@
+class: flow-phenomenon
+label: Lane formation in a bottleneck (the zipper effect)
+description: |
+  When a queue of walkers presses into a narrow passage, they pass in staggered, overlapping
+  lanes rather than in a fixed number of side-by-side files. Alternate people step to the left
+  and right of the one ahead, so each can close up on the person in front without treading on
+  them. [inference] This is called the zipper effect. It explains why bottleneck flow grows
+  smoothly with width rather than in a step at each extra body width. [inference]
+
+  **In young adults.** In a 2.8 m long laboratory passage 0.8–1.2 m wide, lanes formed from
+  0.9 m upward. [verified] The spacing between them "increases continously with b", and there
+  was "no indications of a stepwise change of the flow". [verified] Source:
+  [Seyfried et al. 2009](../../catalog/seyfried-2009.md) §3.2. With 60 people, specific flow
+  rose from 1.61 to 1.97 persons per metre per second across that range. [verified] See
+  [the bottleneck flow experiments](../finding/bottleneck-specific-flow-experiments.yml).
+
+  **In older adults.** Seventy-three volunteers from a senior centre, aged 52–81 (mean 69.7),
+  walked through a short exit 0.5–1.8 m wide. [verified] Source:
+  [Ren et al. 2019](../../catalog/ren-2019-elderly-pedestrians-bottlenecks.md) §2. The lanes
+  appeared as width grew:
+  - at 0.5 and 0.6 m, one file through the middle;
+  - at 0.7 and 0.8 m, walkers alternated from side to side, though only one passed at a time;
+  - at 0.9 and 1.0 m, two passed side by side;
+  - at 1.2 and 1.8 m, three lanes formed.
+  [verified] Source: §3.2. Seyfried's narrowest passage was 0.8 m, so the young data say
+  nothing about 0.7 m. [verified] The two set-ups also differ in passage length and starting
+  layout. Whether age moves the width at which lanes form is [open].
+  Flow rose linearly, fitted as J = 2.18b − 0.30 per second for widths under 1.2 m. [verified]
+  Source: §3.4. At 1.0 m that gives 1.88 people a second. [inference] Seyfried's 60 young
+  people reached 1.90 at the same width, so here the age gap at 1.0 m is small. [inference]
+  The paper's own comparison puts its older group below that young set. [verified] The size
+  of the age effect on flow thus depends on which young data set is taken as reference.
+  [inference]
+  The age gap shows more clearly in the time between successive passages. Older walkers took
+  longer than a young reference group by 0.21 s at 0.5 m, 0.19 s at 0.7 m, 0.13 s at 0.8 m and
+  0.04 s (± 0.03) at 1.0 m. [verified] Source: §3.2. So the narrowest openings cost an older
+  crowd most, and by 1.0 m the difference is within its error. [inference]
+  At 1.1 m and narrower, walking speed in front of the exit settled around 0.5 m/s. [verified]
+  The gaps between passages had a heavier tail at narrower exits, which the authors read as
+  longer clogs. At 0.7 m and narrower, a separate waiting phase appeared, in which people
+  moved only when the person ahead did. [verified] Source: §3.4–3.5.
+
+  **What a design can take from it.** Width buys flow continuously, not at body-width steps,
+  so a passage need not be sized to a whole number of lanes. [inference] For a crowd that
+  includes [older pedestrians](../road-user-type/older-pedestrian.yml), widths under about
+  0.8 m carry an extra cost in delay and clogging that wider openings largely remove.
+  [inference] See [egress width as a bottleneck](../mechanism/egress-width-bottleneck.yml).
+  The limits are large. Both studies are laboratory runs with volunteers who were told how to
+  move. [verified] Seyfried warns that such values "cannot simply be used for design
+  recommendations". [verified] Ren ran each width once, with 34 to 73 people. [verified]
+  Source: catalog defects. Whether lanes form in the same way at a station gate, a footway
+  pinch point or a doorway under real evacuation pressure is [open].
+properties:
+  scale: mesoscopic
+  medium: pedestrian
+links:
+  - target: ../behavior/crowd-spacing.yml
+    relationship: emerges-from
+  - target: ../demand-profile/evacuation-surge.yml
+    relationship: driven-by
+  - target: ../mechanism/egress-width-bottleneck.yml
+    relationship: related-to
+  - target: ../finding/bottleneck-specific-flow-experiments.yml
+    relationship: related-to
+  - target: ../road-user-type/older-pedestrian.yml
+    relationship: related-to
+  - target: stair-bottleneck-flow.yml
+    relationship: related-to
+  - target: ../../catalog/seyfried-2009.md
+    relationship: cites
+  - target: ../../catalog/ren-2019-elderly-pedestrians-bottlenecks.md
+    relationship: cites
+  - target: ../flow-phenomenon.ont.yml
+    relationship: instance-of

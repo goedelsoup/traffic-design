@@ -38,6 +38,12 @@ description: |
   [verified] So reversing is about 18% of over-75 pedestrian casualties against 6% for all
   ages. [inference] A slow walker behind a car pulling out of a kerbside space is a case that a
   crossing-centred check misses. [inference]
+  In a crowd at a narrow opening, they pass more slowly. In a laboratory exit, volunteers aged
+  52–81 took 0.21 s longer between passages than a young reference group at 0.5 m wide. The
+  gap shrank to 0.04 s at 1.0 m. [verified] Source:
+  [Ren et al. 2019](../../catalog/ren-2019-elderly-pedestrians-bottlenecks.md) §3.2. Each
+  width was run once. [verified] See
+  [bottleneck lane formation](../flow-phenomenon/bottleneck-lane-formation.yml).
   For a design check this means a crossing near a hospital, clinic cluster, pharmacy or care
   home should be timed and laid out for older walkers, with a slower clearance speed or a
   refuge. [inference] Whether doing so lowers deaths there is not tested in any source read.
@@ -57,6 +63,10 @@ links:
   - target: ../maneuver/reversing.yml
     relationship: related-to
   - target: ../../catalog/dft-stats19-2021-2025-reversing-pedestrians.md
+    relationship: cites
+  - target: ../flow-phenomenon/bottleneck-lane-formation.yml
+    relationship: related-to
+  - target: ../../catalog/ren-2019-elderly-pedestrians-bottlenecks.md
     relationship: cites
   - target: ../road-user-type.ont.yml
     relationship: instance-of

@@ -239,6 +239,7 @@ Sorted by: kind, then alphabetically.
 | [zegeer-2005-multiple-threat-share.yml](finding/zegeer-2005-multiple-threat-share.yml) | finding | Zegeer et al. — multiple-threat crashes were 17.6% of crashes at marked crosswalks and none at unmarked ones | 5 | 3v / 1i / 0o | — | 28 |
 | [zegeer-2005-raised-median-crash-rate.yml](finding/zegeer-2005-raised-median-crash-rate.yml) | finding | Zegeer et al. — a raised median went with lower pedestrian crash rates at marked crosswalks | 5 | 4v / 1i / 0o | 0v / 2i / 0o | 31 |
 | [bottleneck-capacity-drop.yml](flow-phenomenon/bottleneck-capacity-drop.yml) | flow-phenomenon | Bottleneck capacity drop | 5 | 6v / 4i / 1o | 0v / 1i / 0o | 44 |
+| [bottleneck-lane-formation.yml](flow-phenomenon/bottleneck-lane-formation.yml) | flow-phenomenon | Lane formation in a bottleneck (the zipper effect) | 9 | 14v / 8i / 2o | — | 74 |
 | [bus-bunching.yml](flow-phenomenon/bus-bunching.yml) | flow-phenomenon | Bus bunching | 4 | 8v / 5i / 1o | 0v / 1i / 0o | 44 |
 | [crossing-flow-stripe-formation.yml](flow-phenomenon/crossing-flow-stripe-formation.yml) | flow-phenomenon | Stripe formation in crossing pedestrian flows | 3 | 8v / 3i / 1o | 0v / 1i / 0o | 36 |
 | [crowd-turbulence.yml](flow-phenomenon/crowd-turbulence.yml) | flow-phenomenon | Crowd turbulence | 3 | 12v / 4i / 1o | 0v / 1i / 0o | 42 |
@@ -388,7 +389,7 @@ Sorted by: kind, then alphabetically.
 | [motorcyclist.yml](road-user-type/motorcyclist.yml) | road-user-type | Motorcyclist (rider of a motorized two-wheeler) | 6 | 6v / 5i / 3o | 0v / 1i / 0o | 46 |
 | [older-cyclist.yml](road-user-type/older-cyclist.yml) | road-user-type | Older cyclist | 6 | 7v / 7i / 1o | 0v / 3i / 0o | 44 |
 | [older-driver.yml](road-user-type/older-driver.yml) | road-user-type | Older driver | 12 | 12v / 9i / 1o | 0v / 2i / 0o | 80 |
-| [older-pedestrian.yml](road-user-type/older-pedestrian.yml) | road-user-type | Older pedestrian | 7 | 11v / 9i / 1o | 0v / 1i / 0o | 62 |
+| [older-pedestrian.yml](road-user-type/older-pedestrian.yml) | road-user-type | Older pedestrian | 9 | 13v / 9i / 1o | 0v / 1i / 0o | 72 |
 | [pedestrian-with-low-vision.yml](road-user-type/pedestrian-with-low-vision.yml) | road-user-type | Pedestrian with low vision | 4 | 12v / 4i / 3o | 1v / 1i / 0o | 48 |
 | [pedestrian.yml](road-user-type/pedestrian.yml) | road-user-type | Pedestrian | 6 | 2v / 5i / 1o | — | 36 |
 | [wheelchair-user.yml](road-user-type/wheelchair-user.yml) | road-user-type | Wheelchair user | 4 | 5v / 4i / 2o | 0v / 1i / 0o | 39 |
