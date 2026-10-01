@@ -9,6 +9,17 @@ description: |
   period formula in NCHRP 731, whose perception–reaction time is "usually 1 s". [verified]
   Source: [NCHRP Report 731](../../catalog/nchrp-731.md). That the modern formula descends
   from this paper is [inference].
+  The model's two driver inputs have been measured in the field. Drivers stopping at yellow
+  onset took 1.00 s to brake and decelerated at 10.08 ft/s² (3.07 m/s²), on average. [verified]
+  Source: [NCHRP 731 field study](../finding/nchrp-731-brake-response-deceleration.yml).
+  That validates δ = 1 s and a ≈ 3 m/s² as central values. It does not validate the model's
+  prediction of where drivers stop or go; NCHRP 731 does not test that against this
+  formulation. [inference]
+  Spread matters too. At 40 mph (58.7 ft/s), stopping takes about 231 ft at the mean values,
+  but about 314 ft for a driver at both the 85th-percentile brake-response time (1.33 s) and
+  the 15th-percentile deceleration (7.32 ft/s²), which is roughly 1.4 s more travel.
+  [inference] Computed from the reported percentiles. Drivers who braked later decelerated
+  harder [verified], so few drivers are likely to be at both extremes. [inference]
 properties:
   model_family: analytical-procedure
   formulation: |
@@ -21,6 +32,9 @@ properties:
 links:
   - target: ../mechanism/yellow-interval-dilemma-zone.yml
     relationship: represents
+  - target: ../finding/nchrp-731-brake-response-deceleration.yml
+    relationship: validated-by
+    claim_tag: inference
   - target: ../human-factor/perception-reaction-time.yml
     relationship: parameterized-by
   - target: ../../catalog/gazis-herman-maradudin-1960.md

@@ -13,6 +13,12 @@ description: |
   - 2 s in the UK trunk-road manual;
   - 2.5 s in the AASHTO Green Book ([MDOT 2025](../../catalog/mdot-sight-distance-2025.md)).
 
+  For an expected signal change, field measurement fits the low end of that range. Drivers
+  stopping at yellow onset braked after 1.00 s on average: median 0.92 s, 85th percentile
+  1.33 s. [verified] Source:
+  [NCHRP 731 field study](../finding/nchrp-731-brake-response-deceleration.yml).
+  The 2.5 s Green Book value is a design allowance for an unexpected hazard, not a typical
+  response to a signal. [inference]
   The standards also differ in assumed deceleration (0.25 g, 0.45 g, 11.2 ft/s²). The
   reaction time accounts for most, but not all, of the difference in their sight distances.
   [inference]
@@ -28,6 +34,8 @@ links:
   - target: ../../catalog/manual-for-streets-2007.md
     relationship: cites
   - target: ../../catalog/mdot-sight-distance-2025.md
+    relationship: cites
+  - target: ../../catalog/nchrp-731.md
     relationship: cites
   - target: ../human-factor.ont.yml
     relationship: instance-of
