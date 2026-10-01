@@ -1,0 +1,58 @@
+class: control-scheme
+label: Right turn on red
+description: |
+  A rule that lets a driver facing a steady red signal turn right after stopping, unless a
+  sign forbids it. The driver must yield to traffic and to pedestrians. In the Uniform Vehicle
+  Code's words, the driver "shall yield the right of way to pedestrians within the
+  intersection or an adjacent crosswalk". [verified] Source:
+  [NHTSA report to Congress](../../catalog/nhtsa-1995-rtor.md) Introduction. Since 1980
+  every US state has permitted it by default, except in New York City. [verified] Source:
+  Executive Summary. It turns a red light into a stop-and-yield on the near-side turn. That
+  makes a [turn across a crosswalk](../maneuver/turn-across-crosswalk.yml) depend on the
+  driver giving way at a moment when the signal is not stopping them. [inference] It is
+  framed here for right-hand traffic. [inference]
+  What it does to pedestrians was measured only when it was adopted, in the 1970s. Preusser
+  et al. found that right-turning pedestrian crashes at signalized intersections rose 43% to
+  107% across three states, and bicyclist crashes 72% to 123%. [verified] Source: Previous
+  Research, reported second hand; Preusser 1981 was not read. Their share of all pedestrian
+  crashes went from 1.47% to 2.28%. [verified] Source: the same.
+  Once the rule was universal there was no condition left to compare it with, so the report
+  counts frequency instead. In four states RTOR-coded crashes were 0.052% of all crashes and
+  0.40% of signalized-intersection crashes. [verified] Source: Tables 3 and 5. But 22.2% of
+  them involved a pedestrian or bicyclist, and so did 352 of the 558 that caused injury
+  (63.1%). [verified] Source: Table 6. Of the fatal crashes with a right-turning vehicle
+  where the rule applied, 44% involved a pedestrian. [verified] Source: Table 1. Those
+  fatal-crash counts include turns on green, since FARS does not record the signal.
+  [verified] Source: Results.
+  The two readings agree. The 1970s studies found a large relative rise on a small base, and
+  the later counts find a small base. [inference] When this rule causes an injury, it is
+  mostly to someone on foot or on a bicycle. [inference] The report concluded that the
+  safety impact "has also been small". [verified] Source: Conclusion. That is a statement
+  about frequency, not about what the rule adds. [inference] The report itself says the
+  number of crashes due to RTOR "can not be determined from available data". [verified]
+  Source: Executive Summary.
+  What the rule saves in delay is [open]: no source read measures it. The report only
+  summarises an FHWA study as finding "substantial economic benefits". [verified] Source:
+  Previous Research. How current rates compare with the 1970s is [open].
+  The rule also weakens a cue that blind pedestrians use. The MUTCD lists right turn on red,
+  "which masks the beginning of the through phase", among the things that defeat crossing
+  by the sound of traffic. [verified] Source:
+  [MUTCD 2009](../../catalog/mutcd-2009.md) §4E.09 ¶04; see
+  [the accessible pedestrian signal](../control-device/accessible-pedestrian-signal.yml).
+  A leading pedestrian interval had similar effects on pedestrian crashes where the rule is
+  mostly banned (New York City) and mostly allowed (Chicago); see
+  [the finding](../finding/hrt-18-044-lpi-crash-reduction.yml). [verified]
+properties:
+  control_type: priority-rule
+  right_of_way: |
+    The red signal gives the right of way to cross traffic and pedestrians. A right-turning
+    driver may proceed after a full stop but must yield to vehicles and to pedestrians in
+    the intersection or adjacent crosswalk. [verified] A sign can withdraw the permission.
+    [verified]
+links:
+  - target: ../../catalog/nhtsa-1995-rtor.md
+    relationship: cites
+  - target: ../../catalog/mutcd-2009.md
+    relationship: cites
+  - target: ../control-scheme.ont.yml
+    relationship: instance-of
