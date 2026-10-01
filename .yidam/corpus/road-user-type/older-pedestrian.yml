@@ -30,6 +30,14 @@ description: |
   the [design walking speed](../design-standard/mutcd-pedestrian-walking-speed.yml) of
   1.07 m/s leaves more than 15% of over-60s in the crosswalk when it ends, on the
   [walking speed](../human-factor/walking-speed.yml) samples read. [inference]
+  Not every vehicle that strikes them is moving forward. In Great Britain in 2021–2025, 1,144
+  of the 6,311 pedestrian casualties over 75 on public roads were struck by a
+  [reversing](../maneuver/reversing.yml) vehicle, and 44 of the 452 killed. [verified] Source:
+  [DfT road safety open data](../../catalog/dft-stats19-2021-2025-reversing-pedestrians.md),
+  counted by the reader. For pedestrians of all ages the reversing share was 5,597 of 94,398.
+  [verified] So reversing is about 18% of over-75 pedestrian casualties against 6% for all
+  ages. [inference] A slow walker behind a car pulling out of a kerbside space is a case that a
+  crossing-centred check misses. [inference]
   For a design check this means a crossing near a hospital, clinic cluster, pharmacy or care
   home should be timed and laid out for older walkers, with a slower clearance speed or a
   refuge. [inference] Whether doing so lowers deaths there is not tested in any source read.
@@ -45,6 +53,10 @@ links:
   - target: ../../catalog/burford-2026-older-pedestrian-fatality-locations.md
     relationship: cites
   - target: ../../catalog/thompson-2013.md
+    relationship: cites
+  - target: ../maneuver/reversing.yml
+    relationship: related-to
+  - target: ../../catalog/dft-stats19-2021-2025-reversing-pedestrians.md
     relationship: cites
   - target: ../road-user-type.ont.yml
     relationship: instance-of
