@@ -42,6 +42,13 @@ description: |
     moving calibrations between places. [verified] A calibration from one site therefore fixes
     the angular weighting better than it fixes the strength and range of repulsion. [inference]
     Whether that matters for bottleneck flow is [open].
+  A grid alternative, the [floor-field cellular automaton](floor-field-cellular-automaton.yml),
+  avoids the cost of summing a force over every pair of walkers. Its authors found the
+  model's properties "in many respects very similar to the social-force model", "although
+  the interactions are very different". [verified] Source:
+  [Kirchner and Schadschneider 2002](../../catalog/kirchner-schadschneider-2002.md) §4. Neither
+  model's evacuation regimes have been checked against a real panic, so their agreement is
+  between models, not with crowds. [inference]
 properties:
   model_family: microscopic-simulation
   formulation: |
@@ -90,6 +97,10 @@ links:
   - target: ../../catalog/helbing-farkas-vicsek-2000.md
     relationship: cites
   - target: ../../catalog/johansson-helbing-shukla-2007.md
+    relationship: cites
+  - target: floor-field-cellular-automaton.yml
+    relationship: related-to
+  - target: ../../catalog/kirchner-schadschneider-2002.md
     relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of

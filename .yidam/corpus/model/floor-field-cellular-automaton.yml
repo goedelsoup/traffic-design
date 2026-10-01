@@ -1,0 +1,89 @@
+class: model
+label: Floor-field cellular automaton
+description: |
+  A pedestrian model on a grid. Each cell holds at most one person, and each step every
+  person picks a neighbouring cell at random, with odds tilted towards cells that lie nearer
+  the exit or that others have recently walked through. [inference] It was introduced by
+  [Burstedde et al. 2001](../../catalog/burstedde-2001.md), and its evacuation behaviour was
+  mapped by [Kirchner and Schadschneider 2002](../../catalog/kirchner-schadschneider-2002.md).
+  Distance from the exit is held in a static floor field. Recent footfall is held in a dynamic
+  floor field, a virtual trace that decays and spreads. [verified] Source: Kirchner and
+  Schadschneider §2.1–2.2.
+  The trace turns "following people walking some distance ahead" into an interaction with
+  one's own cell's neighbours, so the cost grows with the number of people, not its square as
+  in the [social force model](social-force-model.yml). [verified] Source: Kirchner and
+  Schadschneider §1. That is what lets it simulate large crowds quickly. [inference]
+
+  **What sets the scale.** A cell is about 40 × 40 cm, "the typical space occupied by a
+  pedestrian in a dense crowd", and a free walker moves one cell a step. [verified] Taking
+  walking speed as 1.3 m/s puts a step at about 0.3 s. [verified] Source: Burstedde §2. So a
+  free walker's speed is fixed by the grid, and the
+  [walking speed](../human-factor/walking-speed.yml) of a slower group can only enter by
+  changing the rules. [inference] The densest crowd it can hold is one person per cell, about
+  6.25 per m². [inference]
+
+  **What the parameters do.** kS weights the static field, "a measure of the knowledge of the
+  pedestrians about the location of the exit"; small kS stands for "dark or smoke-filled
+  rooms". kD weights the trace, and a large value "implies a strong herding behaviour".
+  [verified] Source: Kirchner and Schadschneider §3.1.
+  In a room 63 cells square with a one-cell exit and 1,116 people, averaged over 500 runs,
+  evacuation time first fell and then rose as kD grew. The dip was clearest at kS ≈ 0.4 and
+  weak at kS ≈ 10. [verified] Source: §3.1. So a little following helps people who only half
+  know the way out, and a lot of it slows everyone, as in a panic. [inference] The authors
+  name three regimes: ordered, optimal and disordered, the last "typical for panic situations".
+  [verified] Compare [faster-is-slower at an exit](../flow-phenomenon/faster-is-slower-at-exit.yml).
+  A queue began to form at the door from a density of about ρ = 0.005. Above it, evacuation
+  time grew nearly linearly with density "due to clogging". [verified] Source: §3.1. That is
+  the [egress-width bottleneck](../mechanism/egress-width-bottleneck.yml) setting the time once
+  the door is saturated. [inference]
+  With two one-cell doors on one wall, times were lowest for gaps of about 20 to 80 cells, and
+  flow was highest at 40. In the ordered regime the gap made almost no difference. [verified]
+  Source: §3.3. At 40 cm a cell, that is doors roughly 8 to 32 m apart, best near 16 m.
+  [inference]
+
+  **Limits.** Neither paper compares a number with an observation. Burstedde shows lanes
+  forming in counterflow and leaves "Quantitative results" for later. Kirchner and
+  Schadschneider aim at "classification of the different types of behaviour exhibited by the
+  model than a realistic application", and say a procedure to set the couplings is still
+  needed. [verified] Source: catalog entries. So the regimes and the best door spacing are
+  properties of the model, not yet of crowds. [inference] Kirchner and Schadschneider's
+  conclusions also contradict the model on whether the trace attracts or repels. [verified]
+  Source: catalog defects. Whether calibrated versions predict observed exit flows is [open]
+  in this corpus.
+properties:
+  model_family: cellular-automaton
+  formulation: |
+    Square grid; each cell empty or holding one pedestrian; parallel update. [verified]
+    Each step, a pedestrian moves to a neighbouring cell (or stays) with probability
+    pij = N exp(kD Dij) exp(kS Sij)(1 − nij) ξij, where [verified]:
+    - Sij is the static field, higher nearer an exit; Dij the dynamic field;
+    - nij = 1 if the cell is occupied, ξij = 0 for walls, N normalises over the targets.
+    When two or more choose the same cell, a probabilistic rule decides which moves. [verified]
+    Leaving a cell adds 1 to its D. Each unit of D decays with probability δ and moves to a
+    neighbouring cell with probability α each step. [verified]
+    Scale: cell ≈ 0.4 m, step ≈ 0.3 s. [verified] Kirchner and Schadschneider's main room runs
+    (Fig. 5) used δ = 0.3 with α = 0.1 or 0.3. Other runs varied δ from 0.2 to 0.4, α from 0 to
+    1 and kD from −10 to 10. [verified]
+links:
+  - target: ../mechanism/egress-width-bottleneck.yml
+    relationship: represents
+    claim_tag: inference
+  - target: ../human-factor/walking-speed.yml
+    relationship: parameterized-by
+  - target: ../performance-measure/specific-flow.yml
+    relationship: predicts
+    claim_tag: inference
+  - target: social-force-model.yml
+    relationship: related-to
+  - target: ../flow-phenomenon/faster-is-slower-at-exit.yml
+    relationship: related-to
+  - target: ../flow-phenomenon/pedestrian-counterflow-lanes.yml
+    relationship: related-to
+  - target: ../demand-profile/evacuation-surge.yml
+    relationship: related-to
+  - target: ../../catalog/burstedde-2001.md
+    relationship: cites
+  - target: ../../catalog/kirchner-schadschneider-2002.md
+    relationship: cites
+  - target: ../model.ont.yml
+    relationship: instance-of
