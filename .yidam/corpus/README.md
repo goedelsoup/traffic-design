@@ -75,7 +75,7 @@ Sorted by: kind, then alphabetically.
 | [pedestrian-priority-at-uncontrolled-crosswalk.yml](control-scheme/pedestrian-priority-at-uncontrolled-crosswalk.yml) | control-scheme | Pedestrian priority at an uncontrolled crosswalk | 3 | 2v / 2i / 0o | — | 22 |
 | [ramp-metering.yml](control-scheme/ramp-metering.yml) | control-scheme | Ramp metering | 3 | 10v / 5i / 1o | 0v / 1i / 0o | 45 |
 | [right-turn-on-red.yml](control-scheme/right-turn-on-red.yml) | control-scheme | Right turn on red | 3 | 16v / 5i / 2o | — | 63 |
-| [signed-area-wide-low-speed-limit.yml](control-scheme/signed-area-wide-low-speed-limit.yml) | control-scheme | Signed area-wide low speed limit (30 km/h, 20 mph) | 3 | 7v / 6i / 1o | — | 38 |
+| [signed-area-wide-low-speed-limit.yml](control-scheme/signed-area-wide-low-speed-limit.yml) | control-scheme | Signed area-wide low speed limit (30 km/h, 20 mph) | 6 | 9v / 8i / 2o | — | 55 |
 | [yield-on-entry.yml](control-scheme/yield-on-entry.yml) | control-scheme | Yield on entry | 3 | 3v / 1i / 0o | — | 23 |
 | [evacuation-surge.yml](demand-profile/evacuation-surge.yml) | demand-profile | Platform evacuation surge | 3 | 0v / 5i / 0o | — | 24 |
 | [freeway-weekday-pm-peak.yml](demand-profile/freeway-weekday-pm-peak.yml) | demand-profile | Freeway weekday evening peak hour | 3 | 7v / 8i / 1o | — | 40 |
@@ -137,6 +137,7 @@ Sorted by: kind, then alphabetically.
 | [mutcd-pedestrian-walking-speed.yml](design-standard/mutcd-pedestrian-walking-speed.yml) | design-standard | MUTCD pedestrian clearance walking speed | 7 | 5v / 2i / 0o | — | 43 |
 | [nchrp-1043-maximum-entering-design-speed.yml](design-standard/nchrp-1043-maximum-entering-design-speed.yml) | design-standard | NCHRP 1043 maximum entering design speed | 4 | 2v / 1i / 0o | — | 25 |
 | [sa-dpti-scramble-crossing.yml](design-standard/sa-dpti-scramble-crossing.yml) | design-standard | South Australia DPTI conditions for scramble pedestrian crossings | 5 | 11v / 2i / 1o | — | 47 |
+| [wales-20mph-restricted-roads-default.yml](design-standard/wales-20mph-restricted-roads-default.yml) | design-standard | Wales 20 mph default limit on restricted roads | 5 | 5v / 3i / 1o | 1v / 1i / 0o | 38 |
 | [four-leg-signalized-intersection.yml](facility/four-leg-signalized-intersection.yml) | facility | Four-leg signalized intersection | 6 | 0v / 2i / 0o | — | 24 |
 | [freeway-lane-drop.yml](facility/freeway-lane-drop.yml) | facility | Freeway lane drop | 3 | 1v / 3i / 0o | — | 23 |
 | [kerbside-bus-stop.yml](facility/kerbside-bus-stop.yml) | facility | Kerbside bus stop | 4 | 10v / 5i / 1o | 0v / 1i / 0o | 54 |
@@ -283,6 +284,7 @@ Sorted by: kind, then alphabetically.
 | [spain.yml](jurisdiction/spain.yml) | jurisdiction | Spain | 2 | 2v / 1i / 0o | — | 17 |
 | [united-kingdom.yml](jurisdiction/united-kingdom.yml) | jurisdiction | United Kingdom | 2 | 0v / 2i / 0o | — | 16 |
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 5 | 1v / 3i / 0o | — | 28 |
+| [wales.yml](jurisdiction/wales.yml) | jurisdiction | Wales | 6 | 5v / 6i / 1o | 1v / 0i / 0o | 39 |
 | [crossing-away-from-crosswalk.yml](maneuver/crossing-away-from-crosswalk.yml) | maneuver | Crossing away from a crosswalk | 12 | 8v / 11i / 1o | 1v / 0i / 0o | 70 |
 | [crosswalk-crossing.yml](maneuver/crosswalk-crossing.yml) | maneuver | Crossing at a crosswalk | 5 | 0v / 3i / 0o | — | 22 |
 | [escalator-boarding.yml](maneuver/escalator-boarding.yml) | maneuver | Boarding an escalator | 3 | 8v / 7i / 3o | — | 45 |
