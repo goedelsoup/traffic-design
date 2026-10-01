@@ -10,6 +10,11 @@ description: |
   and the centre-line marking together, not on lane width alone; see
   [passing clearance](../mechanism/oncoming-traffic-compresses-passing-clearance.yml).
   [inference]
+  Overtaking another motor vehicle takes the opposing lane for longer. On a Yunnan mountain
+  straight with 3.75 m lanes and 1.5 m shoulders, completed overtakings took a mean 10.2 s
+  and 201.2 m. [verified] Source: [Shi et al. 2026](../../catalog/shi-2026-overtaking.md)
+  §2.1, Table 3. So the length of clear sight the road offers limits how often it can be done.
+  [inference] See [overtaking on a two-lane road](../interaction/two-lane-overtaking.yml).
 properties:
   facility_type: segment
   setting: rural
@@ -17,6 +22,8 @@ links:
   - target: ../design-element/travel-lane.yml
     relationship: composed-of
   - target: ../../catalog/perez-zuriaga-2021.md
+    relationship: cites
+  - target: ../../catalog/shi-2026-overtaking.md
     relationship: cites
   - target: ../facility.ont.yml
     relationship: instance-of
