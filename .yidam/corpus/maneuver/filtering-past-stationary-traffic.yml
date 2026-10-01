@@ -1,0 +1,83 @@
+class: maneuver
+label: Filtering past stationary traffic
+description: |
+  A rider passes a queue of stopped or slow vehicles in the same direction, in the space
+  beside or between them, instead of waiting in line. [inference] It is mostly done by
+  [motorcyclists](../road-user-type/motorcyclist.yml) and
+  [cyclists](../road-user-type/cyclist.yml). [inference] In Great Britain the Highway Code
+  assumes it happens. It tells riders "when filtering in slow-moving traffic, take care and
+  keep your speed low". [verified] Source: rule 88 in
+  [the Highway Code, rules 83–88](../../catalog/dft-highway-code-rules-83-88.md). It tells
+  drivers to "be aware of other road users, especially cycles and motorcycles who may be
+  filtering through the traffic". [verified] Source: rule 160 in
+  [rules 159–203](../../catalog/dft-highway-code-rules-159-203.md). Rule 211 lists "filtering
+  through traffic" among the times when riders are "often difficult to see". [verified]
+  Source: [rules 204–225](../../catalog/dft-highway-code-rules-204-225.md).
+
+  **What the filtering rider meets.** Police in Great Britain recorded 1,933 two-vehicle
+  injury collisions in 2021–2025 in which a motorcycle was "Overtaking stationary vehicle on
+  its offside". [verified] Source:
+  [STATS19 motorcycles overtaking stationary vehicles](../../catalog/dft-stats19-2021-2025-motorcycle-overtaking-stationary.md).
+  The Highway Code tells road users "keep to the left". [verified] Source: rule 160. So the
+  offside is the side towards the centre of the road. [inference] In 45.0% of them the other vehicle was turning right, and in another 11.9% making
+  a U-turn. [verified] Both cross the path of a rider passing the queue on its outside.
+  [inference] For a motorcycle simply going ahead, the other vehicle was turning right in
+  32.4%. [verified] The right-turning vehicle was most often entering the main road (253) or
+  approaching the junction (191), and also leaving the main road (154). [verified] So the
+  typical case is a driver crossing the queue through a gap, either out of a side road or
+  into one, and meeting the rider coming past the queue. [inference] A gap left in the queue
+  for that turn would hide each user from the other behind the queued vehicles. [inference]
+  Compare the [far-side turn across oncoming traffic](far-side-turn-across-oncoming.yml),
+  where the hidden user comes the other way.
+
+  **How badly.** 30.1% of these collisions killed or seriously injured someone, against 38.8%
+  when the motorcycle was going ahead. At 30 mph it was 29.4% against 35.6%. With a
+  right-turning vehicle at 30 mph, it was 32.6% against 39.9%. [verified] The gap holds
+  within the same limit and the same kind of conflict, which fits riders passing a queue
+  more slowly than riders in free traffic. [inference] Speeds are not recorded, so this is
+  untested. [open]
+  80.5% of the collisions were urban, against 70.1%. [verified]
+
+  **Cyclists.** For 915 two-vehicle collisions with a pedal cycle overtaking a stationary
+  vehicle on its offside, the other vehicle was most often parked (31.9%) rather than turning
+  right (12.5%). [verified] So for cyclists the code mostly marks passing parked cars, not
+  queues. [inference]
+
+  **Limits.** None of this is a risk: nothing counts how often riders filter. [verified]
+  Whether filtering is more or less dangerous per kilometre than waiting in the queue is
+  [open] in this corpus. The code does not separate filtering past a queue from passing one
+  stopped vehicle. [verified]
+properties:
+  maneuver_kind: overtake
+links:
+  - target: ../road-user-type/motorcyclist.yml
+    relationship: performed-by
+    claim_tag: verified
+    source: dft-stats19-2021-2025-motorcycle-overtaking-stationary
+  - target: ../road-user-type/cyclist.yml
+    relationship: performed-by
+    claim_tag: verified
+    source: dft-stats19-2021-2025-motorcycle-overtaking-stationary
+  - target: ../design-element/travel-lane.yml
+    relationship: enabled-by
+    claim_tag: inference
+  - target: far-side-turn-across-oncoming.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: u-turn.yml
+    relationship: related-to
+  - target: overtake-cyclist.yml
+    relationship: related-to
+  - target: ../human-factor/driver-attention-to-cyclists.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/dft-highway-code-rules-83-88.md
+    relationship: cites
+  - target: ../../catalog/dft-highway-code-rules-159-203.md
+    relationship: cites
+  - target: ../../catalog/dft-highway-code-rules-204-225.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-motorcycle-overtaking-stationary.md
+    relationship: cites
+  - target: ../maneuver.ont.yml
+    relationship: instance-of
