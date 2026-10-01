@@ -32,7 +32,8 @@ Sorted by: kind, then alphabetically.
 | [speed-choice.yml](behavior/speed-choice.yml) | behavior | Driver speed choice | 5 | 2v / 4i / 2o | — | 28 |
 | [stop-go-decision-at-yellow.yml](behavior/stop-go-decision-at-yellow.yml) | behavior | Stop-or-go decision at yellow onset | 3 | 0v / 2i / 0o | — | 16 |
 | [child-protection-zone.yml](context/child-protection-zone.yml) | context | Child protection zone (school zone) | 5 | 6v / 7i / 1o | 0v / 2i / 0o | 51 |
-| [darkness.yml](context/darkness.yml) | context | Darkness | 6 | 3v / 4i / 0o | — | 38 |
+| [clock-change-transition.yml](context/clock-change-transition.yml) | context | Clock change between standard and daylight saving time | 4 | 10v / 4i / 1o | 0v / 2i / 0o | 45 |
+| [darkness.yml](context/darkness.yml) | context | Darkness | 7 | 4v / 5i / 1o | — | 48 |
 | [emergency-evacuation.yml](context/emergency-evacuation.yml) | context | Emergency evacuation | 3 | 0v / 2i / 1o | — | 17 |
 | [extreme-heat.yml](context/extreme-heat.yml) | context | Extreme heat | 5 | 10v / 4i / 1o | 0v / 3i / 0o | 43 |
 | [low-sun-glare.yml](context/low-sun-glare.yml) | context | Low-sun glare | 4 | 6v / 6i / 1o | 0v / 2i / 0o | 39 |
