@@ -1,0 +1,44 @@
+class: control-scheme
+label: Automated speed enforcement
+description: |
+  A speed limit enforced by fixed cameras that detect speeding vehicles and send a fine to the
+  registered owner, with no officer at the roadside. [inference] The rule is the ordinary
+  limit. What changes is the certainty that breaking it is detected at that spot. [inference]
+  In New York City a camera issues a violation "when a radar unit detects that a driver is
+  traveling more than 10 mph above the posted speed limit". The penalty is "a flat $50 fine with
+  no points or administrative fees, regardless of how far above the speed limit a driver
+  travels". [verified] By state law the cameras may stand only in school speed zones, "streets
+  abutting a school or within a quarter-mile of school property". [verified] By 2023 about
+  two-thirds of the city's streets were eligible. [verified] Source:
+  [Stagoff-Belfort et al. 2025](../../catalog/stagoff-belfort-2025.md), Results.
+  So the scheme's tolerance is a design parameter: drivers up to 10 mph over the limit are not
+  fined. [inference] The penalty is small, fixed and certain, rather than large and rare.
+  [inference]
+  Across 1,868 New York cameras, the authors estimate that reported collisions within a
+  camera's buffer fell by 5% a month and injuries by 2.5% a month over the first seven months
+  after activation. [verified] Read as an average over those months, that is about 5% fewer
+  collisions near the camera; see
+  [the finding](../finding/stagoff-belfort-2025-nyc-speed-camera-collisions.yml).
+  [inference] Camera-issued violations spiked at activation and were 47.7% below "baseline" by
+  the fifth month, a baseline the text does not define. [verified] Source: Results.
+  Whether the effect holds where enforcement is not tied to school zones, or with a different
+  tolerance or fine, is [open].
+  Effects beyond the buffer were estimated only with non-causal spatial models, which the
+  authors read as "generalized caution rather than displaced speeding". [verified] Source:
+  Results. Whether drivers slow for the whole street or only near the camera is therefore
+  not established by a causal design. [inference]
+  Plates that are false, obscured or stolen escape it. A 2024 city audit estimated
+  "$108 million in lost revenue" from this in the prior year. [verified] Source: Discussion.
+properties:
+  control_type: speed-limit
+  right_of_way: |
+    The scheme does not assign right of way. It caps the speed at which any driver may use the
+    street, and it fines exceedances above a tolerance (10 mph in New York) automatically.
+    [inference]
+links:
+  - target: ../control-device/speed-limit-sign.yml
+    relationship: communicated-by
+  - target: ../../catalog/stagoff-belfort-2025.md
+    relationship: cites
+  - target: ../control-scheme.ont.yml
+    relationship: instance-of

@@ -17,6 +17,16 @@ description: |
   of them did the work. [inference] In Korea, speed cameras and more no-stopping areas followed
   after 2020. [verified] Source: Limitations. So later effects mix these with the amendment.
   [inference]
+  New York City's school speed zones are drawn more widely: "streets abutting a school or
+  within a quarter-mile of school property". By 2023 about two-thirds of the city's streets
+  fell inside one. [verified] Source:
+  [Stagoff-Belfort et al. 2025](../../catalog/stagoff-belfort-2025.md), Results. A zone that
+  covers most of a city is no longer a local condition near schools. It is the legal
+  footing for camera enforcement on most streets. [inference] There, cameras activated inside
+  the zones were followed by fewer reported collisions nearby; see
+  [automated speed enforcement](../control-scheme/automated-speed-enforcement.yml).
+  [verified] That evaluation compares camera sites with later camera sites inside the zones.
+  It measures the camera, not the zone. [inference]
   How much the zone lowers severity is weakly known; see
   [that finding](../finding/ryu-2025-korea-child-pedestrian-severity.yml).
   If drivers do slow to 30 km/h, the severity of a pedestrian crash should fall, by the
@@ -34,6 +44,8 @@ links:
     relationship: conditions
     claim_tag: inference
   - target: ../../catalog/ryu-2025.md
+    relationship: cites
+  - target: ../../catalog/stagoff-belfort-2025.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
