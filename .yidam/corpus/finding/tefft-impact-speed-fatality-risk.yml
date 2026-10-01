@@ -1,27 +1,35 @@
 class: finding
 label: Tefft — pedestrian fatality risk by impact speed
 description: |
-  Tefft's AAA Foundation report estimated the average risk of death for a struck pedestrian at
-  10% at an impact speed of 23 mph, 25% at 32 mph, 50% at 42 mph, 75% at 50 mph and 90% at
-  58 mph, and the risk of severe injury at 50% already by 31 mph. [verified] The data are US
-  crashes from 1994–1998 involving forward-moving cars, light trucks, vans and SUVs, with risks
-  standardized to the US 2007–2009 population of struck pedestrians. [verified] Risk varies
-  significantly with age: a 70-year-old struck at 25 mph faces about the same risk of severe
-  injury or death as a 30-year-old struck at 35 mph. [verified] Source:
-  [Tefft 2011](../../catalog/tefft-2011.md).
-  The headline value recorded is the 50% death-risk speed, 42 mph, which is about 68 km/h.
-  [inference] The 2013 journal version is reported to give lower thresholds (40.6 mph at 50%);
-  which version the corpus should rest on is [open] until it is read.
+  Tefft estimated a struck pedestrian's risk of death against vehicle impact speed from US
+  crashes. The peer-reviewed 2013 version puts the average risk of death at 10% at 24.1 mph,
+  25% at 32.5 mph, 50% at 40.6 mph, 75% at 48.0 mph and 90% at 54.6 mph. Severe injury
+  (AIS ≥ 4) reaches 50% at 33.0 mph. [verified] Source:
+  [Tefft 2013](../../catalog/tefft-2013.md), abstract only.
+  The 2011 AAA Foundation report uses the same data and gives 23, 32, 42, 50 and 58 mph. Between
+  32 and 50 mph, death risk rose about 2.8 percentage points per mph (95% CI 2.2–3.4).
+  [verified] Source: [Tefft 2011](../../catalog/tefft-2011.md), full report.
+  The two versions agree within about 1 mph up to the 25% point and diverge above it, by 3.4 mph
+  at 90%. Neither text read says why. [open]
+  The data come from 422 pedestrians aged 15 and over, struck in 1994–1998 by cars and light
+  trucks of model years 1989–1999. Only 81 were struck at 30 mph or faster, and 30 at 40 mph or
+  faster, so the upper thresholds rest on few cases. [verified] Source: Tefft 2011.
+  Risk varies with age. In 2013, a 70-year-old's risk of death at any speed matched a
+  30-year-old's at 11.8 mph faster. In 2011 the gap was 10.4 mph (95% CI 5.4–15.4). [verified]
+  The headline value recorded is the 2013 50% death-risk speed, 40.6 mph, which is about
+  65 km/h. [inference]
   It supports only the last step of the corner-radius mechanism, that a slower impact is less
   often fatal. It says nothing about whether radius changes turning speed. [inference]
 properties:
   method: cross-sectional
-  effect_value: 68
-  effect_unit: km/h impact speed at 50% fatality risk
+  effect_value: 65
+  effect_unit: km/h impact speed at 50% fatality risk (40.6 mph; 42 mph in the 2011 report)
   conditions: |
-    US crashes, 1994–1998, in which a forward-moving car, light truck, van or SUV struck a
-    pedestrian; weighted for oversampling of severe cases; logistic regression standardized to
-    the 2007–2009 population of struck pedestrians; averaged across ages. [verified]
+    US Pedestrian Crash Data Study, 1994–1998: 422 pedestrians aged 15+ struck by a single
+    forward-moving car, light truck, van or SUV. Cases were weighted for oversampling of severe
+    outcomes. Logistic regression adjusted for age, height, weight, BMI and vehicle type, and
+    was standardized to the 2007–2009 US mix of struck pedestrians. Results are averaged across
+    ages. [verified]
   standing: verified
 links:
   - target: ../mechanism/corner-radius-turning-speed.yml
@@ -31,6 +39,8 @@ links:
     relationship: quantifies
   - target: ../jurisdiction/united-states.yml
     relationship: observed-in
+  - target: ../../catalog/tefft-2013.md
+    relationship: cites
   - target: ../../catalog/tefft-2011.md
     relationship: cites
   - target: ../finding.ont.yml

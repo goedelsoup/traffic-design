@@ -6,14 +6,20 @@ description: |
   The authors note this agrees with the 2.5 to 5.5 s band of earlier studies. [verified]
   Source: [NCHRP Report 731](../../catalog/nchrp-731.md).
   It locates the Type II indecision band and supports the mechanism that produces it.
-  [inference]
+  [inference] The band is pooled across speed limits of 40 mph and under to 50 mph and over,
+  and across yellows of 4 s and under to 5.1 s and over. It describes typical US suburban
+  arterials around 2010, not a speed-specific boundary. [inference]
 properties:
   method: naturalistic
   effect_value: 2.7
   effect_unit: s of travel time between 10% and 90% stopping probability
   conditions: |
-    83 US signalized intersection approaches in four regions. [verified] Speeds, yellow
-    durations and site selection are unread. [open]
+    83 US signalized intersection approaches in Michigan (23), Florida (20), California (21),
+    Virginia (11) and Maryland (8), filmed October 2009 – July 2010, mostly in dry daylight.
+    Speed limits: ≤40 mph 30 sites, 45 mph 36, ≥50 mph 17. Yellow intervals: ≤4.0 s 26 sites,
+    4.1–4.5 s 29, 4.6–5.0 s 21, ≥5.1 s 7. 70 sites were suburban. Some sites were chosen near a
+    retirement community and near theme parks, to sample older and unfamiliar drivers.
+    [verified] The design was not full-factorial. [verified]
   standing: verified
 links:
   - target: ../mechanism/driver-indecision-at-yellow.yml

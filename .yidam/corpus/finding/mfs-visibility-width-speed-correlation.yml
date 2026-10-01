@@ -11,15 +11,25 @@ description: |
   The finding is about carriageway width, not lane width, and it is a correlation across
   sites, not a before–after change. It is evidence that wider streets carry faster traffic,
   not that narrowing a given street will slow it. [inference]
+  The research covered "20 residential and mixed-use areas in the UK". [verified]
+  Figure 7.16 plots fitted curves. Read approximately from the rendered figure: at 60 m forward
+  visibility, the 85th-percentile speed is about 19 mph at a 5 m carriageway and about 40 mph
+  at 10 m, roughly 4 mph per metre of width. At about 115 m visibility the values are about 27
+  and 55 mph. [verified] These are readings of fitted curves, not tabulated data. The manual
+  does not say which other factors the fit controls for. [open]
   The correlation is consistent with the lane-narrowing mechanism's direction of effect. It
   says nothing about the mechanism's pathway (steering workload and perceived risk).
-  [inference] The figure's values have not been read, so no effect size is recorded. [open]
+  [inference] The standing stays at inference because the primary research (TRL 661) is unread
+  and the manual reports only a summary of it. [inference]
 properties:
   method: cross-sectional
   conditions: |
     UK streets and junctions studied for the Manual for Streets (published 2007). Vehicle speed
     was reported as 85th-percentile speed in mph and related to forward visibility and
-    carriageway width. [verified] The sample size, speed range and controls are unread. [open]
+    carriageway width. 20 residential and mixed-use areas; forward visibility about 8–115 m;
+    carriageway width 5–10 m. [verified] Controls and site-level counts are unread. [open]
+  effect_value: 4
+  effect_unit: mph of 85th-percentile speed per metre of carriageway width at 60 m forward visibility, approximate, read from Figure 7.16
   standing: inference
 links:
   - target: ../mechanism/lane-narrowing-speed-reduction.yml

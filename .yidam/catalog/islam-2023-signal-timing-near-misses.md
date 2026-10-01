@@ -17,7 +17,10 @@ doi:10.1038/s41598-023-36106-3.
 **What was read:** pp.1–4, 7 and 10.
 - **Data** (p.2). Trajectories "were extracted from a video recorded on a weekday between 5:40
   PM and 6:40 PM (afternoon peak)"; "A total of 4871 vehicles passed through the intersection
-  during that period of time". This is one intersection, from UAV video. Only "PET values under
+  during that period of time". This is one intersection, from UAV video.
+- **Site** (p.2). Trajectories come from the CitySim drone dataset at 30 frames per second:
+  "the University@Alafaya intersection … a signalized intersection between Alafaya Trail (9
+  lanes) and University Boulevard (9 lanes)". No city or state is given. Only "PET values under
   5 s were recorded" (p.3).
 - **PET.** "Low PET indicates that the lagging vehicle is following too closely which can
   result in a rear end crash" (p.1). As the signal "turns from yellow to red, the PET even

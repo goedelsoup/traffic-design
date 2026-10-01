@@ -6,15 +6,21 @@ description: |
   In regression, posted speed limit was the explanatory variable, and no other roadway variable
   was significant even at about a 20% alpha level. [verified] Source:
   [NCHRP Report 504](../../catalog/nchrp-504.md).
-  It counts against the lane-narrowing mechanism. Small samples per class and a narrow range
-  of lane widths would hide a modest effect, so it is weak evidence of no effect rather than
+  The sites split 35 suburban/urban arterial, 21 collector, 13 local and 9 rural arterial. The
+  report's Table 13.15 plots speed against lane width and states "This plot shows no
+  relationship between lane width and speed." [verified] Read from the plot, lane widths span
+  about 9 to 24 ft but cluster at 10–13 ft, and the widest lanes are on local streets.
+  [verified]
+  It counts against the lane-narrowing mechanism. Within each class the samples are small.
+  Most sites sit in a 3 ft band, and the widest lanes are confounded with the lowest-speed
+  class. A modest effect could hide in that, so this is weak evidence of no effect rather than
   strong evidence against one. [inference]
 properties:
   method: cross-sectional
   conditions: |
     78 US sites: suburban and urban arterials, collectors and locals, and rural arterials.
-    Vehicles at headways under 5 s were excluded. [verified] The lane-width range and per-class
-    sample sizes were not checked. [open]
+    Vehicles at headways under 5 s were excluded. Sites per class 35 / 21 / 13 / 9; lane
+    widths about 9–24 ft, mostly 10–13 ft. [verified]
   standing: verified
 links:
   - target: ../mechanism/lane-narrowing-speed-reduction.yml

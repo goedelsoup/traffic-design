@@ -19,8 +19,8 @@ properties:
   effect_value: 82
   effect_unit: percent of non-stopping drivers unable to clear who were in the 100-ft dilemma zone
   conditions: |
-    Five intersections, about 300 usable observations each. [verified] Year of
-    publication not confirmed from the text. [open]
+    Five intersections, about 300 usable observations each. Published in Highway Research
+    Board Bulletin 330, presented at the 41st Annual Meeting, January 1962. [verified]
   standing: verified
 links:
   - target: ../mechanism/yellow-interval-dilemma-zone.yml

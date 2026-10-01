@@ -16,8 +16,10 @@ properties:
   effect_unit: minimum post-encroachment time observed at the yellow-to-red transition, s
   conditions: |
     One signalized intersection, one weekday afternoon peak hour, UAV video; PET under 5 s
-    recorded. [verified] In Florida, according to the authors' affiliation; the paper's
-    site description was not read. [open]
+    recorded. The site is "the University@Alafaya intersection" of Alafaya Trail and University
+    Boulevard, nine lanes each, from the CitySim drone dataset. [verified] The paper names no
+    city. Orlando, Florida is inferred from the street names and the authors' affiliation.
+    [inference]
   standing: verified
 links:
   - target: ../performance-measure/post-encroachment-time.yml
