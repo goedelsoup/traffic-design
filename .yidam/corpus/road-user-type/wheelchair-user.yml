@@ -13,8 +13,18 @@ description: |
   was 3.95 against 2.15; women's rate did not differ significantly. [verified] Source: Table 1.
   See [that finding](../finding/kraemer-benton-2015-wheelchair-pedestrian-mortality.yml).
   Of 252 fatal crashes found in FARS, 169 involved an electric wheelchair. [verified] Source:
-  Table 4. How fast a wheelchair user crosses, and how that compares with the design walking
-  speed, is not in any source read. [open]
+  Table 4.
+  Where speed was not imposed by a treadmill, level-ground manual wheelchair speed ranged
+  from 0.87 to 1.51 m/s across the studies tabulated, some of them with able-bodied novices,
+  and it fell uphill: 1.29 to 0.96 m/s from 0° to 12° in one overground
+  study of 10 users, and 0.87 to 0.59 m/s from 0° to 6.8° in 7 users with spinal cord injury.
+  [verified] Source: [Rouvier et al. 2022](../../catalog/rouvier-2022-wheelchair-barrier-biomechanics.md)
+  S3 workbook, Slope sheet. A 6.8° slope is a grade of about 12%. [inference] Those level
+  speeds bracket the 1.07 m/s design walking speed of
+  [walking speed](../human-factor/walking-speed.yml), and the slowest uphill speeds fall
+  below it. [inference] They were measured over short laboratory runs, not across a street,
+  so how fast a wheelchair user crosses a road is still [open]. A raised kerb without a ramp
+  is a separate barrier; see [kerb height](../design-parameter/kerb-height.yml). [inference]
 properties:
   protection: unprotected
 links:
@@ -22,6 +32,8 @@ links:
     relationship: constrained-by
     claim_tag: inference
   - target: ../../catalog/kraemer-benton-2015.md
+    relationship: cites
+  - target: ../../catalog/rouvier-2022-wheelchair-barrier-biomechanics.md
     relationship: cites
   - target: ../road-user-type.ont.yml
     relationship: instance-of
