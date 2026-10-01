@@ -1,0 +1,78 @@
+class: human-factor
+label: Short-term memory of scanned traffic at a junction
+description: |
+  A driver waiting to enter a road looks one way, then the other, then ahead. What was seen on
+  the first look must be held while the later looks are made, and the decision to go draws on
+  all of them. [inference] If the first look is lost from memory, a vehicle that was seen can
+  be treated as absent. [inference] This is separate from failing to look, which is the
+  subject of [driver head scanning](../behavior/driver-scanning-at-intersections.yml).
+  [inference]
+
+  **Evidence from a simulator.** In three experiments at a single stop-controlled urban
+  crossroads, the scene was frozen as drivers began to pull out, and they were asked what
+  traffic was there. [verified] Source:
+  [Robbins et al. 2019](../../catalog/robbins-2019-saw-but-forgot.md) Studies 1–3. The
+  authors report that "drivers fail to report approaching motorcycles on between 13% and 18%
+  of occasions". [verified] Source: Abstract. In the two studies where vehicles were set at
+  each driver's own gap acceptance threshold, 8 motorcycles and 1 car went unreported in one,
+  and 16 motorcycles and 3 cars in the other. [verified] Source: Studies 2 and 3. The
+  thresholds were the same for both vehicle types, about 82 m to 86 m. [verified] So the
+  drivers were pulling out in front of motorcycles as readily as in front of cars, but
+  remembered them less often. [inference]
+
+  **Looked, then forgot.** With head-mounted eye tracking, 11 of the 16 unreported motorcycles
+  had been looked at for at least 60 ms, and 5 had not. [verified] Source: Study 3. For those
+  11, the number and length of looks did not differ from trials where the motorcycle was
+  reported. [verified] What differed was what came after. Drivers made 1.55 head movements
+  after their last look at an unreported motorcycle, against 0.64 for a reported one, and
+  waited 2,190 ms before pulling out, against 1,032 ms. [verified] The authors propose that
+  later looks may overwrite the earlier one in short-term memory. [verified] Source: General
+  discussion. So in this setting a longer wait after the look, and more looking around, went
+  with forgetting, not with care. [inference] The 2,190 ms and 1,032 ms are means over 11
+  drivers. [verified] They are not a design value for how long a look stays usable.
+  [inference]
+
+  **Why it matters for design.** A junction that makes a driver look far to each side, and
+  then wait, lengthens the interval between seeing a vehicle and acting on it. [inference]
+  Whether wider sight lines, a
+  [stop sign](../control-device/stop-sign.yml) instead of a
+  [yield sign](../control-device/yield-sign.yml), or splitting the crossing in two with a
+  [median refuge](../design-element/median-refuge-island.yml) changes how often this happens
+  is [open]. The authors expected "more memory errors at uncontrolled intersections", but did
+  not test it. [verified] Source: General discussion.
+
+  **Limits.** One junction, vehicles at 30 mph, drivers in their early twenties on average,
+  and no crashes observed. Most drivers never failed to report a vehicle. [verified] Source:
+  the catalog entry's defects. How often this lapse causes the real collisions in which a
+  driver pulls out in front of a [motorcyclist](../road-user-type/motorcyclist.yml) is
+  [open]. So is whether it differs from the bias in judging a small vehicle's
+  [time to arrival](time-to-arrival-judgement.yml).
+properties:
+  factor_kind: cognitive
+  unit: ms
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: constrains
+    claim_tag: verified
+    source: robbins-2019-saw-but-forgot
+  - target: ../behavior/gap-acceptance.yml
+    relationship: constrains
+    claim_tag: inference
+  - target: ../behavior/driver-scanning-at-intersections.yml
+    relationship: related-to
+  - target: ../road-user-type/motorcyclist.yml
+    relationship: related-to
+  - target: time-to-arrival-judgement.yml
+    relationship: related-to
+  - target: hazard-perception.yml
+    relationship: related-to
+  - target: ../control-device/stop-sign.yml
+    relationship: related-to
+  - target: ../control-device/yield-sign.yml
+    relationship: related-to
+  - target: ../design-element/median-refuge-island.yml
+    relationship: related-to
+  - target: ../../catalog/robbins-2019-saw-but-forgot.md
+    relationship: cites
+  - target: ../human-factor.ont.yml
+    relationship: instance-of
