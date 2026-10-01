@@ -1,0 +1,9 @@
+format_version: 1
+phase: stop-and-go-waves
+type: Investigation
+input:
+  commit: 146548616b081836ded1d8b261e130a7a2617ebb
+  manifest_sha256: 6ab886ae9eeca063274a7309d49a980e0b136d33bf47196be0a18067570558c8
+  config_sha256: d7049a4b9d98a8d0cf843310fd7becc0202d354b4c69ceccc7f8dedbb0e1e41b
+  kuten: inquiry
+  kuten_revision: 2
