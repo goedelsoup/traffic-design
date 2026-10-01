@@ -26,6 +26,9 @@ description: |
   expect a large minority to cross elsewhere. [inference] Wider streets and railings raise
   the share at the crossing. [inference] How far a pedestrian will divert to reach the
   crossing, as a function of distance, is not given by either source. [open]
+  Those who cross elsewhere perform
+  [crossing away from a crosswalk](../maneuver/crossing-away-from-crosswalk.yml), which has
+  its own gap and severity evidence. [inference]
 properties:
   behavior_kind: compliance
 links:
@@ -35,6 +38,9 @@ links:
   - target: ../maneuver/crosswalk-crossing.yml
     relationship: realized-in
     claim_tag: verified
+  - target: ../maneuver/crossing-away-from-crosswalk.yml
+    relationship: realized-in
+    claim_tag: inference
   - target: ../control-device/pedestrian-guardrail.yml
     relationship: related-to
   - target: ../design-element/marked-crosswalk.yml
