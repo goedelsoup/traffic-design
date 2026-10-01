@@ -1,0 +1,42 @@
+class: scenario
+label: Large truck making the near-side turn at a signalized intersection in the peak
+description: |
+  The four-leg signalized intersection in a weekday peak, with a large truck turning to the
+  near side (right in right-hand traffic) across a crosswalk and a two-wheeler stream on its
+  inside. The question it poses is what keeps the
+  [right-turning truck conflict](../interaction/right-turning-truck-vulnerable-user-conflict.yml)
+  from turning serious: a rule that the truck stop first, physical separation of the
+  two-wheelers, or lower speed at the stop line.
+properties:
+  prediction: |
+    A stop-first rule does little on its own unless drivers obey it. [inference] In Nanjing,
+    where such a rule carries a 200-yuan fine, 10% of right-turning large vehicles in
+    conflicts stopped and gave way, 64% slowed and gave way and 26% did not yield. [verified]
+    Source: [Zhu 2025](../../catalog/zhu-2025-nanjing-right-turn-trucks.md) Introduction,
+    Table 2. Two sites with green barriers and danger-zone signs did not differ
+    significantly in conflict severity from two without. [verified] Source: §3.2.
+    Separation and speed look more promising. [inference] With no physical separation of
+    motor and non-motor traffic on the entry, the odds of a serious conflict were 1.82 times
+    higher (95% CI 1.13–2.91). Each unit of stop-line speed raised them 1.32 times
+    (1.02–1.70). [verified] Source: Table 7. The speed unit is not given, and the sample
+    coded was 171 of 288 conflicts. [verified] Source: Tables 2, 7. So these odds ratios
+    rank the levers but do not size them for design. [inference]
+    Mean post-encroachment times at the four sites were 2.7–3.6 s. [verified] Source:
+    Table 6. Those are means of the conflicts the video caught, so they describe how close
+    the serious and slight events came, not a typical turn. [inference] What PET a design
+    should aim for at a truck turn is [open]: no threshold for it has been read.
+    The mix of other parties depends on the place. In Nanjing 87% were e-bike riders.
+    [verified] Source: Zhu 2025 Table 2. Where pedestrians dominate the corner, the conflict
+    would fall mostly on the crosswalk instead. [inference]
+  basis: hypothetical
+links:
+  - target: ../facility/four-leg-signalized-intersection.yml
+    relationship: configures
+  - target: ../demand-profile/weekday-am-peak.yml
+    relationship: loaded-by
+  - target: ../performance-measure/post-encroachment-time.yml
+    relationship: evaluated-by
+  - target: ../../catalog/zhu-2025-nanjing-right-turn-trucks.md
+    relationship: cites
+  - target: ../scenario.ont.yml
+    relationship: instance-of
