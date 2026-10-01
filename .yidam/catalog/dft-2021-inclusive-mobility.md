@@ -1,6 +1,6 @@
 ---
 name: "Department for Transport 2021 — Inclusive Mobility: a guide to best practice on access to pedestrian and transport infrastructure"
-description: "UK Department for Transport best-practice guide (December 2021, published 10 January 2022) on accessible pedestrian and transport infrastructure; §4.3 (footway gradients and crossfall) and §4.11 (dropped kerbs and raised crossings) read in full from the gov.uk PDF, later §3.2, §4.2 and the street works passages of §4.9 on widths."
+description: "UK Department for Transport best-practice guide (December 2021, published 10 January 2022) on accessible pedestrian and transport infrastructure; §4.3 (footway gradients and crossfall) and §4.11 (dropped kerbs and raised crossings) read in full from the gov.uk PDF, later §3.2, §4.2 and the street works passages of §4.9 on widths, and §3.4 and §4.5 on walking distances and seating."
 type: standard
 obtained: true
 retrieved: 2026-10-01
@@ -22,7 +22,8 @@ content record.
 (pp. 29–30); §4.11 Dropped kerbs and raised crossings (pp. 43–44); the §6.1 blister-surface
 purpose statement. A later reading added §3.2 (p. 19), the opening of §4 (p. 27), §4.2
 Width and height clearance (p. 28) and the street works passages of §4.9 (pp. 38–39).
-Other sections were not read.
+A third reading added §3.4 Walking distances (p. 26) and §4.5 Seating (p. 31). Other
+sections were not read.
 
 - Status: "This document is a guide to best practice on access to pedestrian and transport
   infrastructure" (§1.1). It "supersedes Inclusive Mobility first published by the Department
@@ -54,6 +55,18 @@ Other sections were not read.
   enable a wheelchair user and a walker to pass each other." At an obstacle "the absolute
   minimum width should be 1000mm, but the maximum length of such a restricted space should
   be 6 metres." Unobstructed height should generally be at least 2300 mm.
+- §3.4 (p. 26): "The figures in the following table are average recommendations - there is
+  much variation between individuals." Recommended distance limit without a rest: wheelchair
+  users 150 metres; vision impaired people 150 metres; walking stick and cane users 50
+  metres; mobility impaired people without a walking stick 100 metres. "Research based on a
+  follow-up study to the London Area Travel Survey found that of all the people with an
+  impairment who were able to walk at all, approximately 30% could manage no more than 50
+  metres without stopping or severe discomfort and a further 20% could only manage between
+  50 and 200 metres." In the same study, "9% of the survey respondents could stand for less
+  than a minute without discomfort, 24% could manage between one and five minutes and a
+  further 22% could stand for up to ten minutes."
+- §4.5 (p. 31): "In commonly used pedestrian areas, and transport interchanges and stations,
+  seats should be provided at intervals of no more than 50 metres."
 - §4.9 (pp. 38–39): a walkway in the carriageway during works "should have a minimum width
   of 1200mm, and an absolute minimum width, unobstructed by, for example, barrier bases or
   feet, of 1000mm." Beside scaffolding, and around temporary obstructions, the footway
@@ -69,6 +82,9 @@ Other sections were not read.
 - No evidence is cited for the numeric limits in §4.2, §4.3, §4.9 or §4.11, and the §3.2
   space needs are given without a source or a percentile; §1.2 refers to a research
   report that was not read.
+- §3.4 names its survey only as "a follow-up study to the London Area Travel Survey", with
+  no date, sample size or reference, and does not say how the table's limits were derived
+  from it. Why vision impaired people share the wheelchair users' 150 m is not explained.
 - §4.11's sentence on approach gradient is garbled ("the maximum gradient on the direct
   approach to the dropped kerb, the gradient should not exceed 1 in 12").
 - The guide does not state which of the UK's nations it applies to; it cites documents from
