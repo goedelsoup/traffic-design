@@ -23,8 +23,8 @@ details were taken from Crossref and checked against the title page.
   vehicle density exceeds a certain critical value. Thus, a bottleneck is only a trigger and
   not the essential origin of a traffic jam."
 - **Figure 1.** Freeway fundamental diagram from one month of data at a point. "The critical
-  density is nearly 25 (vehicles km−1)." The data are from the Japan Highway Public
-  Corporation.
+  density is nearly 25 (vehicles km−1)." The data were "measured by the Japan Highway Public
+  Cooperation" [sic].
 - **Setup** (p.4).
   - "The circumference is 230 m, and the number of vehicles is 22."
   - The drivers were asked to cruise at about 30 km/h with almost uniform spacing, and were
