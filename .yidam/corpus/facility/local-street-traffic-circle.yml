@@ -1,0 +1,38 @@
+class: facility
+label: Local-street traffic circle
+description: |
+  A small circular island, usually 6–8 m across, placed at the intersection of two local
+  streets. All traffic must go around it to the right. [verified] Source:
+  [Harris et al. 2013](../../catalog/harris-2013.md) Table 1. In Vancouver it is a
+  traffic-calming device on residential streets, "unlike major street roundabouts common in
+  Europe". [verified] Source: Discussion. It differs from a
+  [single-lane roundabout](single-lane-roundabout.yml), which has designed entries and a
+  circulatory roadway sized to set vehicle speed. [inference]
+  For cyclists it made an otherwise safe intersection more dangerous. In a case-crossover
+  study of 690 injured adult cyclists, junctions of two local streets had about one-fifth the
+  odds of injury of junctions of two major streets (adjusted OR 0.19, 0.05–0.66). [verified]
+  Traffic circles had the highest odds of any intersection type (adjusted OR 7.98,
+  1.79–35.6). [verified] Source: Abstract and Discussion. All circles were in Vancouver, at junctions of two
+  local streets. Of the crashes there, 8 were with motor vehicles that did not see the cyclist
+  and 9 were single-cyclist crashes such as "hitting the curb, sliding on the sharp turn".
+  [verified] Source: Discussion.
+  So the island adds two hazards to a quiet junction: a fixed object at the cyclist's path,
+  and a turn tight enough to lose grip. The island may also keep drivers going round it from
+  seeing a cyclist. [inference] The wide interval suggests few circle sites. The count was not in the text
+  read. [inference]
+  Whether larger circles or a different island shape remove the excess is [open]. The study
+  cites Swedish work, not read here, in which roundabouts with radii over 10 m were safer for
+  cyclists than smaller ones. [verified] Source: Discussion. The circle is meant to calm motor
+  traffic. The study reports no circle-specific effect on motor-vehicle speeds or crashes.
+  [verified]
+properties:
+  facility_type: roundabout
+  setting: urban
+links:
+  - target: ../design-element/central-island.yml
+    relationship: composed-of
+    claim_tag: inference
+  - target: ../../catalog/harris-2013.md
+    relationship: cites
+  - target: ../facility.ont.yml
+    relationship: instance-of
