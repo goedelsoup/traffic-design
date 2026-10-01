@@ -12,9 +12,21 @@ description: |
   a wave. [verified]
   Throughput rose by 14.1% and 9.8% in two experiments and fell by 2.5% in the third.
   [verified]
-  That a few such vehicles would damp waves on a multi-lane freeway, where lane changes into
-  the gap they leave start new waves, is [open]. Stern et al. say multi-lane experiments are
-  needed. [verified]
+  The effect carries onto an open multi-lane freeway, but only locally. On I-24 at rush hour,
+  one controlled car in lane 3 of four cut the speed variance of the vehicles behind it by 52%
+  against those in front. Oscillations returned about 600 m behind it, and a lane without a
+  controlled car carried the wave unchanged. [verified] Source:
+  [Hayat et al. 2025](../../catalog/hayat-2025.md). That is one wave on one morning, with no
+  repeated runs. [verified]
+  At fleet scale the evidence is anecdotal. With 100 controlled cars at a low penetration rate
+  (the authors expected about 1–3%), the waves were not removed. In one wave, active cars
+  damped it, inactive ones let it regrow, and later active ones damped it again. No fleet-wide
+  effect size is reported. [verified] Source: [Lee et al. 2025](../../catalog/lee-2025.md).
+  Two things remain [open]. One is how many controlled cars per lane would keep a freeway free of
+  waves, given that each one's effect fades within about 600 m. The other is whether lane changes
+  into the gap such a car leaves start new waves. Cut-ins disengaged the I-24 controllers and
+  were handled by a separate recovery controller, but their net effect on the flow was not
+  measured. [verified]
 properties:
   pathway: |
     One vehicle holds a speed near the flow's average → it lets the gap ahead open and close
@@ -30,6 +42,10 @@ links:
   - target: ../behavior/car-following.yml
     relationship: produces
   - target: ../../catalog/stern-2018.md
+    relationship: cites
+  - target: ../../catalog/hayat-2025.md
+    relationship: cites
+  - target: ../../catalog/lee-2025.md
     relationship: cites
   - target: ../mechanism.ont.yml
     relationship: instance-of
