@@ -1,0 +1,59 @@
+class: design-parameter
+label: Footway clear width
+description: |
+  The width of footway left free for walking once street furniture, poles and other
+  obstacles are taken out. [inference] Two British guidance documents set its floor by who
+  must be able to pass whom, not by how many people walk. [inference]
+  Inclusive Mobility gives 2000 mm as the minimum "under normal circumstances", because it
+  lets two wheelchair users pass, even on larger mobility scooters. [verified] Where physical
+  constraints prevent that, 1500 mm "could be regarded as the minimum acceptable under most
+  circumstances", enough for a wheelchair user and a walker to pass. [verified] Past an
+  obstacle such as a lamp column the absolute minimum is 1000 mm, over at most 6 m.
+  [verified] Source: [Inclusive Mobility](../../catalog/dft-2021-inclusive-mobility.md)
+  §4.2, p. 28. The space needs behind these run from under 700 mm for a person walking
+  unaided to 1100 mm with a long cane and 1500 mm for a wheelchair user beside a walker.
+  [verified] Source: §3.2, p. 19. Neither section cites the observations behind its
+  numbers. [verified]
+  Manual for Streets sets "generally" 2 m of unobstructed width on lightly used streets and
+  says width should grow with pedestrian volume, near schools and shops, and beside heavy
+  traffic. [verified] It warns that too little width "may encourage people to step into the
+  carriageway" but gives no flow threshold and cites no observation. [verified] Source:
+  [Manual for Streets](../../catalog/manual-for-streets-2007.md) §6.3.22–23, p. 68.
+  So both documents leave the width a given flow needs to the designer, and the corpus has
+  no source that relates footway width to how often people step into the road. [open]
+  On capacity alone the 2 m floor is generous for ordinary streets. In laboratory corridors
+  two-way flow peaked at about 1.5 persons per metre per second. [verified] Source:
+  [Zhang et al. 2012](../../catalog/zhang-2012.md) pp. 8–10. At that rate a 2 m clear width
+  would carry about 10,800 people an hour, more than three times the busiest mean hour in the
+  [shopping-street profile](../demand-profile/high-street-retail-footfall.yml), whose
+  footway widths are not recorded. [inference]
+  The laboratory peak is reached at a crowded, uncomfortable density, so a footway designed
+  to it would be full. [inference] The width a design should give at a stated comfort
+  level, rather than at capacity, is [open] here.
+  Works shrink the width. Inclusive Mobility asks for at least 1200 mm, and 1000 mm absolute,
+  for a walkway in the carriageway during works, and 1200 mm in lightly used areas or 1500 mm
+  in busier ones beside scaffolding. [verified] Source: §4.9, pp. 38–39. See the
+  [active work zone](../context/active-work-zone.yml).
+  On a stair the comparable quantity is the
+  [effective width](stair-effective-width.yml), which subtracts a boundary layer from the
+  clear width; whether a footway needs the same deduction for kerbs and building fronts is
+  [open] here.
+properties:
+  symbol: w_fw
+  unit: m
+  quantity_kind: width
+links:
+  - target: ../design-element/footway.yml
+    relationship: parameter-of
+  - target: stair-effective-width.yml
+    relationship: related-to
+  - target: ../flow-phenomenon/pedestrian-speed-density-relation.yml
+    relationship: related-to
+  - target: ../../catalog/dft-2021-inclusive-mobility.md
+    relationship: cites
+  - target: ../../catalog/manual-for-streets-2007.md
+    relationship: cites
+  - target: ../../catalog/zhang-2012.md
+    relationship: cites
+  - target: ../design-parameter.ont.yml
+    relationship: instance-of

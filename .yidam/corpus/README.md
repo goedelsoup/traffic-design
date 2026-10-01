@@ -33,7 +33,7 @@ Sorted by: kind, then alphabetically.
 | [pedestrian-scanning-before-crossing.yml](behavior/pedestrian-scanning-before-crossing.yml) | behavior | Pedestrian scanning before crossing (looking left and right) | 7 | 7v / 2i / 1o | — | 43 |
 | [speed-choice.yml](behavior/speed-choice.yml) | behavior | Driver speed choice | 7 | 4v / 7i / 2o | — | 47 |
 | [stop-go-decision-at-yellow.yml](behavior/stop-go-decision-at-yellow.yml) | behavior | Stop-or-go decision at yellow onset | 3 | 0v / 2i / 0o | — | 16 |
-| [active-work-zone.yml](context/active-work-zone.yml) | context | Active road work zone | 3 | 9v / 4i / 1o | 1v / 0i / 0o | 43 |
+| [active-work-zone.yml](context/active-work-zone.yml) | context | Active road work zone | 5 | 10v / 5i / 1o | 1v / 0i / 0o | 55 |
 | [child-protection-zone.yml](context/child-protection-zone.yml) | context | Child protection zone (school zone) | 7 | 7v / 9i / 1o | 0v / 3i / 0o | 63 |
 | [clock-change-transition.yml](context/clock-change-transition.yml) | context | Clock change between standard and daylight saving time | 4 | 10v / 4i / 1o | 0v / 2i / 0o | 45 |
 | [darkness.yml](context/darkness.yml) | context | Darkness | 8 | 6v / 6i / 1o | — | 59 |
@@ -91,6 +91,7 @@ Sorted by: kind, then alphabetically.
 | [corner-curb.yml](design-element/corner-curb.yml) | design-element | Corner kerb return | 3 | 0v / 2i / 0o | — | 16 |
 | [cycle-track.yml](design-element/cycle-track.yml) | design-element | Cycle track | 5 | 6v / 4i / 2o | — | 43 |
 | [egress-stair.yml](design-element/egress-stair.yml) | design-element | Egress stair | 4 | 4v / 4i / 1o | — | 31 |
+| [footway.yml](design-element/footway.yml) | design-element | Footway (sidewalk) | 4 | 2v / 3i / 0o | — | 26 |
 | [marked-crosswalk.yml](design-element/marked-crosswalk.yml) | design-element | Marked crosswalk | 4 | 7v / 2i / 0o | — | 38 |
 | [median-refuge-island.yml](design-element/median-refuge-island.yml) | design-element | Median refuge island | 4 | 3v / 3i / 0o | — | 30 |
 | [on-street-parking-lane.yml](design-element/on-street-parking-lane.yml) | design-element | On-street parking lane | 2 | 3v / 4i / 1o | — | 24 |
@@ -104,6 +105,7 @@ Sorted by: kind, then alphabetically.
 | [corner-radius.yml](design-parameter/corner-radius.yml) | design-parameter | Corner radius | 4 | 2v / 2i / 0o | — | 28 |
 | [cycle-lane-width.yml](design-parameter/cycle-lane-width.yml) | design-parameter | Cycle lane width | 3 | 5v / 4i / 2o | 0v / 1i / 0o | 39 |
 | [entry-path-radius.yml](design-parameter/entry-path-radius.yml) | design-parameter | Roundabout entry path radius (R1) | 3 | 2v / 2i / 0o | — | 23 |
+| [footway-clear-width.yml](design-parameter/footway-clear-width.yml) | design-parameter | Footway clear width | 7 | 9v / 4i / 3o | — | 59 |
 | [hump-height.yml](design-parameter/hump-height.yml) | design-parameter | Hump height | 2 | 0v / 2i / 0o | — | 18 |
 | [kerb-height.yml](design-parameter/kerb-height.yml) | design-parameter | Kerb height | 6 | 6v / 7i / 2o | — | 55 |
 | [lane-width.yml](design-parameter/lane-width.yml) | design-parameter | Lane width | 2 | 0v / 1i / 1o | — | 17 |

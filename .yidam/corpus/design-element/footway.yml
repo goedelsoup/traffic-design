@@ -1,0 +1,26 @@
+class: design-element
+label: Footway (sidewalk)
+description: |
+  The part of a street, usually raised, on which pedestrians have the right of way, beside the
+  part meant for vehicles. [verified] Source:
+  [Inclusive Mobility](../../catalog/dft-2021-inclusive-mobility.md) §4, p. 27, which takes
+  the definition from national highway law. The same guide treats paths away from roads the
+  same way for design. [verified] Source: §4, p. 27.
+  As an element it is the walking surface itself, while the
+  [urban footway facility](../facility/urban-footway.yml) is the whole place people walk
+  between crossings. [inference] Its main dial is its
+  [clear width](../design-parameter/footway-clear-width.yml), which sets who can pass whom
+  and, at high flow, how much the stream can carry. [inference] Its kerb is a separate
+  element, dimensioned by [kerb height](../design-parameter/kerb-height.yml). [inference]
+properties:
+  element_kind: separation
+  primary_function: keep people walking apart from vehicle traffic along a street
+links:
+  - target: ../design-parameter/footway-clear-width.yml
+    relationship: has-parameter
+  - target: ../facility/urban-footway.yml
+    relationship: related-to
+  - target: ../../catalog/dft-2021-inclusive-mobility.md
+    relationship: cites
+  - target: ../design-element.ont.yml
+    relationship: instance-of
