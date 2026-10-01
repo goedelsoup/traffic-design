@@ -1,0 +1,97 @@
+---
+name: "Department for Transport — road safety open data (STATS19), collision, vehicle and casualty files 2021–2025, pedal cycles recorded on the footway"
+description: "Police-recorded personal injury collisions in Great Britain, 2021–2025, involving a pedal cycle whose recorded location was the footway (pavement), compared with pedal cycles on the main carriageway; rider age, collisions with pedestrians only, the other vehicle's manoeuvre and junction location, and casualty severity."
+type: dataset
+obtained: true
+retrieved: 2026-10-01
+location:
+  - kind: url
+    value: https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-collision-last-5-years.csv
+    description: collision file, last 5 years, as read
+  - kind: url
+    value: https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-vehicle-last-5-years.csv
+    description: vehicle file, last 5 years, as read
+  - kind: url
+    value: https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-casualty-last-5-years.csv
+    description: casualty file, last 5 years, as read
+  - kind: url
+    value: https://assets.publishing.service.gov.uk/media/6ab2a71d997a4b2950cced58/dft-road-casualty-statistics-road-safety-open-dataset-data-guide-2025.xlsx
+    description: open dataset data guide 2025 (code lists and the historic-to-2024 code mapping), as read
+  - kind: url
+    value: https://www.gov.uk/government/statistical-data-sets/road-safety-open-data
+    description: gov.uk statistical data set page
+---
+
+Department for Transport, *Road safety open data*, the collision, vehicle and casualty files
+for the last 5 years; the same release as
+[flooded surface](dft-stats19-2021-2025-flooded-surface.md).
+
+**What was read:** every vehicle row with `vehicle_type` 1 ("Pedal cycle"), its
+`vehicle_location_restricted_lane`, `vehicle_manoeuvre`, `junction_location` and
+`age_of_driver`; the other vehicle in two-vehicle collisions; the collision's
+`number_of_vehicles` count of vehicle rows, `urban_or_rural_area` and `speed_limit`; and the
+casualty rows of the same collisions. Counts are by this catalog's own tally.
+
+Code labels, from the data guide. `vehicle_location_restricted_lane` 9 "Footway (pavement)",
+0 "On main carriageway (not in restricted lane)", 5 "Cycleway or shared use footway (not part
+of main carriageway)", 4 "Cycle lane (on main carriageway)", 99 "unknown (self reported)".
+Sheet 2 maps the historic field's code 9 "Footway (pavement)" to the 2024 field's code 9, so the
+footway code is the same before and after the 2024 specification. `vehicle_manoeuvre` 1
+"Reversing", 5 "Moving off", 7 "Turning left", 9 "Turning right", 19 "Going ahead".
+`junction_location` 0 "Not at or within 20 metres of junction", 5 "Leaving main road", 6
+"Entering main road". `pedestrian_location` 6 "On footway or verge". `casualty_class` 3
+"Pedestrian".
+
+Pedal cycles by location, 2021–2025: main carriageway 59,509; unknown (99) 12,205; cycle lane
+3,581; footway 3,040; cycleway or shared use footway 1,235; missing 1,181; other codes 735; all
+81,486. Footway cycles by year, 2021 to 2025: 610, 526, 560, 622, 722.
+
+| 2021–2025, pedal cycles | Footway (9) | Main carriageway (0) |
+|---|---:|---:|
+| Cycles | 3,040 | 59,509 |
+| Rider under 16, of known age | 810 of 2,708 (29.9%) | 6,751 of 57,385 (11.8%) |
+| Cycle the only vehicle | 654 (21.5%) | 3,187 (5.4%) |
+| Cycle the only vehicle, a pedestrian injured | 457 (15.0%) | 1,226 (2.1%) |
+| Two vehicles | 2,303 (75.8%) | 54,168 (91.0%) |
+| Cycle not at or within 20 m of a junction | 1,252 (41.2%) | 17,602 (29.6%) |
+| Cycle going ahead | 2,584 (85.0%) | 45,269 (76.1%) |
+| Urban | 2,719 (89.4%) | 47,547 (79.9%) |
+| 20 or 30 mph limit | 2,805 (92.3%) | 51,148 (86.0%) |
+| Rider casualties, killed or serious | 630 of 2,518 (25.0%) | 15,848 of 57,363 (27.6%) |
+| Rider casualties, fatal | 22 | 405 |
+| Pedestrian casualties in the same collisions | 508 | 1,498 |
+| … of which killed or serious | 172 (33.9%) | 510 (34.0%) |
+
+The other vehicle in two-vehicle collisions, as a share of two-vehicle collisions (2,303 and
+54,168):
+
+| Other vehicle | Footway cycle | Carriageway cycle |
+|---|---:|---:|
+| A car (type 9) | 1,813 (78.7%) | 43,472 (80.3%) |
+| Reversing (1) | 138 (6.0%) | 655 (1.2%) |
+| Moving off (5) | 327 (14.2%) | 5,390 (10.0%) |
+| Turning left (7) | 332 (14.4%) | 5,474 (10.1%) |
+| Turning right (9) | 252 (10.9%) | 10,151 (18.7%) |
+| Going ahead (19) | 735 (31.9%) | 21,191 (39.1%) |
+| Entering main road (junction location 6) | 358 (15.5%) | 4,422 (8.2%) |
+| Leaving main road (junction location 5) | 158 (6.9%) | 3,165 (5.8%) |
+
+Pedestrian casualties in collisions where a footway cycle was the only vehicle: 470, of whom
+406 were recorded "On footway or verge". Their age bands: 0–5, 41; 6–10, 32; 11–15, 20; 16–55,
+180; 56–65, 78; 66–75, 62; over 75, 45; missing, 12. For carriageway cycles alone with a
+pedestrian, 1,251 pedestrian casualties, 118 of them on the footway or verge.
+
+## Defects noticed
+
+- **No exposure.** Nothing records how much cycling happens on footways, so these are crash
+  mixes, not risks per kilometre ridden.
+- **One location per vehicle.** The field gives one location; a rider leaving the footway into
+  the carriageway, or crossing a side road from it, may be coded either way. The guide does not
+  say at what moment the location is judged.
+- **Unknown is large.** 15% of pedal cycles have location 99, more than four times the footway
+  count.
+- **Severity reporting is mixed.** Raw `casualty_severity` was used; police forces moved to
+  injury-based reporting at different times, which raises the recorded serious share. Both
+  groups are affected, but not necessarily equally.
+- **Footway cycling unreported.** A footway rider who hits a pedestrian without injury, or who
+  falls alone, is outside the data.
