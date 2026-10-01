@@ -32,6 +32,15 @@ description: |
   junction. [inference] That is the part of the triangle the short scan leaves unseen.
   [inference]
 
+  **Looking is not keeping.** A scan that reaches a vehicle does not guarantee the driver
+  still holds it when deciding to go. In another simulator study, drivers pulling out at a
+  stop-controlled crossroads had looked at 11 of the 16 approaching motorcycles they then
+  failed to report. [verified] Source:
+  [Robbins et al. 2019](../../catalog/robbins-2019-saw-but-forgot.md) Study 3. Forgetting
+  went with more head movements after the look. [verified] So more scanning after the look
+  is not always safer. [inference] See
+  [short-term memory of scanned traffic](../human-factor/short-term-memory-of-scanned-traffic.yml).
+
   **Limits.** It was a simulator, with small groups of 14 to 15 normal-vision drivers, and no
   eye tracker, so a small head turn with a large eye movement counts as a small scan.
   [verified] Source: the catalog entry's defects. The target was a standing figure, not a
@@ -58,6 +67,11 @@ links:
     relationship: related-to
   - target: ../interaction/turning-vehicle-pedestrian-conflict.yml
     relationship: related-to
+  - target: ../human-factor/short-term-memory-of-scanned-traffic.yml
+    relationship: shaped-by
+    claim_tag: inference
+  - target: ../../catalog/robbins-2019-saw-but-forgot.md
+    relationship: cites
   - target: ../../catalog/bowers-2019-head-scanning-at-intersections.md
     relationship: cites
   - target: ../behavior.ont.yml
