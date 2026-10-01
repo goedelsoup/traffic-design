@@ -22,6 +22,13 @@ description: |
   approach-level peaks overstates the total. [verified] Source: NCHRP 599 p.47. 78% of the
   counts came from the northwest US. [verified] Values in other regions and countries may
   differ. [inference]
+  Trip starts across all modes peak earlier. In England in 2025, 12% of weekday trips started
+  between 15:00 and 15:59 and 8% between 17:00 and 17:59, and over half of the earlier hour's
+  trips were to or from school. [verified] Source:
+  [National Travel Survey](../../catalog/dft-nts-2025-school-trips.md) NTS0502a–b, 2025. So near
+  schools the busiest pedestrian hour of the afternoon may be the
+  [school run](weekday-school-run.yml), not this one. [inference] Whether that holds for
+  intersection counts, which measure vehicles passing rather than trips starting, is [open].
 properties:
   volume: 1800
   period: peak-hour
@@ -37,6 +44,8 @@ links:
   - target: ../../catalog/teschke-2012.md
     relationship: cites
   - target: ../../catalog/nchrp-599.md
+    relationship: cites
+  - target: ../../catalog/dft-nts-2025-school-trips.md
     relationship: cites
   - target: ../demand-profile.ont.yml
     relationship: instance-of
