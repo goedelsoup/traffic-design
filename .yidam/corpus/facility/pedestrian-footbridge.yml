@@ -46,6 +46,30 @@ description: |
   [a festival crowd dispersing over a footbridge](../scenario/festival-crowd-dispersing-over-a-footbridge.yml). What crowd size a given footbridge can carry before it sways cannot be read
   from its width or level of service; it needs the bridge's damping and the walkers'
   σ̄, and how σ̄ varies with crowd density and walking speed is [open] in the source read.
+
+  **Crossing below it instead.** A footbridge over a road is only safe for those who use it.
+  [inference] In Great Britain, 2021–2025, police recorded 168 pedestrian casualties in
+  collisions whose nearest crossing facility within 50 m was a footbridge or subway; 14 died
+  and 48 were seriously injured. [verified] Source:
+  [STATS19, pedestrians near a footbridge or subway](../../catalog/dft-stats19-2021-2025-pedestrians-near-footbridge-or-subway.md).
+  Of the 168, 62 were crossing elsewhere in the carriageway, 19 were crossing within 50 m of
+  a crossing, and 22 were in the centre of the carriageway. [verified] So most were on the
+  road surface at grade, a few metres from a way over or under it. [inference] Whether
+  they could have reached the footbridge or subway from where they were is not recorded.
+  [verified] Source: the catalog entry's defects.
+
+  **Where the deaths were.** Dual carriageways held 62 of the 168, against 8,363 of all
+  94,398 pedestrian casualties. [verified] So these sites are mostly on wide, fast roads,
+  where footbridges are built. [inference] All 14 deaths were on roads limited to 40 mph or
+  more, and 13 of them on such dual carriageways. [verified] On 40 mph-plus dual
+  carriageways 13 of 37 pedestrians died here, against 371 of 2,353 on all such roads.
+  [verified] That is 35% against 16%. [inference] The numbers are small, and casualties in
+  one collision are not independent. [verified] Source: the catalog entry's defects. So the gap may be partly chance, and partly a
+  difference within that road class in speed or width. [inference] Why people cross at grade
+  next to a footbridge, and whether stairs, ramps or detour length drive it, is [open] in
+  this corpus. See
+  [crossing away from a crosswalk](../maneuver/crossing-away-from-crosswalk.yml) and
+  [crossing location choice](../behavior/crossing-location-choice.yml).
 properties:
   facility_type: corridor
   setting: urban
@@ -62,5 +86,11 @@ links:
   - target: ../model/weidmann-speed-density-function.yml
     relationship: related-to
     claim_tag: inference
+  - target: ../maneuver/crossing-away-from-crosswalk.yml
+    relationship: related-to
+  - target: ../behavior/crossing-location-choice.yml
+    relationship: related-to
+  - target: ../../catalog/dft-stats19-2021-2025-pedestrians-near-footbridge-or-subway.md
+    relationship: cites
   - target: ../facility.ont.yml
     relationship: instance-of
