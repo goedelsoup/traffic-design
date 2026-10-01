@@ -1,0 +1,22 @@
+class: jurisdiction
+label: India
+description: |
+  India, where Suman, Mondal and Lokesh filmed pedestrians crossing a six-lane arterial in
+  Patna, Bihar, among two-wheelers, auto-rickshaws, cars and a few trucks and buses. [verified]
+  Source: [Suman et al. 2026](../../catalog/suman-2026.md), Study area and Table 3. The authors
+  describe Indian traffic as heterogeneous and argue that pedestrian design guidelines
+  "primarily derived from behavioral models in developed nations, are often incongruent" with
+  it. [verified] Source: Introduction. That argument is theirs; the corpus holds no Indian
+  standard to test it against. [inference]
+  More than half the vehicles counted in Patna were two- or three-wheelers, a mix none of the
+  corpus's other jurisdictions shows in its sources. [inference] Tagging a finding with India
+  records where the pedestrians were filmed. [inference] The side of the road traffic keeps
+  to is recorded without a source read. [inference]
+properties:
+  level: national
+  drives_on: left
+links:
+  - target: ../../catalog/suman-2026.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

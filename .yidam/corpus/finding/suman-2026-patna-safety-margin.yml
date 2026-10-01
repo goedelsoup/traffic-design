@@ -1,0 +1,52 @@
+class: finding
+label: Suman et al. 2026 — in Patna, pedestrians kept about a second less margin from two-wheelers than from trucks and buses at the same gap
+description: |
+  At three unsignalized mid-block crossings of a six-lane arterial in Patna, 722 filmed
+  pedestrian–vehicle interactions gave a safety margin, the time between pedestrian and vehicle
+  at the conflict point, that rose with the vehicular gap (0.383 s per s), the vehicle's speed
+  (0.032 s per km/h) and the pedestrian's speed (0.428 s per m/s). [verified] Against trucks and
+  buses, the margin was 0.964 s lower for two-wheelers, 0.897 s for auto-rickshaws and 0.602 s
+  for cars, other things equal. R² was 0.553. [verified] Source:
+  [Suman et al. 2026](../../catalog/suman-2026.md) Tables 9–10.
+  The margin is post-encroachment time measured from the pedestrian's side. [inference]
+  Only about 0.38 s of each extra second of gap shows up as margin. [inference] Where the rest
+  goes, in waiting or in slower walking, the paper does not say. [open]
+  Faster vehicles going with larger margins is read by the authors as pedestrian caution, "not
+  ... improved pedestrian safety at higher vehicle speeds". [verified] Source: Discussion. The
+  paper's ranking of pedestrian speed and gap as "the most influential" compares coefficients
+  in different units, so it does not establish which matters more. [inference]
+  26% of pedestrians rolled into gaps and 55% crossed in groups. [verified] Neither changed the
+  margin significantly once gap, speeds and vehicle type were in the model. [verified] Source:
+  Table 6; Discussion.
+  The paper has internal slips. The text gives R² as 0.533 against 0.553 in its table, a
+  coefficient is printed as 6.031 where neighbouring models give about 0.03, and several
+  p-values do not match their t statistics. [verified] Source: Tables 9–10; see the catalog
+  entry. The coefficients of the final model are consistent across its own table, so they are
+  used here; the stated significance levels are less trustworthy. [inference]
+properties:
+  method: cross-sectional
+  effect_value: -0.964
+  effect_unit: s of pedestrian safety margin, two-wheeler against truck or bus, at equal gap and speeds (OLS)
+  conditions: |
+    Three unsignalized mid-block crossings, 8.8–12 m long, on the Old Bypass Road, Patna,
+    India; about 13.5 h of weekday video. [verified] Vehicles were 31.8% two-wheelers, 26.5%
+    three-wheelers, 37.4% cars and SUVs and 4.4% trucks and buses, so the heavy-vehicle
+    reference category rests on 32 vehicles. [verified] Age and gender were judged from video.
+    [verified] Mean pedestrian speed was about 0.95 m/s, with a minimum of 0.08 m/s. [verified]
+    Source: Tables 1, 3, 5–6; Data extraction. That mean is below the MUTCD's 3.5 ft/s
+    (1.07 m/s) clearance speed recorded under [walking speed](../human-factor/walking-speed.yml),
+    so either these crossers were slow or the speeds include hesitation. [inference]
+  standing: verified
+links:
+  - target: ../performance-measure/post-encroachment-time.yml
+    relationship: quantifies
+    claim_tag: inference
+  - target: ../facility/uncontrolled-pedestrian-crossing.yml
+    relationship: observed-at
+    claim_tag: inference
+  - target: ../jurisdiction/india.yml
+    relationship: observed-in
+  - target: ../../catalog/suman-2026.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
