@@ -47,6 +47,14 @@ description: |
   251 were in single-vehicle collisions. [verified] Source:
   [STATS19 oil or diesel](../../catalog/dft-stats19-2021-2025-oil-or-diesel.md). See
   [oil or diesel on the carriageway](../context/oil-or-diesel-on-carriageway.yml).
+  Riders also meet turning vehicles in the [bus lane](../design-element/bus-lane.yml). In
+  British two-vehicle injury collisions, 2021–2025, with only a motorcycle in a bus lane or
+  busway, the other vehicle was turning left in 188 of 439 and turning right in 155.
+  [verified] Source:
+  [STATS19 bus-lane collisions](../../catalog/dft-stats19-2021-2025-bus-lane-collisions.md).
+  It is the same turn across a moving rider as in filtering, with the queue in the next lane
+  hiding the rider. [inference] Whether the riders were allowed in those lanes is not
+  recorded. [verified]
 properties:
   protection: unprotected
 links:
@@ -74,6 +82,10 @@ links:
   - target: ../context/oil-or-diesel-on-carriageway.yml
     relationship: related-to
   - target: ../../catalog/dft-stats19-2021-2025-oil-or-diesel.md
+    relationship: cites
+  - target: ../design-element/bus-lane.yml
+    relationship: related-to
+  - target: ../../catalog/dft-stats19-2021-2025-bus-lane-collisions.md
     relationship: cites
   - target: ../road-user-type.ont.yml
     relationship: instance-of
