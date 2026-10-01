@@ -110,6 +110,7 @@ Sorted by: kind, then alphabetically.
 | [four-leg-signalized-intersection.yml](facility/four-leg-signalized-intersection.yml) | facility | Four-leg signalized intersection | 6 | 0v / 2i / 0o | — | 24 |
 | [freeway-lane-drop.yml](facility/freeway-lane-drop.yml) | facility | Freeway lane drop | 3 | 1v / 3i / 0o | — | 23 |
 | [local-street-traffic-circle.yml](facility/local-street-traffic-circle.yml) | facility | Local-street traffic circle | 3 | 7v / 3i / 1o | 0v / 1i / 0o | 38 |
+| [railway-level-crossing.yml](facility/railway-level-crossing.yml) | facility | Railway level crossing | 3 | 8v / 6i / 1o | 0v / 1i / 0o | 42 |
 | [school-street.yml](facility/school-street.yml) | facility | School street (timed motor-vehicle restriction outside a school) | 3 | 7v / 3i / 1o | 0v / 1i / 0o | 36 |
 | [shared-space-street.yml](facility/shared-space-street.yml) | facility | Shared-space street | 4 | 8v / 4i / 1o | 1v / 1i / 0o | 44 |
 | [single-lane-roundabout.yml](facility/single-lane-roundabout.yml) | facility | Single-lane four-leg roundabout | 7 | 5v / 2i / 1o | — | 40 |
@@ -283,7 +284,7 @@ Sorted by: kind, then alphabetically.
 | [pouw-2024-stair-speed-mixture.yml](model/pouw-2024-stair-speed-mixture.yml) | model | Pouw et al. two-Gaussian stair speed distribution | 6 | 3v / 1i / 1o | 0v / 3i / 0o | 35 |
 | [single-file-required-length.yml](model/single-file-required-length.yml) | model | Single-file required-length relation | 6 | 4v / 2i / 0o | 0v / 2i / 0o | 33 |
 | [social-force-model.yml](model/social-force-model.yml) | model | Social force model | 11 | 15v / 3i / 6o | 0v / 3i / 1o | 95 |
-| [control-delay.yml](performance-measure/control-delay.yml) | performance-measure | Control delay | 4 | 4v / 1i / 0o | — | 27 |
+| [control-delay.yml](performance-measure/control-delay.yml) | performance-measure | Control delay | 5 | 5v / 2i / 1o | — | 37 |
 | [cyclist-injury-risk.yml](performance-measure/cyclist-injury-risk.yml) | performance-measure | Cyclist injury risk by route type | 2 | 2v / 1i / 0o | — | 22 |
 | [driver-yielding-rate.yml](performance-measure/driver-yielding-rate.yml) | performance-measure | Driver yielding rate | 3 | 2v / 1i / 0o | 0v / 1i / 0o | 23 |
 | [entry-lane-capacity.yml](performance-measure/entry-lane-capacity.yml) | performance-measure | Entry-lane capacity | 3 | 3v / 1i / 0o | 0v / 1i / 0o | 22 |
