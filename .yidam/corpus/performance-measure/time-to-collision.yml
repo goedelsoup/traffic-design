@@ -1,0 +1,27 @@
+class: performance-measure
+label: Time-to-collision
+description: |
+  The time until two road users would collide if both kept their current speed and path. A
+  conflict is scored by the minimum value reached: "TTC is the minimum time-to-collision value
+  observed during the conflict." [verified] SSAM records a conflict at a TTC of 1.5 s or less
+  by default. Events with larger TTC "are not generally considered in the safety community to
+  be "severe" enough events for recording in a traditional field conflict study". [verified]
+  Source: [FHWA-HRT-08-051](../../catalog/fhwa-hrt-08-051.md).
+  TTC needs both users on a collision course, so it suits following and rear-end conflicts,
+  where the follower closes on the leader along one path. Crossing paths that miss in time are
+  better scored by [post-encroachment time](post-encroachment-time.yml). [inference]
+  In simulated four-leg signalized intersections, rear-end events dominated conflicts at every
+  TTC threshold tested (0.5, 1.0 and 1.5 s). [verified] Source:
+  [FHWA-HRT-08-051](../../catalog/fhwa-hrt-08-051.md).
+properties:
+  measure_family: safety-surrogate
+  unit: s
+  better_when: higher
+links:
+  - target: ../interaction/stop-go-rear-end-conflict.yml
+    relationship: measures
+    claim_tag: inference
+  - target: ../../catalog/fhwa-hrt-08-051.md
+    relationship: cites
+  - target: ../performance-measure.ont.yml
+    relationship: instance-of

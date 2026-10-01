@@ -1,0 +1,39 @@
+class: finding
+label: Retting, Chapline and Williams 2002 — re-timing yellow and all-red to ITE cut injury crashes 12% and pedestrian/bicyclist crashes 37%
+description: |
+  At 96 New York intersections drawn from a randomly assigned sample, yellow and all-red were
+  re-timed to the ITE kinematic formula at 40 and left alone at 56 (October 1994). Comparing 36
+  months before with 36 months after, relative to controls:
+  - injury crashes fell 12% (odds ratio 0.88, one-tailed P 0.03);
+  - pedestrian and bicyclist crashes fell 37% (odds ratio 0.63, P 0.03);
+  - all reportable crashes fell 8% (0.92, P 0.08, not significant).
+
+  Rear-end crashes rose (1.12, P 0.18) and right-angle crashes barely moved (0.96, P 0.41);
+  neither change is significant. [verified] Source:
+  [Retting, Chapline and Williams](../../catalog/retting-chapline-williams-2002.md).
+  The intervention changed yellow and all-red together; most sites already had 3 to 4 s of
+  yellow, and the computed values ranged from 2.6 to 5.4 s. The study cannot assign the effect
+  to the Type I dilemma zone specifically. [inference] No reduction in rear-end crashes fits
+  [driver indecision at yellow](../mechanism/driver-indecision-at-yellow.yml), which a longer
+  interval does not remove. [inference]
+properties:
+  method: before-after
+  effect_value: 0.88
+  effect_unit: odds ratio of injury crashes after re-timing, experimental against control
+  conditions: |
+    Four-leg signalized intersections on state roads, Nassau and Suffolk counties, New York.
+    Yellow at 1.0 s perception-reaction and 10 ft/s²; all-red to the far crosswalk. Crash
+    counts were not adjusted for volume, geometry or phasing. [verified]
+  standing: verified
+links:
+  - target: ../mechanism/yellow-interval-dilemma-zone.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../performance-measure/pedestrian-vehicle-crash-frequency.yml
+    relationship: quantifies
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/retting-chapline-williams-2002.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
