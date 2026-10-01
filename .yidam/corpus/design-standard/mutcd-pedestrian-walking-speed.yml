@@ -13,9 +13,15 @@ description: |
   [verified] Sources: [MUTCD 11th edition](../../catalog/mutcd-11th-2023.md),
   [MUTCD 2009](../../catalog/mutcd-2009.md).
   Two checks at different speeds and start points mean that on a long crossing the 3 ft/s
-  check, not the 3.5 ft/s one, can set the walk interval. [inference] Whether the 2009 edition
-  lowered an earlier 4.0 ft/s value is [open]: it was recalled, and no earlier edition has
-  been read.
+  check, not the 3.5 ft/s one, can set the walk interval. [inference]
+  The 3.5 ft/s value is lower than the edition in force in 2006. A field report of that year
+  states "The MUTCD includes a walking speed of 4.0 ft/s (1.2 m/s) for calculating pedestrian
+  clearance intervals", and it recommended 3.5 ft/s for the general population and 3.0 ft/s
+  for older or less able pedestrians. [verified] Source:
+  [NCHRP Report 562](../../catalog/nchrp-562.md) pp.45 and 60. That edition itself has not
+  been read, so the 4.0 ft/s value is known only through that report. [verified] The 2009
+  values match those recommendations, so they likely followed from that study, but the MUTCD
+  pages read do not say so. [inference]
 properties:
   document: Manual on Uniform Traffic Control Devices, 11th edition (2023)
   clause: Section 4I.06, pedestrian intervals and signal phases (Section 4E.06 in the 2009 edition)
@@ -30,6 +36,8 @@ links:
   - target: ../../catalog/mutcd-11th-2023.md
     relationship: cites
   - target: ../../catalog/mutcd-2009.md
+    relationship: cites
+  - target: ../../catalog/nchrp-562.md
     relationship: cites
   - target: ../design-standard.ont.yml
     relationship: instance-of

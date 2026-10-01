@@ -1,11 +1,37 @@
 class: human-factor
 label: Walking speed
 description: |
-  The speed a pedestrian walks at when free to choose it. Healthy adults average roughly
-  1.2 to 1.4 m/s; older pedestrians and people with mobility impairments are markedly slower,
-  with 15th-percentile values near 1.0 m/s or below. [inference] Walking speed falls as crowd
-  density rises, which ties this factor to bottleneck flow and to the time it takes to
-  evacuate. [inference]
+  The speed a pedestrian walks at when free to choose it. "The 15th percentile level is
+  frequently used to set policy for roadway design or traffic operations, but not in every
+  situation." [verified] Source:
+  [NCHRP Report 562](../../catalog/nchrp-562.md) p.45. A signal timed for the median walker would
+  leave half of them in the crosswalk. [inference]
+  A 2003 field study timed 2,430 walking crossers whose age could be estimated, at US
+  crossing sites. Pedestrians aged 13 to 60 had a 15th-percentile speed of 1.15 m/s and a median of
+  1.45 m/s. Those over 60 had 0.92 and 1.30 m/s. The age gap at the 15th percentile is
+  significant (p = 0.0001), and men and women were mostly alike. [verified] Source:
+  NCHRP 562 Table 18 and Table 19, pp.44–45.
+  The older group is small: 106 crossers, 31 of them women. [verified] Its 15th percentile is
+  therefore much less certain than the younger group's. [inference]
+  Users of assistive devices are slower again. Mean speeds reproduced in the same report run
+  from 0.60 m/s (above-knee amputee) and 0.63 m/s (walker) to 1.08 m/s (wheelchair). [verified]
+  Source: NCHRP 562 Table 4, p.8, quoting Dewar; the underlying study was not read.
+  Earlier work gave 15th-percentile values from 0.7 to 1.3 m/s, and a 1993 US sample found
+  young walkers faster (1.23 m/s) than in 2003. On that basis the report recommended
+  1.1 m/s (3.5 ft/s) for the general population and 0.9 m/s (3.0 ft/s) where older or less
+  able pedestrians are a concern. [verified] Source: NCHRP 562 pp.45 and 60.
+  The design value here, 1.07 m/s, is the MUTCD's 3.5 ft/s clearance speed, which matches
+  that recommendation. [verified] Sources: [MUTCD 11th edition](../../catalog/mutcd-11th-2023.md),
+  NCHRP 562 p.60.
+  For the 2003 sample, 1.07 m/s lies below the 15th percentile of young walkers but above that
+  of older walkers. A clearance interval at 1.07 m/s therefore leaves more than 15% of
+  over-60s still in the crosswalk when it ends. [inference] Free-walking means used in
+  pedestrian models are close to the field medians: the social force model draws desired speed
+  from a Gaussian of mean 1.34 m/s and SD 0.26 m/s. [verified] Source:
+  [Helbing and Molnár 1995](../../catalog/helbing-molnar-1995.md). Whether crossing speed at a
+  signal, which the field data measure, equals free walking speed on a footway is [open].
+  Walking speed falls as crowd density rises, which ties this factor to bottleneck flow and to
+  the time it takes to evacuate. [inference]
 properties:
   factor_kind: motor
   unit: m/s
@@ -15,5 +41,11 @@ links:
     relationship: constrains
   - target: ../behavior/crowd-spacing.yml
     relationship: constrains
+  - target: ../../catalog/nchrp-562.md
+    relationship: cites
+  - target: ../../catalog/mutcd-11th-2023.md
+    relationship: cites
+  - target: ../../catalog/helbing-molnar-1995.md
+    relationship: cites
   - target: ../human-factor.ont.yml
     relationship: instance-of
