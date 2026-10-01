@@ -23,7 +23,13 @@ description: |
   the simulation's rate of normal outflow, and any clearance time drawn from it, rests on a
   calibration target about 60 % below the laboratory value. [inference] The two were taken at
   different desired speeds, so part of the gap may be motivation, not error. [inference] Whether real
-  crowds show faster-is-slower at exits is not tested by this source. [open]
+  crowds show faster-is-slower at exits is not tested by this source. [verified] A later
+  experiment found it in 95 volunteers at a 69 cm door: allowing soft pushing raised the
+  mean gap between exits. [verified] Source:
+  [Pastor et al. 2015](../../catalog/pastor-2015-faster-is-slower.md) pp.5–6. Their fastest
+  approach speed was 0.72 m/s, about half the 1.5 m/s threshold simulated here, so the
+  experiment confirms the direction of the effect but not the simulated threshold.
+  [inference] See [faster-is-slower at an exit](../flow-phenomenon/faster-is-slower-at-exit.yml).
 properties:
   method: simulation
   effect_value: 1.5
@@ -44,6 +50,8 @@ links:
   - target: ../../catalog/helbing-farkas-vicsek-2000.md
     relationship: cites
   - target: ../../catalog/seyfried-2009.md
+    relationship: cites
+  - target: ../../catalog/pastor-2015-faster-is-slower.md
     relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of
