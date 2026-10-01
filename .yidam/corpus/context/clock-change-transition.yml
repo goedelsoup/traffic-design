@@ -1,0 +1,45 @@
+class: context
+label: Clock change between standard and daylight saving time
+description: |
+  The weeks around a seasonal clock change, when the same clock hour moves into or out of
+  [darkness](darkness.yml) overnight while trips keep their clock times. In autumn the evening
+  peak falls into the dark from one week to the next. [inference] Because traffic and
+  walking change little over a week or two, the change works as a natural experiment on light.
+  [verified] Source: [Carey & Sarma 2017](../../catalog/carey-sarma-2017-dst-review.md)
+  Introduction.
+  Across 24 studies, the short-term record is mixed. Of 16 studies of the spring change, 3
+  found fewer collisions, 6 more and 7 no change. Of 15 studies of the autumn change, the
+  split was 5, 5 and 5. [verified] Source: Results. The spring change also costs an hour of
+  sleep, which most of those studies set out to test. [verified] Source: Results, Table 1.
+  So an all-collision count mixes a light effect with a sleep effect that runs the other
+  way in spring. [inference]
+  The pedestrian signal is clearer. In one US study of fatal crashes involving pedestrians
+  and occupants, autumn evenings saw 65 crashes in the week before the change and 227 in the
+  week after. [verified] Source: Table 2, reporting Sullivan 2002. In another, there were 4.1
+  times as many pedestrian deaths in darkness as in daylight, and 1.3 times as many
+  motor-vehicle crashes. [verified] Source: Results, reporting Sullivan and Flannagan. The
+  comparison is across the change, so it is close to the same clock hours. [inference] In Ireland, evening pedestrian casualties were 68% higher in the
+  week after the autumn change. [verified] Source: Table 1.
+  One estimate puts year-round daylight saving at 13% fewer US pedestrian deaths and 3% fewer
+  occupant deaths. Evening deaths would fall by about a quarter and morning ones rise by about a
+  third. [verified] Source: Results, reporting Coate and Markowitz.
+  Rear-end crashes rose too, from about 13 in the light to 37 in the dark over the same
+  autumn evening hours. [verified] Source: Table 2.
+  The reviewers would not let the literature settle a time-zone policy either way.
+  [verified] Source: Conclusions. Their caution concerns all collisions. The pedestrian
+  results point the same way across the US studies reported. [inference] None of the primary
+  studies was read, and all but the Irish one are from the USA. [verified] How much of the
+  pedestrian jump is light rather than a change in who walks at that hour is [open].
+properties:
+  context_kind: temporal
+links:
+  - target: ../facility/uncontrolled-pedestrian-crossing.yml
+    relationship: conditions
+    claim_tag: inference
+  - target: ../behavior/car-following.yml
+    relationship: conditions
+    claim_tag: inference
+  - target: ../../catalog/carey-sarma-2017-dst-review.md
+    relationship: cites
+  - target: ../context.ont.yml
+    relationship: instance-of
