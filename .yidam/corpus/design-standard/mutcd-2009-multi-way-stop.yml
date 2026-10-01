@@ -1,0 +1,35 @@
+class: design-standard
+label: MUTCD 2009 multi-way stop criteria
+description: |
+  The US manual's test for putting STOP signs on every approach. It is Guidance ("should"),
+  applied through an engineering study. [verified] Source:
+  [MUTCD 2009](../../catalog/mutcd-2009.md) §2B.07 ¶03–04.
+  The criteria are four. The first is as an interim measure where a signal is justified. The
+  second is five or more correctable crashes in 12 months. The third is volume. At least 300
+  vehicles an hour must enter from the major street for any 8 hours of an average day. At
+  least 200 vehicles, pedestrians and cyclists an hour must enter from the minor street in the
+  same hours, with minor-street drivers delayed an average of 30 s or more in the peak hour.
+  [verified] Source: §2B.07 ¶04. The volumes drop to 70% where major-street 85th-percentile
+  speed exceeds 40 mph. The crash and first two volume criteria may also be met together at 80%.
+  [verified] Source: §2B.07 ¶04.
+  Pedestrians and cyclists count toward the minor-street volume as "units", one for one with
+  vehicles. [verified] Source: §2B.07 ¶04. So a minor street with few cars but a stream of
+  people crossing toward a school or station can meet the 200 an hour. [inference]
+  "The need to control vehicle/pedestrian conflicts near locations that generate high
+  pedestrian volumes" is listed as an Option, with no number. [verified] Source: §2B.07 ¶05.
+  The manual gives no basis for 300, 200 or 30 s. [verified] What crash or delay outcomes
+  those thresholds produce is [open] here. The 2009 edition is superseded, and whether the 11th
+  edition keeps the same numbers has not been checked. [open]
+properties:
+  document: Manual on Uniform Traffic Control Devices, 2009 edition
+  clause: Section 2B.07 ¶01–05 (multi-way stop applications), with Sections 2B.04–2B.06
+  force: guidance
+links:
+  - target: ../control-scheme/all-way-stop-control.yml
+    relationship: prescribes
+  - target: ../jurisdiction/united-states.yml
+    relationship: applies-in
+  - target: ../../catalog/mutcd-2009.md
+    relationship: cites
+  - target: ../design-standard.ont.yml
+    relationship: instance-of
