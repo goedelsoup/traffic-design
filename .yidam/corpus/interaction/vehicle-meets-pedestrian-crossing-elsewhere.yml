@@ -1,0 +1,49 @@
+class: interaction
+label: Vehicle meets a pedestrian crossing away from a crossing
+description: |
+  A moving vehicle and a pedestrian who is crossing the carriageway away from any crossing
+  facility, so neither a marking nor a signal gives either of them priority. [inference] The
+  pedestrian's side is [crossing away from a crosswalk](../maneuver/crossing-away-from-crosswalk.yml).
+  It is the commonest setting for a pedestrian casualty in Great Britain. [inference] Of 94,398
+  pedestrian casualties in 2021–2025, police coded 34,401 (36.4%) as crossing elsewhere and
+  5,473 (5.8%) as crossing within 50 m of a crossing, against 15,540 (16.5%) crossing on a
+  facility. [verified] Source:
+  [STATS19, pedestrian location](../../catalog/dft-stats19-2021-2025-pedestrian-location.md).
+  So about 2.6 casualties occurred away from a crossing for each one on it. [inference]
+  Without a count of crossings at each location that is not a risk per crossing. [inference]
+  Of the 34,401 crossing elsewhere, 19,652 were struck by a vehicle going ahead, and 30,759
+  were in urban areas. [verified] Source: as above. So the typical case is through traffic
+  on an urban street, not a turning vehicle. [inference]
+  It is not all midblock. [inference] Of the 33,869 with a known junction detail, 16,098 (47.5%) were
+  coded as not at or within 20 m of a junction. [verified] Source: as above. The rest were
+  crossing at or near a junction without a facility. [inference] Code 0 also absorbs
+  roundabouts and slip roads in converted years. [verified] Source: as above, Defects.
+  Severity follows the speed limit steeply. [inference] The share of these casualties who died was 0.80%
+  at 20 mph, 1.45% at 30 mph, 6.25% at 40 mph and 36.57% at 70 mph. [verified] Source: as
+  above. From 30 to 40 mph the fatal share rose about 4.3 times. [inference] That fits the
+  curve in [pedestrian fatality risk](../performance-measure/pedestrian-fatality-risk.yml),
+  though a posted limit is not an impact speed. [inference]
+  At the same limit, crossing away from a crossing was not more often fatal than crossing on
+  one: at 30 mph, 1.45% against 1.41%. [verified] Source: as above. Within 50 m of a crossing
+  the share was higher, 2.17% at 30 mph. [verified] Why that band differs is not shown.
+  [open] The Louisiana arterial models found midblock crossing raised the fatal-or-severe
+  share. [verified] Source:
+  [Hossain et al. 2025](../../catalog/hossain-2025-arterial-pedestrian-crash-severity.md)
+  Table 8. Those roads were faster arterials, which the 30 mph comparison holds fixed.
+  [inference]
+properties:
+  interaction_type: crossing
+  is_conflict: "depends"
+links:
+  - target: ../maneuver/crossing-away-from-crosswalk.yml
+    relationship: between
+  - target: ../performance-measure/pedestrian-fatality-risk.yml
+    relationship: related-to
+  - target: ../behavior/crossing-location-choice.yml
+    relationship: related-to
+  - target: ../../catalog/dft-stats19-2021-2025-pedestrian-location.md
+    relationship: cites
+  - target: ../../catalog/hossain-2025-arterial-pedestrian-crash-severity.md
+    relationship: cites
+  - target: ../interaction.ont.yml
+    relationship: instance-of

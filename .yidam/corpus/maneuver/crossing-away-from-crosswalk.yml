@@ -28,6 +28,14 @@ description: |
   next to darkness without street lighting, 0.0360 in the same table. [inference] The authors
   put it down to drivers not expecting pedestrians there, "leading to higher impact speeds".
   [verified] Speeds were not measured, so that remains their reading. [inference]
+  British police data do not show the same severity effect. [inference] At 30 mph, 1.45% of pedestrians struck
+  while crossing elsewhere died, against 1.41% of those struck on a crossing facility.
+  [verified] Source:
+  [STATS19, pedestrian location](../../catalog/dft-stats19-2021-2025-pedestrian-location.md).
+  So at a fixed speed limit the location added little to severity there. [inference] Away
+  from a facility was still where most pedestrian casualties happened: 42.2% against 16.5%.
+  [inference] See
+  [vehicle meets a pedestrian crossing elsewhere](../interaction/vehicle-meets-pedestrian-crossing-elsewhere.yml).
   These are severity figures, given a crash. Whether crossing away from a crosswalk raises the
   chance of a crash per crossing needs an exposure count, which none of these sources has.
   [open] Hossain et al. do not say whether their midblock category includes marked midblock
@@ -53,6 +61,10 @@ links:
   - target: ../../catalog/fhwa-hop-08-024-signal-timing-manual.md
     relationship: cites
   - target: ../../catalog/hossain-2025-arterial-pedestrian-crash-severity.md
+    relationship: cites
+  - target: ../interaction/vehicle-meets-pedestrian-crossing-elsewhere.yml
+    relationship: related-to
+  - target: ../../catalog/dft-stats19-2021-2025-pedestrian-location.md
     relationship: cites
   - target: ../maneuver.ont.yml
     relationship: instance-of
