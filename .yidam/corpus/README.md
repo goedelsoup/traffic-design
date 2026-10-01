@@ -182,6 +182,7 @@ Sorted by: kind, then alphabetically.
 | [pedestrian-counterflow-lanes.yml](flow-phenomenon/pedestrian-counterflow-lanes.yml) | flow-phenomenon | Lane formation and capacity loss in pedestrian counterflow | 3 | 9v / 4i / 2o | 0v / 1i / 0o | 46 |
 | [pedestrian-speed-density-relation.yml](flow-phenomenon/pedestrian-speed-density-relation.yml) | flow-phenomenon | Pedestrian fundamental diagram | 6 | 4v / 2i / 1o | 0v / 1i / 0o | 40 |
 | [roundabout-entry-queue.yml](flow-phenomenon/roundabout-entry-queue.yml) | flow-phenomenon | Roundabout entry queue | 5 | 3v / 1i / 0o | — | 28 |
+| [signal-queue-discharge.yml](flow-phenomenon/signal-queue-discharge.yml) | flow-phenomenon | Queue discharge at a signal | 3 | 16v / 6i / 1o | 0v / 1i / 0o | 51 |
 | [single-file-bicycle-flow-breakdown.yml](flow-phenomenon/single-file-bicycle-flow-breakdown.yml) | flow-phenomenon | Single-file bicycle flow breakdown | 3 | 5v / 10i / 2o | 0v / 1i / 0o | 52 |
 | [stair-bottleneck-flow.yml](flow-phenomenon/stair-bottleneck-flow.yml) | flow-phenomenon | Bottleneck flow at an egress stair | 4 | 2v / 4i / 2o | — | 29 |
 | [stop-and-go-wave.yml](flow-phenomenon/stop-and-go-wave.yml) | flow-phenomenon | Stop-and-go wave (phantom jam) | 7 | 10v / 3i / 2o | — | 58 |
@@ -293,7 +294,7 @@ Sorted by: kind, then alphabetically.
 | [multilane-rrfb-crossing-at-night.yml](scenario/multilane-rrfb-crossing-at-night.yml) | scenario | Multilane uncontrolled crosswalk with an RRFB, after dark | 8 | 5v / 4i / 1o | — | 51 |
 | [patna-midblock-mixed-traffic-crossing.yml](scenario/patna-midblock-mixed-traffic-crossing.yml) | scenario | Unsignalized mid-block crossing of a six-lane arterial in Indian mixed traffic | 6 | 6v / 11i / 2o | 0v / 1i / 0o | 59 |
 | [school-zone-camera-crossing.yml](scenario/school-zone-camera-crossing.yml) | scenario | Uncontrolled crossing on a school-zone street with a speed camera | 7 | 6v / 7i / 3o | — | 55 |
-| [signalized-intersection-evening-peak.yml](scenario/signalized-intersection-evening-peak.yml) | scenario | Signalized intersection in the evening peak after dark | 9 | 0v / 2i / 1o | — | 35 |
+| [signalized-intersection-evening-peak.yml](scenario/signalized-intersection-evening-peak.yml) | scenario | Signalized intersection in the evening peak after dark | 10 | 1v / 3i / 2o | — | 45 |
 | [snowy-commuter-footway.yml](scenario/snowy-commuter-footway.yml) | scenario | A city-centre footway through a Nordic winter | 6 | 10v / 6i / 3o | — | 54 |
 | [station-platform-evacuation.yml](scenario/station-platform-evacuation.yml) | scenario | Station platform evacuation | 9 | 1v / 5i / 2o | — | 47 |
 | [battery-electric-car.yml](vehicle-type/battery-electric-car.yml) | vehicle-type | Battery electric car | 3 | 10v / 2i / 1o | — | 34 |
