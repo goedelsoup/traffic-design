@@ -24,6 +24,17 @@ description: |
   vehicles, so how many drivers exceed the limit is not shown. [inference] Whether the effect
   grows past one year, and how it compares with a physical zone on the same streets, is
   [open].
+  The scheme can also be set nationally rather than city by city. From 17 September 2023,
+  Wales cut the general limit on lit restricted roads from 30 to 20 mph.
+  [verified] Source: [WSI 2022/800](../../catalog/wsi-2022-800-restricted-roads-20mph-wales.md),
+  articles 1–2, explanatory note; see the
+  [Welsh default](../design-standard/wales-20mph-restricted-roads-default.yml). Welsh
+  pedestrian casualties on 30 mph roads went from 440 in 2022 to 62 in 2024. All Welsh
+  pedestrian casualties went from 570 to 470. [verified] Source:
+  [STATS19, Wales and England](../../catalog/dft-stats19-2021-2025-wales-england-casualties.md).
+  Against England over the same years, that is a fall of about a fifth. [inference] Unlike
+  Edinburgh, there is a comparison region, but no speed or exposure data have been read for
+  it. [inference] How far Welsh speeds fell is [open].
 properties:
   control_type: speed-limit
   right_of_way: |
@@ -34,5 +45,11 @@ links:
     relationship: communicated-by
   - target: ../../catalog/nightingale-2021-edinburgh-20mph.md
     relationship: cites
+  - target: ../../catalog/wsi-2022-800-restricted-roads-20mph-wales.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-wales-england-casualties.md
+    relationship: cites
+  - target: ../design-standard/wales-20mph-restricted-roads-default.yml
+    relationship: related-to
   - target: ../control-scheme.ont.yml
     relationship: instance-of
