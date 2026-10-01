@@ -22,6 +22,13 @@ description: |
   rate may be why the railing is there, not what it does. [inference] The note concludes that
   there is "no conclusive evidence" of a safety effect but "certainly an effect on pedestrian
   behaviour". [verified] Source: §3.4.5.
+  A second, smaller estimate comes from twelve Malaysian zebra crossings. There, a stepwise
+  regression gave guardrailing a coefficient of 6.85 on the share of pedestrians using the
+  zebra. [verified] Source:
+  [Al Bargi et al. 2023](../../catalog/al-bargi-2023-zebra-crossing-utilization.md) Table 2.
+  That is about a fifth of the 33-point gap at UK Zebra crossings. [inference] The model rests
+  on about nine observations and is cross-sectional too. [verified] Source: Al Bargi catalog
+  entry, Defects. The direction agrees, and the size does not. [inference]
   So a guardrail is a lever on crossing location, not, on this evidence, on crash risk.
   [inference] Moving people into a [marked crosswalk](../design-element/marked-crosswalk.yml)
   helps only if the crosswalk is the safer place to cross. [inference] Whether forcing a
@@ -39,5 +46,9 @@ links:
     claim_tag: inference
   - target: ../../catalog/dft-2009-ltn-2-09-pedestrian-guardrailing.md
     relationship: cites
+  - target: ../../catalog/al-bargi-2023-zebra-crossing-utilization.md
+    relationship: cites
+  - target: ../behavior/crossing-location-choice.yml
+    relationship: related-to
   - target: ../control-device.ont.yml
     relationship: instance-of

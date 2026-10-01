@@ -50,6 +50,13 @@ compared per pedestrian crossing, not before and after marking.
   substantial crossing facilities often does not result in the majority of motorists stopping
   and yielding to pedestrians, contrary to the expectations of many pedestrians." Older adults
   (81.3%) and young children (76.0%) chose marked crosswalks on multilane roads.
+- **Pedestrian counts by site type** (p.39, Figure 20). "Overall, 66.1 percent of the
+  observed pedestrians crossed at marked crosswalks, compared to 33.9 percent at unmarked
+  crossings." The share is pooled across the 2,000 separate sites, not measured at any one
+  crossing. The report offers, as "one possible explanation" for the multilane result, that
+  marking "may increase the number of at-risk pedestrians (particularly children and older
+  adults) who choose to cross at the uncontrolled location instead of at the nearest traffic
+  signal."
 - **Multiple threat** (pp.39–41).
   - "A multiple-threat crash involves a driver stopping in one lane of a multilane road to
     permit pedestrians to cross, and an oncoming vehicle (in the same direction) strikes the
