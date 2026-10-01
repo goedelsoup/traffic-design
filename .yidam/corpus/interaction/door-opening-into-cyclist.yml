@@ -1,0 +1,48 @@
+class: interaction
+label: Vehicle door opening into a cyclist's path
+description: |
+  A cyclist riding past a stopped or parked vehicle as one of its doors opens. Either the door
+  strikes the cyclist or the cyclist rides into it. [verified] Source:
+  [Chao et al. 2025](../../catalog/chao-2025.md), Classification of crash types. The geometry is
+  a pass along the cyclist's line, so the type is recorded as passing. [inference] The paths
+  do not cross: the door swings out into the cyclist's line, so the outcome is decided by how
+  close the cyclist rides to the vehicle and whether the person opening the door looks back.
+  [inference] It is a conflict whenever the door opens inside the cyclist's path. [inference]
+  In Great Britain, 6,363 of 127,637 police-reported bicycle crashes away from junctions in
+  1991–2020 were door crashes, about 5%. [verified] Source: Fig 1. 6,240 of them were on roads
+  limited to 20–30 mph. [verified] Source: Table 3. That is about 98%. [inference]
+  Compared with other segment crashes, door crashes were associated with these conditions
+  (adjusted odds ratios, Table 5):
+  - urban rather than rural roads, 16.2 [verified];
+  - a taxi or private hire car rather than a car as the other vehicle, 1.61 [verified];
+  - a bus or HGV, 0.48 [verified];
+  - darkness with street lighting rather than daylight, 1.23 [verified];
+  - a female cyclist, 1.68 [verified].
+  Cyclists aged 18 or under were rarely doored: 1.6% of their segment crashes, against
+  6.8–7.6% for older cyclists. [verified] Source: Table 3.
+  These are shares of crashes, not risks per kilometre ridden, and the study has no exposure
+  data. [verified] So the urban figure says dooring is a larger part of the urban crash
+  picture, not that an urban cyclist is sixteen times as likely to be doored. [inference] The
+  taxi figure fits passengers getting out at the kerb, as the authors suggest. [inference] The
+  paper's tables have errors, such as an implausibly narrow interval for the taxi ratio and a
+  text claim about cyclist sex that its tables contradict, so ratios should be read to one
+  significant figure. [inference] See the catalog entry.
+  The other segment crash type with a passing geometry is
+  [overtaking](motor-vehicle-overtaking-cyclist.yml), which is commoner on faster rural roads.
+  [verified] Source: Table 5. Whether a bike lane marked between parked cars and traffic reduces dooring or
+  moves cyclists into the door zone is [open]; no source read here measures it.
+properties:
+  interaction_type: passing
+  is_conflict: "yes"
+links:
+  - target: ../maneuver/ride-along-segment.yml
+    relationship: between
+  - target: ../design-element/on-street-parking-lane.yml
+    relationship: located-at
+    claim_tag: inference
+  - target: ../design-element/travel-lane.yml
+    relationship: located-at
+  - target: ../../catalog/chao-2025.md
+    relationship: cites
+  - target: ../interaction.ont.yml
+    relationship: instance-of

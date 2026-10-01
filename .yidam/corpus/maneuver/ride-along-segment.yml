@@ -1,0 +1,25 @@
+class: maneuver
+label: Ride along a road segment
+description: |
+  A cyclist riding straight on along a street or road away from junctions, in a traffic lane
+  or a cycle facility. [inference] Most fatal cyclist crashes in Great Britain happen there:
+  the authors cite 2020 figures in which 64% of cyclist fatalities were on road segments and
+  26% at intersections. [verified] Source: [Chao et al. 2025](../../catalog/chao-2025.md)
+  Introduction, citing Department for Transport statistics that were not read. Of 127,637
+  police-reported bicycle crashes on segments in 1991–2020, 18,350 were overtaking crashes,
+  44,962 rear-end crashes and 6,363 door crashes. [verified] Source: Fig 1. The segment is
+  where the lateral gap and the speed difference to passing traffic, not a crossing conflict,
+  decide the outcome. [inference]
+properties:
+  maneuver_kind: through
+links:
+  - target: ../road-user-type/cyclist.yml
+    relationship: performed-by
+  - target: ../design-element/travel-lane.yml
+    relationship: enabled-by
+  - target: ../design-element/cycle-track.yml
+    relationship: enabled-by
+  - target: ../../catalog/chao-2025.md
+    relationship: cites
+  - target: ../maneuver.ont.yml
+    relationship: instance-of
