@@ -27,7 +27,12 @@ description: |
   signal and crossing in the gaps nearby, but the data hold no motive and no signal state.
   [inference] Pedestrians masked by a parked or stationary vehicle made up 8.8% against 5.0%.
   [verified] A queue held at the red, or waiting to move off, can hide a pedestrian who crosses
-  through it from drivers in the next lane. [inference]
+  through it from drivers in the next lane. [inference] Stopping is banned in the
+  [zig-zag controlled area](../control-device/zig-zag-controlled-area-marking.yml) on each
+  approach, but not for a vehicle waiting at the signal. [verified] Source:
+  [TSRGD 2016 Schedule 14](../../catalog/tsrgd-2016-schedule-14-pedestrian-crossings.md)
+  Part 5, paras 3–4. So the queue that can mask a crosser is the one the rule permits.
+  [inference]
 
   **How badly.** 35.2% of pedestrians hurt at midblock light crossings were killed or
   seriously injured, against 25.7% at Zebras. 100 were killed, against 30. [verified] Light
@@ -63,6 +68,10 @@ links:
     relationship: related-to
   - target: ../road-user-type/child-pedestrian.yml
     relationship: related-to
+  - target: ../control-device/zig-zag-controlled-area-marking.yml
+    relationship: related-to
+  - target: ../../catalog/tsrgd-2016-schedule-14-pedestrian-crossings.md
+    relationship: cites
   - target: ../../catalog/dft-2019-traffic-signs-manual-chapter-6.md
     relationship: cites
   - target: ../../catalog/dft-stats19-2021-2025-midblock-crossing-pedestrian-location.md
