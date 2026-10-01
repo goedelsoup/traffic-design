@@ -1,0 +1,55 @@
+class: demand-profile
+label: Pre-Christmas and Boxing Day footfall on a city-centre shopping street
+description: |
+  The pedestrians on a main shopping street in the weeks before Christmas and the days after,
+  set against the same street's ordinary weeks. Its defining feature is a rise that builds for
+  weeks rather than a pulse at one hour. [inference] The usual shape is in
+  [high-street retail footfall](high-street-retail-footfall.yml).
+
+  **One mall, one season.** Melbourne counts pedestrians at a North and a South sensor in
+  Bourke Street Mall. [verified] Source:
+  [City of Melbourne counts, Bourke Street Mall, October–December 2024](../../catalog/melbourne-pedestrian-counting-system-bourke-street-mall-christmas-2024.md).
+  At the North sensor, the mean daily count rose almost week by week, from 23,015 in the week
+  of 7 October to 36,104 in the week of 23 December. [inference] Against six ordinary weeks
+  from mid-October to late November, weekdays from 9 to 23 December averaged 34,238, not
+  24,243, and Saturdays 43,816, not 30,498. [inference] That is about 40% more on both.
+  [inference] At the South sensor, weekdays rose by about half and the two pre-Christmas
+  Saturdays nearly doubled, 29,649 against 15,431. [inference] So the season lifted the
+  whole week, and lifted Saturdays most where the street was quieter. [inference]
+
+  **The busiest hour came after Christmas.** Christmas Day was quiet, 21,888 at North and
+  7,532 at South, with its peak at 19:00 and 20:00. [inference] On Boxing Day, North counted
+  44,264, close to the season's busiest day, and its four busiest hours of the quarter, the
+  highest 4,620 at 14:00. [inference] The ordinary Saturday mean peaked at 3,267 at 15:00, so
+  the Boxing Day peak hour carried about 40% more. [inference] A Friday in late November, 29
+  November, counted 43,789, with the quarter's busiest hour outside Boxing Day, 4,210 at
+  17:00. [inference] Why that day stood out is [open] here: the counts record no sales or
+  events. After Boxing Day the counts fell back, to 30,473 on 31 December. [inference]
+
+  **What it means for a design.** A footway sized for an ordinary Saturday's peak hour
+  carries about 40% more people for a few hours in late December. [inference] A crossing's
+  waiting area or a signal's pedestrian phase set from counts taken in October would be set
+  for the quieter part of the year. [inference] At 4,620 an hour, about 77 people a minute
+  passed one sensor, both directions together. [inference] Whether that crowds the mall's
+  footway to a lower level of service depends on its width, which these counts do not give,
+  so it is [open]. So is whether other cities, or other years in Melbourne, show the same
+  rise; the dataset starts in October 2024. [verified] Source: the catalog entry.
+properties:
+  period: daily
+links:
+  - target: ../road-user-type/pedestrian.yml
+    relationship: composed-of
+  - target: high-street-retail-footfall.yml
+    relationship: related-to
+  - target: saturday-midday-peak.yml
+    relationship: related-to
+  - target: new-years-eve-midnight-dispersal.yml
+    relationship: related-to
+  - target: ../facility/urban-footway.yml
+    relationship: related-to
+  - target: ../jurisdiction/victoria.yml
+    relationship: related-to
+  - target: ../../catalog/melbourne-pedestrian-counting-system-bourke-street-mall-christmas-2024.md
+    relationship: cites
+  - target: ../demand-profile.ont.yml
+    relationship: instance-of
