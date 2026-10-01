@@ -1,0 +1,43 @@
+class: control-device
+label: Dynamic speed feedback sign
+description: |
+  A radar or loop detector paired with a message sign that lights up only for drivers above a
+  set speed threshold, showing their speed, a warning symbol or a message such as SLOW DOWN.
+  [verified] Source: [Hallmark et al. 2015](../../catalog/hallmark-2015-dsfs-rural-curves.md)
+  §1.3. Unlike a [speed limit sign](speed-limit-sign.yml), it addresses each driver about their
+  own speed, and it says nothing to drivers below the threshold. [inference]
+  In a seven-state evaluation, one sign was placed at the start of each of 22 rural two-lane
+  curves, facing the direction travelling the outside of the curve. It stayed blank for drivers
+  at or below the site's prior 50th percentile speed. One type showed the curve warning sign;
+  the other showed "YOUR SPEED XX", switching to "SPEED LIMIT XX" for drivers 20 mph or more
+  over the limit. [verified] Source: §2.3–2.4.
+  Against 29 control curves, a full Bayes model gave crash modification factors of 0.95 for
+  all crashes in both directions, 0.93 for all crashes toward the sign, and 0.95 for
+  single-vehicle crashes in either grouping. [verified] The authors report standard errors of
+  0.01 to 0.02, call every factor significant, and saw no difference between the two sign
+  types. [verified] Source: Table 6 and §5.
+  The reductions rest on about 52 observed after-period crashes in both directions, and a
+  Poisson count of that size alone implies a standard error near 0.13. [inference] So the data
+  are consistent with a reduction of about 5%, but they do not rule out no effect. [inference]
+  The sign type comparison is reported with no estimate or test, and the speed results are in a
+  separate unpublished report. [verified] Source: §5 and ref. 53.
+  The authors cite earlier studies of one to three sites that mostly report reductions of
+  about 2 to 7 mph at curves, though passenger car speeds rose by up to 7.8 mph at one
+  California site. One Wisconsin study found the effect "began to wane 300 to 500 feet past the DSFS."
+  [verified] Source: §1.3. So the sign acts on [operating speed](../performance-measure/operating-speed.yml)
+  over a short stretch near where it stands, which suits a single hazard such as a curve more
+  than a long corridor. [inference] Whether drivers learn to ignore it over years, beyond the
+  up to three years of after data here, is [open].
+properties:
+  device_kind: sign
+  modality: visual
+links:
+  - target: ../performance-measure/operating-speed.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: speed-limit-sign.yml
+    relationship: related-to
+  - target: ../../catalog/hallmark-2015-dsfs-rural-curves.md
+    relationship: cites
+  - target: ../control-device.ont.yml
+    relationship: instance-of
