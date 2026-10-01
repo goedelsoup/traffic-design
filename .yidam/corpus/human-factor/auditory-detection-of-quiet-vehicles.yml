@@ -1,0 +1,49 @@
+class: human-factor
+label: Hearing a quiet vehicle approach
+description: |
+  A pedestrian who is not looking can still hear a combustion engine coming, and an electric
+  car at low speed gives far less to hear. [inference] Regulators answer with an added warning
+  sound, and the question is whether people hear it over the street's own noise. [inference]
+  In one experiment, 30 university students sat with their backs to a loudspeaker on an
+  outdoor sports ground. They listened for a synthesized warning sound at the Chinese
+  regulatory minimum levels, 46 and 51 dBA. [verified] Recorded junction traffic was replayed
+  over it at 50, 60 or 70 dBA, from 2 to 10 m away. [verified] Source:
+  [Hsieh et al. 2021](../../catalog/hsieh-2021-ev-warning-sound-detectability.md) §2.
+  "The detection rate was low, being less than 20%, under all experimental conditions".
+  [verified] Overall it was 11.26% at 51 dBA and 6.96% at 46 dBA. [verified] Louder noise
+  masked the low and middle frequencies. Detection of the middle-frequency sound fell from
+  14.33% with noise at 50 dBA to 3% at 70 dBA. [verified] A sound built from higher bands, up
+  to 5000 Hz, was not significantly masked. [verified] Source: §3.1 and §4.1. The authors put
+  the level a listener hears half the time, for that sound, at 57–64 dBA. [verified] Source:
+  §4.3.
+  The three noise levels are the Chinese daytime limits for convalescent areas (50 dBA), mixed
+  residential and commercial areas (60) and the sides of trunk roads (70). [verified] Source:
+  §2.4. So for design, the street's own noise sets how audible a quiet vehicle is. [inference] Hearing
+  loss with age falls most on high frequencies, and no older listener was tested. [verified]
+  Source: §4.4. So the band that resists masking may be the one older pedestrians lose. [inference]
+  How much this matters on the street is not settled. [open] The listeners were primed and
+  listening for the sound, which a pedestrian is not. [verified] Yet British pedestrian
+  casualty rates per mile were about the same for battery electric and combustion cars in
+  2019–2023. [verified] Source: [Wadud 2025](../../catalog/wadud-2025.md) Table 1. Both
+  facts hold; they measure different things, and neither covers people who cannot see the
+  car coming. [inference]
+properties:
+  factor_kind: perceptual
+  unit: share of warning sounds detected
+links:
+  - target: ../road-user-type/pedestrian.yml
+    relationship: constrains
+  - target: ../road-user-type/pedestrian-with-low-vision.yml
+    relationship: constrains
+    claim_tag: inference
+  - target: ../road-user-type/older-pedestrian.yml
+    relationship: constrains
+    claim_tag: inference
+  - target: ../vehicle-type/battery-electric-car.yml
+    relationship: related-to
+  - target: ../../catalog/hsieh-2021-ev-warning-sound-detectability.md
+    relationship: cites
+  - target: ../../catalog/wadud-2025.md
+    relationship: cites
+  - target: ../human-factor.ont.yml
+    relationship: instance-of

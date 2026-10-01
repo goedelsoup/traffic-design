@@ -238,6 +238,7 @@ Sorted by: kind, then alphabetically.
 | [stair-bottleneck-flow.yml](flow-phenomenon/stair-bottleneck-flow.yml) | flow-phenomenon | Bottleneck flow at an egress stair | 4 | 2v / 4i / 2o | — | 29 |
 | [stop-and-go-wave.yml](flow-phenomenon/stop-and-go-wave.yml) | flow-phenomenon | Stop-and-go wave (phantom jam) | 9 | 14v / 6i / 2o | — | 78 |
 | [alcohol-impairment.yml](human-factor/alcohol-impairment.yml) | human-factor | Alcohol impairment of lane keeping | 6 | 14v / 10i / 2o | 1v / 0i / 0o | 69 |
+| [auditory-detection-of-quiet-vehicles.yml](human-factor/auditory-detection-of-quiet-vehicles.yml) | human-factor | Hearing a quiet vehicle approach | 7 | 11v / 5i / 1o | 0v / 2i / 0o | 49 |
 | [cannabis-impairment.yml](human-factor/cannabis-impairment.yml) | human-factor | Cannabis impairment of lane keeping | 3 | 11v / 6i / 1o | 1v / 0i / 0o | 46 |
 | [child-pedestrian-crossing-skill.yml](human-factor/child-pedestrian-crossing-skill.yml) | human-factor | Child pedestrian road-crossing skill | 6 | 10v / 7i / 2o | — | 62 |
 | [disability-glare.yml](human-factor/disability-glare.yml) | human-factor | Disability glare from oncoming headlights | 3 | 8v / 3i / 2o | 1v / 0i / 0o | 42 |
@@ -381,7 +382,7 @@ Sorted by: kind, then alphabetically.
 | [snowy-commuter-footway.yml](scenario/snowy-commuter-footway.yml) | scenario | A city-centre footway through a Nordic winter | 6 | 10v / 6i / 3o | — | 54 |
 | [station-platform-evacuation.yml](scenario/station-platform-evacuation.yml) | scenario | Station platform evacuation | 9 | 1v / 5i / 2o | — | 47 |
 | [automated-driving-system-vehicle.yml](vehicle-type/automated-driving-system-vehicle.yml) | vehicle-type | Automated driving system vehicle | 5 | 8v / 6i / 1o | 0v / 2i / 0o | 44 |
-| [battery-electric-car.yml](vehicle-type/battery-electric-car.yml) | vehicle-type | Battery electric car | 3 | 10v / 2i / 1o | — | 34 |
+| [battery-electric-car.yml](vehicle-type/battery-electric-car.yml) | vehicle-type | Battery electric car | 5 | 11v / 3i / 1o | — | 44 |
 | [cargo-bicycle.yml](vehicle-type/cargo-bicycle.yml) | vehicle-type | Cargo bicycle | 3 | 12v / 7i / 2o | 0v / 1i / 0o | 51 |
 | [city-bus.yml](vehicle-type/city-bus.yml) | vehicle-type | City bus | 4 | 8v / 6i / 3o | 0v / 1i / 0o | 47 |
 | [conventional-bicycle.yml](vehicle-type/conventional-bicycle.yml) | vehicle-type | Conventional bicycle | 4 | 5v / 6i / 2o | — | 46 |

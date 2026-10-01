@@ -25,10 +25,20 @@ description: |
   author does not claim the fall is causal. [verified] The weight concern remains untested,
   because the severity model has no vehicle mass. [inference] Whether a heavier electric car
   would injure more severely, like for like, is [open].
+  Whether the acoustic alert is heard is a separate question. In a listening test with a
+  synthesized alert at the Chinese regulatory minimum of 46 or 51 dBA, played against replayed
+  traffic noise, young adults detected it less than 20% of the time under every condition.
+  [verified] Source: [Hsieh et al. 2021](../../catalog/hsieh-2021-ev-warning-sound-detectability.md)
+  §4.3. That was a loudspeaker, not a car, so it bounds the alert rather than the vehicle.
+  [inference] See [hearing a quiet vehicle approach](../human-factor/auditory-detection-of-quiet-vehicles.yml).
 links:
   - target: ../road-user-type/driver.yml
     relationship: carries
   - target: ../../catalog/wadud-2025.md
     relationship: cites
+  - target: ../../catalog/hsieh-2021-ev-warning-sound-detectability.md
+    relationship: cites
+  - target: ../human-factor/auditory-detection-of-quiet-vehicles.yml
+    relationship: related-to
   - target: ../vehicle-type.ont.yml
     relationship: instance-of
