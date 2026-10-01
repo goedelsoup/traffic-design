@@ -1,0 +1,62 @@
+class: human-factor
+label: Child pedestrian road-crossing skill
+description: |
+  How well a child on foot chooses where and when to cross and times the crossing against
+  moving traffic. It develops through childhood, so a crossing used by children has to work
+  for a crosser who will sometimes not wait, not look or not use the marked place.
+  [inference]
+
+  **In the street.** Video at the crossing points of 21 Kampala public primary schools
+  recorded 2,100 children aged about 5–11. 19.8% did not wait at the kerb, 11.3% did not
+  look for vehicles, 17.2% ran, and 13% crossed between vehicles. At marked crossings 25.8%
+  crossed outside the markings. [verified] Source:
+  [Osuret et al. 2024](../../catalog/osuret-2024.md) Table 1. Unsafe behaviour was generally
+  more common at points over 300 m from the school than near it. [verified] Source: Results.
+  The setting shaped these rates:
+  - **A traffic warden.** Without one, children were 2.0 times as likely not to wait at the
+    kerb and 3.4 times as likely to cross between vehicles (adjusted prevalence ratios).
+    [verified] Source: Tables 3, 6.
+  - **An obstacle in the path**, such as a stationary vehicle or a hole, made crossing
+    outside the crosswalk 1.8 times and crossing between vehicles 3.0 times as likely.
+    [verified] Source: Tables 2, 6.
+  - **Crossing alone** rather than in a group made not waiting 1.9 times and running 2.0
+    times as likely. [verified] Source: Tables 3, 5.
+  - **A driver not yielding** went with 1.5 times as much crossing between vehicles.
+    [verified] Source: Table 6.
+  The levers are the crossing and its control, not only the child. [inference] The study
+  coded no ages, speeds or crashes, so how these behaviours translate into injury is [open].
+  Children with an adult failed to look more often than those without (30.9% against 7.5%),
+  which the paper does not explain. [verified] Source: Table 4. One reading is that the
+  child leaves the looking to the adult. [inference]
+  In Seattle 34.9% of crossers turned their head both ways, so about 65% did not. [inference]
+  That is not comparable with the Kampala 11.3%, because the criteria differ. [inference] See
+  [scanning before crossing](../behavior/pedestrian-scanning-before-crossing.yml).
+
+  **Timing a gap.** In a virtual street with cars at 30 km/h, 12-year-olds walking a
+  treadmill crossed a 3 s or 4 s gap successfully on 98.95% of trials, against 99.48% for
+  young adults. [verified] Source: [Chung et al. 2020](../../catalog/chung-2020.md) Results.
+  But the children did not fine-tune their approach speed when they started close to a wide
+  gap or to a bus, and the authors call them "less precise in coupling their movements to
+  the moving vehicle". [verified] Source: Abstract. So by 12 the forced task is solved and
+  the margin is less well controlled. [inference] The task told them when to go, so it does
+  not test the choice of gap, and children under 12 were not tested. [verified] Source:
+  Methods. How far the skill falls short at 5–9, the ages in the Kampala sample, is [open]
+  in the sources read.
+  For design, a [child protection zone](../context/child-protection-zone.yml) lowers speed,
+  which widens the margin a less precise crosser has. [inference]
+properties:
+  factor_kind: cognitive
+  unit: share of child crossers
+links:
+  - target: ../road-user-type/pedestrian.yml
+    relationship: constrains
+  - target: ../behavior/pedestrian-scanning-before-crossing.yml
+    relationship: constrains
+  - target: ../behavior/pedestrian-gap-acceptance.yml
+    relationship: constrains
+  - target: ../../catalog/osuret-2024.md
+    relationship: cites
+  - target: ../../catalog/chung-2020.md
+    relationship: cites
+  - target: ../human-factor.ont.yml
+    relationship: instance-of

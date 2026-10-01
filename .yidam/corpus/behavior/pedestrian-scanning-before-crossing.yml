@@ -18,6 +18,12 @@ description: |
   [the turning-vehicle–pedestrian conflict](../interaction/turning-vehicle-pedestrian-conflict.yml).
   The study did not link scanning to injury. [verified] Whether failing to scan raises crash
   risk at a signalized crossing is [open].
+  Children show a parallel hand-off. At Kampala school crossings, children with an adult
+  failed to look for vehicles more often than those without (30.9% against 7.5%). [verified]
+  Source: [Osuret et al. 2024](../../catalog/osuret-2024.md) Table 4. That fits handing the
+  check to the adult as others hand it to the signal. [inference] The study coded looking by
+  head movement and did not test this reading. [verified] See
+  [child road-crossing skill](../human-factor/child-pedestrian-crossing-skill.yml).
 properties:
   behavior_kind: attention
 links:
@@ -25,9 +31,13 @@ links:
     relationship: exhibited-by
   - target: ../human-factor/pedestrian-distraction.yml
     relationship: shaped-by
+  - target: ../human-factor/child-pedestrian-crossing-skill.yml
+    relationship: shaped-by
   - target: ../maneuver/crosswalk-crossing.yml
     relationship: realized-in
   - target: ../../catalog/thompson-2013.md
+    relationship: cites
+  - target: ../../catalog/osuret-2024.md
     relationship: cites
   - target: ../behavior.ont.yml
     relationship: instance-of
