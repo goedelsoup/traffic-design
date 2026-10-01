@@ -1,0 +1,42 @@
+class: finding
+label: Elvik & Bjørnskau 2017 — accidents rise with about the square root of walking and cycling volume
+description: |
+  Elvik and Bjørnskau pooled accident models that estimate an exponent for each volume, so
+  that accidents = e^β0 · MV^β1 · CYCL^β2 · …. An exponent below 1 means accidents grow less
+  than in proportion to volume. [verified] The random-effects summary exponents were 0.511
+  for pedestrian volume (95 % interval 0.395 to 0.627), 0.432 for cyclist volume (0.333 to
+  0.530) and 0.499 for motor-vehicle volume (0.383 to 0.615). [verified] At 0.5, doubling a
+  volume raises accidents "by 41 percent (√2 = 1.41)", so the accident rate per walker falls
+  by about 29 %. [verified] Source:
+  [Elvik & Bjørnskau 2017](../../catalog/elvik-bjornskau-2017.md) pp.5, 18, 41. The 29 % is
+  1.41 / 2 = 0.71. [inference]
+  The review left out studies that regress injuries per km on km per inhabitant, because that
+  construction "may give rise to a spurious negative relationship … which looks like a
+  safety-in-numbers effect, but is merely a statistical artefact" (p.6). [verified] The pooled
+  exponents therefore do not rest on that artefact. [inference]
+  The authors conclude that the effect exists, and that "It is still not possible to determine
+  whether the safety-in-numbers effect is a causal relationship or merely a statistical
+  relationship" (p.23). [verified]
+properties:
+  method: meta-analysis
+  effect_value: 0.511
+  effect_unit: exponent of pedestrian accidents on pedestrian volume, random-effects summary
+  conditions: |
+    Multivariate accident models from 26 studies, all with both a motor-vehicle and a
+    pedestrian or cyclist volume term; 15 pedestrian and 11 cyclist coefficients. [verified]
+    The manuscript says ten studies could not be pooled on p.19 and eleven in its conclusions.
+    [verified] All models assume an exponent that holds at every volume, so a turning point
+    could not be seen. [verified] Infrastructure may drive both volume and safety. [verified]
+    The accepted manuscript was read, not the published paper. [verified]
+  standing: verified
+links:
+  - target: ../mechanism/safety-in-numbers.yml
+    relationship: supports
+    claim_tag: open
+  - target: ../performance-measure/pedestrian-vehicle-crash-frequency.yml
+    relationship: quantifies
+    claim_tag: inference
+  - target: ../../catalog/elvik-bjornskau-2017.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

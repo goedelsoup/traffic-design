@@ -1,0 +1,16 @@
+class: jurisdiction
+label: Norway
+description: |
+  Norway, where a seasonal study of cyclists' interplay with drivers and pedestrians was run in
+  Oslo in 2013. [verified] Source: [Fyhri et al. 2017](../../catalog/fyhri-2017.md) p.125.
+  Cycling there varies strongly with the season, which the study used as a natural change in
+  numbers. [verified] No Norwegian design standard is held. Tagging a result with Norway
+  records where it was observed, not a rule that applies there. [inference]
+properties:
+  level: national
+  drives_on: right
+links:
+  - target: ../../catalog/fyhri-2017.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

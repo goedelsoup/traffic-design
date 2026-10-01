@@ -1,0 +1,42 @@
+class: finding
+label: Elvik & Goel 2019 — the safety-in-numbers exponent is near 0.4 but varies widely and unexplained
+description: |
+  Elvik and Goel updated the meta-analysis to 45 studies and 152 exponents. [verified] The
+  random-effects means were 0.449 for pedestrian volume, 0.401 for cyclist volume and 0.401
+  for motor-vehicle volume; "close to 0.40 for all groups of road users". [verified] Source:
+  [Elvik & Goel 2019](../../catalog/elvik-goel-2019.md) pp.25, 50.
+  The spread is large. I² was 97.71 % for pedestrians, and a meta-regression explained "only
+  21.5 %" of the systematic variation (pp.19, 49). [verified] The effect was stronger at city
+  scale than at junctions: the meta-regression gives 0.409 at micro level and 0.210 at macro
+  level for pedestrians (p.50, Table 5). [verified] It was also stronger in studies with more
+  covariates and in later studies. [verified] So a single exponent does not transfer to a
+  given site with much confidence. [inference]
+  On the cause, the authors say the term "should not be taken to suggest causality" (p.3).
+  All but one included study is cross-sectional, and "It is impossible to determine the
+  direction of causality in cross-sectional studies" (p.20). [verified] Their tables of
+  infrastructure effects do not show stronger safety in numbers where infrastructure is safer:
+  "The picture is untidy" (p.21). [verified] From this they argue that the main source is
+  "probably not the safety of infrastructure, but the changing dynamics of interaction"
+  (p.23). [verified] That argument rests on a handful of studies per table and does not test
+  reverse causation directly. [inference]
+properties:
+  method: meta-analysis
+  effect_value: 0.449
+  effect_unit: exponent of pedestrian accidents on pedestrian volume, random-effects mean
+  conditions: |
+    45 studies; 75 motor-vehicle, 39 cyclist and 38 pedestrian exponents. [verified] Removing
+    outliers moved the pedestrian random-effects mean to 0.446. [verified] Regional dummies
+    for North America and the rest of the world were not significant. [verified] The accepted
+    manuscript was read, not the published paper. [verified]
+  standing: verified
+links:
+  - target: ../mechanism/safety-in-numbers.yml
+    relationship: supports
+    claim_tag: open
+  - target: ../performance-measure/pedestrian-vehicle-crash-frequency.yml
+    relationship: quantifies
+    claim_tag: inference
+  - target: ../../catalog/elvik-goel-2019.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
