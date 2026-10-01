@@ -26,6 +26,7 @@ Sorted by: kind, then alphabetically.
 | [crowd-spacing.yml](behavior/crowd-spacing.yml) | behavior | Interpersonal spacing in crowds | 8 | 5v / 3i / 0o | — | 41 |
 | [cyclist-red-light-running.yml](behavior/cyclist-red-light-running.yml) | behavior | Cyclist running a red light | 6 | 11v / 6i / 3o | 0v / 1i / 0o | 56 |
 | [driver-phone-use.yml](behavior/driver-phone-use.yml) | behavior | Driver phone use while driving | 3 | 10v / 4i / 2o | 1v / 0i / 0o | 41 |
+| [driver-scanning-at-intersections.yml](behavior/driver-scanning-at-intersections.yml) | behavior | Driver head scanning on the approach to an intersection | 10 | 9v / 8i / 1o | 0v / 2i / 0o | 64 |
 | [driver-yielding.yml](behavior/driver-yielding.yml) | behavior | Driver yielding to pedestrians | 5 | 4v / 3i / 0o | — | 31 |
 | [e-bike-red-light-running.yml](behavior/e-bike-red-light-running.yml) | behavior | E-bike rider running a red light | 6 | 12v / 11i / 6o | 0v / 2i / 0o | 77 |
 | [footway-cycling.yml](behavior/footway-cycling.yml) | behavior | Cycling on the footway | 9 | 17v / 8i / 3o | — | 68 |
@@ -414,7 +415,7 @@ Sorted by: kind, then alphabetically.
 | [motorcycle-delivery-rider.yml](road-user-type/motorcycle-delivery-rider.yml) | road-user-type | Motorcycle delivery rider | 4 | 9v / 6i / 3o | 1v / 0i / 0o | 51 |
 | [motorcyclist.yml](road-user-type/motorcyclist.yml) | road-user-type | Motorcyclist (rider of a motorized two-wheeler) | 11 | 9v / 6i / 3o | 0v / 1i / 0o | 70 |
 | [older-cyclist.yml](road-user-type/older-cyclist.yml) | road-user-type | Older cyclist | 6 | 7v / 7i / 1o | 0v / 3i / 0o | 44 |
-| [older-driver.yml](road-user-type/older-driver.yml) | road-user-type | Older driver | 12 | 12v / 9i / 1o | 0v / 2i / 0o | 80 |
+| [older-driver.yml](road-user-type/older-driver.yml) | road-user-type | Older driver | 14 | 14v / 10i / 1o | 0v / 2i / 0o | 92 |
 | [older-pedestrian.yml](road-user-type/older-pedestrian.yml) | road-user-type | Older pedestrian | 11 | 14v / 9i / 2o | 0v / 1i / 0o | 81 |
 | [pedestrian-with-low-vision.yml](road-user-type/pedestrian-with-low-vision.yml) | road-user-type | Pedestrian with low vision | 4 | 12v / 4i / 3o | 1v / 1i / 0o | 48 |
 | [pedestrian.yml](road-user-type/pedestrian.yml) | road-user-type | Pedestrian | 6 | 2v / 5i / 1o | — | 36 |
