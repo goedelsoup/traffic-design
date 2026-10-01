@@ -1,0 +1,50 @@
+class: maneuver
+label: U-turn
+description: |
+  A vehicle reversing its direction of travel in one forward sweep, crossing the opposing
+  lanes to join them. Like the [far-side turn](far-side-turn-across-oncoming.yml), it cuts
+  across traffic, but it ends travelling against the flow it came from and takes longer to
+  clear the road. [inference] The schema has no U-turn kind, so it is filed by the side it
+  turns towards, named as for right-hand traffic. [inference]
+  In Great Britain, 2021–2025, police recorded 5,287 injury collisions between two vehicles
+  where exactly one was making a U-turn. [verified] The other vehicle was a motorcycle in 2,212
+  of them (41.8%), against 15,854 of 61,843 (25.6%) where exactly one vehicle was turning
+  right. [verified] Source:
+  [STATS19 U-turn collisions](../../catalog/dft-stats19-2021-2025-u-turn-collisions.md).
+  Cars and pedal cycles made up correspondingly smaller shares of the other vehicles. [verified]
+  With no count of U-turns made, the motorcycle share describes the crash mix, not a rider's
+  risk per U-turn. [inference]
+  When a motorcycle struck the U-turning vehicle, the first impact on the turner was its
+  offside in 1,118 of 2,212 (50.5%), against 33.6% for right turners. [verified] The
+  motorcycle was coded as overtaking in 640 of the 2,212 (28.9%), against 23.6% for right
+  turns. [verified] Source: same catalog. A vehicle that starts a U-turn from the nearside
+  edge, where a rider is passing it on the offside, would produce that pattern. [inference]
+  That reading of where the turn started is not recorded in the data. [open]
+  The share of collisions killing or seriously injuring someone was 25.7% for U-turns and
+  25.8% for right turns. [verified] With a motorcycle as the other vehicle, it was 34.2%
+  against 40.6%. [verified] U-turn collisions were more often under a 20 mph limit, 23.4%
+  against 13.9%, which may explain part of the gap. [inference] The data do not separate
+  U-turns at junctions from those mid-block. [open]
+  Taxis and private hire cars were the turning vehicle in 6.5% of U-turn collisions, against
+  1.6% of right-turn collisions. [verified] Whether that reflects how often they U-turn, to
+  pick up or set down, is [open].
+properties:
+  maneuver_kind: left-turn
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: performed-by
+    claim_tag: verified
+    source: dft-stats19-2021-2025-u-turn-collisions
+  - target: ../design-element/travel-lane.yml
+    relationship: enabled-by
+    claim_tag: inference
+  - target: far-side-turn-across-oncoming.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../road-user-type/motorcyclist.yml
+    relationship: related-to
+    claim_tag: verified
+  - target: ../../catalog/dft-stats19-2021-2025-u-turn-collisions.md
+    relationship: cites
+  - target: ../maneuver.ont.yml
+    relationship: instance-of

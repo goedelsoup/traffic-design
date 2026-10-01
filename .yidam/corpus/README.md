@@ -306,6 +306,7 @@ Sorted by: kind, then alphabetically.
 | [stair-descent.yml](maneuver/stair-descent.yml) | maneuver | Descending a stair | 8 | 9v / 7i / 1o | — | 57 |
 | [stop-at-signal.yml](maneuver/stop-at-signal.yml) | maneuver | Stopping at a signal | 4 | 1v / 1i / 0o | — | 18 |
 | [turn-across-crosswalk.yml](maneuver/turn-across-crosswalk.yml) | maneuver | Turn across a crosswalk | 5 | 2v / 4i / 1o | — | 34 |
+| [u-turn.yml](maneuver/u-turn.yml) | maneuver | U-turn | 6 | 8v / 5i / 3o | 2v / 2i / 0o | 50 |
 | [advance-yield-line-clears-sightline.yml](mechanism/advance-yield-line-clears-sightline.yml) | mechanism | An advance yield line moves the yielding car back so it does not hide the pedestrian | 5 | 3v / 4i / 2o | 0v / 2i / 0o | 40 |
 | [car-following-instability.yml](mechanism/car-following-instability.yml) | mechanism | Above a critical density, car following amplifies small speed fluctuations into a jam | 6 | 3v / 4i / 1o | 0v / 1i / 0o | 44 |
 | [conflicting-flow-limits-entry-capacity.yml](mechanism/conflicting-flow-limits-entry-capacity.yml) | mechanism | Circulating flow limits roundabout entry capacity | 8 | 10v / 3i / 0o | — | 59 |
@@ -376,7 +377,7 @@ Sorted by: kind, then alphabetically.
 | [e-scooter-rider.yml](road-user-type/e-scooter-rider.yml) | road-user-type | E-scooter rider | 5 | 6v / 5i / 2o | — | 47 |
 | [horse-rider.yml](road-user-type/horse-rider.yml) | road-user-type | Horse rider or handler | 2 | 11v / 5i / 2o | — | 40 |
 | [motorcycle-delivery-rider.yml](road-user-type/motorcycle-delivery-rider.yml) | road-user-type | Motorcycle delivery rider | 4 | 9v / 6i / 3o | 1v / 0i / 0o | 51 |
-| [motorcyclist.yml](road-user-type/motorcyclist.yml) | road-user-type | Motorcyclist (rider of a motorized two-wheeler) | 5 | 4v / 4i / 3o | 0v / 1i / 0o | 37 |
+| [motorcyclist.yml](road-user-type/motorcyclist.yml) | road-user-type | Motorcyclist (rider of a motorized two-wheeler) | 6 | 6v / 5i / 3o | 0v / 1i / 0o | 46 |
 | [older-cyclist.yml](road-user-type/older-cyclist.yml) | road-user-type | Older cyclist | 6 | 7v / 7i / 1o | 0v / 3i / 0o | 44 |
 | [older-driver.yml](road-user-type/older-driver.yml) | road-user-type | Older driver | 10 | 9v / 9i / 1o | 0v / 2i / 0o | 69 |
 | [older-pedestrian.yml](road-user-type/older-pedestrian.yml) | road-user-type | Older pedestrian | 7 | 11v / 9i / 1o | 0v / 1i / 0o | 62 |
