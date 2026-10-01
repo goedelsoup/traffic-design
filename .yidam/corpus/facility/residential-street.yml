@@ -1,0 +1,76 @@
+class: facility
+label: Residential street
+description: |
+  A street whose main job is access to the homes along it rather than through movement.
+  [inference] The London study below takes road type from a national traffic model, with
+  residential roads one of five classes, and gives no definition of its own. [verified]
+  Source: [Aldred et al. 2018](../../catalog/aldred-2018-london-cycling-injury-case-control.md)
+  Table 1.
+
+  **Cycling on it is safer, per kilometre ridden.** In London on weekdays in 2013–2014,
+  residential roads carried 20.9% of control points, drawn in proportion to modelled cycle
+  flow, but only 11.8% of injury points. [verified] Source: Table 2. With all variables in
+  the model, the other road types had higher odds of injury than residential roads:
+  - tertiary 1.29 (1.08–1.54) [verified];
+  - primary 1.52 (1.21–1.92) [verified];
+  - secondary 1.80 (1.44–2.24) [verified].
+  Source: Table 3, Model 3. Because controls were sampled by cycle flow, these approximate
+  risks per distance ridden. [inference] They are cyclist injuries only; pedestrians were not
+  studied, and whether the street is safer to walk is [open].
+
+  **Most of the gap is traffic volume.** Before motor and cycle volumes entered the model,
+  primary roads had 2.16 times the odds of residential ones; after, 1.52. [verified] Source:
+  Table 3. The authors put part of the advantage down to residential streets' "generally
+  lower motor traffic volumes, and generally higher cycling volumes". [verified] Source:
+  §3.3. Each log unit more motor traffic went with 1.31 times the odds. [verified] So
+  tripling a street's traffic raises the odds by about 35%, and a residential street that
+  becomes a through route loses part of what made it safer. [inference] The authors write
+  that cutting traffic from 6000 to 2000 vehicles a day goes with a fall in odds of "around
+  70%". [verified] Source: §4.4. Their own coefficient gives about 26%. [inference] The
+  catalog entry lists this. A lower limit adds to it: 30 mph roads had 1.26 times the odds of
+  20 mph roads. [verified] Source: Table 3.
+
+  **What remains unexplained.** Even with volumes and limits held, every other road type kept
+  higher odds than residential roads. [verified] What in the street does that is [open]. Few
+  junctions, slower actual speeds and different riders are all candidates. [inference] The
+  study had no speed, parking or cycle-infrastructure data and could not control for who
+  rides there. [verified] Source: §2.3, §4.2.2.
+
+  **For prediction.** A residential street keeps its advantage for cyclists so long as it
+  keeps low motor traffic. [inference] Through-traffic filtering such as a
+  [low traffic neighbourhood](../control-scheme/low-traffic-neighbourhood.yml) and an
+  [area-wide low limit](../control-scheme/signed-area-wide-low-speed-limit.yml) act on the two
+  variables the model found mattered. [inference] More cycling on the street lowers each
+  rider's odds as well, through
+  [safety in numbers](../mechanism/safety-in-numbers.yml). [inference] Its junctions are
+  still where most injuries happen: junction points had 3.33 times the odds of links, and
+  that did not differ significantly by road type. [verified] Source: Table 3, §3.4.
+properties:
+  facility_type: segment
+  setting: urban
+links:
+  - target: ../design-element/travel-lane.yml
+    relationship: composed-of
+    claim_tag: inference
+  - target: ../design-element/on-street-parking-lane.yml
+    relationship: composed-of
+    claim_tag: inference
+  - target: ../control-scheme/low-traffic-neighbourhood.yml
+    relationship: governed-by
+    claim_tag: inference
+  - target: ../control-scheme/signed-area-wide-low-speed-limit.yml
+    relationship: governed-by
+    claim_tag: inference
+  - target: ../performance-measure/cyclist-injury-risk.yml
+    relationship: related-to
+    claim_tag: verified
+    source: aldred-2018-london-cycling-injury-case-control
+  - target: ../mechanism/safety-in-numbers.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../road-user-type/cyclist.yml
+    relationship: related-to
+  - target: ../../catalog/aldred-2018-london-cycling-injury-case-control.md
+    relationship: cites
+  - target: ../facility.ont.yml
+    relationship: instance-of

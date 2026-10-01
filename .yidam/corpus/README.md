@@ -117,7 +117,7 @@ Sorted by: kind, then alphabetically.
 | [weekend-small-hours-traffic.yml](demand-profile/weekend-small-hours-traffic.yml) | demand-profile | Weekend small-hours motor traffic | 8 | 5v / 7i / 1o | 0v / 5i / 0o | 51 |
 | [advance-yield-line.yml](design-element/advance-yield-line.yml) | design-element | Advance yield or stop line | 2 | 3v / 1i / 0o | — | 21 |
 | [bicycle-box.yml](design-element/bicycle-box.yml) | design-element | Bicycle box (advanced stop line for cyclists) | 7 | 13v / 5i / 2o | — | 64 |
-| [bus-lane.yml](design-element/bus-lane.yml) | design-element | Bus lane | 12 | 12v / 8i / 3o | 2v / 1i / 0o | 80 |
+| [bus-lane.yml](design-element/bus-lane.yml) | design-element | Bus lane | 13 | 16v / 9i / 3o | 2v / 1i / 0o | 95 |
 | [central-island.yml](design-element/central-island.yml) | design-element | Roundabout central island | 2 | 3v / 1i / 1o | — | 20 |
 | [choker.yml](design-element/choker.yml) | design-element | Choker | 7 | 11v / 7i / 3o | 2v / 3i / 0o | 66 |
 | [circulatory-roadway.yml](design-element/circulatory-roadway.yml) | design-element | Roundabout circulatory roadway | 2 | 1v / 2i / 0o | — | 17 |
@@ -184,6 +184,7 @@ Sorted by: kind, then alphabetically.
 | [one-way-street.yml](facility/one-way-street.yml) | facility | Urban one-way street | 9 | 11v / 16i / 3o | 0v / 4i / 0o | 83 |
 | [pedestrian-footbridge.yml](facility/pedestrian-footbridge.yml) | facility | Pedestrian footbridge | 9 | 18v / 12i / 2o | 0v / 2i / 0o | 96 |
 | [railway-level-crossing.yml](facility/railway-level-crossing.yml) | facility | Railway level crossing | 3 | 8v / 6i / 1o | 0v / 1i / 0o | 42 |
+| [residential-street.yml](facility/residential-street.yml) | facility | Residential street | 9 | 13v / 8i / 2o | 1v / 5i / 0o | 76 |
 | [school-street.yml](facility/school-street.yml) | facility | School street (timed motor-vehicle restriction outside a school) | 5 | 8v / 4i / 1o | 0v / 1i / 0o | 47 |
 | [shared-space-street.yml](facility/shared-space-street.yml) | facility | Shared-space street | 4 | 8v / 4i / 1o | 1v / 1i / 0o | 44 |
 | [signal-controlled-midblock-crossing.yml](facility/signal-controlled-midblock-crossing.yml) | facility | Signal-controlled midblock crossing | 12 | 12v / 8i / 2o | — | 80 |
@@ -383,7 +384,7 @@ Sorted by: kind, then alphabetically.
 | [refuge-island-two-stage-crossing.yml](mechanism/refuge-island-two-stage-crossing.yml) | mechanism | A refuge island halves the gap a pedestrian needs | 8 | 3v / 6i / 0o | 0v / 1i / 0o | 45 |
 | [roundabout-conflict-point-reduction.yml](mechanism/roundabout-conflict-point-reduction.yml) | mechanism | The central island removes high-speed-difference conflicts | 4 | 5v / 3i / 0o | — | 33 |
 | [roundabout-geometric-speed-control.yml](mechanism/roundabout-geometric-speed-control.yml) | mechanism | Entry geometry holds roundabout speeds down | 4 | 4v / 4i / 0o | — | 39 |
-| [safety-in-numbers.yml](mechanism/safety-in-numbers.yml) | mechanism | Safety in numbers — more walking and cycling, lower risk per walker or cyclist | 9 | 13v / 6i / 4o | 0v / 0i / 1o | 84 |
+| [safety-in-numbers.yml](mechanism/safety-in-numbers.yml) | mechanism | Safety in numbers — more walking and cycling, lower risk per walker or cyclist | 10 | 17v / 8i / 4o | 0v / 0i / 1o | 97 |
 | [separated-network-draws-micromobility-routes.yml](mechanism/separated-network-draws-micromobility-routes.yml) | mechanism | Separated bicycle infrastructure draws micromobility riders onto longer routes | 5 | 4v / 5i / 0o | — | 39 |
 | [single-vehicle-wave-damping.yml](mechanism/single-vehicle-wave-damping.yml) | mechanism | One vehicle holding a steady speed damps stop-and-go waves behind it | 7 | 8v / 2i / 1o | — | 51 |
 | [speed-recovery-between-devices.yml](mechanism/speed-recovery-between-devices.yml) | mechanism | Speed recovery between calming devices | 9 | 5v / 5i / 0o | — | 58 |

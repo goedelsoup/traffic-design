@@ -53,6 +53,17 @@ description: |
   this matters, is not in the sources read. [open]
   Only Jacobsen's abstract has been read; its body is a scanned PDF that could not be
   obtained. [verified]
+  **One link-level estimate with the road held.** A London case-control study set injury
+  sites against control sites drawn by modelled cycle flow, with road type, speed limit,
+  junctions and motor traffic in the model. Each log unit more cycling went with 0.82 times
+  the odds of injury (0.79–0.84). [verified] Source:
+  [Aldred et al. 2018](../../catalog/aldred-2018-london-cycling-injury-case-control.md)
+  Table 3. The authors give that as a 13% fall in odds when cycling doubles from 500 to 1000
+  a day. [verified] Source: §4.4. In the power form above, it is an exponent of about 0.8,
+  a weaker effect than the pooled 0.4. [inference] The cycle flows are modelled, so the
+  error-in-volume bias applies here too. [inference] Inner London looked safer until the
+  volumes entered the model, and then did not. [verified] Source: §3.3. The authors read
+  that as more cycling, not a safer road environment, making Inner London safer. [verified]
   Teschke et al. invoke the effect to argue that preferred, safer routes may set up "a
   positive feedback cycle because increased ridership has been associated with increased
   safety". [verified] Source: [Teschke et al. 2012](../../catalog/teschke-2012.md).
@@ -73,6 +84,8 @@ links:
   - target: ../../catalog/elvik-bjornskau-2017.md
     relationship: cites
   - target: ../../catalog/elvik-goel-2019.md
+    relationship: cites
+  - target: ../../catalog/aldred-2018-london-cycling-injury-case-control.md
     relationship: cites
   - target: ../../catalog/fyhri-2017.md
     relationship: cites
