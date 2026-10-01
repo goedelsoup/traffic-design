@@ -1,0 +1,27 @@
+class: road-user-type
+label: Wheelchair user
+description: |
+  A person moving in a manual or powered wheelchair on the footway and across the road. US
+  crash data count such a person as a pedestrian: FARS codes them as a non-occupant
+  "restricted to a wheelchair" or as a motorised wheelchair rider. [verified] Source:
+  [Kraemer and Benton 2015](../../catalog/kraemer-benton-2015.md) Methods. Like a person on
+  foot, they are unprotected. [inference] Their eye and body height are lower than a standing
+  adult's, which may matter for being seen over parked cars and in headlights, but no source
+  read measures this. [open]
+  From 2006 to 2012, US wheelchair users died in pedestrian crashes at 2.07 per 100 000
+  person-years, against 1.52 for the whole population. [verified] Source: Table 1. For men it
+  was 3.95 against 2.15; women's rate did not differ significantly. [verified] Source: Table 1.
+  See [that finding](../finding/kraemer-benton-2015-wheelchair-pedestrian-mortality.yml).
+  Of 252 fatal crashes found in FARS, 169 involved an electric wheelchair. [verified] Source:
+  Table 4. How fast a wheelchair user crosses, and how that compares with the design walking
+  speed, is not in any source read. [open]
+properties:
+  protection: unprotected
+links:
+  - target: ../human-factor/pedestrian-impact-tolerance.yml
+    relationship: constrained-by
+    claim_tag: inference
+  - target: ../../catalog/kraemer-benton-2015.md
+    relationship: cites
+  - target: ../road-user-type.ont.yml
+    relationship: instance-of

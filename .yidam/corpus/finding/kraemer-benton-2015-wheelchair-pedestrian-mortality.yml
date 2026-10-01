@@ -1,0 +1,44 @@
+class: finding
+label: US wheelchair users died in pedestrian crashes at about a third above the population rate, 2006–2012
+description: |
+  Counting deaths in two incomplete registries, FARS (185) and newspaper headlines (107), with
+  37 in both, Kraemer and Benton estimated 528 pedestrian deaths among US wheelchair users from
+  2006 to 2012, over 25.5 million person-years. [verified] That is 2.07 deaths per 100 000
+  person-years (95% CI 1.60 to 2.54), against 1.52 in the whole population (p = 0.02).
+  [verified] Source: [Kraemer and Benton 2015](../../catalog/kraemer-benton-2015.md) Table 1.
+  The ratio is about 1.36. [inference]
+  The excess lay with men: 3.95 against 2.15 for all men (p < 0.001), and 4.95 against 2.83
+  for men aged 50–64 (p = 0.006). [verified] Source: Table 1. Women's rate (0.73 against 0.91)
+  and that of users aged 65 and over (1.85 against 2.42) were not significantly different.
+  [verified] Source: Table 1.
+  In the 252 crashes found in FARS, nearly half were at intersections, and at 46 of 119
+  intersection crashes there was no traffic control device. [verified] About half of the
+  intersection crashes, 57 of 120, had the wheelchair user in a crosswalk. [verified] Drivers
+  made no avoidance manoeuvre in 146 of 191 crashes with that recorded. [verified] Source:
+  Tables 2–4. The authors read the last figure, with the 15% of crashes police coded "not
+  visible", as consistent with low conspicuity. [verified] Source: Discussion. That reading
+  fits the [darkness detection delay](../mechanism/darkness-detection-delay.yml) seen for
+  pedestrians on foot, but the study measured no detection distance, so it is not evidence for
+  it. [inference] Half the crashes, 120 of 252, happened in darkness, but with no measure of
+  how often wheelchair users travel at night this share cannot be called high or low.
+  [inference]
+  The rate is per person-year, not per crossing or per kilometre. So it cannot separate
+  more exposure from more risk per trip. [inference] The method assumes the two registries
+  capture independently. Police reports feed FARS and some news stories, and that dependence
+  would make 528 an undercount. [verified] Source: Limitations. The 95% interval for deaths is
+  printed as 409 to 627 in the text and 409 to 647 in Table 1. [verified]
+properties:
+  method: cross-sectional
+  effect_value: 2.07
+  effect_unit: pedestrian deaths per 100 000 person-years among US wheelchair users (population 1.52)
+  conditions: United States 2006–2012; deaths on public trafficways within 30 days; wheelchair users from SIPP; mobility scooters excluded
+  standing: verified
+links:
+  - target: ../performance-measure/pedestrian-mortality-rate.yml
+    relationship: quantifies
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/kraemer-benton-2015.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
