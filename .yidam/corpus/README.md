@@ -353,6 +353,7 @@ Sorted by: kind, then alphabetically.
 | [brake-light-cellular-automaton.yml](model/brake-light-cellular-automaton.yml) | model | Brake-light cellular automaton for highway traffic | 4 | 12v / 4i / 0o | 1v / 1i / 0o | 54 |
 | [collision-free-speed-model.yml](model/collision-free-speed-model.yml) | model | Collision-free speed model | 7 | 13v / 6i / 1o | 0v / 1i / 0o | 66 |
 | [fastest-path-speed-radius.yml](model/fastest-path-speed-radius.yml) | model | Fastest-path speed–radius relation | 8 | 4v / 3i / 0o | 0v / 3i / 0o | 55 |
+| [floor-field-cellular-automaton.yml](model/floor-field-cellular-automaton.yml) | model | Floor-field cellular automaton | 10 | 17v / 8i / 1o | 0v / 2i / 0o | 89 |
 | [gazis-herman-maradudin-dilemma-zone.yml](model/gazis-herman-maradudin-dilemma-zone.yml) | model | Gazis–Herman–Maradudin dilemma zone model | 6 | 5v / 4i / 0o | 0v / 1i / 0o | 45 |
 | [hcm-2010-roundabout-entry-capacity.yml](model/hcm-2010-roundabout-entry-capacity.yml) | model | HCM 2010 roundabout entry capacity, delay and queue | 8 | 10v / 2i / 2o | — | 70 |
 | [hcm-pedestrian-critical-gap.yml](model/hcm-pedestrian-critical-gap.yml) | model | HCM pedestrian critical gap at an unsignalized crossing | 5 | 4v / 3i / 0o | 0v / 1i / 0o | 35 |
@@ -362,7 +363,7 @@ Sorted by: kind, then alphabetically.
 | [optimal-velocity-model.yml](model/optimal-velocity-model.yml) | model | Optimal Velocity Model (OVM) | 8 | 22v / 10i / 1o | — | 80 |
 | [pouw-2024-stair-speed-mixture.yml](model/pouw-2024-stair-speed-mixture.yml) | model | Pouw et al. two-Gaussian stair speed distribution | 6 | 3v / 1i / 1o | 0v / 3i / 0o | 35 |
 | [single-file-required-length.yml](model/single-file-required-length.yml) | model | Single-file required-length relation | 6 | 4v / 2i / 0o | 0v / 2i / 0o | 33 |
-| [social-force-model.yml](model/social-force-model.yml) | model | Social force model | 11 | 15v / 3i / 6o | 0v / 3i / 1o | 95 |
+| [social-force-model.yml](model/social-force-model.yml) | model | Social force model | 13 | 16v / 4i / 6o | 0v / 3i / 1o | 106 |
 | [webster-optimum-cycle-length.yml](model/webster-optimum-cycle-length.yml) | model | Webster optimum cycle length | 7 | 9v / 7i / 1o | 0v / 1i / 0o | 52 |
 | [weidmann-speed-density-function.yml](model/weidmann-speed-density-function.yml) | model | Weidmann's speed–density function | 8 | 12v / 5i / 0o | — | 57 |
 | [control-delay.yml](performance-measure/control-delay.yml) | performance-measure | Control delay | 5 | 5v / 2i / 1o | — | 37 |
