@@ -1,0 +1,29 @@
+class: road-user-type
+label: Motorcyclist (rider of a motorized two-wheeler)
+description: |
+  A person riding a motorcycle, scooter or moped in the general traffic lanes. Like a cyclist
+  the rider is unprotected by any body shell, but moves at motor-traffic speeds. [inference]
+  In Patna's mixed traffic, motorized two-wheelers were 31.8% of the vehicles passing three
+  mid-block crossings. [verified] The authors describe them as able to "weave their way through
+  gaps". [verified] Source: [Suman et al. 2026](../../catalog/suman-2026.md) Vehicular-related
+  variables, Table 3. That is their characterisation, not a measurement. [inference]
+  For a pedestrian, a motorcyclist was the oncoming road user who left the least margin: at the
+  same gap and speeds, crossers kept 0.964 s less margin than from a truck or bus. [verified]
+  Source: Table 9, Model 6. See
+  [that finding](../finding/suman-2026-patna-safety-margin.yml). Whether that comes from the
+  rider's weaving or from pedestrians misjudging a small vehicle is [open].
+  No source read gives a typical speed or the rider's own crash risk. [open] The role is kept
+  apart from the [driver](driver.yml), which is enclosed, and from the
+  [e-scooter rider](e-scooter-rider.yml), who is not in general traffic. [inference]
+properties:
+  protection: unprotected
+links:
+  - target: ../vehicle-type/motorized-two-wheeler.yml
+    relationship: moves-in
+  - target: ../human-factor/perception-reaction-time.yml
+    relationship: constrained-by
+    claim_tag: inference
+  - target: ../../catalog/suman-2026.md
+    relationship: cites
+  - target: ../road-user-type.ont.yml
+    relationship: instance-of
