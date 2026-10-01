@@ -83,9 +83,10 @@ Sorted by: kind, then alphabetically.
 | [cordon-congestion-charge.yml](control-scheme/cordon-congestion-charge.yml) | control-scheme | Cordon congestion charge | 3 | 11v / 8i / 2o | — | 62 |
 | [detector-extended-pedestrian-clearance.yml](control-scheme/detector-extended-pedestrian-clearance.yml) | control-scheme | Detector-extended pedestrian clearance | 4 | 9v / 7i / 1o | 0v / 1i / 0o | 58 |
 | [exclusive-pedestrian-phase.yml](control-scheme/exclusive-pedestrian-phase.yml) | control-scheme | Exclusive pedestrian phase (scramble) | 6 | 20v / 6i / 1o | — | 80 |
-| [fixed-time-signal-control.yml](control-scheme/fixed-time-signal-control.yml) | control-scheme | Fixed-time signal control | 5 | 2v / 6i / 0o | — | 32 |
+| [fixed-time-signal-control.yml](control-scheme/fixed-time-signal-control.yml) | control-scheme | Fixed-time signal control | 7 | 3v / 7i / 0o | — | 43 |
 | [leading-pedestrian-interval.yml](control-scheme/leading-pedestrian-interval.yml) | control-scheme | Leading pedestrian interval | 5 | 4v / 0i / 0o | — | 27 |
 | [low-traffic-neighbourhood.yml](control-scheme/low-traffic-neighbourhood.yml) | control-scheme | Low traffic neighbourhood | 6 | 6v / 5i / 1o | 0v / 2i / 0o | 49 |
+| [max-pressure-signal-control.yml](control-scheme/max-pressure-signal-control.yml) | control-scheme | Max-pressure signal control | 9 | 14v / 6i / 2o | 1v / 3i / 0o | 81 |
 | [pedestrian-actuated-red-indication.yml](control-scheme/pedestrian-actuated-red-indication.yml) | control-scheme | Pedestrian-actuated red indication | 5 | 4v / 3i / 0o | — | 34 |
 | [pedestrian-priority-at-uncontrolled-crosswalk.yml](control-scheme/pedestrian-priority-at-uncontrolled-crosswalk.yml) | control-scheme | Pedestrian priority at an uncontrolled crosswalk | 3 | 2v / 2i / 0o | — | 22 |
 | [protected-left-turn-phasing.yml](control-scheme/protected-left-turn-phasing.yml) | control-scheme | Protected left-turn phasing | 9 | 9v / 8i / 2o | — | 69 |
