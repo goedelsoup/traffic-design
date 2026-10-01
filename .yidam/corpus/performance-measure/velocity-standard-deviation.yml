@@ -1,0 +1,21 @@
+class: performance-measure
+label: Velocity standard deviation across vehicles
+description: |
+  The standard deviation of vehicle speeds, pooled over all vehicles and all time steps in an
+  interval. [verified] It is the measure Stern et al. used to say whether a wave was present.
+  It rose from 1.87 m/s at the start of Experiment A to 3.31 m/s once waves formed, and fell
+  to 0.64 m/s under the best control. [verified] Source:
+  [Stern et al. 2018](../../catalog/stern-2018.md).
+  It measures how unsteady the flow is, which tracks fuel use and hard braking. It does not
+  measure how fast the flow is. [inference]
+properties:
+  measure_family: speed
+  unit: m/s
+  better_when: lower
+links:
+  - target: ../flow-phenomenon/stop-and-go-wave.yml
+    relationship: measures
+  - target: ../../catalog/stern-2018.md
+    relationship: cites
+  - target: ../performance-measure.ont.yml
+    relationship: instance-of

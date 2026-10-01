@@ -1,0 +1,15 @@
+class: jurisdiction
+label: Japan
+description: |
+  Japan, where Sugiyama et al. ran the ring-road experiment in which a jam formed without a
+  bottleneck. Their freeway fundamental diagram is also from Japanese data. [verified] Source:
+  [Sugiyama et al. 2008](../../catalog/sugiyama-2008.md). No Japanese design standard is held.
+  Tagging a finding with Japan records where the drivers and the track were. [inference]
+properties:
+  level: national
+  drives_on: left
+links:
+  - target: ../../catalog/sugiyama-2008.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

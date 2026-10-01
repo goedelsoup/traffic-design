@@ -1,0 +1,37 @@
+class: flow-phenomenon
+label: Stop-and-go wave (phantom jam)
+description: |
+  A cluster of slow or stopped vehicles that travels upstream, against the traffic.
+  Vehicles leave its front and others join its back. [verified] On a ring with no bottleneck,
+  22 cars cruising at about 30 km/h broke into a five-vehicle jam within about 3 minutes. The
+  jam moved backward at roughly 20 km/h, while cars outside it moved at about 40 km/h.
+  [verified] Source: [Sugiyama et al. 2008](../../catalog/sugiyama-2008.md).
+  Stern et al. repeated the setup on a 260 m ring with 21–22 cars, and "Traffic waves appear
+  in all experiments". [verified] Source: [Stern et al. 2018](../../catalog/stern-2018.md).
+  In one run, the onset of a strong wave cut throughput by 18.8% and raised fuel use by
+  63.8%. [verified]
+  The upstream speed differs between the two kinds of source:
+  - Sugiyama et al. give about 20 km/h, as "the common value of the velocity of a jam
+    measured on real highways". [verified]
+  - Treiber et al. give "about 15 km/h" empirically, and about −15 km/h for the IDM.
+    [verified] Source:
+    [Treiber, Hennecke and Helbing](../../catalog/treiber-hennecke-helbing-2000.md).
+  Whether this is one constant measured on different roads, or varies with the driving
+  population, is [open].
+  On real roads, bottlenecks, lane changes and grades start most of these waves. The ring
+  experiments show that the trigger is not their origin: in dense enough traffic, ordinary
+  fluctuation suffices. [inference]
+properties:
+  scale: macroscopic
+  medium: vehicular
+links:
+  - target: ../behavior/car-following.yml
+    relationship: emerges-from
+  - target: ../../catalog/sugiyama-2008.md
+    relationship: cites
+  - target: ../../catalog/stern-2018.md
+    relationship: cites
+  - target: ../../catalog/treiber-hennecke-helbing-2000.md
+    relationship: cites
+  - target: ../flow-phenomenon.ont.yml
+    relationship: instance-of

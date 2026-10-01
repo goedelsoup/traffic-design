@@ -1,0 +1,43 @@
+class: model
+label: Intelligent Driver Model (IDM)
+description: |
+  Treiber, Hennecke and Helbing's 2000 single-lane car-following model. It is continuous in
+  time, collision-free, and every parameter has an intuitive meaning. [verified] With one
+  parameter set, and only the safe time headway T varied locally to represent bottlenecks, it
+  "qualitatively" reproduced the congested states seen on German freeways. The authors say
+  that more quantitative agreement needs distinct driver-vehicle types or a nonzero s1.
+  [verified] Source:
+  [Treiber, Hennecke and Helbing](../../catalog/treiber-hennecke-helbing-2000.md).
+  On a ring it reproduces the instability Sugiyama et al. observed: homogeneous traffic is
+  "unstable for intermediate densities", and jams travel upstream at about 15 km/h.
+  [verified] Whether the Table I freeway parameters reproduce the ring experiments
+  quantitatively (onset time, jam size, about 20 km/h upstream) has not been tested in any
+  source read here. [open]
+  It is a model of following only. Lane changes, which Stern et al. name as the further
+  trigger on multi-lane roads, are outside it. [verified]
+properties:
+  model_family: microscopic-simulation
+  formulation: |
+    The acceleration of vehicle α is
+    v̇ = a [1 − (v/v0)^δ − (s*(v, Δv)/s)²],
+    with the desired gap s* = s0 + s1·√(v/v0) + T·v + v·Δv / (2√(a·b)).
+    Here s is the bumper-to-bumper gap and Δv the approach rate to the leader. [verified]
+    In equilibrium congested traffic the gap is about s0 + vT. [verified]
+    Table I values [verified]:
+    - v0 = 120 km/h; T = 1.6 s;
+    - a = 0.73 m/s²; b = 1.67 m/s²;
+    - δ = 4; s0 = 2 m; s1 = 0; vehicle length 5 m.
+    T = 1.6 s is "slightly lower than suggested by German authorities (1.8 s)". [verified]
+    Stability is governed mainly by a, b and T. Capacity is governed mainly by T. [verified]
+links:
+  - target: ../mechanism/car-following-instability.yml
+    relationship: represents
+  - target: ../performance-measure/lane-throughput.yml
+    relationship: predicts
+  - target: ../finding/sugiyama-2008-jam-without-bottleneck.yml
+    relationship: validated-by
+    claim_tag: open
+  - target: ../../catalog/treiber-hennecke-helbing-2000.md
+    relationship: cites
+  - target: ../model.ont.yml
+    relationship: instance-of
