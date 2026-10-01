@@ -1,0 +1,61 @@
+class: interaction
+label: Private drive vehicle–pedestrian conflict
+description: |
+  A vehicle turning into or out of a private drive or entrance crosses the footway, and meets
+  a person walking along it. [inference] The walker has no signal and the footway usually
+  continues across the drive, so the meeting is decided by whether the driver sees the walker
+  in time, often while looking for traffic on the road or reversing. [inference]
+
+  **How often, and where.** In Great Britain in 2021–2025, police recorded 1,879 pedestrian
+  casualties in collisions coded "Using private drive or entrance", out of 94,398.
+  [verified] Source:
+  [STATS19 pedestrians at a private drive](../../catalog/dft-stats19-2021-2025-private-drive-pedestrians.md),
+  collision, vehicle and casualty files joined. That is about 2% of pedestrian casualties.
+  [inference] 628 of them were on the footway or verge, against 11,607 of the other 92,519.
+  [verified] That is a third against an eighth, so at a drive the pedestrian is hit on the
+  footway far more often than elsewhere. [inference]
+
+  **What the vehicle was doing.** 378 of the 1,879 were struck by a reversing vehicle,
+  against 5,219 of the other 92,519. [verified] That is 20% against 6%. [inference] 659 were
+  struck by a vehicle recorded as "Entering main road", the one coming out, and 312 by one
+  "Leaving main road", the one going in. [verified] Of the 628 on the footway, 279 were struck
+  by a vehicle coming out and 125 by one going in; 108 by a vehicle reversing out.
+  [verified] So the vehicle coming out of the drive accounts for more footway casualties
+  than the one turning in. [inference] Cars struck 1,496 and
+  [vans of 3.5 t or under](../vehicle-type/light-goods-vehicle.yml) 193. [verified]
+
+  **Who.** People over 75 were 239 of the 1,846 of known age, against 6,072 of 90,324
+  elsewhere. [verified] That is 13% against 7%. [inference] This fits the excess of
+  [older pedestrians](../road-user-type/older-pedestrian.yml) among those hit by
+  [reversing](../maneuver/reversing.yml) vehicles. [inference] Children aged 0–5 were 98,
+  about 5% of known age against 4% elsewhere. [inference] A child struck within the family's
+  own drive is off the public road, so outside these data. [inference] 35 were killed, against
+  1,889 elsewhere, and 11 of the 35 were over 75. [verified] That is 1.9% against 2.0%, so
+  the meeting is not more often fatal. [inference]
+
+  **Limits.** The code marks the site, not which vehicle used the drive. 417 of the 1,879
+  were struck by a vehicle "Going ahead". [verified] Most of those were probably passing on
+  the main road. [inference]
+  Nothing counts drives, movements across them or walkers past them, so these are shares,
+  not risks. [verified] Whether a continuous footway across the drive, a set-back gate, a
+  wider verge or a rear camera changes them was not tested in any source read. [open]
+properties:
+  interaction_type: crossing
+  is_conflict: "yes"
+links:
+  - target: ../maneuver/reversing.yml
+    relationship: between
+  - target: ../design-element/footway.yml
+    relationship: located-at
+  - target: ../facility/urban-footway.yml
+    relationship: related-to
+  - target: ../road-user-type/older-pedestrian.yml
+    relationship: related-to
+  - target: ../road-user-type/child-pedestrian.yml
+    relationship: related-to
+  - target: ../vehicle-type/light-goods-vehicle.yml
+    relationship: related-to
+  - target: ../../catalog/dft-stats19-2021-2025-private-drive-pedestrians.md
+    relationship: cites
+  - target: ../interaction.ont.yml
+    relationship: instance-of
