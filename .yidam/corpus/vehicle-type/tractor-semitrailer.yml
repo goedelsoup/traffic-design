@@ -28,6 +28,15 @@ description: |
   So in a queue discharging from a bottleneck, a truck both gains speed more slowly and
   occupies several car lengths, which is why capacity analyses count it as more than one car.
   [inference] No passenger-car equivalent has been read here. [open]
+
+  **Felt less from the road.** At 50 mph a semi-trailer truck's in-cab noise rose 7.7 dBA over
+  a traditional milled transverse rumble strip, against 18.4 for a compact sedan, and only
+  2.7 dBA over a sinusoidal design. [verified] Source:
+  [Sallam et al. 2026](../../catalog/sallam-2026-transverse-rumble-strip-noise.md) Table 1.
+  That last figure is below the 3 dBA that NCHRP recommends for alerting a driver. [verified]
+  So a pavement warning chosen to spare the roadside may alert least the driver who needs
+  the longest distance to stop; see [transverse rumble strip](../control-device/transverse-rumble-strip.yml).
+  [inference]
 properties:
   mass: 24700
   length: 19.8
@@ -35,6 +44,8 @@ links:
   - target: ../road-user-type/driver.yml
     relationship: carries
   - target: ../../catalog/nchrp-505.md
+    relationship: cites
+  - target: ../../catalog/sallam-2026-transverse-rumble-strip-noise.md
     relationship: cites
   - target: ../vehicle-type.ont.yml
     relationship: instance-of
