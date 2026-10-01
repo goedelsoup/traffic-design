@@ -1,0 +1,44 @@
+class: demand-profile
+label: Weekday school run
+description: |
+  The two pulses of trips to and from school on a school day, with the adults who walk or drive
+  children there. Unlike the commuting peaks it is set by a fixed bell time, so it is narrow,
+  and it falls on the streets around schools rather than on arterials. [inference]
+  In England in 2025, 37% of weekday education trips started between 08:00 and 08:59 and 35%
+  between 15:00 and 15:59. For escort education, adults taking children, the shares were 40%
+  and 31%, with another 9% between 14:00 and 14:59. [verified] Source:
+  [National Travel Survey](../../catalog/dft-nts-2025-school-trips.md) NTS0502b, 2025. So
+  about seven in ten school trips fall in two clock hours. [inference] Education and escort
+  education together were 56% of all weekday trips starting between 08:00 and 08:59 and 52% of
+  those starting between 15:00 and 15:59. [inference] They were 29% and 27%, and 29% and 23%.
+  [verified] Source: NTS0502a, 2025. The afternoon pulse comes before the commuting peak: 12% of
+  all weekday trips started between 15:00 and 15:59 against 8% between 17:00 and 17:59.
+  [verified] Source: NTS0502b, 2025. The same pattern held in 2024 and in 2015–2019. [verified]
+  The mix is half on foot. Of trips to and from school by children aged 5–16, 42% were walked,
+  3% cycled, 36% by car or van and 11% by local bus. Among those aged 5–10, 47% walked and 45%
+  went by car or van, and only 4% travelled alone; among those aged 11–16, 38% walked, 19% took a
+  local bus and 47% travelled alone. [verified] Source: NTS0613a and NTS0613c, 2025. So a primary
+  school's pulse is children on foot with adults, plus nearly as many arriving by car that must
+  stop near the gate; a secondary school's is older children, often alone, and bus loads.
+  [inference] The car share is why the pulse brings drivers searching and stopping where the
+  children walk. [inference]
+  These are national shares. No arrivals per hour at any school gate are in the source, and
+  start times are by clock hour, so how sharp the pulse is within the hour, which sets the
+  peak quarter hour at a crossing, is [open]. The 2025 diaries moved mostly to digital, which
+  the survey says cut recorded short walks, so the walk share may be understated against
+  earlier years. [verified] Source: NTS0613 cover sheet. Shares elsewhere, where school travel
+  is organised differently, are [open].
+properties:
+  period: peak-hour
+  arrival_pattern: pulsed
+links:
+  - target: ../road-user-type/pedestrian.yml
+    relationship: composed-of
+  - target: ../road-user-type/driver.yml
+    relationship: composed-of
+  - target: ../road-user-type/cyclist.yml
+    relationship: composed-of
+  - target: ../../catalog/dft-nts-2025-school-trips.md
+    relationship: cites
+  - target: ../demand-profile.ont.yml
+    relationship: instance-of
