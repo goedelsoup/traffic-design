@@ -45,6 +45,13 @@ description: |
   [platform evacuation surge](evacuation-surge.yml) is the other surge profile in the
   corpus; it differs in that the whole load is present at once and no hourly volume exists.
   [inference]
+  A stadium event on the same dataset gives a check on the direction columns. On the
+  Birrarung Marr path on two Grand Final Saturdays, `direction_1`, listed as east, carried the
+  morning arrivals and `direction_2`, listed as west, the evening departures. [verified]
+  Source: [Birrarung Marr extract](../../catalog/melbourne-pedestrian-counting-system-birrarung-marr-grand-final.md).
+  That is the order a crowd would produce if the ground lies east of the sensor, which the
+  corpus has not sourced, so the mapping is supported but not settled. [inference] See
+  [stadium event pulse](stadium-event-pulse.yml).
 properties:
   volume: 4238
   period: event
@@ -56,5 +63,9 @@ links:
     relationship: cites
   - target: evacuation-surge.yml
     relationship: related-to
+  - target: stadium-event-pulse.yml
+    relationship: related-to
+  - target: ../../catalog/melbourne-pedestrian-counting-system-birrarung-marr-grand-final.md
+    relationship: cites
   - target: ../demand-profile.ont.yml
     relationship: instance-of

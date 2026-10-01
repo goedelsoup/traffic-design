@@ -1,0 +1,63 @@
+class: demand-profile
+label: Pedestrian arrival and departure pulses on a park path to a stadium
+description: |
+  The crowd walking to and from a large stadium event along a path that also carries ordinary
+  park traffic. Its defining feature is two one-way pulses with a lull between them: people
+  arrive in one direction over several hours, then nearly everyone leaves the other way
+  within two hours. [inference]
+  One sensor on the riverside path through Birrarung Marr, Melbourne, was read on the two AFL
+  Grand Final Saturdays its record covers. [verified] Source:
+  [Melbourne Pedestrian Counting System, Birrarung Marr extract](../../catalog/melbourne-pedestrian-counting-system-birrarung-marr-grand-final.md).
+  The league gave crowds of 100,022 in 2025 and 100,023 in 2026 at the Melbourne Cricket
+  Ground. [verified] Source:
+  [AFL match reports](../../catalog/afl-2025-2026-grand-final-match-reports.md).
+  Every figure below is arithmetic on the hourly counts. [inference]
+
+  **Arrival builds.** In 2025 the eastbound count rose from 1,146 in the hour from 09:00 to
+  2,540, 5,851 and 8,771 in the three hours from 10:00, then fell to 1,694. [inference] In
+  2026 the same hours counted 628, 1,528, 4,943 and 5,827, then 749. [inference] The noon
+  hour, both directions, was about 27 times the median of other August–October Saturdays in
+  2025 and about 15 times in 2026. [inference]
+
+  **The lull.** From 14:00 to 17:00 the path fell back to 440–500 an hour in 2025, close to
+  an ordinary Saturday. [inference] The crowd was inside the ground. [inference] East before
+  and west after fits a ground lying east of the sensor; the dataset gives no headings for
+  the event, only the sensor's two directions. [inference]
+
+  **Departure is abrupt.** Westbound went from 285 in the hour from 16:00 to 5,627 and 6,154
+  in the next two hours, then 461, in 2025. [inference] In 2026 it went from 151 to 4,264 and
+  7,755, then 1,183. [inference] So departures reach full flow within an hour, where arrivals
+  take three to four hours to build. [inference] The hour from 18:00 was about 21 times the
+  ordinary-Saturday median in 2025 and 20 times in 2026. [inference]
+
+  **Share of the crowd.** The three arrival hours carried 17,162 eastbound in 2025, about 17%
+  of the announced crowd, and 12,298 in 2026, about 12%. [inference] The rest came another
+  way. [inference] The dataset does not record which. [verified] More walked east than west in 2025,
+  21,593 against 15,389 over the day, and fewer in 2026, 15,411 against 17,851. [inference]
+  Which other paths took the difference is [open].
+
+  **For a design check.** A path sized from ordinary Saturday counts, a few hundred an hour,
+  would meet 15 to 27 times that at an event, and the outflow would be tidal: nearly all of it
+  one way. [inference] Hourly bins hide the peak minutes, so the width needed is [open]
+  here. Like [New Year's Eve dispersal](new-years-eve-midnight-dispersal.yml), the design
+  hour is one that ordinary days never show. [inference] Unlike an
+  [evacuation surge](evacuation-surge.yml), the departure here is planned and expected, at a
+  time the organisers set. [inference]
+properties:
+  period: event
+  arrival_pattern: pulsed
+links:
+  - target: ../road-user-type/pedestrian.yml
+    relationship: composed-of
+  - target: ../../catalog/melbourne-pedestrian-counting-system-birrarung-marr-grand-final.md
+    relationship: cites
+  - target: ../../catalog/afl-2025-2026-grand-final-match-reports.md
+    relationship: cites
+  - target: new-years-eve-midnight-dispersal.yml
+    relationship: related-to
+  - target: evacuation-surge.yml
+    relationship: related-to
+  - target: ../facility/urban-footway.yml
+    relationship: related-to
+  - target: ../demand-profile.ont.yml
+    relationship: instance-of
