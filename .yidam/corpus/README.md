@@ -50,6 +50,7 @@ Sorted by: kind, then alphabetically.
 | [rectangular-rapid-flashing-beacon.yml](control-device/rectangular-rapid-flashing-beacon.yml) | control-device | Rectangular rapid flashing beacon (RRFB) | 6 | 8v / 3i / 1o | 0v / 1i / 0o | 52 |
 | [speed-limit-sign.yml](control-device/speed-limit-sign.yml) | control-device | Speed limit sign | 5 | 2v / 4i / 1o | — | 31 |
 | [stop-sign.yml](control-device/stop-sign.yml) | control-device | STOP sign | 3 | 5v / 1i / 1o | — | 30 |
+| [transverse-rumble-strip.yml](control-device/transverse-rumble-strip.yml) | control-device | Transverse rumble strip | 2 | 7v / 4i / 2o | — | 45 |
 | [vehicle-signal-head.yml](control-device/vehicle-signal-head.yml) | control-device | Vehicle signal head | 2 | 0v / 2i / 0o | — | 15 |
 | [yield-sign.yml](control-device/yield-sign.yml) | control-device | Yield sign | 4 | 4v / 3i / 0o | — | 28 |
 | [all-way-stop-control.yml](control-scheme/all-way-stop-control.yml) | control-scheme | All-way stop control | 3 | 4v / 3i / 3o | — | 35 |
@@ -340,7 +341,7 @@ Sorted by: kind, then alphabetically.
 | [motorized-two-wheeler.yml](vehicle-type/motorized-two-wheeler.yml) | vehicle-type | Motorized two-wheeler (motorcycle, scooter, moped) | 3 | 5v / 5i / 2o | — | 30 |
 | [passenger-car.yml](vehicle-type/passenger-car.yml) | vehicle-type | Passenger car | 6 | 3v / 4i / 0o | 0v / 1i / 0o | 40 |
 | [pedelec.yml](vehicle-type/pedelec.yml) | vehicle-type | Pedelec (pedal-assist e-bike) | 3 | 1v / 5i / 1o | — | 23 |
-| [tractor-semitrailer.yml](vehicle-type/tractor-semitrailer.yml) | vehicle-type | Tractor-semitrailer (combination truck) | 3 | 10v / 5i / 1o | — | 40 |
+| [tractor-semitrailer.yml](vehicle-type/tractor-semitrailer.yml) | vehicle-type | Tractor-semitrailer (combination truck) | 4 | 12v / 6i / 1o | — | 51 |
 | [tram.yml](vehicle-type/tram.yml) | vehicle-type | Tram | 3 | 12v / 5i / 1o | 0v / 1i / 0o | 44 |
 <!-- /REGEN -->
 
