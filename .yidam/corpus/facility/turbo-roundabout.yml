@@ -1,0 +1,52 @@
+class: facility
+label: Turbo roundabout
+description: |
+  A multi-lane roundabout whose drivers must "select their lane in advance based on their
+  intended exit". [verified] Its circulating lanes are usually kept apart by physical lane
+  separations, and of these the source says: "This design prevents lane changes within the roundabout, allowing vehicles to pass
+  smoothly through the intersection, eliminating weaving". [verified] Source:
+  [Čulík et al. 2025](../../catalog/culik-2025-turbo-roundabout-conversion.md) §1.
+  It is a step up from the [single-lane roundabout](single-lane-roundabout.yml) for a junction
+  that has outgrown one lane, without the weaving of an ordinary two-lane ring. [inference]
+  The evidence held is one case study. A five-arm single-lane roundabout in a Slovak district
+  town, 43 m across, carried 2550 vehicles in its morning peak hour. [verified] By the national
+  capacity method, two of its arms were at level of service F in that hour. [verified] Source:
+  §2.1, §3.1 and Table 6. The proposed conversion doubles entry and exit lanes on the two
+  busiest arms. [verified] It was never built, so every result for it is a calculation or a
+  simulation. [verified]
+  In a calibrated simulation, morning-peak delay fell on every arm. Arm 4 went from 273.95 to
+  17.65 s, and arm 5 from 218.40 to 2.76 s. [verified] Source: Table 8. The capacity method is
+  less kind. In the afternoon peak it has the conversion raising waiting time on arm 4 from
+  33.4 to 53.6 s. [verified] Source: §3.5 and Table 7. The authors leave their hypothesis that
+  the conversion halves delay on every arm neither confirmed nor refuted. [verified] The two
+  methods differ by a factor of three or more on single arms. [inference] Which of them a
+  built turbo roundabout would follow, the source does not settle. [open]
+  How well the form works depends on how traffic is split across the junction, not only on
+  the total. [verified] For a generic four-arm turbo roundabout at 3500 PCU/h, the capacity
+  method gives acceptable waits only when 70% of traffic runs on the main direction.
+  [verified] Simulation gives delays below 60 s when the share is 60% or 70%. [verified]
+  Source: §4. Below 2500 PCU/h, waits stayed under 10 s whatever the split. [verified]
+  The source names the heaviest strain as coming from "left-turn movements" and from flows
+  entering from the "secondary single-lane arms". [verified] A turbo roundabout thus suits a
+  junction with one dominant through route better than one with heavy turning. [inference]
+  Safety was not assessed, driver lane errors were left out, and pedestrians and cyclists were
+  dropped from the simulation. [verified] Whether fewer conflict points mean fewer crashes for
+  people walking and cycling here is not answered by the source held. [open]
+properties:
+  facility_type: roundabout
+  leg_count: 4
+links:
+  - target: ../design-element/circulatory-roadway.yml
+    relationship: composed-of
+  - target: ../design-element/roundabout-entry.yml
+    relationship: composed-of
+  - target: ../design-element/central-island.yml
+    relationship: composed-of
+  - target: single-lane-roundabout.yml
+    relationship: related-to
+  - target: ../performance-measure/control-delay.yml
+    relationship: related-to
+  - target: ../../catalog/culik-2025-turbo-roundabout-conversion.md
+    relationship: cites
+  - target: ../facility.ont.yml
+    relationship: instance-of
