@@ -1,0 +1,80 @@
+class: interaction
+label: Far-side turner meets an oncoming vehicle going straight on
+description: |
+  A vehicle turning across the opposing lanes and a vehicle coming the other way going
+  straight on. Their paths cross inside the junction. Unless a signal holds one of them, the
+  turner must judge a gap in the oncoming stream. [inference] The turner's side is the
+  [far-side turn across oncoming traffic](../maneuver/far-side-turn-across-oncoming.yml). The
+  choice it makes is a [gap acceptance](../behavior/gap-acceptance.yml). [inference]
+
+  **How often, and how badly, in one country's data.** In Great Britain, 2021–2025, police
+  recorded 156,899 injury collisions at junctions between exactly two vehicles. In 13,297 of
+  them one vehicle was turning right and the other was going ahead from the opposite
+  direction. [verified] Source:
+  [STATS19, far-side turn against opposing traffic](../../catalog/dft-stats19-2021-2025-far-side-turn-opposing.md).
+  Traffic in Great Britain keeps left, so this is the far-side turn. [inference] So about one
+  two-vehicle junction collision in twelve was of this kind. [inference] Of the 13,297, 124
+  were fatal and 3,711 serious. Of all 156,899, 984 were fatal and 31,405 serious.
+  [verified] That is 28.8% killed or serious, against 20.6% for two-vehicle junction collisions
+  as a whole. [inference]
+
+  **Who comes off worst.** The vehicle going ahead was a motorcycle in 3,184 of these
+  collisions. Of those, 82 were fatal and 1,398 serious. [verified] So 46% were killed or
+  serious, and motorcycles going ahead made up 82 of the 124 fatal collisions. [inference]
+  With a car going ahead, 1,169 of 6,040 were killed or serious; with a pedal cycle, 1,001 of
+  3,344. [verified] The motorcycle's share of these collisions, 24%, is about its share of
+  two-vehicle junction collisions, 22%. [inference] So in this data the turn does not pick out
+  motorcycles more often than other junction collisions do. What it does is hurt the rider
+  more when it happens. [inference] How a small, fast vehicle in the oncoming stream bends the
+  turner's judgement of its arrival is [open] here; see
+  [time-to-arrival judgement](../human-factor/time-to-arrival-judgement.yml) and
+  [motorcyclist](../road-user-type/motorcyclist.yml).
+
+  **Signals and speed.** Of the 13,297, 4,382 were at signals and 8,700 at give-way or
+  uncontrolled junctions. [verified] Signals thus held 33% of these collisions, against 21%
+  of all two-vehicle junction collisions. [inference] The data do not record whether the
+  turn was permissive or protected. [verified] A turn taken against oncoming traffic on a
+  green ball is the likely source of most of them. [inference] See
+  [protected left-turn phasing](../control-scheme/protected-left-turn-phasing.yml).
+  The killed-or-serious share was 23% at signals and 32% at give-way or uncontrolled
+  junctions. On 60 mph roads it was 40%, against 27% at 30 mph. [inference] Collisions at
+  60 mph numbered 1,006, of which 34 were fatal and 368 serious. [verified] Faster oncoming
+  traffic leaves the turner less margin for error and strikes harder. [inference]
+
+  **Margins in ordinary turns.** In a US field test, instrumented cars and trucks recorded
+  about 6,800 turns made across their path from the opposite direction. "Most vSdV ranges
+  from 12 to 20 m/s, whereas most vT V is less than 10 m/s at the conflict point." [verified]
+  Source: [Wang et al. 2017](../../catalog/wang-2017-ltap-od-naturalistic-conflicts.md) §IV-B.
+  Here SdV is the vehicle going straight and TV the turner. Facing a heavy truck, turning
+  drivers "tend to turn with less aggressive speed" and leave wider margins. [verified] The
+  paper gives no test for that difference, and its two fleets differ in drivers as well as
+  vehicles. [verified] Source: the catalog entry's defects. Whether the margin a turner
+  leaves predicts crashes is [open] in this corpus. So is how much a conversion to protected
+  phasing, or a lower approach speed, cuts this collision in Great Britain.
+properties:
+  interaction_type: crossing
+  is_conflict: depends
+links:
+  - target: ../maneuver/far-side-turn-across-oncoming.yml
+    relationship: between
+    claim_tag: verified
+    source: dft-stats19-2021-2025-far-side-turn-opposing
+  - target: ../design-element/travel-lane.yml
+    relationship: located-at
+    claim_tag: inference
+  - target: ../behavior/gap-acceptance.yml
+    relationship: related-to
+  - target: ../control-scheme/protected-left-turn-phasing.yml
+    relationship: related-to
+  - target: ../road-user-type/motorcyclist.yml
+    relationship: related-to
+  - target: ../human-factor/time-to-arrival-judgement.yml
+    relationship: related-to
+  - target: ../maneuver/u-turn.yml
+    relationship: related-to
+  - target: ../../catalog/dft-stats19-2021-2025-far-side-turn-opposing.md
+    relationship: cites
+  - target: ../../catalog/wang-2017-ltap-od-naturalistic-conflicts.md
+    relationship: cites
+  - target: ../interaction.ont.yml
+    relationship: instance-of
