@@ -3,9 +3,19 @@ label: Passenger car
 description: |
   The ordinary passenger car: a mass of about 1,500 kg, a length of about 4.5 m and a bonnet
   leading edge low enough that a struck adult pedestrian is typically thrown onto the bonnet
-  rather than pushed under. [inference] Its kinetic energy at urban speeds far exceeds what an
+  rather than pushed under. [inference] IIHS measured 1,425 car models and found none with a
+  hood leading edge above 40 in. 64.1% were at or below 30 in (0.76 m), and the rest were
+  between the two. [verified] Source:
+  [Hu, Monfort and Cicchino](../../catalog/hu-monfort-cicchino-2023.md). The 0.75 m
+  `front_height` therefore sits at the top of the low band, a typical rather than a measured
+  value. [inference] A pedestrian struck by a light truck is about 3.4 times as likely to die
+  as one struck by a car. [verified] Source:
+  [Roudsari et al. 2004](../../catalog/roudsari-2004.md). See
+  [the full-size pickup](full-size-pickup.yml) for the contrast. Its kinetic energy at urban speeds far exceeds what an
   unprotected body tolerates, which is the physical basis of pedestrian injury. [inference]
-  Where the passenger car is the design vehicle, as on residential streets, it sets the smallest corner radius the geometry will allow, because its turning path is what the radius must accommodate. [inference]
+  Where the passenger car is the design vehicle, as on residential streets, it sets the
+  smallest corner radius the geometry will allow, because its turning path is what the radius
+  must accommodate. [inference]
 properties:
   mass: 1500
   length: 4.5
@@ -16,5 +26,9 @@ links:
   - target: ../design-parameter/corner-radius.yml
     relationship: sets
     claim_tag: inference
+  - target: ../../catalog/hu-monfort-cicchino-2023.md
+    relationship: cites
+  - target: ../../catalog/roudsari-2004.md
+    relationship: cites
   - target: ../vehicle-type.ont.yml
     relationship: instance-of
