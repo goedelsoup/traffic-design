@@ -23,6 +23,17 @@ description: |
   [Rouvier et al. 2022](../../catalog/rouvier-2022-wheelchair-barrier-biomechanics.md) S3
   workbook, Slope sheet. So replacing a kerb step with a 1 in 12 ramp trades a high peak load
   for a short, moderate climb. [inference]
+  The step is also a cue. UK tactile paving guidance treats a kerb upstand greater than 25 mm
+  as one a vision impaired pedestrian can find the carriageway edge by, and lays blister
+  paving where there is none. [verified] Source:
+  [DfT 2021](../../catalog/dft-2021-tactile-paving.md) §2.1. Its 1998 predecessor records that
+  a low kerb with a small upstand was rejected as an alternative "because no optimum upstand
+  could be identified which could meet effectively the needs of both groups of people".
+  [verified] Source: [DETR 1998](../../catalog/detr-1998-tactile-paving.md) §1.1. So the
+  guidance resolves the conflict by separating the two jobs: the kerb drops to at most 6 mm for
+  wheels and a [blister surface](../control-device/blister-tactile-paving.yml) takes over the
+  warning. [inference] Neither guide publishes the upstand study, so the heights tried and
+  how far apart the two groups' needs were are [open].
   What height a typical user can climb unaided, and how often a kerb without a ramp turns a
   wheelchair user onto the carriageway, is not in any source read. [open]
 properties:
@@ -35,6 +46,10 @@ links:
   - target: ../../catalog/rouvier-2022-wheelchair-barrier-biomechanics.md
     relationship: cites
   - target: ../../catalog/dft-2021-inclusive-mobility.md
+    relationship: cites
+  - target: ../../catalog/dft-2021-tactile-paving.md
+    relationship: cites
+  - target: ../../catalog/detr-1998-tactile-paving.md
     relationship: cites
   - target: ../design-parameter.ont.yml
     relationship: instance-of

@@ -1,0 +1,55 @@
+class: control-device
+label: Blister tactile paving
+description: |
+  A paving surface of raised blisters laid where the footway meets the carriageway at a
+  crossing point, so that a pedestrian who cannot see the edge can feel it underfoot.
+  [inference] UK guidance says it exists for vision impaired people "who, in the absence of a
+  kerb upstand greater than 25mm high, may otherwise find it difficult to differentiate
+  between where the footway ends and the carriageway begins". [verified] Source:
+  [DfT 2021](../../catalog/dft-2021-tactile-paving.md) §2.1.
+  So it is the device that pays for the flush, wheelchair-passable crossing: removing the
+  kerb step for a [wheelchair user](../road-user-type/wheelchair-user.yml) removes the cue a
+  [pedestrian with low vision](../road-user-type/pedestrian-with-low-vision.yml) found the
+  road by. [inference] The original guidance records that a low kerb with a small upstand was
+  considered as an alternative and rejected, "because no optimum upstand could be identified
+  which could meet effectively the needs of both groups of people". [verified] Source:
+  [DETR 1998](../../catalog/detr-1998-tactile-paving.md) §1.1. The 2021 guide keeps the
+  principles of the 1998 one. [verified] Source: [DfT 2021](../../catalog/dft-2021-tactile-paving.md)
+  §1.2. See [kerb height](../design-parameter/kerb-height.yml).
+  The surface is rows of flat-topped blisters 5 mm (±0.5 mm) high, usually in 400 mm square
+  slabs. [verified] Source: §2.2. It stays effective at 4.5 mm; "below 3mm, blisters are likely
+  to be virtually undetectable". [verified] Source: §1.7.1. So wear of about 2 mm takes a laid
+  surface from specification to near uselessness. [inference] The blisters were flattened
+  from rounded ones of about 6 mm after research on 20 profiles, to make them less
+  uncomfortable, particularly for people with arthritis. [verified] Source:
+  [DETR 1998](../../catalog/detr-1998-tactile-paving.md) §1.2.
+  The surface carries a second, visual code. It is red only at controlled crossings, where
+  pedestrians have priority in law, such as zebra and signal-controlled crossings, and buff or
+  another contrasting non-red colour at uncontrolled ones. [verified] Source:
+  [DfT 2021](../../catalog/dft-2021-tactile-paving.md) §2.2, §2.3. The tactile pattern is the
+  same in both cases, so the controlled or uncontrolled distinction reaches only those who
+  can see the colour. [inference]
+  Depth into the footway sets how likely a pedestrian is to step on it. At controlled crossings
+  it is 1200 mm deep where the crossing lies in the direct line of travel and 800 mm otherwise,
+  with a 1200 mm wide stem leading back across the footway; at uncontrolled crossings inset
+  into a side street it is 400 mm deep. [verified] Source: §2.4. So the warning before an
+  uncontrolled side-street crossing is a third as deep as before a controlled crossing in
+  the line of travel. [inference]
+  The guide warns against using it "to compensate for more basic flaws in street layouts".
+  [verified] Source: §2.3. Neither guide reports detection rates, missed-edge rates or crash
+  outcomes for these depths and heights, so how often a vision impaired pedestrian finds the
+  surface and stops is [open] in this corpus. The guide's colour and depth rules are UK
+  practice; whether other jurisdictions' detectable warning surfaces match them is [open].
+properties:
+  device_kind: marking
+  modality: multimodal
+links:
+  - target: ../control-scheme/fixed-time-signal-control.yml
+    relationship: communicates
+    claim_tag: inference
+  - target: ../../catalog/dft-2021-tactile-paving.md
+    relationship: cites
+  - target: ../../catalog/detr-1998-tactile-paving.md
+    relationship: cites
+  - target: ../control-device.ont.yml
+    relationship: instance-of
