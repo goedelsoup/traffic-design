@@ -1,0 +1,45 @@
+class: design-standard
+label: MUTCD 2009 — yellow change and red clearance intervals
+description: |
+  The US manual's rule for the yellow that ends every green. A steady yellow "shall be
+  displayed following every CIRCULAR GREEN or GREEN ARROW signal indication", and its
+  "exclusive function ... shall be to warn traffic of an impending change in the right-of-way
+  assignment". [verified] Source: [MUTCD 2009](../../catalog/mutcd-2009.md) §4D.26 ¶01–02.
+  Its length "shall be determined using engineering practices", and as guidance it "should
+  have a minimum duration of 3 seconds and a maximum duration of 6 seconds", the longer
+  values "reserved for use on approaches with higher speeds". [verified] Source: §4D.26
+  ¶03, ¶14. So the [yellow change interval](../design-parameter/yellow-change-interval.yml)
+  is bounded by guidance and set by a method the manual leaves to others. [inference] The
+  section names two ITE handbooks for that method, gives no formula, and gives no speed at
+  which the longer values start. [verified] Source: ¶07. The handbooks were not read.
+  [verified]
+  The yellow "shall not vary on a cycle-by-cycle basis within the same signal timing plan".
+  [verified] Source: ¶09. A red clearance interval "should" follow where engineering practice
+  indicates, to give time "before conflicting traffic movements, including pedestrians, are
+  released", and should not exceed 6 s except at very wide junctions or one-lane two-way
+  sections. [verified] Source: ¶05, ¶15. It may be extended for a cycle when a vehicle is
+  "predicted to violate the red". [verified] Source: ¶11.
+  The manual prohibits "pre-yellow warning" displays, "such as flashing green signal
+  indications, vehicular countdown displays", at signalized locations. [verified] Source:
+  ¶16. It says such displays "have been found by research to increase the frequency of
+  crashes", without citing the research. [verified] Source: ¶17. So the rule keeps the
+  [stop-or-go decision at yellow](../behavior/stop-go-decision-at-yellow.yml) at the moment
+  yellow appears, with no earlier cue. [inference] Whether a countdown would shrink the
+  dilemma zone or only move it upstream is not in the sources read. [open]
+  The same 3–6 s guidance applies to the steady yellow of a pedestrian hybrid beacon.
+  [verified] Source: §4F.03 ¶05–07. The 11th edition's wording has not been read. [verified]
+properties:
+  document: Manual on Uniform Traffic Control Devices, 2009 edition
+  clause: Section 4D.26 (yellow change and red clearance intervals)
+  force: guidance
+links:
+  - target: ../design-parameter/yellow-change-interval.yml
+    relationship: prescribes
+    claim_tag: verified
+    source: mutcd-2009
+  - target: ../jurisdiction/united-states.yml
+    relationship: applies-in
+  - target: ../../catalog/mutcd-2009.md
+    relationship: cites
+  - target: ../design-standard.ont.yml
+    relationship: instance-of
