@@ -1,0 +1,61 @@
+class: behavior
+label: Looking back before opening a vehicle door
+description: |
+  Whether a driver or passenger getting out of a stopped vehicle checks behind for an
+  approaching rider before opening a door into the traffic lane. [inference] When they do
+  not, the door opens into the path of a cyclist or motorcyclist passing close alongside. See
+  [door opening into a cyclist](../interaction/door-opening-into-cyclist.yml). [inference]
+  No source read observes how often occupants look back, so the rate is [open].
+
+  **Which doors.** In Taipei in 2010–2015, national crash records were linked with emergency
+  medical service records for 8,237 motorcyclists hurt in door crashes with four-door
+  vehicles. 6,993 involved the driver's door, 1,038 the left back passenger door and 206 the
+  right passenger door. [verified] Source:
+  [Chen et al. 2018](../../catalog/chen-2018-taipei-motorcycle-door-crashes.md) Methods.
+  Traffic there keeps to the right, so the driver's door and the left rear door open onto
+  the traffic side. [verified] Source: Introduction. So about 97% of the cases came from the
+  two traffic-side doors, and 85% from the driver's door alone. [inference] Driver-door cases
+  were also the most often fatal, at 3.4% against 1.2% and 0.2%. [verified] Source: Table 1.
+  The records give no count of door openings, so these are shares of crashes, not a risk per
+  opening. [inference]
+
+  **Taxi passengers.** Taxis were 31.7% of the vehicles in left-rear-door cases against 10.3%
+  in driver-door cases. [verified] Source: Table 1. The authors report that Taiwan's rules
+  require taxi passengers to get out by the right passenger door, the kerb side. [verified] Source: Discussion. So these
+  cases fit passengers getting out on the traffic side against the rule, as the authors
+  suggest. [inference] In Great Britain, a taxi or private hire car was also over-represented
+  as the other vehicle in cyclist door crashes; see the interaction node. [inference]
+
+  **The Dutch Reach.** Opening the door with the far hand turns the body so the occupant can
+  "view the traffic behind". [verified] Source: Discussion. The authors report that Taiwan's
+  driving test has assessed it since 2013, and fails candidates who do not use it since 2016.
+  [verified] Source: Discussion. Whether the technique, or testing it, changes how often
+  people look back, or how many door crashes there are, is [open]. No evaluation is held.
+
+  **Reading the model.** The study's regression asks which door was involved, among door
+  crashes. [verified] Source: Methods. So its associations, for example of illegal
+  parking or an older occupant with the driver's door, are not risks of a door crash
+  happening. [inference] See the catalog entry's defects.
+properties:
+  behavior_kind: attention
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: exhibited-by
+    claim_tag: inference
+  - target: ../interaction/door-opening-into-cyclist.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../road-user-type/motorcyclist.yml
+    relationship: related-to
+    claim_tag: verified
+    source: chen-2018-taipei-motorcycle-door-crashes
+  - target: ../vehicle-type/taxi-or-private-hire-car.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../design-element/on-street-parking-lane.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/chen-2018-taipei-motorcycle-door-crashes.md
+    relationship: cites
+  - target: ../behavior.ont.yml
+    relationship: instance-of
