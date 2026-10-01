@@ -1,0 +1,56 @@
+class: human-factor
+label: Detection of a reversing vehicle
+description: |
+  How soon a person on foot notices that a parked or stopped vehicle has begun to reverse
+  towards them. [inference] Nobody at the rear can see the driver, so the walker reads intent
+  from the reversing lights, brake lights, engine sound and the first movement. [inference]
+  The time this takes adds to the walker's
+  [perception-reaction time](perception-reaction-time.yml) before any step aside.
+  [inference]
+
+  **What was measured.** In a seated video simulator in Michigan, 32 older adults, nearly half
+  aged 85 to 94, pressed a key when they noticed a car in a car-park aisle shift into reverse.
+  [verified] Source:
+  [Mason et al. 2022](../../catalog/mason-2022-reversing-vehicle-light-projection-older-pedestrians.md)
+  §4.1, §4.3. With the reversing lights alone, the mean time to respond was 2.62 s. When a
+  stop-sign graphic was also projected on the ground behind the car it was 1.82 s, and with an
+  arrow graphic 1.45 s. [verified] Source: §5, n = 18 after exclusions. Videos with no
+  response at all were significantly more common with the lights alone. [verified] Source: §5,
+  Table 1.
+  So, for these walkers, reversing lights alone took 0.8 to 1.2 s longer to notice than the
+  lights with a graphic projected on the ground. [inference] The authors motivate this by
+  older walkers' downward gaze. [verified] Source: §1. That fits the result, but the study
+  did not measure gaze. [inference]
+
+  **What it means for a design check.** At 1 m/s, a walker who takes 2.6 s to notice covers
+  2.6 m before any reaction begins, against 1.5 m at 1.45 s. [inference] See
+  [walking speed](walking-speed.yml) for how slow older walkers are. It fits the excess of
+  [older pedestrians](../road-user-type/older-pedestrian.yml) among those struck by a
+  [reversing](../maneuver/reversing.yml) vehicle, and the one in five
+  [private drive](../interaction/private-drive-vehicle-pedestrian-conflict.yml) casualties
+  struck that way. [inference]
+
+  **Limits.** The participants sat and watched silent video. Nobody walked or heard an
+  engine, and the car was seen only on video. [verified] Source: the catalog entry, §2 and §6.1. There was no younger
+  group, so the study cannot say that older people notice later; it compares signals only.
+  [verified] The statistics are reported inconsistently, as the catalog entry lists.
+  [inference] The detection time for walkers of any age, with sound and motion, in a real car
+  park or at a real drive, is [open] in this corpus.
+properties:
+  factor_kind: perceptual
+  unit: s
+links:
+  - target: ../road-user-type/older-pedestrian.yml
+    relationship: constrains
+  - target: ../maneuver/reversing.yml
+    relationship: related-to
+  - target: ../interaction/private-drive-vehicle-pedestrian-conflict.yml
+    relationship: related-to
+  - target: perception-reaction-time.yml
+    relationship: related-to
+  - target: walking-speed.yml
+    relationship: related-to
+  - target: ../../catalog/mason-2022-reversing-vehicle-light-projection-older-pedestrians.md
+    relationship: cites
+  - target: ../human-factor.ont.yml
+    relationship: instance-of
