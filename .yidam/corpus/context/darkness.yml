@@ -3,8 +3,19 @@ label: Darkness
 description: |
   Travel after dark, with or without street lighting. Drivers detect pedestrians at shorter
   distances at night, especially pedestrians in dark clothing, and pedestrians tend to
-  overestimate how visible they are to drivers. [inference] In the United States a large
-  majority of pedestrian fatalities occur in the dark. [inference]
+  overestimate how visible they are to drivers. [inference] The detection evidence is in
+  [darkness delays detection of pedestrians](../mechanism/darkness-detection-delay.yml).
+  In the United States, 77% of pedestrian deaths in 2021 and 78% in 2022 occurred in the dark,
+  against 20% and 19% in daylight. [verified] Sources:
+  [NHTSA 2021 data](../../catalog/nhtsa-813458.md) p. 6;
+  [NHTSA 2022 data](../../catalog/nhtsa-813590.md) p. 7.
+  Darkness follows the clock and the season. In the winter months of 2021, 36% of pedestrian
+  deaths fell between 6 and 8:59 p.m. and 20% between 9 and 11:59 p.m. In spring the largest
+  share (30%) fell from 9 to 11:59 p.m. [verified] Source: NHTSA 2021 data p. 6. So the
+  evening commute falls in darkness for part of the year, which puts peak pedestrian demand
+  and darkness together. [inference]
+  Neither sheet separates lit from unlit roads, and neither has an exposure measure, so the
+  share alone does not show how much riskier a dark crossing is. [inference]
 properties:
   context_kind: lighting
 links:
@@ -12,5 +23,9 @@ links:
     relationship: conditions
   - target: ../behavior/driver-yielding.yml
     relationship: conditions
+  - target: ../../catalog/nhtsa-813458.md
+    relationship: cites
+  - target: ../../catalog/nhtsa-813590.md
+    relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
