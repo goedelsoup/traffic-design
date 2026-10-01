@@ -5,7 +5,13 @@ description: |
   leg: the near-side turn (right in right-hand traffic, left in left-hand traffic) or the
   far-side turn across opposing traffic. [inference] The driver's attention is split between
   the path, oncoming vehicles and the crosswalk, and the corner geometry sets the speed of
-  the turn. [inference]
+  the turn. [inference] For the far-side turn, the choice of whether to go before an
+  oncoming vehicle is described under [far-side turn across oncoming
+  traffic](far-side-turn-across-oncoming.yml). In a simulator, drivers who went pressed the
+  accelerator later when the time gap was longer. [verified] Source:
+  [Zgonnikov et al. 2024](../../catalog/zgonnikov-2024-left-turn-gap.md) Table 3. The
+  crosswalk on the receiving leg was not part of that study, so how a pedestrian there
+  changes the choice is [open].
   Under [right turn on red](../control-scheme/right-turn-on-red.yml) the near-side turn is
   also made against a red, after a stop, while the crosswalk beside it may be in use. [inference]
   In US fatal-crash data for 1982–1992, 407 of the 926 fatal crashes with a vehicle turning
@@ -21,6 +27,8 @@ links:
   - target: ../design-element/corner-curb.yml
     relationship: enabled-by
   - target: ../../catalog/nhtsa-1995-rtor.md
+    relationship: cites
+  - target: ../../catalog/zgonnikov-2024-left-turn-gap.md
     relationship: cites
   - target: ../maneuver.ont.yml
     relationship: instance-of
