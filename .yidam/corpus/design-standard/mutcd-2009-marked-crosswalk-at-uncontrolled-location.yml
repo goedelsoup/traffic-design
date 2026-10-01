@@ -1,0 +1,47 @@
+class: design-standard
+label: MUTCD 2009 — when a marked crosswalk alone should not be installed at an uncontrolled location
+description: |
+  Guidance in the 2009 MUTCD on where a [marked crosswalk](../design-element/marked-crosswalk.yml)
+  without other measures should not go. An engineering study should come before any marked
+  crosswalk away from a signal or a STOP or YIELD approach. [verified] Source:
+  [MUTCD 2009](../../catalog/mutcd-2009.md) §3B.18 ¶08. New marked crosswalks alone "should not
+  be installed across uncontrolled roadways where the speed limit exceeds 40 mph" and the road
+  has four or more lanes with ADT of 12,000 or more and no raised median or refuge, or 15,000
+  or more with one. [verified] Source: §3B.18 ¶09. "Other measures" means those that reduce
+  speed, shorten the crossing, make drivers more aware of it, or warn actively that a
+  pedestrian is there. [verified] Source: §3B.18 ¶09. All of this is Guidance ("should"), not
+  Standard. [verified] The section cites no study for its thresholds. [verified]
+
+  **Against the study that matches it.** The ADT thresholds match the conditions under which
+  [Zegeer et al. 2005](../../catalog/zegeer-2005.md) found more pedestrian crashes at marked
+  than at unmarked crosswalks on multilane roads. That was above 12,000 without a raised median
+  and above 15,000 with one. [verified] Source: Zegeer et al. p.23, Table 8. Zegeer et al.
+  state those conditions by lanes, median and ADT alone. Their recommendations separately say
+  that above 40 mph "marked crosswalks alone should not be used at unsignalized locations".
+  [verified] Source: Zegeer et al. Table 11. The MUTCD joins the two with "and". So a
+  four-lane road with no median, 20,000 vehicles a day and a 35 mph limit falls outside the
+  MUTCD guidance, though inside the conditions where Zegeer et al. found more crashes.
+  [inference] A 45 mph two-lane road also falls outside the MUTCD guidance, though inside
+  Zegeer's speed rule. [inference] Whether the 2009 text drew on Zegeer et al. is not stated
+  in the section read. [verified] Whether the 11th edition changed ¶09 is [open].
+
+  The rule a marked crosswalk carries is
+  [pedestrian priority at an uncontrolled crosswalk](../control-scheme/pedestrian-priority-at-uncontrolled-crosswalk.yml).
+  ¶03 says that at non-intersection locations the markings "legally establish the crosswalk".
+  [verified] Source: §3B.18 ¶03. So this guidance decides where that rule is created mid-block.
+  [inference]
+properties:
+  document: Manual on Uniform Traffic Control Devices, 2009 edition
+  clause: Section 3B.18 ¶08–09 (crosswalk markings at uncontrolled locations)
+  force: guidance
+links:
+  - target: ../control-scheme/pedestrian-priority-at-uncontrolled-crosswalk.yml
+    relationship: prescribes
+  - target: ../jurisdiction/united-states.yml
+    relationship: applies-in
+  - target: ../../catalog/mutcd-2009.md
+    relationship: cites
+  - target: ../../catalog/zegeer-2005.md
+    relationship: cites
+  - target: ../design-standard.ont.yml
+    relationship: instance-of
