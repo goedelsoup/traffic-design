@@ -15,6 +15,12 @@ description: |
   No source read gives a typical speed or the rider's own crash risk. [open] The role is kept
   apart from the [driver](driver.yml), which is enclosed, and from the
   [e-scooter rider](e-scooter-rider.yml), who is not in general traffic. [inference]
+  A rider at work is held as a separate role, the
+  [motorcycle delivery rider](motorcycle-delivery-rider.yml). [inference] At four Malaysian
+  signalized intersections, 10.7% of 19,803 delivery-rider passages ran the red light and 44.1%
+  stopped beyond the stop line. [verified] Source:
+  [Malik et al. 2023](../../catalog/malik-2023-delivery-riders.md) Results. No other
+  motorcyclists were counted there, so how the general rider compares is [open].
 properties:
   protection: unprotected
 links:
@@ -24,6 +30,8 @@ links:
     relationship: constrained-by
     claim_tag: inference
   - target: ../../catalog/suman-2026.md
+    relationship: cites
+  - target: ../../catalog/malik-2023-delivery-riders.md
     relationship: cites
   - target: ../road-user-type.ont.yml
     relationship: instance-of
