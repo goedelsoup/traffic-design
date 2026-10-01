@@ -14,6 +14,12 @@ description: |
   "may result in more delay to the major movements". [verified]
   The setting is left unset, because the guide's claims about the form are not tied to a
   setting. [inference] Its crash factors do differ by setting. [verified] Source: Exhibit 7.15.
+  A much smaller form, the 6–8 m
+  [local-street traffic circle](local-street-traffic-circle.yml), raised injured cyclists'
+  odds of injury where two local streets met (adjusted OR 7.98). [verified] Source:
+  [Harris et al. 2013](../../catalog/harris-2013.md) Abstract and Table 1. That result is
+  for the small circle, not for this form. What a full single-lane roundabout does for
+  cyclists is not settled by the sources held. [open]
 properties:
   facility_type: roundabout
   leg_count: 4
@@ -27,6 +33,8 @@ links:
   - target: ../control-scheme/yield-on-entry.yml
     relationship: governed-by
   - target: ../../catalog/nchrp-1043.md
+    relationship: cites
+  - target: ../../catalog/harris-2013.md
     relationship: cites
   - target: ../facility.ont.yml
     relationship: instance-of
