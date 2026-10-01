@@ -46,7 +46,7 @@ Sorted by: kind, then alphabetically.
 | [circulatory-roadway.yml](design-element/circulatory-roadway.yml) | design-element | Roundabout circulatory roadway | 2 | 1v / 2i / 0o | — | 17 |
 | [corner-curb.yml](design-element/corner-curb.yml) | design-element | Corner kerb return | 2 | 0v / 2i / 0o | — | 14 |
 | [cycle-track.yml](design-element/cycle-track.yml) | design-element | Cycle track | 2 | 2v / 1i / 1o | — | 18 |
-| [egress-stair.yml](design-element/egress-stair.yml) | design-element | Egress stair | 4 | 4v / 3i / 1o | — | 29 |
+| [egress-stair.yml](design-element/egress-stair.yml) | design-element | Egress stair | 4 | 4v / 4i / 1o | — | 31 |
 | [marked-crosswalk.yml](design-element/marked-crosswalk.yml) | design-element | Marked crosswalk | 2 | 3v / 1i / 0o | — | 21 |
 | [median-refuge-island.yml](design-element/median-refuge-island.yml) | design-element | Median refuge island | 4 | 3v / 3i / 0o | — | 30 |
 | [raised-crosswalk.yml](design-element/raised-crosswalk.yml) | design-element | Raised crosswalk | 2 | 0v / 2i / 0o | — | 14 |
