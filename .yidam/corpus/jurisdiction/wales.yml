@@ -1,0 +1,39 @@
+class: jurisdiction
+label: Wales
+description: |
+  Wales, a nation of the [United Kingdom](united-kingdom.yml) whose ministers can set the
+  general speed limit on its restricted roads. [verified] Source:
+  [WSI 2022/800](../../catalog/wsi-2022-800-restricted-roads-20mph-wales.md), preamble. Since
+  17 September 2023 that limit has been 20 mph, against 30 mph in England. [verified]
+  Source: articles 1–2. That makes Wales and England a natural pair for comparing the two
+  limits, with shared law otherwise and a shared crash-recording system. [inference]
+  The raw comparison favours Wales. Welsh pedestrian casualties were 570 in 2022, and 470 and
+  453 in 2024 and 2025. English ones were 17,846, then 17,809 and 18,657. [verified] Source:
+  [STATS19, Wales and England](../../catalog/dft-stats19-2021-2025-wales-england-casualties.md).
+  Against 2022, Wales fell about 19% and England rose about 2%, a ratio of about 0.79.
+  [inference] For all casualties the falls were about 9% and 6%, a ratio of about 0.96.
+  [inference]
+  That is not yet an effect estimate. [inference] The before period is one year, and the DfT's
+  traffic tables flag 2022 as affected by the pandemic. [verified] Source: STATS19 Wales–England
+  entry, Defects. With 2021 and 2022 averaged as the base, the pedestrian ratio is about 0.77.
+  [inference] There is no exposure measure, so less walking or driving in Wales would look
+  the same. [inference] Welsh pedestrian deaths are 13 to 20 a year, too few to compare.
+  [verified] Source: as above. Whether the fall reflects slower traffic needs Welsh speed
+  measurements, which have not been read. [open]
+properties:
+  level: subnational
+  drives_on: left
+links:
+  - target: ../design-standard/wales-20mph-restricted-roads-default.yml
+    relationship: adopts
+    claim_tag: verified
+  - target: united-kingdom.yml
+    relationship: related-to
+  - target: ../control-scheme/signed-area-wide-low-speed-limit.yml
+    relationship: related-to
+  - target: ../../catalog/wsi-2022-800-restricted-roads-20mph-wales.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-wales-england-casualties.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of
