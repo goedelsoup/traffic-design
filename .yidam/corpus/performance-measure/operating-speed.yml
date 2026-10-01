@@ -15,6 +15,17 @@ description: |
   [horizontal curve radius](../design-parameter/horizontal-curve-radius.yml). So a single
   operating speed for a route hides the drop a tight curve demands, and the size of that drop
   is what curve warning devices act on. [inference]
+
+  **As the basis for a speed limit.** The 2009 US manual said a posted limit in a speed zone
+  "should be within 5 mph of the 85th-percentile speed of free-flowing traffic". [verified]
+  Source: [MUTCD 2009](../../catalog/mutcd-2009.md) §2B.13 ¶12. The 11th edition keeps that
+  band only for freeways, expressways and rural highways. On urban and suburban arterials the
+  85th percentile "should not be used to set speed limits without consideration of all
+  factors". [verified] Source: [MUTCD 11th edition](../../catalog/mutcd-11th-2023.md) §2B.21
+  ¶09–¶10. So on a street with people walking, this measure stops being the target a limit is
+  set to and becomes one input among several. [inference] See the
+  [MUTCD speed-zone rule](../design-standard/mutcd-speed-zone-85th-percentile-rule.yml).
+  Whether limits set the newer way bring operating speed down is [open] in this corpus.
 properties:
   measure_family: speed
   unit: km/h
@@ -27,6 +38,12 @@ links:
   - target: ../design-parameter/horizontal-curve-radius.yml
     relationship: related-to
   - target: ../../catalog/hu-2024-curve-radius-operating-speed.md
+    relationship: cites
+  - target: ../design-standard/mutcd-speed-zone-85th-percentile-rule.yml
+    relationship: related-to
+  - target: ../../catalog/mutcd-2009.md
+    relationship: cites
+  - target: ../../catalog/mutcd-11th-2023.md
     relationship: cites
   - target: ../performance-measure.ont.yml
     relationship: instance-of
