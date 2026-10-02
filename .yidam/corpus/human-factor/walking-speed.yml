@@ -49,6 +49,16 @@ description: |
   speed, though walkway speeds may not equal crossing speeds and the sample was partly
   drawn from geriatric patients. [inference] See
   [a crossing outside a hospital](../scenario/signalised-crossing-outside-a-hospital.yml).
+  Crossing in mixed traffic can be slower still. At one Mangalore T-junction approach, 15 m
+  wide, crossing speed was estimated from crossing time. The 15th percentile was 0.73 m/s
+  before a fixed-time signal was installed and 0.52 m/s after, and the mean fell from 1.37 to
+  1.05 m/s, all against the 1.2 m/s of the Indian design guidance. [verified] Source:
+  [Asaithambi et al. 2016](../../catalog/asaithambi-2016-mangalore-signal-before-after.md)
+  Table 2, Conclusions. Both 15th percentiles lie below this node's 1.07 m/s design value.
+  [inference] The after figures come from crossings made while vehicles were held, with no
+  pedestrian phase to hurry them, and the paper elsewhere says speed rose, so the size of the
+  fall is uncertain. [inference] See
+  [a signal added at a mixed-traffic T-junction](../scenario/fixed-time-signal-added-at-a-mixed-traffic-t-junction.yml).
   Walking speed falls as crowd density rises, which ties this factor to bottleneck flow and to
   the time it takes to evacuate. [inference]
 properties:
@@ -69,6 +79,12 @@ links:
   - target: ../../catalog/thompson-2013.md
     relationship: cites
   - target: ../../catalog/eggenberger-2017-older-adults-walking-speed-lights.md
+    relationship: cites
+  - target: ../scenario/fixed-time-signal-added-at-a-mixed-traffic-t-junction.yml
+    relationship: related-to
+    claim_tag: verified
+    source: asaithambi-2016-mangalore-signal-before-after
+  - target: ../../catalog/asaithambi-2016-mangalore-signal-before-after.md
     relationship: cites
   - target: ../human-factor.ont.yml
     relationship: instance-of

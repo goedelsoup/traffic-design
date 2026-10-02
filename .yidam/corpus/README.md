@@ -337,7 +337,7 @@ Sorted by: kind, then alphabetically.
 | [time-to-arrival-judgement.yml](human-factor/time-to-arrival-judgement.yml) | human-factor | Time-to-arrival judgement | 5 | 20v / 6i / 1o | — | 63 |
 | [visual-motion-sensitivity.yml](human-factor/visual-motion-sensitivity.yml) | human-factor | Visual motion sensitivity | 9 | 12v / 10i / 3o | 3v / 2i / 0o | 82 |
 | [walking-distance-without-rest.yml](human-factor/walking-distance-without-rest.yml) | human-factor | Walking distance without a rest | 5 | 5v / 5i / 1o | — | 42 |
-| [walking-speed.yml](human-factor/walking-speed.yml) | human-factor | Walking speed | 8 | 10v / 9i / 1o | — | 74 |
+| [walking-speed.yml](human-factor/walking-speed.yml) | human-factor | Walking speed | 10 | 11v / 11i / 1o | 1v / 0i / 0o | 90 |
 | [bus-cyclist-leapfrogging-in-bus-lane.yml](interaction/bus-cyclist-leapfrogging-in-bus-lane.yml) | interaction | Bus and cyclist leapfrogging in a shared bus lane | 11 | 11v / 8i / 2o | 4v / 5i / 0o | 74 |
 | [cyclist-bus-passenger-conflict-at-floating-bus-stop.yml](interaction/cyclist-bus-passenger-conflict-at-floating-bus-stop.yml) | interaction | Cyclist–bus passenger conflict at a floating bus stop | 9 | 10v / 4i / 1o | — | 61 |
 | [cyclist-overtaking-pedestrian-in-shared-space.yml](interaction/cyclist-overtaking-pedestrian-in-shared-space.yml) | interaction | Cyclist coming up behind a pedestrian in a shared space | 7 | 13v / 8i / 2o | 2v / 3i / 0o | 70 |
@@ -499,6 +499,7 @@ Sorted by: kind, then alphabetically.
 | [cyclist-riding-a-kerbside-bus-lane-past-stops.yml](scenario/cyclist-riding-a-kerbside-bus-lane-past-stops.yml) | scenario | Cyclist riding a kerbside bus lane past stops | 13 | 6v / 10i / 2o | 1v / 4i / 0o | 85 |
 | [cyclists-at-german-zebra-crossing.yml](scenario/cyclists-at-german-zebra-crossing.yml) | scenario | Cyclists meeting pedestrians at a zebra crossing on a two-lane German street | 5 | 4v / 6i / 5o | — | 46 |
 | [festival-crowd-dispersing-over-a-footbridge.yml](scenario/festival-crowd-dispersing-over-a-footbridge.yml) | scenario | Festival crowd dispersing over a long footbridge | 9 | 4v / 11i / 2o | — | 65 |
+| [fixed-time-signal-added-at-a-mixed-traffic-t-junction.yml](scenario/fixed-time-signal-added-at-a-mixed-traffic-t-junction.yml) | scenario | Fixed-time signal added at a busy mixed-traffic T-junction with no pedestrian phase | 11 | 13v / 13i / 2o | 6v / 3i / 0o | 101 |
 | [freeway-lane-drop-in-rain.yml](scenario/freeway-lane-drop-in-rain.yml) | scenario | Freeway lane drop at the evening peak in rain | 11 | 5v / 11i / 1o | 0v / 1i / 0o | 70 |
 | [greenway-trail-crossing-of-a-35-mph-street.yml](scenario/greenway-trail-crossing-of-a-35-mph-street.yml) | scenario | Greenway trail crossing a multilane 35 mph street, push-button beacon | 9 | 11v / 9i / 3o | — | 74 |
 | [multilane-rrfb-crossing-at-night.yml](scenario/multilane-rrfb-crossing-at-night.yml) | scenario | Multilane uncontrolled crosswalk with an RRFB, after dark | 8 | 5v / 4i / 1o | — | 51 |
