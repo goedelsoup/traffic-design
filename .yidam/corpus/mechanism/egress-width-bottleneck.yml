@@ -73,11 +73,11 @@ links:
     relationship: related-to
   - target: ../road-user-type/wheelchair-user.yml
     relationship: related-to
-    claim_tag: verified
+    claim_tag: inference
     source: geoerg-2024-heterogeneous-crowd-bottleneck
   - target: ../road-user-type/pedestrian-with-luggage.yml
     relationship: related-to
-    claim_tag: verified
+    claim_tag: inference
     source: geoerg-2024-heterogeneous-crowd-bottleneck
   - target: ../../catalog/geoerg-2024-heterogeneous-crowd-bottleneck.md
     relationship: cites

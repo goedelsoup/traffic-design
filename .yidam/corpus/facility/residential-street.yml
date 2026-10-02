@@ -67,7 +67,7 @@ links:
     source: aldred-2018-london-cycling-injury-case-control
   - target: ../mechanism/safety-in-numbers.yml
     relationship: related-to
-    claim_tag: inference
+    claim_tag: open
   - target: ../road-user-type/cyclist.yml
     relationship: related-to
   - target: ../../catalog/aldred-2018-london-cycling-injury-case-control.md

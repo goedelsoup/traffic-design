@@ -48,7 +48,7 @@ links:
     claim_tag: inference
   - target: ../mechanism/lane-narrowing-speed-reduction.yml
     relationship: related-to
-    claim_tag: inference
+    claim_tag: open
   - target: speed-hump.yml
     relationship: related-to
     claim_tag: verified
