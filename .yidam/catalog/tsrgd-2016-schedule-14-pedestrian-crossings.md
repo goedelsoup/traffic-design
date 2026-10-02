@@ -1,7 +1,7 @@
 ---
 name: "The Traffic Signs Regulations and General Directions 2016 — SI 2016 No. 362, Schedule 14 (pedestrian crossings)"
 description: "Schedule 14 of the Great Britain traffic signs regulations, which sets out the signs, markings and requirements for Zebra, Parallel, Pelican, Puffin and other crossings; read from the legislation.gov.uk revised XML, valid from 14 September 2026."
-type: standard
+type: statute
 obtained: true
 retrieved: 2026-10-01
 location:

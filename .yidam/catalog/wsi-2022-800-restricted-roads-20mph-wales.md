@@ -1,7 +1,7 @@
 ---
 name: "The Restricted Roads (20 mph Speed Limit) (Wales) Order 2022 — WSI 2022 No. 800 (W. 177)"
 description: "Welsh statutory instrument that reduced the general speed limit on restricted roads in Wales from 30 mph to 20 mph, made 13 July 2022 and in force from 17 September 2023; read in full from legislation.gov.uk."
-type: standard
+type: statute
 obtained: true
 retrieved: 2026-10-01
 location:
