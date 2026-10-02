@@ -82,7 +82,7 @@ Sorted by: kind, then alphabetically.
 | [pedestrian-hybrid-beacon.yml](control-device/pedestrian-hybrid-beacon.yml) | control-device | Pedestrian hybrid beacon (HAWK) | 7 | 9v / 3i / 0o | — | 49 |
 | [pedestrian-signal-head.yml](control-device/pedestrian-signal-head.yml) | control-device | Pedestrian signal head | 6 | 5v / 1i / 0o | — | 34 |
 | [rectangular-rapid-flashing-beacon.yml](control-device/rectangular-rapid-flashing-beacon.yml) | control-device | Rectangular rapid flashing beacon (RRFB) | 7 | 9v / 5i / 1o | 0v / 1i / 0o | 60 |
-| [shared-lane-marking.yml](control-device/shared-lane-marking.yml) | control-device | Shared lane marking (sharrow) | 10 | 20v / 9i / 3o | — | 87 |
+| [shared-lane-marking.yml](control-device/shared-lane-marking.yml) | control-device | Shared lane marking (sharrow) | 11 | 34v / 15i / 4o | — | 125 |
 | [speed-limit-sign.yml](control-device/speed-limit-sign.yml) | control-device | Speed limit sign | 9 | 3v / 8i / 1o | 0v / 1i / 0o | 54 |
 | [stop-sign.yml](control-device/stop-sign.yml) | control-device | STOP sign | 4 | 8v / 4i / 1o | — | 47 |
 | [transverse-rumble-strip.yml](control-device/transverse-rumble-strip.yml) | control-device | Transverse rumble strip | 3 | 12v / 6i / 2o | — | 65 |
@@ -348,7 +348,7 @@ Sorted by: kind, then alphabetically.
 | [cyclist-bus-passenger-conflict-at-floating-bus-stop.yml](interaction/cyclist-bus-passenger-conflict-at-floating-bus-stop.yml) | interaction | Cyclist–bus passenger conflict at a floating bus stop | 9 | 10v / 4i / 1o | — | 61 |
 | [cyclist-overtaking-pedestrian-in-shared-space.yml](interaction/cyclist-overtaking-pedestrian-in-shared-space.yml) | interaction | Cyclist coming up behind a pedestrian in a shared space | 7 | 13v / 8i / 2o | 2v / 3i / 0o | 70 |
 | [cyclist-pedestrian-zebra-conflict.yml](interaction/cyclist-pedestrian-zebra-conflict.yml) | interaction | Cyclist–pedestrian conflict at a zebra crossing | 7 | 7v / 9i / 2o | — | 59 |
-| [door-opening-into-cyclist.yml](interaction/door-opening-into-cyclist.yml) | interaction | Vehicle door opening into a cyclist's path | 10 | 15v / 9i / 2o | 1v / 2i / 0o | 79 |
+| [door-opening-into-cyclist.yml](interaction/door-opening-into-cyclist.yml) | interaction | Vehicle door opening into a cyclist's path | 11 | 18v / 10i / 2o | 1v / 2i / 0o | 88 |
 | [e-scooter-pedestrian-sidewalk-passing.yml](interaction/e-scooter-pedestrian-sidewalk-passing.yml) | interaction | E-scooter passing a pedestrian on a footway | 2 | 11v / 5i / 2o | — | 42 |
 | [emergency-vehicle-right-of-way-conflict.yml](interaction/emergency-vehicle-right-of-way-conflict.yml) | interaction | Emergency vehicle right-of-way conflict | 10 | 8v / 5i / 1o | 0v / 2i / 0o | 61 |
 | [entry-circulating-merge-conflict.yml](interaction/entry-circulating-merge-conflict.yml) | interaction | Entry–circulating merge conflict | 6 | 3v / 2i / 1o | — | 29 |
