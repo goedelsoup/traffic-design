@@ -18,6 +18,9 @@ location:
     value: https://mutcd.fhwa.dot.gov/pdfs/11th_Edition/Chapter2c.pdf
     description: FHWA PDF of Chapter 2C, pages dated December 2023 (Sections 2C.05–2C.08 and Tables 2C-4 and 2C-5, pp. 153–157, read 2026-10-01)
   - kind: url
+    value: https://mutcd.fhwa.dot.gov/pdfs/11th_Edition/part1.pdf
+    description: FHWA PDF of Part 1, 38 pages (Sections 1B.01–1B.02 read, 2026-10-01)
+  - kind: url
     value: https://mutcd.fhwa.dot.gov/pdfs/11th_Edition/mutcd11thedition.pdf
     description: full 11th edition PDF (Section 4I.06 ¶19–24 and Section 4D.02 read; retrieved 2026-10-01)
 ---
@@ -128,3 +131,18 @@ Later, from the full-edition PDF, §4I.06 ¶19–24 and §4D.02.
   more than 1,250 ft, 200 ft. Note: "The relationship between the curve radius and the
   advisory speed shown in this table should not be used to determine the advisory speed."
 - These sections cite no study for the AADT or speed-differential thresholds.
+
+**Legal status, read later from Part 1.**
+
+- §1B.01 ¶01 (Standard): the MUTCD "is incorporated by reference in 23 Code of Federal
+  Regulations (CFR), Part 655, Subpart F and shall be recognized as the national standard for
+  all traffic control devices installed on any street, highway, bikeway, or site roadway open
+  to public travel".
+- §1B.01 ¶03: it "shall not apply" to roadways within private gated properties, grade
+  crossings of privately-owned roadways with railroads, and parking areas including their
+  driving aisles.
+- §1B.02 ¶01 (Support): "All States have officially adopted the National MUTCD either in its
+  entirety, with supplemental provisions, or as a separate published document."
+- §1B.02 ¶02 (Standard): States with their own MUTCDs or Supplements "shall revise these
+  MUTCDs or Supplements to be in substantial conformance with changes to the National MUTCD
+  within 2 years of the effective date of the Final Rule for the changes".
