@@ -36,9 +36,27 @@ properties:
     Each driver must stop at the line. With no sign, the base rule is that a driver yields to
     anyone already in the intersection, and the driver on the left yields to the one on the
     right. [verified] Source: MUTCD 2009 §2B.04 ¶01. The manual does not set out an order of
-    departure among drivers who have all stopped. That is left to state law, which was not read.
-    [open] Whether turning drivers must yield to pedestrians in the crosswalks at an all-way
-    stop is likewise state law and not read. [open]
+    departure among drivers who have all stopped. That is left to state law. [inference]
+    California is one worked example. [inference] Each driver stops at the limit line, or else
+    before the near-side crosswalk. [verified] Source: [California Vehicle Code](../../catalog/california-vehicle-code-right-of-way.md) § 22450(a). A driver yields to any
+    vehicle that "has entered the intersection from a different highway". [verified] Source:
+    § 21800(a). When two enter "at the same time" at an intersection "controlled from all
+    directions by stop signs", the one on the left yields to the one on the right. [verified]
+    Source: § 21800(c). That rule does not cover opposing vehicles where one turns left, so
+    the left-turner yields to oncoming traffic as anywhere else. [verified] Source: §§ 21800(e),
+    21801(a). The two-way stop rule, which makes stopped drivers yield to traffic on the other
+    road, "does not apply where stop signs are erected upon all approaches". [verified]
+    Source: § 21802(c). So the statute orders departure by who enters first, with a tie going
+    to the right. [inference] The sections read contain no "first to stop goes first" rule.
+    [verified] Source: §§ 21800, 21802. The common convention of going in stopping order is
+    therefore a reading of the entering rule, not its text. [inference]
+    Drivers must yield to a pedestrian in any marked or unmarked crosswalk at an intersection.
+    [verified] Source: § 21950(a). The rule has no exception for stop control, so it binds
+    turning drivers at an all-way stop too. [inference] A
+    pedestrian may not step out into the path of a vehicle "so close as to constitute an
+    immediate hazard". [verified] Source: § 21950(b). The stop line sits before the
+    crosswalk, so a stopped driver waits short of the pedestrian's path. [inference] Whether
+    other states word these rules the same way was not checked. [open]
 links:
   - target: ../control-device/stop-sign.yml
     relationship: communicated-by
@@ -47,6 +65,8 @@ links:
   - target: ../../catalog/simpson-hummer-2010-all-way-stop-conversion.md
     relationship: cites
   - target: ../../catalog/woldeamanuel-2012-stop-sign-behaviour.md
+    relationship: cites
+  - target: ../../catalog/california-vehicle-code-right-of-way.md
     relationship: cites
   - target: ../control-scheme.ont.yml
     relationship: instance-of
