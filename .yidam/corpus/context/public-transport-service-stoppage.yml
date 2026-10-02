@@ -1,0 +1,88 @@
+class: context
+label: Public transport service stoppage (strike or shutdown)
+description: |
+  A period when a city's buses and trains stop running, through a strike, a shutdown or a
+  failure, while the roads stay open. [inference] Former riders who can drive, drive, and they
+  join the roads that are already the most congested at the hours that are already the
+  busiest. [inference] It is a test of how much spare capacity a road design really has.
+  [inference]
+
+  **The one natural experiment read.** In Los Angeles in 2003 a strike shut down the county's
+  subway, light rail and most of its bus network for 35 days, from October 14 to November 18.
+  [verified] Source:
+  [Anderson 2013](../../catalog/anderson-2013-los-angeles-transit-strike-congestion.md)
+  pp. 11–12. The network carried about 200,000 rail and 1.1 million bus boardings on an
+  average weekday, while private cars carried over 98% of passenger miles in the region.
+  [verified] Source: p. 11. Across all major freeways, weekday peak delay rose by 0.19 minutes
+  per mile, 47% of the pre-strike delay, in a regression discontinuity on the start date.
+  [verified] Source: p. 15; Table 4. At a 60 mph free-flow speed that turns about 1.41 minutes
+  per mile of peak travel into about 1.60, roughly 14% longer. [inference] Delay kept growing
+  as the strike went on. [verified] Source: p. 15.
+
+  **Where it hit.** On the freeway that parallels the subway line, delay rose 90%, and in the
+  morning peak 123%. [verified] Source: pp. 15–16. On freeways that parallel no major line it
+  rose 29%, and in the evening peak not significantly. [verified] Source: pp. 15–16. Morning
+  peak delay across all freeways rose 67%, evening 41%. [verified] Source: p. 16. So the
+  corridors that carry a heavy transit line take most of the load when it stops. [inference]
+
+  **Fewer vehicles got through.** Peak flow per lane fell by 31 vehicles per hour, 2.2%,
+  while the share of time detectors were occupied rose 12%. [verified] Source: pp. 16–17.
+  Over all hours of the day the change in flow was not significant, with a 95% interval of
+  −1.3% to +1.0%. [verified] Source: p. 17. More vehicles on the road at once and fewer
+  passing each point is what a freeway does past its capacity; see
+  [bottleneck capacity drop](../flow-phenomenon/bottleneck-capacity-drop.yml). [inference]
+  The paper puts it down to throughput falling "as congestion increases". [verified]
+  Source: p. 17.
+
+  **Checks on the estimate.** Freeways in neighbouring counties showed no significant change
+  at the strike date, and nor did Los Angeles freeways at the same date a year later.
+  [verified] Source: p. 18; Table 9. A plain before-and-after comparison on the neighbouring
+  freeways would have shown a 32.3% rise, so season alone moves delay a lot in these weeks.
+  [verified] Source: p. 12, note 13. So a before-and-after count around a stoppage, without a
+  control, would overstate its effect. [inference]
+
+  **What a designer can take from this.** A road that is near capacity at the peak is
+  carrying its corridor's transit riders' alternative as a hidden reserve; a few percent more
+  drivers at the worst hours can add half again to delay. [inference] Checking a design
+  against a day without the parallel line, or with it running at reduced service, is one way
+  to see how close to that edge it sits. [inference] The surge would also reach
+  [ramp-metered](../control-scheme/ramp-metering.yml) entrances, which most Los Angeles
+  freeway entrances had. [verified] Source: pp. 11–12. Whether metering held the freeway
+  delay down by pushing the queue onto surface streets is [open]: the paper has no arterial
+  data. [verified] Source: p. 17.
+
+  **Limits.** One city, one strike, freeways only. [verified] The author writes that the
+  magnitudes "are thus unlikely to generalize to other U.S. urban areas". [verified] Source:
+  p. 25. The paper read is the working paper; the journal version was not read. [verified]
+  Source: the catalog entry. Whether a planned stoppage, announced weeks ahead, gives the same
+  effect as a sudden one is [open].
+properties:
+  context_kind: temporal
+links:
+  - target: ../flow-phenomenon/bottleneck-capacity-drop.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../control-scheme/ramp-metering.yml
+    relationship: related-to
+    claim_tag: verified
+    source: anderson-2013-los-angeles-transit-strike-congestion
+  - target: ../vehicle-type/city-bus.yml
+    relationship: related-to
+    claim_tag: verified
+    source: anderson-2013-los-angeles-transit-strike-congestion
+  - target: ../demand-profile/freeway-weekday-pm-peak.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../performance-measure/volume-to-capacity-ratio.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: pandemic-movement-restriction.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../control-scheme/cordon-congestion-charge.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/anderson-2013-los-angeles-transit-strike-congestion.md
+    relationship: cites
+  - target: ../context.ont.yml
+    relationship: instance-of
