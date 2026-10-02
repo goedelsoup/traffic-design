@@ -21,7 +21,10 @@ lists the Ministry of Housing, Communities and Local Government as publisher. Th
 gov.uk page was last updated on 16 September 2026.
 
 **What was read:** the Introduction, the purpose-group table, §§2.9–2.23 with Tables 2.2 and
-2.3, §3.18, and Appendix D (D1, D4, Table D1).
+2.3, §3.18, and Appendix D (D1, D4, Table D1). On 2026-10-02 the whole text was searched for
+a basis for Table 2.3 ("2.5 min", "evacuation time", "flow", "per minute", "per metre",
+"BS 9999", "unit(s) of", "5 mm per", "1050", "clearance", "exit width"), and §2.22–2.23 with
+Diagram 2.6 and the §3.18 notes were read.
 
 ## Status (Introduction)
 
@@ -55,6 +58,14 @@ gov.uk page was last updated on 16 September 2026.
 - **§2.21.** "Where multiple storey exits are available, fire might prevent one from being
   used. Remaining exits need to be wide enough for all occupants, so when using Table 2.3, the
   largest exit should be discounted."
+- **§2.22** (p.19): "add together the maximum numbers of people that each exit width can
+  accommodate. For example, three exits each 850mm wide accommodate 3×110 = 330 people."
+- **§2.23** (pp.19–20): where a ground-floor storey exit and a stair share a final exit, it
+  "should be wide enough to evacuate people at a maximum flow rate equal to or greater than
+  from the storey exit and stair combined (Diagram 2.6)". "W = ((N/2.5) + (60S))/80", where W is
+  the final exit's width in metres, N the number of people served by the ground-floor storey
+  exit and S the stair width in metres. Worked example: 250 people and a 1.2 m stair give
+  "((250/2.5) + (1.2×60))/80 = 2.150m".
 - **§3.18, stairs 1100 mm wide or more.** "P = 200W + 50 (W – 0.3)(N – 1)", where "200W
   represents the number of people estimated to have left the stair after 2.5 minutes of
   evacuation".
@@ -70,7 +81,10 @@ gov.uk page was last updated on 16 September 2026.
 ## Defects
 
 - **No stated basis for the door widths.** Table 2.3 gives no flow rate, time or source for its
-  widths. [verified] Only the stair formula states a time, 2.5 minutes. [verified]
+  widths, and the whole-text search found none elsewhere; BS 9999 is cited in other places but
+  not for Table 2.3. [verified] Only the stair formula states a time, 2.5 minutes, and only
+  §2.23 speaks of a flow rate. [verified] §2.23's constants, 2.5 and 80, are unexplained.
+  [verified]
 - **No occupant characteristics.** Nothing read ties a width to the age or mobility of the
   people using it, except by reference to Approved Document M. [verified] Approved Document M
   was not read. [verified]
