@@ -19,6 +19,13 @@ regulations: An observational study in Hangzhou, China." *Heliyon* 10(5) (2024) 
 Authors, title, journal, volume, issue, article number and year are from Crossref.
 
 **What was read:**
+- **Background** (§1): "On July 1, 2020, the Regulations on the Management of Electric
+  Bicycles in Zhejiang Province came into effect, requiring e-bike riders and passengers to
+  wear helmets, not to carry passengers illegally, not to modify vehicle without
+  authorization, and to purchase regular vehicles for registration, etc., and violators will
+  be punished accordingly". "similar regulations on e-bikes have only been implemented in a
+  few provinces in China." "At present, China has nearly 300 million e-bikes", citing a source
+  not read here.
 - **Sites** (§2.2): 16 signalised intersections, 8 in urban Shangcheng District and 8 in rural
   Jiande County. Sites were chosen where "the traffic lights should function well, and there
   is no traffic police or auxiliary police on duty in the vicinity (within a one-side distance

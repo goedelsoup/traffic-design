@@ -20,8 +20,21 @@ a road safety campaign, China." *Bulletin of the World Health Organization* 102(
 
 **What was read:** the whole article.
 
+## Background
+
+- Introduction: "on 1 June 2020, the Chinese government launched a nationwide road safety
+  campaign, called One Helmet, One Seatbelt, to raise the use of helmets among motorcyclists
+  and electric bicycle riders, and seatbelt usage among car drivers and passengers." Its
+  strategies included "helmet donations, law enforcement, enhancing national helmet use
+  education and motorist counselling programmes", with "police warnings, publicizing of
+  typical violation cases and imposing fines for non-compliance".
+- The authors report, from an earlier study that was not read here, that the campaign "has
+  been associated with an increase in overall percentage of helmet wearing, from 8.8% (95%
+  confidence interval, CI: 8.0–9.6) to 62.0% (95% CI: 60.8–63.2)".
+
 ## Method
 
+- Cameras were "placed at eight four-leg intersections in Changsha, Hunan province, China".
 - Eight four-leg intersections in Changsha, from a multistage random sample of 20. Four were
   dropped as having "at least one crossroad with 10 or more vehicle lanes", and eight as having
   "less than 100 motorcyclists and cyclists passing in a 6-hour videotaped segment".
