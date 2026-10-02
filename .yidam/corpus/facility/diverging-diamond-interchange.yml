@@ -1,0 +1,78 @@
+class: facility
+label: Diverging diamond interchange
+description: |
+  A grade-separated interchange where the crossroad's two directions swap sides at a signalised
+  crossover before the ramp terminals and swap back after them, so that "vehicles drive on the
+  ‘wrong’ side on the crossroad between the two crossovers." [verified] Source:
+  [Edara et al. 2015](../../catalog/edara-2015-diverging-diamond-safety-missouri.md) Ch. 1.
+  Traffic turning far side onto the freeway entry ramp then no longer crosses oncoming traffic.
+  [inference] The report counts 18 conflict points against 30 for the conventional diamond,
+  and 2 crossing conflicts against 10. [verified] Source: Ch. 1, citing others.
+  The evidence held is six Missouri sites that replaced conventional diamonds, opened
+  2009–2012, with 10 to 51 months after. [verified] Source: Table 3.1. Over the interchange
+  footprint, fatal and injury crashes fell by 63.2% by the naive method, 62.6% by empirical
+  Bayes and 60.6% by a yoked comparison group. [verified] Total crashes fell by 41.7%, 40.8%
+  and 52.9%. [verified] Source: Table 3.5. All of these are significant at 95%. [verified]
+  The empirical Bayes predictions were not calibrated locally at this level, and each site had
+  one comparison site. [verified] Source: §2.4.2, §2.1.2. The three methods agree within a few
+  points on fatal and injury crashes, which makes regression to the mean an unlikely
+  explanation for most of the drop. [inference] The site with only 10 months after showed no
+  significant change, and under the comparison method a 163.8% rise in total crashes.
+  [verified] Source: Table 3.5. How the effect settles beyond the first years is [open].
+  The crash types change. Before conversion, 34.3% of ramp-terminal fatal and injury crashes
+  were far-side turners from the crossroad hit by oncoming through traffic, and "the DDI
+  completely eliminated this crash type". [verified] Source: §3.2. After conversion the
+  leading types were rear-end crashes on the exit-ramp near-side turn and on the outside
+  crossroad approach. [verified] Sideswipes at merges and diverges, and loss of control in
+  the turn bays, rose, but none caused a severe injury. [verified] Wrong-way crashes between
+  the crossovers were 4.8% of ramp-terminal crashes. [verified] Source: §3.2 and Ch. 4; the
+  report gives two different bases for that share. So the form trades a severe crossing
+  collision for more frequent, less severe same-direction ones, plus a wrong-way risk that the
+  diamond did not have. [inference]
+  At the first site, I-44 and Route 13, the exit-ramp near-side turns were at first yield
+  controlled and were later signalised "to address potential safety concerns of unexpected
+  northbound traffic flow from the opposite side of the roadway". [verified] Source:
+  [Chilukuri et al. 2011](../../catalog/chilukuri-2011-diverging-diamond-springfield-evaluation.md).
+  Drivers expect oncoming traffic from one side, and the crossover reverses it. [inference]
+  At that site, simulation gave lower delay at both ramp terminals. "during lower
+  traffic-flow periods, longer travel times through the DDI were observed (and simulated)",
+  because through traffic slows for the crossover curves. [verified] The model coded "reduced
+  speed zones (18 to 30 mph)" there. [verified] Source: same. The form pays off as demand
+  grows and costs through traffic a little when demand is light. [inference]
+  People walking are carried either down the middle between barriers or along the outside.
+  [verified] Source: Edara et al. Table 2.1. At I-44 and Route 13 the centre walkway's
+  crossings of the four through lanes are signalised, while "The crossings of the 4 right turn
+  lanes are not signalized". [verified] Source: Chilukuri et al., pedestrian appendix. The six
+  sites recorded one pedestrian fatality, a hit-and-run in the after period, where there had
+  been no fatal crash before. [verified] Source: Edara et al. §3.3.1. Whether either walkway
+  layout is safer for people on foot is [open] in this corpus.
+properties:
+  facility_type: interchange
+  setting: suburban
+links:
+  - target: ../design-element/travel-lane.yml
+    relationship: composed-of
+  - target: ../interaction/far-side-turn-opposing-through-conflict.yml
+    relationship: related-to
+    claim_tag: verified
+    source: edara-2015-diverging-diamond-safety-missouri
+  - target: ../maneuver/far-side-turn-across-oncoming.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../interaction/stop-go-rear-end-conflict.yml
+    relationship: related-to
+    claim_tag: verified
+    source: edara-2015-diverging-diamond-safety-missouri
+  - target: ../interaction/lane-change-sideswipe-conflict.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../performance-measure/intersection-crash-frequency.yml
+    relationship: related-to
+  - target: ../performance-measure/control-delay.yml
+    relationship: related-to
+  - target: ../../catalog/edara-2015-diverging-diamond-safety-missouri.md
+    relationship: cites
+  - target: ../../catalog/chilukuri-2011-diverging-diamond-springfield-evaluation.md
+    relationship: cites
+  - target: ../facility.ont.yml
+    relationship: instance-of
