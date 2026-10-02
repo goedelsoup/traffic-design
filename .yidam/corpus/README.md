@@ -55,6 +55,7 @@ Sorted by: kind, then alphabetically.
 | [oil-or-diesel-on-carriageway.yml](context/oil-or-diesel-on-carriageway.yml) | context | Oil or diesel on the carriageway | 10 | 12v / 18i / 3o | 0v / 2i / 0o | 72 |
 | [pandemic-movement-restriction.yml](context/pandemic-movement-restriction.yml) | context | Pandemic movement restriction | 3 | 2v / 4i / 2o | — | 30 |
 | [precipitation.yml](context/precipitation.yml) | context | Precipitation (rain and snow) | 7 | 3v / 6i / 0o | 0v / 4i / 0o | 48 |
+| [public-transport-service-stoppage.yml](context/public-transport-service-stoppage.yml) | context | Public transport service stoppage (strike or shutdown) | 9 | 17v / 9i / 2o | 2v / 5i / 0o | 88 |
 | [ramadan-fasting-month.yml](context/ramadan-fasting-month.yml) | context | Ramadan fasting month | 6 | 8v / 6i / 1o | 0v / 2i / 0o | 49 |
 | [snow-and-ice-on-footways.yml](context/snow-and-ice-on-footways.yml) | context | Snow and ice on footways | 5 | 10v / 5i / 3o | 1v / 0i / 0o | 52 |
 | [traffic-signal-outage.yml](context/traffic-signal-outage.yml) | context | Traffic signal outage | 11 | 9v / 8i / 3o | 0v / 2i / 0o | 66 |
@@ -274,7 +275,7 @@ Sorted by: kind, then alphabetically.
 | [zegeer-2005-marked-crosswalk-multilane-crashes.yml](finding/zegeer-2005-marked-crosswalk-multilane-crashes.yml) | finding | Zegeer et al. — on busy multilane roads, marked crosswalks alone had more pedestrian crashes than unmarked ones | 6 | 3v / 3i / 0o | 0v / 2i / 0o | 38 |
 | [zegeer-2005-multiple-threat-share.yml](finding/zegeer-2005-multiple-threat-share.yml) | finding | Zegeer et al. — multiple-threat crashes were 17.6% of crashes at marked crosswalks and none at unmarked ones | 5 | 3v / 1i / 0o | — | 28 |
 | [zegeer-2005-raised-median-crash-rate.yml](finding/zegeer-2005-raised-median-crash-rate.yml) | finding | Zegeer et al. — a raised median went with lower pedestrian crash rates at marked crosswalks | 5 | 4v / 1i / 0o | 0v / 2i / 0o | 31 |
-| [bottleneck-capacity-drop.yml](flow-phenomenon/bottleneck-capacity-drop.yml) | flow-phenomenon | Bottleneck capacity drop | 5 | 6v / 4i / 1o | 0v / 1i / 0o | 44 |
+| [bottleneck-capacity-drop.yml](flow-phenomenon/bottleneck-capacity-drop.yml) | flow-phenomenon | Bottleneck capacity drop | 7 | 7v / 6i / 1o | 0v / 2i / 0o | 58 |
 | [bottleneck-lane-formation.yml](flow-phenomenon/bottleneck-lane-formation.yml) | flow-phenomenon | Lane formation in a bottleneck (the zipper effect) | 9 | 14v / 8i / 2o | — | 74 |
 | [bus-bunching.yml](flow-phenomenon/bus-bunching.yml) | flow-phenomenon | Bus bunching | 4 | 8v / 5i / 1o | 0v / 1i / 0o | 44 |
 | [crossing-flow-stripe-formation.yml](flow-phenomenon/crossing-flow-stripe-formation.yml) | flow-phenomenon | Stripe formation in crossing pedestrian flows | 3 | 8v / 3i / 1o | 0v / 1i / 0o | 36 |
