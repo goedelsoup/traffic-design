@@ -1,7 +1,7 @@
 ---
 name: "Road Safety Road Rules 2017 (Victoria), S.R. No. 41/2017, Authorised Version No. 020 — rules 1, 34–36 and 129"
 description: "Victoria's road rules as at 5 April 2023: the objective of consistency with the Australian Road Rules, the hook turn required at a hook turn only sign, the optional hook turn for bicycle and electric scooter riders with its bicycle storage-area variant, and the duty to keep to the far left side of the road."
-type: standard
+type: statute
 obtained: true
 retrieved: 2026-10-01
 location:

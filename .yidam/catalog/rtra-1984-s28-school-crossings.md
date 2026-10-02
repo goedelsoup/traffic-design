@@ -1,7 +1,7 @@
 ---
 name: "Road Traffic Regulation Act 1984, section 28 — stopping of vehicles at school crossings"
 description: "The section of the Great Britain Road Traffic Regulation Act 1984 that gives a school crossing patrol the power to stop vehicles; read from the legislation.gov.uk revised XML, valid from 14 September 2026."
-type: standard
+type: statute
 obtained: true
 retrieved: 2026-10-01
 location:

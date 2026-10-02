@@ -1,7 +1,7 @@
 ---
 name: "Austria, Straßenverkehrsordnung 1960 (StVO 1960), § 15 — Überholen (overtaking)"
 description: "The Austrian road traffic regulation's section on overtaking, read in the version in force from 1 May 2026 and the version in force from 1 October 2022 to 30 April 2026, from the federal legal information system RIS; § 15(4) sets minimum lateral distances of 1.5 m in built-up areas and 2 m outside them when a motor vehicle overtakes a cyclist or scooter rider."
-type: standard
+type: statute
 obtained: true
 retrieved: 2026-10-01
 location:

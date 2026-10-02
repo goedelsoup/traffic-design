@@ -1,7 +1,7 @@
 ---
 name: "Transport (Scotland) Act 2019 (asp 17), Part 6 — parking prohibitions, sections 50–58"
 description: "The Scottish prohibitions on parking on pavements, double parking and parking at dropped footways, with exemption orders, the exceptions and their 1.5 m clearance condition, and penalty charges; read as revised text from legislation.gov.uk."
-type: standard
+type: statute
 obtained: true
 retrieved: 2026-10-01
 location:
