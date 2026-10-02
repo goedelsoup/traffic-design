@@ -1,0 +1,68 @@
+class: control-scheme
+label: Cycle early release
+description: |
+  A signal phasing that gives cyclists green a few seconds before the general traffic on the
+  same approach. The aim is that cyclists "establish themselves within the junction ahead of
+  the release of general traffic, in order to reduce the risk of potential conflicts between
+  cyclists and turning traffic". [verified] Source:
+  [Traffic Signs Manual Chapter 6](../../catalog/dft-2019-traffic-signs-manual-chapter-6.md)
+  §12.4.8. It is the cyclist's counterpart of the
+  [leading pedestrian interval](leading-pedestrian-interval.yml): the conflicting turn is held
+  while the vulnerable user moves off first. [inference]
+
+  **How it is signalled.** In British practice the head start is shown by low-level cycle
+  signals that "turn green a few seconds before the main traffic phase". They are "generally
+  used with an ASL", so that cyclists wait in front of the queue. [verified] Source: §12.4.8.
+  A green cycle aspect added to the ordinary signal head can do the same job. [verified]
+  Source: §12.13.1. That aspect has no red or amber before it, so "users' reaction times will be
+  longer". The release then needs "Typically an extra 2 s". [verified] Source: §12.13.3. The
+  waiting area itself is the [bicycle box](../design-element/bicycle-box.yml). [inference]
+
+  **How long it lasts.** The British rule of 4 s, and not under 3 s, is set out in
+  [the Traffic Signs Manual early release standard](../design-standard/tsm-6-cycle-early-release.yml).
+  The US MUTCD lets a bicycle signal face provide "a leading or lagging bicycle interval".
+  [verified] Source: [MUTCD 11th edition](../../catalog/mutcd-11th-2023.md) §4H.01 ¶01. No
+  duration for that interval was found in its bicycle signal chapter. [verified] Source: the
+  catalog entry. The MUTCD also forbids a green bicycle signal where riders would conflict with
+  "any simultaneous motor vehicle movement", turns on red included. [verified] Source: §4H.01
+  ¶09. So a US leading bicycle interval must hold the conflicting turns. [inference] The
+  British text speaks of reducing conflict risk, not removing it. [verified] Source: §12.4.8.
+
+  **What is not known.** Neither manual reports a measured effect on conflicts or crashes in
+  the passages read. [verified] No source held here measures one. [open] The release can only
+  help a cyclist who is waiting at the line when it starts. A cyclist arriving later in the
+  green meets turning traffic as if there were no release. [inference] The same limit applies
+  to the bicycle box, which helps only on red. [verified] Source:
+  [LTN 1/20](../../catalog/dft-2020-ltn-1-20-cycle-infrastructure-design.md) §10.6.43.
+properties:
+  control_type: signal-phasing
+  right_of_way: |
+    During the release, cyclists on the approach have green and the general traffic on the same
+    approach is held on red. Once the main phase starts, cyclists still in the junction share
+    it with turning traffic under the ordinary rules. [inference]
+links:
+  - target: ../control-device/vehicle-signal-head.yml
+    relationship: communicated-by
+    claim_tag: verified
+    source: dft-2019-traffic-signs-manual-chapter-6
+  - target: leading-pedestrian-interval.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../design-element/bicycle-box.yml
+    relationship: related-to
+    claim_tag: verified
+    source: dft-2019-traffic-signs-manual-chapter-6
+  - target: ../road-user-type/cyclist.yml
+    relationship: related-to
+    claim_tag: verified
+    source: dft-2019-traffic-signs-manual-chapter-6
+  - target: ../design-standard/tsm-6-cycle-early-release.yml
+    relationship: related-to
+  - target: ../../catalog/dft-2019-traffic-signs-manual-chapter-6.md
+    relationship: cites
+  - target: ../../catalog/mutcd-11th-2023.md
+    relationship: cites
+  - target: ../../catalog/dft-2020-ltn-1-20-cycle-infrastructure-design.md
+    relationship: cites
+  - target: ../control-scheme.ont.yml
+    relationship: instance-of
