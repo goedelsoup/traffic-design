@@ -40,8 +40,11 @@ properties:
   typical_min: 11
   typical_max: 29
 links:
-  - target: ../control-device/pedestrian-signal-head.yml
+  - target: ../control-scheme/fixed-time-signal-control.yml
     relationship: parameter-of
+    claim_tag: inference
+  - target: ../control-device/pedestrian-signal-head.yml
+    relationship: related-to
     claim_tag: verified
     source: mutcd-11th-2023
   - target: walk-interval-duration.yml
