@@ -79,13 +79,13 @@ Sorted by: kind, then alphabetically.
 | [in-street-pedestrian-crossing-sign.yml](control-device/in-street-pedestrian-crossing-sign.yml) | control-device | In-street pedestrian crossing sign (R1-6) | 10 | 14v / 12i / 2o | 4v / 3i / 0o | 90 |
 | [longitudinal-pavement-marking.yml](control-device/longitudinal-pavement-marking.yml) | control-device | Longitudinal pavement marking (lane, centre and edge lines) | 9 | 11v / 9i / 2o | — | 74 |
 | [pedestrian-guardrail.yml](control-device/pedestrian-guardrail.yml) | control-device | Pedestrian guardrail | 6 | 13v / 7i / 1o | 0v / 2i / 0o | 54 |
-| [pedestrian-hybrid-beacon.yml](control-device/pedestrian-hybrid-beacon.yml) | control-device | Pedestrian hybrid beacon (HAWK) | 6 | 7v / 2i / 0o | — | 39 |
+| [pedestrian-hybrid-beacon.yml](control-device/pedestrian-hybrid-beacon.yml) | control-device | Pedestrian hybrid beacon (HAWK) | 7 | 9v / 3i / 0o | — | 49 |
 | [pedestrian-signal-head.yml](control-device/pedestrian-signal-head.yml) | control-device | Pedestrian signal head | 6 | 5v / 1i / 0o | — | 34 |
-| [rectangular-rapid-flashing-beacon.yml](control-device/rectangular-rapid-flashing-beacon.yml) | control-device | Rectangular rapid flashing beacon (RRFB) | 6 | 8v / 3i / 1o | 0v / 1i / 0o | 52 |
+| [rectangular-rapid-flashing-beacon.yml](control-device/rectangular-rapid-flashing-beacon.yml) | control-device | Rectangular rapid flashing beacon (RRFB) | 7 | 9v / 5i / 1o | 0v / 1i / 0o | 60 |
 | [shared-lane-marking.yml](control-device/shared-lane-marking.yml) | control-device | Shared lane marking (sharrow) | 10 | 20v / 9i / 3o | — | 87 |
 | [speed-limit-sign.yml](control-device/speed-limit-sign.yml) | control-device | Speed limit sign | 9 | 3v / 8i / 1o | 0v / 1i / 0o | 54 |
 | [stop-sign.yml](control-device/stop-sign.yml) | control-device | STOP sign | 3 | 5v / 1i / 1o | — | 30 |
-| [transverse-rumble-strip.yml](control-device/transverse-rumble-strip.yml) | control-device | Transverse rumble strip | 2 | 7v / 4i / 2o | — | 45 |
+| [transverse-rumble-strip.yml](control-device/transverse-rumble-strip.yml) | control-device | Transverse rumble strip | 3 | 12v / 6i / 2o | — | 65 |
 | [variable-message-sign.yml](control-device/variable-message-sign.yml) | control-device | Variable message sign | 9 | 9v / 6i / 1o | 1v / 5i / 0o | 69 |
 | [vehicle-signal-head.yml](control-device/vehicle-signal-head.yml) | control-device | Vehicle signal head | 4 | 1v / 3i / 0o | — | 26 |
 | [wildlife-warning-reflector.yml](control-device/wildlife-warning-reflector.yml) | control-device | Wildlife warning reflector | 8 | 13v / 7i / 2o | 2v / 3i / 0o | 77 |
@@ -107,7 +107,7 @@ Sorted by: kind, then alphabetically.
 | [pedestrian-priority-at-uncontrolled-crosswalk.yml](control-scheme/pedestrian-priority-at-uncontrolled-crosswalk.yml) | control-scheme | Pedestrian priority at an uncontrolled crosswalk | 3 | 2v / 2i / 0o | — | 22 |
 | [protected-left-turn-phasing.yml](control-scheme/protected-left-turn-phasing.yml) | control-scheme | Protected left-turn phasing | 13 | 15v / 10i / 2o | 1v / 0i / 0o | 99 |
 | [ramp-metering.yml](control-scheme/ramp-metering.yml) | control-scheme | Ramp metering | 3 | 10v / 5i / 1o | 0v / 1i / 0o | 45 |
-| [red-light-camera-enforcement.yml](control-scheme/red-light-camera-enforcement.yml) | control-scheme | Red light camera enforcement | 10 | 10v / 9i / 2o | 3v / 5i / 0o | 87 |
+| [red-light-camera-enforcement.yml](control-scheme/red-light-camera-enforcement.yml) | control-scheme | Red light camera enforcement | 11 | 16v / 10i / 2o | 3v / 5i / 0o | 107 |
 | [right-turn-on-red.yml](control-scheme/right-turn-on-red.yml) | control-scheme | Right turn on red | 3 | 16v / 5i / 2o | — | 63 |
 | [school-crossing-patrol.yml](control-scheme/school-crossing-patrol.yml) | control-scheme | School crossing patrol | 7 | 8v / 8i / 2o | — | 57 |
 | [signed-area-wide-low-speed-limit.yml](control-scheme/signed-area-wide-low-speed-limit.yml) | control-scheme | Signed area-wide low speed limit (30 km/h, 20 mph) | 6 | 9v / 8i / 2o | — | 55 |
@@ -264,7 +264,7 @@ Sorted by: kind, then alphabetically.
 | [nchrp-841-advance-yield-line-crashes.yml](finding/nchrp-841-advance-yield-line-crashes.yml) | finding | NCHRP 841 — advance yield or stop lines with signs went with fewer pedestrian crashes before-after (CMF 0.636), less clearly across sites | 6 | 6v / 2i / 0o | 0v / 2i / 0o | 45 |
 | [nchrp-841-phb-pedestrian-crashes.yml](finding/nchrp-841-phb-pedestrian-crashes.yml) | finding | NCHRP 841 — pedestrian hybrid beacons with advance markings went with about a quarter of the expected pedestrian crashes | 7 | 12v / 4i / 0o | 0v / 2i / 0o | 59 |
 | [nchrp-841-refuge-island-crashes.yml](finding/nchrp-841-refuge-island-crashes.yml) | finding | NCHRP 841 — a refuge island went with about 30% fewer pedestrian crashes in two designs, and about 26% fewer total crashes | 6 | 8v / 3i / 0o | 0v / 2i / 0o | 52 |
-| [nchrp-841-rrfb-pedestrian-crashes.yml](finding/nchrp-841-rrfb-pedestrian-crashes.yml) | finding | NCHRP 841 — the RRFB's pedestrian-crash CMF of 0.526 is a cross-sectional estimate with p 0.34 | 5 | 8v / 2i / 1o | 0v / 0i / 1o | 43 |
+| [nchrp-841-rrfb-pedestrian-crashes.yml](finding/nchrp-841-rrfb-pedestrian-crashes.yml) | finding | NCHRP 841 — the RRFB's pedestrian-crash CMF of 0.526 is a cross-sectional estimate with p 0.34 | 6 | 11v / 3i / 1o | 0v / 0i / 1o | 54 |
 | [nhtsa-2022-pedestrian-deaths-in-dark.yml](finding/nhtsa-2022-pedestrian-deaths-in-dark.yml) | finding | NHTSA 2022 — 78% of US pedestrian deaths occur in the dark | 4 | 4v / 2i / 0o | 0v / 1i / 0o | 29 |
 | [nist-tn-1839-stair-descent-speed.yml](finding/nist-tn-1839-stair-descent-speed.yml) | finding | NIST TN 1839 — fire-drill stair descent averaged 0.44 m/s | 5 | 5v / 2i / 0o | — | 37 |
 | [nist-tn-1839-stair-exit-flow.yml](finding/nist-tn-1839-stair-exit-flow.yml) | finding | NIST TN 1839 — stair exit flow followed load and travel distance, not width | 4 | 8v / 1i / 1o | — | 38 |
