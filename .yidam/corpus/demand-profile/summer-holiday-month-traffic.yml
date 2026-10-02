@@ -1,0 +1,73 @@
+class: demand-profile
+label: Summer holiday month traffic (motorways up, towns down)
+description: |
+  Daily motor traffic in the month when schools are closed and many people take their holiday.
+  [inference] The same month loads two kinds of road in opposite directions: long-distance
+  roads carry the year's heaviest car traffic, and town streets carry less than in the months
+  either side. [inference] A design checked against annual average daily traffic misses both
+  swings, in opposite directions. [inference]
+
+  **Motorways.** On Great Britain's motorways in 2021 to 2025, August was the busiest month
+  for all motor vehicles, at index 111.8, where 100 is the 5-year average for motorways.
+  January was the quietest, at 81.3. [verified] Source:
+  [DfT TRA0305](../../catalog/dft-tra0305-traffic-by-month.md), 2021 to 2025 rows. Cars and
+  taxis rose to 115 in August, also their highest month. [verified] Heavy goods vehicles stood
+  at 100 in August, lower than in any month from June to November. [verified] Their peak was
+  106.3, in November. [verified] So the August motorway peak is a car peak. [inference] If the
+  motorway average mix were three-quarters cars, cars would make up about 77% of the August
+  traffic. [inference] The table gives indices only, so the actual mix cannot be read
+  from it. [verified] Source: the catalog entry's notes. On these roads August averages about
+  12% above the year, and about 1.4 times January. [inference]
+
+  **Urban roads.** In the same years, urban all motor vehicle traffic in August was at 97.5,
+  against 101.9 in July and 103.8 in September. [verified] Source: TRA0305. That is the lowest
+  month from March to November. [verified] Vans fell furthest, to 94.1, below every month
+  except January. [verified] Buses and coaches on all roads fell to 95.6 in August, against
+  105.3 in September. [verified] School closure would fit both the urban dip and the bus dip,
+  but the table gives no reason. [inference] So a town street is quieter in August than its
+  annual average implies, while the motorway that serves it is busier. [inference]
+
+  **Rural roads** sit between, at 105.3 for all motor vehicles in August, with cars at 106.
+  [verified] Source: TRA0305. Motorcycles are a separate swing; see the
+  [motorcycle riding season](motorcycle-riding-season.yml).
+
+  **Who is driving.** The rise is in cars, not freight, so a larger share of the August
+  motorway driver is on a trip they do not make every day. [inference] Capacity analyses take
+  a driver-population factor below 1 where many drivers are recreational; see the
+  [freeway weekday PM peak](freeway-weekday-pm-peak.yml). Whether August motorway traffic in
+  Great Britain has enough unfamiliar drivers to warrant that factor is [open]: no source read
+  counts them.
+
+  **Limits.** The indices are daily averages for a whole month. [verified] Source: TRA0305
+  note 7. They say nothing about the peak hour or the weekend; holiday traffic may be
+  concentrated on Fridays and Saturdays, but these data cannot show it. [inference] The 2021 rows
+  include the pandemic, and the table's note 5 warns about them. [verified] The pattern is
+  one country's school calendar; where the long holiday falls in another month, the peak
+  should move with it. [inference]
+properties:
+  period: daily
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: composed-of
+    claim_tag: inference
+  - target: ../vehicle-type/passenger-car.yml
+    relationship: related-to
+    claim_tag: verified
+    source: dft-tra0305-traffic-by-month
+  - target: ../vehicle-type/tractor-semitrailer.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: motorcycle-riding-season.yml
+    relationship: related-to
+    claim_tag: verified
+    source: dft-tra0305-traffic-by-month
+  - target: freeway-weekday-pm-peak.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: weekday-school-run.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/dft-tra0305-traffic-by-month.md
+    relationship: cites
+  - target: ../demand-profile.ont.yml
+    relationship: instance-of
