@@ -17,7 +17,8 @@ description: |
   Risk varies with age. In 2013, a 70-year-old's risk of death at any speed matched a
   30-year-old's at 11.8 mph faster. In 2011 the gap was 10.4 mph (95% CI 5.4–15.4). [verified]
   The headline value recorded is the 2013 50% death-risk speed, 40.6 mph, which is about
-  65 km/h. [inference]
+  65 km/h. [inference] The 3.4 mph divergence, the 65 km/h and a 2.8-point chord between the
+  2011 report's 32 and 50 mph points all recompute. [inference] Source: [the impact-speed calculator](../../computed/impact-speed.yml).
   It supports only the last step of the corner-radius mechanism, that a slower impact is less
   often fatal. It says nothing about whether radius changes turning speed. [inference]
 properties:

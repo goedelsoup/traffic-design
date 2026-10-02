@@ -1,0 +1,241 @@
+format_version: 1
+method:
+  calculator: .yidam/capabilities/impact-speed.py
+  rule: |
+    A driver at speed v sees a pedestrian x metres ahead, reacts for t, then brakes at a
+    constant a. Impact speed is v if x ≤ v·t, √(v² − 2a(x − v·t)) if positive, else 0.
+    Drivers: Manual for Streets 1.5 s and 4.41 m/s²; AASHTO 2018 2.5 s and 11.2 ft/s².
+    Level road, no grade term, no steering; the pedestrian is treated as standing still.
+    The tolerance is 30 km/h. Risk is Tefft 2013 interpolated linearly in mph
+    between its points; it is null below 24.1 mph (10%) and above 54.6 mph (90%), where
+    the source gives no point. A check agrees when the computed figure is within the
+    tolerance named on its row, which is set by how the stated figure was rounded.
+signals:
+  - node: human-factor/pedestrian-impact-tolerance
+    is_tolerance_mph: 18.6
+    is_50kmh_below_tolerance_beyond_m: 34.8
+    is_50kmh_below_tolerance_beyond_m_aashto: 52.8
+  - node: performance-measure/impact-speed
+    is_30kmh_stops_within_m: 20.4
+    is_50kmh_impact_there_kmh: 50.0
+    is_50kmh_risk_there_pct: 22.4
+  - node: scenario/school-zone-camera-crossing
+    is_35mph_below_25mph_beyond_m: 37.1
+checks:
+  - node: "finding/tefft-impact-speed-fatality-risk"
+    claim: "the 2013 50% death-risk speed, 40.6 mph, is about 65 km/h"
+    stated: 65
+    computed: 65.3
+    unit: "km/h"
+    difference: 0.3
+    tolerance: 0.5
+    agrees: true
+  - node: "finding/tefft-impact-speed-fatality-risk"
+    claim: "the 2011 and 2013 versions diverge by 3.4 mph at 90%"
+    stated: 3.4
+    computed: 3.4
+    unit: "mph"
+    difference: 0.0
+    tolerance: 0.05
+    agrees: true
+  - node: "finding/tefft-impact-speed-fatality-risk"
+    claim: "Tefft 2011: death risk rose about 2.8 points per mph between 32 and 50 mph"
+    stated: 2.8
+    computed: 2.8
+    unit: "points/mph"
+    difference: 0.0
+    tolerance: 0.05
+    agrees: true
+    note: "the stated slope is the report's regression estimate; the chord through its tabulated points gives the same figure"
+  - node: "scenario/greenway-trail-crossing-of-a-35-mph-street"
+    claim: "Tefft 2011 at 35 mph, interpolating linearly: about 33%"
+    stated: 33
+    computed: 32.5
+    unit: "%"
+    difference: -0.5
+    tolerance: 1.0
+    agrees: true
+  - node: "scenario/school-zone-camera-crossing"
+    claim: "Tefft 2011 at 35 mph, interpolating linearly: about 33%"
+    stated: 33
+    computed: 32.5
+    unit: "%"
+    difference: -0.5
+    tolerance: 1.0
+    agrees: true
+  - node: "scenario/school-zone-camera-crossing"
+    claim: "Tefft 2011 at the 25 mph limit, interpolating linearly: about 13%"
+    stated: 13
+    computed: 13.3
+    unit: "%"
+    difference: 0.3
+    tolerance: 1.0
+    agrees: true
+  - node: "scenario/school-zone-camera-crossing"
+    claim: "for a 70-year-old the 25% risk falls at about 22 mph"
+    stated: 22
+    computed: 21.6
+    unit: "mph"
+    difference: -0.4
+    tolerance: 0.5
+    agrees: true
+by_speed:
+  - driver: "mfs"
+    speed_kmh: 30
+    stops_within_m: 20.4
+    below_tolerance_beyond_m: 12.5
+    at_5m_kmh: 30.0
+    at_10m_kmh: 30.0
+    at_15m_kmh: 24.8
+    at_20m_kmh: 6.5
+    at_25m_kmh: 0.0
+    at_30m_kmh: 0.0
+    at_35m_kmh: 0.0
+    at_40m_kmh: 0.0
+    at_50m_kmh: 0.0
+    at_60m_kmh: 0.0
+  - driver: "mfs"
+    speed_kmh: 40
+    stops_within_m: 30.7
+    below_tolerance_beyond_m: 22.8
+    at_5m_kmh: 40.0
+    at_10m_kmh: 40.0
+    at_15m_kmh: 40.0
+    at_20m_kmh: 34.9
+    at_25m_kmh: 25.4
+    at_30m_kmh: 8.7
+    at_35m_kmh: 0.0
+    at_40m_kmh: 0.0
+    at_50m_kmh: 0.0
+    at_60m_kmh: 0.0
+  - driver: "mfs"
+    speed_kmh: 50
+    stops_within_m: 42.7
+    below_tolerance_beyond_m: 34.8
+    at_5m_kmh: 50.0
+    at_10m_kmh: 50.0
+    at_15m_kmh: 50.0
+    at_20m_kmh: 50.0
+    at_25m_kmh: 45.0
+    at_30m_kmh: 38.1
+    at_35m_kmh: 29.7
+    at_40m_kmh: 17.6
+    at_50m_kmh: 0.0
+    at_60m_kmh: 0.0
+  - driver: "mfs"
+    speed_kmh: 60
+    stops_within_m: 56.5
+    below_tolerance_beyond_m: 48.6
+    at_5m_kmh: 60.0
+    at_10m_kmh: 60.0
+    at_15m_kmh: 60.0
+    at_20m_kmh: 60.0
+    at_25m_kmh: 60.0
+    at_30m_kmh: 55.0
+    at_35m_kmh: 49.6
+    at_40m_kmh: 43.4
+    at_50m_kmh: 27.2
+    at_60m_kmh: 0.0
+  - driver: "mfs"
+    speed_kmh: 70
+    stops_within_m: 72.0
+    below_tolerance_beyond_m: 64.2
+    at_5m_kmh: 70.0
+    at_10m_kmh: 70.0
+    at_15m_kmh: 70.0
+    at_20m_kmh: 70.0
+    at_25m_kmh: 70.0
+    at_30m_kmh: 69.3
+    at_35m_kmh: 65.1
+    at_40m_kmh: 60.5
+    at_50m_kmh: 50.2
+    at_60m_kmh: 37.1
+  - driver: "aashto"
+    speed_kmh: 30
+    stops_within_m: 31.0
+    below_tolerance_beyond_m: 20.8
+    at_5m_kmh: 30.0
+    at_10m_kmh: 30.0
+    at_15m_kmh: 30.0
+    at_20m_kmh: 30.0
+    at_25m_kmh: 23.1
+    at_30m_kmh: 9.4
+    at_35m_kmh: 0.0
+    at_40m_kmh: 0.0
+    at_50m_kmh: 0.0
+    at_60m_kmh: 0.0
+  - driver: "aashto"
+    speed_kmh: 40
+    stops_within_m: 45.9
+    below_tolerance_beyond_m: 35.7
+    at_5m_kmh: 40.0
+    at_10m_kmh: 40.0
+    at_15m_kmh: 40.0
+    at_20m_kmh: 40.0
+    at_25m_kmh: 40.0
+    at_30m_kmh: 37.5
+    at_35m_kmh: 31.0
+    at_40m_kmh: 22.8
+    at_50m_kmh: 0.0
+    at_60m_kmh: 0.0
+  - driver: "aashto"
+    speed_kmh: 50
+    stops_within_m: 63.0
+    below_tolerance_beyond_m: 52.8
+    at_5m_kmh: 50.0
+    at_10m_kmh: 50.0
+    at_15m_kmh: 50.0
+    at_20m_kmh: 50.0
+    at_25m_kmh: 50.0
+    at_30m_kmh: 50.0
+    at_35m_kmh: 49.8
+    at_40m_kmh: 45.1
+    at_50m_kmh: 33.9
+    at_60m_kmh: 16.2
+  - driver: "aashto"
+    speed_kmh: 60
+    stops_within_m: 82.4
+    below_tolerance_beyond_m: 72.2
+    at_5m_kmh: 60.0
+    at_10m_kmh: 60.0
+    at_15m_kmh: 60.0
+    at_20m_kmh: 60.0
+    at_25m_kmh: 60.0
+    at_30m_kmh: 60.0
+    at_35m_kmh: 60.0
+    at_40m_kmh: 60.0
+    at_50m_kmh: 53.5
+    at_60m_kmh: 44.5
+  - driver: "aashto"
+    speed_kmh: 70
+    stops_within_m: 104.0
+    below_tolerance_beyond_m: 93.8
+    at_5m_kmh: 70.0
+    at_10m_kmh: 70.0
+    at_15m_kmh: 70.0
+    at_20m_kmh: 70.0
+    at_25m_kmh: 70.0
+    at_30m_kmh: 70.0
+    at_35m_kmh: 70.0
+    at_40m_kmh: 70.0
+    at_50m_kmh: 69.1
+    at_60m_kmh: 62.4
+tefft_2013_risk:
+  - impact_kmh: 30
+    impact_mph: 18.6
+    risk_2013_pct: null
+  - impact_kmh: 40
+    impact_mph: 24.9
+    risk_2013_pct: 11.3
+  - impact_kmh: 50
+    impact_mph: 31.1
+    risk_2013_pct: 22.4
+  - impact_kmh: 60
+    impact_mph: 37.3
+    risk_2013_pct: 39.8
+  - impact_kmh: 70
+    impact_mph: 43.5
+    risk_2013_pct: 59.8
+  - impact_kmh: 80
+    impact_mph: 49.7
+    risk_2013_pct: 78.9

@@ -4,6 +4,10 @@ description: |
   The vehicle's speed at the moment it strikes another road user. [inference] It is the
   single variable that most determines injury severity for an unprotected road user, and in a
   turning conflict it is bounded by the speed of the turn. [inference]
+  It depends on how far ahead the pedestrian was when the driver could react, not only on
+  travel speed. Under constant braking it equals travel speed whenever the pedestrian is
+  within the reaction distance, v·t, and falls steeply beyond it. [inference] Source:
+  [the impact-speed calculator](../../computed/impact-speed.yml).
 properties:
   measure_family: safety-outcome
   unit: km/h

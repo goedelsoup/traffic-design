@@ -5,6 +5,14 @@ description: |
   [inference] Safe System practice sets about 30 km/h as the impact speed a pedestrian can be
   expected to survive, and fatality risk rises steeply above it. [inference] It is the reason
   vehicle speed at the conflict point, not only conflict frequency, determines outcomes.
+  In distance, with the Manual for Streets' 1.5 s and 4.41 m/s², a car at 30 km/h stops within
+  about 20 m. A car at 50 km/h has not begun to brake by then, so it strikes a pedestrian 20 m
+  ahead at the full 50 km/h. Its impact speed falls to 30 km/h only for a pedestrian more than
+  about 35 m ahead, or about 53 m with AASHTO's 2.5 s and 11.2 ft/s². [inference] Source:
+  [the impact-speed calculator](../../computed/impact-speed.yml). Tefft's 2013 curve puts the risk of death at 50 km/h (31 mph) at about 22%.
+  The tolerance itself, 18.6 mph, lies below the curve's lowest point, 10% at 24.1 mph, so the
+  curve does not give the risk there. [inference] Source:
+  [Tefft](../finding/tefft-impact-speed-fatality-risk.yml), interpolated linearly.
 properties:
   factor_kind: biomechanical
   unit: km/h

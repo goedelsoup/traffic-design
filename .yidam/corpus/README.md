@@ -281,7 +281,7 @@ Sorted by: kind, then alphabetically.
 | [stern-2018-single-vehicle-wave-damping.yml](finding/stern-2018-single-vehicle-wave-damping.yml) | finding | Stern et al. 2018 — controlling one car of 21–22 on a ring cut velocity variability by 50–81% | 6 | 4v / 2i / 0o | 0v / 2i / 0o | 38 |
 | [sugiyama-2008-jam-without-bottleneck.yml](finding/sugiyama-2008-jam-without-bottleneck.yml) | finding | Sugiyama et al. 2008 — 22 cars on a 230 m ring formed a jam with no bottleneck, travelling backward at about 20 km/h | 5 | 5v / 1i / 0o | 0v / 2i / 0o | 34 |
 | [suman-2026-patna-safety-margin.yml](finding/suman-2026-patna-safety-margin.yml) | finding | Suman et al. 2026 — in Patna, pedestrians kept about a second less margin from two-wheelers than from trucks and buses at the same gap | 5 | 10v / 5i / 1o | 0v / 2i / 0o | 52 |
-| [tefft-impact-speed-fatality-risk.yml](finding/tefft-impact-speed-fatality-risk.yml) | finding | Tefft — pedestrian fatality risk by impact speed | 6 | 5v / 2i / 1o | 0v / 1i / 0o | 47 |
+| [tefft-impact-speed-fatality-risk.yml](finding/tefft-impact-speed-fatality-risk.yml) | finding | Tefft — pedestrian fatality risk by impact speed | 6 | 5v / 3i / 1o | 0v / 1i / 0o | 48 |
 | [teschke-2012-cycle-track-injury-risk.yml](finding/teschke-2012-cycle-track-injury-risk.yml) | finding | Teschke et al. 2012 — cycle tracks carried about one ninth the injury risk of major streets with parked cars | 5 | 6v / 2i / 0o | 0v / 1i / 0o | 44 |
 | [teschke-2012-streetcar-track-injury-risk.yml](finding/teschke-2012-streetcar-track-injury-risk.yml) | finding | Teschke et al. 2012 — streetcar or train tracks tripled the odds of cyclist injury | 6 | 4v / 2i / 1o | 0v / 1i / 0o | 41 |
 | [teschke-2016-track-crash-circumstances.yml](finding/teschke-2016-track-crash-circumstances.yml) | finding | Teschke et al. 2016 — 85 % of Toronto cyclists' track crashes were tyres caught in the flangeway | 5 | 10v / 2i / 1o | 0v / 2i / 0o | 47 |
@@ -332,7 +332,7 @@ Sorted by: kind, then alphabetically.
 | [low-speed-bicycle-balance.yml](human-factor/low-speed-bicycle-balance.yml) | human-factor | Low-speed bicycle balance control | 7 | 15v / 11i / 1o | 0v / 1i / 0o | 75 |
 | [night-pedestrian-recognition.yml](human-factor/night-pedestrian-recognition.yml) | human-factor | Night-time recognition of pedestrians by drivers | 14 | 19v / 10i / 1o | 3v / 0i / 0o | 100 |
 | [pedestrian-distraction.yml](human-factor/pedestrian-distraction.yml) | human-factor | Pedestrian distraction (mobile device, music, conversation) | 4 | 6v / 2i / 0o | — | 35 |
-| [pedestrian-impact-tolerance.yml](human-factor/pedestrian-impact-tolerance.yml) | human-factor | Pedestrian impact tolerance | 2 | 0v / 2i / 0o | — | 16 |
+| [pedestrian-impact-tolerance.yml](human-factor/pedestrian-impact-tolerance.yml) | human-factor | Pedestrian impact tolerance | 2 | 0v / 4i / 0o | — | 24 |
 | [perception-reaction-time.yml](human-factor/perception-reaction-time.yml) | human-factor | Perception-reaction time | 9 | 5v / 6i / 1o | — | 62 |
 | [reversing-vehicle-detection.yml](human-factor/reversing-vehicle-detection.yml) | human-factor | Detection of a reversing vehicle | 7 | 6v / 8i / 1o | — | 56 |
 | [short-term-memory-of-scanned-traffic.yml](human-factor/short-term-memory-of-scanned-traffic.yml) | human-factor | Short-term memory of scanned traffic at a junction | 11 | 11v / 7i / 2o | 1v / 1i / 0o | 78 |
@@ -457,7 +457,7 @@ Sorted by: kind, then alphabetically.
 | [cyclist-injury-risk.yml](performance-measure/cyclist-injury-risk.yml) | performance-measure | Cyclist injury risk by route type | 2 | 2v / 1i / 0o | — | 22 |
 | [driver-yielding-rate.yml](performance-measure/driver-yielding-rate.yml) | performance-measure | Driver yielding rate | 3 | 2v / 1i / 0o | 0v / 1i / 0o | 23 |
 | [entry-lane-capacity.yml](performance-measure/entry-lane-capacity.yml) | performance-measure | Entry-lane capacity | 3 | 3v / 1i / 0o | 0v / 1i / 0o | 22 |
-| [impact-speed.yml](performance-measure/impact-speed.yml) | performance-measure | Impact speed | 2 | 0v / 2i / 0o | — | 15 |
+| [impact-speed.yml](performance-measure/impact-speed.yml) | performance-measure | Impact speed | 2 | 0v / 3i / 0o | — | 19 |
 | [intersection-crash-frequency.yml](performance-measure/intersection-crash-frequency.yml) | performance-measure | Intersection crash frequency | 3 | 2v / 2i / 0o | 0v / 1i / 0o | 25 |
 | [lane-throughput.yml](performance-measure/lane-throughput.yml) | performance-measure | Lane throughput (flow rate) | 7 | 6v / 0i / 0o | — | 40 |
 | [lateral-passing-clearance.yml](performance-measure/lateral-passing-clearance.yml) | performance-measure | Lateral passing clearance | 6 | 8v / 7i / 0o | 1v / 0i / 0o | 51 |
@@ -512,7 +512,7 @@ Sorted by: kind, then alphabetically.
 | [patna-midblock-mixed-traffic-crossing.yml](scenario/patna-midblock-mixed-traffic-crossing.yml) | scenario | Unsignalized mid-block crossing of a six-lane arterial in Indian mixed traffic | 6 | 6v / 11i / 2o | 0v / 1i / 0o | 59 |
 | [puffin-crossing-at-school-dismissal.yml](scenario/puffin-crossing-at-school-dismissal.yml) | scenario | A Puffin crossing outside a primary school at dismissal | 9 | 13v / 10i / 4o | — | 91 |
 | [quiet-electric-car-in-a-low-traffic-neighbourhood.yml](scenario/quiet-electric-car-in-a-low-traffic-neighbourhood.yml) | scenario | Quiet electric car in a low-traffic neighbourhood | 9 | 5v / 7i / 1o | 0v / 2i / 0o | 57 |
-| [school-zone-camera-crossing.yml](scenario/school-zone-camera-crossing.yml) | scenario | Uncontrolled crossing on a school-zone street with a speed camera | 7 | 6v / 7i / 3o | — | 55 |
+| [school-zone-camera-crossing.yml](scenario/school-zone-camera-crossing.yml) | scenario | Uncontrolled crossing on a school-zone street with a speed camera | 7 | 6v / 8i / 3o | — | 58 |
 | [signalised-crossing-outside-a-hospital.yml](scenario/signalised-crossing-outside-a-hospital.yml) | scenario | A four-lane signalised crossing outside a hospital | 11 | 5v / 15i / 2o | 1v / 0i / 0o | 84 |
 | [signalized-intersection-evening-peak.yml](scenario/signalized-intersection-evening-peak.yml) | scenario | Signalized intersection in the evening peak after dark | 10 | 1v / 3i / 2o | — | 45 |
 | [snowy-commuter-footway.yml](scenario/snowy-commuter-footway.yml) | scenario | A city-centre footway through a Nordic winter | 6 | 10v / 6i / 3o | — | 54 |
