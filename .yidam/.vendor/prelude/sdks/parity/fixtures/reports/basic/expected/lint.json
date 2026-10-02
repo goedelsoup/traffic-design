@@ -417,7 +417,15 @@
       "id": "catalog-location-malformed",
       "title": "Catalog location missing or mistyped",
       "severity": "warn",
-      "rationale": "A `location` is a list of typed places. The type decides whether a reader is offered a link, so a value whose shape contradicts its type renders wrongly; and where an entry has several locations, the description is the only thing distinguishing them.",
+      "rationale": "A `location` is a list of typed places. The type decides whether a reader is offered a link, so a value whose shape contradicts its type renders wrongly; and where an entry has several locations, the description is the only thing distinguishing them. An `identifier` names a source by what it is rather than where it is, as `scheme:local-id` — `doi:10.1167/tvst.8.5.14` — and one kind serves every scheme so that the set of kinds stays closed.",
+      "escalation_eligible": false,
+      "violations": []
+    },
+    {
+      "id": "catalog-type-unknown",
+      "title": "Catalog type outside the closed set",
+      "severity": "warn",
+      "rationale": "A catalog `type` says what form a source takes, and the set is closed so that a reader and the schema agree on what each word means. A word outside it is reported rather than mapped: `primary` says what standing a source has, and a primary source can be a statute, a dataset or a report, so only someone who read it can choose.",
       "escalation_eligible": false,
       "violations": []
     },
@@ -851,6 +859,14 @@
       "title": "A disclosure decision is this repository's own rule",
       "severity": "info",
       "rationale": "A policy in `.yidam/policy/` supersedes the default `yidam` carries, and may permit what the default refused — that is the authoritative model RFC-0024 settled on, and a repository is entitled to use it. This check does not object to that. It exists so that the choice cannot be made quietly: a guard loosened in a file nobody reads is the shape `.yidam/private-paths` was built to end, where access control looked enforced and was not. Record why in `.yidam/decisions/`, and use `yidam policy test` to see exactly which inherited expectations your rule changed.",
+      "escalation_eligible": false,
+      "violations": []
+    },
+    {
+      "id": "skill-status-unstated",
+      "title": "A domain skill that does not say whether it is built",
+      "severity": "info",
+      "rationale": "A skill's frontmatter says `status: built` when an agent can follow it and `status: stub` when it only names a procedure nobody has written. `yidam skills-index` counts the three answers so the registry does not read as more capability than it holds, and it counts a skill that says neither as `unstated` — never as built, because reading silence as capability is the flattering direction. Info, not a gate: an unstated skill is not wrong, only unreported, and every skill written before the field existed is one. A value that is neither word is reported here too, since the index can only print it back.",
       "escalation_eligible": false,
       "violations": []
     },

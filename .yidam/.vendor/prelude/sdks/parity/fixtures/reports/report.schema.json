@@ -336,7 +336,7 @@
     },
     "passed": {
       "type": "boolean",
-      "description": "`graph-check`, `regen --check`, `index-verify` and `doctor`. The gate verdict. A consumer MUST NOT recompute it. On `due` it is true unless `--strict` was passed and a clock is due \u2014 being owed is not a failure, and this field is here so a consumer does not infer one. On `cycle` it is true unless `--strict` was passed and something is owed OR blocking."
+      "description": "`graph-check`, `regen --check`, `index-verify`, `doctor` and `source check`. The gate verdict. A consumer MUST NOT recompute it. On `due` it is true unless `--strict` was passed and a clock is due \u2014 being owed is not a failure, and this field is here so a consumer does not infer one. On `cycle` it is true unless `--strict` was passed and something is owed OR blocking."
     },
     "failed": {
       "type": "integer",
@@ -914,6 +914,39 @@
                       "description": "The extractor and version that took the reading, so a person can reproduce it. Never re-run to check one."
                     }
                   }
+                },
+                "readings": {
+                  "type": [
+                    "array",
+                    "null"
+                  ],
+                  "description": "Derived readings of these bytes (RFC-0048 \u00a76, #1318): `text` generalised. A PDF's text reading is one, a source pack's `extract` transform writes others. Null where none was recorded under this key; an entry written before #1318 records its reading under `text` instead.",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "sha256": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "Content address of the reading, 64 lowercase hex."
+                      },
+                      "media_type": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "What the reading is: `text/plain` for a text reading, which a quotation is compared with."
+                      },
+                      "by": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "What took the reading: `<crate> <version>` for an extractor, `<pack>@<version>/<transform>@sha256:<hash>` for a source pack's transform. Never re-run to check one."
+                      }
+                    }
+                  }
                 }
               }
             }
@@ -1032,7 +1065,7 @@
           },
           "nearest": {
             "type": "object",
-            "description": "A declared name this one shares a root with, when the vocabulary holds one. A LEAD AND NEVER A VERDICT: two names sharing a four-character prefix is a fact about two strings, arrived at without a model, and the finding exists whether or not a candidate was found \u2014 so a consumer must not render this as a confidence, a score, or a proposed fix. Absent when nothing shares a root.",
+            "description": "A declared name this one shares a root with, when the vocabulary holds one. A LEAD AND NEVER A VERDICT: two names sharing a five-character prefix is a fact about two strings, arrived at without a model, and the finding exists whether or not a candidate was found \u2014 so a consumer must not render this as a confidence, a score, or a proposed fix. Absent when nothing shares a root.",
             "required": [
               "name",
               "shared"
@@ -2428,7 +2461,7 @@
     },
     "extracted": {
       "type": "array",
-      "description": "`catalog-extract` only. One row per catalog entry recording a PDF that has no text reading yet; an entry with none is absent. NOT `entries`, which this contract already gives to `log`'s commits. `read` is what was read and recorded, `skipped` is a PDF that was not, with the reason.",
+      "description": "`catalog-extract` only. One row per catalog entry recording an artifact with a reading still to take — a PDF with no text reading, or an artifact whose source pack declares an `extract` transform it has not been read by (#1318); an entry with none is absent. NOT `entries`, which this contract already gives to `log`'s commits. `read` is what was read and recorded, `skipped` is an artifact that was not, with the reason.",
       "items": {
         "type": "object",
         "required": [
@@ -2467,7 +2500,7 @@
                 },
                 "extractor": {
                   "type": "string",
-                  "description": "The extractor and version that took the reading, as recorded."
+                  "description": "What took the reading, as its record's `by` says it: the extractor and version, or a source pack's transform as `<pack>@<version>/<transform>@sha256:<hash>`."
                 },
                 "bytes": {
                   "type": [
@@ -2481,7 +2514,7 @@
           },
           "skipped": {
             "type": "array",
-            "description": "PDFs this run did not read: not in this machine's cache, corrupt there, unreadable by the extractor, or read as no text at all, which is what a scanned page gives.",
+            "description": "Artifacts this run did not read: not in this machine's cache, corrupt there, unreadable by the extractor or transform, read as no text at all (which is what a scanned page gives), or asking for a transform this build does not run.",
             "items": {
               "type": "object",
               "required": [
@@ -3095,6 +3128,74 @@
         }
       }
     },
+    "fold": {
+      "type": "object",
+      "description": "`record --fold` only (#1018). What one fold counted from `.yidam/record/calls.jsonl` into the tracked `.yidam/consumption.json`, and the `refresh:` commit that holds it. The file is never truncated: `from` and `to` are the bytes this fold counted, and a line past `to` is the next fold's.",
+      "required": [
+        "record",
+        "path",
+        "calls",
+        "unreadable",
+        "from",
+        "to",
+        "commit",
+        "total"
+      ],
+      "properties": {
+        "record": {
+          "type": "string",
+          "description": "The file folded from, always `.yidam/record/calls.jsonl`."
+        },
+        "path": {
+          "type": "string",
+          "description": "The tracked file folded into, always `.yidam/consumption.json`."
+        },
+        "calls": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Calls this fold counted. Zero when there was nothing new."
+        },
+        "unreadable": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Lines this fold counted as unreadable."
+        },
+        "from": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The first byte of the file this fold counted."
+        },
+        "to": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "One past the last byte this fold counted: the end of the last complete line it read. Equal to `from` when nothing was counted."
+        },
+        "commit": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "description": "The `refresh:` commit this fold authored, or null when there was nothing new to fold.",
+          "required": [
+            "sha",
+            "subject"
+          ],
+          "properties": {
+            "sha": {
+              "type": "string"
+            },
+            "subject": {
+              "type": "string"
+            }
+          }
+        },
+        "total": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Calls counted in the history after this fold, every fold together."
+        }
+      }
+    },
     "consumption": {
       "type": "object",
       "description": "`record` only (#1019). What `serve --mcp` was asked, read from `.yidam/record/calls.jsonl` \u2014 the file `[serve] record` makes a server append one line per `tools/call` to. `declared` and `present` are two fields and not one because an absent file and an empty one are different findings: the first says nothing was recorded, the second that a server kept the record and was asked nothing. A consumer MUST NOT read `calls: 0` with `present: false` as a corpus nobody read.",
@@ -3103,6 +3204,7 @@
         "declared",
         "present",
         "calls",
+        "folded",
         "unreadable",
         "commits",
         "first_at",
@@ -3111,7 +3213,8 @@
         "empty_questions",
         "errors",
         "tools",
-        "never_called"
+        "never_called",
+        "reach"
       ],
       "properties": {
         "path": {
@@ -3129,7 +3232,12 @@
         "calls": {
           "type": "integer",
           "minimum": 0,
-          "description": "Lines read as calls. Excludes `unreadable`."
+          "description": "Lines read as calls. Excludes `unreadable`. Counts the committed fold and the file past it together (#1018)."
+        },
+        "folded": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "How many of `calls` were read from `.yidam/consumption.json`, the tally `record --fold` commits (#1018), rather than from the file. Zero in a corpus that has never folded. With `present: false` and a nonzero value, the file is gone and the history still says what it held."
         },
         "unreadable": {
           "type": "integer",
@@ -3238,6 +3346,392 @@
             "type": "string"
           },
           "description": "Tools the MCP contract carries that no line names, in the contract's order. Every tier is listed, including ones this corpus does not back."
+        },
+        "reach": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "description": "Which of this corpus's nodes `retrieve` has returned, from the `node_ids` record lines carry (#1020) \u2014 the consumption side of `lint`'s uncited check. NULL when no answered `retrieve` line carries `node_ids`: an older writer recorded a row count, and the complement of a count is not computable. A consumer MUST NOT read null as every node unreached.",
+          "required": [
+            "nodes",
+            "returned",
+            "unreached",
+            "calls",
+            "unrecorded"
+          ],
+          "properties": {
+            "nodes": {
+              "type": "integer",
+              "minimum": 0,
+              "description": "This corpus's own nodes at the working tree. A dependency's are not counted."
+            },
+            "returned": {
+              "type": "integer",
+              "minimum": 0,
+              "description": "How many of `nodes` some recorded `retrieve` returned."
+            },
+            "unreached": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "`nodes` no recorded `retrieve` returned, sorted by id."
+            },
+            "calls": {
+              "type": "integer",
+              "minimum": 0,
+              "description": "Answered `retrieve` calls whose line names the nodes it returned."
+            },
+            "unrecorded": {
+              "type": "integer",
+              "minimum": 0,
+              "description": "Answered `retrieve` calls whose line does not, from an older writer. They are in no count here, so a nonzero value means `unreached` may list a node one of them returned."
+            }
+          }
+        }
+      }
+    },
+    "corpus": {
+      "type": "string",
+      "description": "`cluster status` only. The corpus slug whose runs are reported: the `yidam.dev/corpus` label, and the `CronWorkflow` named `yidam-<corpus>`."
+    },
+    "runs": {
+      "type": "array",
+      "description": "`cluster status` only. The corpus's recent runs, newest first, read from the records Argo keeps on each `Workflow` — never from a log. Operational status: nothing here is committed (#1236).",
+      "items": {
+        "type": "object",
+        "required": [
+          "workflow",
+          "phase",
+          "admission",
+          "steps",
+          "gathers"
+        ],
+        "properties": {
+          "workflow": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The `Workflow`'s name. Null for a run Argo has deleted, seen only through its `CronWorkflow`'s last scheduled time."
+          },
+          "phase": {
+            "type": "string",
+            "description": "Argo's phase for the run, or `unknown`."
+          },
+          "scheduled": {
+            "type": "string",
+            "description": "The cron tick the run was created for. Absent for a run created any other way."
+          },
+          "started": {
+            "type": "string",
+            "description": "When Argo started the run."
+          },
+          "finished": {
+            "type": "string",
+            "description": "When Argo finished the run."
+          },
+          "unknown": {
+            "type": "string",
+            "description": "Why nothing below the run is known: its `Workflow` is gone, or its node status was offloaded."
+          },
+          "admission": {
+            "type": "object",
+            "required": [
+              "state",
+              "because",
+              "owed",
+              "stale"
+            ],
+            "properties": {
+              "state": {
+                "enum": [
+                  "admitted",
+                  "not-admitted",
+                  "not-asked",
+                  "running",
+                  "unknown"
+                ],
+                "description": "`not-asked` is a one-shot `Workflow`, which has no `admit` task."
+              },
+              "because": {
+                "type": "string",
+                "description": "The admission record's own reason, or why there is none."
+              },
+              "owed": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "description": "The `due` clocks that were owed, by id."
+              },
+              "stale": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "description": "The steps whose receipt did not match the tip."
+              },
+              "open_proposals": {
+                "type": "integer",
+                "description": "The `propose/*` branches open when admission ran."
+              },
+              "max_open_proposals": {
+                "type": "integer",
+                "description": "`[cluster] max_open_proposals`, when declared."
+              }
+            }
+          },
+          "steps": {
+            "type": "array",
+            "description": "In the order the workflow runs them.",
+            "items": {
+              "type": "object",
+              "required": [
+                "step",
+                "outcome"
+              ],
+              "properties": {
+                "step": {
+                  "type": "string",
+                  "description": "The capability."
+                },
+                "outcome": {
+                  "enum": [
+                    "landed",
+                    "proposed",
+                    "fresh",
+                    "unchanged",
+                    "refused",
+                    "failed",
+                    "running",
+                    "not-reached",
+                    "unknown"
+                  ],
+                  "description": "What became of it. `landed` is an operational commit on the branch and `proposed` an epistemic one on `propose/*`; `fresh` and `unchanged` landed nothing because there was nothing to land; `refused` is the lander declining, with its reason; `failed` is a pod that failed without a record; `unknown` is a node whose record is missing, never a guess."
+                },
+                "target": {
+                  "type": "string",
+                  "description": "The ref the commit landed on, `main` or `propose/<pin>`."
+                },
+                "commit": {
+                  "type": "string",
+                  "description": "The sha that landed. Absent when the ref already held the result."
+                },
+                "still_open": {
+                  "type": "boolean",
+                  "description": "For a proposal, whether its branch is still on the remote. Absent when the refs were not read."
+                },
+                "reason": {
+                  "type": "string",
+                  "description": "The lander's refusal, or what is missing for an outcome that is `failed` or `unknown`."
+                }
+              }
+            }
+          },
+          "gathers": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "gather",
+                "outcome",
+                "peers"
+              ],
+              "properties": {
+                "gather": {
+                  "type": "string",
+                  "description": "The gather, by name."
+                },
+                "step": {
+                  "type": "string",
+                  "description": "The gather's landing, as its step record names it: `gather/<name>`."
+                },
+                "outcome": {
+                  "enum": [
+                    "landed",
+                    "proposed",
+                    "fresh",
+                    "unchanged",
+                    "refused",
+                    "failed",
+                    "running",
+                    "not-reached",
+                    "unknown"
+                  ],
+                  "description": "What became of it. `landed` is an operational commit on the branch and `proposed` an epistemic one on `propose/*`; `fresh` and `unchanged` landed nothing because there was nothing to land; `refused` is the lander declining, with its reason; `failed` is a pod that failed without a record; `unknown` is a node whose record is missing, never a guess."
+                },
+                "target": {
+                  "type": "string",
+                  "description": "The ref the commit landed on, `main` or `propose/<pin>`."
+                },
+                "commit": {
+                  "type": "string",
+                  "description": "The sha that landed. Absent when the ref already held the result."
+                },
+                "still_open": {
+                  "type": "boolean",
+                  "description": "For a proposal, whether its branch is still on the remote. Absent when the refs were not read."
+                },
+                "reason": {
+                  "type": "string",
+                  "description": "The lander's refusal, or what is missing for an outcome that is `failed` or `unknown`."
+                },
+                "peers": {
+                  "type": "array",
+                  "description": "Every peer the survey decided on or an asker answered for, by name.",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "peer",
+                      "outcome"
+                    ],
+                    "properties": {
+                      "peer": {
+                        "type": "string",
+                        "description": "The peer package."
+                      },
+                      "outcome": {
+                        "type": "string",
+                        "description": "`gather`'s own outcome word, or `unknown` for an asker that left no record."
+                      },
+                      "reason": {
+                        "type": "string",
+                        "description": "Why, when the survey or the missing record gives one."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "refs": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "`cluster status` only. The branch and the proposal branches on the remote, by `ls-remote`. Null when no `--remote` was given and `[cluster] remote` is unset.",
+      "required": [
+        "remote",
+        "branch",
+        "tip",
+        "proposals"
+      ],
+      "properties": {
+        "remote": {
+          "type": "string",
+          "description": "The remote read."
+        },
+        "branch": {
+          "type": "string",
+          "description": "The branch runs land on."
+        },
+        "tip": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "The branch's tip. Null when it is not on the remote or the remote could not be read."
+        },
+        "proposals": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Every `propose/*` branch, without `refs/heads/`."
+        },
+        "unread": {
+          "type": "string",
+          "description": "Why the remote could not be read. The runs are reported regardless."
+        }
+      }
+    },
+    "packs": {
+      "type": "array",
+      "description": "`source check` only. Every source pack the repository holds, authored packs first, each sorted by name (RFC-0048). A vendored pack an authored one of the same name replaces is listed, with `shadowed`, and is not enabled.",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "version",
+          "origin",
+          "path",
+          "schemes",
+          "fixtures",
+          "shadowed"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "The pack's directory name."
+          },
+          "version": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "`[pack].version` as written. Null when the manifest did not parse."
+          },
+          "origin": {
+            "enum": [
+              "authored",
+              "vendored"
+            ],
+            "description": "`authored` is under `.yidam/sources/`; `vendored` is under `.yidam/.vendor/sources/`, copied by `yidam-vendor-update` from a `prelude_sources` pin."
+          },
+          "path": {
+            "type": "string",
+            "description": "The pack directory, relative to the repository root."
+          },
+          "schemes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "The schemes the manifest declares, sorted. Empty when it did not parse."
+          },
+          "fixtures": {
+            "type": "integer",
+            "description": "Entries in the manifest's `[fixtures]` table."
+          },
+          "shadowed": {
+            "type": "boolean",
+            "description": "A vendored pack an authored pack of the same name replaces."
+          }
+        }
+      }
+    },
+    "pack_findings": {
+      "type": "array",
+      "description": "`source check` only. What is wrong with a pack or a `prelude_sources` pin. Not `findings`, which is `check-diff`'s shape. Any `error` fails the check; `passed` is the verdict, and a consumer MUST NOT recompute it from this list.",
+      "items": {
+        "type": "object",
+        "required": [
+          "severity",
+          "pack",
+          "path",
+          "message"
+        ],
+        "properties": {
+          "severity": {
+            "$ref": "#/$defs/severity",
+            "description": "`error` fails the check. `info` does not, and is said for a vendored pack an authored one shadows. Never `warn`."
+          },
+          "pack": {
+            "type": "string",
+            "description": "The pack, or the pin, the finding is about."
+          },
+          "path": {
+            "type": "string",
+            "description": "The file to open, relative to the repository root."
+          },
+          "message": {
+            "type": "string"
+          }
         }
       }
     }
