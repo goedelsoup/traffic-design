@@ -181,11 +181,12 @@ Sorted by: kind, then alphabetically.
 | [mutcd-2009-pedestrian-volume-signal-warrant.yml](design-standard/mutcd-2009-pedestrian-volume-signal-warrant.yml) | design-standard | MUTCD 2009 pedestrian volume signal warrant (Warrant 4) | 6 | 12v / 5i / 1o | 1v / 0i / 0o | 57 |
 | [mutcd-2009-yellow-change-interval.yml](design-standard/mutcd-2009-yellow-change-interval.yml) | design-standard | MUTCD 2009 — yellow change and red clearance intervals | 4 | 11v / 2i / 1o | 1v / 0i / 0o | 45 |
 | [mutcd-leading-pedestrian-interval.yml](design-standard/mutcd-leading-pedestrian-interval.yml) | design-standard | MUTCD leading pedestrian interval | 6 | 1v / 1i / 0o | 0v / 1i / 0o | 33 |
-| [mutcd-pedestrian-walking-speed.yml](design-standard/mutcd-pedestrian-walking-speed.yml) | design-standard | MUTCD pedestrian clearance walking speed | 7 | 5v / 2i / 0o | — | 43 |
+| [mutcd-pedestrian-walking-speed.yml](design-standard/mutcd-pedestrian-walking-speed.yml) | design-standard | MUTCD pedestrian clearance walking speed | 9 | 5v / 2i / 0o | 1v / 1i / 0o | 50 |
 | [mutcd-speed-zone-85th-percentile-rule.yml](design-standard/mutcd-speed-zone-85th-percentile-rule.yml) | design-standard | MUTCD speed zones and the 85th-percentile rule, 2009 and 11th editions | 7 | 15v / 6i / 1o | — | 62 |
 | [mutcd-temporary-pedestrian-route.yml](design-standard/mutcd-temporary-pedestrian-route.yml) | design-standard | MUTCD temporary pedestrian route past a work zone | 8 | 14v / 5i / 2o | 0v / 3i / 0o | 66 |
 | [nchrp-1043-maximum-entering-design-speed.yml](design-standard/nchrp-1043-maximum-entering-design-speed.yml) | design-standard | NCHRP 1043 maximum entering design speed | 4 | 2v / 1i / 0o | — | 25 |
 | [sa-dpti-scramble-crossing.yml](design-standard/sa-dpti-scramble-crossing.yml) | design-standard | South Australia DPTI conditions for scramble pedestrian crossings | 5 | 11v / 2i / 1o | — | 47 |
+| [tsm-6-pedestrian-clearance-period.yml](design-standard/tsm-6-pedestrian-clearance-period.yml) | design-standard | Traffic Signs Manual pedestrian clearance period | 9 | 7v / 3i / 1o | 5v / 2i / 0o | 65 |
 | [wales-20mph-restricted-roads-default.yml](design-standard/wales-20mph-restricted-roads-default.yml) | design-standard | Wales 20 mph default limit on restricted roads | 5 | 5v / 3i / 1o | 1v / 1i / 0o | 38 |
 | [bus-stop-bypass.yml](facility/bus-stop-bypass.yml) | facility | Bus stop bypass | 10 | 15v / 7i / 1o | — | 69 |
 | [diverging-diamond-interchange.yml](facility/diverging-diamond-interchange.yml) | facility | Diverging diamond interchange | 10 | 18v / 5i / 2o | 2v / 2i / 0o | 78 |
