@@ -51,6 +51,19 @@ description: |
   vehicles. [verified] Source: the catalog entry's defects. Whether the margin a turner
   leaves predicts crashes is [open] in this corpus. So is how much a conversion to protected
   phasing, or a lower approach speed, cuts this collision in Great Britain.
+
+  **Removing the crossing by geometry.** At six Missouri interchanges converted from
+  conventional diamonds to the
+  [diverging diamond](../facility/diverging-diamond-interchange.yml), this collision had
+  been the leading ramp-terminal type. "34.3% of ramp terminal-related fatal and injury
+  crashes occurred due to collisions between the crossing left turn from inside the crossroad
+  and the oncoming through traffic." [verified] After conversion, "the DDI completely
+  eliminated this crash type". [verified] Source:
+  [Edara et al. 2015](../../catalog/edara-2015-diverging-diamond-safety-missouri.md) §3.2.
+  Rear-end, sideswipe and loss-of-control crashes rose in its place, none of them severe.
+  [verified] Source: same. Like a roundabout, the design removes the crossing by geometry,
+  where protected phasing only separates it in time. [inference] It
+  needs a grade-separated crossing and the room for two crossovers. [inference]
 properties:
   interaction_type: crossing
   is_conflict: depends
@@ -72,9 +85,15 @@ links:
     relationship: related-to
   - target: ../maneuver/u-turn.yml
     relationship: related-to
+  - target: ../facility/diverging-diamond-interchange.yml
+    relationship: related-to
+    claim_tag: verified
+    source: edara-2015-diverging-diamond-safety-missouri
   - target: ../../catalog/dft-stats19-2021-2025-far-side-turn-opposing.md
     relationship: cites
   - target: ../../catalog/wang-2017-ltap-od-naturalistic-conflicts.md
+    relationship: cites
+  - target: ../../catalog/edara-2015-diverging-diamond-safety-missouri.md
     relationship: cites
   - target: ../interaction.ont.yml
     relationship: instance-of
