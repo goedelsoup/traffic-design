@@ -52,5 +52,9 @@ links:
     relationship: cites
   - target: ../../catalog/fhwa-hop-08-024-signal-timing-manual.md
     relationship: cites
+  - target: pedestrian-change-interval.yml
+    relationship: related-to
+    claim_tag: verified
+    source: mutcd-11th-2023
   - target: ../design-parameter.ont.yml
     relationship: instance-of
