@@ -1,7 +1,7 @@
 ---
 name: "Tainter (2018) — All-Red Clearance Intervals for Use in the Left-Turn Application of Flashing Yellow Arrows (MS thesis, UMass Amherst)"
 description: "Master's thesis: an online survey of drivers predicting the next display in protected/permissive left-turn sequences with a circular green or a flashing yellow arrow, a follow-up survey on the red clearance between the protected and permissive turn, and radar trajectories with video at three signalised junctions in western Massachusetts. Read in full."
-type: thesis
+type: report
 obtained: true
 retrieved: 2026-10-01
 location:
