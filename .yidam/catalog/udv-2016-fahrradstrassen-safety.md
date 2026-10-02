@@ -131,6 +131,9 @@ results chapters were not read beyond the summary and abstract.
 - **Contraflow turning crashes.** The English abstract says turning-into/crossing crashes
   "accounted for over 70 percent" of contraflow-cyclist crashes at intersections (p. 20); the
   German summary gives 57% (p. 15). The denominators may differ; the chapter was not read.
+- **How many problematic one-way streets.** The abstract counts "25 of these one-way streets"
+  rated problematic (p. 20) but analyses crashes on "31 one-way streets with contra-flow
+  cycling that were mentioned by the municipalities as being problematic" (p. 17).
 - **"Safe" without exposure.** No crash rate per cyclist or per kilometre was computed; the
   report says a rate comparison was "nicht möglich" (p. 86). Its conclusion that the bicycle
   street "ein sicheres Infrastrukturelement ist" rests on low crash counts per street, not on
