@@ -68,7 +68,7 @@ Sorted by: kind, then alphabetically.
 | [snow-and-ice-on-footways.yml](context/snow-and-ice-on-footways.yml) | context | Snow and ice on footways | 5 | 10v / 5i / 3o | 1v / 0i / 0o | 52 |
 | [traffic-signal-outage.yml](context/traffic-signal-outage.yml) | context | Traffic signal outage | 11 | 9v / 8i / 3o | 0v / 2i / 0o | 66 |
 | [wet-surface.yml](context/wet-surface.yml) | context | Wet riding surface | 5 | 6v / 1i / 2o | — | 35 |
-| [accessible-pedestrian-signal.yml](control-device/accessible-pedestrian-signal.yml) | control-device | Accessible pedestrian signal | 6 | 20v / 5i / 1o | 0v / 1i / 0o | 87 |
+| [accessible-pedestrian-signal.yml](control-device/accessible-pedestrian-signal.yml) | control-device | Accessible pedestrian signal | 7 | 28v / 7i / 1o | 0v / 1i / 0o | 109 |
 | [advanced-stop-line-for-two-wheelers.yml](control-device/advanced-stop-line-for-two-wheelers.yml) | control-device | Advanced stop line for motorized two-wheelers | 6 | 8v / 6i / 3o | 0v / 1i / 0o | 57 |
 | [belisha-beacon.yml](control-device/belisha-beacon.yml) | control-device | Belisha beacon (flashing yellow globe at a Zebra crossing) | 7 | 8v / 8i / 1o | 0v / 1i / 0o | 58 |
 | [blister-tactile-paving.yml](control-device/blister-tactile-paving.yml) | control-device | Blister tactile paving | 4 | 9v / 5i / 2o | 0v / 1i / 0o | 55 |
