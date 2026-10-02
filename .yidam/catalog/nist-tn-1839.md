@@ -1,6 +1,6 @@
 ---
 name: Kuligowski et al. 2015 — Movement on Stairs During Building Evacuations (NIST Technical Note 1839)
-description: "Fire-drill stair descent in 14 US buildings, 30 stairs and 5244 people: overall speeds, landing densities, flow correlations with stair population and travel distance, and a stair-width non-result; the abstract, Chapters 4–6 and the flow analysis of Section 5.3 read."
+description: "Fire-drill stair descent in 14 US buildings, 30 stairs and 5244 people: overall speeds, landing densities, flow correlations with stair population and travel distance, and a stair-width non-result; the abstract, Chapters 4–6, the flow analysis of Section 5.3, Section 3.3's travel distance and Appendix D's Figure D-6 read."
 type: report
 obtained: true
 retrieved: 2026-09-30
@@ -87,5 +87,31 @@ Page numbers below are the printed page numbers.
   evacuations, additional research on the similarities or differences between these
   evacuations and real fire emergencies is needed to place the results in context."
 
+- **p.86, eq. (17), derivation** (read 2026-10-02): "Defining the population per floor as Pf
+  and the distance traveled as Df, then the total population and exit distance are N*Pf and
+  N*Df, respectively, where N is the number of floors. Substituting into Eq (16), the flow at
+  the exit is equal to a constant times the ratio of the Pf and Df. The exit time for the
+  middle 90 % is then equal to the total population over the mean flow", T_N = NPf / Fave =
+  2.4 N Pf^(2/3) Df^(1/3), "where TN is the total time it takes the middle 90 % to exit."
+- **p.75, eq. (6)–(7)**: "Favg is the mean flow of occupants down the stairs"; eq. (7) is
+  attributed to "the SFPE Handbook [59]", which p.36 names as "Gwynne and Rosenbaum [59]". No
+  unit for Favg is given, and nothing ties eq. (7) to a flow per unit width. On p.13: "flow is
+  sometimes reported as the number of people past a point in the building, per unit time per
+  unit width of the component (referred to as specific flow)."
+- **Section 3.3** (p.45): landing and tread paths "would allow the travel distance for an
+  average building floor to range from approximately 9 m to 10.5 m."
+- **Appendix D, Figure D-6** (p.D-8): Model 2's x-axis is labelled "Max Exit Distance (m)",
+  0–700, with "Bayesian Power Law y = 2.2 x^-0.32", Table 11's Model 2. This axis label is the
+  only place found that gives Dexit's unit, metres.
+
 Not read: Chapter 2's literature review beyond the tables, Section 5.4's point-process model
-in detail, and Appendices A–D, including the unit of Dexit.
+in detail, Appendices A–C, and the reference list's entry for [59].
+
+## Defects
+
+- **Eq. (17) counts everyone.** Fave is defined over the middle 90 % (eq. 8, P5-95/(t95 − t5)),
+  but eq. (17) divides the whole population N·Pf by it and calls the result the middle 90 %'s
+  exit time. The coefficient 2.4 is 1/0.42; the middle 90 % would give 0.9/0.42, about 2.1. The
+  report does not remark on it.
+- **Units left to a figure.** Dexit's unit appears only on an appendix axis; Favg's in eq. (7)
+  appears nowhere.

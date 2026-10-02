@@ -25,8 +25,37 @@ description: |
   [inference]
   The clearance interval inherits the pedestrian signal timing of Chapter 4E, which "should" use
   3.5 ft/s. [inference] See [the walking-speed standard](mutcd-pedestrian-walking-speed.yml).
-  This edition is superseded by the 11th; the 11th edition's beacon chapter was not read, so
-  what changed is [open].
+  **What the current edition says.** In the 11th edition with Revision 1 the beacon is Chapter
+  4J. [verified] Source: [MUTCD 11th edition with Revision 1](../../catalog/mutcd-11th-r1-2025.md)
+  §4J.01–4J.03, pp. 727–730.
+  - The option to use one, the marked-crosswalk Standard and the two speed-banded curves
+    carry over. Figures 4J-1 and 4J-2 label crosswalk lengths of 34, 50, 72 and 100 ft, with
+    a floor of 20 pedestrians an hour. [verified] Source: §4J.01 ¶02–07.
+  - New Options let the pedestrian criteria be cut by up to half where the 15th-percentile
+    crossing speed is below 3.5 ft/s, and let the volume test be applied per direction across
+    a median wide enough to wait on. [verified] Source: §4J.01 ¶09–10.
+  - The 100 ft side-street Guidance is gone, and no paragraph of Chapter 4J sets a distance
+    from side streets. [verified] Instead, a beacon "at or immediately adjacent to an
+    intersection with a minor street" requires "a STOP sign ... for each minor-street
+    approach" (Standard). [verified] Source: §4J.02 ¶03E, p. 728. So the current edition admits
+    the beacon at the side-street setting the Tucson HAWKs were measured in, on condition that
+    the side street is under STOP control. [inference] Whether the Tucson side streets were
+    STOP-controlled was not read. [open]
+  - What 2009 called the clearance interval is now the "pedestrian change interval".
+    [verified] Source: §4J.03 ¶02.
+  - Options now allow a steady red clearance interval after the steady yellow, and a short
+    flashing-red buffer interval after the pedestrian change interval. [verified] Source:
+    §4J.03 ¶12–13.
+  - The flashing yellow "should not vary on a cycle-by-cycle basis", and the beacon may stay
+    dark until a minimum dark time has passed. [verified] Source: §4J.03 ¶06–08.
+  - In flashing mode it shows flashing yellow to the major street. [verified] Source:
+    §4J.03 ¶15.
+  - Bicycle signal faces "shall not be used". [verified] Source: §4J.02 ¶14.
+  - Revision 1 adds an R10-23a "STOP ON RED—YIELD ON FLASHING RED AFTER STOP" sign as an
+    alternative to R10-23. That spells out what the alternating flashing red asks of a driver.
+    [verified] Source: §4J.02 ¶08, p. 729, marked Rev. 1.
+
+  The rest of this node describes the 2009 text, which the properties name.
 properties:
   document: Manual on Uniform Traffic Control Devices, 2009 edition
   clause: Chapter 4F, Sections 4F.01–4F.03
@@ -42,6 +71,8 @@ links:
   - target: ../jurisdiction/united-states.yml
     relationship: applies-in
   - target: ../../catalog/mutcd-2009.md
+    relationship: cites
+  - target: ../../catalog/mutcd-11th-r1-2025.md
     relationship: cites
   - target: ../../catalog/fitzpatrick-park-2010.md
     relationship: cites
