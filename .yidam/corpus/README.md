@@ -38,7 +38,7 @@ Sorted by: kind, then alphabetically.
 | [pedestrian-gap-acceptance.yml](behavior/pedestrian-gap-acceptance.yml) | behavior | Pedestrian gap acceptance at an uncontrolled crossing | 8 | 8v / 6i / 0o | — | 56 |
 | [pedestrian-red-light-crossing.yml](behavior/pedestrian-red-light-crossing.yml) | behavior | Pedestrian crossing against the signal | 5 | 9v / 4i / 2o | 2v / 0i / 0o | 49 |
 | [pedestrian-scanning-before-crossing.yml](behavior/pedestrian-scanning-before-crossing.yml) | behavior | Pedestrian scanning before crossing (looking left and right) | 7 | 7v / 2i / 1o | — | 43 |
-| [speed-choice.yml](behavior/speed-choice.yml) | behavior | Driver speed choice | 7 | 4v / 7i / 2o | — | 47 |
+| [speed-choice.yml](behavior/speed-choice.yml) | behavior | Driver speed choice | 9 | 6v / 8i / 2o | 0v / 1i / 0o | 60 |
 | [stop-go-decision-at-yellow.yml](behavior/stop-go-decision-at-yellow.yml) | behavior | Stop-or-go decision at yellow onset | 3 | 0v / 2i / 0o | — | 16 |
 | [walking-direction-along-carriageway.yml](behavior/walking-direction-along-carriageway.yml) | behavior | Which way a pedestrian faces when walking along the carriageway | 10 | 12v / 13i / 1o | 1v / 3i / 0o | 80 |
 | [active-work-zone.yml](context/active-work-zone.yml) | context | Active road work zone | 8 | 15v / 6i / 2o | 2v / 0i / 0o | 81 |
@@ -287,6 +287,7 @@ Sorted by: kind, then alphabetically.
 | [crowd-turbulence.yml](flow-phenomenon/crowd-turbulence.yml) | flow-phenomenon | Crowd turbulence | 3 | 12v / 4i / 1o | 0v / 1i / 0o | 42 |
 | [faster-is-slower-at-exit.yml](flow-phenomenon/faster-is-slower-at-exit.yml) | flow-phenomenon | Faster-is-slower at an exit | 5 | 8v / 3i / 1o | 0v / 2i / 0o | 42 |
 | [free-flow-speed-distribution.yml](flow-phenomenon/free-flow-speed-distribution.yml) | flow-phenomenon | Free-flow speed distribution on a street | 2 | 0v / 2i / 1o | — | 17 |
+| [opposite-direction-rubbernecking-slowdown.yml](flow-phenomenon/opposite-direction-rubbernecking-slowdown.yml) | flow-phenomenon | Rubbernecking slowdown in the opposite direction | 4 | 12v / 6i / 3o | 0v / 2i / 0o | 57 |
 | [pedestrian-counterflow-lanes.yml](flow-phenomenon/pedestrian-counterflow-lanes.yml) | flow-phenomenon | Lane formation and capacity loss in pedestrian counterflow | 5 | 15v / 7i / 3o | 0v / 1i / 0o | 70 |
 | [pedestrian-merge-congestion.yml](flow-phenomenon/pedestrian-merge-congestion.yml) | flow-phenomenon | Congestion before a pedestrian merge | 4 | 11v / 7i / 2o | 0v / 1i / 0o | 53 |
 | [pedestrian-social-group-formation.yml](flow-phenomenon/pedestrian-social-group-formation.yml) | flow-phenomenon | Social-group walking formations | 9 | 6v / 8i / 1o | — | 57 |
