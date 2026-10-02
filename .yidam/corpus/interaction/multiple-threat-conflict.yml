@@ -10,6 +10,19 @@ description: |
   The stopped vehicle hides each road user from the other. So the more a design gets some
   drivers to yield without making all of them stop, the more it sets this conflict up.
   [inference]
+  How often the setup arises was counted at 16 marked, unsignalised 30 mph crosswalks in one
+  city. There, a driver passing another who had yielded was "observed in approximately 1 out of
+  10 staged crossings", and it happened "even on two-lane roadways". [verified] Source:
+  [Morris, Craig and Van Houten 2019](../../catalog/morris-2019-saint-paul-crosswalk-enforcement-engineering.md)
+  Executive Summary. More lanes meant more passes (standardized b 0.237 and 0.36 at treated and
+  untreated sites). [verified] Source: Table 5.10, p. 64. Over a program of police enforcement
+  and [in-street signs](../control-device/in-street-pedestrian-crossing-sign.yml), passes fell
+  from 15.35% to 3.0% of crossings at the treated sites, and from 8.4% to 1.7% at untreated
+  ones. [verified] Source: Table 5.5, p. 60. The police had also begun recording these passes as
+  "endangering life or public property", which meant a court visit. [verified] Source: p. 77.
+  So a pass that is penalised hard can be made rarer without changing the road. [inference]
+  Whether fewer passes means fewer multiple-threat crashes is [open]; the program reported no
+  crash counts for its sites.
 properties:
   interaction_type: crossing
   is_conflict: "yes"
@@ -19,6 +32,11 @@ links:
   - target: ../design-element/marked-crosswalk.yml
     relationship: located-at
   - target: ../../catalog/zegeer-2005.md
+    relationship: cites
+  - target: ../control-device/in-street-pedestrian-crossing-sign.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/morris-2019-saint-paul-crosswalk-enforcement-engineering.md
     relationship: cites
   - target: ../interaction.ont.yml
     relationship: instance-of
