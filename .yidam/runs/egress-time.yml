@@ -1,0 +1,53 @@
+format_version: 2
+step: egress-time
+kind: calculator
+verb: compute
+run:
+- python3
+- .yidam/capabilities/egress-time.py
+input_state: 1ed051e11a874285350b9fd2b388c0f72382088ecb5add4d360b72cadb8a396e
+input:
+  commit: cc2a35261eab89699786da42e8676aa490924a0b
+  manifest_sha256: d0d9483fbe42a2a1039c93afeb6eb8bc2412e4c31e277f8c3b6a7be42a1e96bc
+  config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
+  reads:
+  - .yidam/capabilities/egress-time.py
+  - .yidam/corpus/mechanism/egress-width-bottleneck.yml
+  - .yidam/corpus/finding/bottleneck-specific-flow-experiments.yml
+  - .yidam/corpus/finding/helbing-2000-exit-clogging-simulation.yml
+  - .yidam/corpus/design-standard/adb-volume-2-escape-route-and-exit-width.yml
+  - .yidam/corpus/design-parameter/stair-effective-width.yml
+  - .yidam/corpus/flow-phenomenon/stair-bottleneck-flow.yml
+  - .yidam/corpus/model/nist-tn-1839-stair-exit-flow-correlation.yml
+  - .yidam/corpus/demand-profile/evacuation-surge.yml
+  - .yidam/corpus/scenario/station-platform-evacuation.yml
+  - .yidam/corpus/scenario/older-day-centre-group-leaving-by-one-door.yml
+  files:
+  - path: .yidam/capabilities/egress-time.py
+    sha256: 205f8648d6a9c323eeb8fc9340ec072d82d2fec711b38b14a72b866ed64da8d2
+  - path: .yidam/corpus/demand-profile/evacuation-surge.yml
+    sha256: 796249d70e5a310405b94250c4925cd426fa532adc6a40e839ec6370dee5ce54
+  - path: .yidam/corpus/design-parameter/stair-effective-width.yml
+    sha256: 21b46a4af6f7506df2e6e759f6d84c940f51ad713d9aae0ce24ffdfc369cf351
+  - path: .yidam/corpus/design-standard/adb-volume-2-escape-route-and-exit-width.yml
+    sha256: 4d05d25402869a9dd3ec327bcd06ebb9385caa99942fe0c36588fdfa417f617f
+  - path: .yidam/corpus/finding/bottleneck-specific-flow-experiments.yml
+    sha256: 40c1a386b24338937d95edc5bee9e9f0b0d91c81e1e335f0e7c608948c287a53
+  - path: .yidam/corpus/finding/helbing-2000-exit-clogging-simulation.yml
+    sha256: de6ae03bbc145b3b6427d8f3ce31d72d4ce31265218374a914db894d8de8acae
+  - path: .yidam/corpus/flow-phenomenon/stair-bottleneck-flow.yml
+    sha256: db5552a79dd5e0a09fa75092443371e1b7ab15f30e48987180243a8acf9f5a99
+  - path: .yidam/corpus/mechanism/egress-width-bottleneck.yml
+    sha256: b2c979d705982993d3b7f4b8437c9a680b466da142f2b7862a05103dd0755dec
+  - path: .yidam/corpus/model/nist-tn-1839-stair-exit-flow-correlation.yml
+    sha256: 084983f9a50d80564f1e0fe359ebc2533194186d25bde4369825804085f7e5d2
+  - path: .yidam/corpus/scenario/older-day-centre-group-leaving-by-one-door.yml
+    sha256: 8546e6901ea38e02cf490177aa15efcfee212d4bd7bd75c5872df88fa9451973
+  - path: .yidam/corpus/scenario/station-platform-evacuation.yml
+    sha256: 939bf8fabb61af79b4786bbc29baa33abeeaadbdf7828b4f92c94d45ab9be732
+  resolved_graph_sha256: b14ebcefc417dd6e68dd2b437bf5452df7b378e6133efa53cc1f4b81ef346305
+writes:
+- .yidam/computed/egress-time.yml
+outputs:
+- path: .yidam/computed/egress-time.yml
+  sha256: 4b926e0cd92143b696186d8d4727669ac093df6ef6733a521231fe8cac9facf3
