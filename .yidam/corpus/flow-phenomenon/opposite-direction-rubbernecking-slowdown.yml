@@ -1,0 +1,57 @@
+class: flow-phenomenon
+label: Rubbernecking slowdown in the opposite direction
+description: |
+  A crash on one carriageway of a divided road can slow the traffic on the other, though no
+  lane there is blocked. Drivers slow to look, and the slower stream forms a queue of its own.
+  [inference] The source names it: "It is the curiosity about the event that leads to
+  distraction, and then causes a reduction in vehicle speeds." [verified] Source:
+  [Masinick et al. 2014](../../catalog/masinick-2014-rubbernecking-urban-freeway.md) §1.
+  The phenomenon matters because it doubles the reach of a single crash, onto traffic that
+  incident management does not usually treat. [inference]
+
+  **How often.** On the Hampton Roads freeways in 2000, 840 crashes had usable location data.
+  102 of them, 12.1%, raised detector occupancy in the opposite direction, and 84, 10.0%, did
+  so in both directions. [verified] By comparison, 201, 23.9%, raised it in their own
+  direction. [verified] Source: Table 1. Impact was judged by eye from occupancy plots.
+  [verified] So most crashes left the other side untouched, but about one in eight reached it.
+  [inference]
+
+  **When.** In the study's logit model, crashes on weekdays were far more likely to affect the
+  other side than those at weekends, while crashes in the peak or in rain or snow were less
+  likely to. [verified] Source: Table 2. Higher volumes put more drivers past the scene, which
+  may explain the weekday effect. [inference] The authors read the peak effect as drivers in a
+  hurry looking less. [verified] Source: §4.2. A queue already present in the peak may also
+  hide a further rise in occupancy, so how much of the peak effect is behaviour and how much
+  measurement is [open].
+
+  **How much delay.** For the 84 crashes with impacts in both directions, the opposite-side
+  delay ranged from 3.6 to 590.0 veh·h, with a mean of 107 veh·h. [verified] 78.5% of the
+  delays were below 150 veh·h and 12% above 200. [verified] Source: §4.3, §5.1. Delay grew
+  with the time the crash took to clear. Of the three predictors, only duration had a large t
+  value, 8.995. [verified] Source: Table 4. So the slowdown lasts about as long as there is
+  something to see. [inference]
+
+  **Can a median barrier stop it?** The authors conclude that barriers reduce both the
+  likelihood and the delay, since drivers "cannot be distracted by events or objects they
+  cannot see". [verified] Source: §2.1, §5.1. Their barrier coefficients are negative, with t
+  values of −1.108 and −1.414. [verified] Source: Tables 2 and 4. At conventional levels
+  neither is significant. [inference] The barrier variable was also binary, so the effect of
+  barrier height was not tested. [verified] Whether a solid median barrier, or a portable
+  screen at the crash site, measurably shortens the opposite-direction queue is [open] in this
+  corpus. What the queue itself does once formed, and whether its discharge falls as at
+  other bottlenecks, is also [open]; see the
+  [bottleneck capacity drop](bottleneck-capacity-drop.yml).
+properties:
+  scale: macroscopic
+  medium: vehicular
+links:
+  - target: ../behavior/speed-choice.yml
+    relationship: emerges-from
+    claim_tag: inference
+  - target: bottleneck-capacity-drop.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/masinick-2014-rubbernecking-urban-freeway.md
+    relationship: cites
+  - target: ../flow-phenomenon.ont.yml
+    relationship: instance-of
