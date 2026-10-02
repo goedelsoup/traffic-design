@@ -1,0 +1,77 @@
+class: behavior
+label: Cyclist lateral position on a cycle track
+description: |
+  Where across a cycle track a rider rides, measured as the distance between the bicycle and
+  the right-hand verge. [verified] Source:
+  [Schepers et al. 2023](../../catalog/schepers-2023-cycle-track-width-lateral-position.md)
+  §1, §2.1.2. It sets how much of the width is left for meeting and passing, and how much
+  margin there is before a wheel leaves the paving. [inference]
+
+  **Width moves it.** In a closed-track experiment, 18 young riders rode solo at a median of
+  36.4 cm from the verge on a 100 cm track, 48.9 cm on 150 cm and 54.9 cm on 200 cm.
+  [verified] Source: Table 1. Pooling 68 measurements from 33 Dutch cycle tracks, the
+  authors fit distance from the verge to the 0.63 power of track width. [verified] Source:
+  Table 4. Their summary is that doubling the width "increases lateral position by some
+  50%". [verified] Source: §5. The exponent gives about 55%. [inference] One-way and two-way
+  tracks did not differ significantly. [verified] Source: Table 4 note. So a wider track buys
+  margin at both edges, not only room in the middle. [inference] On tracks up to about
+  100 cm, solo riders "seem to ride in the middle instead of to the right". [verified]
+  Source: §5.
+
+  **Other riders move it.** Riding on the right of a side-by-side pair, or meeting an
+  oncoming cyclist, put riders about 30% closer to the verge than riding solo. [verified]
+  The left rider of a pair kept 92% more distance. [verified] Source: §4.3. In the
+  experiment a parked bicycle stood in for the oncoming rider. On the 150 cm track it cut the
+  1st-percentile distance from 32.0 cm to 16.7 cm. [verified] Source: Table 1. Overall the
+  parked bicycle moved riders only 20% closer. The authors put that down to its being
+  "predictable, not swerving, and therefore less realistic". [verified] Source: §5.
+  Yielding sideways to other riders fits the ring experiment recorded under
+  [cycle lane width](../design-parameter/cycle-lane-width.yml), where faster riders passed on
+  the inner side. [inference]
+
+  **Conditions move it.** The authors report two shifts from studies not read here:
+  - in darkness on a track without edge markings, positions 10 to 20 cm further from the
+    verge;
+  - while operating a smartphone screen, riders over 10 cm closer to the centre.
+  [verified] Source: §5.1.3.
+
+  **What it means for width.** The Dutch manual's 150 cm minimum for a two-way track assumes
+  a 25 cm buffer to the verge. In the experiment riders passing the parked bicycle on 150 cm
+  kept a median of 37.2 cm. [verified] The authors call the 25 cm figure "too conservative".
+  [verified] Source: §1; §5.1.2; Table 1. Combining the fitted positions with a 50 cm buffer
+  between meeting riders, they judge "a pavement width of 250 cm is needed". [verified]
+  Source: §5.1.4. That is a design judgement built on assumed buffers. It is not a result
+  tied to crashes. [inference] The paper itself says it cannot give the distances "required
+  to avoid a large proportion of actual crashes". [verified] Source: §5.3.
+  Whether riding further from the verge on wider tracks cuts ride-off crashes is [open].
+
+  **Scope.** The results "are not applicable for mixed-traffic streets or ... visually
+  separated bicycle lanes". [verified] Source: §5.2. Overtaking was not measured. [verified]
+  Every measurement is Dutch and taken in daylight. [verified] How far these positions carry
+  to places with little cycling is [open]. The authors' own guess is that they carry to
+  cities with "a modest to high amount of cycling". [verified]
+properties:
+  behavior_kind: spacing
+links:
+  - target: ../road-user-type/cyclist.yml
+    relationship: exhibited-by
+  - target: ../maneuver/ride-along-segment.yml
+    relationship: realized-in
+    claim_tag: inference
+  - target: ../context/darkness.yml
+    relationship: modulated-by
+    claim_tag: verified
+    source: schepers-2023-cycle-track-width-lateral-position
+  - target: ../design-parameter/cycle-lane-width.yml
+    relationship: related-to
+    claim_tag: verified
+    source: schepers-2023-cycle-track-width-lateral-position
+  - target: ../design-element/cycle-track.yml
+    relationship: related-to
+  - target: ../design-standard/ltn-1-20-cycle-track-width.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/schepers-2023-cycle-track-width-lateral-position.md
+    relationship: cites
+  - target: ../behavior.ont.yml
+    relationship: instance-of

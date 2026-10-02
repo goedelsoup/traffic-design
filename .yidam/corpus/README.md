@@ -25,6 +25,7 @@ Sorted by: kind, then alphabetically.
 | [crossing-location-choice.yml](behavior/crossing-location-choice.yml) | behavior | Crossing-location choice | 11 | 7v / 8i / 1o | 2v / 1i / 0o | 66 |
 | [crowd-spacing.yml](behavior/crowd-spacing.yml) | behavior | Interpersonal spacing in crowds | 8 | 5v / 3i / 0o | — | 41 |
 | [cyclist-head-on-evasion.yml](behavior/cyclist-head-on-evasion.yml) | behavior | Cyclist head-on evasion (side and timing of the swerve) | 7 | 10v / 7i / 1o | 1v / 4i / 0o | 65 |
+| [cyclist-lateral-position.yml](behavior/cyclist-lateral-position.yml) | behavior | Cyclist lateral position on a cycle track | 8 | 19v / 5i / 2o | 2v / 2i / 0o | 77 |
 | [cyclist-red-light-running.yml](behavior/cyclist-red-light-running.yml) | behavior | Cyclist running a red light | 6 | 11v / 6i / 3o | 0v / 1i / 0o | 56 |
 | [driver-phone-use.yml](behavior/driver-phone-use.yml) | behavior | Driver phone use while driving | 3 | 10v / 4i / 2o | 1v / 0i / 0o | 41 |
 | [driver-scanning-at-intersections.yml](behavior/driver-scanning-at-intersections.yml) | behavior | Driver head scanning on the approach to an intersection | 12 | 11v / 9i / 1o | 0v / 3i / 0o | 78 |
@@ -151,7 +152,7 @@ Sorted by: kind, then alphabetically.
 | [carriageway-width.yml](design-parameter/carriageway-width.yml) | design-parameter | Carriageway width | 5 | 6v / 6i / 1o | 0v / 1i / 0o | 42 |
 | [corner-radius.yml](design-parameter/corner-radius.yml) | design-parameter | Corner radius | 4 | 2v / 2i / 0o | — | 28 |
 | [crossing-width.yml](design-parameter/crossing-width.yml) | design-parameter | Pedestrian crossing width | 11 | 8v / 7i / 2o | — | 67 |
-| [cycle-lane-width.yml](design-parameter/cycle-lane-width.yml) | design-parameter | Cycle lane width | 5 | 6v / 5i / 2o | 0v / 1i / 0o | 50 |
+| [cycle-lane-width.yml](design-parameter/cycle-lane-width.yml) | design-parameter | Cycle lane width | 7 | 8v / 6i / 2o | 1v / 1i / 0o | 63 |
 | [entry-path-radius.yml](design-parameter/entry-path-radius.yml) | design-parameter | Roundabout entry path radius (R1) | 3 | 2v / 2i / 0o | — | 23 |
 | [footway-clear-width.yml](design-parameter/footway-clear-width.yml) | design-parameter | Footway clear width | 11 | 11v / 6i / 4o | 0v / 1i / 0o | 83 |
 | [footway-gradient.yml](design-parameter/footway-gradient.yml) | design-parameter | Footway gradient (longitudinal slope and crossfall) | 10 | 15v / 10i / 2o | 1v / 0i / 2o | 85 |
