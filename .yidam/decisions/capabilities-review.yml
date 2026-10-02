@@ -1,0 +1,49 @@
+id: capabilities-review
+summary: Three declared steps withdrawn (osm-facility, cmf-composition, finding-dispersion), impact-energy replaced by impact-speed, and the signal-timing and sight-distance calculators built next against the corpus's own figures
+context: |
+  After the yidam 0.18 upgrade the user asked for a review of the placeholder steps in
+  .yidam/capabilities.toml: four connectors and eight calculators declared at bootstrap in
+  .yidam/decisions/proposals.yml, of which only idm-ring had since been built. The review
+  read what each step would consume:
+  - design-standard nodes carry document, clause and force only, with no numeric values;
+  - 4 of 22 human-factor nodes carry a design_value, and 5 of 22 vehicle types a mass;
+  - the 72 findings with an effect_value each give a different free-text effect_unit, and no
+    mechanism is supported by more than 5 findings;
+  - 2 findings are expressed as crash modification factors;
+  - facility nodes are types of place, not surveyed sites.
+  .yidam/decisions/idm-ring.yml had judged the sight-distance family short of inputs, because
+  no scenario or facility carries a design speed, a crossing width or a grade.
+decision: |
+  Withdrawn, with their declarations, and for osm-facility its crate stub:
+  - osm-facility. No node is a surveyed site whose geometry it would fill; real-site scenarios
+    take their dimensions from the paper that studied them.
+  - cmf-composition. Two findings are CMFs, so there is nothing to multiply, and whether CMFs
+    compose multiplicatively is itself contested.
+  - finding-dispersion. A mean and variance over effect values in incommensurable units
+    (odds ratios, percentages, km/h) is not a quantity. Counting the findings behind a
+    mechanism is a `yidam query`. The statistics prelude domain stays vendored.
+
+  Replaced: impact-energy becomes impact-speed. Kinetic energy ½mv² is not the quantity the
+  pedestrian-injury findings are stated in; impact speed is. The new step computes the speed
+  at which a vehicle reaches a pedestrian at a given distance after a reaction time and
+  constant braking. It is declared, not built.
+
+  Kept as declared: cmf-clearinghouse, ped-dynamics-archive (the one connector with open data
+  and a consumer, egress-time), trajectory-datasets and surrogate-safety (highD, inD and rounD
+  are released by registration; kept until it is known whether access will be sought), and
+  egress-time.
+
+  Built next, in a phase: stopping-sight-distance, clearance-interval and ped-crossing-time.
+rationale: |
+  The objection in idm-ring.yml was that these calculators have no site to compute for. They
+  do have something to check. The corpus states ranges and arithmetic in prose: a stopping
+  sight distance of 20–250 m, yellow intervals of 3–6 s, pedestrian change intervals of
+  11–29 s, and a Mangalore scenario whose 15 m crossing at 0.52 m/s is put at about 29 s.
+  A calculator that recomputes those from the formulas and sourced constants turns an
+  asserted figure into a computed one, which is what crates/README.md asked of the first
+  crate. As with idm-ring, the constants live in each script with the node and source that
+  states them, and the script reads those nodes so that editing one makes the step stale.
+
+  A declaration is a statement that something is wanted. Steps that cannot be fed, or whose
+  output would not mean anything, were left declared only because removing them needed a
+  decision; this is that decision.

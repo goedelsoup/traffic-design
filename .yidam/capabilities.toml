@@ -1,6 +1,8 @@
-# What may run in this repository. Every entry but idm-ring is declared and not built: none of
-# them has a `run`, so `yidam run` refuses each by name until one is written. Approved at
-# bootstrap in .yidam/decisions/proposals.yml; idm-ring in .yidam/decisions/idm-ring.yml.
+# What may run in this repository. An entry without a `run` is declared and not built, and
+# `yidam run` refuses it by name until one is written. Approved at bootstrap in
+# .yidam/decisions/proposals.yml; idm-ring in .yidam/decisions/idm-ring.yml; osm-facility,
+# cmf-composition and finding-dispersion withdrawn, and impact-energy replaced by impact-speed,
+# in .yidam/decisions/capabilities-review.yml.
 
 # ── connectors (stubs in crates/) ─────────────────────────────────────────────
 
@@ -23,13 +25,6 @@ verb   = "extract"
 kind   = "connector"
 reads  = ["crates/ped-dynamics-archive/**"]
 writes = [".yidam/corpus/finding/**"]
-verb   = "extract"
-
-# OpenStreetMap geometry → candidate facility and design-element nodes for real sites.
-[capability.osm-facility]
-kind   = "connector"
-reads  = ["crates/osm-facility/**"]
-writes = [".yidam/corpus/facility/**", ".yidam/corpus/design-element/**"]
 verb   = "extract"
 
 # ── calculators ───────────────────────────────────────────────────────────────
@@ -57,19 +52,14 @@ reads  = [".yidam/corpus/human-factor/**", ".yidam/corpus/design-parameter/**", 
 writes = [".yidam/computed/**"]
 verb   = "compute"
 
-# Kinetic energy ½mv² of a vehicle type at a given speed. Returns kJ.
-[capability.impact-energy]
+# Speed at which a vehicle reaches a pedestrian standing at a given distance, after a
+# perception-reaction time and braking at a constant deceleration:
+# v_i² = v² − 2a(x − v·t) once braking starts, and v itself if x ≤ v·t. Returns km/h per
+# (initial speed, distance), set against the impact-tolerance and fatality-risk findings.
+# Replaces impact-energy; see .yidam/decisions/capabilities-review.yml.
+[capability.impact-speed]
 kind   = "calculator"
-reads  = [".yidam/corpus/vehicle-type/**"]
-writes = [".yidam/computed/**"]
-verb   = "compute"
-
-# Product of the CMFs reachable from a scenario (scenario → facility → design-element ←
-# mechanism ← finding), with a warning where two CMFs share a mechanism and are not
-# independent. Returns a factor and warnings per scenario.
-[capability.cmf-composition]
-kind   = "calculator"
-reads  = [".yidam/corpus/**"]
+reads  = [".yidam/corpus/human-factor/**", ".yidam/corpus/finding/**"]
 writes = [".yidam/computed/**"]
 verb   = "compute"
 
@@ -78,14 +68,6 @@ verb   = "compute"
 [capability.egress-time]
 kind   = "calculator"
 reads  = [".yidam/corpus/facility/**", ".yidam/corpus/design-parameter/**", ".yidam/corpus/finding/**", ".yidam/corpus/demand-profile/**"]
-writes = [".yidam/computed/**"]
-verb   = "compute"
-
-# Mean, variance and count of effect_value over the findings that support each mechanism
-# (statistics domain: mean, variance). Returns one row per mechanism.
-[capability.finding-dispersion]
-kind   = "calculator"
-reads  = [".yidam/corpus/finding/**", ".yidam/corpus/mechanism/**"]
 writes = [".yidam/computed/**"]
 verb   = "compute"
 
