@@ -45,6 +45,7 @@ links:
   - target: ../control-scheme/yield-on-entry.yml
     relationship: governed-by
     claim_tag: verified
+    source: dft-css-2006-mini-roundabouts-good-practice
   - target: ../design-element/central-island.yml
     relationship: composed-of
     claim_tag: inference

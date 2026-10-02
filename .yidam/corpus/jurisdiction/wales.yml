@@ -27,6 +27,7 @@ links:
   - target: ../design-standard/wales-20mph-restricted-roads-default.yml
     relationship: adopts
     claim_tag: verified
+    source: wsi-2022-800-restricted-roads-20mph-wales
   - target: united-kingdom.yml
     relationship: related-to
   - target: ../control-scheme/signed-area-wide-low-speed-limit.yml

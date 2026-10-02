@@ -48,6 +48,7 @@ links:
   - target: ../road-user-type/motorcyclist.yml
     relationship: related-to
     claim_tag: verified
+    source: dft-stats19-2021-2025-u-turn-collisions
   - target: ../vehicle-type/taxi-or-private-hire-car.yml
     relationship: related-to
   - target: ../../catalog/dft-stats19-2021-2025-taxi-and-private-hire-cars.md

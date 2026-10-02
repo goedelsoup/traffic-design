@@ -35,6 +35,7 @@ links:
   - target: ../road-user-type/driver.yml
     relationship: exhibited-by
     claim_tag: verified
+    source: maposse-2025-maputo-phone-use
   - target: ../../catalog/maposse-2025-maputo-phone-use.md
     relationship: cites
   - target: ../behavior.ont.yml

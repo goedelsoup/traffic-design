@@ -42,9 +42,11 @@ links:
   - target: ../road-user-type/pedestrian.yml
     relationship: exhibited-by
     claim_tag: verified
+    source: dft-2009-ltn-2-09-pedestrian-guardrailing
   - target: ../maneuver/crosswalk-crossing.yml
     relationship: realized-in
     claim_tag: verified
+    source: dft-2009-ltn-2-09-pedestrian-guardrailing
   - target: ../maneuver/crossing-away-from-crosswalk.yml
     relationship: realized-in
     claim_tag: inference

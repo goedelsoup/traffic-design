@@ -60,6 +60,7 @@ links:
   - target: ../finding/suman-2026-patna-safety-margin.yml
     relationship: related-to
     claim_tag: verified
+    source: suman-2026
   - target: ../../catalog/ur-rehman-2025-rawalpindi-rickshaw-motorcycle-crashes.md
     relationship: cites
   - target: ../../catalog/suman-2026.md
