@@ -21,9 +21,26 @@ description: |
   The human test was mild. Approach speeds ranged from 0.41 to 0.72 m/s, about half the
   simulated threshold, and nobody was under threat. [verified] Source: Fig. 1D. How large the
   flow loss is cannot be read from the text, since the means are given only in a plot.
-  [verified] Whether the effect grows, saturates or reverses under the stronger pushing of a
-  real emergency is [open] in the sources read. The authors suggest an obstacle in front of
-  the exit might relieve the pressure, but did not test it. [verified] Source: pp.8–9.
+  [verified] The authors suggest an obstacle in front of the exit might relieve the pressure,
+  but did not test it. [verified] Source: pp.8–9.
+  **Stronger pushing.** A second experiment let 165–181 soldiers push through a 75 cm door.
+  Some runs "had to be stopped as some participants got their arm trapped at the doorjamb or
+  were about to fall down." [verified] Source: [Feliciani et al. 2020](../../catalog/feliciani-2020-exit-obstacle-competitive-evacuation.md) p. 3. Mean flow was lower with pushing than
+  without, p = 0.013, but on three trials without pushing, and the authors ask for more data.
+  [verified] Source: pp. 15–16. With the students, competitiveness did not change mean flow at
+  all. [verified] Source: p. 15. So under hard pushing the effect, if any, still shows as
+  lower flow, not a reversal. [inference] Whether it grows further in a real emergency is
+  [open]; these were fit young adults under supervision. [verified] Source: catalog defects.
+  **An obstacle, tested.** A one-ton cylinder 1 m across, set 50–70 cm before the door, damped
+  the side-to-side crowd waves under pushing, p = 0.010 and 0.006, and lowered doorjamb
+  pressure. [verified] Source: pp. 16–17. It also lowered mean flow, p = 0.005, and raised
+  density near the exit. [verified] Source: pp. 15–16. Without pushing it channelled people,
+  fewer crossing from one side to the other, p = 0.033, and flow did not change
+  significantly. [verified] Source: p. 16. The authors conclude it "can be ineffective under
+  emergency conditions or could possibly even making the situation worst", because
+  compression kills more often than trampling, and that it "should be generally avoided" at
+  event sites until better evidence exists. [verified] Source: p. 18. So the simulated remedy
+  for faster-is-slower trades one hazard for another in people, and costs outflow. [inference]
 properties:
   scale: macroscopic
   medium: pedestrian
@@ -37,6 +54,8 @@ links:
   - target: ../finding/helbing-2000-exit-clogging-simulation.yml
     relationship: related-to
   - target: ../../catalog/pastor-2015-faster-is-slower.md
+    relationship: cites
+  - target: ../../catalog/feliciani-2020-exit-obstacle-competitive-evacuation.md
     relationship: cites
   - target: ../flow-phenomenon.ont.yml
     relationship: instance-of

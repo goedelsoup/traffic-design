@@ -19,8 +19,15 @@ description: |
   A simulation adds a second route to clogging. With contact friction, a rushing crowd forms
   arches that block a 1 m exit and break in avalanches, and pushing harder lowers outflow.
   [verified] Source: [Helbing et al. 2000](../../catalog/helbing-farkas-vicsek-2000.md). The
-  effect weakens as exits widen. [verified] Whether real crowds show it is untested in the
-  sources held. [open]
+  effect weakens as exits widen. [verified] Real crowds show a milder form: at a 69 cm door,
+  allowing soft pushing lengthened the long gaps between people leaving, and at a 75 cm door
+  pushing soldiers left at a lower mean rate on few trials. [verified] Sources:
+  [Pastor et al. 2015](../../catalog/pastor-2015-faster-is-slower.md) p. 6; [Feliciani et al. 2020](../../catalog/feliciani-2020-exit-obstacle-competitive-evacuation.md) pp. 15–16.
+  A 1 m column in front of that door steadied the crowd but lowered outflow further.
+  [verified] Source: [Feliciani et al. 2020](../../catalog/feliciani-2020-exit-obstacle-competitive-evacuation.md) pp. 15–16. See
+  [faster-is-slower at an exit](../flow-phenomenon/faster-is-slower-at-exit.yml). Both doors
+  were under 80 cm, about one person wide. [verified] How far the effect reaches at wider
+  exits is [open].
   Building guidance sizes exits in steps instead. England's sets 750 mm for up to 60 people,
   850 mm for up to 110 and 1050 mm for up to 220, and forbids interpolating below 1050 mm.
   [verified] Source:
@@ -57,6 +64,12 @@ properties:
 links:
   - target: ../design-parameter/stair-effective-width.yml
     relationship: acts-on
+  - target: ../flow-phenomenon/faster-is-slower-at-exit.yml
+    relationship: related-to
+  - target: ../../catalog/pastor-2015-faster-is-slower.md
+    relationship: cites
+  - target: ../../catalog/feliciani-2020-exit-obstacle-competitive-evacuation.md
+    relationship: cites
   - target: ../behavior/crowd-spacing.yml
     relationship: produces
   - target: ../human-factor/walking-speed.yml
