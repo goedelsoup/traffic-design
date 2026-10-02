@@ -326,7 +326,7 @@ Sorted by: kind, then alphabetically.
 | [cyclist-pedestrian-zebra-conflict.yml](interaction/cyclist-pedestrian-zebra-conflict.yml) | interaction | Cyclist–pedestrian conflict at a zebra crossing | 7 | 7v / 9i / 2o | — | 59 |
 | [door-opening-into-cyclist.yml](interaction/door-opening-into-cyclist.yml) | interaction | Vehicle door opening into a cyclist's path | 10 | 15v / 9i / 2o | 1v / 2i / 0o | 79 |
 | [e-scooter-pedestrian-sidewalk-passing.yml](interaction/e-scooter-pedestrian-sidewalk-passing.yml) | interaction | E-scooter passing a pedestrian on a footway | 2 | 11v / 5i / 2o | — | 42 |
-| [emergency-vehicle-right-of-way-conflict.yml](interaction/emergency-vehicle-right-of-way-conflict.yml) | interaction | Emergency vehicle right-of-way conflict | 8 | 7v / 4i / 1o | 0v / 2i / 0o | 50 |
+| [emergency-vehicle-right-of-way-conflict.yml](interaction/emergency-vehicle-right-of-way-conflict.yml) | interaction | Emergency vehicle right-of-way conflict | 10 | 8v / 5i / 1o | 0v / 2i / 0o | 61 |
 | [entry-circulating-merge-conflict.yml](interaction/entry-circulating-merge-conflict.yml) | interaction | Entry–circulating merge conflict | 6 | 3v / 2i / 1o | — | 29 |
 | [far-side-turn-opposing-through-conflict.yml](interaction/far-side-turn-opposing-through-conflict.yml) | interaction | Far-side turner meets an oncoming vehicle going straight on | 12 | 13v / 14i / 2o | 2v / 1i / 0o | 99 |
 | [lane-change-sideswipe-conflict.yml](interaction/lane-change-sideswipe-conflict.yml) | interaction | Lane changer meets a vehicle going ahead in the target lane | 8 | 10v / 11i / 3o | 1v / 1i / 0o | 75 |
@@ -498,6 +498,7 @@ Sorted by: kind, then alphabetically.
 | [city-bus.yml](vehicle-type/city-bus.yml) | vehicle-type | City bus | 6 | 11v / 7i / 3o | 1v / 1i / 0o | 61 |
 | [conventional-bicycle.yml](vehicle-type/conventional-bicycle.yml) | vehicle-type | Conventional bicycle | 4 | 5v / 6i / 2o | — | 46 |
 | [electric-kick-scooter.yml](vehicle-type/electric-kick-scooter.yml) | vehicle-type | Electric kick scooter | 3 | 9v / 5i / 1o | — | 39 |
+| [emergency-response-vehicle.yml](vehicle-type/emergency-response-vehicle.yml) | vehicle-type | Emergency response vehicle | 7 | 12v / 8i / 1o | 1v / 2i / 0o | 68 |
 | [full-size-pickup.yml](vehicle-type/full-size-pickup.yml) | vehicle-type | Full-size pickup truck | 5 | 4v / 1i / 1o | — | 34 |
 | [light-goods-vehicle.yml](vehicle-type/light-goods-vehicle.yml) | vehicle-type | Light goods vehicle (van) | 8 | 4v / 8i / 3o | — | 50 |
 | [mobility-scooter.yml](vehicle-type/mobility-scooter.yml) | vehicle-type | Mobility scooter | 6 | 9v / 3i / 1o | — | 43 |
