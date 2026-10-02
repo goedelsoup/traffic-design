@@ -352,7 +352,7 @@ Sorted by: kind, then alphabetically.
 | [multiple-threat-conflict.yml](interaction/multiple-threat-conflict.yml) | interaction | Multiple-threat conflict | 6 | 5v / 3i / 1o | 0v / 1i / 0o | 42 |
 | [pedestrian-head-on-avoidance.yml](interaction/pedestrian-head-on-avoidance.yml) | interaction | Two pedestrians avoiding each other head-on | 9 | 17v / 9i / 2o | 3v / 3i / 0o | 92 |
 | [private-drive-vehicle-pedestrian-conflict.yml](interaction/private-drive-vehicle-pedestrian-conflict.yml) | interaction | Private drive vehicle–pedestrian conflict | 10 | 10v / 13i / 1o | — | 69 |
-| [right-turning-truck-vulnerable-user-conflict.yml](interaction/right-turning-truck-vulnerable-user-conflict.yml) | interaction | Right-turning truck–pedestrian or two-wheeler conflict | 6 | 8v / 5i / 1o | 3v / 1i / 0o | 55 |
+| [right-turning-truck-vulnerable-user-conflict.yml](interaction/right-turning-truck-vulnerable-user-conflict.yml) | interaction | Right-turning truck–pedestrian or two-wheeler conflict | 8 | 11v / 7i / 2o | 4v / 1i / 0o | 74 |
 | [same-direction-far-side-turn-cyclist-car-conflict.yml](interaction/same-direction-far-side-turn-cyclist-car-conflict.yml) | interaction | Cyclist and car both making the far-side turn at a signal | 8 | 12v / 7i / 2o | — | 64 |
 | [stop-go-rear-end-conflict.yml](interaction/stop-go-rear-end-conflict.yml) | interaction | Rear-end conflict between a stopping and a proceeding driver at yellow | 11 | 7v / 4i / 1o | 1v / 0i / 0o | 65 |
 | [trail-user-street-crossing.yml](interaction/trail-user-street-crossing.yml) | interaction | Trail user crossing a street at a trail junction | 5 | 6v / 4i / 1o | 1v / 2i / 0o | 43 |
@@ -482,6 +482,7 @@ Sorted by: kind, then alphabetically.
 | [driver.yml](road-user-type/driver.yml) | road-user-type | Driver | 10 | 5v / 4i / 0o | 1v / 0i / 0o | 53 |
 | [e-bike-rider.yml](road-user-type/e-bike-rider.yml) | road-user-type | E-bike rider | 5 | 12v / 9i / 6o | — | 70 |
 | [e-scooter-rider.yml](road-user-type/e-scooter-rider.yml) | road-user-type | E-scooter rider | 7 | 7v / 5i / 2o | 1v / 0i / 0o | 57 |
+| [heavy-truck-driver.yml](road-user-type/heavy-truck-driver.yml) | road-user-type | Heavy truck driver | 8 | 11v / 7i / 1o | 2v / 3i / 0o | 79 |
 | [horse-rider.yml](road-user-type/horse-rider.yml) | road-user-type | Horse rider or handler | 2 | 11v / 5i / 2o | — | 40 |
 | [mobility-scooter-rider.yml](road-user-type/mobility-scooter-rider.yml) | road-user-type | Mobility scooter rider | 8 | 11v / 8i / 1o | 0v / 1i / 0o | 56 |
 | [motorcycle-delivery-rider.yml](road-user-type/motorcycle-delivery-rider.yml) | road-user-type | Motorcycle delivery rider | 4 | 9v / 6i / 3o | 1v / 0i / 0o | 51 |
@@ -535,7 +536,7 @@ Sorted by: kind, then alphabetically.
 | [sidewalk-service-robot.yml](vehicle-type/sidewalk-service-robot.yml) | vehicle-type | Sidewalk service robot | 8 | 12v / 6i / 1o | — | 61 |
 | [sport-utility-vehicle.yml](vehicle-type/sport-utility-vehicle.yml) | vehicle-type | Sport utility vehicle | 7 | 10v / 3i / 2o | 0v / 1i / 0o | 55 |
 | [taxi-or-private-hire-car.yml](vehicle-type/taxi-or-private-hire-car.yml) | vehicle-type | Taxi or private hire car | 8 | 8v / 14i / 1o | — | 62 |
-| [tractor-semitrailer.yml](vehicle-type/tractor-semitrailer.yml) | vehicle-type | Tractor-semitrailer (combination truck) | 6 | 13v / 8i / 1o | 0v / 1i / 0o | 63 |
+| [tractor-semitrailer.yml](vehicle-type/tractor-semitrailer.yml) | vehicle-type | Tractor-semitrailer (combination truck) | 8 | 13v / 8i / 1o | 1v / 1i / 0o | 69 |
 | [tram.yml](vehicle-type/tram.yml) | vehicle-type | Tram | 3 | 12v / 5i / 1o | 0v / 1i / 0o | 44 |
 <!-- /REGEN -->
 
