@@ -35,6 +35,15 @@ description: |
   cite Dutch guidance that one-way tracks "are even safer". [verified] So they may test a weaker
   form of separation than a one-way, curb-protected track. [inference] Whether that explains the
   smaller effect is [open].
+  A Manhattan study adds nothing either way. Among 839 cyclists struck by motor vehicles and
+  treated at one trauma centre, the change in monthly injuries after physically protected
+  paths opened had an IDR of 0.22 with a 95% CI of 0.01–492. [verified] Among those injured,
+  injuries on protected paths were more often moderate or worse than with no route, adjusted
+  OR 1.66 (0.85–3.22), not significant. [verified] Source:
+  [Wall et al. 2016](../../catalog/wall-2016-bellevue-bicycle-route-injury-severity.md) §3.1;
+  Table 3. An interval that wide cannot confirm or refute the Toronto–Vancouver estimate.
+  [inference] The painted lanes in the same study fared no better; see the
+  [painted cycle lane](../design-element/painted-cycle-lane.yml).
   Separation at intersections, where the track meets turning traffic, is not covered here.
   Teschke et al. found no significant effect of being at an intersection (OR 0.96). [verified]
 properties:
@@ -51,5 +60,10 @@ links:
     relationship: cites
   - target: ../../catalog/lusk-2011.md
     relationship: cites
+  - target: ../../catalog/wall-2016-bellevue-bicycle-route-injury-severity.md
+    relationship: cites
+  - target: ../design-element/painted-cycle-lane.yml
+    relationship: related-to
+    claim_tag: inference
   - target: ../mechanism.ont.yml
     relationship: instance-of

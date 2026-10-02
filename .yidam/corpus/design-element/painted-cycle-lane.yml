@@ -1,0 +1,100 @@
+class: design-element
+label: Painted cycle lane
+description: |
+  A lane for cyclists marked on the carriageway with paint, with no kerb, bollard or buffer
+  between the cyclist and the adjacent motor traffic. [inference] The marking is all that
+  separates it from the [cycle track](cycle-track.yml), which puts a physical barrier in the
+  same place, and from the [shared lane marking](../control-device/shared-lane-marking.yml),
+  which marks a position in a lane that motor vehicles also use. [inference]
+  England's guidance names what the paint does not do: cycle lanes "do not provide any physical
+  protection from motor vehicles and so do not adequately meet the needs of most people on
+  busier and faster roads." [verified] Source:
+  [LTN 1/20](../../catalog/dft-2020-ltn-1-20-cycle-infrastructure-design.md) §4.4.4. It gives
+  a one-way cycle lane a desirable minimum width of 2.0 m and an absolute minimum of 1.5 m at
+  constraints, for all cycle flows, noting "cyclists able to use carriageway to overtake".
+  [verified] Source: Table 5-2, p. 43; see [cycle lane width](../design-parameter/cycle-lane-width.yml).
+
+  **Injury risk.** The two studies read here point the same weak way and none shows a
+  significant reduction from the paint itself. [inference]
+  - In Toronto and Vancouver, against a major street with parked cars and no infrastructure, a
+    bike lane on a street with parked cars gave an adjusted OR of 0.69 (0.32, 1.48), and one
+    on a street without parked cars 0.54 (0.29, 1.01). A cycle track gave 0.11 (0.02, 0.54).
+    [verified] Source: [Teschke et al. 2012](../../catalog/teschke-2012.md) Table 4. The
+    street without parked cars alone, with no infrastructure, gave 0.63 (0.41, 0.96).
+    [verified] So most of the lane's apparent benefit there is matched by removing the
+    parking. [inference]
+  - Among 839 cyclists struck by motor vehicles and treated at one Manhattan trauma centre,
+    the change in monthly injury counts after painted lanes or sharrows were installed was "a
+    non-statistically significant increase in injuries of 30% (IDR = 1.3 95% CI 0.9–1.8)".
+    [verified] Source:
+    [Wall et al. 2016](../../catalog/wall-2016-bellevue-bicycle-route-injury-severity.md)
+    §3.1. The same paper's headline, that painted lanes "reduced injury risk by nearly 90%",
+    rests on the coefficient the authors define as the route-segment effect before the
+    route existed. [verified] It describes which streets were later chosen, not what the paint
+    did. [inference]
+  - Among those injured, injuries on painted lanes were more often moderate or worse than with
+    no route, adjusted OR 1.52 (0.85–2.71, p 0.159). [verified] Source: Wall et al. Table 3.
+    That is not significant, and in one hospital's patients it cannot separate a more severe
+    crash from a rider who was not in the lane. [inference]
+
+  **Passing clearance.** In Austria, drivers passing cyclists in town left a mean of 1.430 m
+  on the roadway (n 6,888), 1.069 m beside a multi-purpose (advisory) lane (n 35) and 1.206 m
+  beside a bicycle lane (n 7). [verified] Source:
+  [Fian et al. 2025](../../catalog/fian-2025-passing-distance-austria.md) Table 5. The difference between roadway
+  and advisory lane was significant at Holm-adjusted p < 0.001. [verified] So drivers
+  may treat the line as the clearance, passing closer to a cyclist in a lane than to one
+  without. [inference] The lane samples are small, and roads with lanes may be narrower or
+  busier; which explains the gap is [open]. See
+  [lateral passing clearance](../performance-measure/lateral-passing-clearance.yml).
+
+  **What a designer can take from this.** Paint marks where cyclists are expected and gives
+  them width, but the studies read show no measured injury reduction from paint alone, and
+  some evidence that drivers pass closer. [inference] England's guidance treats paint as
+  insufficient for most people on busier and faster roads. [verified] Source: LTN 1/20 §4.4.4.
+  Whether a painted buffer beside the lane changes either result is [open].
+properties:
+  element_kind: separation
+  primary_function: mark space for cyclists on the carriageway without a physical barrier
+links:
+  - target: ../design-parameter/cycle-lane-width.yml
+    relationship: has-parameter
+    claim_tag: verified
+    source: dft-2020-ltn-1-20-cycle-infrastructure-design
+  - target: cycle-track.yml
+    relationship: related-to
+    claim_tag: verified
+    source: teschke-2012
+  - target: ../control-device/shared-lane-marking.yml
+    relationship: related-to
+    claim_tag: verified
+    source: wall-2016-bellevue-bicycle-route-injury-severity
+  - target: ../control-device/longitudinal-pavement-marking.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: on-street-parking-lane.yml
+    relationship: related-to
+    claim_tag: verified
+    source: teschke-2012
+  - target: ../performance-measure/lateral-passing-clearance.yml
+    relationship: related-to
+    claim_tag: verified
+    source: fian-2025-passing-distance-austria
+  - target: ../performance-measure/cyclist-injury-risk.yml
+    relationship: related-to
+    claim_tag: verified
+    source: wall-2016-bellevue-bicycle-route-injury-severity
+  - target: ../mechanism/physical-separation-lowers-cyclist-injury.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../road-user-type/cyclist.yml
+    relationship: related-to
+  - target: ../../catalog/dft-2020-ltn-1-20-cycle-infrastructure-design.md
+    relationship: cites
+  - target: ../../catalog/teschke-2012.md
+    relationship: cites
+  - target: ../../catalog/wall-2016-bellevue-bicycle-route-injury-severity.md
+    relationship: cites
+  - target: ../../catalog/fian-2025-passing-distance-austria.md
+    relationship: cites
+  - target: ../design-element.ont.yml
+    relationship: instance-of
