@@ -36,8 +36,17 @@ description: |
 
   The data are Kentucky drivers in the late 1970s and early 1980s, timed by hand. [verified]
   Source: Procedure. Whether today's fleet and drivers discharge at the same rate is [open].
-  So is whether queues of cyclists or mixed traffic follow the same start-up pattern. Single
-  sites behind the darkness and rain figures mean those two are weak. [inference]
+  So is whether mixed traffic follows the same start-up pattern. Single sites behind the
+  darkness and rain figures mean those two are weak. [inference]
+
+  **Cyclists.** Cyclists show a start-up too but do not keep to one file. At one Krakow
+  signal, riders in a file started about 0.6 s apart, and waiting cyclists formed up to three
+  side-by-side channels. [verified] Source:
+  [Kucharski et al. 2019](../../catalog/kucharski-2019-multichannel-bicycle-queueing.md)
+  §4.1; §4.6. Earlier work they cite, not read here, has bicycle headways falling from about
+  2.0 s to 0.8 s by the fifth departure. [verified] Source: §2.4. So the bicycle case keeps
+  the shape of a slow start then a steady rate, but its rate depends on how many channels
+  form. [inference] See the [multichannel bicycle queue](multichannel-bicycle-queue.yml).
 
   **Downstream.** The discharge leaves as a dense platoon at about the saturation headway,
   and it does not stay dense. It spreads out on the way to the next signal, which is
@@ -58,5 +67,10 @@ links:
     relationship: cites
   - target: platoon-dispersion.yml
     relationship: related-to
+  - target: multichannel-bicycle-queue.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/kucharski-2019-multichannel-bicycle-queueing.md
+    relationship: cites
   - target: ../flow-phenomenon.ont.yml
     relationship: instance-of
