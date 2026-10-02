@@ -1,0 +1,75 @@
+class: maneuver
+label: Overtake a slower vehicle through the opposing lane
+description: |
+  On a road with one lane each way, a driver behind a slower vehicle waits for a gap in
+  oncoming traffic, pulls into the opposing lane, passes and returns. Or, finding the gap too
+  short, the driver drops back and returns behind it. [inference] So the manoeuvre has three
+  decisions: whether to accept a gap, when to start, and once in the opposing lane, whether to
+  finish or abort. [inference] The time spent in the opposing lane, and what the driver does
+  there, is where its risk lies; see
+  [overtaking through the opposing lane](../interaction/two-lane-overtaking.yml). [inference]
+
+  **Accepting the gap.** In a simulator, 100 drivers made 670 overtakings against opposing
+  gaps of 5 to 31 s. Those they went on to complete began with a mean accepted gap of 31.01 s;
+  those they aborted began with 25.78 s. [verified] Source:
+  [Farah 2016](../../catalog/farah-2016-aborted-overtaking.md) Tables 1 and 2. A driver can
+  judge an oncoming vehicle's closing speed only poorly at range, so the gap accepted is partly
+  a guess that is checked once out in the opposing lane. [inference] See
+  [gap acceptance](../behavior/gap-acceptance.yml) and
+  [time-to-arrival judgement](../human-factor/time-to-arrival-judgement.yml).
+
+  **Aborting.** 116 of the 670, 17.3%, were aborted. [verified] Field studies the paper cites
+  give 0.8% to 7.0%, more at higher flows; those were not read here. [verified] The simulator
+  rate is not a field rate, by the author's own account. [verified] An aborted attempt kept
+  the driver in the opposing lane for a mean 5.11 s (SD 2.84 s), and 85% took 9 s or less.
+  [verified] On return, more than half had a time-to-collision with the oncoming vehicle below
+  3 s, and about half a following gap under 1 s to the vehicle they had tried to pass.
+  [verified] Source: Results. So aborting is not a safe retreat. It trades a head-on risk for
+  a cut-in close behind the lead vehicle, and both margins are thin. [inference] Ten failed
+  overtakings ended in a crash and were left out of these figures. [verified]
+
+  **What makes drivers finish.** A driver was more likely to complete given a larger accepted
+  gap, a higher desired speed, a slower lead vehicle and a straighter road. [verified] Source:
+  Table 3. A longer wait behind the lead vehicle also made completion more likely; the author
+  reads it as impatience, with drivers completing "even if they need to take higher risks".
+  [verified] Source: Table 3 and text. Where the paper says drivers decide relative to the
+  lead vehicle is inconsistent between its sections. [verified] Whether drivers in real
+  traffic abort at the same points, and how often, is [open]: the evidence held is one
+  simulator.
+
+  **How long a completed overtaking takes.** On a straight of a mountain highway, completed
+  overtakings took a mean 10.2 s and 201.2 m. [verified] Source:
+  [Shi et al. 2026](../../catalog/shi-2026-overtaking.md) Table 3. An aborted attempt in the
+  simulator took about half that time. [inference] The two settings differ, so the comparison
+  is only indicative. [inference] A design that lets drivers see far enough to finish rather
+  than abort would need sight distance for the completed manoeuvre plus the oncoming
+  vehicle's approach. [inference] How the sight-distance values in design standards relate to
+  these durations is [open] in this corpus.
+properties:
+  maneuver_kind: overtake
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: performed-by
+  - target: ../design-element/travel-lane.yml
+    relationship: enabled-by
+  - target: ../interaction/two-lane-overtaking.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../behavior/gap-acceptance.yml
+    relationship: related-to
+    claim_tag: verified
+    source: farah-2016-aborted-overtaking
+  - target: ../human-factor/time-to-arrival-judgement.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: overtake-cyclist.yml
+    relationship: related-to
+  - target: ../facility/two-lane-rural-road.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/farah-2016-aborted-overtaking.md
+    relationship: cites
+  - target: ../../catalog/shi-2026-overtaking.md
+    relationship: cites
+  - target: ../maneuver.ont.yml
+    relationship: instance-of
