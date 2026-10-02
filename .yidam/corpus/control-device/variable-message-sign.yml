@@ -1,0 +1,69 @@
+class: control-device
+label: Variable message sign
+description: |
+  An electronic sign, usually on a gantry or post over a motorway, whose text and pictograms
+  an operator changes to report events ahead, such as congestion, roadworks or weather.
+  [inference] The sign tested in one study followed EN 12966, with three 12-character lines
+  and a character height of 320 mm. [verified] Source:
+  [Hernando et al. 2026](../../catalog/hernando-2026-vms-words-versus-pictograms.md) §2.4.
+  Unlike a fixed sign, its message is composed for the occasion, so the driver may meet a
+  combination never seen before and must work out what it means while passing. [inference]
+  The same group's authors cite about 4.5 s as the time available to read a message.
+  [verified] Source: §4.1.
+
+  **What makes a message understood.** Two laboratory experiments from one Spanish group read
+  here test where an event lies relative to a named city.
+  - With a word for the location, a pictogram for the event was answered faster than a word,
+    6,112 against 6,338 ms, and slightly more accurately. An arrow for the location was
+    slower than a word, 6,261 against 6,189 ms, and less accurate. [verified] Source:
+    Hernando et al. 2026 §3. All four designs scored 94–99% correct. [verified] Source:
+    Table 1. The best design, pictogram plus word, is the one that keeps each element to what
+    it says least ambiguously. [inference]
+  - Listing cities from nearest at the top, as fixed stacked signs do, with a generic arrow
+    beside the pictogram, gave the lowest comprehension, about 30–40% below the other designs.
+    [verified] Events placed before a city were better understood than events after one, by
+    13–27%. [verified] Source:
+    [Hernando et al. 2025](../../catalog/hernando-2025-vms-landmark-order-arrow.md) §3.
+    So a message that borrows the layout of a fixed direction sign can mislead on a variable
+    sign, where the arrow means "here" rather than "that way". [inference]
+
+  **How far to trust this.** Both studies are on a computer screen with no driving task, in
+  small samples of young university students and staff. [verified] In 2026 the participants
+  were practised and knew the message set, and accuracy was near ceiling. [verified] The
+  2025 paper's reported differences contradict each other in one place (7% and 51% for the
+  same comparison). [verified] Sources: the catalog entries' defects. Whether the ranking of
+  designs holds for a driver reading at speed, and whether a misread message changes what the
+  driver does, is [open].
+
+  **What a designer can take from this.** Use a pictogram for what is happening and a word for
+  where, and avoid arrows whose reference is unclear. [inference] Messages that need the driver
+  to reason about order along the route are the ones most likely to fail. [inference]
+properties:
+  device_kind: sign
+  modality: visual
+links:
+  - target: ../control-scheme/variable-mandatory-speed-limit.yml
+    relationship: communicates
+    claim_tag: inference
+  - target: dynamic-speed-feedback-sign.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: speed-limit-sign.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../context/active-work-zone.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../road-user-type/driver.yml
+    relationship: related-to
+    claim_tag: verified
+    source: hernando-2026-vms-words-versus-pictograms
+  - target: ../human-factor/perception-reaction-time.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/hernando-2025-vms-landmark-order-arrow.md
+    relationship: cites
+  - target: ../../catalog/hernando-2026-vms-words-versus-pictograms.md
+    relationship: cites
+  - target: ../control-device.ont.yml
+    relationship: instance-of

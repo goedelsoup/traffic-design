@@ -28,6 +28,13 @@ description: |
   over a short stretch near where it stands, which suits a single hazard such as a curve more
   than a long corridor. [inference] Whether drivers learn to ignore it over years, beyond the
   up to three years of after data here, is [open].
+  In laboratory work on [variable message signs](variable-message-sign.yml), pictograms were
+  answered only about 0.2 s faster than words, and both were understood by 97–99% of practised
+  drivers. [verified] Source:
+  [Hernando et al. 2026](../../catalog/hernando-2026-vms-words-versus-pictograms.md) Table 1.
+  The absence of a difference between the symbol and the speed text on the road fits that: a
+  short, familiar message is understood either way, so format may matter less than whether the
+  sign is noticed. [inference]
 properties:
   device_kind: sign
   modality: visual
@@ -38,6 +45,11 @@ links:
   - target: speed-limit-sign.yml
     relationship: related-to
   - target: ../../catalog/hallmark-2015-dsfs-rural-curves.md
+    relationship: cites
+  - target: variable-message-sign.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/hernando-2026-vms-words-versus-pictograms.md
     relationship: cites
   - target: ../control-device.ont.yml
     relationship: instance-of
