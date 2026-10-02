@@ -1,0 +1,77 @@
+class: control-device
+label: Wildlife warning reflector
+description: |
+  A small reflector mounted on a roadside post. It catches the headlights of an approaching
+  vehicle and throws the light sideways toward the verge. The aim is to stop animals stepping
+  into the road while a vehicle passes at night. [verified] Source:
+  [Benten et al. 2018](../../catalog/benten-2018-wildlife-warning-reflector-review.md),
+  Fundamentals. Unlike most devices in this class it is aimed at animals, not road users, and
+  conveys no rule. [inference] Its kind is recorded as a barrier because a "fence of light" is
+  what it is meant to be. [verified] Source: Fundamentals. Whether it acts as one is the
+  question below. [inference]
+
+  **The evidence does not show it works.** A review of 76 publications from 1964 to 2017
+  found "no clear evidence for the effectiveness of WWR in preventing WVC". [verified] Source:
+  Abstract. Its main findings:
+  - Ten behavioural studies saw no flight or added vigilance when the reflectors lit up.
+  - Measurements found the reflected light "infinitesimal even at short distances" and swamped
+    by the headlights.
+  - Only before-after studies found a significant fall in collisions. Control-impact, BACI and
+    cover/uncover studies did not, nor did the pooled data.
+  [verified] Source: Results; Fig. 2. In the review's regression trees, reflector model and
+  colour had a relative importance of 1.9% and 0.0%. [verified] Source: Results. A before-after
+  comparison at one site cannot separate the device from year-to-year swings in animal numbers
+  or reporting. [inference] So the apparent successes are what weak designs would produce
+  anyway. [inference] The review also counts its studies inconsistently, and its model explains
+  only 23.2% of the variance. [verified] Source: the catalog entry's defects.
+
+  **A test with tracked deer.** GPS collars recorded 13,689 road crossings by 32 roe deer at
+  five two-lane road sections in Germany. [verified] Source:
+  [Kämmerle et al. 2017](../../catalog/kammerle-2017-roe-deer-road-crossing-reflectors.md),
+  Results. Blue reflectors went onto the delineators halfway through, with at least a year
+  before and a year after. [verified] Source: Data collection. Weekly crossings did not change
+  (p = 0.991). The change in hourly crossing probability was 0.003 by day and 0.008 by night,
+  which the authors call negligible. [verified] Source: Results. Crossings followed the deer's
+  own activity, peaking at night and twilight, and traffic volume had only a weak effect.
+  [verified] Source: Results; Discussion. The design had no untreated control sites, and it
+  measured crossings, not strikes. [verified] Source: the catalog entry's cautions.
+
+  **What design learns from it.** Both papers suggest any benefit could come through drivers,
+  not animals. Both say no study has tested how drivers respond. [verified] Sources: Benten
+  et al., Discussion; Kämmerle et al., Discussion. That route would run through the
+  [driver](../road-user-type/driver.yml), who must see the animal in time. [inference] So the
+  device sits beside the [darkness detection delay](../mechanism/darkness-detection-delay.yml),
+  not upstream of it. [inference] Kämmerle et al. instead suggest seasonal, time-of-day speed
+  limits or animal detection systems. [verified] Source: Practical implications. None of those
+  is evaluated in a source held here. [open] Whether reflectors change drivers' speed or
+  attention is [open]. For a design asking how to cut
+  [animal-in-carriageway](../context/animal-in-carriageway.yml) collisions on an unlit
+  [two-lane rural road](../facility/two-lane-rural-road.yml), these reflectors are not a
+  measure with shown effect. [inference]
+properties:
+  device_kind: barrier
+  modality: visual
+links:
+  - target: ../context/animal-in-carriageway.yml
+    relationship: related-to
+    claim_tag: verified
+    source: benten-2018-wildlife-warning-reflector-review
+  - target: ../facility/two-lane-rural-road.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../context/darkness.yml
+    relationship: related-to
+    claim_tag: verified
+    source: benten-2018-wildlife-warning-reflector-review
+  - target: ../mechanism/darkness-detection-delay.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../road-user-type/driver.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/benten-2018-wildlife-warning-reflector-review.md
+    relationship: cites
+  - target: ../../catalog/kammerle-2017-roe-deer-road-crossing-reflectors.md
+    relationship: cites
+  - target: ../control-device.ont.yml
+    relationship: instance-of
