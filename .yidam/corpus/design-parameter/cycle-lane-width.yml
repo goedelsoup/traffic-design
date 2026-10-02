@@ -32,6 +32,13 @@ description: |
   as capacity, that basis would make 1.5 m enough for every flow band, so the steps track
   passing room, which the ring experiments say width provides. [inference] See the
   [LTN 1/20 widths](../design-standard/ltn-1-20-cycle-track-width.yml).
+  Width also sets where riders ride. Across 33 Dutch cycle tracks, distance from the verge
+  grew with the 0.63 power of track width. [verified] Source:
+  [Schepers et al. 2023](../../catalog/schepers-2023-cycle-track-width-lateral-position.md)
+  Table 4. The authors call the 25 cm verge buffer assumed in Dutch guidance "too
+  conservative", and judge 250 cm "needed" for two riders to meet. [verified] Source: §5.1.2; §5.1.4. That figure rests on
+  assumed buffers, not crash data. [inference] See
+  [cyclist lateral position](../behavior/cyclist-lateral-position.yml).
 properties:
   symbol: w_cyc
   unit: m
@@ -45,6 +52,12 @@ links:
   - target: ../design-standard/ltn-1-20-cycle-track-width.yml
     relationship: related-to
   - target: ../../catalog/dft-2020-ltn-1-20-cycle-infrastructure-design.md
+    relationship: cites
+  - target: ../behavior/cyclist-lateral-position.yml
+    relationship: related-to
+    claim_tag: verified
+    source: schepers-2023-cycle-track-width-lateral-position
+  - target: ../../catalog/schepers-2023-cycle-track-width-lateral-position.md
     relationship: cites
   - target: ../design-parameter.ont.yml
     relationship: instance-of
