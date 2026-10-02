@@ -409,6 +409,7 @@ Sorted by: kind, then alphabetically.
 | [speed-recovery-between-devices.yml](mechanism/speed-recovery-between-devices.yml) | mechanism | Speed recovery between calming devices | 9 | 5v / 5i / 0o | — | 58 |
 | [yellow-interval-dilemma-zone.yml](mechanism/yellow-interval-dilemma-zone.yml) | mechanism | Yellow interval creates a dilemma zone | 10 | 8v / 2i / 2o | — | 59 |
 | [bicycle-free-riding-power-model.yml](model/bicycle-free-riding-power-model.yml) | model | Power-based bicycle free-riding speed model | 5 | 8v / 4i / 1o | 0v / 1i / 0o | 54 |
+| [bpr-volume-delay-function.yml](model/bpr-volume-delay-function.yml) | model | BPR volume delay function | 5 | 11v / 6i / 1o | 1v / 2i / 0o | 58 |
 | [brake-light-cellular-automaton.yml](model/brake-light-cellular-automaton.yml) | model | Brake-light cellular automaton for highway traffic | 4 | 12v / 4i / 0o | 1v / 1i / 0o | 54 |
 | [collision-free-speed-model.yml](model/collision-free-speed-model.yml) | model | Collision-free speed model | 7 | 13v / 6i / 1o | 0v / 1i / 0o | 66 |
 | [fastest-path-speed-radius.yml](model/fastest-path-speed-radius.yml) | model | Fastest-path speed–radius relation | 8 | 4v / 3i / 0o | 0v / 3i / 0o | 55 |
@@ -450,7 +451,7 @@ Sorted by: kind, then alphabetically.
 | [stair-travel-speed.yml](performance-measure/stair-travel-speed.yml) | performance-measure | Stair travel speed | 6 | 3v / 4i / 0o | 0v / 1i / 0o | 35 |
 | [time-to-collision.yml](performance-measure/time-to-collision.yml) | performance-measure | Time-to-collision | 9 | 7v / 2i / 0o | 0v / 1i / 0o | 61 |
 | [velocity-standard-deviation.yml](performance-measure/velocity-standard-deviation.yml) | performance-measure | Velocity standard deviation across vehicles | 3 | 2v / 1i / 0o | — | 21 |
-| [volume-to-capacity-ratio.yml](performance-measure/volume-to-capacity-ratio.yml) | performance-measure | Volume-to-capacity ratio | 3 | 3v / 1i / 0o | 0v / 1i / 0o | 23 |
+| [volume-to-capacity-ratio.yml](performance-measure/volume-to-capacity-ratio.yml) | performance-measure | Volume-to-capacity ratio | 5 | 5v / 2i / 0o | 0v / 1i / 0o | 35 |
 | [alcohol-impaired-pedestrian.yml](road-user-type/alcohol-impaired-pedestrian.yml) | road-user-type | Alcohol-impaired pedestrian | 9 | 18v / 8i / 2o | 0v / 1i / 0o | 75 |
 | [bus-or-coach-passenger.yml](road-user-type/bus-or-coach-passenger.yml) | road-user-type | Bus or coach passenger | 7 | 9v / 9i / 3o | 0v / 1i / 0o | 61 |
 | [child-cyclist.yml](road-user-type/child-cyclist.yml) | road-user-type | Child cyclist | 7 | 8v / 6i / 1o | 0v / 2i / 0o | 61 |

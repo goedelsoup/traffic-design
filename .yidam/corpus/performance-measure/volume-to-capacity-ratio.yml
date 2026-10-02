@@ -9,6 +9,14 @@ description: |
   results in more lanes being added to a roundabout than may be necessary". [verified] The
   threshold therefore sets the number of lanes, and with it the multilane safety penalty in
   the crash factors. [inference]
+  The same ratio drives network models, where a
+  [volume delay function](../model/bpr-volume-delay-function.yml) turns a link's v/c into its
+  travel speed. [verified] Source:
+  [Barka and Politis 2021](../../catalog/barka-2021-thessaloniki-volume-delay-functions.md)
+  §2.1. There the capacity itself was not measured independently on the ring road: it was set
+  as "the 95th percentile of the observed hourly vehicle flows". [verified] Source: §3.3. A
+  ratio is only as good as its denominator, and the two sources fix capacity in different
+  ways. [inference]
 properties:
   measure_family: efficiency
   unit: dimensionless
@@ -17,7 +25,11 @@ links:
   - target: ../flow-phenomenon/roundabout-entry-queue.yml
     relationship: measures
     claim_tag: inference
+  - target: ../model/bpr-volume-delay-function.yml
+    relationship: related-to
   - target: ../../catalog/nchrp-1043.md
+    relationship: cites
+  - target: ../../catalog/barka-2021-thessaloniki-volume-delay-functions.md
     relationship: cites
   - target: ../performance-measure.ont.yml
     relationship: instance-of

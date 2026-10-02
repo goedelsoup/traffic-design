@@ -1,0 +1,58 @@
+class: model
+label: BPR volume delay function
+description: |
+  The function a regional traffic model uses to slow traffic on a link as more of it is
+  assigned there: travel speed, or travel time, falls as volume approaches capacity.
+  [inference] It is how a network model decides that a new road, a lane removed or a closed
+  street pushes traffic onto other routes. [inference] "Volume delay functions have been widely
+  applied in macroscopic traffic assignment". [verified] Source:
+  [Barka and Politis 2021](../../catalog/barka-2021-thessaloniki-volume-delay-functions.md) §1.
+  The Bureau of Public Roads form is the most used, with default values a = 0.15 and b = 4.
+  [verified] It is known to "underestimate travel speeds for v/c ratios of less than 1 and to
+  overestimate them for v/c ratios higher than 1". [verified] Source: §2.1, citing earlier
+  work.
+
+  **Fitted to one city.** Barka and Politis fitted it to hourly speed and volume pairs on the
+  Thessaloniki ring road, from 9 detector sites over ten months, and on six city-centre streets
+  over 48 hours. [verified] BPR fitted better than the Conical, Akcelik and Modified Davidson
+  forms on every section, with errors of 2.58 to 5.09 km/h. [verified] Source: Tables 5–11
+  and §5. But the fitted b ran from 0.765 to 2.795, never near the default 4. [verified]
+  Source: Tables 5–11. On the ring road, where congestion was not reached, the curve was
+  almost a straight line, and it explained under half of the variation in speed (R² 0.489 and
+  0.277). [verified] Source: §4.1–4.2.
+  A curve fitted where congestion is rare says little about speeds once a link is full.
+  [inference] The authors say as much: such curves "can not simulate the traffic conditions
+  when volumes exceeds capacity". [verified] Source: §6. Capacity on the ring road was set as
+  the 95th percentile of observed flow, so it is not an independent measure. [verified]
+  Source: §3.3.
+
+  **What it misses.** A volume delay function gives each link a speed from its own volume. It
+  has no queue that spills back to the link upstream, and no
+  [capacity drop](../flow-phenomenon/bottleneck-capacity-drop.yml) once a queue forms.
+  [inference] A design that adds or removes capacity at one bottleneck is therefore judged by
+  how far its v/c moves along a curve that, in this study, was fitted mostly below
+  congestion. [inference] Whether default or locally fitted parameters give better route
+  forecasts for a design change is [open].
+properties:
+  model_family: macroscopic-flow
+  formulation: |
+    u = u₀ / (1 + a·xᵇ), where u is the travel speed on the road section, u₀ the free-flow
+    speed, x the volume to capacity ratio, and a and b parameters to be fitted. [verified]
+    Source: Barka and Politis 2021 §2.1. The default values are a = 0.15 and b = 4.
+    [verified] Source: §2.1. Its more familiar form, in travel time, is t = t₀(1 + a·xᵇ).
+    [inference]
+links:
+  - target: ../performance-measure/volume-to-capacity-ratio.yml
+    relationship: related-to
+    claim_tag: verified
+    source: barka-2021-thessaloniki-volume-delay-functions
+  - target: ../flow-phenomenon/bottleneck-capacity-drop.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../flow-phenomenon/free-flow-speed-distribution.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/barka-2021-thessaloniki-volume-delay-functions.md
+    relationship: cites
+  - target: ../model.ont.yml
+    relationship: instance-of
