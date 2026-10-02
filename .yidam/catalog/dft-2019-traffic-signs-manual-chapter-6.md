@@ -101,6 +101,21 @@ Puffin crossings) in full.
 - §16.2.1: "The minimum width for a Zebra crossing is 2.4 m. The width used at individual
   sites will vary according to the site circumstances, but where pedestrian flows are over 600
   per hour a wider crossing may be helpful (see 15.7.5)."
+- Read later, for cyclists at signals. §12.4.9 (p. 84): "The early release phase should be
+  long enough to allow cyclists to travel beyond the left turn conflict point before other
+  vehicles reach that point. Experience so far suggests an early start phase of 4 s gives
+  cyclists good priority without unduly delaying traffic." "An early start phase of less than
+  3 s is not recommended." §12.13.3 (p. 95): with a green cycle aspect instead of low-level
+  signals "Typically an extra 2 s are required".
+- §12.14.5 (p. 96), advanced stop lines: "The two Stop lines must be between 4 and 7.5 m apart;
+  the area between them across the full width of the approach is available for cyclists to
+  wait at the red light." Figures 12-13 to 12-15 mark the gap "4000 min" and "7500 max".
+  §12.14.2 (p. 95): the approach lane is "preferably a minimum of 1.5 m wide". §12.14.4 (p. 96):
+  "Cyclists may cross the first Stop line at any point, whether or not an approach lane or gate
+  is provided, but must stop at the second." ASLs without an approach lane or gate "may not be
+  accessible to all, for example, 3 and 4 wheeled cycles and child cyclists may not be willing
+  or able to overtake, especially when vehicles are already queuing." §12.14.1: ASLs "are not
+  permitted at level crossings." §12.14 gives no basis for the 4 m and 7.5 m limits.
 
 **Defects noticed:**
 

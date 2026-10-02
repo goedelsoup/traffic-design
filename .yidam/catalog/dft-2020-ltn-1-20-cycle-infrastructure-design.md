@@ -114,6 +114,24 @@ Later read: §5.4.1 with Table 5-1, and §10.4.7.
   car passing cycle, no car parking", "4.6m with car parking on one side of the road", "6.6m
   with car parking on both sides of the road". §7.3.5 gives no source for "found to be
   successful" and does not define "low".
+- **Advanced stop lines, §10.6.40–10.6.49 (pp. 119–120), read later.** Early release: "an
+  early start phase of 4 seconds gives cyclists good priority without unduly delaying traffic";
+  "An early start phase of less than 3 s is not recommended" (§10.6.40). "ASLs do not remove
+  conflict with motor vehicles and are therefore unattractive to less confident cyclists."
+  "ASLs only provide benefit to cyclists on a signal approach when the traffic signals are on
+  red. They have little value on approaches that are free-flowing for most of the cycle, and/or
+  with multiple lanes" (§10.6.43). ASLs should "only be considered to meet the full
+  accessibility needs of most people" where flows are "less than 5,000 PCUs per day", there
+  are "no more than two traffic lanes", the approach "is on green for no more than 30% of the
+  cycle time", and there is "a nearside protected route to the ASL" wide enough for the cycle
+  design vehicle (§10.6.44). Approach lanes "should be at least 2.0 m wide to accommodate the
+  cycle design vehicle" (§10.6.46).
+- **Junction Assessment Tool, Appendix B (p. 183), read later for ASL depth.** For all
+  movements at traffic signals, the middle score of 1 is given for "Advance Cycle Stop lines,
+  at least 5m deep" where "the signals on the approach are on green for <30% of the cycle
+  time". Footnote 64: "7.5m deep ASLs are preferred". The tool "is an adaptation of a similar
+  tool in the 2014 London Cycling Design Standards" (Appendix B §1, p. 178). No basis is given
+  for 5 m or 7.5 m in Appendix B or §10.6.
 
 ## Defects noticed
 
