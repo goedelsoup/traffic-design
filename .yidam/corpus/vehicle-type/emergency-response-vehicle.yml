@@ -1,0 +1,68 @@
+class: vehicle-type
+label: Emergency response vehicle
+description: |
+  An ambulance, police car or fire appliance driving to an emergency under warning lights and
+  siren, which the law in many places lets pass red lights and exceed limits while other road
+  users give way. [inference] What sets it apart in a traffic design is not its size but that
+  it travels against the design's own priorities, and depends on other drivers noticing it in
+  time. [inference]
+
+  **What it meets at junctions.** In forward-camera video of German ambulance runs, coders found
+  a potentially critical situation every 33.0 seconds, most of them right-of-way situations at
+  red lights, unsigned junctions and stop or yield signs. [verified] The vehicles were rescue
+  transport vehicles of about 4.7 tonnes and emergency physicians' cars under 3.5 tonnes.
+  [verified] Source: [Prohn and Herbig 2023](../../catalog/prohn-2023-blue-light-driving-video.md),
+  Methods and Results. The junction case is in the
+  [right-of-way conflict](../interaction/emergency-vehicle-right-of-way-conflict.yml).
+
+  **Being noticed from behind.** The authors of one simulator study write that "As modern
+  vehicles become increasingly soundproof, the effectiveness of today’s sirens decrease".
+  [verified] Source: [Weibull et al. 2026](../../catalog/weibull-2026-emergency-vehicle-alert-false-warnings.md),
+  Introduction. That claim rests on an earlier study not read here. [verified] It is the
+  mirror of the [quiet electric car](../human-factor/auditory-detection-of-quiet-vehicles.yml)
+  that a pedestrian cannot hear: here the sound is loud but the listener is sealed in.
+  [inference]
+  Their study tested an in-car alert instead. 80 drivers held 120 km/h on a simulated
+  three-lane highway while an ambulance or police car came up behind at 165 km/h, with a spoken
+  or a displayed alert about 18 seconds before it passed. [verified] The outcome was the time
+  the emergency vehicle lost behind a driver who had not yet moved over. [verified] With a
+  spoken alert it lost 3.37 s on average, and with a visual one 5.41 s. [verified] Source:
+  Method and Results. So the voice saved about 2 seconds per encounter. [inference]
+  One of each driver's three alerts was false. Drivers whose first alert was true cost the
+  emergency vehicle 1.58 s at that first true encounter. [verified] Drivers who had first had
+  a false alert cost it 8.45 s, falling to 3.95 s at their second true encounter. [verified]
+  Source: Results. So at the first true encounter, drivers who had already had a false alarm
+  cost it over five times as much as those who had not. [inference] After one true and one false alert each, the order no
+  longer mattered. [verified] Source: Conclusion.
+
+  **Limits.** It was a fixed-base simulator on one straight highway, with one speed and one
+  alert lead time. [verified] 15% of the drivers reported a hearing impairment, and the
+  authors note a spoken alert can be missed for that reason or for noisy passengers.
+  [verified] Source: Method and Discussion. The analysis appears to have dropped eight
+  drivers, and the article does not say so. [inference] Source: catalog defects. Such alerts
+  are a prototype, and whether they shorten response times on real roads is [open].
+
+  **For a design.** Where a route carries many emergency runs, the junctions where cross
+  traffic has no signal to stop, and multilane roads where drivers must clear a lane, are
+  where noticing in time matters most. [inference] An alerting system that sends false alarms
+  costs time at the next true one, so its reliability is part of the design. [inference]
+properties: {}
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: carries
+  - target: ../interaction/emergency-vehicle-right-of-way-conflict.yml
+    relationship: related-to
+    claim_tag: verified
+    source: prohn-2023-blue-light-driving-video
+  - target: ../maneuver/freeway-lane-change.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../human-factor/auditory-detection-of-quiet-vehicles.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/prohn-2023-blue-light-driving-video.md
+    relationship: cites
+  - target: ../../catalog/weibull-2026-emergency-vehicle-alert-false-warnings.md
+    relationship: cites
+  - target: ../vehicle-type.ont.yml
+    relationship: instance-of
