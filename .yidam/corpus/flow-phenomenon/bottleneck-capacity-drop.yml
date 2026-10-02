@@ -24,6 +24,15 @@ description: |
   p. ES-5. The report credits metering with "better merging of ramp traffic". [verified]
   Source: p. ES-6. That fits a capacity drop at the merges, though the study did not measure
   queue discharge directly. [inference]
+  The same signature appeared when demand rose rather than control changed. During a 35-day
+  transit strike in Los Angeles, weekday peak freeway flow per lane fell 2.2% while detector
+  occupancy rose 12% and delay rose 47%. [verified] Source:
+  [Anderson 2013](../../catalog/anderson-2013-los-angeles-transit-strike-congestion.md)
+  pp. 15–17. More vehicles were on the freeway but fewer passed each detector, which is what
+  a capacity drop predicts once extra demand tips more bottlenecks into queuing. [inference]
+  The paper measured flow and speed at detectors, not discharge at identified bottlenecks, so
+  it shows the system-wide effect, not the drop at any one site. [inference] See the
+  [public transport service stoppage](../context/public-transport-service-stoppage.yml).
   The drop arises from how drivers accelerate out of the queue and the gaps they keep while
   doing so, which makes it a product of car-following. [inference] Yuan et al. leave the
   mechanism to future research, and why waves discharge less than standing queues is [open].
@@ -34,7 +43,12 @@ links:
   - target: ../behavior/car-following.yml
     relationship: emerges-from
     claim_tag: inference
+  - target: ../context/public-transport-service-stoppage.yml
+    relationship: related-to
+    claim_tag: inference
   - target: ../../catalog/yuan-2017.md
+    relationship: cites
+  - target: ../../catalog/anderson-2013-los-angeles-transit-strike-congestion.md
     relationship: cites
   - target: ../../catalog/treiber-hennecke-helbing-2000.md
     relationship: cites
