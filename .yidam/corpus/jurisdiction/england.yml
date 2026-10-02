@@ -17,10 +17,20 @@ description: |
   article 2. No equivalent English order has been read, so England is taken to remain at
   30 mph. [inference] That pair is the corpus's main natural comparison between the two limits.
   [inference]
+  Cycle infrastructure guidance, [LTN 1/20](../../catalog/dft-2020-ltn-1-20-cycle-infrastructure-design.md), covers England and Northern Ireland together.
+  [verified] Source: §1.2.1–1.3.1.
 properties:
   level: subnational
   drives_on: left
 links:
+  - target: ../design-standard/ltn-1-20-cycle-track-width.yml
+    relationship: adopts
+    claim_tag: verified
+    source: dft-2020-ltn-1-20-cycle-infrastructure-design
+  - target: ../design-standard/ltn-1-20-cycle-track-buffer-separation.yml
+    relationship: adopts
+    claim_tag: verified
+    source: dft-2020-ltn-1-20-cycle-infrastructure-design
   - target: ../design-standard/adb-volume-2-escape-route-and-exit-width.yml
     relationship: adopts
     claim_tag: verified
@@ -31,6 +41,8 @@ links:
   - target: ../../catalog/mhclg-approved-document-b-volume-2-2019-2026.md
     relationship: cites
   - target: ../../catalog/wsi-2022-800-restricted-roads-20mph-wales.md
+    relationship: cites
+  - target: ../../catalog/dft-2020-ltn-1-20-cycle-infrastructure-design.md
     relationship: cites
   - target: ../jurisdiction.ont.yml
     relationship: instance-of

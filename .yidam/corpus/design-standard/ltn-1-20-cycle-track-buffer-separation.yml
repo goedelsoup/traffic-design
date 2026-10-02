@@ -2,7 +2,8 @@ class: design-standard
 label: LTN 1/20 separation between a cycle track and the carriageway, by speed limit
 description: |
   How far a kerbed cycle track should sit from the edge of the motor carriageway, set by the
-  road's speed limit in England's cycle infrastructure guidance. [inference]
+  road's speed limit in the cycle infrastructure guidance for England and Northern
+  Ireland. [inference]
 
   **What it says.** Table 6-1 gives a desirable and an absolute minimum horizontal
   separation: 0.5 m and 0 at 30 mph, 1.0 m and 0.5 m at 40 mph, 2.0 m and 1.5 m at 50 mph,
@@ -41,6 +42,12 @@ properties:
 links:
   - target: ../jurisdiction/england.yml
     relationship: applies-in
+    claim_tag: verified
+    source: dft-2020-ltn-1-20-cycle-infrastructure-design
+  - target: ../jurisdiction/northern-ireland.yml
+    relationship: applies-in
+    claim_tag: verified
+    source: dft-2020-ltn-1-20-cycle-infrastructure-design
   - target: ../design-element/cycle-track.yml
     relationship: related-to
   - target: ltn-1-20-cycle-track-width.yml

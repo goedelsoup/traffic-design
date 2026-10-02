@@ -18,7 +18,7 @@ Government and Welsh Government, *Traffic Signs Manual, Chapter 6: Traffic Contr
 TSO, 2019. ISBN 978 0 11 553744 8. Title, authors, publisher, year and ISBN are from the title
 page and imprint.
 
-**What was read:** Tables 11-1 and 11-2, §11.8–11.12 (clearance periods, kerbside and on-crossing detection,
+**What was read:** §1.1.3 ("The Manual applies to the United Kingdom."), Tables 11-1 and 11-2, §11.8–11.12 (clearance periods, kerbside and on-crossing detection,
 countdown), §15.8 (zig-zag and terminal lines) and §18–19 (signal-controlled crossings,
 Puffin crossings) in full.
 

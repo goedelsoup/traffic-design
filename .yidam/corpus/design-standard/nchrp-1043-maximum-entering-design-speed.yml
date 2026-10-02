@@ -19,6 +19,7 @@ links:
     relationship: prescribes
   - target: ../jurisdiction/united-states.yml
     relationship: applies-in
+    claim_tag: inference
   - target: ../../catalog/nchrp-1043.md
     relationship: cites
   - target: ../design-standard.ont.yml
