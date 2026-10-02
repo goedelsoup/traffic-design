@@ -22,7 +22,16 @@ description: |
   in the zone (102 in six months), too few to resolve a change of a few percent. [inference]
   The authors suggest that faster traffic and less "cushioning" by dense traffic may offset
   the gain, but they measured neither speed nor density. [verified] Source: Itzkowitz et al.
-  2026, Discussion. Whether harmful crashes fall with longer follow-up is [open].
+  2026, Discussion.
+  **New York, first year.** The state's anniversary release reports 11% fewer vehicles
+  entering, crashes in the zone down 7% and traffic injuries down 8%. [verified] It also
+  reports weekday vehicle speeds in the zone up 4%. [verified] Source: [New York Governor 2026](../../catalog/nys-governor-2026-congestion-pricing-first-year.md). That is the
+  faster traffic the authors suspected, and it is small. [inference] The release gives no
+  comparison area, baseline or interval, and its 40% fall in deaths "as of July" rests on very
+  few deaths. [verified] Source: catalog defects. So an 8% fall in injuries over the year fits
+  the six-month estimate of 0.96 without separating it from the trend outside the zone.
+  [inference] Whether harmful crashes fall once a controlled design is applied to the longer
+  period is still [open].
 
   **London, Stockholm and Milan.** A scoping review found 18 publications, eight on London.
   16 reported reduced harm for at least one outcome or scenario. [verified] Reported falls in
@@ -65,6 +74,8 @@ properties:
     rules and devices inside it. [inference]
 links:
   - target: ../../catalog/itzkowitz-2026-nyc-congestion-relief-zone-crashes.md
+    relationship: cites
+  - target: ../../catalog/nys-governor-2026-congestion-pricing-first-year.md
     relationship: cites
   - target: ../../catalog/singichetti-2021-congestion-pricing-safety-review.md
     relationship: cites
