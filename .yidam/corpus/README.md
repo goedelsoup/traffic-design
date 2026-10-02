@@ -154,7 +154,7 @@ Sorted by: kind, then alphabetically.
 | [street-lighting.yml](design-element/street-lighting.yml) | design-element | Street lighting | 4 | 7v / 6i / 1o | 0v / 1i / 0o | 40 |
 | [streetcar-track.yml](design-element/streetcar-track.yml) | design-element | Streetcar or train track in the riding surface | 3 | 4v / 2i / 0o | — | 28 |
 | [travel-lane.yml](design-element/travel-lane.yml) | design-element | Travel lane | 3 | 0v / 2i / 0o | — | 16 |
-| [advance-warning-sign-distance.yml](design-parameter/advance-warning-sign-distance.yml) | design-parameter | Advance warning sign placement distance | 4 | 5v / 5i / 1o | 0v / 1i / 0o | 40 |
+| [advance-warning-sign-distance.yml](design-parameter/advance-warning-sign-distance.yml) | design-parameter | Advance warning sign placement distance | 4 | 5v / 7i / 1o | 0v / 1i / 0o | 44 |
 | [advanced-stop-line-depth.yml](design-parameter/advanced-stop-line-depth.yml) | design-parameter | Advanced stop line depth | 7 | 9v / 5i / 2o | 3v / 1i / 0o | 60 |
 | [calming-device-spacing.yml](design-parameter/calming-device-spacing.yml) | design-parameter | Calming device spacing | 7 | 5v / 0i / 0o | — | 38 |
 | [carriageway-width.yml](design-parameter/carriageway-width.yml) | design-parameter | Carriageway width | 5 | 6v / 6i / 1o | 0v / 1i / 0o | 42 |
@@ -170,19 +170,19 @@ Sorted by: kind, then alphabetically.
 | [kerb-height.yml](design-parameter/kerb-height.yml) | design-parameter | Kerb height | 6 | 6v / 7i / 2o | — | 55 |
 | [lane-width.yml](design-parameter/lane-width.yml) | design-parameter | Lane width | 2 | 0v / 1i / 1o | — | 17 |
 | [leading-pedestrian-interval-duration.yml](design-parameter/leading-pedestrian-interval-duration.yml) | design-parameter | Leading pedestrian interval duration | 6 | 3v / 0i / 1o | — | 32 |
-| [pedestrian-change-interval.yml](design-parameter/pedestrian-change-interval.yml) | design-parameter | Pedestrian change interval | 10 | 7v / 6i / 1o | 3v / 3i / 0o | 71 |
+| [pedestrian-change-interval.yml](design-parameter/pedestrian-change-interval.yml) | design-parameter | Pedestrian change interval | 10 | 7v / 7i / 1o | 3v / 3i / 0o | 73 |
 | [refuge-island-depth.yml](design-parameter/refuge-island-depth.yml) | design-parameter | Refuge island depth (along the line of crossing) | 9 | 6v / 7i / 1o | 0v / 1i / 0o | 60 |
 | [stair-effective-width.yml](design-parameter/stair-effective-width.yml) | design-parameter | Stair effective width | 3 | 3v / 3i / 1o | — | 30 |
-| [stopping-sight-distance.yml](design-parameter/stopping-sight-distance.yml) | design-parameter | Stopping sight distance | 7 | 5v / 4i / 0o | — | 52 |
+| [stopping-sight-distance.yml](design-parameter/stopping-sight-distance.yml) | design-parameter | Stopping sight distance | 7 | 5v / 7i / 0o | — | 58 |
 | [walk-interval-duration.yml](design-parameter/walk-interval-duration.yml) | design-parameter | Walk interval duration | 10 | 5v / 9i / 1o | 1v / 0i / 0o | 60 |
-| [yellow-change-interval.yml](design-parameter/yellow-change-interval.yml) | design-parameter | Yellow change interval | 3 | 2v / 3i / 1o | — | 30 |
-| [aashto-green-book-stopping-sight-distance.yml](design-standard/aashto-green-book-stopping-sight-distance.yml) | design-standard | AASHTO Green Book stopping sight distance | 5 | 2v / 1i / 1o | — | 28 |
+| [yellow-change-interval.yml](design-parameter/yellow-change-interval.yml) | design-parameter | Yellow change interval | 3 | 2v / 4i / 1o | — | 32 |
+| [aashto-green-book-stopping-sight-distance.yml](design-standard/aashto-green-book-stopping-sight-distance.yml) | design-standard | AASHTO Green Book stopping sight distance | 5 | 2v / 2i / 1o | — | 30 |
 | [adb-volume-2-escape-route-and-exit-width.yml](design-standard/adb-volume-2-escape-route-and-exit-width.yml) | design-standard | Approved Document B, width and number of escape routes and exits | 6 | 11v / 4i / 1o | — | 48 |
 | [austria-stvo-cyclist-passing-distance.yml](design-standard/austria-stvo-cyclist-passing-distance.yml) | design-standard | Austrian minimum distance for overtaking a cyclist (StVO § 15(4)) | 10 | 9v / 4i / 1o | 3v / 2i / 0o | 77 |
 | [inclusive-mobility-2021-dropped-kerb.yml](design-standard/inclusive-mobility-2021-dropped-kerb.yml) | design-standard | Inclusive Mobility dropped kerb | 4 | 6v / 2i / 1o | 0v / 1i / 0o | 35 |
 | [ltn-1-20-cycle-track-buffer-separation.yml](design-standard/ltn-1-20-cycle-track-buffer-separation.yml) | design-standard | LTN 1/20 separation between a cycle track and the carriageway, by speed limit | 12 | 7v / 6i / 2o | 2v / 0i / 0o | 70 |
 | [ltn-1-20-cycle-track-width.yml](design-standard/ltn-1-20-cycle-track-width.yml) | design-standard | LTN 1/20 cycle lane and track widths | 6 | 9v / 4i / 1o | 2v / 1i / 0o | 51 |
-| [manual-for-streets-stopping-sight-distance.yml](design-standard/manual-for-streets-stopping-sight-distance.yml) | design-standard | Manual for Streets stopping sight distance | 5 | 5v / 0i / 1o | — | 35 |
+| [manual-for-streets-stopping-sight-distance.yml](design-standard/manual-for-streets-stopping-sight-distance.yml) | design-standard | Manual for Streets stopping sight distance | 5 | 5v / 1i / 1o | — | 39 |
 | [mutcd-2009-advance-warning-sign-placement.yml](design-standard/mutcd-2009-advance-warning-sign-placement.yml) | design-standard | MUTCD 2009 — advance placement of warning signs (Table 2C-4) | 5 | 6v / 1i / 1o | 2v / 0i / 0o | 37 |
 | [mutcd-2009-marked-crosswalk-at-uncontrolled-location.yml](design-standard/mutcd-2009-marked-crosswalk-at-uncontrolled-location.yml) | design-standard | MUTCD 2009 — when a marked crosswalk alone should not be installed at an uncontrolled location | 5 | 9v / 3i / 1o | — | 47 |
 | [mutcd-2009-multi-way-stop.yml](design-standard/mutcd-2009-multi-way-stop.yml) | design-standard | MUTCD 2009 multi-way stop criteria | 4 | 6v / 1i / 2o | — | 35 |
@@ -197,7 +197,7 @@ Sorted by: kind, then alphabetically.
 | [nchrp-1043-maximum-entering-design-speed.yml](design-standard/nchrp-1043-maximum-entering-design-speed.yml) | design-standard | NCHRP 1043 maximum entering design speed | 4 | 2v / 1i / 0o | 0v / 1i / 0o | 26 |
 | [sa-dpti-scramble-crossing.yml](design-standard/sa-dpti-scramble-crossing.yml) | design-standard | South Australia DPTI conditions for scramble pedestrian crossings | 5 | 11v / 2i / 1o | — | 47 |
 | [tsm-6-cycle-early-release.yml](design-standard/tsm-6-cycle-early-release.yml) | design-standard | Traffic Signs Manual cycle early release duration | 9 | 7v / 5i / 1o | 2v / 3i / 0o | 64 |
-| [tsm-6-pedestrian-clearance-period.yml](design-standard/tsm-6-pedestrian-clearance-period.yml) | design-standard | Traffic Signs Manual pedestrian clearance period | 9 | 7v / 3i / 1o | 5v / 2i / 0o | 65 |
+| [tsm-6-pedestrian-clearance-period.yml](design-standard/tsm-6-pedestrian-clearance-period.yml) | design-standard | Traffic Signs Manual pedestrian clearance period | 9 | 7v / 4i / 1o | 5v / 2i / 0o | 67 |
 | [wales-20mph-restricted-roads-default.yml](design-standard/wales-20mph-restricted-roads-default.yml) | design-standard | Wales 20 mph default limit on restricted roads | 5 | 5v / 3i / 1o | 1v / 1i / 0o | 39 |
 | [bicycle-street.yml](facility/bicycle-street.yml) | facility | Bicycle street with motor traffic admitted | 13 | 29v / 7i / 1o | 7v / 4i / 0o | 133 |
 | [bus-stop-bypass.yml](facility/bus-stop-bypass.yml) | facility | Bus stop bypass | 10 | 15v / 7i / 1o | — | 69 |
@@ -255,7 +255,7 @@ Sorted by: kind, then alphabetically.
 | [nchrp-1043-twsc-to-roundabout-cmf.yml](finding/nchrp-1043-twsc-to-roundabout-cmf.yml) | finding | Converting a two-way stop-controlled intersection to a roundabout cuts injury crashes by about 80% | 7 | 4v / 2i / 0o | 0v / 4i / 0o | 47 |
 | [nchrp-504-no-lane-width-relationship.yml](finding/nchrp-504-no-lane-width-relationship.yml) | finding | NCHRP 504 — no apparent relationship between lane width and free-flow speed | 5 | 4v / 1i / 0o | 0v / 0i / 1o | 36 |
 | [nchrp-572-entry-capacity-conflicting-flow.yml](finding/nchrp-572-entry-capacity-conflicting-flow.yml) | finding | NCHRP 572 — single-lane roundabout entry capacity falls exponentially with conflicting flow at US sites | 7 | 8v / 4i / 0o | 1v / 0i / 0o | 56 |
-| [nchrp-731-brake-response-deceleration.yml](finding/nchrp-731-brake-response-deceleration.yml) | finding | NCHRP 731 — drivers stopping at yellow brake after 1.00 s and decelerate at 10.08 ft/s² on average | 4 | 4v / 2i / 0o | 0v / 1i / 0o | 36 |
+| [nchrp-731-brake-response-deceleration.yml](finding/nchrp-731-brake-response-deceleration.yml) | finding | NCHRP 731 — drivers stopping at yellow brake after 1.00 s and decelerate at 10.08 ft/s² on average | 4 | 4v / 3i / 0o | 0v / 1i / 0o | 39 |
 | [nchrp-731-stopping-probability-band.yml](finding/nchrp-731-stopping-probability-band.yml) | finding | NCHRP 731 — drivers 2.5 to 5.2 s from the stop line split between stopping and going | 5 | 3v / 2i / 0o | 0v / 2i / 0o | 36 |
 | [nchrp-841-advance-yield-line-crashes.yml](finding/nchrp-841-advance-yield-line-crashes.yml) | finding | NCHRP 841 — advance yield or stop lines with signs went with fewer pedestrian crashes before-after (CMF 0.636), less clearly across sites | 6 | 6v / 2i / 0o | 0v / 2i / 0o | 45 |
 | [nchrp-841-phb-pedestrian-crashes.yml](finding/nchrp-841-phb-pedestrian-crashes.yml) | finding | NCHRP 841 — pedestrian hybrid beacons with advance markings went with about a quarter of the expected pedestrian crashes | 7 | 12v / 4i / 0o | 0v / 2i / 0o | 59 |
@@ -268,7 +268,7 @@ Sorted by: kind, then alphabetically.
 | [perez-zuriaga-2021-overtaking-clearance.yml](finding/perez-zuriaga-2021-overtaking-clearance.yml) | finding | Pérez-Zuriaga et al. 2021 — drivers left cyclists a mean 1.84 m on Spanish rural roads and a quarter passed closer than the 1.5 m law, least room where opposing traffic was heaviest | 6 | 5v / 4i / 0o | 0v / 1i / 0o | 47 |
 | [pouw-2024-stair-free-stream-speed.yml](finding/pouw-2024-stair-free-stream-speed.yml) | finding | Pouw et al. — free-stream stair descent at 0.73 m/s mean, 0.58 mode | 5 | 5v / 3i / 0o | 0v / 1i / 0o | 36 |
 | [pouw-2024-stair-speed-density.yml](finding/pouw-2024-stair-speed-density.yml) | finding | Pouw et al. — on a stair, the walker ahead slows people and the walker beside does not | 6 | 7v / 2i / 0o | — | 39 |
-| [retting-2002-change-interval-retiming.yml](finding/retting-2002-change-interval-retiming.yml) | finding | Retting, Chapline and Williams 2002 — re-timing yellow and all-red to ITE cut injury crashes 12% and pedestrian/bicyclist crashes 37% | 5 | 2v / 2i / 0o | 0v / 1i / 0o | 39 |
+| [retting-2002-change-interval-retiming.yml](finding/retting-2002-change-interval-retiming.yml) | finding | Retting, Chapline and Williams 2002 — re-timing yellow and all-red to ITE cut injury crashes 12% and pedestrian/bicyclist crashes 37% | 5 | 2v / 3i / 1o | 0v / 1i / 0o | 43 |
 | [retting-2008-longer-yellow-red-light-running.yml](finding/retting-2008-longer-yellow-red-light-running.yml) | finding | Retting, Ferguson and Farmer 2008 — a yellow about 1 s longer cut the odds of red light running by 36% | 4 | 3v / 1i / 0o | — | 30 |
 | [roudsari-2004-ltv-pedestrian-mortality.yml](finding/roudsari-2004-ltv-pedestrian-mortality.yml) | finding | Roudsari et al. 2004 — light trucks kill struck pedestrians at about 3.4 times the rate of cars | 4 | 3v / 1i / 0o | — | 30 |
 | [ryu-2025-korea-child-pedestrian-severity.yml](finding/ryu-2025-korea-child-pedestrian-severity.yml) | finding | Ryu et al. 2025 — after Korea's 2020 child-protection-zone amendment, child pedestrians reaching emergency departments were less often severely injured | 4 | 5v / 6i / 0o | 0v / 1i / 0o | 40 |
@@ -430,7 +430,7 @@ Sorted by: kind, then alphabetically.
 | [separated-network-draws-micromobility-routes.yml](mechanism/separated-network-draws-micromobility-routes.yml) | mechanism | Separated bicycle infrastructure draws micromobility riders onto longer routes | 5 | 4v / 5i / 0o | — | 39 |
 | [single-vehicle-wave-damping.yml](mechanism/single-vehicle-wave-damping.yml) | mechanism | One vehicle holding a steady speed damps stop-and-go waves behind it | 7 | 8v / 2i / 1o | — | 51 |
 | [speed-recovery-between-devices.yml](mechanism/speed-recovery-between-devices.yml) | mechanism | Speed recovery between calming devices | 9 | 5v / 5i / 0o | — | 58 |
-| [yellow-interval-dilemma-zone.yml](mechanism/yellow-interval-dilemma-zone.yml) | mechanism | Yellow interval creates a dilemma zone | 10 | 8v / 2i / 2o | — | 59 |
+| [yellow-interval-dilemma-zone.yml](mechanism/yellow-interval-dilemma-zone.yml) | mechanism | Yellow interval creates a dilemma zone | 10 | 8v / 3i / 2o | — | 62 |
 | [bicycle-free-riding-power-model.yml](model/bicycle-free-riding-power-model.yml) | model | Power-based bicycle free-riding speed model | 5 | 8v / 4i / 1o | 0v / 1i / 0o | 54 |
 | [bpr-volume-delay-function.yml](model/bpr-volume-delay-function.yml) | model | BPR volume delay function | 5 | 11v / 6i / 1o | 1v / 2i / 0o | 58 |
 | [brake-light-cellular-automaton.yml](model/brake-light-cellular-automaton.yml) | model | Brake-light cellular automaton for highway traffic | 4 | 12v / 4i / 0o | 1v / 1i / 0o | 54 |
@@ -501,7 +501,7 @@ Sorted by: kind, then alphabetically.
 | [cyclist-riding-a-kerbside-bus-lane-past-stops.yml](scenario/cyclist-riding-a-kerbside-bus-lane-past-stops.yml) | scenario | Cyclist riding a kerbside bus lane past stops | 13 | 6v / 10i / 2o | 1v / 4i / 0o | 85 |
 | [cyclists-at-german-zebra-crossing.yml](scenario/cyclists-at-german-zebra-crossing.yml) | scenario | Cyclists meeting pedestrians at a zebra crossing on a two-lane German street | 5 | 4v / 6i / 5o | — | 46 |
 | [festival-crowd-dispersing-over-a-footbridge.yml](scenario/festival-crowd-dispersing-over-a-footbridge.yml) | scenario | Festival crowd dispersing over a long footbridge | 9 | 4v / 11i / 2o | — | 65 |
-| [fixed-time-signal-added-at-a-mixed-traffic-t-junction.yml](scenario/fixed-time-signal-added-at-a-mixed-traffic-t-junction.yml) | scenario | Fixed-time signal added at a busy mixed-traffic T-junction with no pedestrian phase | 11 | 13v / 13i / 2o | 6v / 3i / 0o | 101 |
+| [fixed-time-signal-added-at-a-mixed-traffic-t-junction.yml](scenario/fixed-time-signal-added-at-a-mixed-traffic-t-junction.yml) | scenario | Fixed-time signal added at a busy mixed-traffic T-junction with no pedestrian phase | 11 | 13v / 14i / 2o | 6v / 3i / 0o | 103 |
 | [freeway-lane-drop-in-rain.yml](scenario/freeway-lane-drop-in-rain.yml) | scenario | Freeway lane drop at the evening peak in rain | 11 | 5v / 11i / 1o | 0v / 1i / 0o | 70 |
 | [greenway-trail-crossing-of-a-35-mph-street.yml](scenario/greenway-trail-crossing-of-a-35-mph-street.yml) | scenario | Greenway trail crossing a multilane 35 mph street, push-button beacon | 9 | 11v / 9i / 3o | — | 74 |
 | [multilane-rrfb-crossing-at-night.yml](scenario/multilane-rrfb-crossing-at-night.yml) | scenario | Multilane uncontrolled crosswalk with an RRFB, after dark | 8 | 5v / 4i / 1o | — | 51 |
