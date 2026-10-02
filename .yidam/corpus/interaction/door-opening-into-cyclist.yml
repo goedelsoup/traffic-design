@@ -35,9 +35,16 @@ description: |
   [shared lane marking](../control-device/shared-lane-marking.yml) for this purpose. Beside
   parallel parking, its centre should be at least 11 ft (3.35 m) from the curb. [verified]
   Source: [MUTCD 2009](../../catalog/mutcd-2009.md) §9C.07 ¶01, ¶04. That offset tells the
-  rider where to ride; it does not keep them there. [inference] The one evaluation read here
-  recorded no rider positions, so whether the marking moves riders out of the door zone is
-  [open].
+  rider where to ride; it does not keep them there. [inference] On Massachusetts Avenue,
+  Cambridge, a marking 10 ft from the curb cut the share of riders within 40 inches of parked
+  cars, with a car following, from 58.2% to 41.0%. [verified] Mean spacing rose only from 40.1
+  to 42.3 inches, all of it in one direction. [verified] Source:
+  [FHWA-HRT-10-041](../../catalog/fhwa-hrt-10-041.md) Table 8, p. 22. In Seattle the share of
+  riders within 30 inches of parked cars rose from about 6% to about 12% when the lane was
+  narrowed, and stayed there once the marking went in. [verified] Source: p. 75. So the
+  marking moved some riders out of the door zone on one street and not on another.
+  [inference] No study read here counts doorings before and after, so whether that
+  shift prevents them is [open].
 
   **Motorcyclists.** The same conflict hurts motorcyclists. In Taipei in 2010–2015, 8,237
   motorcyclists were hurt in door crashes with four-door vehicles, and 6,993 of them involved
@@ -65,6 +72,8 @@ links:
   - target: ../control-device/shared-lane-marking.yml
     relationship: related-to
   - target: ../../catalog/mutcd-2009.md
+    relationship: cites
+  - target: ../../catalog/fhwa-hrt-10-041.md
     relationship: cites
   - target: ../road-user-type/motorcyclist.yml
     relationship: related-to
