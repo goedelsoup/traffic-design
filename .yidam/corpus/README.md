@@ -24,6 +24,7 @@ Sorted by: kind, then alphabetically.
 | [child-school-route-choice.yml](behavior/child-school-route-choice.yml) | behavior | Child school route choice | 5 | 6v / 5i / 1o | 0v / 1i / 0o | 38 |
 | [crossing-location-choice.yml](behavior/crossing-location-choice.yml) | behavior | Crossing-location choice | 11 | 7v / 8i / 1o | 2v / 1i / 0o | 66 |
 | [crowd-spacing.yml](behavior/crowd-spacing.yml) | behavior | Interpersonal spacing in crowds | 8 | 5v / 3i / 0o | — | 41 |
+| [cyclist-head-on-evasion.yml](behavior/cyclist-head-on-evasion.yml) | behavior | Cyclist head-on evasion (side and timing of the swerve) | 7 | 10v / 7i / 1o | 1v / 4i / 0o | 65 |
 | [cyclist-red-light-running.yml](behavior/cyclist-red-light-running.yml) | behavior | Cyclist running a red light | 6 | 11v / 6i / 3o | 0v / 1i / 0o | 56 |
 | [driver-phone-use.yml](behavior/driver-phone-use.yml) | behavior | Driver phone use while driving | 3 | 10v / 4i / 2o | 1v / 0i / 0o | 41 |
 | [driver-scanning-at-intersections.yml](behavior/driver-scanning-at-intersections.yml) | behavior | Driver head scanning on the approach to an intersection | 12 | 11v / 9i / 1o | 0v / 3i / 0o | 78 |
@@ -333,7 +334,7 @@ Sorted by: kind, then alphabetically.
 | [trail-user-street-crossing.yml](interaction/trail-user-street-crossing.yml) | interaction | Trail user crossing a street at a trail junction | 5 | 6v / 4i / 1o | 1v / 2i / 0o | 43 |
 | [turning-vehicle-pedestrian-conflict.yml](interaction/turning-vehicle-pedestrian-conflict.yml) | interaction | Turning vehicle–pedestrian conflict | 8 | 2v / 6i / 1o | — | 41 |
 | [two-lane-overtaking.yml](interaction/two-lane-overtaking.yml) | interaction | Overtaking through the opposing lane on a two-lane road | 5 | 10v / 7i / 1o | 1v / 0i / 0o | 53 |
-| [two-way-cycle-track-meeting.yml](interaction/two-way-cycle-track-meeting.yml) | interaction | Meeting an oncoming rider on a two-way cycle track | 4 | 8v / 3i / 2o | 0v / 2i / 0o | 40 |
+| [two-way-cycle-track-meeting.yml](interaction/two-way-cycle-track-meeting.yml) | interaction | Meeting an oncoming rider on a two-way cycle track | 6 | 9v / 4i / 2o | 0v / 3i / 0o | 53 |
 | [vehicle-meets-pedestrian-crossing-elsewhere.yml](interaction/vehicle-meets-pedestrian-crossing-elsewhere.yml) | interaction | Vehicle meets a pedestrian crossing away from a crossing | 6 | 8v / 11i / 1o | — | 49 |
 | [australia.yml](jurisdiction/australia.yml) | jurisdiction | Australia | 4 | 3v / 1i / 1o | — | 27 |
 | [canada.yml](jurisdiction/canada.yml) | jurisdiction | Canada | 2 | 2v / 1i / 0o | — | 16 |
