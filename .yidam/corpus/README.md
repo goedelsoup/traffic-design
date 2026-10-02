@@ -46,11 +46,12 @@ Sorted by: kind, then alphabetically.
 | [clock-change-transition.yml](context/clock-change-transition.yml) | context | Clock change between standard and daylight saving time | 6 | 11v / 6i / 1o | 0v / 2i / 0o | 57 |
 | [darkness.yml](context/darkness.yml) | context | Darkness | 18 | 11v / 14i / 1o | — | 115 |
 | [defective-road-surface.yml](context/defective-road-surface.yml) | context | Poor or defective carriageway surface | 10 | 8v / 12i / 1o | 0v / 1i / 1o | 58 |
+| [dust-storm.yml](context/dust-storm.yml) | context | Dust storm | 8 | 7v / 4i / 1o | 1v / 2i / 2o | 55 |
 | [emergency-evacuation.yml](context/emergency-evacuation.yml) | context | Emergency evacuation | 3 | 0v / 2i / 1o | — | 17 |
 | [extreme-heat.yml](context/extreme-heat.yml) | context | Extreme heat | 7 | 11v / 5i / 1o | 0v / 4i / 0o | 55 |
 | [flooded-carriageway.yml](context/flooded-carriageway.yml) | context | Flooded carriageway | 6 | 8v / 5i / 2o | 1v / 3i / 0o | 44 |
 | [fog.yml](context/fog.yml) | context | Fog | 4 | 6v / 6i / 1o | 1v / 0i / 1o | 39 |
-| [high-winds.yml](context/high-winds.yml) | context | High winds | 6 | 8v / 7i / 1o | 0v / 2i / 0o | 47 |
+| [high-winds.yml](context/high-winds.yml) | context | High winds | 8 | 9v / 7i / 1o | 1v / 2i / 0o | 58 |
 | [low-sun-glare.yml](context/low-sun-glare.yml) | context | Low-sun glare | 4 | 6v / 6i / 1o | 0v / 2i / 0o | 39 |
 | [mass-public-event.yml](context/mass-public-event.yml) | context | Mass public event | 4 | 14v / 7i / 1o | 0v / 1i / 0o | 65 |
 | [oil-or-diesel-on-carriageway.yml](context/oil-or-diesel-on-carriageway.yml) | context | Oil or diesel on the carriageway | 10 | 12v / 18i / 3o | 0v / 2i / 0o | 72 |
