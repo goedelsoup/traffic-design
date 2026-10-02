@@ -1,0 +1,63 @@
+class: design-element
+label: Roadside clear zone
+description: |
+  The strip beside the carriageway kept free of objects a vehicle could strike, and graded so a
+  vehicle that leaves the road can cross it. The source study defines it as "the unobstructed,
+  traversable roadside" area at the side of the road. [verified] Source:
+  [Alamoudi and Alarifi 2026](../../catalog/alamoudi-2026-roadside-clear-zone-saudi.md) Table 2.
+  It acts after the driver has already lost the road. It does not prevent the run-off; it
+  shapes what happens next. [inference] Its parts are width, the slope of any embankment, and
+  the ground a wheel meets. [inference]
+
+  **What one study can and cannot show.** The study took 127 investigated crashes with several
+  deaths each on Saudi roads, 2020–2022. Clear zones there averaged 9.62 m, from 0 to 40 m.
+  [verified] Source: Data collection and preparation; Table 3. A regression separated the
+  run-off-road crashes from the other crash types. Clear-zone width was not kept as a predictor.
+  [verified] Each km/h of posted speed raised the odds of a run-off by a factor of 1.019 (p =
+  0.027). A slope of 1:4 or steeper raised them by 2.73, but at p = 0.054, which the authors call
+  "only marginally significant". [verified] Source: Table 4. So in this sample, a wider clear zone
+  did not mark out the run-off crashes. [inference] The sample holds only fatal run-offs, so it
+  cannot show the run-offs a wide zone turned into non-crashes. [inference]
+
+  **The simulations point at the ground, not the width.** Sixteen simulated departures at 20°
+  varied speed, car or SUV, embankment height and slope, and soil. Every run on loose soil
+  rolled over. Every run on compacted soil did not. [verified] Source: Table 5. Slope 1:2.5
+  against 1:10 changed no outcome in the table. [verified] Source: Table 5. The abstract reports
+  that widening the zone from 3 to 7 m cut rollover probability by about 45%, but the table
+  varies no width. [verified] Source: the catalog entry's defects. So no width effect is taken
+  from this paper. [inference] Each case was simulated once, in one program. [verified] Source:
+  Table 5. Whether loose ground trips sliding vehicles into rolls on real roadsides is [open].
+
+  **For design.** A clear zone has to be judged by width, slope and surface together. [inference]
+  Where a vehicle leaves a [bend](../maneuver/going-ahead-on-a-bend.yml) on the outside, the
+  zone it meets is the last chance. In British data trees were struck 754 times on left-hand
+  bends and 1,039 times on right-hand bends. [verified] Source:
+  [STATS19 vehicles on bends](../../catalog/dft-stats19-2021-2023-vehicles-going-ahead-on-bends.md). How
+  wide a zone stops how many run-offs, at what speed, is not in any source held here. [open]
+  The study's own scope is high-speed divided rural highways at 100–140 km/h. [verified] Source:
+  Conclusion. On a [two-lane rural road](../facility/two-lane-rural-road.yml) its numbers are
+  untested. [inference]
+properties:
+  element_kind: edge-treatment
+  primary_function: let a vehicle that leaves the carriageway stop or recover without striking an object or rolling over
+links:
+  - target: ../maneuver/going-ahead-on-a-bend.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../facility/two-lane-rural-road.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../vehicle-type/sport-utility-vehicle.yml
+    relationship: related-to
+    claim_tag: verified
+    source: alamoudi-2026-roadside-clear-zone-saudi
+  - target: ../vehicle-type/passenger-car.yml
+    relationship: related-to
+    claim_tag: verified
+    source: alamoudi-2026-roadside-clear-zone-saudi
+  - target: ../../catalog/alamoudi-2026-roadside-clear-zone-saudi.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2023-vehicles-going-ahead-on-bends.md
+    relationship: cites
+  - target: ../design-element.ont.yml
+    relationship: instance-of

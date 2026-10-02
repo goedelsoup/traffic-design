@@ -30,7 +30,9 @@ description: |
   [verified] That is 5.3%, the highest of the four groups. [inference] Nearside run-offs on right-hand bends were close,
   at 228 of 4,601. [verified] Skidding was coded for 26.2% of vehicles
   on left-hand bends and 23.6% on right-hand bends, against 8.9% otherwise. [inference] Trees
-  were hit 754 and 1,039 times. [verified]
+  were hit 754 and 1,039 times. [verified] What the vehicle meets off the outside of the curve is
+  the [roadside clear zone](../design-element/roadside-clear-zone.yml). [inference] How much a
+  wider zone would cut those strikes is not measured in any source held here. [open]
 
   **Running wide meets oncoming traffic.** In two-vehicle collisions, both vehicles were
   first struck at the front for 41.6% of left-hand bend vehicles and 39.7% of right-hand bend
@@ -72,6 +74,9 @@ links:
     claim_tag: inference
   - target: ../design-parameter/horizontal-curve-radius.yml
     relationship: related-to
+  - target: ../design-element/roadside-clear-zone.yml
+    relationship: related-to
+    claim_tag: inference
   - target: ../facility/two-lane-rural-road.yml
     relationship: related-to
   - target: ../context/wet-surface.yml
