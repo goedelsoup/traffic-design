@@ -20,8 +20,26 @@ description: |
   Table 1; footnote 5. So in the first months the traffic removed from inside did not
   show up as boundary injuries. [inference]
   The post period was October–December 2020, under the Covid-19 pandemic and within months of
-  the schemes going in, and the pedestrian result rests on 3 injuries. [verified] Whether the effect lasts, and whether it holds
-  outside London's dense grid where boundary roads have less spare capacity, is [open].
+  the schemes going in, and the pedestrian result rests on 3 injuries. [verified]
+  **Longer follow-up.** A later study by the same group followed 113 London LTNs, 2015–2024,
+  with injuries counted per road link per quarter from 2012 to mid-2024. Inside, injuries fell
+  35% (95% CI 29–41%) and killed-or-seriously-injured 37% (24–48%). Pedestrian injuries fell
+  44% (34–52%), so the large early pedestrian fall holds on more data, though smaller than the
+  first estimate. Boundary roads showed no change: −2% (−6% to +2%), pedestrians +4% (−3% to
+  +11%). [verified] Source: [Furlong et al. 2025](../../catalog/furlong-2025-london-ltn-injuries-2012-2024.md) lines 189–193 and Table 2. Its data include the 2020 schemes,
+  so it extends the first study rather than independently confirming it. [inference]
+  **Removal.** At the 27 schemes later removed, injuries went back to the pre-scheme level: +3%
+  (−13% to +22%) against before. [verified] Source: lines 196–199. So the effect lasts as long
+  as the filters stay, and goes when they go. [inference]
+  **Less dense areas.** Inside Outer London schemes since 2020 the fall was only 18% (0–33%),
+  against 38% in Inner London, p<0.001 for the difference. The authors link this to a smaller
+  traffic fall inside and a larger rise on boundary roads there. [verified] Source: Table 4;
+  lines 242–245. So the benefit shrinks where the grid is less dense, as the boundary-capacity
+  concern predicts. [inference] Whether it holds outside London is [open]; every scheme
+  studied is in Greater London. [verified]
+  **Net effect.** Before the schemes, boundary roads had six injuries for every one inside, so
+  the 35% fall inside came to a 7% fall across LTNs and boundary roads together. [verified]
+  Source: lines 281–284. These are counts, not risk per trip. [verified] Source: lines 256–261.
   A quieter street is a side effect, and a smaller one than the traffic count suggests. If
   noise comes from many similar vehicles, the median 42% cut lowers it by only about 2.4 dB.
   [inference] That is too little to make a quiet car's alert much easier to hear; see
@@ -41,6 +59,8 @@ links:
     relationship: related-to
     claim_tag: inference
   - target: ../../catalog/goodman-2021-london-ltn-injuries.md
+    relationship: cites
+  - target: ../../catalog/furlong-2025-london-ltn-injuries-2012-2024.md
     relationship: cites
   - target: ../scenario/quiet-electric-car-in-a-low-traffic-neighbourhood.yml
     relationship: related-to
