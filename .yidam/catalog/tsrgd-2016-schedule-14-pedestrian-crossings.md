@@ -4,6 +4,7 @@ description: "Schedule 14 of the Great Britain traffic signs regulations, which 
 type: statute
 obtained: true
 retrieved: 2026-10-01
+ttl_days: 730
 location:
   - kind: url
     value: https://www.legislation.gov.uk/uksi/2016/362/schedule/14

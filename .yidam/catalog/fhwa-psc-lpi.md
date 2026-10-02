@@ -4,6 +4,7 @@ description: FHWA's proven safety countermeasure page for the leading pedestrian
 type: standard
 obtained: true
 retrieved: 2026-10-01
+ttl_days: 730
 location:
   - kind: url
     value: https://web.archive.org/web/20240222022529id_/https://highways.dot.gov/safety/proven-safety-countermeasures/leading-pedestrian-interval

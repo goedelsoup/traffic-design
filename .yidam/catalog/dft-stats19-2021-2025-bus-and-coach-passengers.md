@@ -4,6 +4,7 @@ description: "Police-recorded bus and coach passenger casualties in Great Britai
 type: dataset
 obtained: true
 retrieved: 2026-10-01
+ttl_days: 365
 location:
   - kind: url
     value: https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-casualty-last-5-years.csv

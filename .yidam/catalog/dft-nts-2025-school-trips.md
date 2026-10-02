@@ -4,6 +4,7 @@ description: "Two National Travel Survey data tables for England, last updated 1
 type: dataset
 obtained: true
 retrieved: 2026-10-01
+ttl_days: 365
 location:
   - kind: url
     value: https://assets.publishing.service.gov.uk/media/6a9ecdd5474b8101ece46434/nts0502.ods

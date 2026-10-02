@@ -4,6 +4,7 @@ description: The 2009 Manual on Uniform Traffic Control Devices, Chapter 4E (ped
 type: standard
 obtained: true
 retrieved: 2026-09-30
+ttl_days: 730
 location:
   - kind: url
     value: https://mutcd.fhwa.dot.gov/htm/2009/part4/part4e.htm

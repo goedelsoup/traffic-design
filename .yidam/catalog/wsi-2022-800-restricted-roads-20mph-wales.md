@@ -4,6 +4,7 @@ description: "Welsh statutory instrument that reduced the general speed limit on
 type: statute
 obtained: true
 retrieved: 2026-10-01
+ttl_days: 730
 location:
   - kind: url
     value: https://www.legislation.gov.uk/wsi/2022/800/made

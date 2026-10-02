@@ -4,6 +4,7 @@ description: UK Department for Transport / CLG guidance on residential street de
 type: standard
 obtained: true
 retrieved: 2026-09-30
+ttl_days: 730
 location:
   - kind: url
     value: https://assets.publishing.service.gov.uk/media/5a7e0035ed915d74e6223743/pdfmanforstreets.pdf

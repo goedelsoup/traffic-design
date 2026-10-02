@@ -4,6 +4,7 @@ description: "The Scottish prohibitions on parking on pavements, double parking 
 type: statute
 obtained: true
 retrieved: 2026-10-01
+ttl_days: 730
 location:
   - kind: url
     value: https://www.legislation.gov.uk/asp/2019/17/section/50/data.xml

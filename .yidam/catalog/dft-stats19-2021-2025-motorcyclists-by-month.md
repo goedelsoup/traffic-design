@@ -4,6 +4,7 @@ description: "Police-recorded motorcyclist casualties in Great Britain, 2021–2
 type: dataset
 obtained: true
 retrieved: 2026-10-01
+ttl_days: 365
 location:
   - kind: url
     value: https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-collision-last-5-years.csv

@@ -4,6 +4,7 @@ description: "Road traffic estimates table TRA0305 for Great Britain, last updat
 type: dataset
 obtained: true
 retrieved: 2026-10-01
+ttl_days: 365
 location:
   - kind: url
     value: https://assets.publishing.service.gov.uk/media/6a0b7d77c75cc34a8ff8f485/tra0305-traffic-distribution-by-month.ods

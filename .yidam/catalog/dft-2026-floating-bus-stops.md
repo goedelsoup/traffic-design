@@ -4,6 +4,7 @@ description: "Statutory guidance for England under section 31 of the Bus Service
 type: standard
 obtained: true
 retrieved: 2026-10-01
+ttl_days: 730
 location:
   - kind: url
     value: https://www.gov.uk/government/publications/floating-bus-stops-provision-and-design/floating-bus-stops-provision-and-design

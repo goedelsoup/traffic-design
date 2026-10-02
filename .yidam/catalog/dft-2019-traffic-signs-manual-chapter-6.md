@@ -4,6 +4,7 @@ description: "UK Traffic Signs Manual Chapter 6 (2019, TSO), on traffic signals 
 type: standard
 obtained: true
 retrieved: 2026-10-01
+ttl_days: 730
 location:
   - kind: url
     value: https://assets.publishing.service.gov.uk/media/5df0e29fed915d15f42c4820/dft-traffic-signs-manual-chapter-6.pdf

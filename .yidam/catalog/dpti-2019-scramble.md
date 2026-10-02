@@ -4,6 +4,7 @@ description: "South Australian Department of Planning, Transport and Infrastruct
 type: standard
 obtained: true
 retrieved: 2026-10-01
+ttl_days: 730
 location:
   - kind: url
     value: https://web.archive.org/web/20251208015038id_/https://dit.sa.gov.au/__data/assets/pdf_file/0019/40177/Operational_Instruction_14_1.pdf

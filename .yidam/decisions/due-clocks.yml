@@ -1,0 +1,29 @@
+id: due-clocks
+summary: The due clocks set — phases due after 3 days, questions after 500 commits, superseded sources after 14 days, catalog TTLs on data series and rules only, and no vector index
+context: |
+  yidam 0.18.0 reports five clocks through `yidam due`, each silent until this repository
+  declares an interval in `.yidam/config.toml`. On re-vendoring none was set: 377 open
+  questions and 336 sources could never come due, and the index clock read "n/a". Phases
+  here are Investigations that open and settle within hours, at roughly 300 commits a day.
+decision: |
+  - `[due] phases_after = 3` (days).
+  - `[due] questions_after = 500` (corpus-touching commits).
+  - `[due] superseded_after = 14` (days).
+  - No corpus-wide `[catalog] ttl_days`. Per entry, `ttl_days: 365` on the DfT and PSNI data
+    series and `ttl_days: 730` on standards and statutes. Papers, reports, theses and fixed
+    publications (the Melbourne count extracts, NHTSA fact sheets, a vehicle spec sheet)
+    carry none.
+  - `[due.declined] index`: no vector index is built.
+rationale: |
+  A phase opened and not settled within three days was abandoned, not slow. Questions are
+  measured in commits; at the current rate 500 is one to two days of phases, long enough
+  that the 377 open now do not all fall due at once and short enough that a question no
+  phase picks up is seen. A paper says the same thing in ten years, so a corpus-wide TTL
+  would only ask for re-reads that change nothing. The DfT republishes and revises its
+  collision and traffic tables each year, so a year is when a figure here may have moved;
+  manuals, guidance and legislation are amended less often, so two years. Superseded sources
+  get the template's two weeks because a node citing a source with a newer version is the
+  one case where a re-read is known to be owed. The index is declined because retrieval
+  here runs on `yidam query`, `neighbors` and `pack` over the typed graph, the pinned build
+  carries no index feature, and a store for it would be new infrastructure for a single
+  reader. Revisit if semantic search over prose is wanted.

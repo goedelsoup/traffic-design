@@ -4,6 +4,7 @@ description: Blackburn, Zegeer & Brookshire, Guide for Improving Pedestrian Safe
 type: standard
 obtained: true
 retrieved: 2026-10-01
+ttl_days: 730
 location:
   - kind: url
     value: https://web.archive.org/web/2020id_/https://safety.fhwa.dot.gov/ped_bike/step/docs/STEP_Guide_for_Improving_Ped_Safety_at_Unsig_Loc_3-2018_07_17-508compliant.pdf

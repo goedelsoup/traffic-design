@@ -4,6 +4,7 @@ description: "The Highway Code for Great Britain, section 'Using the road (159 t
 type: standard
 obtained: true
 retrieved: 2026-10-01
+ttl_days: 730
 location:
   - kind: url
     value: https://www.gov.uk/api/content/guidance/the-highway-code/using-the-road-159-to-203
