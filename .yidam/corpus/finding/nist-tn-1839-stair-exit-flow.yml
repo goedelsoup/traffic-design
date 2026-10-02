@@ -24,7 +24,8 @@ properties:
   conditions: |
     Fire drills in US office buildings (models fitted to the non-residential stairs);
     effective widths 756–1232 mm; flow counted at the stair exit door; no queuing seen there.
-    [verified] The unit of Dexit is given in an appendix not read. [verified]
+    [verified] Dexit is in metres, going by Figure D-6's axis label, "Max Exit Distance (m)".
+    [verified] Source: p.D-8.
   standing: verified
 links:
   - target: ../performance-measure/stair-exit-flow.yml

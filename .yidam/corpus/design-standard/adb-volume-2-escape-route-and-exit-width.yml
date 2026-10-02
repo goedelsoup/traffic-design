@@ -17,8 +17,17 @@ description: |
   [verified] The stair formula alongside it does, counting 200 people per metre of stair width
   as having left after 2.5 minutes. [verified] Source: §3.18. That is about 1.33 people per
   metre per second. [inference] Above 220 people, 5 mm per person also gives 200 people per
-  metre. [inference] Whether the door widths were set to the same 2.5 minutes is not stated in
-  what was read. [open]
+  metre. [inference]
+  The document states no basis for Table 2.3 anywhere; it cites BS 9999 elsewhere but not for
+  the table. [verified] Source: a whole-text search, recorded in the catalog entry. Its one flow
+  formula is for a final exit shared by a storey exit and a stair, W = ((N/2.5) + (60S))/80,
+  with W and S in metres. [verified] Source: §2.23. Read as a flow, that is N people leaving
+  over 2.5 minutes plus 60 a minute per metre of stair, through 80 a minute per metre of exit.
+  80 a minute is about 1.33 per metre per second, the stair formula's rate, and 200 per metre
+  is 5 mm per person. [inference] At that rate 60 people need 0.30 m for 2.5 minutes, 110 need
+  0.55 m and 220 need 1.10 m. [inference] So only the 220-person step sits near the flow line.
+  The narrower steps are set by something else, perhaps the width a person needs to pass, and
+  the document does not say what. [inference] Their basis stays [open].
   For the narrow steps, the measured flows suggest the width is generous for a mobile crowd.
   [inference] Older volunteers' flow through openings narrower than 1.2 m fitted a straight
   line in width. [verified] Source:

@@ -12,8 +12,9 @@ description: |
   that regime flow follows demand and descent speed rather than capacity. [inference]
   NIST quotes the SFPE relation of stair flow to density, Favg = 1.26D − 0.33D², with D in
   persons/m². [verified] p.75. Its maximum, about 1.20 at D ≈ 1.91, is computed here.
-  [inference] The page does not state its unit, so whether this is a flow per metre of width
-  is [open]. The capped flow of a queued stair has not been measured in any source held, so it
+  [inference] The report gives no unit for it there or elsewhere, and attributes it to the
+  SFPE Handbook chapter by Gwynne and Rosenbaum, which has not been read. [verified] Source:
+  pp.36, 75. So whether it is a flow per metre of width is still [open]. The capped flow of a queued stair has not been measured in any source held, so it
   is [open].
 properties:
   scale: macroscopic

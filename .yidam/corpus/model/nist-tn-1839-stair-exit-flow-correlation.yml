@@ -14,10 +14,14 @@ properties:
     Fave = 0.42 (Ptotal / Dexit)^(1/3), R² 0.88. Fave is the mean exit flow of the middle 90 %
     of evacuees in persons/s, Ptotal is stair population and Dexit is maximum distance
     travelled. [verified] With N identical floors of population Pf and travel distance Df, the
-    exit time of the middle 90 % is T = 2.4 N Pf^(2/3) Df^(1/3). [verified] The 2.4 is 1/0.42,
-    so the equation divides the whole stair population by the middle 90 %'s mean flow; the
-    middle 90 % alone at that flow would give 0.9/0.42, about 2.1. [inference] Source:
-    [the egress-time calculator](../../computed/egress-time.yml). Which the report intends is [open]. The first and last 5 %
+    exit time of the middle 90 % is T = 2.4 N Pf^(2/3) Df^(1/3). [verified] The report derives
+    it as "the total population over the mean flow", N·Pf / Fave, with Dexit = N·Df. [verified]
+    Source: [NIST TN 1839](../../catalog/nist-tn-1839.md) p.86. But Fave is the flow of the middle 90 % only, P5-95/(t95 − t5), eq. (8).
+    [verified] So 2.4 is 1/0.42 and counts everyone; the middle 90 % alone would give 0.9/0.42,
+    about 2.1, and eq. (17) overstates their exit time by about 11 %. [inference] Source:
+    [the egress-time calculator](../../computed/egress-time.yml). Dexit is in metres, shown
+    only by the axis of Figure D-6, "Max Exit Distance (m)"; a typical floor adds about
+    9–10.5 m. [verified] Source: pp.45, D-8. The first and last 5 %
     add on average about a fifth of total time each. [verified]
 links:
   - target: ../performance-measure/stair-exit-flow.yml
