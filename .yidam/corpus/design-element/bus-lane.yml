@@ -40,6 +40,10 @@ description: |
   [filtering past stationary traffic](../maneuver/filtering-past-stationary-traffic.yml).
   [inference] See [motorcyclist](../road-user-type/motorcyclist.yml) and
   [cyclist](../road-user-type/cyclist.yml).
+  When a bus and a cycle were both in the lane, 64 collisions in the same years, the bus was
+  stopping, starting, waiting or parked in 25 and turning in 4. [verified] Source:
+  [STATS19, bus–cycle collisions in a bus lane](../../catalog/dft-stats19-2021-2025-bus-cycle-in-bus-lane.md).
+  See [bus and cyclist leapfrogging](../interaction/bus-cyclist-leapfrogging-in-bus-lane.yml).
 
   **What is not known here.** The data hold no lane lengths and no counts of vehicles using
   the lanes, so no risk per kilometre or per trip. [verified] Bus lanes and busways share one
@@ -83,6 +87,10 @@ links:
   - target: ../maneuver/filtering-past-stationary-traffic.yml
     relationship: related-to
     claim_tag: inference
+  - target: ../interaction/bus-cyclist-leapfrogging-in-bus-lane.yml
+    relationship: related-to
+    claim_tag: verified
+    source: dft-stats19-2021-2025-bus-cycle-in-bus-lane
   - target: ../jurisdiction/united-kingdom.yml
     relationship: related-to
   - target: ../../catalog/dft-stats19-2021-2025-bus-lane-collisions.md
@@ -90,6 +98,8 @@ links:
   - target: ../../catalog/dft-stats19-2021-2025-pedestrian-location.md
     relationship: cites
   - target: ../../catalog/aldred-2018-london-cycling-injury-case-control.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-bus-cycle-in-bus-lane.md
     relationship: cites
   - target: ../design-element.ont.yml
     relationship: instance-of

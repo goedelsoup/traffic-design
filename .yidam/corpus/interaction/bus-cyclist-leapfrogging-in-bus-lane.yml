@@ -1,0 +1,74 @@
+class: interaction
+label: Bus and cyclist leapfrogging in a shared bus lane
+description: |
+  A bus and a cyclist sharing a bus lane pass each other in turn. The bus overtakes the
+  cyclist between stops. Then it pulls in, and the cyclist rides into its back, waits, or
+  pulls out round it. Then the bus moves off past the cyclist again. [inference] Where cycles
+  are let into bus lanes, a single bus and cyclist can meet several times on one street.
+  [inference]
+
+  **What police records show in one country.** In Great Britain, 2021–2025, there were 64
+  injury collisions between exactly a bus or minibus and a pedal cycle with both coded in a
+  bus lane or busway. One was fatal and 17 serious. [verified] Source:
+  [STATS19, bus–cycle collisions in a bus lane](../../catalog/dft-stats19-2021-2025-bus-cycle-in-bus-lane.md).
+  The comparison is 897 such collisions with neither vehicle in a restricted lane. [verified]
+  In the lane, the bus was parked, waiting, slowing, stopping or moving off in 25 of the 64,
+  against 185 of the 897. [verified] That is 39% against 21%. [inference] The bus was turning
+  in 4 of the 64, against 151 of the 897. [verified] That is 6% against 17%. [inference] The
+  cycle's front struck the bus's back in 9 of the 64, against 51. [verified] In 7 of those 9,
+  the bus was parked, waiting, slowing, stopping or moving off. [verified] The cyclist was
+  changing lane in 5 of the 64, all to the right, against 29 of the 897. [verified] That is 8%
+  against 3%. [inference] Fatal or
+  serious collisions were 28% in both groups. [inference]
+  So in the lane, the bus's stopping and starting, not a turn across the cyclist's path, makes
+  up the larger part of the crash mix. That is the stop-and-pass pattern above. [inference]
+  The bus was overtaking in 8 of the 64, against 107 of the 897. [verified] That share, about
+  12%, is the same in and out of the lane. [inference]
+
+  **What this cannot say.** The counts are small: each difference rests on 4 to 25 cases.
+  [verified] The comparison group includes roads with no bus lane, so the lane and the street
+  type change together. In the lane group, 31 of 64 were on 20 mph roads, against 341 of 897.
+  [verified] The data record neither bus stops nor how many buses and cyclists use the lane,
+  so these are shares of crashes, not risks per trip. [verified] Source: the catalog's
+  defects. Whether a wider lane, which lets a bus pass a cyclist without leaving it, reduces
+  these collisions is [open]. Whether a [bus stop bypass](../facility/bus-stop-bypass.yml)
+  removes the stop-and-pass cycle for cyclists who use it is also [open].
+properties:
+  interaction_type: passing
+  is_conflict: depends
+links:
+  - target: ../maneuver/overtake-cyclist.yml
+    relationship: between
+    claim_tag: inference
+  - target: ../maneuver/moving-off-from-rest.yml
+    relationship: between
+    claim_tag: verified
+    source: dft-stats19-2021-2025-bus-cycle-in-bus-lane
+  - target: ../maneuver/ride-along-segment.yml
+    relationship: between
+    claim_tag: verified
+    source: dft-stats19-2021-2025-bus-cycle-in-bus-lane
+  - target: ../design-element/bus-lane.yml
+    relationship: located-at
+    claim_tag: verified
+    source: dft-stats19-2021-2025-bus-cycle-in-bus-lane
+  - target: ../vehicle-type/city-bus.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../road-user-type/cyclist.yml
+    relationship: related-to
+    claim_tag: verified
+    source: dft-stats19-2021-2025-bus-cycle-in-bus-lane
+  - target: ../facility/kerbside-bus-stop.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../facility/bus-stop-bypass.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: motor-vehicle-overtaking-cyclist.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/dft-stats19-2021-2025-bus-cycle-in-bus-lane.md
+    relationship: cites
+  - target: ../interaction.ont.yml
+    relationship: instance-of
