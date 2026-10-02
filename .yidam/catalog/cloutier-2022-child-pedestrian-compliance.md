@@ -7,6 +7,7 @@ retrieved: 2026-10-01
 location:
   - kind: identifier
     value: doi:10.3390/ijerph192113784
+    description: publisher DOI
   - kind: url
     value: https://europepmc.org/article/PMC/PMC9657980
     description: Europe PMC full text (PMC9657980), as read

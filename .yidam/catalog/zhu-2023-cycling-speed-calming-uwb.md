@@ -7,6 +7,7 @@ retrieved: 2026-10-01
 location:
   - kind: identifier
     value: doi:10.3390/s23073629
+    description: publisher DOI
   - kind: identifier
     value: pmc:PMC10098515
     description: full text read via Europe PMC fullTextXML, including Tables 1 and 2; CC BY 4.0
