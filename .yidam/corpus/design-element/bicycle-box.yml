@@ -44,6 +44,16 @@ description: |
   the turning position before the cars. [inference] Whether it then eases the sideways
   spread seen in [the same-direction turning conflict](../interaction/same-direction-far-side-turn-cyclist-car-conflict.yml)
   is [open].
+
+  **Where British guidance allows it.** The design guide for England and Northern Ireland says
+  boxes help only on red. It confines them to approaches under 5,000 PCUs a day, with at most two
+  lanes, green for no more than 30% of the cycle, and a protected nearside route in. [verified]
+  Source: [LTN 1/20](../../catalog/dft-2020-ltn-1-20-cycle-infrastructure-design.md)
+  §10.6.43–10.6.44. Its [depth](../design-parameter/advanced-stop-line-depth.yml) must be 4 to
+  7.5 m. [verified] Source:
+  [Traffic Signs Manual Chapter 6](../../catalog/dft-2019-traffic-signs-manual-chapter-6.md)
+  §12.14.5. Neither limit comes with a stated basis. [verified] Portland's boxes were judged
+  by conflicts, not by these rules. [inference]
 properties:
   element_kind: surface
   primary_function: hold cyclists ahead of the car queue on red
@@ -58,7 +68,13 @@ links:
     relationship: related-to
   - target: ../facility/four-leg-signalized-intersection.yml
     relationship: related-to
+  - target: ../design-parameter/advanced-stop-line-depth.yml
+    relationship: has-parameter
   - target: ../../catalog/dill-2010-bike-boxes-portland-draft.md
+    relationship: cites
+  - target: ../../catalog/dft-2020-ltn-1-20-cycle-infrastructure-design.md
+    relationship: cites
+  - target: ../../catalog/dft-2019-traffic-signs-manual-chapter-6.md
     relationship: cites
   - target: ../design-element.ont.yml
     relationship: instance-of
