@@ -1,0 +1,47 @@
+format_version: 2
+step: impact-speed
+kind: calculator
+verb: compute
+run:
+- python3
+- .yidam/capabilities/impact-speed.py
+input_state: a06f0f7afd7dae4a017b096497b8aa022c41acd2b2af4323056761fdbe5b2922
+input:
+  commit: da118db01e0f007ac5726629ef044e95703583a4
+  manifest_sha256: 1bd23f45fc520cc9475afb5f9f402e31c6f72ba8dda25284623573af1c04127e
+  config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
+  reads:
+  - .yidam/capabilities/impact-speed.py
+  - .yidam/corpus/human-factor/pedestrian-impact-tolerance.yml
+  - .yidam/corpus/human-factor/perception-reaction-time.yml
+  - .yidam/corpus/finding/tefft-impact-speed-fatality-risk.yml
+  - .yidam/corpus/performance-measure/impact-speed.yml
+  - .yidam/corpus/scenario/school-zone-camera-crossing.yml
+  - .yidam/corpus/scenario/greenway-trail-crossing-of-a-35-mph-street.yml
+  - .yidam/corpus/design-standard/manual-for-streets-stopping-sight-distance.yml
+  - .yidam/corpus/design-standard/aashto-green-book-stopping-sight-distance.yml
+  files:
+  - path: .yidam/capabilities/impact-speed.py
+    sha256: 8eaa21a6022d9edd9135c18f8110fb287b4595665cab73de7635d9dc8fb7a485
+  - path: .yidam/corpus/design-standard/aashto-green-book-stopping-sight-distance.yml
+    sha256: 978b347cc8104325f8ad6360146928ea3ab210f062e5017537ae92ceddfe7b16
+  - path: .yidam/corpus/design-standard/manual-for-streets-stopping-sight-distance.yml
+    sha256: 9e2df2f1f333326739e37ea480bc8c7a1e1657df11fcec7a94258480aafa8c4d
+  - path: .yidam/corpus/finding/tefft-impact-speed-fatality-risk.yml
+    sha256: 8259da1f2b7b7a0453ec6952ce73551200875c7122b59d49911c731eb9a5c8a3
+  - path: .yidam/corpus/human-factor/pedestrian-impact-tolerance.yml
+    sha256: 4cad65e89491911a55ec84e2f719fe4167644c0430cfb3b24a5bc9997dd629c1
+  - path: .yidam/corpus/human-factor/perception-reaction-time.yml
+    sha256: 803e6e0b49743ede65f716ed050a7684a7d165c56f56bbe41ab7220630428d02
+  - path: .yidam/corpus/performance-measure/impact-speed.yml
+    sha256: b878b1079d08c20aa2fca0cab1b009b9736f694cfe60a843ae1e811254aca4b9
+  - path: .yidam/corpus/scenario/greenway-trail-crossing-of-a-35-mph-street.yml
+    sha256: 49a148a46df47322853e388b7514153ee259ca23b1072670eb46ff7159ba78e8
+  - path: .yidam/corpus/scenario/school-zone-camera-crossing.yml
+    sha256: 62b1b1274f91e7846486b46340c9002e8e8201fdb3ad90768ffe3fd1115083b5
+  resolved_graph_sha256: ad7217566fc2a571fecf82af0980c1ef7f552771a72bb43529d0fedaa5ba6cef
+writes:
+- .yidam/computed/impact-speed.yml
+outputs:
+- path: .yidam/computed/impact-speed.yml
+  sha256: a27f2668a33c6899bbd75c897f771cbfb81080931d49c62bd0a863adcb39cba7
