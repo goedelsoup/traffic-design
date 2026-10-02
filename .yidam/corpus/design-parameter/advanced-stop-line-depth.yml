@@ -1,0 +1,60 @@
+class: design-parameter
+label: Advanced stop line depth
+description: |
+  The distance between the two stop lines of a
+  [bicycle box](../design-element/bicycle-box.yml). Motor vehicles stop at the first line;
+  cyclists may cross it and wait up to the second. [verified] Source:
+  [Traffic Signs Manual Chapter 6](../../catalog/dft-2019-traffic-signs-manual-chapter-6.md)
+  §12.14.4. The depth sets how many cyclists can wait in front of the queue, and in what shape
+  of cycle. [inference]
+
+  **What the rules say.** In the United Kingdom the two lines "must be between 4 and 7.5 m
+  apart". [verified] Source: §12.14.5. The design guide for England and Northern Ireland asks
+  more. Its junction tool gives an ASL its middle score only if it is "at least 5m deep", and
+  says 7.5 m boxes "are preferred". [verified] Source:
+  [LTN 1/20](../../catalog/dft-2020-ltn-1-20-cycle-infrastructure-design.md) Appendix B,
+  footnote 64. None of the passages read gives a reason for 4, 5 or 7.5 m. [verified] Source:
+  the catalog entries. So the range is a rule, not a measured optimum. [inference]
+
+  **A reading against the design cycle.** LTN 1/20 designs for a cycle "2.8m long and 1.2m
+  wide". [verified] Source: LTN 1/20 §5.4.1. A 4 m box holds one such cycle with 1.2 m to spare.
+  A 7.5 m box holds two in line. [inference] So the minimum depth leaves little room for a
+  cargo bike or tricycle to wait behind another rider. [inference] No source here counts how
+  many cyclists use a box at once, or how depth changes where they wait. [open]
+
+  **Depth is not the main limit.** The box helps only cyclists who arrive on red. [verified]
+  Source: LTN 1/20 §10.6.43. The guide limits ASLs to approaches with under 5,000 PCUs a day, at most two lanes, green for no
+  more than 30% of the cycle, and a protected nearside route in. [verified] Source: §10.6.44. Without an approach lane, the guide warns that tricycles, four-wheeled cycles and
+  children may not be able to get past the queue to reach the box at all. [verified] Source:
+  TSM Chapter 6 §12.14.4. So access to the box can matter more than its depth. [inference]
+  Where an early release is added, both documents suggest a 4 s start and not less than 3 s.
+  [verified] Source: TSM Chapter 6 §12.4.9; LTN 1/20 §10.6.40. Whether depth changes safety at
+  all has not been measured in any source held here. [open]
+properties:
+  symbol: ASL depth
+  unit: m
+  quantity_kind: length
+  typical_min: 4
+  typical_max: 7.5
+links:
+  - target: ../design-element/bicycle-box.yml
+    relationship: parameter-of
+    claim_tag: verified
+    source: dft-2019-traffic-signs-manual-chapter-6
+  - target: ../vehicle-type/cargo-bicycle.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../road-user-type/cyclist.yml
+    relationship: related-to
+    claim_tag: verified
+    source: dft-2019-traffic-signs-manual-chapter-6
+  - target: ../road-user-type/child-cyclist.yml
+    relationship: related-to
+    claim_tag: verified
+    source: dft-2019-traffic-signs-manual-chapter-6
+  - target: ../../catalog/dft-2019-traffic-signs-manual-chapter-6.md
+    relationship: cites
+  - target: ../../catalog/dft-2020-ltn-1-20-cycle-infrastructure-design.md
+    relationship: cites
+  - target: ../design-parameter.ont.yml
+    relationship: instance-of
