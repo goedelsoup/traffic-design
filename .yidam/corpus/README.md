@@ -324,16 +324,17 @@ Sorted by: kind, then alphabetically.
 | [driver-phone-distraction.yml](human-factor/driver-phone-distraction.yml) | human-factor | Driver distraction by smartphone use | 5 | 8v / 7i / 1o | 2v / 0i / 0o | 52 |
 | [driver-sleep-loss.yml](human-factor/driver-sleep-loss.yml) | human-factor | Driver sleep loss | 3 | 10v / 3i / 1o | 1v / 0i / 0o | 44 |
 | [glaucomatous-visual-field-loss.yml](human-factor/glaucomatous-visual-field-loss.yml) | human-factor | Glaucomatous visual field loss in drivers | 6 | 13v / 8i / 2o | 1v / 3i / 0o | 69 |
-| [hazard-perception.yml](human-factor/hazard-perception.yml) | human-factor | Hazard perception | 7 | 8v / 6i / 1o | 0v / 2i / 0o | 58 |
+| [hazard-perception.yml](human-factor/hazard-perception.yml) | human-factor | Hazard perception | 9 | 9v / 6i / 1o | 1v / 2i / 0o | 68 |
 | [heat-load-tolerance-while-walking.yml](human-factor/heat-load-tolerance-while-walking.yml) | human-factor | Heat load tolerance while walking | 8 | 11v / 7i / 1o | 1v / 5i / 0o | 65 |
 | [low-speed-bicycle-balance.yml](human-factor/low-speed-bicycle-balance.yml) | human-factor | Low-speed bicycle balance control | 7 | 15v / 11i / 1o | 0v / 1i / 0o | 75 |
-| [night-pedestrian-recognition.yml](human-factor/night-pedestrian-recognition.yml) | human-factor | Night-time recognition of pedestrians by drivers | 12 | 18v / 9i / 1o | 2v / 0i / 0o | 89 |
+| [night-pedestrian-recognition.yml](human-factor/night-pedestrian-recognition.yml) | human-factor | Night-time recognition of pedestrians by drivers | 14 | 19v / 10i / 1o | 3v / 0i / 0o | 100 |
 | [pedestrian-distraction.yml](human-factor/pedestrian-distraction.yml) | human-factor | Pedestrian distraction (mobile device, music, conversation) | 4 | 6v / 2i / 0o | — | 35 |
 | [pedestrian-impact-tolerance.yml](human-factor/pedestrian-impact-tolerance.yml) | human-factor | Pedestrian impact tolerance | 2 | 0v / 2i / 0o | — | 16 |
 | [perception-reaction-time.yml](human-factor/perception-reaction-time.yml) | human-factor | Perception-reaction time | 9 | 5v / 6i / 1o | — | 62 |
 | [reversing-vehicle-detection.yml](human-factor/reversing-vehicle-detection.yml) | human-factor | Detection of a reversing vehicle | 7 | 6v / 8i / 1o | — | 56 |
 | [short-term-memory-of-scanned-traffic.yml](human-factor/short-term-memory-of-scanned-traffic.yml) | human-factor | Short-term memory of scanned traffic at a junction | 11 | 11v / 7i / 2o | 1v / 1i / 0o | 78 |
 | [time-to-arrival-judgement.yml](human-factor/time-to-arrival-judgement.yml) | human-factor | Time-to-arrival judgement | 5 | 20v / 6i / 1o | — | 63 |
+| [visual-motion-sensitivity.yml](human-factor/visual-motion-sensitivity.yml) | human-factor | Visual motion sensitivity | 9 | 12v / 10i / 3o | 3v / 2i / 0o | 82 |
 | [walking-distance-without-rest.yml](human-factor/walking-distance-without-rest.yml) | human-factor | Walking distance without a rest | 5 | 5v / 5i / 1o | — | 42 |
 | [walking-speed.yml](human-factor/walking-speed.yml) | human-factor | Walking speed | 8 | 10v / 9i / 1o | — | 74 |
 | [bus-cyclist-leapfrogging-in-bus-lane.yml](interaction/bus-cyclist-leapfrogging-in-bus-lane.yml) | interaction | Bus and cyclist leapfrogging in a shared bus lane | 11 | 11v / 8i / 2o | 4v / 5i / 0o | 74 |

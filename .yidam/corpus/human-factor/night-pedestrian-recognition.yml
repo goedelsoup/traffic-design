@@ -40,6 +40,11 @@ description: |
   sensitivity may matter here because the bands on moving limbs are what the driver sees.
   Whether it predicts recognition of a pedestrian without reflective material is "unknown".
   [verified] Source: Discussion, p. 12.
+  In a later laboratory study with night-time videos, a motion threshold stayed linked to
+  response times to pedestrians after adjusting for acuity and contrast. [verified] Source:
+  [Kennon et al. 2025](../../catalog/kennon-2025-motion-perception-night-hazards.md)
+  Table 3. That matches the closed-road result, though both come from one research group.
+  [inference] See [visual motion sensitivity](visual-motion-sensitivity.yml).
   A visual task on a dashboard screen shortened recognition to 189.7 m, against 219.39 m with
   a spoken task. [verified] Driver age did not interact with distraction. [verified] Source:
   Results, pp. 8–9.
@@ -85,5 +90,11 @@ links:
     relationship: cites
   - target: ../../catalog/tyrrell-2009.md
     relationship: cites
+  - target: ../../catalog/kennon-2025-motion-perception-night-hazards.md
+    relationship: cites
+  - target: visual-motion-sensitivity.yml
+    relationship: related-to
+    claim_tag: verified
+    source: kennon-2025-motion-perception-night-hazards
   - target: ../human-factor.ont.yml
     relationship: instance-of

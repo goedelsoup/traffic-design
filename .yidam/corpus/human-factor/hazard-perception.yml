@@ -19,6 +19,10 @@ description: |
   field. [verified] Source: Results. So a test of acuity alone would miss much of the
   deficit. [inference] Together, motion sensitivity, age and
   visual field explained only 17% of the variance. [verified] Source: Results.
+  With night-time videos, a motion threshold was the only motion test still linked to
+  response time after adjusting for acuity and contrast. [verified] Source:
+  [Kennon et al. 2025](../../catalog/kennon-2025-motion-perception-night-hazards.md)
+  Table 2. See [visual motion sensitivity](visual-motion-sensitivity.yml).
   The authors convert the 0.73 s into "an estimated 16-meter longer stopping distance for a
   driver traveling at 80 km/hr". [verified] Source: Discussion. That is just 0.73 s times
   22.2 m/s, so it assumes the delay passes straight into braking. [inference] At 30 mph
@@ -54,5 +58,11 @@ links:
     claim_tag: inference
   - target: ../../catalog/wood-2016-glaucoma-on-road-driving.md
     relationship: cites
+  - target: ../../catalog/kennon-2025-motion-perception-night-hazards.md
+    relationship: cites
+  - target: visual-motion-sensitivity.yml
+    relationship: related-to
+    claim_tag: verified
+    source: kennon-2025-motion-perception-night-hazards
   - target: ../human-factor.ont.yml
     relationship: instance-of
