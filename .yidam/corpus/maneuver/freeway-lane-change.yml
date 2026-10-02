@@ -22,7 +22,13 @@ description: |
   read as a lane change, so the 51.9% may include some. [inference] How long a lane change
   takes, what gap the driver accepts in the target lane, and how the follower in that lane
   responds are not reported. [verified] These are what a simulation of the maneuver needs.
-  So they remain [open] here.
+  Helicopter trajectories at 14 Dutch ramp and weaving sites in free flow supply some of
+  them. Mean accepted net headways ran from 3.2 to 9.1 s by site and manoeuvre. Merging at
+  the busiest on-ramp averaged 3.95 s. [verified] Followers in the target lane did
+  not measurably open a gap in the 10 s before a merging vehicle moved in front. [verified]
+  Source: [van Beinum et al. 2018](../../catalog/van-beinum-2018-motorway-ramp-turbulence.md)
+  Tables 6 and 8. Lane-change duration and behaviour in congestion remain [open] here. Leaving
+  at an off-ramp is described in [motorway exit diverge](motorway-exit-diverge.yml).
   Each lane change inserts a vehicle into a gap that the follower must open by braking.
   [inference] Lane changes are among the triggers that start a
   [stop-and-go wave](../flow-phenomenon/stop-and-go-wave.yml) on a real road. [inference]
@@ -55,6 +61,10 @@ links:
   - target: ../interaction/lane-change-sideswipe-conflict.yml
     relationship: related-to
   - target: ../../catalog/dft-stats19-2021-2025-lane-change-collisions.md
+    relationship: cites
+  - target: motorway-exit-diverge.yml
+    relationship: related-to
+  - target: ../../catalog/van-beinum-2018-motorway-ramp-turbulence.md
     relationship: cites
   - target: ../maneuver.ont.yml
     relationship: instance-of
