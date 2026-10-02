@@ -38,8 +38,28 @@ description: |
   Speech messages should not tell pedestrians it is "safe to cross". [verified] Source: §4E.11
   ¶21. The device reports the signal, not the traffic, so a vehicle turning on red or failing
   to yield remains the pedestrian's problem. [inference]
-  The manual cites no evaluation of the device. Whether it raises crossing success or reduces
-  conflicts for blind pedestrians is [open] in this corpus.
+  The manual cites no evaluation of the device. [verified] The NCHRP guide behind these rules
+  reviews several field studies of blind pedestrians crossing with and without one. [verified]
+  Source: [Harkey et al. 2007](../../catalog/harkey-2007-nchrp-aps-guide.md) p. C-3.
+  - **Starting on WALK.** At two Portland intersections studied before and after installation,
+    crossings begun during WALK at push-button crossings rose from 25% to 84%. Crossings still
+    under way when the cross traffic got green fell from 50% to 12%. [verified] Source:
+    p. C-15. In San Francisco, with a receiver-based device, they rose from 66% to 99%.
+    [verified] Source: p. C-15.
+  - **Push buttons.** Without the device, participants found and pushed the button on 16% of
+    crossings in Portland and none in Charlotte. With locator tones, 93% did so unaided in
+    Portland. [verified] Source: pp. C-8, C-13.
+  - **Delay.** In Portland, mean delay before starting fell from 5.1 s to 2.9 s over 144
+    crossings. [verified] Source: p. C-14.
+  - **Position and heading.** Crossings started inside the crosswalk rose from 77% to 97%.
+    Alignment improved less, from 70% to 84%, which the guide calls "only a very small trend".
+    [verified] Source: p. C-12.
+  So the device largely fixes the timing problem it was built for, and helps less with
+  heading. [inference] A pedestrian who is still in the road when cross traffic is released
+  is exposed to it, so the timing gain should mean fewer conflicts. [inference] No study
+  reviewed counts conflicts with vehicles or crashes, and the samples are 16 to 24 people at a
+  few intersections. [verified] Source: catalog defects. Whether the device reduces crashes is
+  [open].
 
   **The current edition.** These rules are now Chapter 4K of the 11th edition with Revision 1,
   on pages unchanged since 2023. The numbers carry over: [verified] Source:
@@ -74,6 +94,8 @@ properties:
 links:
   - target: ../control-scheme/leading-pedestrian-interval.yml
     relationship: communicates
+  - target: ../../catalog/harkey-2007-nchrp-aps-guide.md
+    relationship: cites
   - target: ../control-scheme/fixed-time-signal-control.yml
     relationship: communicates
   - target: ../control-scheme/pedestrian-actuated-red-indication.yml
