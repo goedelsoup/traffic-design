@@ -1,0 +1,79 @@
+class: road-user-type
+label: Heavy truck driver
+description: |
+  A [driver](driver.yml) at the wheel of a heavy goods vehicle, such as a
+  [tractor-semitrailer](../vehicle-type/tractor-semitrailer.yml). The role is the same as any
+  driver's. What changes is the cab: a high seat, a long body and areas beside and in front
+  of it that the driver sees only in mirrors, or not at all. [inference] Professional
+  drivers, who drive daily, fill most of the role. [inference]
+
+  **Where it matters most.** A review of European crash data named two leading conflicts
+  between heavy trucks and pedestrians or cyclists. In the first, the truck turns to the near
+  side while a cyclist rides alongside to go straight on. In the second, a pedestrian crosses
+  in front of the truck. [verified] Source:
+  [Schindler & Bianchi Piccinini 2021](../../catalog/schindler-bianchi-piccinini-2021-truck-drivers-vru-test-track.md)
+  Introduction, citing an analysis that was not read. See the
+  [right-turning truck conflict](../interaction/right-turning-truck-vulnerable-user-conflict.yml).
+
+  **How drivers adapt when they see the other party.** Thirteen professional drivers took a
+  tractor-semitrailer round a test-track town with a 30 km/h limit. At one near-side turn, a
+  cyclist target rode alongside at 15 km/h. At another, a pedestrian target crossed in front
+  at 6 km/h. [verified] Source: §2.1, §2.5. Drivers began braking at the same point with or
+  without the target: 41–42 m out for the first turn and 98–100 m for the second.
+  [verified] Source: Tables 1 and 2. With a target present, they braked harder and reached
+  their lowest speed further back:
+  - With the cyclist, they slowed to 3.3 km/h at 9.3 m before the intersection, against
+    8.0 km/h at 1.3 m with no target. [verified] Source: Table 1.
+  - With the pedestrian, they slowed to 0.9 km/h at 5.9 m, against 3.3 km/h at 3.7 m.
+    [verified] Source: Table 2.
+  The speed traces parted about 30 m out for the cyclist and about 14 m out for the
+  pedestrian. [verified] Source: §3.1, §3.2. With the cyclist, glances moved from straight
+  ahead to front right. With the pedestrian, drivers looked straight ahead. [verified]
+  Source: §3.1, §3.2. So a driver who sees the vulnerable user adapts late but clearly, and
+  the adaptation is a slower, earlier stop rather than an earlier start to braking.
+  [inference]
+
+  **What the test track cannot show.** The cyclist was always in view in one mirror or
+  another, and the targets could not respond. [verified] Source: §2.3 and footnote 1. So the
+  study shows drivers who did see the cyclist. It says nothing about how often one is missed
+  in a blind area. [inference] The crash analysis the authors cite names inattention or a
+  scanning mismatch, with the cyclist hidden by the vehicle, as the commonest contributing
+  factor. [verified] Source: Introduction. Only 11
+  drivers' speeds were recorded. [verified] Source: §3. Real-traffic compliance looks
+  weaker. Among Nanjing truck turns that produced a conflict, 10% stopped and gave way, 64%
+  slowed and gave way, and 26% did not yield. [verified] Source:
+  [Zhu 2025](../../catalog/zhu-2025-nanjing-right-turn-trucks.md) Table 2. Whether test-track
+  drivers behave as they would in a working shift with time pressure is [open].
+
+  **Design reading.** Two readings follow; neither is tested in the source. [inference]
+  - The adaptation starts only some 30 m out, so a layout that lets the driver see the cyclist
+    earlier, and more directly, gives more room to slow. [inference]
+  - With no one present, drivers already slowed to 8 km/h or less at the turn. So the
+    vulnerable user's risk lies less in the truck's speed than in whether the driver looks
+    and sees. [inference]
+properties:
+  protection: enclosed
+links:
+  - target: ../vehicle-type/tractor-semitrailer.yml
+    relationship: moves-in
+    claim_tag: verified
+    source: schindler-bianchi-piccinini-2021-truck-drivers-vru-test-track
+  - target: ../human-factor/driver-attention-to-cyclists.yml
+    relationship: constrained-by
+    claim_tag: inference
+  - target: driver.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../interaction/right-turning-truck-vulnerable-user-conflict.yml
+    relationship: related-to
+    claim_tag: verified
+    source: schindler-bianchi-piccinini-2021-truck-drivers-vru-test-track
+  - target: ../maneuver/turn-across-crosswalk.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/schindler-bianchi-piccinini-2021-truck-drivers-vru-test-track.md
+    relationship: cites
+  - target: ../../catalog/zhu-2025-nanjing-right-turn-trucks.md
+    relationship: cites
+  - target: ../road-user-type.ont.yml
+    relationship: instance-of
