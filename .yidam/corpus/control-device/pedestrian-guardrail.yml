@@ -15,13 +15,28 @@ description: |
   Source: [LTN 2/09](../../catalog/dft-2009-ltn-2-09-pedestrian-guardrailing.md) §3.3.4. Traffic
   speed, traffic flow and pedestrian flow did not differ significantly between the two groups
   of sites. [verified] Source: §3.3.1.
-  It has not been shown to change collisions. Across all sites, total collisions were 1.5
+  A cross-section has not shown it to change collisions. Across all sites, total collisions were 1.5
   times and pedestrian collisions 1.6 times as frequent with guardrailing, and no difference
   at any site type was significant. [verified] Source: §3.3.2, §3.4.1. The sites were chosen
   without knowing why the railing had been put up. [verified] Source: §3.1.4. So the higher
   rate may be why the railing is there, not what it does. [inference] The note concludes that
   there is "no conclusive evidence" of a safety effect but "certainly an effect on pedestrian
   behaviour". [verified] Source: §3.4.5.
+  Taking it away has been followed by fewer serious collisions. On the TfL Road Network,
+  railings came out at 70 junctions and crossings from late 2011. In the three years after,
+  collisions within 40–50 m that killed or seriously injured a pedestrian fell from 43 to 19,
+  56%, and all KSI collisions from 109 to 57, 48%; both significant by a paired t-test over
+  sites. [verified] Source: [Street Behaviour 2017](../../catalog/street-behaviour-2017-tfl-railings-removal.md) pp. 3–5. The same sites had gone from 46 to 43 pedestrian KSI
+  collisions in the three years before that, and the whole network fell 14% over the after
+  period. [verified] Source: pp. 5–6. Slight pedestrian collisions rose 142 to 161, 13%, not
+  significant. [verified] Source: pp. 5, 11. At reverse staggered crossings, where the railed
+  island turns walkers away from oncoming traffic, pedestrian KSI fell 17 to 4, significant.
+  [verified] Source: p. 12.
+  So the railing does not buy safety at these sites, and may cost some: fewer people are
+  seriously hurt without it while total collisions barely move. [inference] The counts are
+  small, 45 of the 70 sites saw no change, and TfL ran the programme and paid for the review.
+  [verified] Source: p. 8; catalog defects. This before–after result and the LTN 2/09
+  cross-section point the same way, against a safety benefit. [inference]
   A second, smaller estimate comes from twelve Malaysian zebra crossings. There, a stepwise
   regression gave guardrailing a coefficient of 6.85 on the share of pedestrians using the
   zebra. [verified] Source:
@@ -33,7 +48,11 @@ description: |
   [inference] Moving people into a [marked crosswalk](../design-element/marked-crosswalk.yml)
   helps only if the crosswalk is the safer place to cross. [inference] Whether forcing a
   longer walk raises crossing elsewhere along the railing, or deters walking, was not
-  measured. [open] School entrances and transport interchanges were excluded, where the note
+  measured. [open] The London review offers an untested account: without railings people
+  cross "on an 'ad hoc' basis", drivers "slow down and pay more care and attention", and
+  walkers are no longer "trapped in the road". [verified] Source: [Street Behaviour 2017](../../catalog/street-behaviour-2017-tfl-railings-removal.md) p. 12. It measured
+  neither crossing location nor speed, so why serious collisions fell is still [open].
+  School entrances and transport interchanges were excluded, where the note
   treats guardrailing as unlikely to be removed. [verified] Source: §3.2.1–3.2.2.
 properties:
   device_kind: barrier
@@ -47,6 +66,8 @@ links:
   - target: ../../catalog/dft-2009-ltn-2-09-pedestrian-guardrailing.md
     relationship: cites
   - target: ../../catalog/al-bargi-2023-zebra-crossing-utilization.md
+    relationship: cites
+  - target: ../../catalog/street-behaviour-2017-tfl-railings-removal.md
     relationship: cites
   - target: ../behavior/crossing-location-choice.yml
     relationship: related-to
