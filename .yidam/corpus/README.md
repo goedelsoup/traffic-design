@@ -181,18 +181,18 @@ Sorted by: kind, then alphabetically.
 | [walk-interval-duration.yml](design-parameter/walk-interval-duration.yml) | design-parameter | Walk interval duration | 10 | 5v / 9i / 1o | 1v / 0i / 0o | 60 |
 | [yellow-change-interval.yml](design-parameter/yellow-change-interval.yml) | design-parameter | Yellow change interval | 3 | 2v / 4i / 1o | — | 32 |
 | [aashto-green-book-stopping-sight-distance.yml](design-standard/aashto-green-book-stopping-sight-distance.yml) | design-standard | AASHTO Green Book stopping sight distance | 5 | 2v / 2i / 1o | — | 30 |
-| [adb-volume-2-escape-route-and-exit-width.yml](design-standard/adb-volume-2-escape-route-and-exit-width.yml) | design-standard | Approved Document B, width and number of escape routes and exits | 6 | 11v / 4i / 1o | — | 48 |
+| [adb-volume-2-escape-route-and-exit-width.yml](design-standard/adb-volume-2-escape-route-and-exit-width.yml) | design-standard | Approved Document B, width and number of escape routes and exits | 6 | 13v / 7i / 1o | — | 57 |
 | [austria-stvo-cyclist-passing-distance.yml](design-standard/austria-stvo-cyclist-passing-distance.yml) | design-standard | Austrian minimum distance for overtaking a cyclist (StVO § 15(4)) | 10 | 9v / 4i / 1o | 3v / 2i / 0o | 77 |
 | [inclusive-mobility-2021-dropped-kerb.yml](design-standard/inclusive-mobility-2021-dropped-kerb.yml) | design-standard | Inclusive Mobility dropped kerb | 4 | 6v / 2i / 1o | 0v / 1i / 0o | 35 |
 | [ltn-1-20-cycle-track-buffer-separation.yml](design-standard/ltn-1-20-cycle-track-buffer-separation.yml) | design-standard | LTN 1/20 separation between a cycle track and the carriageway, by speed limit | 12 | 7v / 6i / 2o | 2v / 0i / 0o | 70 |
 | [ltn-1-20-cycle-track-width.yml](design-standard/ltn-1-20-cycle-track-width.yml) | design-standard | LTN 1/20 cycle lane and track widths | 6 | 9v / 4i / 1o | 2v / 1i / 0o | 51 |
 | [manual-for-streets-stopping-sight-distance.yml](design-standard/manual-for-streets-stopping-sight-distance.yml) | design-standard | Manual for Streets stopping sight distance | 5 | 5v / 1i / 1o | — | 39 |
 | [mutcd-2009-advance-warning-sign-placement.yml](design-standard/mutcd-2009-advance-warning-sign-placement.yml) | design-standard | MUTCD 2009 — advance placement of warning signs (Table 2C-4) | 5 | 6v / 1i / 1o | 2v / 0i / 0o | 37 |
-| [mutcd-2009-marked-crosswalk-at-uncontrolled-location.yml](design-standard/mutcd-2009-marked-crosswalk-at-uncontrolled-location.yml) | design-standard | MUTCD 2009 — when a marked crosswalk alone should not be installed at an uncontrolled location | 5 | 9v / 3i / 1o | — | 47 |
+| [mutcd-2009-marked-crosswalk-at-uncontrolled-location.yml](design-standard/mutcd-2009-marked-crosswalk-at-uncontrolled-location.yml) | design-standard | MUTCD 2009 — when a marked crosswalk alone should not be installed at an uncontrolled location | 6 | 14v / 6i / 0o | — | 73 |
 | [mutcd-2009-multi-way-stop.yml](design-standard/mutcd-2009-multi-way-stop.yml) | design-standard | MUTCD 2009 multi-way stop criteria | 4 | 6v / 1i / 2o | — | 35 |
 | [mutcd-2009-no-turn-on-red.yml](design-standard/mutcd-2009-no-turn-on-red.yml) | design-standard | MUTCD 2009 turn-on-red rule and No Turn on Red sign conditions | 6 | 11v / 7i / 2o | — | 57 |
-| [mutcd-2009-pedestrian-hybrid-beacon.yml](design-standard/mutcd-2009-pedestrian-hybrid-beacon.yml) | design-standard | MUTCD 2009 pedestrian hybrid beacon | 7 | 8v / 2i / 1o | 0v / 1i / 0o | 49 |
-| [mutcd-2009-pedestrian-volume-signal-warrant.yml](design-standard/mutcd-2009-pedestrian-volume-signal-warrant.yml) | design-standard | MUTCD 2009 pedestrian volume signal warrant (Warrant 4) | 6 | 12v / 5i / 1o | 1v / 0i / 0o | 57 |
+| [mutcd-2009-pedestrian-hybrid-beacon.yml](design-standard/mutcd-2009-pedestrian-hybrid-beacon.yml) | design-standard | MUTCD 2009 pedestrian hybrid beacon | 8 | 19v / 3i / 1o | 0v / 1i / 0o | 80 |
+| [mutcd-2009-pedestrian-volume-signal-warrant.yml](design-standard/mutcd-2009-pedestrian-volume-signal-warrant.yml) | design-standard | MUTCD 2009 pedestrian volume signal warrant (Warrant 4) | 7 | 22v / 6i / 0o | 1v / 0i / 0o | 81 |
 | [mutcd-2009-yellow-change-interval.yml](design-standard/mutcd-2009-yellow-change-interval.yml) | design-standard | MUTCD 2009 — yellow change and red clearance intervals | 4 | 11v / 2i / 1o | 1v / 0i / 0o | 45 |
 | [mutcd-leading-pedestrian-interval.yml](design-standard/mutcd-leading-pedestrian-interval.yml) | design-standard | MUTCD leading pedestrian interval | 6 | 1v / 1i / 0o | 0v / 1i / 0o | 33 |
 | [mutcd-pedestrian-walking-speed.yml](design-standard/mutcd-pedestrian-walking-speed.yml) | design-standard | MUTCD pedestrian clearance walking speed | 9 | 5v / 2i / 0o | 1v / 1i / 0o | 50 |
@@ -267,7 +267,7 @@ Sorted by: kind, then alphabetically.
 | [nchrp-841-rrfb-pedestrian-crashes.yml](finding/nchrp-841-rrfb-pedestrian-crashes.yml) | finding | NCHRP 841 — the RRFB's pedestrian-crash CMF of 0.526 is a cross-sectional estimate with p 0.34 | 5 | 8v / 2i / 1o | 0v / 0i / 1o | 43 |
 | [nhtsa-2022-pedestrian-deaths-in-dark.yml](finding/nhtsa-2022-pedestrian-deaths-in-dark.yml) | finding | NHTSA 2022 — 78% of US pedestrian deaths occur in the dark | 4 | 4v / 2i / 0o | 0v / 1i / 0o | 29 |
 | [nist-tn-1839-stair-descent-speed.yml](finding/nist-tn-1839-stair-descent-speed.yml) | finding | NIST TN 1839 — fire-drill stair descent averaged 0.44 m/s | 5 | 5v / 2i / 0o | — | 37 |
-| [nist-tn-1839-stair-exit-flow.yml](finding/nist-tn-1839-stair-exit-flow.yml) | finding | NIST TN 1839 — stair exit flow followed load and travel distance, not width | 4 | 8v / 1i / 1o | — | 37 |
+| [nist-tn-1839-stair-exit-flow.yml](finding/nist-tn-1839-stair-exit-flow.yml) | finding | NIST TN 1839 — stair exit flow followed load and travel distance, not width | 4 | 8v / 1i / 1o | — | 38 |
 | [olson-rothery-amber-response.yml](finding/olson-rothery-amber-response.yml) | finding | Olson and Rothery — stopping probability rises with distance and ignores amber length | 6 | 4v / 1i / 0o | 0v / 3i / 0o | 40 |
 | [perez-zuriaga-2021-overtaking-clearance.yml](finding/perez-zuriaga-2021-overtaking-clearance.yml) | finding | Pérez-Zuriaga et al. 2021 — drivers left cyclists a mean 1.84 m on Spanish rural roads and a quarter passed closer than the 1.5 m law, least room where opposing traffic was heaviest | 6 | 5v / 4i / 0o | 0v / 1i / 0o | 47 |
 | [pouw-2024-stair-free-stream-speed.yml](finding/pouw-2024-stair-free-stream-speed.yml) | finding | Pouw et al. — free-stream stair descent at 0.73 m/s mean, 0.58 mode | 5 | 5v / 3i / 0o | 0v / 1i / 0o | 36 |
@@ -318,7 +318,7 @@ Sorted by: kind, then alphabetically.
 | [roundabout-entry-queue.yml](flow-phenomenon/roundabout-entry-queue.yml) | flow-phenomenon | Roundabout entry queue | 5 | 3v / 1i / 0o | — | 28 |
 | [signal-queue-discharge.yml](flow-phenomenon/signal-queue-discharge.yml) | flow-phenomenon | Queue discharge at a signal | 7 | 19v / 8i / 1o | 0v / 2i / 0o | 76 |
 | [single-file-bicycle-flow-breakdown.yml](flow-phenomenon/single-file-bicycle-flow-breakdown.yml) | flow-phenomenon | Single-file bicycle flow breakdown | 4 | 6v / 11i / 3o | 0v / 1i / 0o | 61 |
-| [stair-bottleneck-flow.yml](flow-phenomenon/stair-bottleneck-flow.yml) | flow-phenomenon | Bottleneck flow at an egress stair | 4 | 2v / 4i / 2o | — | 29 |
+| [stair-bottleneck-flow.yml](flow-phenomenon/stair-bottleneck-flow.yml) | flow-phenomenon | Bottleneck flow at an egress stair | 4 | 3v / 4i / 2o | — | 30 |
 | [stop-and-go-wave.yml](flow-phenomenon/stop-and-go-wave.yml) | flow-phenomenon | Stop-and-go wave (phantom jam) | 9 | 14v / 6i / 2o | — | 78 |
 | [tidal-commuter-pedestrian-flow.yml](flow-phenomenon/tidal-commuter-pedestrian-flow.yml) | flow-phenomenon | Tidal commuter pedestrian flow | 7 | 2v / 14i / 2o | 0v / 2i / 0o | 58 |
 | [urban-network-critical-accumulation.yml](flow-phenomenon/urban-network-critical-accumulation.yml) | flow-phenomenon | Urban network congestion past a critical accumulation | 7 | 11v / 2i / 2o | 1v / 4i / 0o | 61 |
@@ -448,7 +448,7 @@ Sorted by: kind, then alphabetically.
 | [intelligent-driver-model.yml](model/intelligent-driver-model.yml) | model | Intelligent Driver Model (IDM) | 8 | 15v / 2i / 1o | 0v / 1i / 0o | 70 |
 | [intend-wait-cross-pedestrian-model.yml](model/intend-wait-cross-pedestrian-model.yml) | model | Intend-Wait-Cross pedestrian crossing model | 8 | 15v / 5i / 1o | 5v / 1i / 0o | 80 |
 | [mobil-lane-changing.yml](model/mobil-lane-changing.yml) | model | MOBIL lane-changing model | 4 | 9v / 3i / 1o | 1v / 0i / 0o | 52 |
-| [nist-tn-1839-stair-exit-flow-correlation.yml](model/nist-tn-1839-stair-exit-flow-correlation.yml) | model | NIST TN 1839 stair exit-flow correlation | 4 | 5v / 2i / 1o | 0v / 1i / 0o | 31 |
+| [nist-tn-1839-stair-exit-flow-correlation.yml](model/nist-tn-1839-stair-exit-flow-correlation.yml) | model | NIST TN 1839 stair exit-flow correlation | 4 | 8v / 2i / 0o | 0v / 1i / 0o | 35 |
 | [optimal-velocity-model.yml](model/optimal-velocity-model.yml) | model | Optimal Velocity Model (OVM) | 8 | 22v / 10i / 1o | — | 80 |
 | [pedestrian-behavioral-heuristics-model.yml](model/pedestrian-behavioral-heuristics-model.yml) | model | Pedestrian behavioural heuristics model | 12 | 21v / 6i / 2o | 5v / 3i / 0o | 105 |
 | [pouw-2024-stair-speed-mixture.yml](model/pouw-2024-stair-speed-mixture.yml) | model | Pouw et al. two-Gaussian stair speed distribution | 6 | 3v / 1i / 1o | 0v / 3i / 0o | 35 |
