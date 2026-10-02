@@ -18,7 +18,7 @@ Government and Welsh Government, *Traffic Signs Manual, Chapter 6: Traffic Contr
 TSO, 2019. ISBN 978 0 11 553744 8. Title, authors, publisher, year and ISBN are from the title
 page and imprint.
 
-**What was read:** §11.8–11.12 (clearance periods, kerbside and on-crossing detection,
+**What was read:** Tables 11-1 and 11-2, §11.8–11.12 (clearance periods, kerbside and on-crossing detection,
 countdown), §15.8 (zig-zag and terminal lines) and §18–19 (signal-controlled crossings,
 Puffin crossings) in full.
 
@@ -37,6 +37,24 @@ Puffin crossings) in full.
   1.0 m/s and 6 s at 1.2 m/s. Nearside, consecutive mode: P6 = (L/s + Pc) − P5 with comfort
   factor Pc = 3 s and P5 = 3 s, giving 7 s and 6 s. Concurrent mode: P6 = L/s + Pc, giving
   10 s and 9 s.
+- Read later, for the clearance period at junctions. Table 11-1 (farside facilities): after
+  the green "invitation to cross" (P4, 6–12 s), P5 is "Black‑out (clearance)", 3–15 s, "may be
+  extendable where on‑crossing detection is used"; where countdown is used "this period is
+  fixed and cannot be extended". P6 is all-red, 1–3 s. Table 11-2 (nearside): green 4–9 s,
+  then red/red 1–5 s, then a "pedestrian extendable period" of 0–30 s.
+- §11.8.1: "The clearance period allows people to clear the crossing if they step off the kerb
+  as the green symbol goes out. This should always be calculated to ensure there is sufficient
+  crossing time whichever type of facility is provided." §11.8.2: "Results should always be
+  rounded up to the nearest whole number."
+- §11.9.1: in P5 + P6 = L/s, "P5 and P6 are periods 5 and 6 from Table 11-1", so the all-red
+  counts toward the farside clearance; "where an extendable blackout is to be used, this result
+  is the minimum length of the blackout period."
+- §11.10.3: "Pc should be chosen to reflect the characteristics of the pedestrians using the
+  crossing, for example if there are significant numbers of children or older people, and the
+  width of the crossing. 3 s is a reasonable value, and may be fine‑tuned on site if
+  necessary."
+- §18.6.3: "The invitation to cross period for all crossings will depend on how many people
+  are waiting, time of day, and distance to cross."
 - §18.6.1–18.6.2: design walking speed 1.2 m/s conventionally, 1.0 m/s optionally; "The use
   of on-crossing detection will also help by automatically extending crossing times where
   needed."

@@ -1,0 +1,65 @@
+class: design-standard
+label: Traffic Signs Manual pedestrian clearance period
+description: |
+  The UK guidance on how long signal-controlled crossings give people who "step off the kerb
+  as the green symbol goes out" to clear the crossing. It "should always be calculated",
+  whatever type of crossing it is. [verified] Source:
+  [Traffic Signs Manual Chapter 6](../../catalog/dft-2019-traffic-signs-manual-chapter-6.md)
+  §11.8.1. The design walking speed is conventionally 1.2 m/s. A lower 1.0 m/s may be used at
+  one site or as an area-wide policy, and on-crossing detection can extend the time instead.
+  [verified] Source: §18.6.1–18.6.2.
+  Where the pedestrian signal is on the far side, the green figure goes dark ("black-out")
+  rather than flashing. The black-out and the all-red after it must together cover the
+  crossing length divided by the walking speed. The black-out runs 3 to 15 s and the all-red
+  1 to 3 s. [verified] Source: Table 11-1 and §11.9.1. For a 7 m road this gives 7 s at
+  1.0 m/s and 6 s at 1.2 m/s, rounded up. [verified] Source: §11.8.2, §11.9.1. With
+  nearside signals a 3 s comfort factor is added, and it should be raised where many children
+  or older people cross. [verified] Source: §11.10.2–11.10.3. Where countdown is used, the
+  black-out is fixed and cannot be extended. [verified] Source: Table 11-1.
+  The UK rule and the US one share a structure: in both, the time after the walk signal ends
+  and the all-red that follows count together toward the clearance time. [inference] See the
+  [pedestrian change interval](../design-parameter/pedestrian-change-interval.yml). They
+  differ in speed. The UK's conventional 1.2 m/s is faster than the
+  [MUTCD's 3.5 ft/s](mutcd-pedestrian-walking-speed.yml), about 1.07 m/s; its optional
+  1.0 m/s is slower. [inference] US field data put the 15th-percentile walking speed at
+  1.15 m/s for ages 13 to 60 and 0.92 m/s for those over 60; see
+  [walking speed](../human-factor/walking-speed.yml). By that measure even the conventional
+  value is faster than more than 15% of younger crossers, and a 0.92 m/s walker needs about
+  7.6 s for the 7 m example rather than the 6 s allowed. [inference] The manual gives no
+  derivation for 1.2 m/s and reports no evaluation of how many people are left on the
+  crossing at either speed. [verified] Whether UK walkers match the US figures is [open].
+properties:
+  document: Traffic Signs Manual, Chapter 6, Traffic Control (Department for Transport and the devolved administrations, 2019)
+  clause: Tables 11-1 and 11-2, Sections 11.8–11.10 and 18.6
+  force: guidance
+links:
+  - target: ../design-parameter/pedestrian-change-interval.yml
+    relationship: prescribes
+    claim_tag: inference
+  - target: ../control-scheme/detector-extended-pedestrian-clearance.yml
+    relationship: prescribes
+    claim_tag: verified
+    source: dft-2019-traffic-signs-manual-chapter-6
+  - target: ../human-factor/walking-speed.yml
+    relationship: assumes
+    claim_tag: verified
+    source: dft-2019-traffic-signs-manual-chapter-6
+  - target: ../jurisdiction/united-kingdom.yml
+    relationship: applies-in
+    claim_tag: verified
+    source: dft-2019-traffic-signs-manual-chapter-6
+  - target: mutcd-pedestrian-walking-speed.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../control-device/countdown-pedestrian-signal.yml
+    relationship: related-to
+    claim_tag: verified
+    source: dft-2019-traffic-signs-manual-chapter-6
+  - target: ../facility/signal-controlled-midblock-crossing.yml
+    relationship: related-to
+    claim_tag: verified
+    source: dft-2019-traffic-signs-manual-chapter-6
+  - target: ../../catalog/dft-2019-traffic-signs-manual-chapter-6.md
+    relationship: cites
+  - target: ../design-standard.ont.yml
+    relationship: instance-of

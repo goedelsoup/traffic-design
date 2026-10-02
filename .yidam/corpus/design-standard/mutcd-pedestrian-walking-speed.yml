@@ -31,6 +31,13 @@ links:
     relationship: assumes
   - target: ../control-scheme/fixed-time-signal-control.yml
     relationship: prescribes
+  - target: ../design-parameter/pedestrian-change-interval.yml
+    relationship: prescribes
+    claim_tag: verified
+    source: mutcd-11th-2023
+  - target: tsm-6-pedestrian-clearance-period.yml
+    relationship: related-to
+    claim_tag: inference
   - target: ../jurisdiction/united-states.yml
     relationship: applies-in
   - target: ../../catalog/mutcd-11th-2023.md
