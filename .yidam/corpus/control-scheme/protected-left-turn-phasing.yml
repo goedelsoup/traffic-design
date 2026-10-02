@@ -35,6 +35,18 @@ description: |
   against the signal during the arrow, or drivers turning fast as the arrow ends. [verified]
   Source: p.60. Neither is observed. [open]
 
+  **The permissive display.** The current US manual no longer allows a circular green in a
+  separate left-turn face. There the permissive turn is shown by a
+  [flashing yellow arrow](../control-device/flashing-yellow-arrow.yml), or by a flashing red
+  arrow where an engineering study finds that every vehicle must stop. [verified] Source:
+  [MUTCD 11th edition](../../catalog/mutcd-11th-2023.md) §4F.02 ¶11, §4F.08 ¶02, ¶05. A red
+  clearance after the protected arrow is permitted but not required. [verified] Source:
+  §4F.08 ¶03 C. For areas with many older drivers, the manual offers protected-only phasing
+  as an option. [verified] Source: §4F.02 ¶03. One thesis survey found that 52% of drivers did
+  not expect the red clearance before the flashing arrow. [verified] Source:
+  [Tainter 2018](../../catalog/tainter-2018-fya-all-red-clearance-thesis.md) p. 62. How the
+  display choice changes crashes is [open] here.
+
   **For a design.** The evidence favours protection for turning-vehicle crashes and leaves its
   effect on pedestrians unsettled. [inference] Compare the
   [leading pedestrian interval](leading-pedestrian-interval.yml), which the same report found
@@ -63,7 +75,15 @@ links:
     relationship: related-to
   - target: ../facility/four-leg-signalized-intersection.yml
     relationship: related-to
+  - target: ../control-device/flashing-yellow-arrow.yml
+    relationship: communicated-by
+    claim_tag: verified
+    source: mutcd-11th-2023
   - target: ../../catalog/fhwa-hrt-18-044.md
+    relationship: cites
+  - target: ../../catalog/mutcd-11th-2023.md
+    relationship: cites
+  - target: ../../catalog/tainter-2018-fya-all-red-clearance-thesis.md
     relationship: cites
   - target: ../control-scheme.ont.yml
     relationship: instance-of

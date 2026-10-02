@@ -159,3 +159,40 @@ Later, from the full-edition PDF, §4I.06 ¶19–24 and §4D.02.
   signal phase should be 3 seconds." No minimum or typical duration for a leading bicycle
   interval was found in Chapter 4H. By contrast §4I.06 ¶22 says a leading pedestrian interval
   "should be at least 3 seconds in duration".
+
+**Flashing yellow arrow, read later from Part 4, Sections 4A.04 and 4F.02–4F.08 (pp. 644–693).**
+
+- §4A.04 ¶01 B.2 (Standard, p. 645): "Vehicular traffic, on an approach to an intersection,
+  facing a flashing YELLOW ARROW signal indication, displayed alone or in combination with
+  another signal indication, is permitted to cautiously enter the intersection only to make
+  the movement indicated by such arrow". It "shall yield the right-of-way to: (a) Pedestrians
+  lawfully within an associated crosswalk, and (b) Other vehicles lawfully within the
+  intersection", and a left turn also yields to opposing vehicles "so closely as to constitute
+  an immediate hazard".
+- §4F.02 ¶02 (Support, p. 684): left turns run in one of four modes: permissive only ("turns
+  made on a CIRCULAR GREEN signal indication, a flashing left-turn YELLOW ARROW signal
+  indication, or a flashing left-turn RED ARROW signal indication after yielding"), protected
+  only, protected/permissive, and variable. ¶03 (Option): "In areas having a high percentage
+  of older drivers, special consideration may be given to the use of protected only mode
+  left-turn phasing".
+- §4F.02 ¶04 (Standard): during a permissive left turn, pedestrian signal heads for the
+  crossing it meets "shall not be limited to any particular display".
+- §4F.02 ¶11 B (Support, p. 685): in a separate left-turn signal face, "a flashing left-turn
+  YELLOW ARROW signal indication or a flashing left-turn RED ARROW signal indication is used to
+  control permissive left-turn movements". §4F.04 ¶02 and §4F.08 ¶02 (Standard): a separate
+  left-turn face shall not use a CIRCULAR GREEN.
+- §4F.08 ¶03 (Standard, pp. 692–693), protected/permissive mode in a separate face: green
+  arrow for the protected turn; then a steady yellow arrow, after which "It shall be permitted
+  to display a steady left-turn RED ARROW signal indication immediately following the steady
+  left-turn YELLOW ARROW signal indication to provide a red clearance interval"; a flashing
+  yellow arrow for the permissive turn. Item F: "It shall be permitted to display a flashing
+  left-turn YELLOW ARROW signal indication for a permissive left-turn movement while the signal
+  faces for the adjacent through movement display steady CIRCULAR RED signal indications and
+  the opposing left-turn signal faces display left-turn GREEN ARROW signal indications". Item
+  H: a four-section face, or a three-section face with a bimodal steady/flashing yellow
+  section.
+- §4F.04 ¶04 and §4F.08 ¶05 (Option): a flashing red arrow instead, "only when an engineering
+  study determines that each and every vehicle must successively come to a full stop before
+  making a permissive left turn".
+- These sections cite no study for the flashing yellow arrow, and they leave the red
+  clearance after the protected turn to the agency.

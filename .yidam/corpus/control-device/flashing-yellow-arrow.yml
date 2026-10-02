@@ -1,0 +1,85 @@
+class: control-device
+label: Flashing yellow arrow (permissive left-turn display)
+description: |
+  A yellow arrow that flashes in a separate turn signal face. It tells drivers that they may
+  make the turn the arrow shows, but must give way. In the US manual, a driver facing it "is
+  permitted to cautiously enter the intersection only to make the movement indicated by such
+  arrow". The driver yields to pedestrians in the crosswalk, to vehicles already in the
+  junction, and on a left turn to oncoming vehicles close enough to be a hazard. [verified]
+  Source: [MUTCD 11th edition](../../catalog/mutcd-11th-2023.md) §4A.04 ¶01 B.2. It replaces
+  the circular green as the permissive display in a turn face, which may not show a circular
+  green at all. [verified] Source: §4F.02 ¶11, §4F.08 ¶02. The question it answers is what
+  the left-turn face shows while the turn is allowed but not protected. [inference] It
+  serves [protected left-turn phasing](../control-scheme/protected-left-turn-phasing.yml) in
+  its protected/permissive form, and permissive-only operation.
+  [verified] Source: §4F.02 ¶02, §4F.08.
+
+  **What the display allows.** The turn face can show the flashing arrow while drivers going
+  straight on the same approach have red and the opposing left turn has a green arrow.
+  [verified] Source: §4F.08 ¶03 F. The arrow therefore no longer has to agree with the
+  through display beside it. [inference] After the protected green arrow comes a steady
+  yellow arrow. A steady red arrow may then follow "to provide a red clearance interval", so
+  the red clearance is optional. [verified] Source: §4F.08 ¶03 C. Pedestrian signals are not
+  to be limited to any one display during the permissive turn, so pedestrians walk across
+  the turners' path during it. [verified] Source: §4F.02 ¶04. See
+  [the turning vehicle and the pedestrian](../interaction/turning-vehicle-pedestrian-conflict.yml).
+
+  **Do drivers read the sequence?** One online survey with video asked 212 drivers to choose
+  the next display in protected/permissive sequences. They predicted it correctly 67.8% of
+  the time with a circular green and 57% with a flashing yellow arrow. The difference was
+  reported as not significant. [verified] Source:
+  [Tainter 2018](../../catalog/tainter-2018-fya-all-red-clearance-thesis.md) pp. 36, 60–61.
+  Shown the steady yellow arrow, 52% expected the flashing arrow next rather than the red
+  clearance the sequence went on to show. [verified] Source: p. 62. In a follow-up
+  survey, 59% chose the red clearance after the steady yellow arrow, and 38% chose the flashing
+  arrow after the red clearance. [verified] Source: p. 51. So a red clearance before the
+  permissive turn is a step many drivers do not expect. [inference]
+
+  **In the field.** Radar trajectories were recorded at three Massachusetts junctions, one
+  each with a circular green plus red clearance, a flashing arrow plus red clearance, and a
+  flashing arrow with none. Turners entering after the yellow onset were 0.127 vehicles per
+  second of yellow at the site with a red clearance and 0.674 at the site without. [verified]
+  Source: p. 64. That is about five times as many late entries where no red clearance
+  followed. [inference] But each display was one site, with speed limits of 30 and 40 mph,
+  and observation periods and sample sizes were not reported. [verified] Source: Table 8,
+  catalog entry. So the gap may be the sites, not the red clearance. [inference]
+
+  **How far to trust it.** The manual's sections give the rules but cite no evidence for the
+  flashing yellow arrow. [verified] Source: catalog entry. The behavioural evidence read is one master's thesis. Its
+  participant counts disagree across chapters, and it reports significance without test
+  statistics. [verified] Source: catalog entry. Whether the flashing yellow arrow changes left-turn crashes
+  with oncoming vehicles or with pedestrians, against a circular green, is [open] here. The
+  thesis cites earlier comprehension work that was not read. [verified]
+properties:
+  device_kind: signal
+  modality: visual
+links:
+  - target: ../control-scheme/protected-left-turn-phasing.yml
+    relationship: communicates
+    claim_tag: verified
+    source: mutcd-11th-2023
+  - target: vehicle-signal-head.yml
+    relationship: related-to
+    claim_tag: verified
+    source: mutcd-11th-2023
+  - target: ../maneuver/far-side-turn-across-oncoming.yml
+    relationship: related-to
+    claim_tag: verified
+    source: mutcd-11th-2023
+  - target: ../interaction/turning-vehicle-pedestrian-conflict.yml
+    relationship: related-to
+    claim_tag: verified
+    source: mutcd-11th-2023
+  - target: ../design-parameter/yellow-change-interval.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../jurisdiction/united-states.yml
+    relationship: related-to
+    claim_tag: verified
+    source: mutcd-11th-2023
+  - target: ../../catalog/mutcd-11th-2023.md
+    relationship: cites
+  - target: ../../catalog/tainter-2018-fya-all-red-clearance-thesis.md
+    relationship: cites
+  - target: ../control-device.ont.yml
+    relationship: instance-of
