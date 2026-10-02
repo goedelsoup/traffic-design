@@ -92,7 +92,7 @@ Sorted by: kind, then alphabetically.
 | [yield-sign.yml](control-device/yield-sign.yml) | control-device | Yield sign | 4 | 4v / 3i / 0o | — | 28 |
 | [zig-zag-controlled-area-marking.yml](control-device/zig-zag-controlled-area-marking.yml) | control-device | Zig-zag controlled-area marking | 10 | 11v / 10i / 1o | — | 73 |
 | [all-way-stop-control.yml](control-scheme/all-way-stop-control.yml) | control-scheme | All-way stop control | 5 | 9v / 5i / 3o | — | 52 |
-| [automated-speed-enforcement.yml](control-scheme/automated-speed-enforcement.yml) | control-scheme | Automated speed enforcement | 6 | 12v / 10i / 1o | 1v / 0i / 0o | 69 |
+| [automated-speed-enforcement.yml](control-scheme/automated-speed-enforcement.yml) | control-scheme | Automated speed enforcement | 7 | 17v / 13i / 1o | 1v / 0i / 0o | 84 |
 | [average-speed-enforcement.yml](control-scheme/average-speed-enforcement.yml) | control-scheme | Average speed enforcement | 8 | 19v / 8i / 2o | 2v / 3i / 0o | 88 |
 | [contraflow-cycling.yml](control-scheme/contraflow-cycling.yml) | control-scheme | Contraflow cycling on a one-way street | 12 | 31v / 8i / 1o | 1v / 1i / 0o | 120 |
 | [cordon-congestion-charge.yml](control-scheme/cordon-congestion-charge.yml) | control-scheme | Cordon congestion charge | 5 | 12v / 10i / 3o | 0v / 1i / 0o | 77 |

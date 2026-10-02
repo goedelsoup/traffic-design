@@ -21,8 +21,21 @@ description: |
   [the finding](../finding/stagoff-belfort-2025-nyc-speed-camera-collisions.yml).
   [inference] Camera-issued violations spiked at activation and were 47.7% below "baseline" by
   the fifth month, a baseline the text does not define. [verified] Source: Results.
-  Whether the effect holds where enforcement is not tied to school zones, or with a different
-  tolerance or fine, is [open].
+  Whether the effect holds where enforcement is not tied to school zones has a partial answer
+  from England. There, 771 fixed camera sites on 30 and 40 mph roads in eight districts,
+  installed 2002–2004, were compared with matched points elsewhere on the network. [verified]
+  Source: [Graham et al. 2019](../../catalog/graham-2019-speed-cameras-england-causal.md) pp. 9–10. Sites were chosen for their crash history, and the models adjust for
+  that and for traffic flow. [verified] Source: p. 10. Personal injury collisions per km fell
+  by 14.4% to 15.5% at camera sites, across three causal models. The doubly robust estimate
+  is −14.4% (95% credible interval −21.8% to −7.4%). [verified] Source: p. 11, Table 2. A
+  naïve comparison without matching or covariates gave −33.6%. [verified] Source: p. 11. So
+  more than half of the raw drop came from choosing high-crash sites, not from the camera.
+  [inference]
+  English cameras can lead to licence points or prosecution as well as fines. [verified]
+  Source: p. 1. So cameras on ordinary roads, with a heavier penalty, cut injury collisions at
+  the site by about three times New York's roughly 5%. [inference] The outcomes, follow-up and
+  site selection differ, so the gap need not be due to the penalty or the school-zone rule.
+  [inference] How the tolerance or the size of the fine changes the effect is still [open].
   Effects beyond the buffer were estimated only with non-causal spatial models, which the
   authors read as "generalized caution rather than displaced speeding". [verified] Source:
   Results. Whether drivers slow for the whole street or only near the camera is therefore
@@ -56,6 +69,8 @@ links:
   - target: ../control-device/speed-limit-sign.yml
     relationship: communicated-by
   - target: ../../catalog/stagoff-belfort-2025.md
+    relationship: cites
+  - target: ../../catalog/graham-2019-speed-cameras-england-causal.md
     relationship: cites
   - target: ../../catalog/mathew-2022-work-zone-speed-enforcement.md
     relationship: cites
