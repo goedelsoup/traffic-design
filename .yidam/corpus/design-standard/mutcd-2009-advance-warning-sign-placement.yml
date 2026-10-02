@@ -14,8 +14,26 @@ description: |
   of legibility, while note 3 gives 180 ft for the stop column. [verified] Source: Table 2C-4
   notes 1 and 3. Reworking the 60 mph stop value from note 3's inputs gives a figure near the
   400 ft listed, so 180 ft appears to be the value used there. [inference]
-  The edition is superseded by the 11th; whether that edition changed the table was not
-  checked. [open]
+  **What the current edition says.** In the 11th edition with Revision 1 the table is Table
+  2C-3, and the stop column has changed. [verified] Source:
+  [MUTCD 11th edition with Revision 1](../../catalog/mutcd-11th-r1-2025.md) §2C.04, Table 2C-3,
+  p. 152.
+  - Note 1 now says Condition B is adjusted for 250 ft of legibility "with the exception of the
+    potential stop condition". [verified]
+  - Note 3 gives the stop column a 2.5 s response and 11.2 ft/s², and names no legibility
+    distance. [verified]
+
+  So the disagreement between the 2009 notes is settled by subtracting nothing from the stop
+  column. [inference]
+  - The listed stop values rise: 400 ft at 60 mph becomes 570 ft, 650 ft at 75 mph becomes
+    820 ft, and the 100 ft entry for 20 to 35 mph becomes 115 ft to 250 ft. [verified]
+  - 570 ft at 60 mph is the full stopping sight distance of 566 ft, rounded up. [inference]
+    Source: [the stopping-sight-distance calculator](../../computed/stopping-sight-distance.yml).
+  - The lane-change column is unchanged from 20 to 75 mph, and rows for 80 and 85 mph are
+    added. [verified]
+  - Its response times now cite the 2018 AASHTO Policy rather than the 2005 one. [verified]
+
+  The rest of this node describes the 2009 table, which the properties name.
 properties:
   document: Manual on Uniform Traffic Control Devices, 2009 edition
   clause: Section 2C.05 and Table 2C-4 (placement of warning signs)
@@ -32,6 +50,8 @@ links:
   - target: ../jurisdiction/united-states.yml
     relationship: applies-in
   - target: ../../catalog/mutcd-2009.md
+    relationship: cites
+  - target: ../../catalog/mutcd-11th-r1-2025.md
     relationship: cites
   - target: ../design-standard.ont.yml
     relationship: instance-of

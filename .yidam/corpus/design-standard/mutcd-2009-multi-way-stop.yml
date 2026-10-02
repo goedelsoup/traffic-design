@@ -18,8 +18,31 @@ description: |
   "The need to control vehicle/pedestrian conflicts near locations that generate high
   pedestrian volumes" is listed as an Option, with no number. [verified] Source: §2B.07 ¶05.
   The sections read give no basis for 300, 200 or 30 s. [verified] What crash or delay outcomes
-  those thresholds produce is [open] here. The 2009 edition is superseded, and whether the 11th
-  edition keeps the same numbers has not been checked. [open]
+  those thresholds produce is [open] here.
+
+  **What the current edition says.** The 11th edition with Revision 1 renames the test "all-way
+  stop control". It splits it into five warrants, each an Option, under a Guidance call for an
+  engineering study. [verified] Source:
+  [MUTCD 11th edition with Revision 1](../../catalog/mutcd-11th-r1-2025.md) §§2B.12–2B.17,
+  pp. 78–79.
+  - **Crash warrant (A).** It keeps five crashes in 12 months at a four-leg intersection. It
+    adds six in 36 months, and four in 12 or five in 36 at a three-leg one. [verified]
+  - **Sight distance (B).** New: stopped minor-road drivers cannot see enough to turn or cross.
+    [verified]
+  - **Volume warrant (D).** It keeps 300 and 200 units an hour for 8 hours, and the 70% reduction
+    above 40 mph. [verified] The major-street 300 now counts "combined motor vehicle, bicycle,
+    and pedestrian volume", as the minor-street 200 already did. [verified]
+  - **Removed.** The 30 s minor-street delay condition is gone, and so is the 80% combination of
+    crash and volume criteria. [verified]
+  - **Pedestrians and cyclists (E).** Their movements are now listed as a factor that may
+    support all-way stop control. Still no number is given. [verified] Source: §2B.17 ¶01C.
+
+  Dropping the delay condition makes the volume warrant easier to meet. A minor street at 200
+  units an hour with short waits now qualifies. [inference] §2B.12 ¶02 also warns that very
+  unequal approach volumes "can reduce the effectiveness" of all-way stops, but sets no ratio.
+  [verified] The sections still cite no study for 300 or 200. [verified]
+
+  The rest of this node describes the 2009 text, which the properties name.
 properties:
   document: Manual on Uniform Traffic Control Devices, 2009 edition
   clause: Section 2B.07 ¶01–05 (multi-way stop applications), with Sections 2B.04–2B.06
@@ -30,6 +53,8 @@ links:
   - target: ../jurisdiction/united-states.yml
     relationship: applies-in
   - target: ../../catalog/mutcd-2009.md
+    relationship: cites
+  - target: ../../catalog/mutcd-11th-r1-2025.md
     relationship: cites
   - target: ../design-standard.ont.yml
     relationship: instance-of
