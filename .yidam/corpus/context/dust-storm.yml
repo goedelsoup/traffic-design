@@ -1,0 +1,55 @@
+class: context
+label: Dust storm
+description: |
+  Wind lifting dust from dry, bare ground until it cuts visibility on the road. In arid
+  regions it comes as a wall of dust (a haboob) from a collapsing thunderstorm, or as blowing
+  dust in strong spring winds. Unlike fog it arrives within minutes and with high wind, so a
+  driver loses sight distance and is pushed sideways at the same time. [inference]
+  The record rarely names dust. California's police collision codes have a flag for wind but
+  none for dust. [verified] In three desert counties in 2006–2016, 708 collisions were coded
+  for wind, and 58% of them fell on days when the nearest weather station saw wind of 6 m/s or
+  more and minimum visibility of 5 km or less. [verified] About 11% of wind-coded collisions,
+  against about 2% of other accident-days, came on days with visibility under 2 km.
+  [verified] Source:
+  [Bhattachan et al. 2019](../../catalog/bhattachan-2019-california-wind-dust-accidents.md).
+  So some collisions filed under wind were most likely caused by dust. [inference] Deaths
+  per wind-coded collision were 2.40% against 0.94% for other weather, but on only 17 deaths.
+  [verified] Satellite dust measurements did not separate wind-coded from other collisions.
+  [verified]
+  A dust storm need not raise the count of collisions. Around Phoenix in 2009–2017, 111
+  haboobs were identified from airport visibility, dust concentration and gusts. Trauma
+  presentations after collisions fell from 283 in the six hours before onset to 235 in the
+  six hours after (P = 0.04), while the share of male patients rose from 51.2% to 65.5% and
+  mortality rose. Over 24 hours there was no change (815 against 825). [verified] Source:
+  [Henry et al. 2023](../../catalog/henry-2023-phoenix-haboob-collision-trauma.md). The
+  authors credit a public campaign telling drivers to pull off the road. [verified] The study
+  has no traffic counts, so fewer trips during the storm explain the fall just as well.
+  [inference] The two studies agree that dust collisions are rare but more often fatal.
+  [inference]
+  Whether warnings on the road reduce dust collisions, and how speed and following distance
+  change as a dust wall reaches a moving queue, are [open].
+properties:
+  context_kind: weather
+links:
+  - target: high-winds.yml
+    relationship: related-to
+    claim_tag: verified
+    source: bhattachan-2019-california-wind-dust-accidents
+  - target: fog.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../behavior/speed-choice.yml
+    relationship: conditions
+    claim_tag: open
+  - target: ../facility/two-lane-rural-road.yml
+    relationship: conditions
+    claim_tag: inference
+  - target: ../control-device/variable-message-sign.yml
+    relationship: related-to
+    claim_tag: open
+  - target: ../../catalog/bhattachan-2019-california-wind-dust-accidents.md
+    relationship: cites
+  - target: ../../catalog/henry-2023-phoenix-haboob-collision-trauma.md
+    relationship: cites
+  - target: ../context.ont.yml
+    relationship: instance-of
