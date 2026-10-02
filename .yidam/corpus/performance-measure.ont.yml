@@ -23,6 +23,7 @@ properties:
     type: string
     values: [lower, higher, in-range]
     description: Which direction of the measure is the desirable one.
+edge_policy: characteristic
 edges:
   - relationship: measures
     target: flow-phenomenon

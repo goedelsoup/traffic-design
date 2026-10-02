@@ -21,6 +21,7 @@ properties:
   - name: leg_count
     type: number
     description: Number of approaches, for intersections and roundabouts.
+edge_policy: characteristic
 edges:
   - relationship: composed-of
     target: design-element

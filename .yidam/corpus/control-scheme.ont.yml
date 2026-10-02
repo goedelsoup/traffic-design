@@ -18,6 +18,7 @@ properties:
     type: text
     prose: true
     description: Who may proceed, when, and who must yield under this scheme.
+edge_policy: characteristic
 edges:
   - relationship: communicated-by
     target: control-device

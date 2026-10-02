@@ -16,6 +16,7 @@ properties:
   - name: primary_function
     type: string
     description: What the element is placed to do, in a short phrase.
+edge_policy: characteristic
 edges:
   - relationship: has-parameter
     target: design-parameter

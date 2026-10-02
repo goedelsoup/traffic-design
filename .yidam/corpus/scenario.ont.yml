@@ -17,6 +17,7 @@ properties:
     type: string
     values: [hypothetical, real-site, benchmark]
     description: Whether the scenario is invented, observed at a real place, or a standard test case.
+edge_policy: characteristic
 edges:
   - relationship: configures
     target: facility

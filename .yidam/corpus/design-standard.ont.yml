@@ -22,6 +22,7 @@ properties:
     type: string
     values: [mandatory, recommended, permissive, guidance]
     description: How binding the prescription is within its document.
+edge_policy: characteristic
 edges:
   - relationship: prescribes
     target: design-parameter

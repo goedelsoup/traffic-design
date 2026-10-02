@@ -18,6 +18,7 @@ properties:
     type: string
     values: [visual, auditory, tactile, multimodal]
     description: The sensory channel the device communicates through.
+edge_policy: characteristic
 edges:
   - relationship: communicates
     target: control-scheme

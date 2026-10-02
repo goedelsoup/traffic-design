@@ -13,6 +13,7 @@ properties:
     required: true
     values: [lighting, weather, temporal, land-use, emergency, surface-condition]
     description: The family of condition.
+edge_policy: characteristic
 edges:
   - relationship: conditions
     target: facility

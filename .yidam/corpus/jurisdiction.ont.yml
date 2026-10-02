@@ -17,6 +17,7 @@ properties:
     type: string
     values: [left, right]
     description: Which side of the road traffic keeps to, which mirrors turning conflicts.
+edge_policy: characteristic
 edges:
   - relationship: adopts
     target: design-standard

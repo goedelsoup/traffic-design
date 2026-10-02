@@ -27,6 +27,7 @@ properties:
   - name: typical_max
     type: number
     description: High end of the range commonly found in practice, in `unit`.
+edge_policy: characteristic
 edges:
   - relationship: parameter-of
     target: design-element

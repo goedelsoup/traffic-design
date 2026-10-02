@@ -17,6 +17,7 @@ properties:
     type: text
     prose: true
     description: The model's core equations or rules, in words or notation.
+edge_policy: characteristic
 edges:
   - relationship: represents
     target: mechanism
