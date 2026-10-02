@@ -28,6 +28,7 @@ links:
     relationship: prescribes
   - target: ../jurisdiction/united-kingdom.yml
     relationship: applies-in
+    claim_tag: inference
   - target: ../../catalog/dft-2021-inclusive-mobility.md
     relationship: cites
   - target: ../design-standard.ont.yml

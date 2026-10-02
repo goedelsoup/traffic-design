@@ -34,8 +34,14 @@ properties:
 links:
   - target: ../design-parameter/cycle-lane-width.yml
     relationship: prescribes
-  - target: ../jurisdiction/united-kingdom.yml
+  - target: ../jurisdiction/england.yml
     relationship: applies-in
+    claim_tag: verified
+    source: dft-2020-ltn-1-20-cycle-infrastructure-design
+  - target: ../jurisdiction/northern-ireland.yml
+    relationship: applies-in
+    claim_tag: verified
+    source: dft-2020-ltn-1-20-cycle-infrastructure-design
   - target: ../design-element/cycle-track.yml
     relationship: related-to
     claim_tag: inference
