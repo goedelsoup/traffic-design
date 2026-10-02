@@ -24,6 +24,14 @@ description: |
   [open] from this study, which held width at 2 m. Not every track studied fits the
   [cycle track](../design-element/cycle-track.yml) definition: two types are sidepaths with no
   edge element at all. [verified] Source: §2.1.
+  Where riders meet on the same line rather than in their own halves, both swerve. In a Delft
+  experiment that put pairs of riders on a collision course along a path's centre line, both
+  riders moved off their line, starting about 30 m apart, by up to about 1 m each, and to the
+  keep-right side in all but one of 48 meetings; that one ended in a collision. [verified]
+  Source: [Yuan et al. 2018](../../catalog/yuan-2018-cyclist-interaction-experiment.md)
+  pp. 841–843. So the 0.8 to 1.1 m clearances measured on the Valencia tracks may be what is
+  left once the lane split has done the swerving in advance. [inference] See
+  [cyclist head-on evasion](../behavior/cyclist-head-on-evasion.yml).
 properties:
   interaction_type: head-on
   is_conflict: depends
@@ -34,7 +42,12 @@ links:
   - target: ../design-element/cycle-track.yml
     relationship: located-at
     claim_tag: inference
+  - target: ../behavior/cyclist-head-on-evasion.yml
+    relationship: related-to
+    claim_tag: inference
   - target: ../../catalog/fonseca-cabrera-2021-micromobility-meeting.md
+    relationship: cites
+  - target: ../../catalog/yuan-2018-cyclist-interaction-experiment.md
     relationship: cites
   - target: ../interaction.ont.yml
     relationship: instance-of
