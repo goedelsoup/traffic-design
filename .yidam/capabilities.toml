@@ -70,12 +70,13 @@ reads  = [".yidam/capabilities/impact-speed.py", ".yidam/corpus/human-factor/ped
 writes = [".yidam/computed/impact-speed.yml"]
 verb   = "compute"
 
-# Egress time = load / (specific flow × effective width) at the governing bottleneck.
-# Returns seconds per egress-route facility.
+# Egress time = load / (specific flow × effective width) at the governing bottleneck, under
+# each specific flow the corpus holds, with the egress arithmetic its prose states.
 [capability.egress-time]
 kind   = "calculator"
-reads  = [".yidam/corpus/facility/**", ".yidam/corpus/design-parameter/**", ".yidam/corpus/finding/**", ".yidam/corpus/demand-profile/**"]
-writes = [".yidam/computed/**"]
+run    = ["python3", ".yidam/capabilities/egress-time.py"]
+reads  = [".yidam/capabilities/egress-time.py", ".yidam/corpus/mechanism/egress-width-bottleneck.yml", ".yidam/corpus/finding/bottleneck-specific-flow-experiments.yml", ".yidam/corpus/finding/helbing-2000-exit-clogging-simulation.yml", ".yidam/corpus/design-standard/adb-volume-2-escape-route-and-exit-width.yml", ".yidam/corpus/design-parameter/stair-effective-width.yml", ".yidam/corpus/flow-phenomenon/stair-bottleneck-flow.yml", ".yidam/corpus/model/nist-tn-1839-stair-exit-flow-correlation.yml", ".yidam/corpus/demand-profile/evacuation-surge.yml", ".yidam/corpus/scenario/station-platform-evacuation.yml", ".yidam/corpus/scenario/older-day-centre-group-leaving-by-one-door.yml"]
+writes = [".yidam/computed/egress-time.yml"]
 verb   = "compute"
 
 # Post-encroachment time and time-to-collision per interaction from trajectories.

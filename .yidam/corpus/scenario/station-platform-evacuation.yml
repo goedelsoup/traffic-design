@@ -25,6 +25,12 @@ properties:
     would take about 1,370 s, or 23 minutes. [inference] That is 2.6 times the 526 s from the
     laboratory value. Source: [Helbing et al. 2000](../../catalog/helbing-farkas-vicsek-2000.md)
     p.4. Whether a social-force run of this platform would land nearer either figure is [open].
+    England's building guidance has its own yardstick, 200 people per metre of stair in
+    2.5 minutes, about 1.33 per metre per second. On it the same load through 2 m takes
+    750 s, and clearing it in the 2.5 minutes would take about 10 m of stair. [inference]
+    Source: [Approved Document B](../design-standard/adb-volume-2-escape-route-and-exit-width.yml)
+    §3.18; [the egress-time calculator](../../computed/egress-time.yml). Across the six specific flows held, 2 m clears in 526–1,370 s.
+    [inference]
   basis: hypothetical
 links:
   - target: ../facility/station-egress-route.yml

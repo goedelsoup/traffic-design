@@ -22,7 +22,8 @@ description: |
   The authors warn that laboratory values "cannot simply be used for design recommendations".
   [verified] At 1.0 m the handbook capacities in the paper's Table 1 are 0.78–1.60 s⁻¹.
   [verified] That is 16–59% below the 1.90 measured here. [inference] The choice of value
-  therefore changes a predicted evacuation time by up to a factor of about two. [inference]
+  therefore changes a predicted evacuation time by up to a factor of about 2.4, 1.90 against
+  0.78. The handbook values alone span about two. [inference] Source: [the egress-time calculator](../../computed/egress-time.yml).
 properties:
   method: controlled-experiment
   effect_value: 1.9

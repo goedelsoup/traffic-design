@@ -1,0 +1,9 @@
+format_version: 1
+phase: egress-time
+type: Investigation
+input:
+  commit: 5f65173cb8093dbebe383b286e7a6a90e0c52625
+  manifest_sha256: 1bd23f45fc520cc9475afb5f9f402e31c6f72ba8dda25284623573af1c04127e
+  config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
+  kuten: inquiry
+  kuten_revision: 2

@@ -1,0 +1,248 @@
+format_version: 1
+method:
+  calculator: .yidam/capabilities/egress-time.py
+  rule: |
+    T = P / (f·w): load P over specific flow f times effective width w, once a queue
+    stands at the bottleneck. Walking to the bottleneck and stragglers are not included.
+    Specific flows (persons per metre per second): Seyfried 2009 laboratory 1.90;
+    handbook 0.78–1.60 at 1.0 m (Seyfried Table 1); Approved Document B stair 200 per
+    metre in 2.5 min (1.33); SFPE stair peak 1.20, read as per metre, which is [open];
+    Helbing 2000 calibration 0.73, read as per metre. Older adults through openings
+    under 1.2 m use Ren 2019's absolute line J = 2.18b − 0.30. The platform load is the
+    illustrative 2,000 persons. A check agrees when the computed figure is within the
+    tolerance named on its row, which is set by how the stated figure was rounded.
+signals:
+  - node: scenario/station-platform-evacuation
+    eg_platform_fastest_s: 526
+    eg_platform_slowest_s: 1370
+    eg_platform_adb_stair_s: 750
+    eg_platform_adb_width_for_150s_m: 10.0
+  - node: finding/bottleneck-specific-flow-experiments
+    eg_spread_handbook_ratio: 2.05
+    eg_spread_with_lab_ratio: 2.44
+  - node: model/nist-tn-1839-stair-exit-flow-correlation
+    eg_t_coefficient_whole_population: 2.38
+    eg_t_coefficient_middle_90: 2.14
+checks:
+  - node: "scenario/station-platform-evacuation"
+    claim: "2,000 persons through 2 m at 1.9 per metre per second: about 526 s"
+    stated: 526
+    computed: 526.32
+    unit: "s"
+    difference: 0.32
+    tolerance: 1
+    agrees: true
+  - node: "scenario/station-platform-evacuation"
+    claim: "at the SFPE peak of about 1.2 per metre: about 833 s"
+    stated: 833
+    computed: 833.33
+    unit: "s"
+    difference: 0.33
+    tolerance: 1
+    agrees: true
+    note: "the stated figure uses the rounded 1.2; the unrounded peak 1.203 gives 831 s"
+  - node: "scenario/station-platform-evacuation"
+    claim: "at Helbing's 0.73 per metre: about 1,370 s"
+    stated: 1370
+    computed: 1369.86
+    unit: "s"
+    difference: -0.14
+    tolerance: 5
+    agrees: true
+  - node: "scenario/station-platform-evacuation"
+    claim: "that is 2.6 times the 526 s"
+    stated: 2.6
+    computed: 2.6
+    unit: "ratio"
+    difference: 0.0
+    tolerance: 0.05
+    agrees: true
+  - node: "flow-phenomenon/stair-bottleneck-flow"
+    claim: "SFPE Favg = 1.26D − 0.33D² peaks at about 1.20"
+    stated: 1.2
+    computed: 1.2
+    unit: "persons/m/s"
+    difference: 0.0
+    tolerance: 0.01
+    agrees: true
+  - node: "flow-phenomenon/stair-bottleneck-flow"
+    claim: "the peak is at D ≈ 1.91"
+    stated: 1.91
+    computed: 1.91
+    unit: "persons/m²"
+    difference: 0.0
+    tolerance: 0.01
+    agrees: true
+  - node: "design-standard/adb-volume-2-escape-route-and-exit-width"
+    claim: "200 people per metre in 2.5 minutes is about 1.33 per metre per second"
+    stated: 1.33
+    computed: 1.33
+    unit: "persons/m/s"
+    difference: 0.0
+    tolerance: 0.01
+    agrees: true
+  - node: "design-standard/adb-volume-2-escape-route-and-exit-width"
+    claim: "above 220 people, 5 mm per person also gives 200 people per metre"
+    stated: 200
+    computed: 200.0
+    unit: "persons/m"
+    difference: 0.0
+    tolerance: 0
+    agrees: true
+  - node: "mechanism/egress-width-bottleneck"
+    claim: "Table 2.3's first step adds 100 mm for 50 more people"
+    stated: 2.0
+    computed: 2.0
+    unit: "mm/person"
+    difference: 0.0
+    tolerance: 0
+    agrees: true
+  - node: "mechanism/egress-width-bottleneck"
+    claim: "the second adds 200 mm for 110 more"
+    stated: 1.82
+    computed: 1.82
+    unit: "mm/person"
+    difference: 0.0
+    tolerance: 0.005
+    agrees: true
+  - node: "finding/bottleneck-specific-flow-experiments"
+    claim: "handbook 1.60 at 1.0 m is about 16% below the 1.90 measured"
+    stated: 16
+    computed: 15.79
+    unit: "%"
+    difference: -0.21
+    tolerance: 0.5
+    agrees: true
+  - node: "finding/bottleneck-specific-flow-experiments"
+    claim: "handbook 0.78 at 1.0 m is about 59% below the 1.90 measured"
+    stated: 59
+    computed: 58.95
+    unit: "%"
+    difference: -0.05
+    tolerance: 0.5
+    agrees: true
+  - node: "finding/bottleneck-specific-flow-experiments"
+    claim: "the choice of value changes a predicted evacuation time by up to a factor of about two"
+    stated: 2.0
+    computed: 2.44
+    unit: "ratio"
+    difference: 0.44
+    tolerance: 0.25
+    agrees: false
+    note: "across the handbook values alone the ratio is 1.60/0.78 = 2.05; with the laboratory 1.90 it is 2.44"
+  - node: "scenario/older-day-centre-group-leaving-by-one-door"
+    claim: "Ren's line at 0.75 m: about 1.34 a second"
+    stated: 1.34
+    computed: 1.34
+    unit: "persons/s"
+    difference: 0.0
+    tolerance: 0.01
+    agrees: true
+  - node: "scenario/older-day-centre-group-leaving-by-one-door"
+    claim: "60 people pass 750 mm in about 45 s"
+    stated: 45
+    computed: 44.94
+    unit: "s"
+    difference: -0.06
+    tolerance: 0.5
+    agrees: true
+  - node: "scenario/older-day-centre-group-leaving-by-one-door"
+    claim: "at 850 mm about 39 s"
+    stated: 39
+    computed: 38.63
+    unit: "s"
+    difference: -0.37
+    tolerance: 0.5
+    agrees: true
+  - node: "scenario/older-day-centre-group-leaving-by-one-door"
+    claim: "at 1050 mm about 30 s"
+    stated: 30
+    computed: 30.17
+    unit: "s"
+    difference: 0.17
+    tolerance: 0.5
+    agrees: true
+  - node: "scenario/older-day-centre-group-leaving-by-one-door"
+    claim: "widening from 750 to 1050 mm saves about 15 s"
+    stated: 15
+    computed: 14.78
+    unit: "s"
+    difference: -0.22
+    tolerance: 0.5
+    agrees: true
+  - node: "scenario/older-day-centre-group-leaving-by-one-door"
+    claim: "the age cost over 60 people is roughly 8 s at the low end"
+    stated: 8
+    computed: 7.8
+    unit: "s"
+    difference: -0.2
+    tolerance: 0.5
+    agrees: true
+  - node: "scenario/older-day-centre-group-leaving-by-one-door"
+    claim: "and roughly 12 s at the high end"
+    stated: 12
+    computed: 11.4
+    unit: "s"
+    difference: -0.6
+    tolerance: 0.6
+    agrees: true
+  - node: "scenario/older-day-centre-group-leaving-by-one-door"
+    claim: "a young crowd would clear the same door in about 35 s"
+    stated: 35
+    computed: 35.34
+    unit: "s"
+    difference: 0.34
+    tolerance: 1.0
+    agrees: true
+  - node: "model/nist-tn-1839-stair-exit-flow-correlation"
+    claim: "with identical floors, T = 2.4 N Pf^(2/3) Df^(1/3)"
+    stated: 2.4
+    computed: 2.38
+    unit: "coefficient"
+    difference: -0.02
+    tolerance: 0.05
+    agrees: true
+    note: "2.4 is 1/0.42, the whole stair population at the middle-90% mean flow; the middle 90% alone at that flow would give 0.9/0.42 = 2.14"
+platform_by_width:
+  - width_m: 0.75
+    seyfried_lab_s: 1404
+    handbook_low_s: 3419
+    handbook_high_s: 1667
+    adb_stair_s: 2000
+    sfpe_stair_peak_s: 2217
+    helbing_calibration_s: 3653
+  - width_m: 1.0
+    seyfried_lab_s: 1053
+    handbook_low_s: 2564
+    handbook_high_s: 1250
+    adb_stair_s: 1500
+    sfpe_stair_peak_s: 1663
+    helbing_calibration_s: 2740
+  - width_m: 1.5
+    seyfried_lab_s: 702
+    handbook_low_s: 1709
+    handbook_high_s: 833
+    adb_stair_s: 1000
+    sfpe_stair_peak_s: 1109
+    helbing_calibration_s: 1826
+  - width_m: 2.0
+    seyfried_lab_s: 526
+    handbook_low_s: 1282
+    handbook_high_s: 625
+    adb_stair_s: 750
+    sfpe_stair_peak_s: 831
+    helbing_calibration_s: 1370
+  - width_m: 3.0
+    seyfried_lab_s: 351
+    handbook_low_s: 855
+    handbook_high_s: 417
+    adb_stair_s: 500
+    sfpe_stair_peak_s: 554
+    helbing_calibration_s: 913
+  - width_m: 4.0
+    seyfried_lab_s: 263
+    handbook_low_s: 641
+    handbook_high_s: 312
+    adb_stair_s: 375
+    sfpe_stair_peak_s: 416
+    helbing_calibration_s: 685
