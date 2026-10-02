@@ -16,8 +16,23 @@ description: |
   such as "4-WAY" are not allowed. [verified] Source: §2B.05 ¶04–08.
   A sign that demands a stop when the road is visibly empty asks drivers to obey a rule they
   can see is unnecessary. So compliance probably depends on how often the stop seems
-  pointless. [inference] No study of full-stop compliance has been read, so how many drivers
-  stop fully, roll through, or stop beyond the line is [open] here.
+  pointless. [inference]
+
+  **How many drivers stop.** At four stop-controlled intersections in St. Cloud, Minnesota,
+  two two-way and two four-way, 2,400 drivers observed in March 2010 split 35% complete stop,
+  52% rolling stop (5 mph or less without reaching zero) and 13% no stop (above 5 mph).
+  [verified] Source: [Woldeamanuel 2012](../../catalog/woldeamanuel-2012-stop-sign-behaviour.md) p. 112. A police officer or patrol within one block roughly doubled
+  the odds of a complete stop (Exp(β) 2.125, p < 0.001). Older drivers and daytime were
+  associated with fewer complete stops; hand-held phone use and gender showed no effect.
+  [verified] Source: Table 3, p. 115. The paper cites a 2003 National Safe Kids survey of
+  25,660 vehicles in which nearly half did not stop completely and nearly a tenth did not slow
+  down; that survey was not read. [verified] Source: p. 109.
+  So a full stop is the minority behaviour, and the rolling stop the norm, at least at urban
+  low-speed STOP signs. [inference] The officer effect fits compliance tracking perceived
+  enforcement rather than the conflict ahead. [inference] One town, one week and four sites,
+  with two-way and four-way results pooled, cannot give a rate for other places. [inference]
+  Whether rolling stops raise crash risk, and where drivers stop relative to the line, are
+  still [open].
 properties:
   device_kind: sign
   modality: visual
@@ -25,6 +40,8 @@ links:
   - target: ../control-scheme/all-way-stop-control.yml
     relationship: communicates
   - target: ../../catalog/mutcd-2009.md
+    relationship: cites
+  - target: ../../catalog/woldeamanuel-2012-stop-sign-behaviour.md
     relationship: cites
   - target: ../control-device.ont.yml
     relationship: instance-of
