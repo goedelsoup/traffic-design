@@ -1,0 +1,193 @@
+format_version: 1
+method:
+  calculator: .yidam/capabilities/clearance-interval.py
+  rule: |
+    Yellow y = t + v/(2a + 2Gg); all-red r = (W + L)/v. ITE inputs t = 1.0 s and
+    a = 10 ft/s² (3.05 m/s²); NCHRP 731 Table 12 means 1.00 s and 10.08 ft/s², and its
+    85th-percentile brake response (1.33 s) with 15th-percentile deceleration
+    (7.32 ft/s²) as an outer bound. Grades of ±3% where named; level otherwise.
+    L = 4.5 m (passenger car). Crossing distances W of 15 and 25 m are
+    illustrative, not from a source.
+    The Type I zone at a fixed yellow is v·t + v²/(2a) − v·y with the ITE all-red: the
+    stretch from which a driver can neither stop comfortably nor clear before conflicting
+    release (Gazis, Herman and Maradudin's construction).
+    A check agrees when the computed figure is within the tolerance named on its row.
+signals:
+  - node: design-parameter/yellow-change-interval
+    ci_yellow_3s_speed_kmh: 43.9
+    ci_yellow_6s_speed_kmh: 109.7
+  - node: finding/nchrp-731-brake-response-deceleration
+    ci_yellow_45mph_ite_s: 4.3
+    ci_yellow_45mph_field_mean_s: 4.27
+    ci_yellow_45mph_slow_gentle_s: 5.84
+  - node: finding/retting-2002-change-interval-retiming
+    ci_implied_speed_min_mph: 21.8
+    ci_implied_speed_max_mph: 60.0
+  - node: mechanism/yellow-interval-dilemma-zone
+    ci_zone_50mph_3s_yellow_m: 37.3
+checks:
+  - node: "design-parameter/yellow-change-interval"
+    claim: "the formula gives 3 s at about 12 m/s"
+    stated: 12
+    computed: 12.19
+    unit: "m/s"
+    difference: 0.19
+    tolerance: 0.5
+    agrees: true
+  - node: "design-parameter/yellow-change-interval"
+    claim: "the formula gives 3 s at about 44 km/h"
+    stated: 44
+    computed: 43.89
+    unit: "km/h"
+    difference: -0.11
+    tolerance: 1.0
+    agrees: true
+  - node: "design-parameter/yellow-change-interval"
+    claim: "the formula gives 6 s at about 30 m/s"
+    stated: 30
+    computed: 30.48
+    unit: "m/s"
+    difference: 0.48
+    tolerance: 0.5
+    agrees: true
+  - node: "design-parameter/yellow-change-interval"
+    claim: "the formula gives 6 s at about 110 km/h"
+    stated: 110
+    computed: 109.73
+    unit: "km/h"
+    difference: -0.27
+    tolerance: 1.0
+    agrees: true
+  - node: "finding/nchrp-731-brake-response-deceleration"
+    claim: "the field means match ITE's inputs: same yellow at 30 mph"
+    stated: 0.0
+    computed: -0.02
+    unit: "s"
+    difference: -0.02
+    tolerance: 0.05
+    agrees: true
+  - node: "finding/nchrp-731-brake-response-deceleration"
+    claim: "the field means match ITE's inputs: same yellow at 45 mph"
+    stated: 0.0
+    computed: -0.03
+    unit: "s"
+    difference: -0.03
+    tolerance: 0.05
+    agrees: true
+  - node: "finding/nchrp-731-brake-response-deceleration"
+    claim: "the field means match ITE's inputs: same yellow at 60 mph"
+    stated: 0.0
+    computed: -0.03
+    unit: "s"
+    difference: -0.03
+    tolerance: 0.05
+    agrees: true
+retting_implied_speeds:
+  - yellow_s: 2.6
+    implied_speed_mph: 21.8
+    implied_speed_kmh: 35.1
+    below_mutcd_2009_floor: true
+  - yellow_s: 5.4
+    implied_speed_mph: 60.0
+    implied_speed_kmh: 96.6
+    below_mutcd_2009_floor: false
+by_speed:
+  - speed_mph: 25
+    speed_kmh: 40.2
+    yellow_ite_s: 2.83
+    yellow_ite_up_3pct_s: 2.67
+    yellow_ite_down_3pct_s: 3.03
+    yellow_n731_mean_s: 2.82
+    yellow_n731_p85t_p15a_s: 3.83
+    yellow_ite_within_mutcd_range: false
+    zone_at_3s_yellow_m: 0.0
+    all_red_15m_s: 1.74
+    all_red_25m_s: 2.64
+  - speed_mph: 30
+    speed_kmh: 48.3
+    yellow_ite_s: 3.2
+    yellow_ite_up_3pct_s: 3.01
+    yellow_ite_down_3pct_s: 3.44
+    yellow_n731_mean_s: 3.18
+    yellow_n731_p85t_p15a_s: 4.34
+    yellow_ite_within_mutcd_range: true
+    zone_at_3s_yellow_m: 2.7
+    all_red_15m_s: 1.45
+    all_red_25m_s: 2.2
+  - speed_mph: 35
+    speed_kmh: 56.3
+    yellow_ite_s: 3.57
+    yellow_ite_up_3pct_s: 3.34
+    yellow_ite_down_3pct_s: 3.84
+    yellow_n731_mean_s: 3.55
+    yellow_n731_p85t_p15a_s: 4.84
+    yellow_ite_within_mutcd_range: true
+    zone_at_3s_yellow_m: 8.9
+    all_red_15m_s: 1.25
+    all_red_25m_s: 1.89
+  - speed_mph: 40
+    speed_kmh: 64.4
+    yellow_ite_s: 3.93
+    yellow_ite_up_3pct_s: 3.68
+    yellow_ite_down_3pct_s: 4.25
+    yellow_n731_mean_s: 3.91
+    yellow_n731_p85t_p15a_s: 5.34
+    yellow_ite_within_mutcd_range: true
+    zone_at_3s_yellow_m: 16.7
+    all_red_15m_s: 1.09
+    all_red_25m_s: 1.65
+  - speed_mph: 45
+    speed_kmh: 72.4
+    yellow_ite_s: 4.3
+    yellow_ite_up_3pct_s: 4.01
+    yellow_ite_down_3pct_s: 4.65
+    yellow_n731_mean_s: 4.27
+    yellow_n731_p85t_p15a_s: 5.84
+    yellow_ite_within_mutcd_range: true
+    zone_at_3s_yellow_m: 26.2
+    all_red_15m_s: 0.97
+    all_red_25m_s: 1.47
+  - speed_mph: 50
+    speed_kmh: 80.5
+    yellow_ite_s: 4.67
+    yellow_ite_up_3pct_s: 4.34
+    yellow_ite_down_3pct_s: 5.06
+    yellow_n731_mean_s: 4.64
+    yellow_n731_p85t_p15a_s: 6.34
+    yellow_ite_within_mutcd_range: true
+    zone_at_3s_yellow_m: 37.3
+    all_red_15m_s: 0.87
+    all_red_25m_s: 1.32
+  - speed_mph: 55
+    speed_kmh: 88.5
+    yellow_ite_s: 5.03
+    yellow_ite_up_3pct_s: 4.68
+    yellow_ite_down_3pct_s: 5.46
+    yellow_n731_mean_s: 5.0
+    yellow_n731_p85t_p15a_s: 6.84
+    yellow_ite_within_mutcd_range: true
+    zone_at_3s_yellow_m: 50.0
+    all_red_15m_s: 0.79
+    all_red_25m_s: 1.2
+  - speed_mph: 60
+    speed_kmh: 96.6
+    yellow_ite_s: 5.4
+    yellow_ite_up_3pct_s: 5.01
+    yellow_ite_down_3pct_s: 5.87
+    yellow_n731_mean_s: 5.37
+    yellow_n731_p85t_p15a_s: 7.34
+    yellow_ite_within_mutcd_range: true
+    zone_at_3s_yellow_m: 64.4
+    all_red_15m_s: 0.73
+    all_red_25m_s: 1.1
+  - speed_mph: 65
+    speed_kmh: 104.6
+    yellow_ite_s: 5.77
+    yellow_ite_up_3pct_s: 5.35
+    yellow_ite_down_3pct_s: 6.28
+    yellow_n731_mean_s: 5.73
+    yellow_n731_p85t_p15a_s: 7.84
+    yellow_ite_within_mutcd_range: true
+    zone_at_3s_yellow_m: 80.4
+    all_red_15m_s: 0.67
+    all_red_25m_s: 1.02

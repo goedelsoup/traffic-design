@@ -1,0 +1,41 @@
+format_version: 2
+step: clearance-interval
+kind: calculator
+verb: compute
+run:
+- python3
+- .yidam/capabilities/clearance-interval.py
+input_state: 381cf94b4e39d30c8f6fa218099d069c9e8836ba9934296c7e4c612633e91847
+input:
+  commit: 1e353d654b00c45f7de4c4bf674ee44a6f16c1a3
+  manifest_sha256: 523688a29b89cd7cd1168431a37469e71a7c33c58d349fe43853a686559252ff
+  config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
+  reads:
+  - .yidam/capabilities/clearance-interval.py
+  - .yidam/corpus/design-parameter/yellow-change-interval.yml
+  - .yidam/corpus/design-standard/mutcd-2009-yellow-change-interval.yml
+  - .yidam/corpus/finding/nchrp-731-brake-response-deceleration.yml
+  - .yidam/corpus/finding/retting-2002-change-interval-retiming.yml
+  - .yidam/corpus/mechanism/yellow-interval-dilemma-zone.yml
+  - .yidam/corpus/vehicle-type/passenger-car.yml
+  files:
+  - path: .yidam/capabilities/clearance-interval.py
+    sha256: 8f2fa52a4b526ba17a4b727e95f5e39d4eaab54f9699e7350e6fc569e1841df5
+  - path: .yidam/corpus/design-parameter/yellow-change-interval.yml
+    sha256: 4c03534b3ee384ab8c7420cae6dda938daf51d4b7bf92469417d7a2f531507c1
+  - path: .yidam/corpus/design-standard/mutcd-2009-yellow-change-interval.yml
+    sha256: 60774c75e21923d3bbb92ea6f4b22ca4c166714146a724652d9004c95d7c1c75
+  - path: .yidam/corpus/finding/nchrp-731-brake-response-deceleration.yml
+    sha256: 42ec87d56e6b7921f8b1945b8e9055060072cdf891193e1c19f95c0f6c567ad1
+  - path: .yidam/corpus/finding/retting-2002-change-interval-retiming.yml
+    sha256: 6caf6cf00321fe9ec9f4946618bc3b903696e81019cd1ea61adf762d8fdda245
+  - path: .yidam/corpus/mechanism/yellow-interval-dilemma-zone.yml
+    sha256: 62348ee1ca3f699d5c8797bc1b52faa5d89b13747ededb741af784c60407fff9
+  - path: .yidam/corpus/vehicle-type/passenger-car.yml
+    sha256: 4f55733e44d57cc7b276871ae994239240943deab1e2caac580cb15cca97752b
+  resolved_graph_sha256: b06d8fe8b9ab9a2845c1bd22137e3c4e7ac3718adadcbb9f23b5269ea059e707
+writes:
+- .yidam/computed/clearance-interval.yml
+outputs:
+- path: .yidam/computed/clearance-interval.yml
+  sha256: 9f47baa6bd03d76998744ac322155cde81b1129ab14a40866a5f03f56498638f
