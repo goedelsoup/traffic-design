@@ -54,6 +54,10 @@ Material were not.
 - **Bus lanes (§4.3.4).** Any lower risk "is due to higher flows of cyclists and/or lower
   volumes of total motor traffic, compared to other primary roads (bus lanes being largely on
   such roads), rather than a protective effect from bus lanes in themselves."
+- **Junction status (§3.4).** "Interactions with junction status were all non-significant
+  (all p > 0.1), except for bus lane (p = 0.04) and cycle volume (p = 0.004). For buses, there
+  is a weak trend towards bus lanes being slightly protective at junctions and slightly
+  harmful away from junctions." The stratified tables are in the Appendix, which was not read.
 - **Severity (§3.5).** For KSI against slight, "Power was low, but in the equivalent of model
   3 all variables were non-significant (p > 0.05)."
 - **Policy reading (§4.4).** "Fig. 3 suggests for instance that reducing motor traffic volumes
