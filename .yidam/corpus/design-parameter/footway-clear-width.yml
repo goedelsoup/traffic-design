@@ -21,6 +21,14 @@ description: |
   [Manual for Streets](../../catalog/manual-for-streets-2007.md) §6.3.22–23, p. 68.
   So both documents leave the width a given flow needs to the designer, and the corpus has
   no source that relates footway width to how often people step into the road. [open]
+  One observation bears on the walker-and-walker case. At a railway station walkway, pairs
+  of strangers meeting head-on in near-empty conditions passed with a mean lateral distance
+  of about 0.75 m between them. [verified] Source:
+  [Corbetta et al. 2018](../../catalog/corbetta-2018-pedestrian-pairwise-avoidance.md)
+  p. 11. Adding half of Inclusive Mobility's 700 mm on each side gives roughly 1.45 m for two
+  people to pass as they choose to, close to the 1500 mm reduced minimum. [inference] That
+  walkway was wide, so how much closer people pass when the width forces them is [open]; see
+  [two pedestrians avoiding each other head-on](../interaction/pedestrian-head-on-avoidance.yml).
   On capacity alone the 2 m floor is generous for ordinary streets. In laboratory corridors
   two-way flow peaked at about 1.5 persons per metre per second. [verified] Source:
   [Zhang et al. 2012](../../catalog/zhang-2012.md) pp. 8–10. At that rate a 2 m clear width
@@ -65,6 +73,11 @@ links:
   - target: ../jurisdiction/scotland.yml
     relationship: related-to
   - target: ../../catalog/asp-2019-17-part-6-parking-prohibitions.md
+    relationship: cites
+  - target: ../interaction/pedestrian-head-on-avoidance.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/corbetta-2018-pedestrian-pairwise-avoidance.md
     relationship: cites
   - target: ../design-parameter.ont.yml
     relationship: instance-of

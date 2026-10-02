@@ -1,0 +1,73 @@
+class: interaction
+label: Two pedestrians avoiding each other head-on
+description: |
+  Two people walking towards each other on the same line each shift sideways so that they
+  pass without touching. [inference] It is the smallest unit of
+  [counterflow](../flow-phenomenon/pedestrian-counterflow-lanes.yml): one walker meeting one
+  oncoming walker with no one else near. [inference] In the authors' words, "As two
+  individuals walk in opposite directions on a shared space, avoidance maneuvers become
+  necessary should a collision be avoided". [verified] Source:
+  [Corbetta et al. 2018](../../catalog/corbetta-2018-pedestrian-pairwise-avoidance.md)
+  p. 14.
+
+  **Where it was measured.** Overhead sensors tracked pedestrians around the clock from
+  October 2014 to March 2015 on the main walkway of one Dutch railway station, about 100,000
+  trajectories a day and 5 million in all. [verified] Source: p. 3. Isolated pairs walking in
+  opposite directions and initially facing each other were picked out, 9089 of them.
+  [verified] Source: pp. 7, 11. Undisturbed walkers there moved at around 1.29 m/s, and
+  about 4% ran. [verified] Source: pp. 8–9.
+
+  **How much room they take.** For pairs starting on a dead collision course, the mean
+  lateral distance between the two when side by side was about 0.75 m. [verified] Source:
+  p. 11, Eq. 20. Pairs that started more than about 1.4 m apart sideways no longer moved
+  apart on average. [verified] Source: p. 11. So the zone of avoidance is about a body and a
+  half wide, and the passing offset is about a body width. [inference] Once past, the two
+  kept their lateral distance when it was above 0.8 m, and drifted further apart when they
+  had passed closer. [verified] Source: p. 12. Speed dropped briefly around the moment of
+  passing. [verified] Source: p. 12. The paper gives no number for that drop. [verified]
+
+  **When it fails.** Avoidance sometimes failed: about 40 passes had a minimum distance of
+  0.5 m or less, which the authors count as bumps. [verified] Source: p. 12. The paper does
+  not say out of how many pairs; if out of the 9089, it is under one pass in two hundred.
+  [inference] These were near-empty conditions, so the rate in a crowd is [open].
+
+  **What it means for design.** Two walkers passing with 0.75 m between their centres, each
+  allowed the 700 mm a person walking unaided needs, take roughly 1.45 m of width. [inference]
+  That sits close to the 1500 mm that guidance treats as the reduced minimum for a footway; see
+  [footway clear width](../design-parameter/footway-clear-width.yml). [inference] The 0.75 m
+  was chosen freely on a wide walkway, so whether people accept less on a narrow footway, or
+  step off it, is [open]. The study analyses only the size of the lateral distance, not its
+  side, so whether walkers favour passing on one side cannot be read from it. [inference]
+
+  **For models.** The authors reproduce the pass with a social-force-like interaction that
+  deflects each walker's intended path, plus a short-range contact-avoidance force.
+  [verified] Source: p. 14. Their model matched the measured passing distances, the speed
+  dip and the count of bumps. [verified] Source: pp. 11–12, 14. That is a calibration target
+  for the [social force model](../model/social-force-model.yml) family at low density, not a
+  test of it in crowds. [inference] The authors themselves restrict the work to "freeflow
+  conditions and to one-to-one interactions". [verified] Source: p. 7.
+properties:
+  interaction_type: head-on
+  is_conflict: depends
+links:
+  - target: ../road-user-type/pedestrian.yml
+    relationship: related-to
+    claim_tag: verified
+    source: corbetta-2018-pedestrian-pairwise-avoidance
+  - target: ../design-element/footway.yml
+    relationship: located-at
+    claim_tag: inference
+  - target: ../flow-phenomenon/pedestrian-counterflow-lanes.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../design-parameter/footway-clear-width.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../model/social-force-model.yml
+    relationship: related-to
+    claim_tag: verified
+    source: corbetta-2018-pedestrian-pairwise-avoidance
+  - target: ../../catalog/corbetta-2018-pedestrian-pairwise-avoidance.md
+    relationship: cites
+  - target: ../interaction.ont.yml
+    relationship: instance-of
