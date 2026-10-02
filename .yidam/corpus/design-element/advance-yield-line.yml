@@ -8,6 +8,12 @@ description: |
   of the crosswalk", and that the MUTCD sets 20 to 50 feet on multilane approaches. [verified]
   Source: [NCHRP Research Report 841](../../catalog/nchrp-841.md) pp.50–52. Those statements
   restate references 59–61 and the MUTCD, which were not read. [verified]
+  In a Halifax field trial the markings, rows of triangles 40 cm wide and 60 cm long placed
+  10–15 m back, did the work on their own. A "yield here to pedestrians" sign added nothing
+  once they were down. [verified] Source: [Huybers et al. 2004](../../catalog/huybers-2004-advance-yield-markings.md) pp. 447, 452–454. Drivers in Halifax had
+  already seen the two used together, so the markings alone may work less well where they are
+  new. [verified] Source: p. 454. See
+  [the mechanism](../mechanism/advance-yield-line-clears-sightline.yml).
   It is grouped with design elements, like the marked crosswalk, because it sets where a
   yielding vehicle stands rather than conveying a new rule. The rule is still pedestrian
   priority. [inference]
@@ -16,6 +22,8 @@ properties:
   primary_function: move the point where drivers yield back from the crosswalk
 links:
   - target: ../../catalog/nchrp-841.md
+    relationship: cites
+  - target: ../../catalog/huybers-2004-advance-yield-markings.md
     relationship: cites
   - target: ../design-element.ont.yml
     relationship: instance-of
