@@ -49,5 +49,11 @@ Vehicles and Bicycles in Austria." *Sensors* 26(1) (2026) 87, published online 2
   shows every bicycle-lane type below the plain roadway, on 4 to 35 events.
 - Excluding passes of 0.30 m or less removes the closest passes, and passes the rider did
   not confirm are missing, so the low tail is undercounted by an unknown amount.
+- **Date of the law.** The Introduction (§1) says "In March 2023, the Austrian Straßenverkehrsordnung (StVO) [ 23 ]
+  was revised to mandate a minimum overtaking distance", and the abstract speaks of "Austria’s
+  2023 legal thresholds". The federal legal information system gives § 15(4) with these
+  minimums in force from 1 October 2022, by BGBl. I Nr. 122/2022; see
+  [StVO 1960 § 15](austria-stvo-1960-s15-overtaking.md). Whether any of the sensor data
+  predate the rule is not stated here.
 - Correlations are bivariate. Speed limit, road width and road class rise together, so
   none of the ρ values isolates one of them.
