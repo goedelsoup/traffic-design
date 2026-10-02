@@ -47,9 +47,27 @@ description: |
   **How far to trust it.** The manual's sections give the rules but cite no evidence for the
   flashing yellow arrow. [verified] Source: catalog entry. The behavioural evidence read is one master's thesis. Its
   participant counts disagree across chapters, and it reports significance without test
-  statistics. [verified] Source: catalog entry. Whether the flashing yellow arrow changes left-turn crashes
-  with oncoming vehicles or with pedestrians, against a circular green, is [open] here. The
-  thesis cites earlier comprehension work that was not read. [verified]
+  statistics. [verified] Source: catalog entry. The thesis cites earlier comprehension work
+  that was not read. [verified]
+
+  **Crashes against a circular green.** An Empirical Bayes before–after study in Nevada, North
+  Carolina, Oklahoma and Oregon put the arrow in place of a traditional protected/permissive
+  display at 136 four-leg junctions on one road. Left-turn crashes fell to 0.746 of expected
+  (SE 0.047), and left turns against opposing through traffic to 0.615 (SE 0.055); injury
+  crashes fell to 0.801 (SE 0.038). [verified] On both roads, at 64 junctions, the factors were
+  0.624 and 0.507. Replacing a permissive circular green, at 12 junctions, gave 0.612 and
+  0.548. [verified] Source: [FHWA-HRT-19-036](../../catalog/fhwa-hrt-19-036.md) Tables 38,
+  39 and 41. So against a circular green the arrow is associated with roughly a quarter to a
+  half fewer left-turn crashes, the largest falls in the opposing-through type it targets.
+  [inference] Where it replaced a phase with at least one protected turn, at 18 junctions,
+  those crashes rose: 1.551 (SE 0.219) and 1.910 (SE 0.299). [verified] Source: Table 42.
+  That rise comes with losing protection, not with the display, since those junctions moved
+  from protected turns to permissive ones. [inference] The authors' own reading is a reduction
+  "as long as the change was not from a fully protected LT phase". [verified] Source: p. 49.
+  Crashes were counted for the whole junction and left-turn volumes were not available.
+  [verified] Source: p. 50. Pedestrian crashes were not analysed: the report never mentions
+  pedestrians. [verified] Source: catalog entry, Defects. Whether the arrow changes crashes
+  with people crossing during the permissive turn is [open] here.
 properties:
   device_kind: signal
   modality: visual
@@ -80,6 +98,8 @@ links:
   - target: ../../catalog/mutcd-11th-2023.md
     relationship: cites
   - target: ../../catalog/tainter-2018-fya-all-red-clearance-thesis.md
+    relationship: cites
+  - target: ../../catalog/fhwa-hrt-19-036.md
     relationship: cites
   - target: ../control-device.ont.yml
     relationship: instance-of

@@ -36,11 +36,33 @@ description: |
   hurrying to beat the change. [inference] The authors offer driver or pedestrian "hurrying"
   but measured neither speed nor behaviour. [verified] Source: Discussion. The display is
   meant for pedestrians, yet it gives drivers the time to the end of the green. [inference]
-  Whether it also changes when pedestrians start crossing is [open] in the sources read.
   Whether a countdown visible only to pedestrians would avoid the harm is [open].
-  For design, the 2009 MUTCD made the device a Standard wherever the flashing interval
-  exceeds 7 s, while the one large collision study, on reanalysis, found harm. [inference] The two have not been reconciled in
-  any source read. [open]
+
+  **A US study points the other way.** An Empirical Bayes before–after study of countdowns at
+  115 intersections in Charlotte and 218 in Philadelphia, against 733 reference intersections,
+  found pedestrian crashes at 0.912 of expected (SE 0.055; 397 observed against 434.9). The
+  authors call that significant at 90%. Total crashes were 0.921 (SE 0.017) and rear-end
+  crashes 0.875 (SE 0.027), both significant at 95%. Injury crashes were 0.988 (SE 0.026).
+  [verified] Source: [FHWA-HRT-19-045](../../catalog/fhwa-hrt-19-045.md) Table 22, p. 31.
+  The pedestrian factor's 95% interval is about 0.80 to 1.02, so it does not exclude no change.
+  [inference] Pedestrian volumes in Philadelphia were estimated by zone, not counted.
+  [verified] Source: p. 35. So the two large studies disagree in direction: about 9% fewer
+  pedestrian crashes in two US cities, about 26% more in Toronto. [inference] The fall in rear-end crashes fits drivers using the countdown to anticipate the
+  yellow and stop rather than brake late. [inference] For design, the 2009 MUTCD made the
+  device a Standard wherever the flashing interval exceeds 7 s; the collision evidence is
+  split and does not settle it either way. [inference] Why the cities differ is [open].
+
+  **When pedestrians start.** In San Francisco's pilot, "The proportion of pedestrians
+  starting crossing on the flashing or solid red hand (DON'T WALK) increased by 1 percentage
+  point-not significant, although the impacts varied widely by location." Those finishing on
+  red fell from 14 to 9%. [verified] Source:
+  [Markowitz et al. 2006](../../catalog/markowitz-2006-sf-countdown-pilot.md), behaviour
+  results. A Florida study of two treated intersections, summarised in the FHWA report but
+  not read, found more pedestrians starting during the flashing DON'T WALK. [verified] Source:
+  FHWA-HRT-19-045 p. 4. That summary adds that the change "had little effect on the ability
+  of pedestrians to finish crossing the intersection in time." [verified] So the evidence on
+  starting is small and mixed: no clear change in one city, more late starts in another, and
+  no loss in finishing in time in either. [inference]
   A countdown also fixes the clearance. UK guidance says "on-crossing detection cannot be used
   with pedestrian countdown as this requires a fixed blackout period". [verified] Source:
   [Traffic Signs Manual ch. 6](../../catalog/dft-2019-traffic-signs-manual-chapter-6.md)
@@ -60,6 +82,10 @@ links:
   - target: ../../catalog/richmond-2014.md
     relationship: cites
   - target: ../../catalog/dft-2019-traffic-signs-manual-chapter-6.md
+    relationship: cites
+  - target: ../../catalog/fhwa-hrt-19-045.md
+    relationship: cites
+  - target: ../../catalog/markowitz-2006-sf-countdown-pilot.md
     relationship: cites
   - target: ../control-device.ont.yml
     relationship: instance-of
