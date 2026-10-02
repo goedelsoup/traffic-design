@@ -3,7 +3,14 @@ label: United States
 description: |
   The United States, where traffic control devices are standardized nationally by the MUTCD
   and geometric design is guided by the AASHTO Green Book, adopted in turn by the states.
-  [inference] Much of the quantitative evidence base in road safety — crash modification
+  [inference] The MUTCD is "incorporated by reference" in federal regulation and "shall be
+  recognized as the national standard" for traffic control devices on roads open to public
+  travel. [verified] It does not apply to parking areas or to roads inside private gated
+  properties. [verified] All states have adopted it, whole, with supplements or as their own
+  manual, and a state's own manual must be brought into substantial conformance within 2 years
+  of a change. [verified] Source: [MUTCD 11th edition](../../catalog/mutcd-11th-2023.md)
+  §1B.01–1B.02. So clauses of the 11th edition are held here as in force, and 2009-edition
+  clauses as superseded. [inference] Much of the quantitative evidence base in road safety — crash modification
   factors in particular — was produced here, so evidence tagged to this jurisdiction should
   not be assumed to transfer. [inference]
   National standardization does not make rules uniform below it. In the mid-1990s all 50
@@ -16,6 +23,18 @@ properties:
   level: national
   drives_on: right
 links:
+  - target: ../design-standard/mutcd-leading-pedestrian-interval.yml
+    relationship: adopts
+    claim_tag: verified
+    source: mutcd-11th-2023
+  - target: ../design-standard/mutcd-speed-zone-85th-percentile-rule.yml
+    relationship: adopts
+    claim_tag: verified
+    source: mutcd-11th-2023
+  - target: ../design-standard/mutcd-temporary-pedestrian-route.yml
+    relationship: adopts
+    claim_tag: verified
+    source: mutcd-11th-2023
   - target: ../design-standard/aashto-green-book-stopping-sight-distance.yml
     relationship: adopts
   - target: ../design-standard/mutcd-pedestrian-walking-speed.yml
@@ -23,6 +42,8 @@ links:
   - target: new-york-city.yml
     relationship: related-to
   - target: ../../catalog/nhtsa-1995-rtor.md
+    relationship: cites
+  - target: ../../catalog/mutcd-11th-2023.md
     relationship: cites
   - target: ../jurisdiction.ont.yml
     relationship: instance-of
