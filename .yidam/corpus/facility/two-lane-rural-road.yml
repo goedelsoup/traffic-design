@@ -15,6 +15,11 @@ description: |
   and 201.2 m. [verified] Source: [Shi et al. 2026](../../catalog/shi-2026-overtaking.md)
   §2.1, Table 3. So the length of clear sight the road offers limits how often it can be done.
   [inference] See [overtaking on a two-lane road](../interaction/two-lane-overtaking.yml).
+  Animals on the road are a hazard of this setting. Of 1,486 British injury collisions in
+  2021–2025 with an animal in the carriageway, 1,173 were rural, 1,260 on single carriageways
+  and 730 at a 60 mph limit. [verified] Source:
+  [STATS19 animal in carriageway](../../catalog/dft-stats19-2021-2025-animal-in-carriageway.md).
+  See [animal in the carriageway](../context/animal-in-carriageway.yml).
 properties:
   facility_type: segment
   setting: rural
@@ -24,6 +29,11 @@ links:
   - target: ../../catalog/perez-zuriaga-2021.md
     relationship: cites
   - target: ../../catalog/shi-2026-overtaking.md
+    relationship: cites
+  - target: ../context/animal-in-carriageway.yml
+    relationship: subject-to
+    claim_tag: inference
+  - target: ../../catalog/dft-stats19-2021-2025-animal-in-carriageway.md
     relationship: cites
   - target: ../facility.ont.yml
     relationship: instance-of

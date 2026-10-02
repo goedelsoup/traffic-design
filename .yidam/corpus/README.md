@@ -43,6 +43,7 @@ Sorted by: kind, then alphabetically.
 | [stop-go-decision-at-yellow.yml](behavior/stop-go-decision-at-yellow.yml) | behavior | Stop-or-go decision at yellow onset | 3 | 0v / 2i / 0o | — | 16 |
 | [walking-direction-along-carriageway.yml](behavior/walking-direction-along-carriageway.yml) | behavior | Which way a pedestrian faces when walking along the carriageway | 12 | 14v / 13i / 1o | 1v / 3i / 0o | 89 |
 | [active-work-zone.yml](context/active-work-zone.yml) | context | Active road work zone | 8 | 15v / 6i / 2o | 2v / 0i / 0o | 81 |
+| [animal-in-carriageway.yml](context/animal-in-carriageway.yml) | context | Animal in the carriageway | 8 | 10v / 15i / 3o | 2v / 2i / 0o | 74 |
 | [child-protection-zone.yml](context/child-protection-zone.yml) | context | Child protection zone (school zone) | 7 | 7v / 9i / 1o | 0v / 3i / 0o | 63 |
 | [clock-change-transition.yml](context/clock-change-transition.yml) | context | Clock change between standard and daylight saving time | 6 | 11v / 6i / 1o | 0v / 2i / 0o | 57 |
 | [darkness.yml](context/darkness.yml) | context | Darkness | 18 | 11v / 14i / 1o | — | 115 |
@@ -207,7 +208,7 @@ Sorted by: kind, then alphabetically.
 | [single-lane-roundabout.yml](facility/single-lane-roundabout.yml) | facility | Single-lane four-leg roundabout | 9 | 9v / 2i / 1o | — | 52 |
 | [station-egress-route.yml](facility/station-egress-route.yml) | facility | Station platform egress route | 4 | 1v / 3i / 1o | — | 29 |
 | [turbo-roundabout.yml](facility/turbo-roundabout.yml) | facility | Turbo roundabout | 7 | 15v / 3i / 2o | — | 52 |
-| [two-lane-rural-road.yml](facility/two-lane-rural-road.yml) | facility | Two-lane rural road | 4 | 2v / 3i / 0o | — | 29 |
+| [two-lane-rural-road.yml](facility/two-lane-rural-road.yml) | facility | Two-lane rural road | 6 | 3v / 3i / 0o | 0v / 1i / 0o | 39 |
 | [uncontrolled-pedestrian-crossing.yml](facility/uncontrolled-pedestrian-crossing.yml) | facility | Uncontrolled pedestrian crossing | 12 | 5v / 5i / 0o | — | 59 |
 | [urban-footway.yml](facility/urban-footway.yml) | facility | Urban footway (sidewalk) | 7 | 8v / 7i / 2o | 1v / 0i / 0o | 58 |
 | [barbosa-1995-speed-between-measures.yml](finding/barbosa-1995-speed-between-measures.yml) | finding | Barbosa 1995 — speed between calming measures follows the crossing speed of the one before | 5 | 5v / 1i / 0o | 0v / 1i / 0o | 35 |

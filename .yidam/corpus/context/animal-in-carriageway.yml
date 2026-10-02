@@ -1,0 +1,74 @@
+class: context
+label: Animal in the carriageway
+description: |
+  An animal on the road where traffic is moving, such as a deer, livestock or a dog. A ridden
+  horse is not counted, since its rider is a road user. [inference] It is a hazard that
+  appears without warning and gives the driver or rider a choice between striking it and
+  avoiding it. [inference]
+
+  **Where and when.** British police recorded 1,486 injury collisions with an animal in the
+  carriageway in 2021–2025, of 513,801 in all. [verified] Source:
+  [STATS19 animal in carriageway](../../catalog/dft-stats19-2021-2025-animal-in-carriageway.md).
+  Their setting is unlike that of collisions in general. [inference] Compared with all
+  collisions:
+  - rural: 1,173 against 168,429;
+  - a 60 mph limit: 730 against 62,703;
+  - darkness with no street lighting: 561 against 27,438;
+  - a single vehicle: 1,070 against 150,641.
+  [verified] As shares, those are 78.9% against 32.8%, 49.1% against 12.2%, 37.8% against
+  5.3%, and 72.0% against 29.3%. [inference]
+  The place is the unlit two-lane rural road at the national limit. [inference] That is where
+  the [darkness detection delay](../mechanism/darkness-detection-delay.yml) leaves least time
+  to see something in the lane. [inference] August had 156 animal-hazard collisions among
+  42,591, and December 103 among 41,308. [verified] As a share those are the highest and
+  lowest months, about 0.37% against 0.25%, a modest seasonal swing. [inference] 238 of the animal-hazard collisions fell
+  on a Sunday, against 57,781 of all collisions. [verified] That is 16.0% against 11.2%.
+  [inference]
+
+  **Two ways to crash.** Of the 1,070 single-vehicle collisions, a vehicle struck the animal
+  in 415 and none did in 655. [verified] They differ as follows. [inference]
+  - Where the animal was struck, 168 of the 415 vehicles were motorcycles, and 159
+    collisions were fatal or serious. [verified] That is 40.5% and 38.3%. [inference]
+  - Where it was not struck, 533 of the 655 vehicles were cars and 453 left the carriageway.
+    161 collisions were fatal or serious. [verified] That is 81.4%, 69.2% and 24.6%.
+    [inference]
+  The pattern fits a car driver swerving or braking off the road to miss the animal, and a
+  motorcyclist hitting it. [inference] The data record no avoidance manoeuvre, so whether
+  "not struck" means "swerved" is [open]. Motorcyclists hurt in these collisions were killed
+  or seriously injured in 156 of 282 cases, against 27,712 of 81,166 motorcyclist casualties
+  overall. [verified] That is 55.3% against 34.1%. [inference]
+
+  **The count is a floor.** 642 collisions have a vehicle recorded as hitting an animal but no
+  animal hazard, against 498 with both. [verified] So the hazard field alone misses more than
+  half of the recorded strikes. [inference] The files cover injury collisions only, and
+  record no exposure to animals or traffic. [verified] So these are shares, not risks.
+  [inference]
+
+  **What design can do.** No source held here evaluates fencing, crossing structures,
+  warning signs, verge clearance or lighting against animal collisions. [open] Nothing held
+  separates deer, livestock and dogs either. [open]
+properties:
+  context_kind: temporal
+links:
+  - target: ../facility/two-lane-rural-road.yml
+    relationship: conditions
+    claim_tag: inference
+  - target: darkness.yml
+    relationship: related-to
+    claim_tag: verified
+    source: dft-stats19-2021-2025-animal-in-carriageway
+  - target: ../mechanism/darkness-detection-delay.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../road-user-type/motorcyclist.yml
+    relationship: related-to
+    claim_tag: verified
+    source: dft-stats19-2021-2025-animal-in-carriageway
+  - target: ../road-user-type/driver.yml
+    relationship: related-to
+  - target: oil-or-diesel-on-carriageway.yml
+    relationship: related-to
+  - target: ../../catalog/dft-stats19-2021-2025-animal-in-carriageway.md
+    relationship: cites
+  - target: ../context.ont.yml
+    relationship: instance-of
