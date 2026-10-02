@@ -26,6 +26,13 @@ description: |
   to stop, was where most no-reaction passes occurred. [inference] Whether a signal pre-emption
   that turns cross traffic red, or a sightline that shows the ambulance earlier, would cut the
   share that fails to yield is [open].
+  One tested way to show the ambulance earlier is an alert inside the other driver's car. On
+  a simulated highway, with the
+  [emergency response vehicle](../vehicle-type/emergency-response-vehicle.yml) coming from
+  behind, a spoken alert cost it 3.37 s of delay against 5.41 s for a visual one. [verified]
+  Source: [Weibull et al. 2026](../../catalog/weibull-2026-emergency-vehicle-alert-false-warnings.md),
+  Results. That was drivers moving over on a straight road, not giving way at a junction, so
+  whether such alerts help here is untested. [inference]
 properties:
   interaction_type: crossing
   is_conflict: depends
@@ -44,7 +51,11 @@ links:
   - target: ../design-element/travel-lane.yml
     relationship: located-at
     claim_tag: inference
+  - target: ../vehicle-type/emergency-response-vehicle.yml
+    relationship: related-to
   - target: ../../catalog/prohn-2023-blue-light-driving-video.md
+    relationship: cites
+  - target: ../../catalog/weibull-2026-emergency-vehicle-alert-false-warnings.md
     relationship: cites
   - target: ../interaction.ont.yml
     relationship: instance-of
