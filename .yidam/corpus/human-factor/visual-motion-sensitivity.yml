@@ -1,0 +1,82 @@
+class: human-factor
+label: Visual motion sensitivity
+description: |
+  How small a movement a person can see. [inference] One laboratory measure is the minimum
+  displacement threshold (D min): "the smallest displacement of dots required to perceive the
+  direction of motion". [verified] Source:
+  [Kennon et al. 2025](../../catalog/kennon-2025-motion-perception-night-hazards.md) Methods.
+  For a driver, a pedestrian or cyclist first shows as a small movement against the scene.
+  [inference] A chart test of acuity or contrast does not measure it. [inference]
+
+  **Night-time hazards.** Seventy drivers aged 18–84 watched 26 night-time dashcam videos and
+  clicked on each hazard. [verified] Of four motion tests, all were linked to slower
+  responses. Only D min stayed linked after adjusting for acuity and contrast measured in
+  daylight or at night light levels. [verified] Source: Results, Table 2. The link was
+  strongest for pedestrian hazards, which were 19 of the 32. Adjusted for the night-level
+  chart tests, β = 0.399, p = 0.005, with the model explaining 47.6% of the variance.
+  [verified] Source: Table 3; Methods. For cyclists and scooters it did not survive
+  adjustment. [verified] Source: Table 3. That category had only five hazards, so the null
+  says little. [inference] The authors' Bonferroni threshold is p < 0.0125. By it, the
+  overall result adjusted for night-level charts (p = 0.016) would not pass, though the
+  pedestrian one would. [inference] Source: catalog.
+
+  **Closed road and day.** In a closed-road night study, motion sensitivity was the only
+  visual measure still linked to how far away drivers recognised a pedestrian once age was
+  held constant. [verified] Source:
+  [Wood et al. 2014](../../catalog/wood-2014-seeing-pedestrians-at-night.md) Table 2. See
+  [night pedestrian recognition](night-pedestrian-recognition.yml). In daytime video tests
+  among 217 drivers aged 65 and over, motion sensitivity was the strongest predictor of
+  hazard response time. [verified] Source:
+  [Wood et al. 2021](../../catalog/wood-2021-hazard-perception-eye-disease.md) Results. See
+  [hazard perception](hazard-perception.yml). So three studies by one research group point the
+  same way. [inference] Independent replication is [open].
+
+  **How much it explains.** In the night video study, motion and chart tests together
+  "only explained around one third of the variance"; experience, cognition and reaction time
+  account for much of the rest. [verified] Source: Kennon et al. 2025, Discussion. In the
+  daytime study, motion sensitivity, age and visual field together explained 17%. [verified]
+  Source: Wood et al. 2021, Results. It is one factor among several, not a screen. [inference]
+
+  **What design can do.** A design cannot change a driver's threshold. [inference] It can
+  enlarge the movement there is to see. The authors note that retroreflective strips that
+  "accentuate biomotion cues can markedly improve night-time pedestrian visibility", and that
+  this "may partially compensate for other deficits in motion perception". [verified] Source:
+  Kennon et al. 2025, Discussion. Street lighting raises contrast, which the chart tests
+  capture. [inference] Whether lighting changes the share that motion sensitivity explains
+  is [open]. The [older driver](../road-user-type/older-driver.yml) is where low thresholds
+  and [darkness](../context/darkness.yml) meet most often. [inference]
+
+  **Limits.** All results are laboratory or closed-road. [verified] The video scenes were
+  narrower than a windscreen and did not span real night light levels or headlight glare.
+  [verified] Source: Kennon et al. 2025, Methods. No study held here links D min to crashes.
+  [open]
+properties:
+  factor_kind: perceptual
+  unit: log deg arc
+links:
+  - target: ../road-user-type/older-driver.yml
+    relationship: constrains
+    claim_tag: inference
+  - target: ../road-user-type/driver.yml
+    relationship: constrains
+    claim_tag: verified
+    source: kennon-2025-motion-perception-night-hazards
+  - target: night-pedestrian-recognition.yml
+    relationship: related-to
+    claim_tag: verified
+    source: wood-2014-seeing-pedestrians-at-night
+  - target: hazard-perception.yml
+    relationship: related-to
+    claim_tag: verified
+    source: wood-2021-hazard-perception-eye-disease
+  - target: ../context/darkness.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/kennon-2025-motion-perception-night-hazards.md
+    relationship: cites
+  - target: ../../catalog/wood-2014-seeing-pedestrians-at-night.md
+    relationship: cites
+  - target: ../../catalog/wood-2021-hazard-perception-eye-disease.md
+    relationship: cites
+  - target: ../human-factor.ont.yml
+    relationship: instance-of
