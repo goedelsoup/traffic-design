@@ -23,6 +23,14 @@ description: |
   analyses assume a driver-population factor of 1.00. The HCM 2000 uses 0.85 where a
   significant share of drivers are recreational. [verified] Source: pp. 7, 26. That is up to
   15% less capacity on a road whose drivers do not commute on it. [inference]
+  The commuter profile is also not the heaviest of the year on every freeway. On Great
+  Britain's motorways, average daily traffic in August was 111.8% of the 5-year average, the
+  highest month, and the rise was in cars, not heavy goods vehicles. [verified] Source:
+  [DfT TRA0305](../../catalog/dft-tra0305-traffic-by-month.md); see the
+  [summer holiday month](summer-holiday-month-traffic.yml). So in the holiday month a freeway
+  may carry more traffic with a less familiar driver population at once, and a check at the
+  commuter peak alone could miss it. [inference] Whether the holiday peak hour exceeds the
+  commuter peak hour is [open]; that table gives daily averages only.
   Arrivals are recorded as random because no upstream signals platoon them. Ramp metering or a
   nearby interchange could change this. [inference] No hourly volume is recorded, because
   none of the sources held reports one for a profiled freeway. [verified] Of the 249 counts
@@ -34,7 +42,12 @@ properties:
 links:
   - target: ../road-user-type/driver.yml
     relationship: composed-of
+  - target: summer-holiday-month-traffic.yml
+    relationship: related-to
+    claim_tag: inference
   - target: ../../catalog/nchrp-599.md
+    relationship: cites
+  - target: ../../catalog/dft-tra0305-traffic-by-month.md
     relationship: cites
   - target: ../demand-profile.ont.yml
     relationship: instance-of
