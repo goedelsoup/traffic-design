@@ -67,7 +67,7 @@ Sorted by: kind, then alphabetically.
 | [blister-tactile-paving.yml](control-device/blister-tactile-paving.yml) | control-device | Blister tactile paving | 4 | 9v / 5i / 2o | 0v / 1i / 0o | 55 |
 | [chevron-alignment-sign.yml](control-device/chevron-alignment-sign.yml) | control-device | Chevron alignment sign | 10 | 13v / 5i / 2o | 1v / 0i / 0o | 74 |
 | [countdown-pedestrian-signal.yml](control-device/countdown-pedestrian-signal.yml) | control-device | Countdown pedestrian signal | 6 | 8v / 9i / 3o | — | 65 |
-| [dynamic-speed-feedback-sign.yml](control-device/dynamic-speed-feedback-sign.yml) | control-device | Dynamic speed feedback sign | 4 | 6v / 4i / 1o | 0v / 1i / 0o | 43 |
+| [dynamic-speed-feedback-sign.yml](control-device/dynamic-speed-feedback-sign.yml) | control-device | Dynamic speed feedback sign | 6 | 7v / 5i / 1o | 0v / 2i / 0o | 55 |
 | [in-street-pedestrian-crossing-sign.yml](control-device/in-street-pedestrian-crossing-sign.yml) | control-device | In-street pedestrian crossing sign (R1-6) | 10 | 14v / 12i / 2o | 4v / 3i / 0o | 90 |
 | [longitudinal-pavement-marking.yml](control-device/longitudinal-pavement-marking.yml) | control-device | Longitudinal pavement marking (lane, centre and edge lines) | 9 | 11v / 9i / 2o | — | 74 |
 | [pedestrian-guardrail.yml](control-device/pedestrian-guardrail.yml) | control-device | Pedestrian guardrail | 6 | 13v / 7i / 1o | 0v / 2i / 0o | 54 |
@@ -78,6 +78,7 @@ Sorted by: kind, then alphabetically.
 | [speed-limit-sign.yml](control-device/speed-limit-sign.yml) | control-device | Speed limit sign | 9 | 3v / 8i / 1o | 0v / 1i / 0o | 54 |
 | [stop-sign.yml](control-device/stop-sign.yml) | control-device | STOP sign | 3 | 5v / 1i / 1o | — | 30 |
 | [transverse-rumble-strip.yml](control-device/transverse-rumble-strip.yml) | control-device | Transverse rumble strip | 2 | 7v / 4i / 2o | — | 45 |
+| [variable-message-sign.yml](control-device/variable-message-sign.yml) | control-device | Variable message sign | 9 | 9v / 6i / 1o | 1v / 5i / 0o | 69 |
 | [vehicle-signal-head.yml](control-device/vehicle-signal-head.yml) | control-device | Vehicle signal head | 4 | 1v / 3i / 0o | — | 26 |
 | [yield-sign.yml](control-device/yield-sign.yml) | control-device | Yield sign | 4 | 4v / 3i / 0o | — | 28 |
 | [zig-zag-controlled-area-marking.yml](control-device/zig-zag-controlled-area-marking.yml) | control-device | Zig-zag controlled-area marking | 10 | 11v / 10i / 1o | — | 73 |
