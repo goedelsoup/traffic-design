@@ -22,12 +22,12 @@ Sorted by: kind, then alphabetically.
 |---|---|---|---|---|---|---|
 | [car-following.yml](behavior/car-following.yml) | behavior | Car following | 6 | 4v / 2i / 1o | 0v / 1i / 0o | 35 |
 | [child-school-route-choice.yml](behavior/child-school-route-choice.yml) | behavior | Child school route choice | 5 | 6v / 5i / 1o | 0v / 1i / 0o | 38 |
-| [crossing-location-choice.yml](behavior/crossing-location-choice.yml) | behavior | Crossing-location choice | 11 | 7v / 8i / 1o | 2v / 1i / 0o | 66 |
+| [crossing-location-choice.yml](behavior/crossing-location-choice.yml) | behavior | Crossing-location choice | 11 | 7v / 8i / 1o | 2v / 1i / 0o | 68 |
 | [crowd-spacing.yml](behavior/crowd-spacing.yml) | behavior | Interpersonal spacing in crowds | 8 | 5v / 3i / 0o | — | 41 |
 | [cyclist-head-on-evasion.yml](behavior/cyclist-head-on-evasion.yml) | behavior | Cyclist head-on evasion (side and timing of the swerve) | 7 | 10v / 7i / 1o | 1v / 4i / 0o | 65 |
 | [cyclist-lateral-position.yml](behavior/cyclist-lateral-position.yml) | behavior | Cyclist lateral position on a cycle track | 8 | 19v / 5i / 2o | 2v / 2i / 0o | 77 |
 | [cyclist-red-light-running.yml](behavior/cyclist-red-light-running.yml) | behavior | Cyclist running a red light | 6 | 11v / 6i / 3o | 0v / 1i / 0o | 56 |
-| [driver-phone-use.yml](behavior/driver-phone-use.yml) | behavior | Driver phone use while driving | 3 | 10v / 4i / 2o | 1v / 0i / 0o | 41 |
+| [driver-phone-use.yml](behavior/driver-phone-use.yml) | behavior | Driver phone use while driving | 3 | 10v / 4i / 2o | 1v / 0i / 0o | 42 |
 | [driver-scanning-at-intersections.yml](behavior/driver-scanning-at-intersections.yml) | behavior | Driver head scanning on the approach to an intersection | 12 | 11v / 9i / 1o | 0v / 3i / 0o | 78 |
 | [driver-yielding.yml](behavior/driver-yielding.yml) | behavior | Driver yielding to pedestrians | 5 | 4v / 3i / 0o | — | 31 |
 | [e-bike-red-light-running.yml](behavior/e-bike-red-light-running.yml) | behavior | E-bike rider running a red light | 7 | 14v / 12i / 7o | 1v / 2i / 0o | 87 |
@@ -51,7 +51,7 @@ Sorted by: kind, then alphabetically.
 | [dust-storm.yml](context/dust-storm.yml) | context | Dust storm | 8 | 7v / 4i / 1o | 1v / 2i / 2o | 55 |
 | [emergency-evacuation.yml](context/emergency-evacuation.yml) | context | Emergency evacuation | 3 | 0v / 2i / 1o | — | 17 |
 | [extreme-heat.yml](context/extreme-heat.yml) | context | Extreme heat | 7 | 11v / 5i / 1o | 0v / 4i / 0o | 55 |
-| [flooded-carriageway.yml](context/flooded-carriageway.yml) | context | Flooded carriageway | 6 | 8v / 5i / 2o | 1v / 3i / 0o | 44 |
+| [flooded-carriageway.yml](context/flooded-carriageway.yml) | context | Flooded carriageway | 6 | 8v / 5i / 2o | 0v / 4i / 0o | 44 |
 | [fog.yml](context/fog.yml) | context | Fog | 4 | 6v / 6i / 1o | 1v / 0i / 1o | 39 |
 | [high-winds.yml](context/high-winds.yml) | context | High winds | 8 | 9v / 7i / 1o | 1v / 2i / 0o | 58 |
 | [low-sun-glare.yml](context/low-sun-glare.yml) | context | Low-sun glare | 4 | 6v / 6i / 1o | 0v / 2i / 0o | 39 |
@@ -136,7 +136,7 @@ Sorted by: kind, then alphabetically.
 | [bicycle-box.yml](design-element/bicycle-box.yml) | design-element | Bicycle box (advanced stop line for cyclists) | 11 | 19v / 7i / 2o | 1v / 0i / 0o | 90 |
 | [bus-lane.yml](design-element/bus-lane.yml) | design-element | Bus lane | 15 | 17v / 9i / 3o | 3v / 1i / 0o | 105 |
 | [central-island.yml](design-element/central-island.yml) | design-element | Roundabout central island | 2 | 3v / 1i / 1o | — | 20 |
-| [choker.yml](design-element/choker.yml) | design-element | Choker | 7 | 11v / 7i / 3o | 2v / 3i / 0o | 66 |
+| [choker.yml](design-element/choker.yml) | design-element | Choker | 7 | 11v / 7i / 3o | 2v / 2i / 1o | 66 |
 | [circulatory-roadway.yml](design-element/circulatory-roadway.yml) | design-element | Roundabout circulatory roadway | 2 | 1v / 2i / 0o | — | 17 |
 | [corner-curb.yml](design-element/corner-curb.yml) | design-element | Corner kerb return | 3 | 0v / 2i / 0o | — | 16 |
 | [cycle-path-chicane.yml](design-element/cycle-path-chicane.yml) | design-element | Cycle-path chicane (kerb extension and serpentine curve) | 7 | 12v / 6i / 3o | — | 66 |
@@ -198,7 +198,7 @@ Sorted by: kind, then alphabetically.
 | [sa-dpti-scramble-crossing.yml](design-standard/sa-dpti-scramble-crossing.yml) | design-standard | South Australia DPTI conditions for scramble pedestrian crossings | 5 | 11v / 2i / 1o | — | 47 |
 | [tsm-6-cycle-early-release.yml](design-standard/tsm-6-cycle-early-release.yml) | design-standard | Traffic Signs Manual cycle early release duration | 9 | 7v / 5i / 1o | 2v / 3i / 0o | 64 |
 | [tsm-6-pedestrian-clearance-period.yml](design-standard/tsm-6-pedestrian-clearance-period.yml) | design-standard | Traffic Signs Manual pedestrian clearance period | 9 | 7v / 3i / 1o | 5v / 2i / 0o | 65 |
-| [wales-20mph-restricted-roads-default.yml](design-standard/wales-20mph-restricted-roads-default.yml) | design-standard | Wales 20 mph default limit on restricted roads | 5 | 5v / 3i / 1o | 1v / 1i / 0o | 38 |
+| [wales-20mph-restricted-roads-default.yml](design-standard/wales-20mph-restricted-roads-default.yml) | design-standard | Wales 20 mph default limit on restricted roads | 5 | 5v / 3i / 1o | 1v / 1i / 0o | 39 |
 | [bicycle-street.yml](facility/bicycle-street.yml) | facility | Bicycle street with motor traffic admitted | 13 | 29v / 7i / 1o | 7v / 4i / 0o | 133 |
 | [bus-stop-bypass.yml](facility/bus-stop-bypass.yml) | facility | Bus stop bypass | 10 | 15v / 7i / 1o | — | 69 |
 | [diverging-diamond-interchange.yml](facility/diverging-diamond-interchange.yml) | facility | Diverging diamond interchange | 10 | 18v / 5i / 2o | 2v / 2i / 0o | 78 |
@@ -207,11 +207,11 @@ Sorted by: kind, then alphabetically.
 | [freeway-weaving-section.yml](facility/freeway-weaving-section.yml) | facility | Freeway weaving section | 8 | 13v / 6i / 1o | — | 65 |
 | [kerbside-bus-stop.yml](facility/kerbside-bus-stop.yml) | facility | Kerbside bus stop | 8 | 13v / 7i / 1o | 1v / 1i / 0o | 81 |
 | [local-street-traffic-circle.yml](facility/local-street-traffic-circle.yml) | facility | Local-street traffic circle | 3 | 7v / 3i / 1o | 0v / 1i / 0o | 38 |
-| [mini-roundabout.yml](facility/mini-roundabout.yml) | facility | Mini-roundabout | 7 | 11v / 9i / 1o | 1v / 1i / 0o | 60 |
+| [mini-roundabout.yml](facility/mini-roundabout.yml) | facility | Mini-roundabout | 7 | 11v / 9i / 1o | 1v / 1i / 0o | 61 |
 | [one-way-street.yml](facility/one-way-street.yml) | facility | Urban one-way street | 9 | 11v / 16i / 3o | 0v / 4i / 0o | 83 |
 | [pedestrian-footbridge.yml](facility/pedestrian-footbridge.yml) | facility | Pedestrian footbridge | 9 | 18v / 12i / 2o | 0v / 2i / 0o | 96 |
 | [railway-level-crossing.yml](facility/railway-level-crossing.yml) | facility | Railway level crossing | 3 | 8v / 6i / 1o | 0v / 1i / 0o | 42 |
-| [residential-street.yml](facility/residential-street.yml) | facility | Residential street | 9 | 13v / 8i / 2o | 1v / 5i / 0o | 76 |
+| [residential-street.yml](facility/residential-street.yml) | facility | Residential street | 9 | 13v / 8i / 2o | 1v / 4i / 1o | 76 |
 | [school-street.yml](facility/school-street.yml) | facility | School street (timed motor-vehicle restriction outside a school) | 5 | 8v / 4i / 1o | 0v / 1i / 0o | 47 |
 | [shared-space-street.yml](facility/shared-space-street.yml) | facility | Shared-space street | 6 | 11v / 6i / 1o | 2v / 1i / 0o | 61 |
 | [signal-controlled-midblock-crossing.yml](facility/signal-controlled-midblock-crossing.yml) | facility | Signal-controlled midblock crossing | 12 | 12v / 8i / 2o | — | 80 |
@@ -366,7 +366,7 @@ Sorted by: kind, then alphabetically.
 | [austria.yml](jurisdiction/austria.yml) | jurisdiction | Austria | 4 | 4v / 2i / 1o | 1v / 0i / 0o | 29 |
 | [canada.yml](jurisdiction/canada.yml) | jurisdiction | Canada | 2 | 2v / 1i / 0o | — | 16 |
 | [china.yml](jurisdiction/china.yml) | jurisdiction | China | 12 | 10v / 2i / 0o | 6v / 0i / 0o | 75 |
-| [england.yml](jurisdiction/england.yml) | jurisdiction | England | 9 | 4v / 4i / 0o | 3v / 0i / 0o | 48 |
+| [england.yml](jurisdiction/england.yml) | jurisdiction | England | 9 | 4v / 4i / 0o | 3v / 0i / 0o | 49 |
 | [france.yml](jurisdiction/france.yml) | jurisdiction | France | 4 | 8v / 4i / 0o | 0v / 2i / 0o | 41 |
 | [germany.yml](jurisdiction/germany.yml) | jurisdiction | Germany | 4 | 4v / 2i / 0o | — | 28 |
 | [hungary.yml](jurisdiction/hungary.yml) | jurisdiction | Hungary | 2 | 1v / 1i / 0o | — | 15 |
@@ -383,8 +383,8 @@ Sorted by: kind, then alphabetically.
 | [united-kingdom.yml](jurisdiction/united-kingdom.yml) | jurisdiction | United Kingdom | 8 | 3v / 4i / 0o | 1v / 1i / 0o | 42 |
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 9 | 4v / 4i / 0o | 3v / 0i / 0o | 49 |
 | [victoria.yml](jurisdiction/victoria.yml) | jurisdiction | Victoria | 9 | 8v / 6i / 2o | 0v / 1i / 0o | 65 |
-| [wales.yml](jurisdiction/wales.yml) | jurisdiction | Wales | 6 | 5v / 6i / 1o | 1v / 0i / 0o | 39 |
-| [crossing-away-from-crosswalk.yml](maneuver/crossing-away-from-crosswalk.yml) | maneuver | Crossing away from a crosswalk | 12 | 8v / 11i / 1o | 1v / 0i / 0o | 70 |
+| [wales.yml](jurisdiction/wales.yml) | jurisdiction | Wales | 6 | 5v / 6i / 1o | 1v / 0i / 0o | 40 |
+| [crossing-away-from-crosswalk.yml](maneuver/crossing-away-from-crosswalk.yml) | maneuver | Crossing away from a crosswalk | 12 | 8v / 11i / 1o | 1v / 0i / 0o | 71 |
 | [crosswalk-crossing.yml](maneuver/crosswalk-crossing.yml) | maneuver | Crossing at a crosswalk | 5 | 0v / 3i / 0o | — | 22 |
 | [escalator-boarding.yml](maneuver/escalator-boarding.yml) | maneuver | Boarding an escalator | 3 | 8v / 7i / 3o | — | 45 |
 | [far-side-turn-across-oncoming.yml](maneuver/far-side-turn-across-oncoming.yml) | maneuver | Far-side turn across oncoming traffic | 6 | 8v / 6i / 2o | 1v / 1i / 0o | 58 |
@@ -405,7 +405,7 @@ Sorted by: kind, then alphabetically.
 | [stair-descent.yml](maneuver/stair-descent.yml) | maneuver | Descending a stair | 8 | 9v / 7i / 1o | — | 57 |
 | [stop-at-signal.yml](maneuver/stop-at-signal.yml) | maneuver | Stopping at a signal | 4 | 1v / 1i / 0o | — | 18 |
 | [turn-across-crosswalk.yml](maneuver/turn-across-crosswalk.yml) | maneuver | Turn across a crosswalk | 5 | 2v / 4i / 1o | — | 34 |
-| [u-turn.yml](maneuver/u-turn.yml) | maneuver | U-turn | 8 | 8v / 6i / 3o | 2v / 2i / 0o | 58 |
+| [u-turn.yml](maneuver/u-turn.yml) | maneuver | U-turn | 8 | 8v / 6i / 3o | 2v / 2i / 0o | 59 |
 | [advance-yield-line-clears-sightline.yml](mechanism/advance-yield-line-clears-sightline.yml) | mechanism | An advance yield line moves the yielding car back so it does not hide the pedestrian | 5 | 3v / 4i / 2o | 0v / 2i / 0o | 40 |
 | [car-following-instability.yml](mechanism/car-following-instability.yml) | mechanism | Above a critical density, car following amplifies small speed fluctuations into a jam | 8 | 5v / 5i / 2o | 0v / 1i / 0o | 56 |
 | [conflicting-flow-limits-entry-capacity.yml](mechanism/conflicting-flow-limits-entry-capacity.yml) | mechanism | Circulating flow limits roundabout entry capacity | 8 | 10v / 3i / 0o | — | 59 |
@@ -413,7 +413,7 @@ Sorted by: kind, then alphabetically.
 | [darkness-detection-delay.yml](mechanism/darkness-detection-delay.yml) | mechanism | Darkness delays detection of pedestrians | 7 | 4v / 5i / 1o | — | 45 |
 | [density-limits-walking-speed.yml](mechanism/density-limits-walking-speed.yml) | mechanism | Crowding forces walkers to slow down | 7 | 5v / 5i / 1o | 0v / 1i / 0o | 44 |
 | [driver-indecision-at-yellow.yml](mechanism/driver-indecision-at-yellow.yml) | mechanism | Drivers differ in when they stop at yellow (Type II dilemma zone) | 8 | 5v / 3i / 1o | — | 47 |
-| [egress-width-bottleneck.yml](mechanism/egress-width-bottleneck.yml) | mechanism | Effective width caps egress flow | 12 | 13v / 6i / 5o | 2v / 0i / 0o | 85 |
+| [egress-width-bottleneck.yml](mechanism/egress-width-bottleneck.yml) | mechanism | Effective width caps egress flow | 12 | 13v / 6i / 5o | 0v / 2i / 0o | 85 |
 | [lane-narrowing-speed-reduction.yml](mechanism/lane-narrowing-speed-reduction.yml) | mechanism | Lane narrowing lowers chosen speed | 6 | 3v / 1i / 2o | — | 39 |
 | [marked-crosswalk-multiple-threat.yml](mechanism/marked-crosswalk-multiple-threat.yml) | mechanism | Marking alone on a multilane road sets up multiple-threat crashes | 6 | 4v / 4i / 0o | 0v / 3i / 0o | 44 |
 | [oncoming-traffic-compresses-passing-clearance.yml](mechanism/oncoming-traffic-compresses-passing-clearance.yml) | mechanism | Oncoming traffic and a narrow half-carriageway compress the clearance drivers leave cyclists | 5 | 3v / 4i / 1o | — | 42 |
@@ -531,7 +531,7 @@ Sorted by: kind, then alphabetically.
 | [full-size-pickup.yml](vehicle-type/full-size-pickup.yml) | vehicle-type | Full-size pickup truck | 5 | 4v / 1i / 1o | — | 34 |
 | [light-goods-vehicle.yml](vehicle-type/light-goods-vehicle.yml) | vehicle-type | Light goods vehicle (van) | 8 | 4v / 8i / 3o | — | 50 |
 | [mobility-scooter.yml](vehicle-type/mobility-scooter.yml) | vehicle-type | Mobility scooter | 6 | 9v / 3i / 1o | — | 43 |
-| [motorized-three-wheeler.yml](vehicle-type/motorized-three-wheeler.yml) | vehicle-type | Motorized three-wheeler (auto-rickshaw, tuk-tuk) | 10 | 10v / 4i / 2o | 4v / 3i / 0o | 68 |
+| [motorized-three-wheeler.yml](vehicle-type/motorized-three-wheeler.yml) | vehicle-type | Motorized three-wheeler (auto-rickshaw, tuk-tuk) | 10 | 10v / 4i / 2o | 4v / 3i / 0o | 69 |
 | [motorized-two-wheeler.yml](vehicle-type/motorized-two-wheeler.yml) | vehicle-type | Motorized two-wheeler (motorcycle, scooter, moped) | 5 | 6v / 5i / 3o | 1v / 0i / 0o | 42 |
 | [passenger-car.yml](vehicle-type/passenger-car.yml) | vehicle-type | Passenger car | 6 | 3v / 4i / 0o | 0v / 1i / 0o | 40 |
 | [pedelec.yml](vehicle-type/pedelec.yml) | vehicle-type | Pedelec (pedal-assist e-bike) | 5 | 3v / 5i / 1o | 1v / 0i / 0o | 33 |
