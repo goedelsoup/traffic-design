@@ -144,7 +144,7 @@ Sorted by: kind, then alphabetically.
 | [crossing-width.yml](design-parameter/crossing-width.yml) | design-parameter | Pedestrian crossing width | 11 | 8v / 7i / 2o | — | 67 |
 | [cycle-lane-width.yml](design-parameter/cycle-lane-width.yml) | design-parameter | Cycle lane width | 5 | 6v / 5i / 2o | 0v / 1i / 0o | 50 |
 | [entry-path-radius.yml](design-parameter/entry-path-radius.yml) | design-parameter | Roundabout entry path radius (R1) | 3 | 2v / 2i / 0o | — | 23 |
-| [footway-clear-width.yml](design-parameter/footway-clear-width.yml) | design-parameter | Footway clear width | 9 | 10v / 5i / 3o | — | 70 |
+| [footway-clear-width.yml](design-parameter/footway-clear-width.yml) | design-parameter | Footway clear width | 11 | 11v / 6i / 4o | 0v / 1i / 0o | 83 |
 | [footway-gradient.yml](design-parameter/footway-gradient.yml) | design-parameter | Footway gradient (longitudinal slope and crossfall) | 10 | 15v / 10i / 2o | 1v / 0i / 2o | 85 |
 | [horizontal-curve-radius.yml](design-parameter/horizontal-curve-radius.yml) | design-parameter | Horizontal curve radius | 10 | 8v / 7i / 2o | 0v / 1i / 0o | 70 |
 | [hump-height.yml](design-parameter/hump-height.yml) | design-parameter | Hump height | 2 | 0v / 2i / 0o | — | 18 |
@@ -322,6 +322,7 @@ Sorted by: kind, then alphabetically.
 | [lane-change-sideswipe-conflict.yml](interaction/lane-change-sideswipe-conflict.yml) | interaction | Lane changer meets a vehicle going ahead in the target lane | 8 | 10v / 11i / 3o | 1v / 1i / 0o | 75 |
 | [motor-vehicle-overtaking-cyclist.yml](interaction/motor-vehicle-overtaking-cyclist.yml) | interaction | Motor vehicle overtaking a cyclist | 5 | 5v / 2i / 1o | — | 35 |
 | [multiple-threat-conflict.yml](interaction/multiple-threat-conflict.yml) | interaction | Multiple-threat conflict | 4 | 1v / 2i / 0o | — | 24 |
+| [pedestrian-head-on-avoidance.yml](interaction/pedestrian-head-on-avoidance.yml) | interaction | Two pedestrians avoiding each other head-on | 7 | 13v / 8i / 2o | 2v / 3i / 0o | 73 |
 | [private-drive-vehicle-pedestrian-conflict.yml](interaction/private-drive-vehicle-pedestrian-conflict.yml) | interaction | Private drive vehicle–pedestrian conflict | 10 | 10v / 13i / 1o | — | 69 |
 | [right-turning-truck-vulnerable-user-conflict.yml](interaction/right-turning-truck-vulnerable-user-conflict.yml) | interaction | Right-turning truck–pedestrian or two-wheeler conflict | 6 | 8v / 5i / 1o | 3v / 1i / 0o | 55 |
 | [same-direction-far-side-turn-cyclist-car-conflict.yml](interaction/same-direction-far-side-turn-cyclist-car-conflict.yml) | interaction | Cyclist and car both making the far-side turn at a signal | 8 | 12v / 7i / 2o | — | 64 |
