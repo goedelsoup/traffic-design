@@ -1,0 +1,90 @@
+class: control-device
+label: In-street pedestrian crossing sign (R1-6)
+description: |
+  A small regulatory sign set on the lane line or centre line of the road at an unsignalised
+  crosswalk, telling drivers to yield to or stop for pedestrians. [inference] It is a
+  low-cost way of making the crossing conspicuous to drivers, without lights or a signal.
+  [inference] In one city's program it was placed "on the centerline on one (see Figure 3.12)
+  or both sides of the crosswalk". [verified] Source:
+  [Morris, Craig and Van Houten 2019](../../catalog/morris-2019-saint-paul-crosswalk-enforcement-engineering.md)
+  p. 37. The rule it conveys is the same as at any
+  [uncontrolled crosswalk](../control-scheme/pedestrian-priority-at-uncontrolled-crosswalk.yml).
+  [inference]
+
+  **What it did to yielding.** In an older multi-site survey, in-street signs on 25–30 mph roads
+  had 82–91% of drivers yielding to a staged pedestrian, 87% on average over 3 sites.
+  [verified] Source: [NCHRP Report 562](../../catalog/nchrp-562.md) Tables 21–22, p. 48. That
+  report warns that these treatments "were installed on lower-volume, two-lane roadways".
+  [verified] So the 87% says as much about the sites as the sign. [inference] See
+  [yielding by treatment](../finding/fitzpatrick-2006-yielding-by-treatment.yml).
+
+  In one city's 2018 program at 30 mph crosswalks, mean yielding at the eight treated sites
+  rose from 45.85% to 69.47% when single in-street signs went in, and to 72.46% when more
+  signs were added in a gateway. [verified] Source: Morris et al. Table 5.5, p. 60. But each
+  sign phase began the same day as a two-week police enforcement wave at those sites.
+  [verified] Source: pp. 37, 39. Over the same step, yielding at the eight untreated sites rose
+  from 41.75% to 54.14%. [verified] Source: Table 5.5. Relative to the untreated sites, the
+  treated sites gained about 11 points with the single sign and police wave 3. They gained
+  about 12 with police wave 2, which had no sign. [inference] So these data do not show the
+  single sign adding to what enforcement alone gave. [inference] The gateway added about 4
+  more points, by the same comparison. [inference] The authors read it the other way, that the
+  effect "was significantly larger after engineering was implemented". [verified] Source:
+  p. 77. Their regression cannot separate the two, since its wave term covers both. [inference]
+  What a sign does without enforcement, at sites like these, is [open].
+
+  **Where it works less well.** More lanes meant less yielding at both treated and untreated
+  sites (standardized b −0.35 and −0.307). [verified] Source: Table 5.7, p. 63. On a multi-lane
+  road the sign does nothing about the
+  [multiple threat](../interaction/multiple-threat-conflict.yml) on its own. [inference] Yet
+  multiple-threat passes at the treated sites fell from 15.35% of crossings at baseline to
+  about 3% in the two sign phases. [verified] Source: Table 5.5. That fall had started before
+  any sign went in, at 6.844% in wave 2. [verified] Source: Table 5.5.
+
+  **Durability and cost.** Vehicles hit the signs often: 40 signs were used at eight sites,
+  22 installed and 18 replacements. [verified] Strikes "were most common at 4-lane roadway
+  locations where signs were placed on white centerline stripes", and one site "required 32
+  reinstallations". [verified] Source: pp. 78–79. Each sign cost about $360. [verified]
+  Signs and labour came to about $5,550 per crossing, against an estimate over nine times
+  higher for [rectangular rapid flashing beacons](rectangular-rapid-flashing-beacon.yml).
+  [verified] Source: p. 79. So the sign is cheap to buy but, on wide roads, a maintenance
+  item. [inference]
+
+  **What a designer can take from this.** On a two-lane, 25–30 mph street an in-street sign
+  is associated with high yielding. [inference] On four lanes it is struck often, and the
+  only multi-site evaluation read pairs it with enforcement. [inference] Whether it can stand
+  in for a beacon on such roads is [open].
+properties:
+  device_kind: sign
+  modality: visual
+links:
+  - target: ../control-scheme/pedestrian-priority-at-uncontrolled-crosswalk.yml
+    relationship: communicates
+    claim_tag: inference
+  - target: ../design-element/marked-crosswalk.yml
+    relationship: related-to
+    claim_tag: verified
+    source: morris-2019-saint-paul-crosswalk-enforcement-engineering
+  - target: ../facility/uncontrolled-pedestrian-crossing.yml
+    relationship: related-to
+    claim_tag: verified
+    source: morris-2019-saint-paul-crosswalk-enforcement-engineering
+  - target: ../performance-measure/driver-yielding-rate.yml
+    relationship: related-to
+    claim_tag: verified
+    source: morris-2019-saint-paul-crosswalk-enforcement-engineering
+  - target: ../interaction/multiple-threat-conflict.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: rectangular-rapid-flashing-beacon.yml
+    relationship: related-to
+    claim_tag: verified
+    source: morris-2019-saint-paul-crosswalk-enforcement-engineering
+  - target: ../finding/fitzpatrick-2006-yielding-by-treatment.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/morris-2019-saint-paul-crosswalk-enforcement-engineering.md
+    relationship: cites
+  - target: ../../catalog/nchrp-562.md
+    relationship: cites
+  - target: ../control-device.ont.yml
+    relationship: instance-of
