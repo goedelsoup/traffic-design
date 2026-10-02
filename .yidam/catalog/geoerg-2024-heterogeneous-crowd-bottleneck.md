@@ -5,8 +5,8 @@ type: paper
 obtained: true
 retrieved: 2026-10-01
 location:
-  - kind: doi
-    value: 10.17815/CD.2024.156
+  - kind: identifier
+    value: doi:10.17815/CD.2024.156
     description: published version, Collective Dynamics 9, A156:1–10 (2024), PDF read in full
   - kind: url
     value: https://arxiv.org/abs/2311.01236v1

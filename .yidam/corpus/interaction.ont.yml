@@ -18,6 +18,7 @@ properties:
     type: string
     values: ["yes", "no", "depends"]
     description: Whether the interaction is a conflict — paths that would collide without evasive action.
+edge_policy: characteristic
 edges:
   - relationship: between
     target: maneuver

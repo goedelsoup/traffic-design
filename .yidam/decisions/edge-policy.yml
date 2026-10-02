@@ -1,0 +1,24 @@
+id: edge-policy
+summary: Every class declares edge_policy characteristic — its edges name what defines it, and related-to is the corpus's deliberate cross-reference
+context: |
+  yidam 0.18.0 reads `edge_policy:` on each class. Absent, a relationship the class does not
+  declare is a warning; `exhaustive` makes it an error; `characteristic` says the declared
+  edges are what the class is defined by and an undeclared verb is a deliberate coinage. The
+  classes and edges were set in `.yidam/decisions/ontology.yml`, which named the typed edges of
+  the causal chain and no catch-all. On re-vendoring, no class said either, and lint reported
+  839 unlicensed edges. Every one was `related-to`; no other undeclared verb is in use.
+decision: |
+  All 21 classes carry `edge_policy: characteristic`. The typed edges of
+  `.yidam/decisions/ontology.yml` stay as they were. `related-to` remains the one untyped
+  cross-reference, carrying a `claim_tag` and, when `verified`, a `source` like any other edge.
+rationale: |
+  `related-to` is used in every class to point a reader at a neighbouring node whose relation
+  is not one of the typed ones — a jurisdiction where a study ran, a mechanism a design element
+  may engage, a sibling device. It was used on purpose from the first phases, and a warning on
+  each of 839 uses buries any warning that matters. `exhaustive` would make all of them errors
+  and force either declaring `related-to` toward every class from every class, which says
+  nothing, or deleting cross-references readers use. Declaring `related-to` per class pair is
+  the same noise moved into the ontology. The cost of `characteristic` is that a mistyped verb
+  is no longer reported; `edge-target-class` still checks where every declared relationship
+  lands, and a new verb remains visible in `yidam query` and review. If a misspelt verb is ever
+  found, this should be revisited in favour of `exhaustive` with `related-to` declared.

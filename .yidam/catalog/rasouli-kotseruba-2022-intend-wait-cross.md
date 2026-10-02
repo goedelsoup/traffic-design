@@ -5,8 +5,8 @@ type: paper
 obtained: true
 retrieved: 2026-10-01
 location:
-  - kind: doi
-    value: 10.1109/iv51971.2022.9827410
+  - kind: identifier
+    value: doi:10.1109/iv51971.2022.9827410
     description: published version, IEEE Intelligent Vehicles Symposium 2022 (not read)
   - kind: url
     value: https://arxiv.org/abs/2203.07324v1

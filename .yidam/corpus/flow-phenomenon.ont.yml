@@ -16,6 +16,7 @@ properties:
     type: string
     values: [vehicular, pedestrian, cyclist, mixed]
     description: The traffic the pattern arises in.
+edge_policy: characteristic
 edges:
   - relationship: emerges-from
     target: behavior

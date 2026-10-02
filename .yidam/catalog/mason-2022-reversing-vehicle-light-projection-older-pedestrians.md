@@ -5,10 +5,11 @@ type: paper
 obtained: true
 retrieved: 2026-10-01
 location:
-  - kind: doi
-    value: 10.3390/ijerph192214700
-  - kind: pmc
-    value: PMC9690076
+  - kind: identifier
+    value: doi:10.3390/ijerph192214700
+    description: publisher DOI
+  - kind: identifier
+    value: pmc:PMC9690076
     description: full text read via Europe PMC fullTextXML (CC BY 4.0)
 ---
 

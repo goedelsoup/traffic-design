@@ -5,8 +5,8 @@ type: paper
 obtained: true
 retrieved: 2026-10-01
 location:
-  - kind: doi
-    value: 10.1371/journal.pone.0208016
+  - kind: identifier
+    value: doi:10.1371/journal.pone.0208016
     description: PLOS ONE 13(12), e0208016 (2018)
   - kind: url
     value: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6307746/fullTextXML

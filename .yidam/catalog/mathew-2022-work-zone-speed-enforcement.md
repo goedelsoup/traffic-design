@@ -5,8 +5,9 @@ type: paper
 obtained: true
 retrieved: 2026-10-01
 location:
-  - kind: doi
-    value: 10.3390/s22082885
+  - kind: identifier
+    value: doi:10.3390/s22082885
+    description: publisher DOI
   - kind: url
     value: https://europepmc.org/article/PMC/PMC9024971
     description: Europe PMC full text (PMC9024971), as read

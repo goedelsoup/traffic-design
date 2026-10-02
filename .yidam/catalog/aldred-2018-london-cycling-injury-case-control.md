@@ -5,8 +5,8 @@ type: paper
 obtained: true
 retrieved: 2026-10-01
 location:
-  - kind: doi
-    value: 10.1016/j.aap.2018.03.003
+  - kind: identifier
+    value: doi:10.1016/j.aap.2018.03.003
     description: Accident Analysis & Prevention 117, 75–84 (2018)
   - kind: url
     value: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6004034/fullTextXML

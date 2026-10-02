@@ -5,8 +5,8 @@ type: paper
 obtained: true
 retrieved: 2026-10-01
 location:
-  - kind: doi
-    value: 10.5198/jtlu.2018.1155
+  - kind: identifier
+    value: doi:10.5198/jtlu.2018.1155
     description: Journal of Transport and Land Use 11(1), 833–847, 2018
   - kind: url
     value: https://www.jtlu.org/index.php/jtlu/article/download/1155/1129

@@ -5,8 +5,8 @@ type: paper
 obtained: true
 retrieved: 2026-10-01
 location:
-  - kind: doi
-    value: 10.3386/w18757
+  - kind: identifier
+    value: doi:10.3386/w18757
     description: NBER Working Paper 18757, February 2013 (Crossref type report)
   - kind: url
     value: https://www.nber.org/system/files/working_papers/w18757/w18757.pdf

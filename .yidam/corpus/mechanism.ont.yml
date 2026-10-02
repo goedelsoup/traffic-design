@@ -20,6 +20,7 @@ properties:
   - name: standing
     type: claim
     description: The evidence standing of the mechanism as a whole.
+edge_policy: characteristic
 edges:
   - relationship: acts-on
     target: design-element

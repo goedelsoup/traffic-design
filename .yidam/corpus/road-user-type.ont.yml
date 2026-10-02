@@ -16,6 +16,7 @@ properties:
     type: number
     unit: m/s
     description: Representative free-movement speed in the role.
+edge_policy: characteristic
 edges:
   - relationship: moves-in
     target: vehicle-type

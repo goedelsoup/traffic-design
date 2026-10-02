@@ -26,6 +26,7 @@ properties:
   - name: standing
     type: claim
     description: The evidence standing of the finding.
+edge_policy: characteristic
 edges:
   - relationship: supports
     target: mechanism

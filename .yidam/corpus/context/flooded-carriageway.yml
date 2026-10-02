@@ -37,7 +37,7 @@ links:
     claim_tag: inference
   - target: precipitation.yml
     relationship: related-to
-    claim_tag: verified
+    claim_tag: inference
   - target: ../../catalog/dft-stats19-2021-2025-flooded-surface.md
     relationship: cites
   - target: ../context.ont.yml

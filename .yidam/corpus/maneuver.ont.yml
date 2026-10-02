@@ -13,6 +13,7 @@ properties:
     required: true
     values: [crossing, left-turn, right-turn, through, merge, diverge, lane-change, overtake, queue-join, stop, reverse, ascent, descent]
     description: The family of movement.
+edge_policy: characteristic
 edges:
   - relationship: performed-by
     target: road-user-type

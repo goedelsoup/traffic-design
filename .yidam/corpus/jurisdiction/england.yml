@@ -34,6 +34,7 @@ links:
   - target: ../design-standard/adb-volume-2-escape-route-and-exit-width.yml
     relationship: adopts
     claim_tag: verified
+    source: mhclg-approved-document-b-volume-2-2019-2026
   - target: united-kingdom.yml
     relationship: related-to
   - target: wales.yml

@@ -5,8 +5,8 @@ type: paper
 obtained: true
 retrieved: 2026-10-01
 location:
-  - kind: doi
-    value: 10.1186/s12966-022-01313-0
+  - kind: identifier
+    value: doi:10.1186/s12966-022-01313-0
     description: International Journal of Behavioral Nutrition and Physical Activity 19, 77 (2022)
   - kind: url
     value: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9260999/fullTextXML

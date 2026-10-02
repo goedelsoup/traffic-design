@@ -13,6 +13,7 @@ properties:
     required: true
     values: [speed-choice, gap-acceptance, yielding, compliance, route-choice, attention, spacing]
     description: The family of tendency.
+edge_policy: characteristic
 edges:
   - relationship: exhibited-by
     target: road-user-type

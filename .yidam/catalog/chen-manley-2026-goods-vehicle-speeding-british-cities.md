@@ -5,8 +5,8 @@ type: paper
 obtained: true
 retrieved: 2026-10-01
 location:
-  - kind: doi
-    value: 10.1038/s44333-026-00106-3
+  - kind: identifier
+    value: doi:10.1038/s44333-026-00106-3
     description: npj Sustainable Mobility and Transport 3, 38 (2026), open access
   - kind: url
     value: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13233316/fullTextXML

@@ -21,6 +21,7 @@ properties:
     type: number
     unit: m
     description: Height of the leading edge of the front end, which governs where a pedestrian is struck.
+edge_policy: characteristic
 edges:
   - relationship: carries
     target: road-user-type

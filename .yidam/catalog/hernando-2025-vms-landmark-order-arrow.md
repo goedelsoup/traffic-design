@@ -8,8 +8,8 @@ location:
   - kind: url
     value: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12466819/fullTextXML
     description: Europe PMC full-text XML (PMC12466819), CC BY 4.0, as read
-  - kind: doi
-    value: 10.3390/bs15091288
+  - kind: identifier
+    value: doi:10.3390/bs15091288
     description: publisher DOI
 ---
 

@@ -8,8 +8,8 @@ location:
   - kind: url
     value: https://arxiv.org/abs/1412.1082v1
     description: arXiv preprint v1, 2 December 2014, main text and supplemental material, as read
-  - kind: doi
-    value: 10.1103/PhysRevLett.113.238701
+  - kind: identifier
+    value: doi:10.1103/PhysRevLett.113.238701
     description: Physical Review Letters 113(23), 238701, published 2 December 2014, per Crossref (the published version was not read)
 ---
 

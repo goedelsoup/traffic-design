@@ -1,7 +1,7 @@
 ---
 name: Barbosa 1995 — impacts of traffic calming measures on speeds on urban roads (PhD, Leeds)
 description: "PhD thesis, Institute for Transport Studies, University of Leeds; individual-vehicle speed profiles through humps, tables, cushions and chicanes in sequence on six York streets; conclusions and chapter 6 read."
-type: thesis
+type: report
 obtained: true
 retrieved: 2026-10-01
 location:

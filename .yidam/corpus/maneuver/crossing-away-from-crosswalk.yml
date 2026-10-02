@@ -46,6 +46,7 @@ links:
   - target: ../road-user-type/pedestrian.yml
     relationship: performed-by
     claim_tag: verified
+    source: dft-stats19-2021-2025-pedestrian-location
   - target: crosswalk-crossing.yml
     relationship: related-to
   - target: ../behavior/crossing-location-choice.yml

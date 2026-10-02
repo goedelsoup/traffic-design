@@ -5,8 +5,9 @@ type: paper
 obtained: true
 retrieved: 2026-10-01
 location:
-  - kind: doi
-    value: 10.1016/j.heliyon.2025.e42047
+  - kind: identifier
+    value: doi:10.1016/j.heliyon.2025.e42047
+    description: publisher DOI
   - kind: url
     value: https://europepmc.org/article/PMC/PMC11791238
     description: Europe PMC full text (PMC11791238), as read

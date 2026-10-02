@@ -30,6 +30,7 @@ links:
   - target: ../jurisdiction/wales.yml
     relationship: applies-in
     claim_tag: verified
+    source: wsi-2022-800-restricted-roads-20mph-wales
   - target: ../../catalog/wsi-2022-800-restricted-roads-20mph-wales.md
     relationship: cites
   - target: ../../catalog/dft-stats19-2021-2025-wales-england-casualties.md

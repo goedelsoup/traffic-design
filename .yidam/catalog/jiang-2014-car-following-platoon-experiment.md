@@ -5,10 +5,11 @@ type: paper
 obtained: true
 retrieved: 2026-10-01
 location:
-  - kind: doi
-    value: 10.1371/journal.pone.0094351
-  - kind: pmc
-    value: PMC3989229
+  - kind: identifier
+    value: doi:10.1371/journal.pone.0094351
+    description: publisher DOI
+  - kind: identifier
+    value: pmc:PMC3989229
     description: full text read via Europe PMC fullTextXML (CC BY 4.0)
   - kind: url
     value: https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0094351.g004
