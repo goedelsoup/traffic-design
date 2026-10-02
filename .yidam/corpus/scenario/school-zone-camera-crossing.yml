@@ -20,7 +20,10 @@ properties:
     the risk climbs from about 13% to 33%, interpolating linearly between Tefft's points.
     [inference] Impact speed is lower than travel
     speed when a driver brakes, so these are upper bounds for a driver who sees the pedestrian
-    in time. [inference]
+    in time. [inference] With the Manual for Streets' 1.5 s and 4.41 m/s², a driver at 35 mph
+    strikes at the full 35 mph a pedestrian within about 23 m, the reaction distance, and below
+    the 25 mph limit only one more than about 37 m ahead. [inference] Source:
+    [the impact-speed calculator](../../computed/impact-speed.yml).
     Age moves the curve. A 70-year-old's death risk matched a 30-year-old's at an impact
     "10.4 mph faster". [verified] Source: Tefft 2011. For an older pedestrian, then, the 25%
     risk falls at about 22 mph, below the limit itself. [inference] Tefft's data exclude
