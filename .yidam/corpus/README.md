@@ -146,6 +146,7 @@ Sorted by: kind, then alphabetically.
 | [on-street-parking-lane.yml](design-element/on-street-parking-lane.yml) | design-element | On-street parking lane | 4 | 7v / 5i / 1o | 1v / 0i / 0o | 42 |
 | [painted-cycle-lane.yml](design-element/painted-cycle-lane.yml) | design-element | Painted cycle lane | 14 | 10v / 8i / 2o | 6v / 2i / 0o | 100 |
 | [raised-crosswalk.yml](design-element/raised-crosswalk.yml) | design-element | Raised crosswalk | 2 | 0v / 2i / 0o | — | 14 |
+| [roadside-clear-zone.yml](design-element/roadside-clear-zone.yml) | design-element | Roadside clear zone | 7 | 10v / 7i / 2o | 2v / 2i / 0o | 63 |
 | [roundabout-entry.yml](design-element/roundabout-entry.yml) | design-element | Roundabout entry | 3 | 2v / 1i / 0o | — | 21 |
 | [speed-hump.yml](design-element/speed-hump.yml) | design-element | Speed hump | 5 | 2v / 1i / 0o | — | 26 |
 | [street-lighting.yml](design-element/street-lighting.yml) | design-element | Street lighting | 4 | 7v / 6i / 1o | 0v / 1i / 0o | 40 |
@@ -379,7 +380,7 @@ Sorted by: kind, then alphabetically.
 | [far-side-turn-across-oncoming.yml](maneuver/far-side-turn-across-oncoming.yml) | maneuver | Far-side turn across oncoming traffic | 6 | 8v / 6i / 2o | 1v / 1i / 0o | 58 |
 | [filtering-past-stationary-traffic.yml](maneuver/filtering-past-stationary-traffic.yml) | maneuver | Filtering past stationary traffic | 12 | 13v / 8i / 2o | 2v / 3i / 0o | 83 |
 | [freeway-lane-change.yml](maneuver/freeway-lane-change.yml) | maneuver | Freeway lane change | 7 | 9v / 6i / 2o | 2v / 1i / 0o | 60 |
-| [going-ahead-on-a-bend.yml](maneuver/going-ahead-on-a-bend.yml) | maneuver | Going ahead on a bend | 9 | 13v / 17i / 2o | 0v / 1i / 0o | 84 |
+| [going-ahead-on-a-bend.yml](maneuver/going-ahead-on-a-bend.yml) | maneuver | Going ahead on a bend | 10 | 13v / 18i / 3o | 0v / 2i / 0o | 89 |
 | [late-merge-at-lane-closure.yml](maneuver/late-merge-at-lane-closure.yml) | maneuver | Late merge (zipper merge) at a lane closure | 10 | 18v / 9i / 1o | 2v / 6i / 0o | 92 |
 | [moving-off-from-rest.yml](maneuver/moving-off-from-rest.yml) | maneuver | Moving off from rest | 13 | 10v / 13i / 2o | 1v / 1i / 0o | 77 |
 | [overtake-cyclist.yml](maneuver/overtake-cyclist.yml) | maneuver | Overtake a cyclist | 4 | 3v / 1i / 0o | — | 21 |
