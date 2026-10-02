@@ -1,0 +1,71 @@
+class: maneuver
+label: Motorway exit diverge
+description: |
+  A driver leaving a motorway moves from the outermost through lane into the deceleration lane
+  of an off-ramp. [verified] Source:
+  [van Beinum et al. 2018](../../catalog/van-beinum-2018-motorway-ramp-turbulence.md) §2.1.
+  It is the mirror of a merge at an on-ramp: a forced lane change with a deadline, set by
+  where the deceleration lane ends. [inference] It is one kind of
+  [freeway lane change](freeway-lane-change.yml). [inference]
+
+  **Where drivers do it.** Helicopter video of three Dutch off-ramps, 30 minutes each in free
+  flow, gives the clearest picture held here. The deceleration lanes were 210 to 250 m long.
+  [verified] Source: Table 1. Most exiting drivers were already in the outside lane when they
+  entered the filmed stretch upstream of the ramp: 86% to 96% by site.
+  [verified] Source: Table 4. "Most of the diverging vehicles change lanes directly after the
+  start of the deceleration lane", and on average 96% did so in its first half. [verified]
+  Source: §4.1. In the first quarter of the lane alone, 80% changed at high flow and 95% at
+  low flow. [verified] Source: Table 5. So the length of the deceleration lane is barely
+  used for the lane change itself. [inference] Its later part serves, if anything, for
+  slowing down. [inference] The paper does not measure deceleration, so that is [open].
+
+  **What gap they take.** At weaving segments, the mean accepted net headway for diverging
+  ranged from 3.2 s to 8.7 s across four sites. [verified] Source: Table 8. The authors tie
+  the spread to how much traffic was entering. [verified] Source: §4.2. Diverging gaps are
+  thus set by the stream being crossed, not by a fixed driver threshold. [inference] The
+  task resembles [gap acceptance at a yield-controlled entry](../behavior/gap-acceptance.yml),
+  but the driver is moving at speed beside the gap rather than waiting. [inference]
+
+  **What it does to the road upstream.** Exiting drivers move over early and in advance.
+  At one site 6% of them changed lanes at the 600 m route sign. [verified] Source: §4.1.
+  The study puts the off-ramp's zone of raised lane changing at 400–600 m upstream and
+  200–375 m downstream. The Dutch guideline assumes 750 m upstream and 150 m downstream; the
+  Highway Capacity Manual assumes 460 m each way. [verified] Source: Table 10. The authors
+  conclude the zone "is smaller than currently perceived in the different guidelines".
+  [verified] Source: §5. Keep-right lane changes per 25 m rose
+  at the deceleration lane, to 11.9 at Delft against 2.9 outside the zone around the ramp.
+  [verified] Source: Table 4. Dutch drivers must keep to the outside lane when there is
+  room, and the paper notes this rule. [verified] Source: §2.1. Where no such rule applies,
+  exiting drivers may need to cross more lanes nearer the ramp. Whether they do is [open].
+
+  **Limits.** All of this is free-flow daylight driving on three ramps in one country.
+  [verified] Source: the catalog entry's defects. How the manoeuvre behaves in queues
+  backing up from the ramp terminal, and how often it ends in a conflict, is [open] here.
+properties:
+  maneuver_kind: diverge
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: performed-by
+    claim_tag: verified
+    source: van-beinum-2018-motorway-ramp-turbulence
+  - target: ../design-element/travel-lane.yml
+    relationship: enabled-by
+    claim_tag: inference
+  - target: freeway-lane-change.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../facility/freeway-weaving-section.yml
+    relationship: related-to
+    claim_tag: verified
+    source: van-beinum-2018-motorway-ramp-turbulence
+  - target: ../behavior/gap-acceptance.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../jurisdiction/netherlands.yml
+    relationship: related-to
+    claim_tag: verified
+    source: van-beinum-2018-motorway-ramp-turbulence
+  - target: ../../catalog/van-beinum-2018-motorway-ramp-turbulence.md
+    relationship: cites
+  - target: ../maneuver.ont.yml
+    relationship: instance-of
