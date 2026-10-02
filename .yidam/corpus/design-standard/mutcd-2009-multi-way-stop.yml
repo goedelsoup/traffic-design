@@ -17,8 +17,22 @@ description: |
   people crossing toward a school or station can meet the 200 an hour. [inference]
   "The need to control vehicle/pedestrian conflicts near locations that generate high
   pedestrian volumes" is listed as an Option, with no number. [verified] Source: §2B.07 ¶05.
-  The sections read give no basis for 300, 200 or 30 s. [verified] What crash or delay outcomes
-  those thresholds produce is [open] here.
+  The sections read give no basis for 300, 200 or 30 s. [verified]
+
+  **What conversion does to crashes.** An Empirical Bayes before-after study of 53 North
+  Carolina intersections converted from two-way to all-way stop between 1994 and 2008, with
+  268 reference sites and a volume adjustment, recommends crash reductions of 68% total, 77%
+  injury, 75% frontal impact and 15% "ran stop sign". [verified] Source: [Simpson and Hummer 2010](../../catalog/simpson-hummer-2010-all-way-stop-conversion.md) abstract and
+  p. 19. Ten fatal crashes before became none after, and rear-end crashes changed by +6%
+  (±22%). [verified] Source: pp. 10–11. Reductions showed "no apparent trend" across 680 to
+  15,400 entering vehicles a day, nor with minor-road shares from 18% to 50%. [verified]
+  Source: pp. 15–16. The paper reports an earlier four-city pooling at −47% total, −72%
+  right-angle and −71% injury. [verified] Source: p. 5, citing Lovell and Hauer (1986),
+  not read.
+  These sites were chosen largely on crash history, so they test the crash criterion more than
+  the volume one. [inference] The absence of a volume trend suggests the 300 and 200 thresholds
+  are not where the crash benefit starts or stops. [inference] The study measured no delay, so
+  what delay the volume thresholds produce is still [open].
 
   **What the current edition says.** The 11th edition with Revision 1 renames the test "all-way
   stop control". It splits it into five warrants, each an Option, under a Guidance call for an
@@ -55,6 +69,8 @@ links:
   - target: ../../catalog/mutcd-2009.md
     relationship: cites
   - target: ../../catalog/mutcd-11th-r1-2025.md
+    relationship: cites
+  - target: ../../catalog/simpson-hummer-2010-all-way-stop-conversion.md
     relationship: cites
   - target: ../design-standard.ont.yml
     relationship: instance-of

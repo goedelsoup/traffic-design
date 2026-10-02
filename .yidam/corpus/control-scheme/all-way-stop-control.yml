@@ -14,9 +14,22 @@ description: |
   every approach has a sign, and a driver who rolls the stop then meets them. [inference]
   The manual may also use it as an interim measure "while arrangements are being made" for a
   signal. [verified] Source: §2B.07 ¶04.
-  How drivers behave under it is not established here. How many come to a full stop, what
-  queueing delay it adds, and how it compares with a roundabout or a signal for pedestrians are
-  [open]. No observational study of all-way stops has been read.
+  **Crashes.** Converting two-way to all-way stop at 53 North Carolina intersections cut total
+  crashes 68%, injury crashes 77% and frontal impact crashes 75% (Empirical Bayes, volume
+  adjusted); rear-end crashes changed by +6% (±22%). [verified] Source: [Simpson and Hummer 2010](../../catalog/simpson-hummer-2010-all-way-stop-conversion.md) pp. 2, 11, 19.
+  Reductions were larger at faster sites: 52%, 67% and 78% for 20–35, 35–45 and 45–55 mph
+  limits. [verified] Source: Figure 1, p. 26. The authors credit part of that to the extra
+  stop-ahead signing at faster sites. [verified] Source: p. 14. In ran-stop-sign crashes the
+  mean impact speed fell from about 32 to 21 mph. [verified] Source: p. 18. So the scheme
+  works less by stopping everyone than by making the crashes that still happen slower and less
+  often right-angle. [inference] Ran-stop-sign crashes fell only 15%, which fits that.
+  [inference]
+
+  **Stopping.** At two four-way and two two-way stops in St. Cloud, Minnesota, 35% of drivers
+  stopped completely, 52% rolled and 13% did not stop; the paper does not split the rate by
+  control type. [verified] Source: [Woldeamanuel 2012](../../catalog/woldeamanuel-2012-stop-sign-behaviour.md) p. 112. So how many drivers fully stop at an all-way
+  stop specifically, what queueing delay it adds, and how it compares with a roundabout or a
+  signal for pedestrians are still [open].
 properties:
   control_type: stop-control
   right_of_way: |
@@ -30,6 +43,10 @@ links:
   - target: ../control-device/stop-sign.yml
     relationship: communicated-by
   - target: ../../catalog/mutcd-2009.md
+    relationship: cites
+  - target: ../../catalog/simpson-hummer-2010-all-way-stop-conversion.md
+    relationship: cites
+  - target: ../../catalog/woldeamanuel-2012-stop-sign-behaviour.md
     relationship: cites
   - target: ../control-scheme.ont.yml
     relationship: instance-of
