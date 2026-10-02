@@ -1,0 +1,80 @@
+class: model
+label: Intend-Wait-Cross pedestrian crossing model
+description: |
+  An agent-based model of where and when a pedestrian crosses a street, built to put
+  realistic pedestrians into a traffic simulator. [verified] Each simulated pedestrian has
+  six attributes: a type, a trait, a degree of law obedience, a gap threshold, a crossing
+  pattern and a level of perceptual noise. The pedestrian chooses between a designated
+  crosswalk and crossing mid-block, then waits at the kerb for a gap. [verified] Source:
+  [Rasouli & Kotseruba 2022](../../catalog/rasouli-kotseruba-2022-intend-wait-cross.md)
+  §III–§V. It sits between the fixed critical gap of the
+  [HCM procedure](hcm-pedestrian-critical-gap.yml) and the observed spread of
+  [pedestrian gap acceptance](../behavior/pedestrian-gap-acceptance.yml). It makes the
+  threshold a property of the person and lets it change while they wait. [inference]
+
+  **What it adds.** Three mechanisms matter for design. [inference]
+  - The accepted gap shrinks by a fixed amount for each second of waiting. A pedestrian who
+    waits past the floor either runs or, if of average obedience, walks to the nearest
+    crosswalk. [verified] Source: §V-B.2, §V-B.4. So long waits produce riskier gaps. This
+    matches the HCM grading described under pedestrian gap acceptance, where higher delay
+    brings more acceptance of short gaps. [inference]
+  - The pedestrian either waits for all lanes to clear or crosses lane by lane, the
+    "rolling gap" seen in the field. [verified] Source: §IV-5.
+  - The time to collision allows for vehicle acceleration and for the time the vehicle's rear
+    takes to pass. Perceived TTC is biased and noisy, after a formula from earlier work.
+    [verified] Source: §V-B.3, §V-B.6.
+
+  **What the simulations show.** On a SUMO grid with two 3.5 m lanes each way and a 50 km/h
+  limit, the plain TTC let pedestrians walk into the sides of passing vehicles. Allowing for
+  vehicle length cut collisions from 3.8–5.8 to 0.0–0.4 per run. Mean wait rose by 0.5
+  to 0.8 s. [verified] Source: Table II. As traffic got heavier, pedestrians crossed at
+  shorter TTCs under every method, because waiting lowered their thresholds. [verified]
+  Source: Table II and §VI-D. Rolling-gap crossers waited much less than one-stage crossers,
+  and their waits did not grow with traffic. One-stage crossers were sometimes stranded
+  mid-road. [verified] Source: §VI-E.
+
+  **How far to trust it.** Only one output was checked against observation. Average-obedience
+  pedestrians jaywalked on 4–6% of crossings, which the authors say matches their PIE driving
+  dataset. [verified] The traits and thresholds were set "empirically to achieve a balanced
+  set of crossing behaviors". [verified] Source: §VI-B, §VI-C. So the model shows the
+  consequences of its own rules. It does not yet show that real pedestrians follow them.
+  [inference] Several reported numbers are internally inconsistent; see the catalog entry.
+  [verified] Whether its wait-time decay matches observed pedestrians is [open].
+properties:
+  model_family: agent-based
+  formulation: |
+    Accepted gap = max(gap_min, ped_gap − wt_const × waiting time), with ped_gap drawn from
+    3–8 s, gap_min 2 s and wt_const 1 s by default. [verified] The linear form is stated in
+    words in §V-B.2. Writing it as this subtraction is [inference]. The pedestrian starts
+    when the accepted gap is below the minimum adjusted TTC of the relevant vehicles.
+    [verified] Adjusted TTC subtracts the pedestrian's time to reach each lane and treats a
+    vehicle whose side would be struck as TTC 0. [verified] Perceived TTC has mean 0.7 +
+    0.56 × TTC and standard deviation 0.17 × TTC + 0.49. [verified] Source: §V-B, Table I.
+links:
+  - target: ../human-factor/walking-speed.yml
+    relationship: parameterized-by
+    claim_tag: verified
+    source: rasouli-kotseruba-2022-intend-wait-cross
+  - target: ../human-factor/time-to-arrival-judgement.yml
+    relationship: parameterized-by
+    claim_tag: verified
+    source: rasouli-kotseruba-2022-intend-wait-cross
+  - target: ../performance-measure/time-to-collision.yml
+    relationship: predicts
+    claim_tag: verified
+    source: rasouli-kotseruba-2022-intend-wait-cross
+  - target: ../behavior/pedestrian-gap-acceptance.yml
+    relationship: related-to
+    claim_tag: verified
+    source: rasouli-kotseruba-2022-intend-wait-cross
+  - target: ../maneuver/crossing-away-from-crosswalk.yml
+    relationship: related-to
+    claim_tag: verified
+    source: rasouli-kotseruba-2022-intend-wait-cross
+  - target: hcm-pedestrian-critical-gap.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/rasouli-kotseruba-2022-intend-wait-cross.md
+    relationship: cites
+  - target: ../model.ont.yml
+    relationship: instance-of
