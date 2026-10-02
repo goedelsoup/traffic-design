@@ -27,6 +27,17 @@ description: |
   the new layout. No statistical test was made. [verified] Source: §4.2. Whether shared space
   is safer for older or disabled pedestrians, the groups whose concerns the
   authors cite, is [open]: they were not studied. [verified] Source: §1, §5.
+  Where motor traffic is removed altogether, cyclists and pedestrians still have to settle
+  who goes first. [inference] In a car-free plaza in Vancouver, "The shared space does not
+  provide a right of way for one user over the other." [verified] In 41 crossing encounters,
+  the pedestrian decided: they sped up and crossed first when the cyclist approached at about
+  3.4 m/s on average, and held back when it came at about 4.6 m/s. [verified] Source:
+  [Alsaleh et al. 2020](../../catalog/alsaleh-2020-cyclist-pedestrian-shared-space.md)
+  pp. 18–19, Table 7. Cyclists coming up from behind followed or overtook depending on the
+  clear width and the crowd; see
+  [cyclist coming up behind a pedestrian](../interaction/cyclist-overtaking-pedestrian-in-shared-space.yml).
+  [verified] So in a shared space the cyclist's speed sets the pedestrian's choice, and
+  furniture layout sets the cyclist's. [inference]
 properties:
   facility_type: shared-space
   setting: urban
@@ -40,5 +51,11 @@ links:
     source: kaparias-2013-exhibition-road-conflicts
   - target: ../../catalog/kaparias-2013-exhibition-road-conflicts.md
     relationship: cites
+  - target: ../../catalog/alsaleh-2020-cyclist-pedestrian-shared-space.md
+    relationship: cites
+  - target: ../interaction/cyclist-overtaking-pedestrian-in-shared-space.yml
+    relationship: related-to
+    claim_tag: verified
+    source: alsaleh-2020-cyclist-pedestrian-shared-space
   - target: ../facility.ont.yml
     relationship: instance-of
