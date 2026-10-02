@@ -19,9 +19,15 @@ description: |
   Table 2. After adjustment, their odds did not differ detectably from pedal cyclists' (0.88,
   0.73–1.07). [verified] Source: Table 3. That paper's abstract says e-bike riders were more
   likely to run the red. The figure it gives is an interaction with the campaign, not a main
-  effect. [verified] Source: catalog defects. A ninefold gap between two Chinese cities is too
-  large to be riders alone. [inference] Definition and site choice probably account for some
-  of it. [inference] Which of them, and how much, is [open]. See
+  effect. [verified] Source: catalog defects. In the same year, 2021, the two cities are about
+  eightfold apart, 35.2% against 4.26%. [inference] A gap that size between two Chinese cities
+  is too large to be riders alone. [inference] Definition and site choice probably account for
+  some of it. [inference] Which of them, and how much, is [open].
+  The rules also differed. Zhejiang, the province containing Hangzhou, brought in its own e-bike
+  regulations on 1 July 2020, and Xu et al. write that only a few provinces had similar ones.
+  [verified] Source: Xu et al. 2024 §1. Neither paper says whether Hunan, where Changsha lies,
+  was among them. [verified] Whether the regulations account for any of the gap is [open]. See
+  [China](../jurisdiction/china.yml). See
   [cyclist running a red light](cyclist-red-light-running.yml).
 
   **What shifts it.** All figures in this paragraph are [verified] from Tables 5 and 6.
@@ -73,5 +79,9 @@ links:
     relationship: cites
   - target: ../../catalog/xu-2024-hangzhou-ebike-riding-practices.md
     relationship: cites
+  - target: ../jurisdiction/china.yml
+    relationship: related-to
+    claim_tag: verified
+    source: xu-2024-hangzhou-ebike-riding-practices
   - target: ../behavior.ont.yml
     relationship: instance-of
