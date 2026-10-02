@@ -1,0 +1,29 @@
+class: jurisdiction
+label: Austria
+description: |
+  Austria, whose road traffic regulation is the Straßenverkehrsordnung 1960 (StVO), published
+  in the federal legal information system. [verified] Source:
+  [StVO 1960 § 15](../../catalog/austria-stvo-1960-s15-overtaking.md) RIS header. Overtaking
+  is on the left. [verified] Source: § 15(1). So traffic keeps to the right. [inference]
+  The one Austrian rule held here is the minimum gap for overtaking a cyclist, 1.5 m in a
+  built-up area and 2 m outside one. It has been in force since 1 October 2022. [verified]
+  See [the passing-distance rule](../design-standard/austria-stvo-cyclist-passing-distance.yml).
+  Austria is also where volunteer cyclists' sensors measured 11,399 passes against that rule.
+  [verified] Source:
+  [Fian et al. 2025](../../catalog/fian-2025-passing-distance-austria.md) §2.1. Tagging that
+  result with Austria records where the passes were measured. [inference] No Austrian
+  geometric design guideline (RVS) is held. [open]
+properties:
+  level: national
+  drives_on: right
+links:
+  - target: ../design-standard/austria-stvo-cyclist-passing-distance.yml
+    relationship: adopts
+    claim_tag: verified
+    source: austria-stvo-1960-s15-overtaking
+  - target: ../../catalog/austria-stvo-1960-s15-overtaking.md
+    relationship: cites
+  - target: ../../catalog/fian-2025-passing-distance-austria.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of
