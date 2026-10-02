@@ -1,0 +1,133 @@
+class: facility
+label: Bicycle street with motor traffic admitted
+description: |
+  A street signed for cycling, where cycling is the intended main use and other vehicles may
+  enter only where an added sign allows them. [verified] Cyclists may ride side by side, and
+  the speed limit is 30 km/h. [verified] Source:
+  [UDV Forschungsbericht 41](../../catalog/udv-2016-fahrradstrassen-safety.md) English
+  abstract, p. 18. The evidence here is German, where the form was introduced in 1997.
+  [verified] Source: p. 17. In practice the exception was the rule. Motor vehicles were
+  admitted on 96% of the bicycle streets the surveyed municipalities named, and on almost
+  two-thirds of those not only residents. [verified] Source: p. 18. So the facility that was
+  studied is a low-speed street shared with cars, on which cyclists have a few extra rights.
+  [inference] Unlike a [cycle track](../design-element/cycle-track.yml), it gives no space of
+  their own to cyclists. [inference]
+
+  **Who uses it.** At 16 of 21 observed sites, cycles were more than half of all vehicles,
+  and at the highest 96%. At three sites they were under 20% in part. [verified] Source: p. 87.
+  The busiest carried up to 8,000 cyclists a day. [verified] Source: p. 86.
+
+  **Speed depends on width.** Motor-vehicle speeds were measured on four bicycle streets, all
+  open to all motor traffic. [verified] On three narrow ones, with a usable width of 3.85 to
+  5.00 m and cycle shares of 74–93%, the 85th-percentile speed was 31.2 km/h. One vehicle in
+  five exceeded 30 km/h, and 6% exceeded 35 km/h. [verified] On one street up to 7.00 m wide,
+  with no parking on most of either side and a cycle share of 43%, it was 37.9 km/h. There,
+  28% exceeded 35 km/h and 8% exceeded 40 km/h, with a maximum of 61.2 km/h. [verified]
+  Source: §3.4.2, p. 88. The authors read the contrast as a wider street inviting faster
+  driving under the same limit. [verified] Source: pp. 88, 19. See
+  [speed choice](../behavior/speed-choice.yml) and
+  [operating speed](../performance-measure/operating-speed.yml). But it is one
+  wide street against three narrow ones. Width, parking and cycle share change together, so
+  which of them lowered speed cannot be told apart. [inference]
+
+  **Crashes: few per street, mostly with cars.** Over 2008–2012 the bicycle streets studied
+  averaged three to four injury crashes involving cyclists each. About one in three had an
+  evident connection with the bicycle street. [verified] Source: p. 18. A car was the other
+  party in 76% of crashes involving a cyclist, and its driver the main cause in three of four.
+  [verified] On the open sections, 56% of crashes were linked to parking and 19% to
+  overtaking. At junctions, 80% were turning-into or crossing crashes. [verified] Source:
+  p. 18. Along the street, the report names a missing clearance from parked cars as a large
+  factor; see [door opening into a cyclist](../interaction/door-opening-into-cyclist.yml).
+  [verified] Source: p. 86. The second most common pattern was overtaking with oncoming
+  traffic; see
+  [a motor vehicle overtaking a cyclist](../interaction/motor-vehicle-overtaking-cyclist.yml).
+  [verified] Source: p. 86. No crash rate was computed, and the authors say a rate comparison
+  was not possible on so few crashes. [verified] Source: p. 86. So whether a bicycle street
+  is safer per cyclist than a comparable [residential street](residential-street.yml) is
+  [open]. The report states without a rate that its crashes differ little from those in
+  30 km/h zones. [verified] Source: p. 20.
+
+  **Conflicts: at junctions, over right of way.** In 5,475 junction interactions on 16 bicycle
+  streets, 71 were conflicts, three of them serious. On the sections, 1,079 interactions gave
+  9 slight conflicts, two of them from opening car doors. [verified] Source: §3.4.3, p. 90.
+  That is about 1.3% at junctions and 0.8% on sections. [inference] Of the junction conflicts,
+  61 of 71 concerned right of way. [verified] Where the bicycle street had priority, cars
+  caused 91% of the conflicts; where it had to give way, cyclists caused 97%. [verified]
+  Source: p. 91. At six priority junctions, drivers failed to yield although the side
+  approaches had a give-way line and sign, some also raised or coloured. The report concludes
+  that the failures could not be traced to junction design. [verified] Source: p. 91. Neither
+  volume nor crashes were linked with conflict frequency at the sites. [verified] Source:
+  pp. 87, 90.
+
+  **Many users do not know the rules.** About one in four people surveyed on a bicycle street
+  did not know they were on one, and one in three drivers. Three-quarters did not know that
+  other vehicles need an added sign to enter. [verified] Source: pp. 18–19. That fits the
+  drivers who failed to yield at priority junctions, though no link between the two was
+  measured. [inference]
+
+  **What a design must decide.** The report recommends admitting motor vehicles for residents
+  only, and only where needed for access. It recommends at least 4 m of carriageway plus 0.75 m
+  clear of parallel parking, or 4.6 m plus that clearance for a side-by-side pair to pass an
+  oncoming car. Priority should go to the bicycle street at junctions other than with main
+  roads. [verified] Source: pp. 19–20. "Significantly wider roads are not to be recommended",
+  because wider roads tempt drivers to speed and overtake. [verified] Source: p. 19. These
+  widths come from clearance profiles, and the authors say they "did not investigate direct
+  relationships between road width and accidents". [verified] Source: p. 19. See
+  [carriageway width](../design-parameter/carriageway-width.yml).
+
+  **How far to trust it.** The report contradicts itself on the wide street's speeds: 34% of
+  vehicles over 35 km/h in the abstract against 28% in the text, and a share of "not even half"
+  given as 60%. [verified] Source: the catalog entry's defects. Its counts of right-of-way
+  conflicts do not agree from one place to another. [verified] Sites were chosen partly from
+  the crash analysis, and speeds come from four streets. [verified] The direction of the
+  findings is consistent across crashes, conflicts and speeds: the trouble comes from cars,
+  at junctions and where the street is wide. [inference] The sizes are from one country's
+  streets under one set of rules. [inference]
+properties:
+  facility_type: segment
+  setting: urban
+links:
+  - target: ../design-element/travel-lane.yml
+    relationship: composed-of
+    claim_tag: inference
+  - target: ../design-element/on-street-parking-lane.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: udv-2016-fahrradstrassen-safety
+  - target: ../control-device/speed-limit-sign.yml
+    relationship: related-to
+    claim_tag: verified
+    source: udv-2016-fahrradstrassen-safety
+  - target: ../design-element/cycle-track.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: residential-street.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../behavior/speed-choice.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../performance-measure/operating-speed.yml
+    relationship: related-to
+    claim_tag: verified
+    source: udv-2016-fahrradstrassen-safety
+  - target: ../interaction/door-opening-into-cyclist.yml
+    relationship: related-to
+    claim_tag: verified
+    source: udv-2016-fahrradstrassen-safety
+  - target: ../interaction/motor-vehicle-overtaking-cyclist.yml
+    relationship: related-to
+    claim_tag: verified
+    source: udv-2016-fahrradstrassen-safety
+  - target: ../design-parameter/carriageway-width.yml
+    relationship: related-to
+    claim_tag: verified
+    source: udv-2016-fahrradstrassen-safety
+  - target: ../jurisdiction/germany.yml
+    relationship: related-to
+    claim_tag: verified
+    source: udv-2016-fahrradstrassen-safety
+  - target: ../../catalog/udv-2016-fahrradstrassen-safety.md
+    relationship: cites
+  - target: ../facility.ont.yml
+    relationship: instance-of

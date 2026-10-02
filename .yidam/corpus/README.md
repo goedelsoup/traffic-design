@@ -89,7 +89,7 @@ Sorted by: kind, then alphabetically.
 | [all-way-stop-control.yml](control-scheme/all-way-stop-control.yml) | control-scheme | All-way stop control | 3 | 4v / 3i / 3o | — | 35 |
 | [automated-speed-enforcement.yml](control-scheme/automated-speed-enforcement.yml) | control-scheme | Automated speed enforcement | 6 | 12v / 10i / 1o | 1v / 0i / 0o | 69 |
 | [average-speed-enforcement.yml](control-scheme/average-speed-enforcement.yml) | control-scheme | Average speed enforcement | 8 | 19v / 8i / 2o | 2v / 3i / 0o | 88 |
-| [contraflow-cycling.yml](control-scheme/contraflow-cycling.yml) | control-scheme | Contraflow cycling on a one-way street | 9 | 23v / 6i / 1o | — | 93 |
+| [contraflow-cycling.yml](control-scheme/contraflow-cycling.yml) | control-scheme | Contraflow cycling on a one-way street | 12 | 31v / 8i / 1o | 1v / 1i / 0o | 120 |
 | [cordon-congestion-charge.yml](control-scheme/cordon-congestion-charge.yml) | control-scheme | Cordon congestion charge | 5 | 12v / 10i / 3o | 0v / 1i / 0o | 77 |
 | [cycle-early-release.yml](control-scheme/cycle-early-release.yml) | control-scheme | Cycle early release | 10 | 11v / 5i / 1o | 3v / 1i / 0o | 73 |
 | [detector-extended-pedestrian-clearance.yml](control-scheme/detector-extended-pedestrian-clearance.yml) | control-scheme | Detector-extended pedestrian clearance | 4 | 9v / 7i / 1o | 0v / 1i / 0o | 58 |
@@ -198,6 +198,7 @@ Sorted by: kind, then alphabetically.
 | [tsm-6-cycle-early-release.yml](design-standard/tsm-6-cycle-early-release.yml) | design-standard | Traffic Signs Manual cycle early release duration | 9 | 7v / 5i / 1o | 2v / 3i / 0o | 64 |
 | [tsm-6-pedestrian-clearance-period.yml](design-standard/tsm-6-pedestrian-clearance-period.yml) | design-standard | Traffic Signs Manual pedestrian clearance period | 9 | 7v / 3i / 1o | 5v / 2i / 0o | 65 |
 | [wales-20mph-restricted-roads-default.yml](design-standard/wales-20mph-restricted-roads-default.yml) | design-standard | Wales 20 mph default limit on restricted roads | 5 | 5v / 3i / 1o | 1v / 1i / 0o | 38 |
+| [bicycle-street.yml](facility/bicycle-street.yml) | facility | Bicycle street with motor traffic admitted | 13 | 29v / 7i / 1o | 7v / 4i / 0o | 133 |
 | [bus-stop-bypass.yml](facility/bus-stop-bypass.yml) | facility | Bus stop bypass | 10 | 15v / 7i / 1o | — | 69 |
 | [diverging-diamond-interchange.yml](facility/diverging-diamond-interchange.yml) | facility | Diverging diamond interchange | 10 | 18v / 5i / 2o | 2v / 2i / 0o | 78 |
 | [four-leg-signalized-intersection.yml](facility/four-leg-signalized-intersection.yml) | facility | Four-leg signalized intersection | 6 | 0v / 2i / 0o | — | 24 |

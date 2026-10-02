@@ -59,6 +59,24 @@ description: |
   The authors' claim that contraflow is safe rests on their 2023 study, which was not
   obtained. [verified] Whether contraflow lowers or raises risk per kilometre ridden is [open]
   here.
+  **A German count.** In a German survey published in 2016, 260 of 311 municipalities had opened a
+  total of 2,373 one-way streets to contraflow cycling. They rated 25 of them, 1%, as
+  problematic for safety. [verified] Source:
+  [UDV Forschungsbericht 41](../../catalog/udv-2016-fahrradstrassen-safety.md) English
+  abstract, p. 20. On the streets named problematic, only about one in three cycling crashes involved a rider
+  going against the flow. [verified] In central Cologne's 200 opened one-way streets, about 13
+  such crashes a year were recorded. [verified] On five observed streets, 12 of 475
+  interactions with contraflow riders were conflicts, about 2.5%. [verified] Source: pp.
+  20–21. The report puts the severity of cycling crashes on the opened streets at 9% seriously
+  injured, against 17% in the national urban average. [verified] Source: p. 15. At junctions these
+  crashes were mostly turning-into or crossing crashes, but the report gives 57% in one place
+  and "over 70 percent" in another. [verified] Source: the catalog entry's defects. None of
+  these figures is a rate per kilometre ridden. [verified] The problematic streets were the
+  municipalities' own choice. [verified] Source: the catalog entry's defects. So they show
+  that contraflow crashes are rare in absolute terms, which is not the same as low risk.
+  [inference] For the related German
+  [bicycle street](../facility/bicycle-street.yml), the same report found its trouble at
+  junctions too. [inference]
   National crash records do not help yet. On urban one-way streets in Great Britain,
   2021–2025, cyclists were 2,673 of 12,551 casualties. [verified] Source:
   [STATS19, urban one-way streets](../../catalog/dft-stats19-2021-2025-urban-one-way-streets.md).
@@ -88,6 +106,15 @@ links:
   - target: ../facility/one-way-street.yml
     relationship: related-to
   - target: ../../catalog/dft-stats19-2021-2025-urban-one-way-streets.md
+    relationship: cites
+  - target: ../facility/bicycle-street.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../jurisdiction/germany.yml
+    relationship: related-to
+    claim_tag: verified
+    source: udv-2016-fahrradstrassen-safety
+  - target: ../../catalog/udv-2016-fahrradstrassen-safety.md
     relationship: cites
   - target: ../control-scheme.ont.yml
     relationship: instance-of
