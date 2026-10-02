@@ -1,0 +1,85 @@
+class: scenario
+label: Cyclist riding a kerbside bus lane past stops
+description: |
+  A weekday morning commute by bicycle along an urban main road with a kerbside bus lane that
+  cycles may use. The lane passes side roads and entrances, and two kerbside bus stops with no
+  bypass. Buses run frequently and the general lane beside them queues. The question is where
+  the rider's collisions would come from, and whether the bus lane makes the road safer for
+  them. [inference]
+properties:
+  prediction: |
+    **Whether the lane helps.** In a London case-control study, a bus lane went with odds of
+    cyclist injury of 0.88 (0.80–0.98) before cycle and motor-traffic volumes were modelled, and
+    0.92 (0.83–1.02) after. [verified] Source:
+    [Aldred et al. 2018](../../catalog/aldred-2018-london-cycling-injury-case-control.md)
+    Table 3. The authors found "a weak trend towards bus lanes being slightly protective at
+    junctions and slightly harmful away from junctions". [verified] Source: §3.4. So, for the
+    same traffic, the corpus predicts about the same injury risk as the road without the lane.
+    [inference] See [cyclist injury risk](../performance-measure/cyclist-injury-risk.yml).
+    **Traffic crossing the lane.** In Great Britain, 2021–2025, there were 292 two-vehicle
+    injury collisions with a pedal cycle in a bus lane and the other vehicle outside it. The
+    other vehicle was turning left in 78, turning right in 78 and going ahead in 67; none were
+    fatal and 74 were serious. [verified] Source:
+    [STATS19, bus-lane collisions](../../catalog/dft-stats19-2021-2025-bus-lane-collisions.md).
+    At each side road and entrance, then, the rider's main hazard is a driver from the queuing
+    lane who turns across the bus lane, or through a gap in the queue. [inference] Where the
+    lane lies at the left-hand kerb, a left turn crosses it directly. [inference] Compare
+    [filtering past stationary traffic](../maneuver/filtering-past-stationary-traffic.yml).
+    **The buses.** With both a bus and a cycle in the lane there were 64 collisions in those
+    years. The bus was parked, waiting, slowing, stopping or moving off in 25, and turning in 4.
+    The cycle's front struck the bus's back in 9, and in 7 of those the bus was in one of those
+    stopping or starting manoeuvres. [verified] Source:
+    [STATS19, bus–cycle collisions in a bus lane](../../catalog/dft-stats19-2021-2025-bus-cycle-in-bus-lane.md).
+    The data have no stop locations, so how many were at stops is [open]. At each stop, the
+    rider behind a bus that pulls in must wait, or move out into the queuing lane to pass it.
+    [inference] The cyclist was changing lane to the right in 5 of the 64. [verified] How long
+    the wait can be depends on who boards. A wheelchair user's boarding with securement took
+    90.9 ± 33.1 s on low-floor buses in one US study. [verified] Source:
+    [Lim and D'Souza 2021](../../catalog/lim-2021-wheeled-mobility-transit.md) §4.4; see
+    [kerbside bus stop](../facility/kerbside-bus-stop.yml). A rider who will not wait that long
+    has to pass, and so the stops set up the stop-and-pass cycle of
+    [bus and cyclist leapfrogging](../interaction/bus-cyclist-leapfrogging-in-bus-lane.yml).
+    [inference]
+    **Weighing them.** Collisions with traffic crossing the lane outnumbered bus–cycle
+    collisions within it by 292 to 64, about 4.6 to 1. [inference] Neither count has an
+    exposure, so this ranks crash types, not the risk on this road. [inference] On this road
+    the side roads would matter more than the stops, unless buses are frequent and side roads
+    few. [inference] Whether a [bus stop bypass](../facility/bus-stop-bypass.yml) would cut
+    collisions at the stops, rather than move the conflict to pedestrians crossing the track,
+    is [open]. Before and after zebra markings at six London bypasses, fewer than one sampled
+    cyclist in ten met a pedestrian at all. [inference] Source:
+    [TRL PPR854](../../catalog/trl-2018-ppr854-bus-stop-bypass-video.md) §2.1.
+  basis: hypothetical
+links:
+  - target: ../facility/kerbside-bus-stop.yml
+    relationship: configures
+  - target: ../demand-profile/weekday-am-peak.yml
+    relationship: loaded-by
+    claim_tag: inference
+  - target: ../performance-measure/cyclist-injury-risk.yml
+    relationship: evaluated-by
+  - target: ../interaction/bus-cyclist-leapfrogging-in-bus-lane.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../design-element/bus-lane.yml
+    relationship: related-to
+    claim_tag: verified
+    source: dft-stats19-2021-2025-bus-lane-collisions
+  - target: ../facility/bus-stop-bypass.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../road-user-type/cyclist.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/aldred-2018-london-cycling-injury-case-control.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-bus-lane-collisions.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-bus-cycle-in-bus-lane.md
+    relationship: cites
+  - target: ../../catalog/lim-2021-wheeled-mobility-transit.md
+    relationship: cites
+  - target: ../../catalog/trl-2018-ppr854-bus-stop-bypass-video.md
+    relationship: cites
+  - target: ../scenario.ont.yml
+    relationship: instance-of
