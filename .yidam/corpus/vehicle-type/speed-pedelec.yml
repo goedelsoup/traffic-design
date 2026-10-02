@@ -1,0 +1,75 @@
+class: vehicle-type
+label: Speed pedelec (pedal assistance to 45 km/h)
+description: |
+  A bicycle whose motor assists only while the rider pedals, as on a
+  [pedelec](pedelec.yml), but up to 45 km/h rather than 25 km/h. [verified] Source:
+  [Stelling et al. 2021](../../catalog/stelling-vlakveld-twisk-2021-speed-pedelec-naturalistic.md)
+  §1.1. The assistance is capped at four times the rider's own effort, and holding 45 km/h on
+  the level needs about 450 W in all. [verified] Source: §1.1. So a speed pedelec reaches its
+  ceiling only with a strong motor and a fit rider, and its speed varies with both, unlike a
+  moped's. [inference] Its mass, length and front height were not reported in the source read,
+  so the properties are left empty. [open]
+
+  **Where it belongs is the design question.** It is too fast for a bicycle path and too slow
+  for a 50 km/h roadway: "the speeds of s-pedelecs are apparently too high for the bicycle
+  paths and too low for the roadway." [verified] Source: Conclusion. The evidence is one Dutch
+  naturalistic study. In 2017, six months after speed pedelecs were moved from urban bicycle
+  paths onto the roadway, 28 commuters rode instrumented speed pedelecs for two to four weeks.
+  [verified] Source: §1.3, §2.5.
+
+  **On the roadway.** Mean speed on urban 50 km/h roads was 31.8 km/h. [verified] Source:
+  Table 2. Riders on 500 W machines covered 31.7% of their roadway distance at 41–50 km/h,
+  and riders on 350 W machines 6.9%. [verified] Source: Table 3. An event read as hindering
+  motor traffic, most often a car overtaking where overtaking was not allowed, came about every
+  2 km. Driver irritation, such as honking, came about every 27.5 km. [verified] Source: §3.1.
+  Motor-vehicle speeds were not measured, so the speed gap to cars is [open]. Of the riders,
+  67.9% felt unsafe or very unsafe on the roadway. [verified] Source: §3.4. See
+  [a motor vehicle overtaking a cyclist](../interaction/motor-vehicle-overtaking-cyclist.yml).
+
+  **On the bicycle path.** Riders still covered 22.5% of the distance they should have ridden
+  on the roadway on the adjacent bicycle path, with a range from 0% to 93.8% across riders.
+  [verified] Source: §3.2. On the paths their mean speed was 29.0 km/h: 25.7 km/h on 350 W
+  machines and 30.5 km/h on 500 W ones. They overtook another cyclist about every 0.78 km.
+  [verified] Source: Table 2, §3.3. The authors set this against urban commuter means of
+  17.8 km/h on conventional bicycles and 20.6 km/h on pedelecs, from another study that was
+  not read. [verified] Source: §4.3. A speed pedelec on a
+  [cycle track](../design-element/cycle-track.yml) is therefore the fastest vehicle in a
+  mixed-speed stream: its path mean is about 8 km/h above the pedelec mean and 11 km/h
+  above the conventional one. [inference] Whether that speed
+  gap raised conflicts or crashes on the paths was not measured. [open]
+
+  **What a design must decide.** Moving speed pedelecs onto 50 km/h roads did not make them
+  part of motor traffic; it left riders slower than the limit and some of them back on the path.
+  [inference] The authors propose a 30 km/h limit for all traffic on roads where speed
+  pedelecs must share the carriageway. [verified] Source: §4.5. That proposal is untested.
+  [inference] The 350 W and 500 W groups were not randomised, and all women rode the
+  350 W type, so the motor-power differences may partly be rider differences. [verified] Source:
+  §4.4.
+properties: {}
+links:
+  - target: ../road-user-type/e-bike-rider.yml
+    relationship: carries
+    claim_tag: inference
+  - target: pedelec.yml
+    relationship: related-to
+    claim_tag: verified
+    source: stelling-vlakveld-twisk-2021-speed-pedelec-naturalistic
+  - target: ../design-element/cycle-track.yml
+    relationship: related-to
+    claim_tag: verified
+    source: stelling-vlakveld-twisk-2021-speed-pedelec-naturalistic
+  - target: ../interaction/motor-vehicle-overtaking-cyclist.yml
+    relationship: related-to
+    claim_tag: verified
+    source: stelling-vlakveld-twisk-2021-speed-pedelec-naturalistic
+  - target: ../behavior/speed-choice.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../jurisdiction/netherlands.yml
+    relationship: related-to
+    claim_tag: verified
+    source: stelling-vlakveld-twisk-2021-speed-pedelec-naturalistic
+  - target: ../../catalog/stelling-vlakveld-twisk-2021-speed-pedelec-naturalistic.md
+    relationship: cites
+  - target: ../vehicle-type.ont.yml
+    relationship: instance-of
