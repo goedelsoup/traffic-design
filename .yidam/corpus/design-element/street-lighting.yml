@@ -19,7 +19,25 @@ description: |
   Lighting was not assigned, so roads left unlit may differ from lit ones in ways the speed
   limit does not capture, such as actual vehicle speed or distance from help. [inference]
   Whether lighting an unlit road would bring its fatal share down to that of lit roads was not
-  tested. [open]
+  tested there, since the data are cross-sectional. [inference]
+  Before-and-after studies of lighting being installed or improved test it more directly. A
+  Cochrane review pooled 17 of them, from 1948 to 2006. [verified] Source: [Beyer and Ker 2009](../../catalog/beyer-2009-cochrane-street-lighting.md) p. 1.
+  - **Fatal crashes.** Four studies, all comparing night with day, pooled to a rate ratio of
+    0.34 (95% CI 0.17–0.68). [verified] Source: p. 8.
+  - **Injury crashes.** Against nearby unlit roads, two studies pooled to 0.78 (0.63–0.97).
+    Against daytime, six pooled to 0.68 (0.61–0.77). [verified] Source: p. 8.
+  - **All crashes.** For new lighting against unlit roads, three studies pooled to 0.45
+    (0.29–0.69). [verified] Source: p. 7.
+  - **Pedestrian crossings.** Lighting 57 crossings on main roads in Perth cut night crashes
+    from 34 to 14 while day crashes stayed at 76, a ratio of 0.41 (0.20–0.83). [verified]
+    Source: pp. 19, 43.
+  So lighting a dark road seems to cut night crashes, not just make them less deadly, and cut
+  fatal ones most. [inference] The studies are controlled before-after designs that the review
+  judges at high risk of bias, mostly from before 1990, all in high-income countries.
+  [verified] Source: pp. 2, 9. No study compared fatal crashes against unlit control roads, so
+  the fatal figure rests on the day-time comparison alone. [verified] Source: p. 8. Whether
+  lighting brings an unlit road all the way to the fatal share of lit roads, and how large the
+  effect is for people walking rather than all road users, is [open].
   The authors recommend that lighting "on roads with speed limits ≥ 70 km/h should be
   prioritised, or speed limits reduced where lighting upgrades are not feasible". [verified]
   Source: Abstract. The fatal ratio for the speed limit was 1.03 per km/h (1.01–1.05).
@@ -35,6 +53,8 @@ links:
     relationship: related-to
     claim_tag: inference
   - target: ../../catalog/clifford-2026-northern-territory-pedestrian-crashes.md
+    relationship: cites
+  - target: ../../catalog/beyer-2009-cochrane-street-lighting.md
     relationship: cites
   - target: ../design-element.ont.yml
     relationship: instance-of
