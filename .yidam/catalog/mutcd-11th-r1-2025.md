@@ -1,6 +1,6 @@
 ---
-name: "MUTCD 11th edition with Revision 1 (December 2025) — §3C.02, §4C.05 and Chapter 4J"
-description: "The current US Manual on Uniform Traffic Control Devices, 11th edition with Revision 1, read where the corpus's 2009 nodes left the current text open: marked crosswalks at uncontrolled approaches (§3C.02), the pedestrian volume signal warrant (§4C.05) and pedestrian hybrid beacons (Chapter 4J)."
+name: "MUTCD 11th edition with Revision 1 (December 2025) — §§2B.12–2B.17, 2C.04, 3C.02, 4C.05 and Chapters 4J–4K"
+description: "The current US Manual on Uniform Traffic Control Devices, 11th edition with Revision 1, read where the corpus's 2009 nodes left the current text open: all-way stop warrants (§§2B.12–2B.17), advance placement of warning signs (§2C.04, Table 2C-3), marked crosswalks at uncontrolled approaches (§3C.02), the pedestrian volume signal warrant (§4C.05), pedestrian hybrid beacons (Chapter 4J) and accessible pedestrian signals (Chapter 4K)."
 type: standard
 obtained: true
 retrieved: 2026-10-02
@@ -8,7 +8,7 @@ ttl_days: 730
 location:
   - kind: url
     value: https://mutcd.fhwa.dot.gov/pdfs/11th_Editionr1/mutcd11theditionr1hl.pdf
-    description: FHWA PDF of the full 11th edition with Revision 1, 1,162 pages, Rev. 1 changes marked in the margin; §3C.02 (pp. 589–590), §4C.05 with Figures 4C-5 to 4C-8 (pp. 656–660) and Chapter 4J (pp. 727–730) read
+    description: FHWA PDF of the full 11th edition with Revision 1, 1,162 pages, Rev. 1 changes marked in the margin; §§2B.12–2B.17 (pp. 78–79), §2C.04 with Table 2C-3 (p. 152), §3C.02 (pp. 589–590), §4C.05 with Figures 4C-5 to 4C-8 (pp. 656–660), Chapter 4J (pp. 727–730) and Chapter 4K (pp. 731–735) read
   - kind: url
     value: https://mutcd.fhwa.dot.gov/kno_11th_Editionr1.htm
     description: FHWA landing page for the 11th edition with Revision 1
@@ -150,3 +150,122 @@ The 2009 edition's Chapter 4F now sits here.
 - **§4J.03 ¶15 (Standard).** In flashing mode the faces "shall display flashing CIRCULAR YELLOW
   signal indications to each approach of the major street".
 - The chapter cites no study for the curves or for the sequence.
+
+## §§2B.12–2B.17 All-Way Stop Control (pp. 78–79, read 2026-10-02)
+
+The 2009 edition's §2B.07, "Multi-Way Stop Applications", now spans six sections. Every page is
+dated December 2023.
+
+- **§2B.12 ¶01 (Support, p. 78).** "Warrants are not a substitute for engineering judgment." It is
+  "the engineering study for a given intersection that is ultimately the basis for a decision".
+- **§2B.12 ¶02 (Support).** "All-way stop controls at intersections with substantially differing
+  approach volumes can reduce the effectiveness of these devices for all roadway users."
+- **§2B.12 ¶03 (Guidance).** The decision "should be based on an engineering study", which weighs
+  five warrants, A–E.
+- **§2B.12 ¶05 (Standard).** "The satisfaction of an all-way stop control warrant or warrants shall
+  not in itself require the installation of all-way stop control".
+- **§2B.13, Warrant A, Crash Experience (Option, p. 79).** "For a four-leg intersection, there are
+  five or more reported crashes in a 12-month period or six or more reported crashes in a 36-month
+  period that were of a type susceptible to correction by the installation of all-way stop
+  control." For a three-leg intersection it is four in 12 months, or five in 36.
+- **§2B.14, Warrant B, Sight Distance (Option).** Where sight distance on the stopped minor-road
+  approaches "is not adequate for a vehicle to turn onto or cross the major (uncontrolled) road".
+- **§2B.15, Warrant C (Option).** As an interim measure before a signal, or before yield control
+  at a circular intersection.
+- **§2B.16, Warrant D, 8-Hour Volume (Option).**
+  - "A. The combined motor vehicle, bicycle, and pedestrian volume entering the intersection from
+    the major-street approaches is at least 300 units per hour for each of any 8 hours of a
+    typical day; and"
+  - "B. The combined motor vehicle, bicycle, and pedestrian volume entering the intersection from
+    the minor-street approaches is at least 200 units per hour for each of any of the same 8
+    hours."
+  - ¶02: where the major street's 85th-percentile approach speed "exceeds 40 mph", the volumes
+    "may be reduced to 70 percent".
+  - No delay criterion appears, and no combination at 80 percent.
+- **§2B.17, Warrant E, Other Factors (Option).** These include "C. Where pedestrian and/or
+  bicyclist movements support the installation of all-way stop control."
+- These sections cite no study for any threshold.
+
+## §2C.04 and Table 2C-3, advance placement of warning signs (p. 152, read 2026-10-02)
+
+The 2009 edition's Table 2C-4 is now Table 2C-3. The page is dated December 2025. "Rev. 1" is
+marked beside the 55 mph row and beside note 2.
+
+- **¶02 (Support).** "Table 2C-3 is provided as an aid for determining warning sign location. The
+  distances shown in Table 2C-3 can be adjusted for roadway features, other signing, and to
+  improve visibility."
+- **¶03 (Guidance).** "The distances contained in Table 2C-3 should be applied with engineering
+  judgment." The 2009 warning against placing a sign "too far in advance" is not in this section.
+- **Condition A** (speed reduction and lane changing in heavy traffic): 225 ft at 20 mph, 325 at
+  25, 460 at 30, 565 at 35, 670 at 40, 775 at 45, 885 at 50, 990 at 55, 1,100 at 60, 1,200 at 65,
+  1,250 at 70, 1,350 at 75, 1,475 at 80 and 1,600 at 85.
+- **Condition B, advisory speed 0 mph** (potential stop): 115 ft at 20 mph, 155 at 25, 200 at 30,
+  250 at 35, 305 at 40, 360 at 45, 425 at 50, 495 at 55, 570 at 60, 645 at 65, 730 at 70, 820
+  at 75, 910 at 80 and 1,010 at 85.
+- **Note 1.** "The distances are adjusted for a sign legibility distance of 180 feet for Condition
+  A. The distances for Condition B (with the exception of the potential stop condition) have
+  been adjusted for a sign legibility distance of 250 feet". Signs "with less than 6-inch
+  legend or more than four words" need at least 100 ft added.
+- **Note 2 (marked Rev. 1).** A PRT "of 14.0 to 14.5 seconds for vehicle maneuvers (2018 AASHTO
+  Policy, Table 3-3, Decision Sight Distance, Avoidance Maneuver E) and adjusted for a
+  legibility distance of 180 feet".
+- **Note 3.** "The distances are based on the 2018 AASHTO Policy, Table 3-1, Stopping Sight
+  Distance, providing a PRT of 2.5 seconds, a deceleration rate of 11.2 feet/second2." No
+  legibility distance is named.
+- **Note 4.** The other Condition B columns use "a 2.5 second PRT, a vehicle deceleration rate of
+  10 feet/second2, and adjusted for a sign legibility distance of 250 feet."
+- The pages read do not show which entries Revision 1 changed beyond the two marked lines,
+  because the 2023 table was not read.
+
+## Chapter 4K Accessible Pedestrian Signals and Detectors (pp. 731–735, read 2026-10-02)
+
+The 2009 edition's §§4E.09–4E.13 now sit here. Every page is dated December 2023.
+
+- **§4K.01 ¶02 (Support, p. 731).** Pedestrians with vision disabilities cross "when they hear the
+  traffic in front of them stop and the traffic alongside them begin to move".
+- **§4K.01 ¶03 (Support).** Factors in deciding whether a location is difficult include "D. The
+  complexity of the traffic signal phasing (such as split phases, protected turn phases, leading
+  pedestrian intervals, and exclusive pedestrian phases)".
+- **§4K.01 ¶04 (Support).** The difficulties named include "increasingly quiet vehicles, turns on
+  red (which mask the beginning of the through phase), continuous turning movements, complex
+  signal operations, circular intersections, and wide streets", and low traffic volumes.
+- **§4K.01 ¶08 (Standard).** "Under steady (stop-and-go) operation, accessible pedestrian signals
+  shall not be limited in operation by the time of day or day of week."
+- **§4K.01 ¶14 (Standard).** Where a press is needed for the walk, it "shall activate both the
+  walk interval and the accessible pedestrian signals."
+- **§4K.02 ¶03 (Standard, p. 732).** Push buttons "less than 10 feet apart or on the same pole"
+  each need a locator tone, a vibrotactile walk indication, a speech walk message and a speech
+  push button information message.
+- **§4K.02 ¶04 (Standard).** Where clearance reaches only a median, "an additional accessible
+  pedestrian signal detector shall be provided in the median."
+- **§4K.03 ¶04–05 (Standard).** The audible walk indication sounds "during the walk interval only"
+  and "shall be audible at the beginning of the associated crosswalk".
+- **§4K.03 ¶06 (Guidance).** "If the pedestrian signal rests in walk, the accessible walk
+  indication should be limited to the first 7 seconds of the walk interval."
+- **§4K.03 ¶07–08 (Standard).** Below 10 ft apart, a speech walk message; otherwise "a percussive
+  tone". Tones "shall repeat at eight to ten ticks per second" with "a dominant component at
+  880 Hz".
+- **§4K.03 ¶09–10.** Guidance: "a maximum of 5 dBA louder than ambient sound". Standard
+  (p. 733): "Automatic volume adjustment up to a maximum volume of 100 dBA".
+- **§4K.03 ¶21 (Guidance).** Speech messages "should not tell pedestrians that it is 'safe to
+  cross,' because it is always the pedestrian's responsibility to check actual traffic
+  conditions."
+- **§4K.04 ¶04 (Standard, p. 734).** Locator tones last "0.15 seconds or less" and repeat "at
+  1-second intervals at all times that the audible walk indication is not active".
+- **§4K.04 ¶05 (Option).** Locator tones may stay off during steady DONT WALK if passive
+  detection turns them on whenever a pedestrian is "within a 12-foot radius from the push
+  button location".
+- **§4K.04 ¶06 (Standard).** "Push button locator tones shall be deactivated when the traffic
+  control signal or pedestrian hybrid beacon is operating in a flashing mode. This requirement
+  shall not apply to traffic control signals or pedestrian hybrid beacons that are activated
+  from a flashing or dark mode to a steady (stop-and-go) mode by pedestrian actuations."
+- **§4K.04 ¶08 (Guidance).** Locator tones "should be audible 6 to 12 feet from the push button, or
+  to the building line, whichever is less."
+- **§4K.05 ¶02 (Standard, pp. 734–735).** A press "of one second or more" actuates any additional
+  features.
+- **§4K.05 ¶06 (Guidance, p. 735).** Audible beaconing "should be considered following an
+  engineering study" at, among others, "A. Crosswalks longer than 70 feet".
+- **§4K.05 ¶10 (Support)** describes the locator tone "at a traffic control signal or pedestrian
+  hybrid beacon where audible beaconing is used".
+- The chapter cites no evaluation of the device, though §4K.03 ¶01 says "Research indicates"
+  that a rapid percussive tone is unambiguous.
