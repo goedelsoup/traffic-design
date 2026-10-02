@@ -43,7 +43,7 @@ Sorted by: kind, then alphabetically.
 | [stop-go-decision-at-yellow.yml](behavior/stop-go-decision-at-yellow.yml) | behavior | Stop-or-go decision at yellow onset | 3 | 0v / 2i / 0o | — | 16 |
 | [walking-direction-along-carriageway.yml](behavior/walking-direction-along-carriageway.yml) | behavior | Which way a pedestrian faces when walking along the carriageway | 12 | 14v / 13i / 1o | 1v / 3i / 0o | 89 |
 | [active-work-zone.yml](context/active-work-zone.yml) | context | Active road work zone | 8 | 15v / 6i / 2o | 2v / 0i / 0o | 81 |
-| [animal-in-carriageway.yml](context/animal-in-carriageway.yml) | context | Animal in the carriageway | 8 | 10v / 15i / 3o | 2v / 2i / 0o | 74 |
+| [animal-in-carriageway.yml](context/animal-in-carriageway.yml) | context | Animal in the carriageway | 11 | 13v / 16i / 3o | 3v / 2i / 0o | 90 |
 | [child-protection-zone.yml](context/child-protection-zone.yml) | context | Child protection zone (school zone) | 7 | 7v / 9i / 1o | 0v / 3i / 0o | 63 |
 | [clock-change-transition.yml](context/clock-change-transition.yml) | context | Clock change between standard and daylight saving time | 6 | 11v / 6i / 1o | 0v / 2i / 0o | 57 |
 | [darkness.yml](context/darkness.yml) | context | Darkness | 18 | 11v / 14i / 1o | — | 115 |
@@ -83,6 +83,7 @@ Sorted by: kind, then alphabetically.
 | [transverse-rumble-strip.yml](control-device/transverse-rumble-strip.yml) | control-device | Transverse rumble strip | 2 | 7v / 4i / 2o | — | 45 |
 | [variable-message-sign.yml](control-device/variable-message-sign.yml) | control-device | Variable message sign | 9 | 9v / 6i / 1o | 1v / 5i / 0o | 69 |
 | [vehicle-signal-head.yml](control-device/vehicle-signal-head.yml) | control-device | Vehicle signal head | 4 | 1v / 3i / 0o | — | 26 |
+| [wildlife-warning-reflector.yml](control-device/wildlife-warning-reflector.yml) | control-device | Wildlife warning reflector | 8 | 13v / 7i / 2o | 2v / 3i / 0o | 77 |
 | [yield-sign.yml](control-device/yield-sign.yml) | control-device | Yield sign | 4 | 4v / 3i / 0o | — | 28 |
 | [zig-zag-controlled-area-marking.yml](control-device/zig-zag-controlled-area-marking.yml) | control-device | Zig-zag controlled-area marking | 10 | 11v / 10i / 1o | — | 73 |
 | [all-way-stop-control.yml](control-scheme/all-way-stop-control.yml) | control-scheme | All-way stop control | 3 | 4v / 3i / 3o | — | 35 |
