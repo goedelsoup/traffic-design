@@ -25,7 +25,10 @@ description: |
   duration for that interval was found in its bicycle signal chapter. [verified] Source: the
   catalog entry. The MUTCD also forbids a green bicycle signal where riders would conflict with
   "any simultaneous motor vehicle movement", turns on red included. [verified] Source: §4H.01
-  ¶09. So a US leading bicycle interval must hold the conflicting turns. [inference] The
+  ¶09. So a US leading bicycle interval must hold the conflicting turns. [inference] A 2010
+  Portland report called such a head start a common practice in the Netherlands but "rare in
+  the United States". [verified] Source:
+  [Dill, Monsere & McNeil 2010](../../catalog/dill-2010-bike-boxes-portland-draft.md) §1.2. The
   British text speaks of reducing conflict risk, not removing it. [verified] Source: §12.4.8.
 
   **What is not known.** Neither manual reports a measured effect on conflicts or crashes in
@@ -63,6 +66,8 @@ links:
   - target: ../../catalog/mutcd-11th-2023.md
     relationship: cites
   - target: ../../catalog/dft-2020-ltn-1-20-cycle-infrastructure-design.md
+    relationship: cites
+  - target: ../../catalog/dill-2010-bike-boxes-portland-draft.md
     relationship: cites
   - target: ../control-scheme.ont.yml
     relationship: instance-of
