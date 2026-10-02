@@ -28,6 +28,14 @@ description: |
   during a
   [pandemic movement restriction](../context/pandemic-movement-restriction.yml) speeding rose
   beyond what the volume drop alone predicts. [inference]
+  Something to look at beside the road can lower speed as well. On one freeway system, about
+  one crash in eight raised detector occupancy on the opposite, unblocked carriageway.
+  [verified] Source:
+  [Masinick et al. 2014](../../catalog/masinick-2014-rubbernecking-urban-freeway.md) Table 1.
+  Drivers slowing to look is the explanation the authors give. [verified] Many such choices
+  add up to a queue; see the
+  [rubbernecking slowdown](../flow-phenomenon/opposite-direction-rubbernecking-slowdown.yml).
+  [inference]
 properties:
   behavior_kind: speed-choice
 links:
@@ -43,5 +51,10 @@ links:
     relationship: cites
   - target: ../../catalog/shahlaee-2022-maine-covid-speeding.md
     relationship: cites
+  - target: ../../catalog/masinick-2014-rubbernecking-urban-freeway.md
+    relationship: cites
+  - target: ../flow-phenomenon/opposite-direction-rubbernecking-slowdown.yml
+    relationship: related-to
+    claim_tag: inference
   - target: ../behavior.ont.yml
     relationship: instance-of
