@@ -15,6 +15,14 @@ description: |
   [FHWA-HRT-10-042](../../catalog/fitzpatrick-park-2010.md) Table 14. See
   [that finding](../finding/fitzpatrick-park-2010-hawk-crashes.yml). Both studies draw mostly
   on Tucson, so the beacon's crash effect rests largely on one city. [inference]
+  Outside Tucson, eight Minnesota PHB sites saw pedestrian crashes fall 67% after installation
+  while matched comparison sites rose 80% (Mann-Whitney p 0.027); rear-end crashes fell 29%
+  against 14% (p 0.041). [verified] Source:
+  [MnDOT Report 2024-11](../../catalog/mndot-2024-11-rrfb-phb-crashes.md) Table 3.14, p. 11.
+  The report's text names bicyclist rather than pedestrian crashes as the significant
+  difference, against its own table, and the method has no Empirical Bayes adjustment.
+  [verified] Eight sites and few crashes make this support for the direction of Tucson's
+  result rather than a second estimate of its size. [inference]
   Its face is two red lenses side by side over one yellow. [verified] The 2009 MUTCD requires
   that layout, a marked crosswalk and pedestrian actuation if the beacon is used. [verified]
   Source: [MUTCD 2009](../../catalog/mutcd-2009.md) §4F.01–4F.02; see
@@ -34,6 +42,8 @@ links:
   - target: ../../catalog/fitzpatrick-park-2010.md
     relationship: cites
   - target: ../../catalog/mutcd-2009.md
+    relationship: cites
+  - target: ../../catalog/mndot-2024-11-rrfb-phb-crashes.md
     relationship: cites
   - target: ../control-device.ont.yml
     relationship: instance-of

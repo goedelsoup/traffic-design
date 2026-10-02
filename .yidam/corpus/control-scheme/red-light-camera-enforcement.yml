@@ -24,6 +24,22 @@ description: |
   see the [rear-end conflict at yellow](../interaction/stop-go-rear-end-conflict.yml).
   [inference] The review does not measure that pathway. [open]
 
+  **A US Empirical Bayes estimate.** An EB before-after study of 132 camera sites in seven
+  jurisdictions in California, Maryland and North Carolina found right-angle crashes down
+  24.6% (SE 2.9) and right-angle definite-injury crashes down 15.7% (SE 5.9). Rear-end crashes
+  rose 14.9% (SE 3.0) and rear-end definite-injury crashes 24.0% (SE 11.6). [verified]
+  Rear-end crashes rose in all seven jurisdictions, by 7.0% to 38.1%. [verified] Source:
+  [FHWA-HRT-05-048](../../catalog/fhwa-hrt-05-048.md) Tables 13–14, p. 63. That rear-end
+  injury rise sits against the review's pooled rear-end injury ratio of 0.99, so whether the
+  extra rear-end crashes add injuries is unsettled between the two. [inference] The report
+  does not observe the stop-or-go decisions behind the rise either. [verified]
+  Untreated signals in the same jurisdictions saw right-angle crashes 8.5% (SE 2.2) lower and
+  rear-end crashes 1.8% (SE 2.3) higher, which the authors call "weak indications of a
+  spillover effect". [verified] Source: Table 15, p. 64; Abstract. They found "a modest
+  aggregate crash cost benefit", greatest at sites with the highest entering AADT, the largest
+  ratio of right-angle to rear-end crashes, and protected left-turn phases. [verified] Source:
+  Abstract.
+
   **How far to trust the reductions.** I² was 85–98% for most outcomes, so the pooled ratios
   average effects that differ in direction. [verified] Source: Table 3. In the studies at low
   risk of bias from confounding, the right angle reduction was not significant and the rear end
@@ -44,7 +60,9 @@ description: |
 
   **What a designer can take from this.** A camera is most likely to pay where right angle
   injury crashes dominate the record and rear end exposure is modest; where rear end crashes
-  already dominate, the trade may not favour it. [inference] Checking the
+  already dominate, the trade may not favour it. [inference] The FHWA economic analysis points
+  the same way, adding high entering volume and protected left turns. [verified] Source:
+  FHWA-HRT-05-048 Abstract. Checking the
   [yellow change interval](../design-parameter/yellow-change-interval.yml) first addresses the
   same violations without the enforcement. [inference]
 properties:
@@ -82,6 +100,8 @@ links:
     relationship: related-to
     claim_tag: inference
   - target: ../../catalog/cohn-2020-red-light-camera-systematic-review.md
+    relationship: cites
+  - target: ../../catalog/fhwa-hrt-05-048.md
     relationship: cites
   - target: ../control-scheme.ont.yml
     relationship: instance-of

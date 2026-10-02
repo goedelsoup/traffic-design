@@ -11,8 +11,17 @@ description: |
   The same model's estimate for rear-end and sideswipe crashes "would indicate an increase in
   crashes of 24 percent", which the authors did not adopt. [verified]
   With a standard error of 0.377, the data are consistent with no effect, or with a halving of
-  pedestrian crashes. [inference] Whether an RRFB lowers pedestrian crashes is still open.
-  [open]
+  pedestrian crashes. [inference]
+  A Minnesota before-after study of 147 RRFB sites, each matched to a comparison site, found
+  pedestrian crashes 31% lower after installation against 32% lower at the comparison sites
+  (p 0.563), and total non-motorized crashes 44% lower against 48% (p 0.067). [verified] The
+  authors read this as "a broader decrease in crashes rather than anything specific to the
+  treatment or control locations". [verified] Source:
+  [MnDOT Report 2024-11](../../catalog/mndot-2024-11-rrfb-phb-crashes.md) Table 3.13, p. 11.
+  That study used no Empirical Bayes adjustment, and its after periods include 2020–21.
+  [verified] So two independent designs, one cross-sectional and one with matched comparison
+  sites, both fail to separate the beacon's pedestrian-crash effect from zero. [inference]
+  Whether an RRFB lowers pedestrian crashes is still open. [open]
   The treatment and reference sites carried similar traffic: a mean AADT of 16,250 against
   15,958, and 3.5 lanes against 4.1. [verified] Source: Table 4-12. They differed in use.
   52.3% of treatment site-years were school crossings, against 5.7% of reference site-years.
@@ -38,6 +47,8 @@ links:
   - target: ../jurisdiction/united-states.yml
     relationship: observed-in
   - target: ../../catalog/nchrp-841.md
+    relationship: cites
+  - target: ../../catalog/mndot-2024-11-rrfb-phb-crashes.md
     relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of
