@@ -3,7 +3,21 @@ label: Lane width
 description: |
   The lateral width of a travel lane, marking to marking. Urban lanes run from about 2.7 m to
   3.7 m. [inference] Wider lanes add lateral margin for error and room for large vehicles; the
-  claim that they also raise chosen speeds is contested and is held as an [open] mechanism.
+  claim that they also raise chosen speeds is contested and is held as an [open] mechanism;
+  see [lane narrowing lowers chosen speed](../mechanism/lane-narrowing-speed-reduction.yml).
+  On US urban and suburban arterials, NCHRP 783 finds "no indication that the use of 10- or
+  11-ft lanes, rather than 12-ft lanes, for arterial midblock segments leads to increases in
+  crash frequency", and takes a CMF of 1.0 for lanes of 10 ft or more. [verified] It advises
+  caution with lanes of 10 ft or less on four-lane undivided arterials, 9 ft or less on
+  four-lane divided ones, and lanes under 12 ft where bicycle volumes are substantial with no
+  other facility, or truck and bus volumes are substantial. [verified] Source:
+  [NCHRP Report 783](../../catalog/nchrp-783.md) p. 51.
+  At high-speed rural stop intersections, narrowing approach lanes to 9–10 ft with rumble
+  strips was followed by 32% fewer total and 34% fewer fatal and injury crashes at eight
+  sites, neither significant at 95%. [verified] Source:
+  [FHWA-HRT-10-047](../../catalog/fhwa-hrt-10-047.md) p. 5. The earlier naive count at nine
+  sites had rear-end crash rates up 54%. [verified] Source:
+  [FHWA-HRT-08-063](../../catalog/fhwa-hrt-08-063.md) Table 6, p. 17.
 properties:
   symbol: w_lane
   unit: m
@@ -13,5 +27,11 @@ properties:
 links:
   - target: ../design-element/travel-lane.yml
     relationship: parameter-of
+  - target: ../../catalog/nchrp-783.md
+    relationship: cites
+  - target: ../../catalog/fhwa-hrt-10-047.md
+    relationship: cites
+  - target: ../../catalog/fhwa-hrt-08-063.md
+    relationship: cites
   - target: ../design-parameter.ont.yml
     relationship: instance-of
