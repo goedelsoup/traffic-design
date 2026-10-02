@@ -1,0 +1,87 @@
+class: control-scheme
+label: Red light camera enforcement
+description: |
+  A camera at a signalized intersection photographs vehicles that enter after the signal has
+  turned red, and the owner is fined without a police officer present. [inference] In the
+  review read here, cameras "permit police to remotely enforce traffic signals", and "the
+  primary mechanism by which RLCs may reduce RLR is deterrence". [verified] Source:
+  [Cohn et al. 2020](../../catalog/cohn-2020-red-light-camera-systematic-review.md) Abstract;
+  §5.4. The scheme changes no signal timing; it raises the expected cost of entering on red.
+  [inference]
+
+  **What it does to crashes.** Pooling controlled before–after and time-series evaluations
+  (38 studies, 41 analyses), the review found:
+  - right angle injury crashes 0.71 (95% CI 0.58–0.86), right angle crashes 0.76 (0.65–0.90),
+    and total injury crashes 0.80 (0.68–0.95); [verified]
+  - rear end crashes 1.19 (1.09–1.31), while rear end injury crashes were 0.99 (0.80–1.23);
+    [verified]
+  - total crashes 0.98 (0.91–1.07) and property-damage-only crashes 1.05 (0.92–1.20).
+    [verified]
+  Source: Cohn et al. Table 3. So the camera trades crash types: fewer right angle crashes,
+  which injure more, for more rear end crashes, which in this pooling did not add injury
+  crashes, leaving total crashes about level. [inference] The rear end rise fits drivers who
+  now stop at yellow where they would have gone on, with followers who expected them to go;
+  see the [rear-end conflict at yellow](../interaction/stop-go-rear-end-conflict.yml).
+  [inference] The review does not measure that pathway. [open]
+
+  **How far to trust the reductions.** I² was 85–98% for most outcomes, so the pooled ratios
+  average effects that differ in direction. [verified] Source: Table 3. In the studies at low
+  risk of bias from confounding, the right angle reduction was not significant and the rear end
+  increase was larger. [verified] Source: §5.3.6. Studies that allowed for regression to the
+  mean, which matters because cameras go where crashes have been high, found smaller right
+  angle injury reductions. [verified] So the better a study's control, the less favourable the
+  trade looks. [inference] Australian studies were the most consistent: right angle injury
+  crashes fell 43% (53–32%) and rear end crashes rose 10% (0–22%). [verified] Source:
+  §5.3.2; §5.3.4.
+
+  **What it does to violations.** Only two studies gave intervals: one found 61% fewer
+  violations (50–70%), the other a non-significant 47% fewer (83% fewer to 66% more).
+  [verified] Source: §5.3.5. That cameras reduce red light running is plausible, but the
+  pooled evidence for it is thin. [inference] A longer yellow, which the review cites as
+  associated with 36% fewer violations, works on the same drivers by different means; see
+  [Retting, Ferguson and Farmer 2008](../finding/retting-2008-longer-yellow-red-light-running.yml).
+  [verified] Whether cameras add to a yellow already set to the formula is [open].
+
+  **What a designer can take from this.** A camera is most likely to pay where right angle
+  injury crashes dominate the record and rear end exposure is modest; where rear end crashes
+  already dominate, the trade may not favour it. [inference] Checking the
+  [yellow change interval](../design-parameter/yellow-change-interval.yml) first addresses the
+  same violations without the enforcement. [inference]
+properties:
+  control_type: signal-phasing
+  right_of_way: |
+    The scheme does not change who may proceed. It enforces the signal's existing assignment:
+    drivers facing red must stop at the line, and those entering after red begins are
+    photographed and fined. [inference]
+links:
+  - target: ../control-device/vehicle-signal-head.yml
+    relationship: communicated-by
+    claim_tag: inference
+  - target: ../design-parameter/yellow-change-interval.yml
+    relationship: related-to
+    claim_tag: verified
+    source: cohn-2020-red-light-camera-systematic-review
+  - target: ../behavior/stop-go-decision-at-yellow.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../interaction/stop-go-rear-end-conflict.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../performance-measure/intersection-crash-frequency.yml
+    relationship: related-to
+    claim_tag: verified
+    source: cohn-2020-red-light-camera-systematic-review
+  - target: ../facility/four-leg-signalized-intersection.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../finding/retting-2008-longer-yellow-red-light-running.yml
+    relationship: related-to
+    claim_tag: verified
+    source: cohn-2020-red-light-camera-systematic-review
+  - target: automated-speed-enforcement.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/cohn-2020-red-light-camera-systematic-review.md
+    relationship: cites
+  - target: ../control-scheme.ont.yml
+    relationship: instance-of
