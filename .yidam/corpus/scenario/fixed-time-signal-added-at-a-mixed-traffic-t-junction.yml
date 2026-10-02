@@ -1,0 +1,101 @@
+class: scenario
+label: Fixed-time signal added at a busy mixed-traffic T-junction with no pedestrian phase
+description: |
+  A three-leg urban junction in mixed traffic without lane discipline, where pedestrians have
+  crossed through gaps, gets a fixed-time signal and a marked crosswalk but no pedestrian
+  phase. Pedestrians are expected to cross while their arm has red. The question is what this
+  does to how pedestrians cross: whether they wait, how long, in one go or in stages, and
+  what gaps they take. [inference] The case is the minor approach of a T-junction in
+  Kankanady, Mangalore, filmed for one evening peak hour before and after. [verified]
+  Source:
+  [Asaithambi et al. 2016](../../catalog/asaithambi-2016-mangalore-signal-before-after.md)
+  Data Collection.
+properties:
+  prediction: |
+    **What the site was.** The studied approach was 15 m wide. Flows in the filmed hour were
+    2732 vehicles and 285 pedestrians before, and 2537 and 240 after. Two-wheelers were
+    about 41–42% of vehicles, three-wheelers 13% and heavy vehicles and buses 12–13%.
+    [verified] Source: Data Collection, Table 1, Fig. 2. The signal ran a 136 s cycle with
+    33 s of green for the studied arm, so pedestrians had about three-quarters of each cycle
+    to cross. [inference] Pedestrians who crossed against the signal were left out.
+    [verified] Source: p. 5.
+
+    **Crossing shifts from staged to one go.** One-step crossings rose from 38% to 61%, and
+    two-step crossings using the median fell from 62% to 39%. [verified] Source: Table 1.
+    This fits the expectation that a stopped stream lets a pedestrian cross all lanes at
+    once, whereas a moving one rewards taking each half as a gap appears. [inference] The
+    [Intend-Wait-Cross model](../model/intend-wait-cross-pedestrian-model.yml) draws the same
+    line, between one-stage and rolling-gap crossers, but it has not been run on this site.
+    [inference]
+
+    **Waits get longer.** Mean waiting time rose from 4.65 s to 7.07 s, a rise the authors
+    put at 52%. [verified] Source: p. 5; Conclusions. Pedestrians "have to wait
+    until the vehicles get dissipated from the signal during the green phase". [verified]
+    Source: Conclusions. A pedestrian arriving at random who waited only through the 33 s of
+    green would wait about 4 s on average. [inference] The observed 7 s is longer, consistent
+    with pedestrians also waiting for the queue to clear after the change to red. [inference]
+    Women's waits barely changed. [verified] Source: p. 5.
+
+    **Crossing slows, and the design speed is not met.** Mean crossing speed fell from 1.37 to
+    1.05 m/s. The 15th percentile fell from 0.73 to 0.52 m/s, both below the 1.2 m/s of the
+    Indian design guidance. [verified] Source: Table 2, Conclusions. A slower crossing with
+    traffic held is what a pedestrian not hurried by vehicles would do. [inference] A
+    15th-percentile speed of 0.52 m/s would take about 29 s to cross the 15 m approach.
+    [inference] So where a pedestrian phase is later added, timing it to 1.2 m/s would leave
+    many of these crossers short. [inference] See [walking speed](../human-factor/walking-speed.yml).
+
+    **Gaps: an unclear signal.** The mean accepted gap fell from 4.21 to 3.50 s and the
+    critical gap from 5.8 to 5.3 s. [verified] Source: pp. 7–8. The paper does not say which
+    vehicles' gaps were measured once pedestrians crossed on red. [verified] Source: the
+    catalog entry's defects. Shorter gaps could come from crossing between late-moving or
+    turning vehicles. [inference] Nor do they show greater caution, as the authors suggest.
+    [inference] Whether the signal made crossing safer was not measured. [open] No
+    conflicts or crashes were counted. [verified]
+
+    **How far to trust it.** One site, one hour on each side of the change, filmed within
+    weeks of installation. [verified] Source: Data Collection. The paper contradicts itself
+    on whether crossing speed rose or fell, and on which sex accepted larger gaps. [verified]
+    Source: the catalog entry's defects. The direction of the pattern and waiting results is
+    plausible and internally consistent. [inference] Their sizes should not be carried to
+    another junction. [inference] Whether an
+    [exclusive pedestrian phase](../control-scheme/exclusive-pedestrian-phase.yml) would have
+    done better here is [open].
+  basis: real-site
+links:
+  - target: ../control-scheme/fixed-time-signal-control.yml
+    relationship: configures
+    claim_tag: verified
+    source: asaithambi-2016-mangalore-signal-before-after
+  - target: ../demand-profile/weekday-pm-peak.yml
+    relationship: loaded-by
+    claim_tag: verified
+    source: asaithambi-2016-mangalore-signal-before-after
+  - target: ../demand-profile/indian-arterial-mixed-traffic.yml
+    relationship: loaded-by
+    claim_tag: inference
+  - target: ../performance-measure/pedestrian-crossing-time.yml
+    relationship: evaluated-by
+    claim_tag: verified
+    source: asaithambi-2016-mangalore-signal-before-after
+  - target: ../behavior/pedestrian-gap-acceptance.yml
+    relationship: related-to
+    claim_tag: verified
+    source: asaithambi-2016-mangalore-signal-before-after
+  - target: ../model/intend-wait-cross-pedestrian-model.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../human-factor/walking-speed.yml
+    relationship: related-to
+    claim_tag: verified
+    source: asaithambi-2016-mangalore-signal-before-after
+  - target: ../control-scheme/exclusive-pedestrian-phase.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../jurisdiction/india.yml
+    relationship: related-to
+    claim_tag: verified
+    source: asaithambi-2016-mangalore-signal-before-after
+  - target: ../../catalog/asaithambi-2016-mangalore-signal-before-after.md
+    relationship: cites
+  - target: ../scenario.ont.yml
+    relationship: instance-of
