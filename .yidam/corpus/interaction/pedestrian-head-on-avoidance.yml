@@ -39,6 +39,19 @@ description: |
   step off it, is [open]. The study analyses only the size of the lateral distance, not its
   side, so whether walkers favour passing on one side cannot be read from it. [inference]
 
+  **When one of the two is on a bicycle.** In a car-free plaza in Vancouver, 62 head-on
+  meetings between a cyclist and a pedestrian passed at a mean lateral distance of 1.24 m
+  (SD 0.32). [verified] Source:
+  [Alsaleh et al. 2020](../../catalog/alsaleh-2020-cyclist-pedestrian-shared-space.md)
+  pp. 17–18. The authors set that against 0.75 m between two opposing pedestrians in an
+  earlier Vancouver study, the same figure as here. [verified] Evasive action began about
+  6.4 m apart, cyclists slowed by about a fifth, and pedestrians kept their speed. [verified]
+  Source: pp. 17–18, Table 5. Cyclists swerved when the plaza was quiet, and pedestrians
+  stepped aside when it was crowded. [verified] Source: p. 17, Table 4. So a bicycle in the
+  stream adds about half a metre to the width a meeting takes. [inference] See
+  [cyclist coming up behind a pedestrian](cyclist-overtaking-pedestrian-in-shared-space.yml)
+  for the same-direction case.
+
   **For models.** The authors reproduce the pass with a social-force-like interaction that
   deflects each walker's intended path, plus a short-range contact-avoidance force.
   [verified] Source: p. 14. Their model matched the measured passing distances, the speed
@@ -67,6 +80,12 @@ links:
     relationship: related-to
     claim_tag: verified
     source: corbetta-2018-pedestrian-pairwise-avoidance
+  - target: cyclist-overtaking-pedestrian-in-shared-space.yml
+    relationship: related-to
+    claim_tag: verified
+    source: alsaleh-2020-cyclist-pedestrian-shared-space
+  - target: ../../catalog/alsaleh-2020-cyclist-pedestrian-shared-space.md
+    relationship: cites
   - target: ../../catalog/corbetta-2018-pedestrian-pairwise-avoidance.md
     relationship: cites
   - target: ../interaction.ont.yml

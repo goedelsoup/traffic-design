@@ -1,0 +1,70 @@
+class: interaction
+label: Cyclist coming up behind a pedestrian in a shared space
+description: |
+  A cyclist catches up with a pedestrian walking the same way where neither has a lane of
+  their own. The cyclist either slows and follows or swerves and overtakes. [verified] Source:
+  [Alsaleh et al. 2020](../../catalog/alsaleh-2020-cyclist-pedestrian-shared-space.md)
+  pp. 12–13. The pedestrian usually does nothing, and "in some cases, they were not even
+  aware of the following cyclist". [verified] Source: p. 14. So the cyclist resolves it
+  alone, and the pedestrian's safety rests on the cyclist's choice. [inference]
+
+  **Where it was measured.** At Robson Square, a car-free plaza in Vancouver, 18 hours of
+  daylight video in August and September 2016 gave 208 cyclist–pedestrian interactions. Of
+  these, 105 were same-direction: 65 following and 40 overtaking. [verified] Source: pp. 8,
+  11, 14–15.
+
+  **What decides it.** The two factors were room to the side and how crowded it was.
+  [verified] Source: pp. 12–13. Cyclists who overtook had on average 3.53 m of lateral space
+  at 0.25 people per m². Cyclists who followed had 1.28 m at 0.52 per m². [verified] Source:
+  Table 2. A logit model gave the chance of overtaking as rising with space and falling with
+  density, both at p < 0.01. [verified] Source: Table 1. So below about 1.3 m of spare width,
+  or at about one person per 2 m², a cyclist mostly follows. [inference] The model's intercept
+  was not significant, and the study sampled one plaza, so the coefficients should not be
+  carried to other sites. [inference]
+
+  **Following.** Cyclists began to slow about 4.5 m behind the pedestrian (SD 1.3), at about
+  0.8 m/s², and settled at about 2.4 m behind (SD 0.5). [verified] Their speed fell from
+  3.12 to 1.85 m/s while the pedestrian kept walking at about 1.7 m/s. [verified] Source:
+  p. 14, Table 3. A cyclist at 1.85 m/s is close to walking pace, so in a crowd the cyclist
+  is in effect a pedestrian on wheels. [inference]
+
+  **Overtaking.** The swerve began about 3.0 m behind (SD 1.65) and came with acceleration of
+  about 0.9 m/s². [verified] The closest lateral gap while passing averaged 1.23 m (SD 0.25).
+  [verified] Cycling speed rose from 2.30 to 3.14 m/s. [verified] Source: pp. 15–16, Table 3.
+  So the pass is made at speed, close and from behind a person who may not know the cyclist
+  is there. [inference] On a footway, an e-scooter overtaking at 3.0 m width left more time
+  than a head-on meeting, yet pedestrians felt no more comfortable. [verified] Source: see
+  [e-scooter passing a pedestrian](e-scooter-pedestrian-sidewalk-passing.yml). Whether the
+  same holds for cyclists in a plaza is [open].
+
+  **For design.** In a [shared-space street](../facility/shared-space-street.yml) or plaza,
+  the width left clear of furniture and seating decides which strategy cyclists can use.
+  [inference] Where clear width is narrow, cyclists slow to near walking pace. [inference]
+  Where it is wide and the space quiet, they overtake faster and closer. [inference] No
+  crash or injury outcome was measured, so which is safer is [open]. The data are one site,
+  in daylight and in summer. [verified] Source: p. 8.
+properties:
+  interaction_type: passing
+  is_conflict: depends
+links:
+  - target: ../facility/shared-space-street.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../road-user-type/cyclist.yml
+    relationship: related-to
+    claim_tag: verified
+    source: alsaleh-2020-cyclist-pedestrian-shared-space
+  - target: ../road-user-type/pedestrian.yml
+    relationship: related-to
+    claim_tag: verified
+    source: alsaleh-2020-cyclist-pedestrian-shared-space
+  - target: e-scooter-pedestrian-sidewalk-passing.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: pedestrian-head-on-avoidance.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/alsaleh-2020-cyclist-pedestrian-shared-space.md
+    relationship: cites
+  - target: ../interaction.ont.yml
+    relationship: instance-of
