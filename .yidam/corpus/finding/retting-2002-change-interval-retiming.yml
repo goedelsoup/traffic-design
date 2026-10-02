@@ -12,7 +12,11 @@ description: |
   neither change is significant. [verified] Source:
   [Retting, Chapline and Williams](../../catalog/retting-chapline-williams-2002.md).
   The intervention changed yellow and all-red together; most sites already had 3 to 4 s of
-  yellow, and the computed values ranged from 2.6 to 5.4 s. The study cannot assign the effect
+  yellow, and the computed values ranged from 2.6 to 5.4 s. Under the same inputs on a level
+  approach, those yellows correspond to about 22 and 60 mph (35 and 97 km/h), and the shortest
+  is below the 3 s floor that the 2009 MUTCD later gave as guidance. [inference] Source:
+  [the clearance-interval calculator](../../computed/clearance-interval.yml). Which speed the formula was given is not
+  recorded here. [open] The study cannot assign the effect
   to the Type I dilemma zone specifically. [inference] No reduction in rear-end crashes fits
   [driver indecision at yellow](../mechanism/driver-indecision-at-yellow.yml), which a longer
   interval does not remove. [inference]

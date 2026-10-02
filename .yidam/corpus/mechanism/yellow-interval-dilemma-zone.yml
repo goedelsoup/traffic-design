@@ -5,7 +5,10 @@ description: |
   time a driver needs either to stop at a tolerable deceleration or to clear the intersection,
   there is a band of approach positions from which neither is possible. [verified] Source:
   [Gazis, Herman and Maradudin 1960](../../catalog/gazis-herman-maradudin-1960.md).
-  Lengthening the yellow to the kinematic minimum removes this zone. [verified] It does not
+  Lengthening the yellow to the kinematic minimum removes this zone. [verified] Its size
+  follows from the same kinematics. With ITE's 1.0 s and 10 ft/s² and an all-red that covers
+  the crossing, a yellow held at 3 s leaves a band about 9 m long at 35 mph, 26 m at 45 mph and
+  37 m at 50 mph. [inference] Source: [the clearance-interval calculator](../../computed/clearance-interval.yml). It does not
   remove the separate band in which drivers differ in their choice; that is
   [driver indecision at yellow](driver-indecision-at-yellow.yml), the Type II zone. [verified]
   Source: [NCHRP Report 731](../../catalog/nchrp-731.md).

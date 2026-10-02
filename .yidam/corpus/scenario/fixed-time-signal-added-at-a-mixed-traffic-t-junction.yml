@@ -41,7 +41,9 @@ properties:
     Indian design guidance. [verified] Source: Table 2, Conclusions. A slower crossing with
     traffic held is what a pedestrian not hurried by vehicles would do. [inference] A
     15th-percentile speed of 0.52 m/s would take about 29 s to cross the 15 m approach.
-    [inference] So where a pedestrian phase is later added, timing it to 1.2 m/s would leave
+    [inference] At the 1.2 m/s of the Indian guidance it would take 12.5 s, and at the
+    before-signal 15th percentile of 0.73 m/s 20.5 s. [inference] Source:
+    [the ped-crossing-time calculator](../../computed/ped-crossing-time.yml). So where a pedestrian phase is later added, timing it to 1.2 m/s would leave
     many of these crossers short. [inference] See [walking speed](../human-factor/walking-speed.yml).
 
     **Gaps: an unclear signal.** The mean accepted gap fell from 4.21 to 3.50 s and the
