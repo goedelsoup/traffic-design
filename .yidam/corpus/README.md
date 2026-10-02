@@ -139,7 +139,7 @@ Sorted by: kind, then alphabetically.
 | [circulatory-roadway.yml](design-element/circulatory-roadway.yml) | design-element | Roundabout circulatory roadway | 2 | 1v / 2i / 0o | — | 17 |
 | [corner-curb.yml](design-element/corner-curb.yml) | design-element | Corner kerb return | 3 | 0v / 2i / 0o | — | 16 |
 | [cycle-path-chicane.yml](design-element/cycle-path-chicane.yml) | design-element | Cycle-path chicane (kerb extension and serpentine curve) | 7 | 12v / 6i / 3o | — | 66 |
-| [cycle-track.yml](design-element/cycle-track.yml) | design-element | Cycle track | 9 | 11v / 6i / 2o | 1v / 0i / 0o | 68 |
+| [cycle-track.yml](design-element/cycle-track.yml) | design-element | Cycle track | 11 | 13v / 7i / 2o | 2v / 0i / 0o | 82 |
 | [egress-stair.yml](design-element/egress-stair.yml) | design-element | Egress stair | 4 | 4v / 4i / 1o | — | 31 |
 | [footway.yml](design-element/footway.yml) | design-element | Footway (sidewalk) | 10 | 8v / 6i / 0o | — | 63 |
 | [marked-crosswalk.yml](design-element/marked-crosswalk.yml) | design-element | Marked crosswalk | 6 | 9v / 5i / 0o | — | 50 |
@@ -532,9 +532,10 @@ Sorted by: kind, then alphabetically.
 | [motorized-three-wheeler.yml](vehicle-type/motorized-three-wheeler.yml) | vehicle-type | Motorized three-wheeler (auto-rickshaw, tuk-tuk) | 10 | 10v / 4i / 2o | 4v / 3i / 0o | 68 |
 | [motorized-two-wheeler.yml](vehicle-type/motorized-two-wheeler.yml) | vehicle-type | Motorized two-wheeler (motorcycle, scooter, moped) | 5 | 6v / 5i / 3o | 1v / 0i / 0o | 42 |
 | [passenger-car.yml](vehicle-type/passenger-car.yml) | vehicle-type | Passenger car | 6 | 3v / 4i / 0o | 0v / 1i / 0o | 40 |
-| [pedelec.yml](vehicle-type/pedelec.yml) | vehicle-type | Pedelec (pedal-assist e-bike) | 3 | 1v / 5i / 1o | — | 23 |
+| [pedelec.yml](vehicle-type/pedelec.yml) | vehicle-type | Pedelec (pedal-assist e-bike) | 5 | 3v / 5i / 1o | 1v / 0i / 0o | 33 |
 | [school-bus.yml](vehicle-type/school-bus.yml) | vehicle-type | School bus | 6 | 13v / 10i / 2o | — | 59 |
 | [sidewalk-service-robot.yml](vehicle-type/sidewalk-service-robot.yml) | vehicle-type | Sidewalk service robot | 8 | 12v / 6i / 1o | — | 61 |
+| [speed-pedelec.yml](vehicle-type/speed-pedelec.yml) | vehicle-type | Speed pedelec (pedal assistance to 45 km/h) | 8 | 13v / 4i / 3o | 4v / 2i / 0o | 75 |
 | [sport-utility-vehicle.yml](vehicle-type/sport-utility-vehicle.yml) | vehicle-type | Sport utility vehicle | 7 | 10v / 3i / 2o | 0v / 1i / 0o | 55 |
 | [taxi-or-private-hire-car.yml](vehicle-type/taxi-or-private-hire-car.yml) | vehicle-type | Taxi or private hire car | 8 | 8v / 14i / 1o | — | 62 |
 | [tractor-semitrailer.yml](vehicle-type/tractor-semitrailer.yml) | vehicle-type | Tractor-semitrailer (combination truck) | 8 | 13v / 8i / 1o | 1v / 1i / 0o | 69 |
