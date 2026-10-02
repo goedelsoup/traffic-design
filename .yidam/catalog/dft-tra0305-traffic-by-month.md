@@ -53,6 +53,35 @@ Columns "Other Vehicles: Motorcycles" and "Cars and Taxis", January to December.
 
 For all motor vehicles on all roads the same rows run from 86 in January to 106.1 in June.
 
+## 2021 to 2025, other vehicle types, June to September
+
+Columns "Cars and Taxis", "Light Commercial Vehicles", "Heavy Goods Vehicles", "Other
+Vehicles: Buses and Coaches" and "All Motor Vehicles", for June, July, August and September,
+read in a second pass.
+
+| Road | Month | Cars and taxis | LCV | HGV | Buses and coaches | All motor vehicles |
+|---|---|---:|---:|---:|---:|---:|
+| All road | Jun | 105.9 | 105 | 105 | 106.9 | 106.1 |
+| All road | Jul | 104.9 | 103.4 | 103.9 | 103.4 | 104.9 |
+| All road | Aug | 104.7 | 100.9 | 100.2 | 95.6 | 103.9 |
+| All road | Sep | 104.9 | 105.2 | 104.7 | 105.3 | 105.1 |
+| Motorway | Jun | 107.4 | 105.7 | 104.4 | 111.6 | 106.8 |
+| Motorway | Jul | 109.5 | 106.4 | 103.9 | 111.5 | 108.3 |
+| Motorway | Aug | 115 | 107.1 | 100 | 104.1 | 111.8 |
+| Motorway | Sep | 106.5 | 106.8 | 104.6 | 106.3 | 106.4 |
+| Rural road | Jun | 106.6 | 105 | 105.7 | 110.3 | 106.6 |
+| Rural road | Jul | 105.6 | 103.8 | 104.5 | 105.3 | 105.5 |
+| Rural road | Aug | 106 | 102.2 | 101.1 | 92.1 | 105.3 |
+| Rural road | Sep | 105.2 | 105.4 | 105 | 107.4 | 105.4 |
+| Urban road | Jun | 104.4 | 104.4 | 105.4 | 104.3 | 104.8 |
+| Urban road | Jul | 101.7 | 100.6 | 102.5 | 101.4 | 101.9 |
+| Urban road | Aug | 97.7 | 94.1 | 97.5 | 96.5 | 97.5 |
+| Urban road | Sep | 103.7 | 103.7 | 103.6 | 103.9 | 103.8 |
+
+Motorway cars and taxis in the remaining months: Jan 79.1, Feb 88.6, Mar 91.5, Apr 99.9, May
+103.3, Oct 104, Nov 98.7, Dec 95.8. Urban all motor vehicles: Jan 90.1, Feb 95.7, Mar 100.4,
+Apr 100.2, May 103.3, Oct 102.8, Nov 103.5, Dec 96.
+
 ## Defects noticed
 
 - **Indices only.** No vehicle-kilometres are given here, so the table shows the shape of the
