@@ -300,6 +300,7 @@ Sorted by: kind, then alphabetically.
 | [crowd-turbulence.yml](flow-phenomenon/crowd-turbulence.yml) | flow-phenomenon | Crowd turbulence | 3 | 12v / 4i / 1o | 0v / 1i / 0o | 42 |
 | [faster-is-slower-at-exit.yml](flow-phenomenon/faster-is-slower-at-exit.yml) | flow-phenomenon | Faster-is-slower at an exit | 5 | 8v / 3i / 1o | 0v / 2i / 0o | 42 |
 | [free-flow-speed-distribution.yml](flow-phenomenon/free-flow-speed-distribution.yml) | flow-phenomenon | Free-flow speed distribution on a street | 2 | 0v / 2i / 1o | — | 17 |
+| [multichannel-bicycle-queue.yml](flow-phenomenon/multichannel-bicycle-queue.yml) | flow-phenomenon | Multichannel bicycle queue | 9 | 15v / 9i / 2o | 1v / 6i / 0o | 82 |
 | [opposite-direction-rubbernecking-slowdown.yml](flow-phenomenon/opposite-direction-rubbernecking-slowdown.yml) | flow-phenomenon | Rubbernecking slowdown in the opposite direction | 4 | 12v / 6i / 3o | 0v / 2i / 0o | 57 |
 | [pedestrian-counterflow-lanes.yml](flow-phenomenon/pedestrian-counterflow-lanes.yml) | flow-phenomenon | Lane formation and capacity loss in pedestrian counterflow | 5 | 15v / 7i / 3o | 0v / 1i / 0o | 70 |
 | [pedestrian-merge-congestion.yml](flow-phenomenon/pedestrian-merge-congestion.yml) | flow-phenomenon | Congestion before a pedestrian merge | 4 | 11v / 7i / 2o | 0v / 1i / 0o | 53 |
@@ -308,7 +309,7 @@ Sorted by: kind, then alphabetically.
 | [platoon-dispersion.yml](flow-phenomenon/platoon-dispersion.yml) | flow-phenomenon | Platoon dispersion between signals | 6 | 8v / 4i / 2o | 0v / 3i / 0o | 48 |
 | [platoon-oscillation-growth.yml](flow-phenomenon/platoon-oscillation-growth.yml) | flow-phenomenon | Growth of speed oscillations along a platoon | 8 | 10v / 7i / 1o | — | 69 |
 | [roundabout-entry-queue.yml](flow-phenomenon/roundabout-entry-queue.yml) | flow-phenomenon | Roundabout entry queue | 5 | 3v / 1i / 0o | — | 28 |
-| [signal-queue-discharge.yml](flow-phenomenon/signal-queue-discharge.yml) | flow-phenomenon | Queue discharge at a signal | 5 | 17v / 7i / 1o | 0v / 1i / 0o | 62 |
+| [signal-queue-discharge.yml](flow-phenomenon/signal-queue-discharge.yml) | flow-phenomenon | Queue discharge at a signal | 7 | 19v / 8i / 1o | 0v / 2i / 0o | 76 |
 | [single-file-bicycle-flow-breakdown.yml](flow-phenomenon/single-file-bicycle-flow-breakdown.yml) | flow-phenomenon | Single-file bicycle flow breakdown | 4 | 6v / 11i / 3o | 0v / 1i / 0o | 61 |
 | [stair-bottleneck-flow.yml](flow-phenomenon/stair-bottleneck-flow.yml) | flow-phenomenon | Bottleneck flow at an egress stair | 4 | 2v / 4i / 2o | — | 29 |
 | [stop-and-go-wave.yml](flow-phenomenon/stop-and-go-wave.yml) | flow-phenomenon | Stop-and-go wave (phantom jam) | 9 | 14v / 6i / 2o | — | 78 |

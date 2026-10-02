@@ -1,0 +1,82 @@
+class: flow-phenomenon
+label: Multichannel bicycle queue
+description: |
+  Cyclists waiting at a red signal do not keep to one file. Arrivals stop beside the queue as
+  well as behind it, forming informal side-by-side channels, and merge back into one line as
+  they leave on green. [verified] Source:
+  [Kucharski et al. 2019](../../catalog/kucharski-2019-multichannel-bicycle-queueing.md) §1.
+  No rider chooses the queue's shape. It comes from each arrival's choice of where to stop.
+  [inference] It is the queue-side counterpart of the
+  [lateral position](../behavior/cyclist-lateral-position.yml) a cyclist takes when riding.
+  [inference]
+
+  **What was seen.** The study filmed about 50 queues, 160 cyclists, at one signal on a 3 m
+  wide two-way cycleway in Krakow. Up to three channels formed and filled the width.
+  [verified] Source: §1; §3. Two waiting cyclists stood one behind the other in 70% of
+  queues. With more than three, a single file held in only 10%. [verified] Source: §4.1. The
+  fourth arrival usually opened a second channel: 13 of 15 riders arriving at a file of three
+  did so. [verified] Source: §4.3. The shape still varied: four riders formed one, two or three
+  channels. [verified] Source: §4.1.
+
+  **Shorter and quicker.** Within a channel each further cyclist added about 1.6 m. Across
+  the whole queue the average was about 1.1 m per cyclist. [verified] Source: §4.4; §4.5.
+  Five cyclists stood in 2.5 m in one multichannel queue, against 6.5 m in a single file.
+  [verified] Source: §5. In a channel, each cyclist started on average 0.6 s after the one
+  ahead. [verified] A single file of five took 16 s to clear the crossing, a three-channel
+  queue of five 12 s, of which crossing itself took about 9 s. [verified] Source: §4.6; §4.7.
+  The single-file figure is one queue. [verified] Source: the catalog entry's defects. Order
+  was not kept. Almost 75% of riders in the second and third channels left ahead of someone
+  who had arrived earlier. [verified] Source: §4.8. The authors' first-channel shares rest on
+  a table that seems to repeat rows from another. [inference] Source: the catalog entry.
+
+  **Against car queues.** A [queue of cars at a signal](signal-queue-discharge.yml) has one
+  file per lane, so its length and clearing time grow with the count in that lane. A bicycle
+  queue's grow with the count in its longest channel. [inference] So width, not only length,
+  sets how many cyclists a waiting area holds and how fast it clears. [inference] The authors
+  recommend "extra widths" at the approach for this reason. [verified] Source: §5. A
+  [cycle track](../design-element/cycle-track.yml) that narrows at the signal would remove the
+  effect. [inference] Where riders cannot pass at all, the
+  [single-file breakdown](single-file-bicycle-flow-breakdown.yml) applies instead. [inference]
+
+  **With an early release.** On the study's mean figures, the first rider in a file starts
+  between about 0.8 and 1.5 s after green and each following one about 0.6 s later. [verified] Source:
+  §4.6. So the fifth in a single file would start at about 3.2 to 3.9 s. [inference] A
+  [cycle early release](../control-scheme/cycle-early-release.yml) of 4 s would have barely set
+  that rider moving, while a three-channel queue would have most riders away. [inference] Whether
+  the channels form the same way in a [bicycle box](../design-element/bicycle-box.yml) across a
+  traffic lane is [open].
+
+  **Limits.** It is a pilot: one site, one direction, the morning peak, and queues of at most
+  seven. No significance tests are reported. [verified] Source: §1.1; §5. The observed queues
+  all cleared in one green of about 17 s. [verified] Source: §3. Whether the pattern holds for
+  long queues, other widths, or left-hand traffic is [open].
+properties:
+  scale: microscopic
+  medium: cyclist
+links:
+  - target: ../behavior/cyclist-lateral-position.yml
+    relationship: emerges-from
+    claim_tag: inference
+  - target: signal-queue-discharge.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: single-file-bicycle-flow-breakdown.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../design-element/cycle-track.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../control-scheme/cycle-early-release.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../design-element/bicycle-box.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../road-user-type/cyclist.yml
+    relationship: related-to
+    claim_tag: verified
+    source: kucharski-2019-multichannel-bicycle-queueing
+  - target: ../../catalog/kucharski-2019-multichannel-bicycle-queueing.md
+    relationship: cites
+  - target: ../flow-phenomenon.ont.yml
+    relationship: instance-of
