@@ -65,8 +65,9 @@ verb   = "compute"
 # Replaces impact-energy; see .yidam/decisions/capabilities-review.yml.
 [capability.impact-speed]
 kind   = "calculator"
-reads  = [".yidam/corpus/human-factor/**", ".yidam/corpus/finding/**"]
-writes = [".yidam/computed/**"]
+run    = ["python3", ".yidam/capabilities/impact-speed.py"]
+reads  = [".yidam/capabilities/impact-speed.py", ".yidam/corpus/human-factor/pedestrian-impact-tolerance.yml", ".yidam/corpus/human-factor/perception-reaction-time.yml", ".yidam/corpus/finding/tefft-impact-speed-fatality-risk.yml", ".yidam/corpus/performance-measure/impact-speed.yml", ".yidam/corpus/scenario/school-zone-camera-crossing.yml", ".yidam/corpus/scenario/greenway-trail-crossing-of-a-35-mph-street.yml", ".yidam/corpus/design-standard/manual-for-streets-stopping-sight-distance.yml", ".yidam/corpus/design-standard/aashto-green-book-stopping-sight-distance.yml"]
+writes = [".yidam/computed/impact-speed.yml"]
 verb   = "compute"
 
 # Egress time = load / (specific flow × effective width) at the governing bottleneck.
