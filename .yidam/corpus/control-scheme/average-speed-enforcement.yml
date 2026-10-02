@@ -1,0 +1,88 @@
+class: control-scheme
+label: Average speed enforcement
+description: |
+  A speed limit enforced over a length of road, not at a point. Cameras at the start and end of
+  a section read each number plate. The system divides "the certified and known distance
+  between two camera sites by the time taken for the vehicle to travel between those two
+  sites". [verified] Source:
+  [Soole et al. 2013](../../catalog/soole-2013-average-speed-enforcement-review.md) §1. It is
+  also called point-to-point enforcement or section control. [verified] It differs from
+  [spot cameras](automated-speed-enforcement.yml) in what a driver can do to avoid a fine.
+  At a spot camera, slowing near the camera is enough. On a section, the whole length must be
+  driven at or below the limit on average. [inference]
+
+  **What it does to speeds.** The review reports that mean and 85th percentile speeds fall "by
+  up to a third, with speeds typically reduced to at or below the posted speed limit".
+  [verified] Offence rates are "typically reported to be less than 1%". [verified] Source:
+  §3.1. The spread of speeds narrows. [verified] Some cases from the review's Table 1:
+  - On an enforced 70 mph motorway section, 60% of vehicles fell within a 5 mph range. A
+    similar unenforced stretch needed a 15 mph range to hold the same share.
+  - Through motorway roadworks, the gap between the 95th percentile and the average fell from
+    16 mph to 6 mph.
+  - On an 80 km/h section of the A56 at Naples, the mean fell from 80.8 to 71.7 km/h in the week
+    after installation.
+  [verified] Source: Table 1. A narrower spread is what the
+  [velocity standard deviation](../performance-measure/velocity-standard-deviation.yml)
+  measures, and it bears on [car following](../behavior/car-following.yml) as well as on
+  crashes. [inference] Against spot cameras, one English evaluation found fixed cameras
+  cut speeds most near the camera itself. Average speed cameras did more against drivers
+  exceeding the limit by over 15 mph. [verified] Source: §3.6. The review says the
+  braking and speeding-up around spot cameras harms traffic flow, and that section control
+  "largely" removes it. [verified] Source: §3.3. That is the point-versus-length
+  difference above, seen in the traffic stream. [inference]
+
+  **What it does to crashes.** The reported falls are large. On the A77 in Scotland, five
+  years before against five after, crashes fell from 296 to 221 and fatalities from 14 to 7.
+  [verified] The manufacturer's British evaluations report falls of 33% to 85% in killed or
+  serious injury crashes. [verified] Source: Table 2; §3.2. But the review warns that "comparison/control
+  sites have not been employed in any evaluations" and significance is "typically not
+  performed". [verified] Source: §2. Sites are often chosen after a run of crashes.
+  [verified] Source: §4. So part of each fall would have happened anyway. [inference] On the
+  Dutch A13 the cameras arrived with a cut from 100 to 80 km/h, and the share due to
+  enforcement "could not be reliably determined". [verified] Source: §3.2. How much of the
+  crash reductions belongs to section control alone is [open].
+
+  **Where it stops.** The review finds "limited evidence that the approach influences speeding
+  behaviour or reduces crashes outside the immediate vicinity of the enforced section".
+  [verified] In one British survey, 18% of drivers said it led them to keep to the limit on
+  roads without it. [verified] Source: §4; §3.4. So section control trades a point effect
+  for a length effect. It does not create a network-wide one. [inference] The review's
+  abstract claims fewer halo effects, a tension noted in the catalog entry. [verified]
+  The authors add that it "should not represent a long-term alternative to addressing
+  underlying road design or maintenance deficiencies". [verified] Source: §4.
+
+  **Where it is used.** England has run over 200 temporary systems in major roadworks,
+  besides dozens of permanent sites. [verified] Source: §1.1. That fits the [active work zone](../context/active-work-zone.yml), where a lowered
+  limit must hold over a long length. [inference] The design choices are section length, the
+  tolerance and which vehicles the cameras can read. [inference] Forward-facing cameras "cannot detect
+  motorcycles" where those carry no front plate. [verified] Source: §1. No source held here
+  compares section lengths or tolerances. [open]
+properties:
+  control_type: speed-limit
+  right_of_way: |
+    The scheme does not assign right of way. It caps the average speed of every vehicle over
+    a defined section and fines averages above the limit plus a tolerance. [inference]
+links:
+  - target: ../control-device/speed-limit-sign.yml
+    relationship: communicated-by
+  - target: automated-speed-enforcement.yml
+    relationship: related-to
+    claim_tag: verified
+    source: soole-2013-average-speed-enforcement-review
+  - target: ../behavior/speed-choice.yml
+    relationship: related-to
+    claim_tag: verified
+    source: soole-2013-average-speed-enforcement-review
+  - target: ../performance-measure/velocity-standard-deviation.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../behavior/car-following.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../context/active-work-zone.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/soole-2013-average-speed-enforcement-review.md
+    relationship: cites
+  - target: ../control-scheme.ont.yml
+    relationship: instance-of

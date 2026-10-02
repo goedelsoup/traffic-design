@@ -38,6 +38,12 @@ description: |
   Table 2. That points to a local effect around a mobile unit, not a zone-wide one.
   [inference] The unit was signed, not hidden, and it was not fixed. [verified] Source: §3.
   So the result need not carry over to New York's fixed cameras. [inference]
+  Enforcing over a length instead of at a point is
+  [average speed enforcement](average-speed-enforcement.yml). Its evaluations report speeds
+  held at or below the limit along the enforced section. [verified] They find "limited
+  evidence" of any effect beyond it. [verified] Source:
+  [Soole et al. 2013](../../catalog/soole-2013-average-speed-enforcement-review.md) §3.1, §4.
+  So both kinds of camera seem to act where they enforce and little further. [inference]
   Plates that are false, obscured or stolen escape it. A 2024 city audit estimated
   "$108 million in lost revenue" from this in the prior year. [verified] Source: Discussion.
 properties:
@@ -52,6 +58,12 @@ links:
   - target: ../../catalog/stagoff-belfort-2025.md
     relationship: cites
   - target: ../../catalog/mathew-2022-work-zone-speed-enforcement.md
+    relationship: cites
+  - target: average-speed-enforcement.yml
+    relationship: related-to
+    claim_tag: verified
+    source: soole-2013-average-speed-enforcement-review
+  - target: ../../catalog/soole-2013-average-speed-enforcement-review.md
     relationship: cites
   - target: ../control-scheme.ont.yml
     relationship: instance-of
