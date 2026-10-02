@@ -1,0 +1,63 @@
+class: road-user-type
+label: Runner
+description: |
+  A person running for exercise or sport along streets and roads. [inference] In law and in
+  crash data they are pedestrians, but they move faster, for longer, on chosen routes, often
+  at dawn or dusk and on rural roads without footways. [inference] "national statistics do
+  not distinguish between runners and other pedestrians". [verified] Source:
+  [Shore et al. 2022](../../catalog/shore-2022-high-school-runners-pedestrian-crashes.md),
+  Discussion. So how often runners are struck, and where, cannot be read from crash records.
+  [inference]
+
+  **What a case series shows.** A US surveillance centre for catastrophic sport injuries found
+  8 crashes in 2011–2020 in which a vehicle struck school runners in training. 11 athletes
+  were involved and 9 were killed. [verified] 6 of the 8 crashes were in rural areas, and 5
+  in the afternoon or early evening. [verified] In one, an intoxicated driver took a pickup
+  onto the sidewalk and struck four runners preparing to run. [verified] Source: Results.
+  The cases were found mostly through news reports and only catastrophic injuries were
+  counted, so there is no rate and the high death share is built in. [inference] Where the
+  others were struck is not consistently reported. [verified] Source: catalog defects.
+
+  **What runners say they want.** In an online survey of 1,228 self-selected road runners,
+  mostly recruited through North American running media, 72.9% ran on asphalt or paved
+  surfaces often or always. [inference] That is 689 often and 206 always. [verified] Source:
+  [Schuurman et al. 2021](../../catalog/schuurman-2021-road-runner-preferences.md) Table A1.
+  Distracted or aggressive drivers were the leading safety concern. [verified] The share is
+  61.0% in the text and 73.9% in the appendix table. [verified] Source: §3.3 and Table A1.
+  Women named fear of other people more often than men, and distracted drivers less often.
+  [verified] Their write-in answers asked for continuous routes, quiet, lighting, and clear
+  pedestrian routes and crossings. [verified] Source: §3.2. The authors conclude "we cannot
+  just apply the same principles of walkability and hope it works for runners too".
+  [verified] Source: §4. A route with "few intersections to disrupt the continuity of the run"
+  is what a runner asks for, where a walker may need crossings often. [inference]
+
+  **For a design.** Runners use rural roads and run in low light, the same settings where a
+  [pedestrian walking along the carriageway](../behavior/walking-direction-along-carriageway.yml)
+  who is struck is most likely to die. [inference] A continuous, lit [footway](../design-element/footway.yml)
+  or path away from the carriageway serves them, and matches what they say they want.
+  [inference] Whether running facing traffic, or reflective clothing, reduces runners'
+  crashes is advised but untested for runners. [open]
+properties:
+  protection: unprotected
+links:
+  - target: ../road-user-type/pedestrian.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../behavior/walking-direction-along-carriageway.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../design-element/footway.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../context/darkness.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../facility/two-lane-rural-road.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/shore-2022-high-school-runners-pedestrian-crashes.md
+    relationship: cites
+  - target: ../../catalog/schuurman-2021-road-runner-preferences.md
+    relationship: cites
+  - target: ../road-user-type.ont.yml
+    relationship: instance-of
