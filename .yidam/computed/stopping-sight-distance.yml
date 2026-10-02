@@ -6,7 +6,8 @@ method:
     Manual for Streets 1.5 s and 4.41 m/s²; DMRB (Design Bulletin 32) 2 s and 2.45 m/s²;
     Highway Code 0.67 s and 6.57 m/s²; AASHTO 2018 2.5 s and 11.2 ft/s² (3.41 m/s²).
     The MfS bonnet allowance adds 2.4 m. The MUTCD 2009 Table 2C-4 stop case uses
-    2.5 s and 11.2 ft/s², less 180 ft of legibility. Level road, no grade term.
+    2.5 s and 11.2 ft/s², less 180 ft of legibility; the 11th edition Rev. 1 Table 2C-3
+    stop case uses the same inputs with no legibility subtracted. Level road, no grade term.
     The envelope spans MfS up to 60 km/h (its stated scope), DMRB and AASHTO, over
     20–120 km/h; the Highway Code's figures are not a design standard and are left out.
     A check agrees when the computed figure is within the tolerance named on its row,
@@ -136,6 +137,51 @@ checks:
     difference: -14.8
     tolerance: 15.0
     agrees: true
+  - node: "design-parameter/advance-warning-sign-distance"
+    claim: "MUTCD 11th edition Rev. 1 Table 2C-3, stop case: 115 ft at 20 mph"
+    stated: 115
+    computed: 111.7
+    unit: "ft"
+    difference: -3.3
+    tolerance: 5.0
+    agrees: true
+    note: "full stopping sight distance with no legibility distance subtracted; the listed values sit 3 to 5 ft above it, which fits AASHTO rounding up to the next 5 ft"
+  - node: "design-parameter/advance-warning-sign-distance"
+    claim: "MUTCD 11th edition Rev. 1 Table 2C-3, stop case: 250 ft at 35 mph"
+    stated: 250
+    computed: 246.0
+    unit: "ft"
+    difference: -4.0
+    tolerance: 5.0
+    agrees: true
+    note: "full stopping sight distance with no legibility distance subtracted; the listed values sit 3 to 5 ft above it, which fits AASHTO rounding up to the next 5 ft"
+  - node: "design-parameter/advance-warning-sign-distance"
+    claim: "MUTCD 11th edition Rev. 1 Table 2C-3, stop case: 570 ft at 60 mph"
+    stated: 570
+    computed: 565.7
+    unit: "ft"
+    difference: -4.3
+    tolerance: 5.0
+    agrees: true
+    note: "full stopping sight distance with no legibility distance subtracted; the listed values sit 3 to 5 ft above it, which fits AASHTO rounding up to the next 5 ft"
+  - node: "design-parameter/advance-warning-sign-distance"
+    claim: "MUTCD 11th edition Rev. 1 Table 2C-3, stop case: 820 ft at 75 mph"
+    stated: 820
+    computed: 815.2
+    unit: "ft"
+    difference: -4.8
+    tolerance: 5.0
+    agrees: true
+    note: "full stopping sight distance with no legibility distance subtracted; the listed values sit 3 to 5 ft above it, which fits AASHTO rounding up to the next 5 ft"
+  - node: "design-parameter/advance-warning-sign-distance"
+    claim: "MUTCD 11th edition Rev. 1 Table 2C-3, stop case: 1010 ft at 85 mph"
+    stated: 1010
+    computed: 1005.5
+    unit: "ft"
+    difference: -4.5
+    tolerance: 5.0
+    agrees: true
+    note: "full stopping sight distance with no legibility distance subtracted; the listed values sit 3 to 5 ft above it, which fits AASHTO rounding up to the next 5 ft"
 by_speed:
   - speed_kmh: 20
     mfs_m: 11.8

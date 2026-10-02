@@ -68,7 +68,7 @@ Sorted by: kind, then alphabetically.
 | [snow-and-ice-on-footways.yml](context/snow-and-ice-on-footways.yml) | context | Snow and ice on footways | 5 | 10v / 5i / 3o | 1v / 0i / 0o | 52 |
 | [traffic-signal-outage.yml](context/traffic-signal-outage.yml) | context | Traffic signal outage | 11 | 9v / 8i / 3o | 0v / 2i / 0o | 66 |
 | [wet-surface.yml](context/wet-surface.yml) | context | Wet riding surface | 5 | 6v / 1i / 2o | — | 35 |
-| [accessible-pedestrian-signal.yml](control-device/accessible-pedestrian-signal.yml) | control-device | Accessible pedestrian signal | 5 | 11v / 4i / 2o | 0v / 1i / 0o | 56 |
+| [accessible-pedestrian-signal.yml](control-device/accessible-pedestrian-signal.yml) | control-device | Accessible pedestrian signal | 6 | 20v / 5i / 1o | 0v / 1i / 0o | 87 |
 | [advanced-stop-line-for-two-wheelers.yml](control-device/advanced-stop-line-for-two-wheelers.yml) | control-device | Advanced stop line for motorized two-wheelers | 6 | 8v / 6i / 3o | 0v / 1i / 0o | 57 |
 | [belisha-beacon.yml](control-device/belisha-beacon.yml) | control-device | Belisha beacon (flashing yellow globe at a Zebra crossing) | 7 | 8v / 8i / 1o | 0v / 1i / 0o | 58 |
 | [blister-tactile-paving.yml](control-device/blister-tactile-paving.yml) | control-device | Blister tactile paving | 4 | 9v / 5i / 2o | 0v / 1i / 0o | 55 |
@@ -158,7 +158,7 @@ Sorted by: kind, then alphabetically.
 | [street-lighting.yml](design-element/street-lighting.yml) | design-element | Street lighting | 4 | 7v / 6i / 1o | 0v / 1i / 0o | 40 |
 | [streetcar-track.yml](design-element/streetcar-track.yml) | design-element | Streetcar or train track in the riding surface | 3 | 4v / 2i / 0o | — | 28 |
 | [travel-lane.yml](design-element/travel-lane.yml) | design-element | Travel lane | 3 | 0v / 2i / 0o | — | 16 |
-| [advance-warning-sign-distance.yml](design-parameter/advance-warning-sign-distance.yml) | design-parameter | Advance warning sign placement distance | 4 | 5v / 7i / 1o | 0v / 1i / 0o | 44 |
+| [advance-warning-sign-distance.yml](design-parameter/advance-warning-sign-distance.yml) | design-parameter | Advance warning sign placement distance | 5 | 6v / 10i / 1o | 0v / 1i / 0o | 56 |
 | [advanced-stop-line-depth.yml](design-parameter/advanced-stop-line-depth.yml) | design-parameter | Advanced stop line depth | 7 | 9v / 5i / 2o | 3v / 1i / 0o | 60 |
 | [calming-device-spacing.yml](design-parameter/calming-device-spacing.yml) | design-parameter | Calming device spacing | 7 | 5v / 0i / 0o | — | 38 |
 | [carriageway-width.yml](design-parameter/carriageway-width.yml) | design-parameter | Carriageway width | 5 | 6v / 6i / 1o | 0v / 1i / 0o | 42 |
@@ -187,9 +187,9 @@ Sorted by: kind, then alphabetically.
 | [ltn-1-20-cycle-track-buffer-separation.yml](design-standard/ltn-1-20-cycle-track-buffer-separation.yml) | design-standard | LTN 1/20 separation between a cycle track and the carriageway, by speed limit | 12 | 7v / 6i / 2o | 2v / 0i / 0o | 70 |
 | [ltn-1-20-cycle-track-width.yml](design-standard/ltn-1-20-cycle-track-width.yml) | design-standard | LTN 1/20 cycle lane and track widths | 6 | 9v / 4i / 1o | 2v / 1i / 0o | 51 |
 | [manual-for-streets-stopping-sight-distance.yml](design-standard/manual-for-streets-stopping-sight-distance.yml) | design-standard | Manual for Streets stopping sight distance | 5 | 5v / 1i / 1o | — | 39 |
-| [mutcd-2009-advance-warning-sign-placement.yml](design-standard/mutcd-2009-advance-warning-sign-placement.yml) | design-standard | MUTCD 2009 — advance placement of warning signs (Table 2C-4) | 5 | 6v / 1i / 1o | 2v / 0i / 0o | 37 |
+| [mutcd-2009-advance-warning-sign-placement.yml](design-standard/mutcd-2009-advance-warning-sign-placement.yml) | design-standard | MUTCD 2009 — advance placement of warning signs (Table 2C-4) | 6 | 12v / 3i / 0o | 2v / 0i / 0o | 57 |
 | [mutcd-2009-marked-crosswalk-at-uncontrolled-location.yml](design-standard/mutcd-2009-marked-crosswalk-at-uncontrolled-location.yml) | design-standard | MUTCD 2009 — when a marked crosswalk alone should not be installed at an uncontrolled location | 6 | 14v / 6i / 0o | — | 73 |
-| [mutcd-2009-multi-way-stop.yml](design-standard/mutcd-2009-multi-way-stop.yml) | design-standard | MUTCD 2009 multi-way stop criteria | 4 | 6v / 1i / 2o | — | 35 |
+| [mutcd-2009-multi-way-stop.yml](design-standard/mutcd-2009-multi-way-stop.yml) | design-standard | MUTCD 2009 multi-way stop criteria | 5 | 15v / 2i / 1o | — | 60 |
 | [mutcd-2009-no-turn-on-red.yml](design-standard/mutcd-2009-no-turn-on-red.yml) | design-standard | MUTCD 2009 turn-on-red rule and No Turn on Red sign conditions | 6 | 11v / 7i / 2o | — | 57 |
 | [mutcd-2009-pedestrian-hybrid-beacon.yml](design-standard/mutcd-2009-pedestrian-hybrid-beacon.yml) | design-standard | MUTCD 2009 pedestrian hybrid beacon | 8 | 19v / 3i / 1o | 0v / 1i / 0o | 80 |
 | [mutcd-2009-pedestrian-volume-signal-warrant.yml](design-standard/mutcd-2009-pedestrian-volume-signal-warrant.yml) | design-standard | MUTCD 2009 pedestrian volume signal warrant (Warrant 4) | 7 | 22v / 6i / 0o | 1v / 0i / 0o | 81 |

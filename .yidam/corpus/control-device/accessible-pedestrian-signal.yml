@@ -18,8 +18,10 @@ description: |
   At pretimed signals a pushbutton may be used to activate the accessible indication.
   [verified] Source: §4E.09 ¶09. Locator tones must be switched off while a signal flashes,
   but not at a [pedestrian hybrid beacon](../control-scheme/pedestrian-actuated-red-indication.yml)
-  that pedestrians bring out of dark mode. [verified] Source: §4E.12 ¶05. So the manual
-  expects the device at such beacons, though it does not say so directly. [inference]
+  that pedestrians bring out of dark mode. [verified] Source: §4E.12 ¶05. The 2009 text
+  implies the device is used at such beacons without saying so. [inference] The 11th edition
+  names the pedestrian hybrid beacon in that rule. [verified] Source:
+  [MUTCD 11th edition with Revision 1](../../catalog/mutcd-11th-r1-2025.md) §4K.04 ¶06.
   The rules make the device say which crossing it serves. Where two devices stand at least
   10 ft apart, the walk indication is a percussive tone of 8–10 ticks per second with a
   dominant component at 880 Hz. Closer than that, or on one pole, it must be a speech message
@@ -37,8 +39,35 @@ description: |
   ¶21. The device reports the signal, not the traffic, so a vehicle turning on red or failing
   to yield remains the pedestrian's problem. [inference]
   The manual cites no evaluation of the device. Whether it raises crossing success or reduces
-  conflicts for blind pedestrians is [open] in this corpus. These rules are the 2009 edition's.
-  Whether the 11th edition changed the numbers is [open].
+  conflicts for blind pedestrians is [open] in this corpus.
+
+  **The current edition.** These rules are now Chapter 4K of the 11th edition with Revision 1,
+  on pages unchanged since 2023. The numbers carry over: [verified] Source:
+  [MUTCD 11th edition with Revision 1](../../catalog/mutcd-11th-r1-2025.md) §§4K.02–4K.05,
+  pp. 732–735.
+  - the 10 ft separation;
+  - 8–10 ticks per second at 880 Hz;
+  - at most 5 dBA above ambient, up to 100 dBA;
+  - locator tones audible at 6–12 ft;
+  - a press of one second or more;
+  - beaconing at crosswalks longer than 70 ft.
+
+  It adds:
+  - **Locator tones** last 0.15 s or less and repeat every second. They may stay off until
+    passive detection finds someone within 12 ft. [verified] Source: §4K.04 ¶04–05.
+  - **Push buttons closer than 10 ft** each carry a speech walk message and a speech push button
+    information message. [verified] Source: §4K.02 ¶03.
+  - **Medians** get a detector of their own where clearance reaches only the median. [verified]
+    Source: §4K.02 ¶04.
+  - **Hours** may not be limited by time of day under steady operation. [verified] Source:
+    §4K.01 ¶08.
+  - **Resting in walk** limits the walk tone to the first 7 s. [verified] Source: §4K.03 ¶06.
+  - **Phasing.** Leading pedestrian intervals and exclusive pedestrian phases are now named among
+    the phasing that makes a site hard to cross. [verified] Source: §4K.01 ¶03D. That supports
+    the leading-interval reasoning above. [inference]
+
+  The chapter says "Research indicates" a rapid percussive tone is unambiguous, but cites no
+  study. [verified] Source: §4K.03 ¶01.
 properties:
   device_kind: signal
   modality: multimodal
@@ -51,6 +80,8 @@ links:
     relationship: communicates
     claim_tag: inference
   - target: ../../catalog/mutcd-2009.md
+    relationship: cites
+  - target: ../../catalog/mutcd-11th-r1-2025.md
     relationship: cites
   - target: ../control-device.ont.yml
     relationship: instance-of

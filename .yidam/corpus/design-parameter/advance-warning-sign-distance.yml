@@ -27,6 +27,16 @@ description: |
   search for a gap, not only a brake. [inference] The manual also warns that a sign placed too
   far ahead may be forgotten, "especially in urban areas", but gives no upper distance.
   [verified] Source: Section 2C.05 ¶03. How much drivers forget with distance is [open].
+  The current edition, the 11th with Revision 1, keeps the lane-change values. It drops the
+  legibility subtraction from the stop case, which now lists 115 ft at 20 mph, 250 ft at
+  35 mph, 570 ft at 60 mph and 820 ft at 75 mph. [verified] Source:
+  [MUTCD 11th edition with Revision 1](../../catalog/mutcd-11th-r1-2025.md) Table 2C-3 and
+  note 3. Each is the full stopping sight distance rounded up to the next 5 ft. [inference]
+  Source: [the stopping-sight-distance calculator](../../computed/stopping-sight-distance.yml).
+  The 2009 stop sign could be read just as the last chance to respond and stop arrived. The
+  current one stands far enough out to be read about 180 ft before that point, so it adds a
+  margin rather than spending one. [inference] In metres, that is about 76 m at 56 km/h and
+  174 m at 97 km/h. [inference]
 properties:
   unit: m
   quantity_kind: length
@@ -39,6 +49,8 @@ links:
     relationship: related-to
     claim_tag: inference
   - target: ../../catalog/mutcd-2009.md
+    relationship: cites
+  - target: ../../catalog/mutcd-11th-r1-2025.md
     relationship: cites
   - target: ../design-parameter.ont.yml
     relationship: instance-of
