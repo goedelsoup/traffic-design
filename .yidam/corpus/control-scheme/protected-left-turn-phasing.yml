@@ -44,8 +44,16 @@ description: |
   §4F.08 ¶03 C. For areas with many older drivers, the manual offers protected-only phasing
   as an option. [verified] Source: §4F.02 ¶03. One thesis survey found that 52% of drivers did
   not expect the red clearance before the flashing arrow. [verified] Source:
-  [Tainter 2018](../../catalog/tainter-2018-fya-all-red-clearance-thesis.md) p. 62. How the
-  display choice changes crashes is [open] here.
+  [Tainter 2018](../../catalog/tainter-2018-fya-all-red-clearance-thesis.md) p. 62.
+  **What the display does to crashes.** With the phasing kept protected/permissive, showing
+  the permissive turn as a flashing yellow arrow instead of a circular green cut left-turn
+  crashes to 0.746 of expected (SE 0.047) at 136 four-leg junctions. Turning a protected phase
+  into an arrow-signalled protected/permissive one raised them to 1.551 (SE 0.219) at 18.
+  [verified] Source: [FHWA-HRT-19-036](../../catalog/fhwa-hrt-19-036.md) Tables 38 and 42.
+  So the display helps within a permissive period, and giving up protection costs more than
+  the display gains. [inference] That second result is the reverse of adding protection, and
+  it points the same way as the vehicle–vehicle injury factor above. [inference] Neither
+  study counts pedestrian crashes by display. [verified] Source: the two catalog entries.
 
   **For a design.** The evidence favours protection for turning-vehicle crashes and leaves its
   effect on pedestrians unsettled. [inference] Compare the
@@ -84,6 +92,8 @@ links:
   - target: ../../catalog/mutcd-11th-2023.md
     relationship: cites
   - target: ../../catalog/tainter-2018-fya-all-red-clearance-thesis.md
+    relationship: cites
+  - target: ../../catalog/fhwa-hrt-19-036.md
     relationship: cites
   - target: ../control-scheme.ont.yml
     relationship: instance-of
