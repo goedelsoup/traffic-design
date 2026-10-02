@@ -1,0 +1,44 @@
+format_version: 2
+step: ped-crossing-time
+kind: calculator
+verb: compute
+run:
+- python3
+- .yidam/capabilities/ped-crossing-time.py
+input_state: 9a5ccb0ba8b7c39f03f6f89d338114f03eb8f62645aad1e7caa7f7aeb8f248c1
+input:
+  commit: 94f862d5648ada34ada8f41d08775ffc442b38d0
+  manifest_sha256: 523688a29b89cd7cd1168431a37469e71a7c33c58d349fe43853a686559252ff
+  config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
+  reads:
+  - .yidam/capabilities/ped-crossing-time.py
+  - .yidam/corpus/design-parameter/pedestrian-change-interval.yml
+  - .yidam/corpus/design-parameter/walk-interval-duration.yml
+  - .yidam/corpus/design-parameter/crossing-width.yml
+  - .yidam/corpus/design-standard/tsm-6-pedestrian-clearance-period.yml
+  - .yidam/corpus/design-standard/mutcd-pedestrian-walking-speed.yml
+  - .yidam/corpus/human-factor/walking-speed.yml
+  - .yidam/corpus/scenario/fixed-time-signal-added-at-a-mixed-traffic-t-junction.yml
+  files:
+  - path: .yidam/capabilities/ped-crossing-time.py
+    sha256: 022b74fa148a8b51d3df4be5d320d73a19e595829ac583d8fc9889653e403e6b
+  - path: .yidam/corpus/design-parameter/crossing-width.yml
+    sha256: 9835eb6a3a01ced441e1a48158941b6ebf50d11563feb59471fd4b10d1a5830b
+  - path: .yidam/corpus/design-parameter/pedestrian-change-interval.yml
+    sha256: 884d2b645a52d3bf2397e2032ab6b646fe02c55ad8c1489c2a0f570b15a17d9a
+  - path: .yidam/corpus/design-parameter/walk-interval-duration.yml
+    sha256: ffba3677ac4c0fc8e3ae96852937658a7ae61a40886dff14cfb69bf9a97c2e62
+  - path: .yidam/corpus/design-standard/mutcd-pedestrian-walking-speed.yml
+    sha256: cfc962c05bc495bcd27a4d5085765ec1cbf212c4a83b719b9ec1e8a980df17a4
+  - path: .yidam/corpus/design-standard/tsm-6-pedestrian-clearance-period.yml
+    sha256: 8fb1e7d977cc9d625267f34b80372708aeb1c0fc616df7b99570f213f10ca461
+  - path: .yidam/corpus/human-factor/walking-speed.yml
+    sha256: b1bef201e38599e89404ccadc4f2fb1231f5e9cc1813e55df2a1a3887491673d
+  - path: .yidam/corpus/scenario/fixed-time-signal-added-at-a-mixed-traffic-t-junction.yml
+    sha256: 562c004bc8fd58c83e3bee6c33d72e255c74d319dfd194a3afa60eade9335634
+  resolved_graph_sha256: 6f98bedb0d9896f310378b79acdadfdad44799bca0ce824edeae22b82d8097dc
+writes:
+- .yidam/computed/ped-crossing-time.yml
+outputs:
+- path: .yidam/computed/ped-crossing-time.yml
+  sha256: c88a45cd4ebbe55c4dcdf0ccefa14aec7441f2a9719ebb29d9c46974bd693236
