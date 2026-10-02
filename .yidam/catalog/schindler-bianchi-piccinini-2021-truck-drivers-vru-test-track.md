@@ -5,8 +5,8 @@ type: paper
 obtained: true
 retrieved: 2026-10-01
 location:
-  - kind: doi
-    value: 10.1016/j.aap.2021.106289
+  - kind: identifier
+    value: doi:10.1016/j.aap.2021.106289
     description: publisher DOI (the publisher site is not used)
   - kind: url
     value: https://research.chalmers.se/publication/525546/file/525546_Fulltext.pdf

@@ -5,8 +5,8 @@ type: paper
 obtained: true
 retrieved: 2026-10-01
 location:
-  - kind: doi
-    value: 10.1007/s00484-023-02567-4
+  - kind: identifier
+    value: doi:10.1007/s00484-023-02567-4
     description: "International Journal of Biometeorology 68(1): 17–31, published online 4 November 2023"
   - kind: url
     value: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10752918/fullTextXML

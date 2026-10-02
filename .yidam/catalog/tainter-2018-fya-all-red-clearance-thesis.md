@@ -5,8 +5,8 @@ type: report
 obtained: true
 retrieved: 2026-10-01
 location:
-  - kind: doi
-    value: 10.7275/11942603
+  - kind: identifier
+    value: doi:10.7275/11942603
     description: ScholarWorks@UMass Amherst DOI
   - kind: url
     value: https://scholarworks.umass.edu/bitstreams/9f8f8579-4b13-4d95-bac1-d715a9690f19/download

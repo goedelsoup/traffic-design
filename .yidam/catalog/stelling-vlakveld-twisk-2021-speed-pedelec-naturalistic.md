@@ -5,8 +5,8 @@ type: paper
 obtained: true
 retrieved: 2026-10-01
 location:
-  - kind: doi
-    value: 10.1016/j.aap.2021.106239
+  - kind: identifier
+    value: doi:10.1016/j.aap.2021.106239
     description: publisher DOI (the publisher site is not used)
   - kind: url
     value: https://eprints.qut.edu.au/213611/1/AAAP_D_21_00120_accepted_artikel_agnieszka.pdf

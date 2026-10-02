@@ -8,8 +8,8 @@ location:
   - kind: url
     value: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5858726/fullTextXML
     description: Europe PMC full-text XML of the NIH author manuscript (NIHMS926676), CC BY 4.0, as read
-  - kind: doi
-    value: 10.3390/safety2040026
+  - kind: identifier
+    value: doi:10.3390/safety2040026
     description: publisher DOI
 ---
 

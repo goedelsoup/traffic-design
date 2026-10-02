@@ -5,8 +5,8 @@ type: paper
 obtained: true
 retrieved: 2026-10-01
 location:
-  - kind: doi
-    value: 10.1038/s41598-025-00145-9
+  - kind: identifier
+    value: doi:10.1038/s41598-025-00145-9
     description: Scientific Reports 15, 18341 (2025)
   - kind: url
     value: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12106683/fullTextXML

@@ -5,8 +5,8 @@ type: paper
 obtained: true
 retrieved: 2026-10-01
 location:
-  - kind: doi
-    value: 10.1038/s41598-019-51539-5
+  - kind: identifier
+    value: doi:10.1038/s41598-019-51539-5
     description: Scientific Reports 9, 16283 (2019)
   - kind: url
     value: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6841661/fullTextXML

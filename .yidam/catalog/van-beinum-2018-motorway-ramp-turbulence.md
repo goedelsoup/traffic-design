@@ -5,8 +5,8 @@ type: paper
 obtained: true
 retrieved: 2026-10-01
 location:
-  - kind: doi
-    value: 10.1016/j.trc.2018.05.018
+  - kind: identifier
+    value: doi:10.1016/j.trc.2018.05.018
     description: publisher DOI (not read; the publisher site is not used)
   - kind: url
     value: https://repository.tudelft.nl/record/uuid:d6aeb8b4-e514-47f3-99dc-c8bd28b97c0c

@@ -5,10 +5,10 @@ type: paper
 obtained: true
 retrieved: 2026-10-01
 location:
-  - kind: doi
-    value: 10.1371/journal.pone.0336040
-  - kind: pmc
-    value: PMC12674577
+  - kind: identifier
+    value: doi:10.1371/journal.pone.0336040
+  - kind: identifier
+    value: pmc:PMC12674577
     description: full text read via Europe PMC fullTextXML, including Tables 1–8; CC BY 4.0
 ---
 

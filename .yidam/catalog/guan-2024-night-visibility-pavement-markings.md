@@ -5,10 +5,10 @@ type: paper
 obtained: true
 retrieved: 2026-10-01
 location:
-  - kind: doi
-    value: 10.1016/j.heliyon.2024.e36533
-  - kind: pmc
-    value: PMC11388683
+  - kind: identifier
+    value: doi:10.1016/j.heliyon.2024.e36533
+  - kind: identifier
+    value: pmc:PMC11388683
     description: full text read via Europe PMC fullTextXML, including Tables 1–5 and equation (1); CC BY-NC-ND 4.0
 ---
 

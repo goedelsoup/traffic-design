@@ -5,10 +5,10 @@ type: paper
 obtained: true
 retrieved: 2026-10-01
 location:
-  - kind: doi
-    value: 10.7717/peerj.16206
-  - kind: pmc
-    value: PMC10588700
+  - kind: identifier
+    value: doi:10.7717/peerj.16206
+  - kind: identifier
+    value: pmc:PMC10588700
     description: full text read via Europe PMC fullTextXML, including Tables 1–3; CC BY 4.0
 ---
 

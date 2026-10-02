@@ -5,8 +5,8 @@ type: paper
 obtained: true
 retrieved: 2026-10-01
 location:
-  - kind: doi
-    value: 10.1007/s40890-016-0018-5
+  - kind: identifier
+    value: doi:10.1007/s40890-016-0018-5
     description: publisher DOI
   - kind: url
     value: https://link.springer.com/content/pdf/10.1007/s40890-016-0018-5.pdf

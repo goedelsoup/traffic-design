@@ -5,10 +5,10 @@ type: paper
 obtained: true
 retrieved: 2026-10-01
 location:
-  - kind: doi
-    value: 10.1167/tvst.8.5.14
-  - kind: pmc
-    value: PMC6753881
+  - kind: identifier
+    value: doi:10.1167/tvst.8.5.14
+  - kind: identifier
+    value: pmc:PMC6753881
     description: full text read via Europe PMC fullTextXML (CC BY-NC-ND 4.0)
 ---
 
