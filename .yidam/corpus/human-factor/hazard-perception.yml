@@ -26,8 +26,15 @@ description: |
   An [older driver](../road-user-type/older-driver.yml) with glaucoma is the case this bears
   on most. [inference] The test is not a crash measure: the
   clips were dimmer than daylight, the screen narrower than the windscreen, and no crashes
-  were recorded in the sample. [verified] Source: Discussion. Whether a faster hazard
-  response lowers crashes in older drivers, and whether training holds on the road, is
+  were recorded in the sample. [verified] Source: Discussion.
+  On the road the same group shows a matching deficit. In a masked on-road test, 75 older
+  drivers with glaucoma needed an instructor to intervene 0.83 times per drive against 0.43
+  for controls, and the excess was in critical errors of observation. [verified] Source:
+  [Wood et al. 2016](../../catalog/wood-2016-glaucoma-on-road-driving.md) Results; Table 3.
+  That is consistent with the slower laboratory response carrying over to traffic, though the
+  two studies tested different drivers and neither measured both. [inference] See
+  [glaucomatous visual field loss](glaucomatous-visual-field-loss.yml). Whether a faster
+  hazard response lowers crashes in older drivers, and whether training holds on the road, is
   [open].
 properties:
   factor_kind: cognitive
@@ -42,5 +49,10 @@ links:
     relationship: related-to
   - target: disability-glare.yml
     relationship: related-to
+  - target: glaucomatous-visual-field-loss.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/wood-2016-glaucoma-on-road-driving.md
+    relationship: cites
   - target: ../human-factor.ont.yml
     relationship: instance-of

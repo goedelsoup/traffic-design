@@ -1,0 +1,69 @@
+class: human-factor
+label: Glaucomatous visual field loss in drivers
+description: |
+  Glaucoma damages the optic nerve and takes away parts of the visual field, usually starting
+  away from the centre, while central acuity can stay near normal. [inference] A driver can
+  therefore pass an acuity check and still miss things to the side. [inference] It is measured
+  by perimetry, as the mean deviation (MD) in dB from normal sensitivity, where more negative is
+  worse. [inference] One licensing rule asks for "binocular visual fields with a horizontal
+  extent of at least 110°". [verified] Source:
+  [Wood et al. 2016](../../catalog/wood-2016-glaucoma-on-road-driving.md) Methods.
+
+  **On the road.** 75 drivers aged 65 and over with mild to moderate glaucoma and 70
+  age-matched controls drove a 19.4 km city and suburban route in a dual-brake car, scored by
+  assessors who did not know who had glaucoma. [verified] Source: Methods; Results. The
+  glaucoma group's MD averaged −1.21 dB in the better eye and −7.75 dB in the worse. [verified]
+  Source: Table 1. They were rated less safe, 5.17 against 5.79 on a 10-point scale, and erred
+  at 16% of locations against 14%. [verified] They needed an instructor to brake or steer for
+  them 0.83 times per drive against 0.43, a rate ratio of 2.06 (95% CI 1.17–3.62). [verified]
+  Critical errors of observation were raised; those of vehicle control, lane discipline and
+  speed were not. [verified] Source: Results; Table 3. The safety rating and error rate were
+  significant only after adjustment for cognition, grip strength and health. [verified] Source:
+  Table 3.
+
+  **Where the errors fell.** At traffic light situations the glaucoma group erred at 13.53% of
+  locations against 9.41%, and at give-way situations 24.12% against 20.97%. [verified] By
+  behaviour, they erred more in lane position, approach and observation. [verified] Merging and
+  blind-spot error rates were high in both groups and did not differ. [verified] Source:
+  Table 4. So the deficit shows where a driver must take in traffic from several directions at
+  a junction, not in keeping speed. [inference] That fits the far-peripheral field loss that
+  raised crash rates in a naturalistic study of older drivers; see
+  [older driver](../road-user-type/older-driver.yml). [inference]
+
+  **What the drivers think.** The groups reported similar crashes in the previous five years,
+  19% against 23%, and no one in either group rated their own driving as poor. [verified] More
+  difficulty was reported only in rain and at night. [verified] Source: Table 2; Results. So a
+  driver's own report is a poor guide to this deficit. [inference] Not every driver with
+  glaucoma made these errors, and the authors suggest some compensate by scanning more or
+  slowing down; eye movements were not recorded. [verified] Source: Discussion.
+
+  **For a design.** A junction that brings conflicting traffic nearer the driver's line of
+  sight, or controls it by signal so that fewer streams must be judged at once, asks less of
+  the peripheral field. [inference] But the signalised situations were where the glaucoma group
+  erred most, so a signal alone does not remove the demand. [inference] Which junction layouts
+  narrow the gap is [open]: the study scored situations by type, not by geometry. How the
+  on-road errors translate into crashes is also [open], since the study counted errors and not
+  crashes. See [hazard perception](hazard-perception.yml) for the slower response to
+  developing conflicts in the laboratory, and
+  [driver head scanning at intersections](../behavior/driver-scanning-at-intersections.yml).
+properties:
+  factor_kind: perceptual
+  unit: dB
+links:
+  - target: ../road-user-type/older-driver.yml
+    relationship: constrains
+    claim_tag: verified
+    source: wood-2016-glaucoma-on-road-driving
+  - target: ../behavior/driver-scanning-at-intersections.yml
+    relationship: constrains
+    claim_tag: inference
+  - target: hazard-perception.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../facility/four-leg-signalized-intersection.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/wood-2016-glaucoma-on-road-driving.md
+    relationship: cites
+  - target: ../human-factor.ont.yml
+    relationship: instance-of
