@@ -59,8 +59,44 @@ description: |
   measure perception. [inference] The separated alternative is a
   [cycle track](../design-element/cycle-track.yml).
 
-  Whether the marking changes where riders sit in the lane, how close drivers pass, or crash
-  rates is [open] in this corpus.
+  **Positions and passing, three US cities.** An FHWA before-after study measured riders and
+  drivers on three streets. [verified] Source: [FHWA-HRT-10-041](../../catalog/fhwa-hrt-10-041.md) pp. 22–75.
+  - **Cambridge, MA, beside parallel parking, marking 10 ft from the curb.** With no rider
+    present, drivers moved from 80.9 to 95.0 inches from parked cars (p < 0.001). [verified]
+    Source: Table 10, p. 25. With a car following, riders moved from 40.1 to 42.3 inches from
+    parked cars (p 0.025), and the share within 40 inches fell from 58.2% to 41.0%
+    (p < 0.001). [verified] Source: Table 8, p. 22. The gain was inbound only, and with no car
+    following, rider spacing did not change (45.8 to 45.0 inches, p 0.553). [verified] Passing
+    distance did not change: 68.2 to 68.5 inches (p 0.838). [verified] Source: Table 9, p. 24.
+    "Some 94 percent of bicyclists rode over the sharrows." [verified] Source: p. 73.
+  - **Chapel Hill, NC, wide outside lane, no parking, 3–4% grade.** Drivers moved from 70.5 to
+    77.0 inches from the curb (p < 0.001). [verified] Source: Table 24, p. 47. Riders did not
+    move out: 40.1 to 37.7 inches from the curb overall (p 0.165), and downhill riders moved
+    closer (47.1 to 42.5, p 0.049). [verified] Source: Table 22, p. 45. Downhill passing
+    distance fell from 84.7 to 77.7 inches (p 0.012). [verified] Source: Table 23, p. 45.
+  - **Seattle, WA, marking in the centre of a downhill lane.** "only 15 percent of the
+    bicyclists rode over the sharrow". Riding in the lane centre had risen from 27% to 51%
+    when the lane was narrowed, and "after sharrow installation reverted to 25 percent".
+    [verified] Source: p. 75.
+  So the marking moves drivers more reliably than riders. [inference] Riders follow it where it
+  sits in their natural line, as in Cambridge, and do not where it asks for a bolder position,
+  as in Seattle. [inference] Drivers giving more room to parked cars, and passing closer in a
+  wide lane, both fit drivers reading the symbol as where a rider will be. [inference]
+
+  **Sidewalk and wrong-way riding, Chapel Hill.** Sidewalk riding fell from 43.0% of riders to
+  23.0% (p < 0.001), all of it downhill: 38.6% to 9.6%, against 48.0% to 44.9% uphill, not
+  significant. [verified] Wrong-way riding went from 10.8% to 8.3% (p 0.420), and 26 of 28
+  wrong-way riders were on the sidewalk. [verified] Source: [FHWA-HRT-10-041](../../catalog/fhwa-hrt-10-041.md) Tables 25–29, pp. 49–52.
+  The before counts were in July and August and the after counts in term time, near a
+  university, so the riders may not be the same population. [inference] That is the opposite
+  of the Santa Ana result, where sidewalk riding rose. [inference] Neither study had a
+  control street. [verified] Which of the two describes a new installation is [open]. Steep
+  grade looks like a factor: uphill riders, slow beside fast traffic, stayed on the sidewalk.
+  [inference]
+
+  No study read here counts crashes on marked streets, so the crash effect is [open]. The
+  Cambridge marking was 10 ft from the curb, not the manual's 11 ft. [verified] Source:
+  [FHWA-HRT-10-041](../../catalog/fhwa-hrt-10-041.md) p. 22 and the catalog entry's defects.
 properties:
   device_kind: marking
   modality: visual
@@ -80,6 +116,8 @@ links:
   - target: ../road-user-type/cyclist.yml
     relationship: related-to
   - target: ../../catalog/mutcd-2009.md
+    relationship: cites
+  - target: ../../catalog/fhwa-hrt-10-041.md
     relationship: cites
   - target: ../../catalog/sami-2026-sharrows-santa-ana.md
     relationship: cites
