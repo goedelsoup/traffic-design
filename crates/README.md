@@ -36,7 +36,6 @@ something can invoke it, and this column is what tells the two apart.
 | Crate | Capability | Description |
 |---|---|---|
 | [cmf-clearinghouse](cmf-clearinghouse/) | — | Connector stub: FHWA Crash Modification Factors Clearinghouse (cmfclearinghouse.fhwa.dot.gov) |
-| [osm-facility](osm-facility/) | — | Connector stub: OpenStreetMap (Overpass API) |
 | [ped-dynamics-archive](ped-dynamics-archive/) | — | Connector stub: The Jülich Pedestrian Dynamics Data Archive (ped.fz-juelich.de/da) |
 | [trajectory-datasets](trajectory-datasets/) | — | Connector stub: The highD, inD and rounD drone trajectory datasets (levelXdata) |
 <!-- /REGEN -->
