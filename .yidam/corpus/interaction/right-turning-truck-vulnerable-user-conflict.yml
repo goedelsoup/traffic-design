@@ -30,6 +30,19 @@ description: |
   [verified] Source: Tables 2, 4 and 7. Whether separation and slower turns reduce truck
   right-turn harm is therefore [open] on this source, though both fit the mechanism.
   [inference]
+  A test track shows the truck's side of the conflict when the driver does see the other
+  party. Professional drivers turning a tractor-semitrailer near-side with a cyclist target
+  alongside slowed to 3.3 km/h at 9.3 m before the intersection, against 8.0 km/h at 1.3 m
+  with none. [verified] Source:
+  [Schindler & Bianchi Piccinini 2021](../../catalog/schindler-bianchi-piccinini-2021-truck-drivers-vru-test-track.md)
+  Table 1. They did not start braking any earlier, and their speed traces parted only about
+  30 m out. [verified] Source: §3.1. The cyclist was always visible in a mirror there.
+  [verified] Source: §2.3. So once the
+  [heavy truck driver](../road-user-type/heavy-truck-driver.yml) has seen the cyclist, the
+  truck slows sharply, and much of the risk lies in whether the driver sees in time.
+  [inference] That sits beside, not against, the Nanjing link between stop-line speed and
+  severity. [inference] How often a driver misses a cyclist in real
+  traffic is [open] on these two sources.
 properties:
   interaction_type: crossing
   is_conflict: yes
@@ -50,6 +63,12 @@ links:
     claim_tag: verified
     source: zhu-2025-nanjing-right-turn-trucks
   - target: ../../catalog/zhu-2025-nanjing-right-turn-trucks.md
+    relationship: cites
+  - target: ../road-user-type/heavy-truck-driver.yml
+    relationship: related-to
+    claim_tag: verified
+    source: schindler-bianchi-piccinini-2021-truck-drivers-vru-test-track
+  - target: ../../catalog/schindler-bianchi-piccinini-2021-truck-drivers-vru-test-track.md
     relationship: cites
   - target: ../interaction.ont.yml
     relationship: instance-of

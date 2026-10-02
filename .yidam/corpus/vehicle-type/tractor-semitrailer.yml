@@ -50,6 +50,12 @@ properties:
 links:
   - target: ../road-user-type/driver.yml
     relationship: carries
+  - target: ../road-user-type/heavy-truck-driver.yml
+    relationship: carries
+    claim_tag: verified
+    source: schindler-bianchi-piccinini-2021-truck-drivers-vru-test-track
+  - target: ../../catalog/schindler-bianchi-piccinini-2021-truck-drivers-vru-test-track.md
+    relationship: cites
   - target: ../../catalog/nchrp-505.md
     relationship: cites
   - target: ../../catalog/sallam-2026-transverse-rumble-strip-noise.md
