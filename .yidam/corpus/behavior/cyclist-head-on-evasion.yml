@@ -1,0 +1,65 @@
+class: behavior
+label: Cyclist head-on evasion (side and timing of the swerve)
+description: |
+  What two riders on a collision course do to miss each other: which way each swerves, how far,
+  and how early. [inference] On a track with a centre line the answer is mostly settled by the
+  line; on an unmarked path, or when one rider has drifted across, it rests on a shared
+  convention for which side to pass. [inference]
+
+  **The side.** In a Delft experiment, twelve riders were told to ride the middle of a path so
+  that every pair met head-on, and in 48 meetings riders swerved to the right every time but
+  one. [verified] Source:
+  [Yuan et al. 2018](../../catalog/yuan-2018-cyclist-interaction-experiment.md) pp. 836–841.
+  In that one run a rider went left "and collides with the incoming cyclist", who had gone
+  right. [verified] Source: p. 841. So the convention held almost always, and the one failure
+  to share it ended in a collision. [inference] The authors put the right-side preference down
+  to riders from keep-right countries, the keep-right host country and riders copying each
+  other. [verified] Source: p. 841. Where traffic keeps left, the mirror convention would be
+  expected; no source read tests it. [inference]
+
+  **Both move.** "both cyclists deviate from their intended paths; this is a mutual
+  interaction procedure." [verified] Source: p. 841. The authors contrast this with pedestrian
+  meetings where one walker may hold their line. [verified] Source: p. 841, citing an earlier
+  study not read here. For walkers in a station, see
+  [pedestrian head-on avoidance](../interaction/pedestrian-head-on-avoidance.yml).
+
+  **How early and how far.** Riders began to move off their line "when they are around 30 m
+  apart from each other". [verified] Source: p. 843. At the riders' unhindered speeds of about
+  4.5 to 4.8 m/s, two riders close at roughly 9 to 10 m/s, so the swerve began about 3 s before
+  they would have met. [inference] Forward speed did not change significantly; the evasion was
+  sideways only. [verified] Source: p. 843. The largest average sideways shift was "at the order
+  of 1 m" between two men and more than 1 m between two women. [verified] Source: p. 843.
+
+  **What a designer can take from this.** A two-way path where each rider needs about 1 m of
+  sideways room to resolve a head-on meeting is wide enough only if both riders can take that
+  room at once. [inference] A centre line that tells riders where to be before they meet removes
+  the side choice that failed once in 48 trials. [inference] Whether a line also shortens the
+  30 m onset is [open]. The experiment does not state the path's width. [verified] Source: the
+  catalog entry's defects.
+
+  **Limits.** Twelve students on identical bikes, five of them women, with the meeting
+  provoked by instruction; the authors call the results preliminary. [verified] Source:
+  pp. 836–837, 844.
+properties:
+  behavior_kind: spacing
+links:
+  - target: ../road-user-type/cyclist.yml
+    relationship: exhibited-by
+    claim_tag: verified
+    source: yuan-2018-cyclist-interaction-experiment
+  - target: ../maneuver/ride-along-segment.yml
+    relationship: realized-in
+    claim_tag: inference
+  - target: ../interaction/two-way-cycle-track-meeting.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../interaction/pedestrian-head-on-avoidance.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: passing-clearance-choice.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/yuan-2018-cyclist-interaction-experiment.md
+    relationship: cites
+  - target: ../behavior.ont.yml
+    relationship: instance-of
