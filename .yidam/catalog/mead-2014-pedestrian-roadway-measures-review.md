@@ -1,0 +1,58 @@
+---
+name: "Mead, Zegeer and Bushell 2014 — Evaluation of Pedestrian-Related Roadway Measures: A Summary of Available Research"
+description: "FHWA-funded literature summary from the Pedestrian and Bicycle Information Center, April 2014, 126 pages; its signal-timing and scramble sections summarise Zegeer et al.'s cross-sectional study of 1,297 signalised intersections and Chen et al.'s controlled before-and-after study of 37 New York City exclusive-pedestrian-phase sites."
+type: report
+obtained: true
+retrieved: 2026-10-02
+ttl_days: 1825
+location:
+  - kind: url
+    value: https://www.pedbikeinfo.org/downloads/PedestrianLitReview_April2014.pdf
+    description: "Full report PDF, Pedestrian and Bicycle Information Center; pages 63–64 and 71–75 read"
+---
+
+J. Mead, C. Zegeer and M. Bushell, *Evaluation of Pedestrian-Related Roadway Measures: A Summary
+of Available Research*, Pedestrian and Bicycle Information Center for the Federal Highway
+Administration, contract DTFH61-11-H-00024, April 2014. Cited by the page number printed in the
+footer, which matches the PDF page.
+
+## What was read
+
+- **Zegeer et al., p. 63.** Of 1,297 intersections studied, 109 (8.4%) had exclusive timing, 658
+  concurrent, 508 no pedestrian signal. "Exclusive timing produced statistically significant
+  fewer (about half) of the pedestrian crashes as concurrent timing or signals with no
+  pedestrian signals. However, this was only true at locations with pedestrian volumes of more
+  than 1,200 people per day". "Zegeer et al. controlled for the effects of pedestrian volume,
+  traffic volume, intersection geometrics, etc."
+- **Table 16, p. 64.** Adjusted mean pedestrian crashes per year: no pedestrian signal 0.36,
+  concurrent 0.40, exclusive 0.22; turning-vehicle pedestrian crashes 0.13, 0.17 and 0.01. The
+  concurrent-versus-exclusive comparison gives 0.43 against 0.27, and 0.17 against 0.03 for
+  turning crashes, both significant at 0.001.
+- **Israel, pp. 63–64.** 320 signalised intersections in Tel Aviv, Jerusalem and Haifa, 1,310
+  pedestrian crashes: signal timing "had only a slight effect on pedestrian crashes"; exclusive
+  phases had fewer crashes "where vehicle and pedestrian volumes were higher".
+- **Scramble evaluations, pp. 73–74.** The Oakland Chinatown scramble (Bechtel et al. 2004) saw
+  a significant fall in pedestrian–vehicle conflicts and a rise in pedestrian violations, "at
+  least 25 percent" of them "safe-side" crossings. The Calgary pilot (Kattan et al. 2009)
+  "significantly reduced pedestrian/vehicle conflicts, but also led to a decrease in
+  pedestrian compliance".
+- **Chen et al., p. 74.** A "two-group pretest-posttest research design" at 37 New York City
+  sites, five years before and two after, with ANCOVA "to control for potential
+  regression-to-the-mean effects": "the average pedestrian crash rate at the scramble timing
+  intersections decreased by 44 percent, compared to a decrease of 9 percent in the control
+  group". Table 22: treatment 37 sites, −44.44%; control 4,266 sites, −9.10%; adjusted −45%,
+  significant at 0.05.
+
+## Defects
+
+- **Second hand.** None of the primary studies was read. Chen et al. is in *Accident Analysis and
+  Prevention* and Zegeer et al. in *Transportation Research Record* 847, both behind
+  paywalls.
+- **Inconsistent dates and identifiers.** The text dates Zegeer, Opiela and Cynecki to 1985,
+  but the reference list gives TRR 847, 1982. The review gives Chen et al.'s DOI as
+  10.1016/j.aap.2012.05.009; a web search gave a different suffix. Neither was checked.
+- **Exclusive versus scramble.** The review uses "exclusive pedestrian phase" and "scramble"
+  interchangeably for Chen et al.'s sites (pp. 71 and 74), so whether those sites allowed
+  diagonal crossing is not known from this source.
+- **Effects on vehicle crashes not reported.** The review gives no figures for multi-vehicle
+  crashes at the New York sites.
