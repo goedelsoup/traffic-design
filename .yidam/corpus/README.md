@@ -225,7 +225,7 @@ Sorted by: kind, then alphabetically.
 | [basch-2023-bike-lane-obstruction.yml](finding/basch-2023-bike-lane-obstruction.yml) | finding | Basch et al. 2023 — when a parked vehicle or garbage blocked a Manhattan protected bike lane, 88% of riders went round it through the traffic lane | 3 | 6v / 3i / 0o | — | 34 |
 | [bhagavathula-2021-crosswalk-lighting-plateau.yml](finding/bhagavathula-2021-crosswalk-lighting-plateau.yml) | finding | Bhagavathula et al. 2021 — night detection of a crossing mannequin stops improving above about 10 lux vertical at midblock and 14 lux horizontal at intersections, and older drivers detect about 60 m closer | 4 | 7v / 2i / 1o | 0v / 1i / 0o | 42 |
 | [bhuiyan-2023-melbourne-tram-incidents.yml](finding/bhuiyan-2023-melbourne-tram-incidents.yml) | finding | Bhuiyan et al. 2023 — Melbourne riders mostly skid on tram track, but hospitals mostly see wedged wheels | 5 | 9v / 1i / 0o | 0v / 2i / 0o | 41 |
-| [bottleneck-specific-flow-experiments.yml](finding/bottleneck-specific-flow-experiments.yml) | finding | Seyfried et al. — bottleneck flow grows linearly with width | 6 | 11v / 3i / 0o | — | 48 |
+| [bottleneck-specific-flow-experiments.yml](finding/bottleneck-specific-flow-experiments.yml) | finding | Seyfried et al. — bottleneck flow grows linearly with width | 6 | 11v / 3i / 0o | — | 49 |
 | [elvik-bjornskau-2017-sin-meta-analysis.yml](finding/elvik-bjornskau-2017-sin-meta-analysis.yml) | finding | Elvik & Bjørnskau 2017 — accidents rise with about the square root of walking and cycling volume | 4 | 10v / 2i / 0o | 0v / 1i / 1o | 42 |
 | [elvik-goel-2019-sin-meta-analysis.yml](finding/elvik-goel-2019-sin-meta-analysis.yml) | finding | Elvik & Goel 2019 — the safety-in-numbers exponent is near 0.4 but varies widely and unexplained | 4 | 12v / 2i / 0o | 0v / 1i / 1o | 42 |
 | [ewing-1999-hump-spacing-recovery.yml](finding/ewing-1999-hump-spacing-recovery.yml) | finding | Ewing 1999 — speeds between humps rise with spacing but stay below pre-calming levels | 6 | 3v / 3i / 0o | 0v / 1i / 0o | 41 |
@@ -444,7 +444,7 @@ Sorted by: kind, then alphabetically.
 | [intelligent-driver-model.yml](model/intelligent-driver-model.yml) | model | Intelligent Driver Model (IDM) | 8 | 15v / 2i / 1o | 0v / 1i / 0o | 70 |
 | [intend-wait-cross-pedestrian-model.yml](model/intend-wait-cross-pedestrian-model.yml) | model | Intend-Wait-Cross pedestrian crossing model | 8 | 15v / 5i / 1o | 5v / 1i / 0o | 80 |
 | [mobil-lane-changing.yml](model/mobil-lane-changing.yml) | model | MOBIL lane-changing model | 4 | 9v / 3i / 1o | 1v / 0i / 0o | 52 |
-| [nist-tn-1839-stair-exit-flow-correlation.yml](model/nist-tn-1839-stair-exit-flow-correlation.yml) | model | NIST TN 1839 stair exit-flow correlation | 4 | 5v / 1i / 0o | 0v / 1i / 0o | 28 |
+| [nist-tn-1839-stair-exit-flow-correlation.yml](model/nist-tn-1839-stair-exit-flow-correlation.yml) | model | NIST TN 1839 stair exit-flow correlation | 4 | 5v / 2i / 1o | 0v / 1i / 0o | 31 |
 | [optimal-velocity-model.yml](model/optimal-velocity-model.yml) | model | Optimal Velocity Model (OVM) | 8 | 22v / 10i / 1o | — | 80 |
 | [pedestrian-behavioral-heuristics-model.yml](model/pedestrian-behavioral-heuristics-model.yml) | model | Pedestrian behavioural heuristics model | 12 | 21v / 6i / 2o | 5v / 3i / 0o | 105 |
 | [pouw-2024-stair-speed-mixture.yml](model/pouw-2024-stair-speed-mixture.yml) | model | Pouw et al. two-Gaussian stair speed distribution | 6 | 3v / 1i / 1o | 0v / 3i / 0o | 35 |
@@ -516,7 +516,7 @@ Sorted by: kind, then alphabetically.
 | [signalised-crossing-outside-a-hospital.yml](scenario/signalised-crossing-outside-a-hospital.yml) | scenario | A four-lane signalised crossing outside a hospital | 11 | 5v / 15i / 2o | 1v / 0i / 0o | 84 |
 | [signalized-intersection-evening-peak.yml](scenario/signalized-intersection-evening-peak.yml) | scenario | Signalized intersection in the evening peak after dark | 10 | 1v / 3i / 2o | — | 45 |
 | [snowy-commuter-footway.yml](scenario/snowy-commuter-footway.yml) | scenario | A city-centre footway through a Nordic winter | 6 | 10v / 6i / 3o | — | 54 |
-| [station-platform-evacuation.yml](scenario/station-platform-evacuation.yml) | scenario | Station platform evacuation | 9 | 1v / 5i / 2o | — | 47 |
+| [station-platform-evacuation.yml](scenario/station-platform-evacuation.yml) | scenario | Station platform evacuation | 9 | 1v / 7i / 2o | — | 53 |
 | [three-to-one-work-zone-closure-with-many-trucks.yml](scenario/three-to-one-work-zone-closure-with-many-trucks.yml) | scenario | Freeway work zone closing three lanes to one, with 30% trucks, under late merge signing | 10 | 8v / 12i / 2o | 1v / 3i / 0o | 85 |
 | [tractor-turning-off-as-a-motorcyclist-overtakes-its-queue.yml](scenario/tractor-turning-off-as-a-motorcyclist-overtakes-its-queue.yml) | scenario | Tractor turning off a 60 mph rural road as a motorcyclist overtakes its queue | 9 | 9v / 13i / 2o | 0v / 1i / 0o | 75 |
 | [zebra-crossing-on-a-lit-street-after-dark.yml](scenario/zebra-crossing-on-a-lit-street-after-dark.yml) | scenario | Zebra crossing on a lit 20 or 30 mph street, after dark | 9 | 6v / 8i / 1o | — | 58 |
