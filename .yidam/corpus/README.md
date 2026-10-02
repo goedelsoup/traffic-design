@@ -185,6 +185,7 @@ Sorted by: kind, then alphabetically.
 | [sa-dpti-scramble-crossing.yml](design-standard/sa-dpti-scramble-crossing.yml) | design-standard | South Australia DPTI conditions for scramble pedestrian crossings | 5 | 11v / 2i / 1o | — | 47 |
 | [wales-20mph-restricted-roads-default.yml](design-standard/wales-20mph-restricted-roads-default.yml) | design-standard | Wales 20 mph default limit on restricted roads | 5 | 5v / 3i / 1o | 1v / 1i / 0o | 38 |
 | [bus-stop-bypass.yml](facility/bus-stop-bypass.yml) | facility | Bus stop bypass | 10 | 15v / 7i / 1o | — | 69 |
+| [diverging-diamond-interchange.yml](facility/diverging-diamond-interchange.yml) | facility | Diverging diamond interchange | 10 | 18v / 5i / 2o | 2v / 2i / 0o | 78 |
 | [four-leg-signalized-intersection.yml](facility/four-leg-signalized-intersection.yml) | facility | Four-leg signalized intersection | 6 | 0v / 2i / 0o | — | 24 |
 | [freeway-lane-drop.yml](facility/freeway-lane-drop.yml) | facility | Freeway lane drop | 5 | 2v / 4i / 1o | — | 33 |
 | [freeway-weaving-section.yml](facility/freeway-weaving-section.yml) | facility | Freeway weaving section | 6 | 10v / 5i / 1o | — | 51 |
@@ -326,7 +327,7 @@ Sorted by: kind, then alphabetically.
 | [e-scooter-pedestrian-sidewalk-passing.yml](interaction/e-scooter-pedestrian-sidewalk-passing.yml) | interaction | E-scooter passing a pedestrian on a footway | 2 | 11v / 5i / 2o | — | 42 |
 | [emergency-vehicle-right-of-way-conflict.yml](interaction/emergency-vehicle-right-of-way-conflict.yml) | interaction | Emergency vehicle right-of-way conflict | 8 | 7v / 4i / 1o | 0v / 2i / 0o | 50 |
 | [entry-circulating-merge-conflict.yml](interaction/entry-circulating-merge-conflict.yml) | interaction | Entry–circulating merge conflict | 6 | 3v / 2i / 1o | — | 29 |
-| [far-side-turn-opposing-through-conflict.yml](interaction/far-side-turn-opposing-through-conflict.yml) | interaction | Far-side turner meets an oncoming vehicle going straight on | 10 | 10v / 12i / 2o | 1v / 1i / 0o | 80 |
+| [far-side-turn-opposing-through-conflict.yml](interaction/far-side-turn-opposing-through-conflict.yml) | interaction | Far-side turner meets an oncoming vehicle going straight on | 12 | 13v / 14i / 2o | 2v / 1i / 0o | 99 |
 | [lane-change-sideswipe-conflict.yml](interaction/lane-change-sideswipe-conflict.yml) | interaction | Lane changer meets a vehicle going ahead in the target lane | 8 | 10v / 11i / 3o | 1v / 1i / 0o | 75 |
 | [motor-vehicle-overtaking-cyclist.yml](interaction/motor-vehicle-overtaking-cyclist.yml) | interaction | Motor vehicle overtaking a cyclist | 5 | 5v / 2i / 1o | — | 35 |
 | [multiple-threat-conflict.yml](interaction/multiple-threat-conflict.yml) | interaction | Multiple-threat conflict | 6 | 5v / 3i / 1o | 0v / 1i / 0o | 42 |
