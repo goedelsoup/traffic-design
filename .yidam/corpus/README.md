@@ -177,6 +177,7 @@ Sorted by: kind, then alphabetically.
 | [yellow-change-interval.yml](design-parameter/yellow-change-interval.yml) | design-parameter | Yellow change interval | 3 | 2v / 3i / 1o | — | 30 |
 | [aashto-green-book-stopping-sight-distance.yml](design-standard/aashto-green-book-stopping-sight-distance.yml) | design-standard | AASHTO Green Book stopping sight distance | 5 | 2v / 1i / 1o | — | 28 |
 | [adb-volume-2-escape-route-and-exit-width.yml](design-standard/adb-volume-2-escape-route-and-exit-width.yml) | design-standard | Approved Document B, width and number of escape routes and exits | 6 | 11v / 4i / 1o | — | 48 |
+| [austria-stvo-cyclist-passing-distance.yml](design-standard/austria-stvo-cyclist-passing-distance.yml) | design-standard | Austrian minimum distance for overtaking a cyclist (StVO § 15(4)) | 10 | 9v / 4i / 1o | 3v / 2i / 0o | 77 |
 | [inclusive-mobility-2021-dropped-kerb.yml](design-standard/inclusive-mobility-2021-dropped-kerb.yml) | design-standard | Inclusive Mobility dropped kerb | 4 | 6v / 2i / 1o | 0v / 1i / 0o | 35 |
 | [ltn-1-20-cycle-track-buffer-separation.yml](design-standard/ltn-1-20-cycle-track-buffer-separation.yml) | design-standard | LTN 1/20 separation between a cycle track and the carriageway, by speed limit | 12 | 7v / 6i / 2o | 2v / 0i / 0o | 70 |
 | [ltn-1-20-cycle-track-width.yml](design-standard/ltn-1-20-cycle-track-width.yml) | design-standard | LTN 1/20 cycle lane and track widths | 6 | 9v / 4i / 1o | 2v / 1i / 0o | 51 |
@@ -360,6 +361,7 @@ Sorted by: kind, then alphabetically.
 | [two-way-cycle-track-meeting.yml](interaction/two-way-cycle-track-meeting.yml) | interaction | Meeting an oncoming rider on a two-way cycle track | 6 | 9v / 4i / 2o | 0v / 3i / 0o | 53 |
 | [vehicle-meets-pedestrian-crossing-elsewhere.yml](interaction/vehicle-meets-pedestrian-crossing-elsewhere.yml) | interaction | Vehicle meets a pedestrian crossing away from a crossing | 6 | 8v / 11i / 1o | — | 49 |
 | [australia.yml](jurisdiction/australia.yml) | jurisdiction | Australia | 4 | 3v / 1i / 1o | — | 27 |
+| [austria.yml](jurisdiction/austria.yml) | jurisdiction | Austria | 4 | 4v / 2i / 1o | 1v / 0i / 0o | 29 |
 | [canada.yml](jurisdiction/canada.yml) | jurisdiction | Canada | 2 | 2v / 1i / 0o | — | 16 |
 | [china.yml](jurisdiction/china.yml) | jurisdiction | China | 12 | 10v / 2i / 0o | 6v / 0i / 0o | 75 |
 | [england.yml](jurisdiction/england.yml) | jurisdiction | England | 9 | 4v / 4i / 0o | 3v / 0i / 0o | 48 |
@@ -454,7 +456,7 @@ Sorted by: kind, then alphabetically.
 | [impact-speed.yml](performance-measure/impact-speed.yml) | performance-measure | Impact speed | 2 | 0v / 2i / 0o | — | 15 |
 | [intersection-crash-frequency.yml](performance-measure/intersection-crash-frequency.yml) | performance-measure | Intersection crash frequency | 3 | 2v / 2i / 0o | 0v / 1i / 0o | 25 |
 | [lane-throughput.yml](performance-measure/lane-throughput.yml) | performance-measure | Lane throughput (flow rate) | 7 | 6v / 0i / 0o | — | 40 |
-| [lateral-passing-clearance.yml](performance-measure/lateral-passing-clearance.yml) | performance-measure | Lateral passing clearance | 4 | 7v / 6i / 0o | — | 39 |
+| [lateral-passing-clearance.yml](performance-measure/lateral-passing-clearance.yml) | performance-measure | Lateral passing clearance | 6 | 8v / 7i / 0o | 1v / 0i / 0o | 51 |
 | [ninety-fifth-percentile-queue.yml](performance-measure/ninety-fifth-percentile-queue.yml) | performance-measure | 95th-percentile queue | 4 | 3v / 0i / 0o | — | 22 |
 | [operating-speed.yml](performance-measure/operating-speed.yml) | performance-measure | Operating speed (85th-percentile free-flow speed) | 8 | 4v / 4i / 1o | — | 49 |
 | [pedestrian-casualty-rate-per-vehicle-mile.yml](performance-measure/pedestrian-casualty-rate-per-vehicle-mile.yml) | performance-measure | Pedestrian casualty rate per vehicle-mile | 6 | 4v / 11i / 0o | — | 55 |

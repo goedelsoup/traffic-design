@@ -1,0 +1,77 @@
+class: design-standard
+label: Austrian minimum distance for overtaking a cyclist (StVO § 15(4))
+description: |
+  A legal minimum for the lateral gap a motor vehicle leaves when it overtakes a cyclist or
+  scooter rider in Austria. It is 1.5 m in a built-up area and 2 m outside one. Where the
+  overtaking vehicle is going no faster than 30 km/h, the gap "kann der Verkehrssicherheit
+  entsprechend reduziert werden" (may be reduced as road safety allows). [verified] Source:
+  [StVO 1960 § 15](../../catalog/austria-stvo-1960-s15-overtaking.md) § 15(4); the English
+  rendering is made here. It has been in force since 1 October 2022. [verified] Source: RIS
+  version history. It sits on top of an older general rule that every overtaking must keep a
+  lateral distance suited to safety and speed. [verified] Source: § 15(4), first sentence.
+
+  **Against advice elsewhere.** The Highway Code for Great Britain gives a similar figure as
+  guidance. It says "As a guide: leave at least 1.5 metres when overtaking cyclists at speeds
+  of up to 30mph, and give them more space when overtaking at higher speeds". [verified]
+  Source: [Highway Code rules 159–203](../../catalog/dft-highway-code-rules-159-203.md)
+  rule 163. The two differ in where the line falls. [inference]
+  - The Austrian 2 m applies outside built-up areas, whatever the limit there.
+  - The British 1.5 m applies up to 30 mph, about 48 km/h, with "more space" above that
+    and no figure.
+  - Below 30 km/h, the Austrian rule allows less than 1.5 m. The British guide has no such
+    allowance.
+  So the two set close values but tie them to different things: one to place, the other to
+  speed. [inference]
+
+  **What it does in practice.** Volunteer cyclists' sensors in Austria recorded 11,399 passes.
+  Of these, 40% in towns met 1.5 m and 19% on rural roads met 2 m. [verified] Source:
+  [Fian et al. 2025](../../catalog/fian-2025-passing-distance-austria.md) §3.1.2, Fig. 3.
+  A normal distribution fitted to the same passes predicted 45% and 19%. [verified] Source:
+  §3.1.2. The paper dates the rule to March 2023, against 1 October 2022 in the
+  legal record. [verified] Source: catalog. No before-and-after comparison is held, so
+  whether the rule changed passing distance is [open]. See
+  [lateral passing clearance](../performance-measure/lateral-passing-clearance.yml).
+
+  **For design.** A rule like this sets a target that the cross-section must let a driver
+  meet. [inference] The vehicle's width, the cyclist's width and offset, and the gap must all
+  fit in the lane, or the driver must cross into the opposing lane to comply. [inference] On
+  the narrowest Valencian segment, a 3.5 m lane with no shoulder, 97–100% of overtakings
+  invaded the opposing lane. [verified] Source:
+  [Pérez-Zuriaga et al. 2021](../../catalog/perez-zuriaga-2021.md) Table 6. See
+  [motor vehicle overtaking a cyclist](../interaction/motor-vehicle-overtaking-cyclist.yml)
+  and [carriageway width](../design-parameter/carriageway-width.yml). The law does not say
+  what the 1.5 m is measured between, and the text read gives no reason for the values.
+  [verified] Source: catalog.
+properties:
+  document: Straßenverkehrsordnung 1960 (StVO 1960), BGBl. Nr. 159/1960
+  clause: § 15(4)
+  force: mandatory
+links:
+  - target: ../jurisdiction/austria.yml
+    relationship: applies-in
+    claim_tag: verified
+    source: austria-stvo-1960-s15-overtaking
+  - target: ../performance-measure/lateral-passing-clearance.yml
+    relationship: related-to
+    claim_tag: verified
+    source: fian-2025-passing-distance-austria
+  - target: ../interaction/motor-vehicle-overtaking-cyclist.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../design-parameter/carriageway-width.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../maneuver/overtake-cyclist.yml
+    relationship: related-to
+    claim_tag: verified
+    source: austria-stvo-1960-s15-overtaking
+  - target: ../../catalog/austria-stvo-1960-s15-overtaking.md
+    relationship: cites
+  - target: ../../catalog/dft-highway-code-rules-159-203.md
+    relationship: cites
+  - target: ../../catalog/fian-2025-passing-distance-austria.md
+    relationship: cites
+  - target: ../../catalog/perez-zuriaga-2021.md
+    relationship: cites
+  - target: ../design-standard.ont.yml
+    relationship: instance-of
