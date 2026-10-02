@@ -40,7 +40,7 @@ Sorted by: kind, then alphabetically.
 | [pedestrian-scanning-before-crossing.yml](behavior/pedestrian-scanning-before-crossing.yml) | behavior | Pedestrian scanning before crossing (looking left and right) | 7 | 7v / 2i / 1o | — | 43 |
 | [speed-choice.yml](behavior/speed-choice.yml) | behavior | Driver speed choice | 9 | 6v / 8i / 2o | 0v / 1i / 0o | 60 |
 | [stop-go-decision-at-yellow.yml](behavior/stop-go-decision-at-yellow.yml) | behavior | Stop-or-go decision at yellow onset | 3 | 0v / 2i / 0o | — | 16 |
-| [walking-direction-along-carriageway.yml](behavior/walking-direction-along-carriageway.yml) | behavior | Which way a pedestrian faces when walking along the carriageway | 10 | 12v / 13i / 1o | 1v / 3i / 0o | 80 |
+| [walking-direction-along-carriageway.yml](behavior/walking-direction-along-carriageway.yml) | behavior | Which way a pedestrian faces when walking along the carriageway | 12 | 14v / 13i / 1o | 1v / 3i / 0o | 89 |
 | [active-work-zone.yml](context/active-work-zone.yml) | context | Active road work zone | 8 | 15v / 6i / 2o | 2v / 0i / 0o | 81 |
 | [child-protection-zone.yml](context/child-protection-zone.yml) | context | Child protection zone (school zone) | 7 | 7v / 9i / 1o | 0v / 3i / 0o | 63 |
 | [clock-change-transition.yml](context/clock-change-transition.yml) | context | Clock change between standard and daylight saving time | 6 | 11v / 6i / 1o | 0v / 2i / 0o | 57 |
@@ -469,6 +469,7 @@ Sorted by: kind, then alphabetically.
 | [pedestrian-with-low-vision.yml](road-user-type/pedestrian-with-low-vision.yml) | road-user-type | Pedestrian with low vision | 4 | 12v / 4i / 3o | 1v / 1i / 0o | 48 |
 | [pedestrian-with-luggage.yml](road-user-type/pedestrian-with-luggage.yml) | road-user-type | Pedestrian with luggage | 6 | 8v / 5i / 1o | 1v / 3i / 0o | 52 |
 | [pedestrian.yml](road-user-type/pedestrian.yml) | road-user-type | Pedestrian | 6 | 2v / 5i / 1o | — | 36 |
+| [runner.yml](road-user-type/runner.yml) | road-user-type | Runner | 8 | 11v / 8i / 1o | 0v / 5i / 0o | 63 |
 | [wheelchair-user.yml](road-user-type/wheelchair-user.yml) | road-user-type | Wheelchair user | 7 | 11v / 5i / 3o | 1v / 2i / 0o | 62 |
 | [younger-driver.yml](road-user-type/younger-driver.yml) | road-user-type | Younger driver | 5 | 8v / 7i / 1o | — | 47 |
 | [cyclists-at-german-zebra-crossing.yml](scenario/cyclists-at-german-zebra-crossing.yml) | scenario | Cyclists meeting pedestrians at a zebra crossing on a two-lane German street | 5 | 4v / 6i / 5o | — | 46 |
