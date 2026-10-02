@@ -202,7 +202,7 @@ Sorted by: kind, then alphabetically.
 | [diverging-diamond-interchange.yml](facility/diverging-diamond-interchange.yml) | facility | Diverging diamond interchange | 10 | 18v / 5i / 2o | 2v / 2i / 0o | 78 |
 | [four-leg-signalized-intersection.yml](facility/four-leg-signalized-intersection.yml) | facility | Four-leg signalized intersection | 6 | 0v / 2i / 0o | — | 24 |
 | [freeway-lane-drop.yml](facility/freeway-lane-drop.yml) | facility | Freeway lane drop | 5 | 2v / 4i / 1o | — | 33 |
-| [freeway-weaving-section.yml](facility/freeway-weaving-section.yml) | facility | Freeway weaving section | 6 | 10v / 5i / 1o | — | 51 |
+| [freeway-weaving-section.yml](facility/freeway-weaving-section.yml) | facility | Freeway weaving section | 8 | 13v / 6i / 1o | — | 65 |
 | [kerbside-bus-stop.yml](facility/kerbside-bus-stop.yml) | facility | Kerbside bus stop | 8 | 13v / 7i / 1o | 1v / 1i / 0o | 81 |
 | [local-street-traffic-circle.yml](facility/local-street-traffic-circle.yml) | facility | Local-street traffic circle | 3 | 7v / 3i / 1o | 0v / 1i / 0o | 38 |
 | [mini-roundabout.yml](facility/mini-roundabout.yml) | facility | Mini-roundabout | 7 | 11v / 9i / 1o | 1v / 1i / 0o | 60 |
@@ -387,9 +387,10 @@ Sorted by: kind, then alphabetically.
 | [escalator-boarding.yml](maneuver/escalator-boarding.yml) | maneuver | Boarding an escalator | 3 | 8v / 7i / 3o | — | 45 |
 | [far-side-turn-across-oncoming.yml](maneuver/far-side-turn-across-oncoming.yml) | maneuver | Far-side turn across oncoming traffic | 6 | 8v / 6i / 2o | 1v / 1i / 0o | 58 |
 | [filtering-past-stationary-traffic.yml](maneuver/filtering-past-stationary-traffic.yml) | maneuver | Filtering past stationary traffic | 12 | 13v / 8i / 2o | 2v / 3i / 0o | 83 |
-| [freeway-lane-change.yml](maneuver/freeway-lane-change.yml) | maneuver | Freeway lane change | 7 | 9v / 6i / 2o | 2v / 1i / 0o | 60 |
+| [freeway-lane-change.yml](maneuver/freeway-lane-change.yml) | maneuver | Freeway lane change | 9 | 11v / 6i / 2o | 2v / 1i / 0o | 70 |
 | [going-ahead-on-a-bend.yml](maneuver/going-ahead-on-a-bend.yml) | maneuver | Going ahead on a bend | 10 | 13v / 18i / 3o | 0v / 2i / 0o | 89 |
 | [late-merge-at-lane-closure.yml](maneuver/late-merge-at-lane-closure.yml) | maneuver | Late merge (zipper merge) at a lane closure | 10 | 18v / 9i / 1o | 2v / 6i / 0o | 92 |
+| [motorway-exit-diverge.yml](maneuver/motorway-exit-diverge.yml) | maneuver | Motorway exit diverge | 8 | 13v / 6i / 3o | 3v / 3i / 0o | 71 |
 | [moving-off-from-rest.yml](maneuver/moving-off-from-rest.yml) | maneuver | Moving off from rest | 13 | 10v / 13i / 2o | 1v / 1i / 0o | 77 |
 | [overtake-cyclist.yml](maneuver/overtake-cyclist.yml) | maneuver | Overtake a cyclist | 4 | 3v / 1i / 0o | — | 21 |
 | [overtake-on-two-lane-road.yml](maneuver/overtake-on-two-lane-road.yml) | maneuver | Overtake a slower vehicle through the opposing lane | 10 | 11v / 8i / 2o | 1v / 3i / 0o | 75 |

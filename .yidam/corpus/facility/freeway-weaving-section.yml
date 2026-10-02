@@ -27,6 +27,16 @@ description: |
   So the calmer driving at long sections may come from length, lower speed or fewer lorries.
   This study cannot tell them apart. [inference] The paper says AASHTO has recommended about
   300 m between successive ramps. [verified] That guidance was not read here and is [open].
+  Dutch trajectories point to one reason length helps less than expected. At eight weaving
+  segments of 400 to 1,100 m, "More than 85% of the lane changes for merging and diverging are
+  performed in the first 50% of the weaving segment length". [verified] The authors
+  conclude that lengths over 1,000 m "are not expected to provide a significant additional
+  benefit". [verified] Source:
+  [van Beinum et al. 2018](../../catalog/van-beinum-2018-motorway-ramp-turbulence.md) §5. The
+  same study found larger accepted gaps at longer segments, but calls the effect on gap
+  acceptance "not conclusive". [verified] Source: §5–§6. So drivers seem to change lanes as
+  soon as they may, and the far end of the section serves as a reserve. [inference] Leavers
+  are described in [motorway exit diverge](../maneuver/motorway-exit-diverge.yml).
 
   **What it leaves open.** The study counted no conflicts or crashes. [verified] Source: the
   catalog entry's defects. Driving style was measured inside the section, so a site that
@@ -46,6 +56,10 @@ links:
   - target: ../road-user-type/driver.yml
     relationship: related-to
   - target: ../../catalog/yuan-2025-weaving-driving-style-drone.md
+    relationship: cites
+  - target: ../maneuver/motorway-exit-diverge.yml
+    relationship: related-to
+  - target: ../../catalog/van-beinum-2018-motorway-ramp-turbulence.md
     relationship: cites
   - target: ../facility.ont.yml
     relationship: instance-of
