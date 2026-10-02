@@ -21,16 +21,18 @@
 # meaning nobody has decided — but it is also not a decision, and `[due.declined]` below is
 # where a decision goes.
 
+# The intervals below, the per-entry catalog TTLs and the declined index are argued in
+# .yidam/decisions/due-clocks.yml.
 [due]
 # Corpus-touching commits an open question may stand before it is due a look. Commits rather
 # than days: how long a question has gone unanswered is a fact about the repository, and the
 # repository's clock is HEAD. A corpus that has not committed has not ignored anything.
-# questions_after = 100
+questions_after = 500
 
 # Days a bounded inquiry ref may be in flight before it is due a look. Days, because a phase
 # is work somebody is doing in the world, and it does not stop having been open for four
 # months because nobody committed.
-# phases_after = 60
+phases_after = 3
 
 # Corpus files that may change after the index was built before a rebuild is due. `1` means
 # any edit at all makes it due, which is what a repository keeping semantic search sharp
@@ -41,7 +43,7 @@
 # Days a node may cite a source that gained a new version before it is due a re-read. The
 # clock starts at the commit that recorded the new digest, and any commit touching the node
 # discharges it.
-# superseded_after = 14
+superseded_after = 14
 
 # Clocks this corpus examined and does not want, each naming the record that argues it.
 # Unset and declined are different states and only one of them was a choice: without this,
@@ -51,8 +53,8 @@
 # `questions`, `phases`, `superseded` — and the value is a record in `.yidam/decisions/`,
 # by its `id:` or its file stem. The record is required: a decline naming one this repository does not hold
 # is not honoured, and `due` says so rather than going quiet.
-# [due.declined]
-# index = "due-clocks"
+[due.declined]
+index = "due-clocks"
 
 [catalog]
 # Days a catalog entry may stand before it is worth looking at again, where the entry does

@@ -3,6 +3,7 @@ name: AASHTO Green Book, 7th edition (2018)
 description: AASHTO, A Policy on Geometric Design of Highways and Streets, 7th edition — the US geometric design policy; registered, not obtained (paywalled).
 type: standard
 obtained: false
+ttl_days: 730
 location:
   - kind: url
     value: https://store.transportation.org/

@@ -4,6 +4,7 @@ description: "Statutory guidance on means of escape and fire safety under the Bu
 type: standard
 obtained: true
 retrieved: 2026-10-01
+ttl_days: 730
 location:
   - kind: url
     value: https://assets.publishing.service.gov.uk/media/6aa3bb7492e72b8ac437f145/AD_B2_2026.pdf

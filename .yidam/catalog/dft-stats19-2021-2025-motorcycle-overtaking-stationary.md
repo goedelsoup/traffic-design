@@ -4,6 +4,7 @@ description: "Police-recorded two-vehicle injury collisions in Great Britain, 20
 type: dataset
 obtained: true
 retrieved: 2026-10-01
+ttl_days: 365
 location:
   - kind: url
     value: https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-vehicle-last-5-years.csv

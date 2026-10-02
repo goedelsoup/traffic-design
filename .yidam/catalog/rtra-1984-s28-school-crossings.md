@@ -4,6 +4,7 @@ description: "The section of the Great Britain Road Traffic Regulation Act 1984 
 type: statute
 obtained: true
 retrieved: 2026-10-01
+ttl_days: 730
 location:
   - kind: url
     value: https://www.legislation.gov.uk/ukpga/1984/27/section/28

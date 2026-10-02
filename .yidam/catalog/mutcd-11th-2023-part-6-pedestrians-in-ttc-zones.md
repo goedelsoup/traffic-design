@@ -4,6 +4,7 @@ description: "The current Manual on Uniform Traffic Control Devices, Part 6 (tem
 type: standard
 obtained: true
 retrieved: 2026-10-01
+ttl_days: 730
 location:
   - kind: url
     value: https://mutcd.fhwa.dot.gov/pdfs/11th_Edition/part6.pdf

@@ -4,6 +4,7 @@ description: "UK Department for Transport guidance on whether to install or remo
 type: standard
 obtained: true
 retrieved: 2026-10-01
+ttl_days: 730
 location:
   - kind: url
     value: https://www.gov.uk/government/publications/pedestrian-guardrailing-ltn-209

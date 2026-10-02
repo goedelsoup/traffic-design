@@ -4,6 +4,7 @@ description: "Victoria's road rules as at 5 April 2023: the objective of consist
 type: statute
 obtained: true
 retrieved: 2026-10-01
+ttl_days: 730
 location:
   - kind: url
     value: https://content.legislation.vic.gov.au/sites/default/files/2023-04/17-41sra020-authorised.pdf

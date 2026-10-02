@@ -4,6 +4,7 @@ description: "The original UK guidance on tactile paving from the Department of 
 type: standard
 obtained: true
 retrieved: 2026-10-01
+ttl_days: 730
 location:
   - kind: url
     value: https://assets.publishing.service.gov.uk/media/5f621c65e90e072bb72ad60a/tactile-paving-surfaces.pdf

@@ -4,6 +4,7 @@ description: "Annual vehicle miles driven in Great Britain by vehicle type, and 
 type: dataset
 obtained: true
 retrieved: 2026-10-01
+ttl_days: 365
 location:
   - kind: url
     value: https://www.gov.uk/government/statistical-data-sets/road-traffic-estimates-tra

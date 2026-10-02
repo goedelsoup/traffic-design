@@ -4,6 +4,7 @@ description: FHWA guidance sheets on vertical deflection devices (speed hump, cu
 type: standard
 obtained: true
 retrieved: 2026-09-30
+ttl_days: 730
 location:
   - kind: url
     value: https://web.archive.org/web/20221109001709id_/https://highways.dot.gov/safety/speed-management/traffic-calming-eprimer/module-3-part-2

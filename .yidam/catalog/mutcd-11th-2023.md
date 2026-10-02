@@ -4,6 +4,7 @@ description: The current Manual on Uniform Traffic Control Devices, Part 4 (high
 type: standard
 obtained: true
 retrieved: 2026-09-30
+ttl_days: 730
 location:
   - kind: url
     value: https://mutcd.fhwa.dot.gov/pdfs/11th_Edition/part4.pdf
