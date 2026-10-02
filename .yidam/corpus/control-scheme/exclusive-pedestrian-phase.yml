@@ -54,8 +54,24 @@ description: |
   parallel crosswalk. [verified] Source: §2.1, §3. With all traffic stopped, the sound of
   parallel traffic no longer marks the walk interval. [inference] See
   [the accessible pedestrian signal](../control-device/accessible-pedestrian-signal.yml).
-  Whether a scramble reduces pedestrian crashes, and by how much, is [open]: no crash study
-  has been read.
+  **What it does to crashes.** Two crash studies are known here only through an FHWA-funded
+  review. [verified] Source: [Mead et al. 2014](../../catalog/mead-2014-pedestrian-roadway-measures-review.md).
+  - At 37 New York City sites given an exclusive pedestrian phase, pedestrian crashes fell 44%
+    over two years against five before, while 4,266 control intersections fell 9%; the
+    regression-to-the-mean-adjusted change was −45%, significant at 0.05. [verified] Source:
+    p. 74, Table 22, summarising Chen et al.
+  - Across 1,297 US signalised intersections, exclusive timing had about half the pedestrian
+    crashes of concurrent timing or no pedestrian signal, after controlling for volumes and
+    geometry, but only where more than 1,200 pedestrians crossed a day. Turning-vehicle
+    pedestrian crashes were near zero, 0.03 a year against 0.17 under concurrent timing.
+    [verified] Source: p. 63 and Table 16, p. 64, summarising Zegeer et al.
+  - Studies at single scrambles in Oakland and Calgary found fewer pedestrian–vehicle
+    conflicts but more pedestrians crossing on red. [verified] Source: pp. 73–74.
+  So an exclusive phase roughly halves pedestrian crashes where pedestrian flows are heavy,
+  mostly by removing the turning conflict. [inference] That fits the turning-crash figures.
+  [inference] Whether the diagonal adds anything is [open]. The review does not say whether
+  the New York sites had diagonals. [verified] Its effect on crashes between vehicles is not
+  given either. [open]
 properties:
   control_type: signal-phasing
   right_of_way: |
@@ -75,6 +91,8 @@ links:
   - target: ../../catalog/king-2009.md
     relationship: cites
   - target: ../../catalog/mutcd-2009.md
+    relationship: cites
+  - target: ../../catalog/mead-2014-pedestrian-roadway-measures-review.md
     relationship: cites
   - target: ../control-scheme.ont.yml
     relationship: instance-of
