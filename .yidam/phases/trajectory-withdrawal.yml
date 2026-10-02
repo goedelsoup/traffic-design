@@ -1,0 +1,9 @@
+format_version: 1
+phase: trajectory-withdrawal
+type: Investigation
+input:
+  commit: 32fbc5ab19e26f0511b57cbe7b0c0e1da6519e91
+  manifest_sha256: d0d9483fbe42a2a1039c93afeb6eb8bc2412e4c31e277f8c3b6a7be42a1e96bc
+  config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
+  kuten: inquiry
+  kuten_revision: 2

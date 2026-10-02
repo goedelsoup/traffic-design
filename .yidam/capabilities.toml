@@ -3,7 +3,8 @@
 # .yidam/decisions/proposals.yml; idm-ring in .yidam/decisions/idm-ring.yml; osm-facility,
 # cmf-composition and finding-dispersion withdrawn, impact-energy replaced by impact-speed, and
 # the three signal-timing and sight-distance calculators built, in
-# .yidam/decisions/capabilities-review.yml.
+# .yidam/decisions/capabilities-review.yml; trajectory-datasets and surrogate-safety withdrawn
+# in .yidam/decisions/trajectory-withdrawal.yml.
 
 # ── connectors (stubs in crates/) ─────────────────────────────────────────────
 
@@ -12,13 +13,6 @@
 kind   = "connector"
 reads  = ["crates/cmf-clearinghouse/**"]
 writes = [".yidam/corpus/finding/**"]
-verb   = "extract"
-
-# highD / inD / rounD trajectories → per-interaction data for behavior and surrogate safety.
-[capability.trajectory-datasets]
-kind   = "connector"
-reads  = ["crates/trajectory-datasets/**"]
-writes = [".yidam/computed/**"]
 verb   = "extract"
 
 # Jülich pedestrian dynamics experiments → flow, density and specific-flow findings.
@@ -77,14 +71,6 @@ kind   = "calculator"
 run    = ["python3", ".yidam/capabilities/egress-time.py"]
 reads  = [".yidam/capabilities/egress-time.py", ".yidam/corpus/mechanism/egress-width-bottleneck.yml", ".yidam/corpus/finding/bottleneck-specific-flow-experiments.yml", ".yidam/corpus/finding/helbing-2000-exit-clogging-simulation.yml", ".yidam/corpus/design-standard/adb-volume-2-escape-route-and-exit-width.yml", ".yidam/corpus/design-parameter/stair-effective-width.yml", ".yidam/corpus/flow-phenomenon/stair-bottleneck-flow.yml", ".yidam/corpus/model/nist-tn-1839-stair-exit-flow-correlation.yml", ".yidam/corpus/demand-profile/evacuation-surge.yml", ".yidam/corpus/scenario/station-platform-evacuation.yml", ".yidam/corpus/scenario/older-day-centre-group-leaving-by-one-door.yml"]
 writes = [".yidam/computed/egress-time.yml"]
-verb   = "compute"
-
-# Post-encroachment time and time-to-collision per interaction from trajectories.
-# Needs trajectory-datasets output. Returns seconds per interaction.
-[capability.surrogate-safety]
-kind   = "calculator"
-reads  = [".yidam/computed/**"]
-writes = [".yidam/computed/**"]
 verb   = "compute"
 
 # The Intelligent Driver Model with Treiber et al.'s Table I parameters on Sugiyama et al.'s

@@ -1,0 +1,20 @@
+id: trajectory-withdrawal
+summary: The trajectory-datasets connector and the surrogate-safety calculator are withdrawn until access to the highD, inD and rounD datasets is sought
+context: |
+  .yidam/decisions/capabilities-review.yml kept trajectory-datasets and surrogate-safety
+  declared "until it is known whether access will be sought". highD, inD and rounD are released
+  by registration, not openly, and surrogate-safety computes post-encroachment time and
+  time-to-collision only from that connector's output. Neither was built, so `yidam doctor`
+  reported both as declared and unbuilt. Asked, the user chose to withdraw both for now.
+decision: |
+  Withdrawn, with their declarations in .yidam/capabilities.toml, the crates/trajectory-datasets
+  stub and the surrogate-safety line in the interaction class's ACTIONS.md. The surrogate safety
+  measures themselves stay in the corpus as performance-measure nodes; only the steps that
+  would compute them from trajectories are removed.
+  Since capabilities-review.yml, egress-time and impact-speed have been built. The declared and
+  unbuilt steps are now cmf-clearinghouse and ped-dynamics-archive, kept as stubs.
+rationale: |
+  A step that cannot run for want of data the project has not sought is a standing doctor
+  warning with no action behind it. Re-declaring the pair is one manifest edit and a crate
+  scaffold, so withdrawing loses nothing that registration for the data would not have to
+  precede anyway.
