@@ -161,7 +161,7 @@ Sorted by: kind, then alphabetically.
 | [kerb-height.yml](design-parameter/kerb-height.yml) | design-parameter | Kerb height | 6 | 6v / 7i / 2o | — | 55 |
 | [lane-width.yml](design-parameter/lane-width.yml) | design-parameter | Lane width | 2 | 0v / 1i / 1o | — | 17 |
 | [leading-pedestrian-interval-duration.yml](design-parameter/leading-pedestrian-interval-duration.yml) | design-parameter | Leading pedestrian interval duration | 6 | 3v / 0i / 1o | — | 32 |
-| [pedestrian-change-interval.yml](design-parameter/pedestrian-change-interval.yml) | design-parameter | Pedestrian change interval | 9 | 7v / 6i / 1o | 3v / 2i / 0o | 68 |
+| [pedestrian-change-interval.yml](design-parameter/pedestrian-change-interval.yml) | design-parameter | Pedestrian change interval | 10 | 7v / 6i / 1o | 3v / 3i / 0o | 71 |
 | [refuge-island-depth.yml](design-parameter/refuge-island-depth.yml) | design-parameter | Refuge island depth (along the line of crossing) | 9 | 6v / 7i / 1o | 0v / 1i / 0o | 60 |
 | [stair-effective-width.yml](design-parameter/stair-effective-width.yml) | design-parameter | Stair effective width | 3 | 3v / 3i / 1o | — | 30 |
 | [stopping-sight-distance.yml](design-parameter/stopping-sight-distance.yml) | design-parameter | Stopping sight distance | 7 | 5v / 4i / 0o | — | 52 |
