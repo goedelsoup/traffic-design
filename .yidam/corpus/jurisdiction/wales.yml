@@ -18,8 +18,27 @@ description: |
   entry, Defects. With 2021 and 2022 averaged as the base, the pedestrian ratio is about 0.77.
   [inference] There is no exposure measure, so less walking or driving in Wales would look
   the same. [inference] Welsh pedestrian deaths are 13 to 20 a year, too few to compare.
-  [verified] Source: as above. Whether the fall reflects slower traffic needs Welsh speed
-  measurements, which have not been read. [open]
+  [verified] Source: as above.
+  **Did traffic slow?** On monitored main through roads, yes. The weighted mean fell from 28.5
+  mph in summer 2023 to 25.2 mph in summer 2025, "3.3mph slower", and the 85th percentile fell
+  "2.8mph". [verified] The share at or above 30 mph went from 36.1% to 17.3%. [verified] The
+  reductions are "statistically significant", though summer 2025 was "the fastest recorded
+  since the implementation". [verified] Source:
+  [TfW speed monitoring](../../catalog/tfw-20mph-speed-monitoring-2023-2025.md), December 2025
+  release. Most of the fall came in the first winter and has eased slightly since. [inference]
+  The monitoring has limits. It covers 38 sites on main through roads, which "should not be
+  taken as representative of speeds on all roads with a 20mph speed limit", and it has no
+  roads left at 30 mph to compare with. [verified] Source: as above, and the entry's Defects.
+  Mean speeds fell about 3.3 mph while drivers still averaged 5 mph over the new limit.
+  [inference] A fall of that size is the kind that could carry a casualty fall of the size
+  seen. TfW cites Taylor and colleagues for 2% to 7% fewer collisions per 1 mph off urban
+  mean speeds (July 2025 report, p. 12, footnote 15). [verified] That would predict roughly
+  7% to 23%, which brackets the 9% all-casualty fall. [inference] It is consistent, not
+  shown: the speeds and casualties come from different roads, and without a control the
+  speed fall cannot be separated from other change. [inference] Whether side streets slowed
+  as much as main roads has not been measured in what was read. [open] An estimate pairing
+  Welsh speed and casualty data on the same roads against an English control has not been
+  found. [open]
 properties:
   level: subnational
   drives_on: left
@@ -35,6 +54,8 @@ links:
   - target: ../../catalog/wsi-2022-800-restricted-roads-20mph-wales.md
     relationship: cites
   - target: ../../catalog/dft-stats19-2021-2025-wales-england-casualties.md
+    relationship: cites
+  - target: ../../catalog/tfw-20mph-speed-monitoring-2023-2025.md
     relationship: cites
   - target: ../jurisdiction.ont.yml
     relationship: instance-of

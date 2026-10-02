@@ -202,7 +202,7 @@ Sorted by: kind, then alphabetically.
 | [sa-dpti-scramble-crossing.yml](design-standard/sa-dpti-scramble-crossing.yml) | design-standard | South Australia DPTI conditions for scramble pedestrian crossings | 5 | 11v / 2i / 1o | — | 47 |
 | [tsm-6-cycle-early-release.yml](design-standard/tsm-6-cycle-early-release.yml) | design-standard | Traffic Signs Manual cycle early release duration | 9 | 7v / 5i / 1o | 2v / 3i / 0o | 64 |
 | [tsm-6-pedestrian-clearance-period.yml](design-standard/tsm-6-pedestrian-clearance-period.yml) | design-standard | Traffic Signs Manual pedestrian clearance period | 9 | 7v / 4i / 1o | 5v / 2i / 0o | 67 |
-| [wales-20mph-restricted-roads-default.yml](design-standard/wales-20mph-restricted-roads-default.yml) | design-standard | Wales 20 mph default limit on restricted roads | 5 | 5v / 3i / 1o | 1v / 1i / 0o | 39 |
+| [wales-20mph-restricted-roads-default.yml](design-standard/wales-20mph-restricted-roads-default.yml) | design-standard | Wales 20 mph default limit on restricted roads | 7 | 11v / 5i / 1o | 1v / 1i / 0o | 63 |
 | [bicycle-street.yml](facility/bicycle-street.yml) | facility | Bicycle street with motor traffic admitted | 13 | 29v / 7i / 1o | 7v / 4i / 0o | 133 |
 | [bus-stop-bypass.yml](facility/bus-stop-bypass.yml) | facility | Bus stop bypass | 10 | 15v / 7i / 1o | — | 69 |
 | [diverging-diamond-interchange.yml](facility/diverging-diamond-interchange.yml) | facility | Diverging diamond interchange | 10 | 18v / 5i / 2o | 2v / 2i / 0o | 78 |
@@ -387,7 +387,7 @@ Sorted by: kind, then alphabetically.
 | [united-kingdom.yml](jurisdiction/united-kingdom.yml) | jurisdiction | United Kingdom | 8 | 3v / 4i / 0o | 1v / 1i / 0o | 42 |
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 9 | 4v / 4i / 0o | 3v / 0i / 0o | 49 |
 | [victoria.yml](jurisdiction/victoria.yml) | jurisdiction | Victoria | 9 | 8v / 6i / 2o | 0v / 1i / 0o | 65 |
-| [wales.yml](jurisdiction/wales.yml) | jurisdiction | Wales | 6 | 5v / 6i / 1o | 1v / 0i / 0o | 40 |
+| [wales.yml](jurisdiction/wales.yml) | jurisdiction | Wales | 7 | 10v / 10i / 2o | 1v / 0i / 0o | 61 |
 | [crossing-away-from-crosswalk.yml](maneuver/crossing-away-from-crosswalk.yml) | maneuver | Crossing away from a crosswalk | 12 | 8v / 11i / 1o | 1v / 0i / 0o | 71 |
 | [crosswalk-crossing.yml](maneuver/crosswalk-crossing.yml) | maneuver | Crossing at a crosswalk | 5 | 0v / 3i / 0o | — | 22 |
 | [escalator-boarding.yml](maneuver/escalator-boarding.yml) | maneuver | Boarding an escalator | 3 | 8v / 7i / 3o | — | 45 |
