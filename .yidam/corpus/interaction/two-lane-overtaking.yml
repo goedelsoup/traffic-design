@@ -23,8 +23,14 @@ description: |
   any margin. The oncoming vehicle's speed was not measured. [verified]
   When oncoming traffic was present, drivers finished sooner. The fitted duration was about
   16% shorter, but the paper's own interval for that term includes no change. [verified]
-  Source: Table 7. Whether drivers hurry, abort or hold back is [open]. The study recorded no
-  conflicts or crashes. [verified]
+  Source: Table 7. Whether drivers hurry, abort or hold back is [open] in the field. The study
+  recorded no conflicts or crashes. [verified]
+  In a simulator, drivers aborted 116 of 670 overtakings, 17.3%. When they did, more than half
+  returned with a time-to-collision under 3 s to the oncoming vehicle, and about half with
+  under 1 s of following gap to the vehicle overtaken. [verified] Source:
+  [Farah 2016](../../catalog/farah-2016-aborted-overtaking.md) Results. So an abort leaves
+  the conflict with both vehicles, not with the oncoming one alone. [inference] See
+  [overtaking a slower vehicle](../maneuver/overtake-on-two-lane-road.yml).
   Second hand, overtaking crashes are a small share of crashes on rural two-lane roads but a
   larger share of deaths. In Germany they were about 6% of 73,916 crashes and 9% of
   casualties. [verified] Source: Introduction, citing others.
@@ -45,6 +51,11 @@ links:
     source: shi-2026-overtaking
   - target: ../../catalog/shi-2026-overtaking.md
     relationship: cites
+  - target: ../../catalog/farah-2016-aborted-overtaking.md
+    relationship: cites
+  - target: ../maneuver/overtake-on-two-lane-road.yml
+    relationship: between
+    claim_tag: inference
   - target: ../../catalog/dft-stats19-2021-2025-agricultural-vehicles.md
     relationship: cites
   - target: ../vehicle-type/agricultural-vehicle.yml
