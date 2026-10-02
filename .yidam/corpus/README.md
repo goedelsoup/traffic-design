@@ -136,7 +136,7 @@ Sorted by: kind, then alphabetically.
 | [weekday-school-run.yml](demand-profile/weekday-school-run.yml) | demand-profile | Weekday school run | 7 | 7v / 6i / 3o | — | 56 |
 | [weekend-late-night-footfall.yml](demand-profile/weekend-late-night-footfall.yml) | demand-profile | Weekend late-night footfall | 7 | 1v / 12i / 2o | 0v / 1i / 0o | 44 |
 | [weekend-small-hours-traffic.yml](demand-profile/weekend-small-hours-traffic.yml) | demand-profile | Weekend small-hours motor traffic | 8 | 5v / 7i / 1o | 0v / 5i / 0o | 51 |
-| [advance-yield-line.yml](design-element/advance-yield-line.yml) | design-element | Advance yield or stop line | 2 | 3v / 1i / 0o | — | 21 |
+| [advance-yield-line.yml](design-element/advance-yield-line.yml) | design-element | Advance yield or stop line | 3 | 5v / 1i / 0o | — | 29 |
 | [bicycle-box.yml](design-element/bicycle-box.yml) | design-element | Bicycle box (advanced stop line for cyclists) | 11 | 19v / 7i / 2o | 1v / 0i / 0o | 90 |
 | [bus-lane.yml](design-element/bus-lane.yml) | design-element | Bus lane | 15 | 17v / 9i / 3o | 3v / 1i / 0o | 105 |
 | [central-island.yml](design-element/central-island.yml) | design-element | Roundabout central island | 2 | 3v / 1i / 1o | — | 20 |
@@ -410,7 +410,7 @@ Sorted by: kind, then alphabetically.
 | [stop-at-signal.yml](maneuver/stop-at-signal.yml) | maneuver | Stopping at a signal | 4 | 1v / 1i / 0o | — | 18 |
 | [turn-across-crosswalk.yml](maneuver/turn-across-crosswalk.yml) | maneuver | Turn across a crosswalk | 5 | 2v / 4i / 1o | — | 34 |
 | [u-turn.yml](maneuver/u-turn.yml) | maneuver | U-turn | 8 | 8v / 6i / 3o | 2v / 2i / 0o | 59 |
-| [advance-yield-line-clears-sightline.yml](mechanism/advance-yield-line-clears-sightline.yml) | mechanism | An advance yield line moves the yielding car back so it does not hide the pedestrian | 5 | 3v / 4i / 2o | 0v / 2i / 0o | 40 |
+| [advance-yield-line-clears-sightline.yml](mechanism/advance-yield-line-clears-sightline.yml) | mechanism | An advance yield line moves the yielding car back so it does not hide the pedestrian | 6 | 9v / 5i / 2o | 0v / 2i / 0o | 58 |
 | [car-following-instability.yml](mechanism/car-following-instability.yml) | mechanism | Above a critical density, car following amplifies small speed fluctuations into a jam | 8 | 5v / 5i / 2o | 0v / 1i / 0o | 56 |
 | [conflicting-flow-limits-entry-capacity.yml](mechanism/conflicting-flow-limits-entry-capacity.yml) | mechanism | Circulating flow limits roundabout entry capacity | 8 | 10v / 3i / 0o | — | 59 |
 | [corner-radius-turning-speed.yml](mechanism/corner-radius-turning-speed.yml) | mechanism | Corner radius bounds turning speed | 6 | 3v / 3i / 2o | — | 42 |

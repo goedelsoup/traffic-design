@@ -9,9 +9,23 @@ description: |
   [NCHRP Research Report 841](../../catalog/nchrp-841.md) p.50.
   The likely route is geometric. A car that yields 30 to 50 ft before the crosswalk leaves a
   wider sightline between the pedestrian and the next lane's driver than one stopped at the
-  crosswalk line. That driver then sees the pedestrian earlier. [inference] The report cites
-  conflict studies for this (its references 59–61). They were not read, and no source here
-  measures the sightline or the conflicts. [open]
+  crosswalk line. That driver then sees the pedestrian earlier. [inference]
+
+  **The first step, measured.** At six multilane uncontrolled crosswalks in Halifax, advance
+  yield markings 10–15 m back moved drivers' yielding point. With markings alone, drivers
+  yielding more than 3 m before the crosswalk went from 48.2% to 76.8% at one site and 32.2% to
+  70.3% at another; more than 6 m, from 18.8% to 59.3% and 9.6% to 42.3%. [verified] Source:
+  [Huybers et al. 2004](../../catalog/huybers-2004-advance-yield-markings.md) pp. 452–454. Evasion conflicts, abrupt braking, swerving or a pedestrian jumping clear,
+  fell from about 17% of crossings to 5–6%, and adding the sign changed nothing further.
+  [verified] With sign and markings together, four other sites fell by 74.2% to 89.8%.
+  [verified] Source: pp. 450–451. The sign alone helped at three of four sites and not at all
+  at the fourth, where parked trucks and buses hid it. [verified] Source: pp. 450, 454.
+  So the setback works through a marking in the driver's forward view, not a sign at the kerb.
+  [inference]
+  The paper scored distance "at the moment the pedestrian crossed in front of the target
+  vehicle", but did not measure the adjacent driver's view, and it counted all evasions, not
+  multiple-threat ones. [verified] Source: p. 449; catalog defects. So the middle of the
+  pathway, a wider sightline and earlier detection by the next lane, is still [open].
   In crash data, the line with its sign went with fewer pedestrian crashes in an EB
   before-after study: CMF 0.636, p 0.031. The cross-sectional estimate, 0.863 with p 0.66,
   was weaker. [verified] Source: Tables 4-4 and 4-17. Neither tells which crash types fell.
@@ -22,7 +36,9 @@ properties:
     the stopped car blocks less of the view between the pedestrian and the adjacent lane →
     the adjacent driver sees the pedestrian sooner, and the pedestrian sees that driver →
     fewer multiple-threat crashes. [inference] The intent is stated. [verified]
-    No source read here measures the steps. [open]
+    The first step, drivers yielding further back, and the end, fewer conflicts, are
+    measured at six Halifax crosswalks. [verified] Source: Huybers et al. 2004. The sightline
+    step between them is not measured. [open]
   direction_of_effect: decreases
   standing: inference
 links:
@@ -35,6 +51,8 @@ links:
     relationship: counteracts
     claim_tag: inference
   - target: ../../catalog/nchrp-841.md
+    relationship: cites
+  - target: ../../catalog/huybers-2004-advance-yield-markings.md
     relationship: cites
   - target: ../mechanism.ont.yml
     relationship: instance-of
