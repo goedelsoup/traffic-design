@@ -13,6 +13,12 @@ description: |
   from under 1.7% to 79% within a week and stood at 85% two years on; adding beacons on the
   median island raised it further, from 82% to 89% in a reversal test. [verified] Source:
   [Shurbutt and Van Houten 2010](../../catalog/shurbutt-van-houten-2010.md) pp. 9–10, 21.
+  Higher yielding has not yet shown up as fewer pedestrian crashes. [inference] At 147
+  Minnesota RRFB sites pedestrian crashes fell 31% after installation, but matched comparison
+  sites without beacons fell 32% (p 0.563). [verified] Source:
+  [MnDOT Report 2024-11](../../catalog/mndot-2024-11-rrfb-phb-crashes.md) Table 3.13. The
+  [NCHRP 841 estimate](../finding/nchrp-841-rrfb-pedestrian-crashes.yml) is also consistent
+  with no effect. [inference]
   At night it does not make the pedestrian easier to see. In a closed-road test, an RRFB or a
   flashing sign without lighting gave the shortest detection distances of any midblock
   treatment; "Both pedestrian crossing treatments do not illuminate the pedestrian in any
@@ -47,6 +53,8 @@ links:
   - target: ../../catalog/shurbutt-van-houten-2010.md
     relationship: cites
   - target: ../../catalog/anderson-2019-greenway-crossings.md
+    relationship: cites
+  - target: ../../catalog/mndot-2024-11-rrfb-phb-crashes.md
     relationship: cites
   - target: ../control-device.ont.yml
     relationship: instance-of

@@ -33,13 +33,33 @@ description: |
   **What it does to behaviour.** The speed reductions of 1–5 mph and crash-rate reductions of
   20–30% before intersections that the paper cites were not measured in it. [verified]
   Source: Background. Whether a quieter design keeps the speed and crash effect of the
-  traditional one is [open]. So is whether drivers habituate to strips they cross every day.
-  [open]
+  traditional one is [open].
+
+  **What it does to crashes.** An Empirical Bayes before-after study of strips on the stop
+  approaches of 154 rural stop-controlled intersections, 20 in Minnesota and 134 in Iowa, found
+  no fall in crashes overall: total crashes had a CMF of 1.118 (SE 0.086), and
+  property-damage-only crashes 1.191 (SE 0.102, significant at 0.10). [verified] Severe
+  crashes fell: KAB 0.785 (SE 0.107) and fatal-and-serious KA 0.608 (SE 0.140), both
+  significant at 0.05. [verified] The KA estimate rests on 23 crashes after installation, and
+  the authors judged the Minnesota KA reductions "not reliable even if they were statistically
+  significant". [verified] Iowa run-stop-sign crashes "seem to have decreased by 18 to 20
+  percent, but none of these reductions were statistically significant", and a shift in crash
+  types could not be examined "due to small sample sizes". [verified] Source:
+  [FHWA-HRT-12-047](../../catalog/fhwa-hrt-12-047.md) Table 2, pp. 5–7. So on this evidence
+  the strip trades crash count for severity: more minor crashes, fewer serious ones, with the
+  20–30% crash-rate fall the noise paper cites not reproduced. [inference] Drivers braking
+  earlier or harder at the strip would fit that pattern, adding minor rear-end crashes while
+  preventing some high-speed entries, but the study does not measure it. [inference] The Iowa
+  strips were installed between 1992 and 2005, and the summary does not split results by time
+  since installation. [verified] So whether drivers habituate to strips they cross every day
+  is still [open].
 properties:
   device_kind: marking
   modality: multimodal
 links:
   - target: ../../catalog/sallam-2026-transverse-rumble-strip-noise.md
+    relationship: cites
+  - target: ../../catalog/fhwa-hrt-12-047.md
     relationship: cites
   - target: ../control-device.ont.yml
     relationship: instance-of
