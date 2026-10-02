@@ -307,7 +307,8 @@ Sorted by: kind, then alphabetically.
 | [driver-attention-to-cyclists.yml](human-factor/driver-attention-to-cyclists.yml) | human-factor | Driver attention to cyclists | 5 | 14v / 9i / 1o | 0v / 1i / 0o | 61 |
 | [driver-phone-distraction.yml](human-factor/driver-phone-distraction.yml) | human-factor | Driver distraction by smartphone use | 5 | 8v / 7i / 1o | 2v / 0i / 0o | 52 |
 | [driver-sleep-loss.yml](human-factor/driver-sleep-loss.yml) | human-factor | Driver sleep loss | 3 | 10v / 3i / 1o | 1v / 0i / 0o | 44 |
-| [hazard-perception.yml](human-factor/hazard-perception.yml) | human-factor | Hazard perception | 5 | 7v / 5i / 1o | 0v / 1i / 0o | 46 |
+| [glaucomatous-visual-field-loss.yml](human-factor/glaucomatous-visual-field-loss.yml) | human-factor | Glaucomatous visual field loss in drivers | 6 | 13v / 8i / 2o | 1v / 3i / 0o | 69 |
+| [hazard-perception.yml](human-factor/hazard-perception.yml) | human-factor | Hazard perception | 7 | 8v / 6i / 1o | 0v / 2i / 0o | 58 |
 | [heat-load-tolerance-while-walking.yml](human-factor/heat-load-tolerance-while-walking.yml) | human-factor | Heat load tolerance while walking | 8 | 11v / 7i / 1o | 1v / 5i / 0o | 65 |
 | [low-speed-bicycle-balance.yml](human-factor/low-speed-bicycle-balance.yml) | human-factor | Low-speed bicycle balance control | 7 | 15v / 11i / 1o | 0v / 1i / 0o | 75 |
 | [night-pedestrian-recognition.yml](human-factor/night-pedestrian-recognition.yml) | human-factor | Night-time recognition of pedestrians by drivers | 12 | 18v / 9i / 1o | 2v / 0i / 0o | 89 |
