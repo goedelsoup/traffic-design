@@ -1,0 +1,9 @@
+format_version: 1
+phase: open-claims-from-held-sources
+type: Investigation
+input:
+  commit: 88cf8f71ff47a0adb60ac41c00d7f139d56a3cfd
+  manifest_sha256: fd83b96d530baf4f7d35b51705f10645db69e969ebf9448f72a7da1ab800be67
+  config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
+  kuten: inquiry
+  kuten_revision: 2
