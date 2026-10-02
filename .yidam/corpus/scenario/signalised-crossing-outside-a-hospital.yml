@@ -34,6 +34,12 @@ properties:
     70–79s were slower; at preferred dual-task speed it was 54.1% and 15.3%. [inference] So
     even the most favourable start leaves a large share of the oldest walkers short.
     [inference]
+    Under the 11th edition, the flashing UPRAISED HAND is followed by a steady one "for at least
+    2 seconds prior to the release of any conflicting vehicular movement", and the two together
+    "shall not be less than the calculated pedestrian clearance time". [verified] Source:
+    [MUTCD 11th edition](../../catalog/mutcd-11th-2023.md) §4I.06 ¶04. So of the 13.5 s, as
+    little as 11.5 s may flash, and nothing conflicting is released before the 13.5 s are up.
+    [inference] See [pedestrian change interval](../design-parameter/pedestrian-change-interval.yml).
     Where they are left depends on what follows the clearance. If an all-red or a protected
     turn phase follows, they are exposed only to drivers who run it. [inference] If
     permissive turning traffic is released, they meet the
@@ -60,6 +66,12 @@ links:
     relationship: checked-against
   - target: ../performance-measure/pedestrian-crossing-time.yml
     relationship: evaluated-by
+  - target: ../design-parameter/pedestrian-change-interval.yml
+    relationship: related-to
+    claim_tag: verified
+    source: mutcd-11th-2023
+  - target: ../../catalog/mutcd-11th-2023.md
+    relationship: cites
   - target: ../../catalog/burford-2026-older-pedestrian-fatality-locations.md
     relationship: cites
   - target: ../../catalog/mutcd-2009.md
