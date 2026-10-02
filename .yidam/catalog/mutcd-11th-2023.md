@@ -7,7 +7,7 @@ retrieved: 2026-09-30
 location:
   - kind: url
     value: https://mutcd.fhwa.dot.gov/pdfs/11th_Edition/part4.pdf
-    description: FHWA PDF of Part 4, pages dated December 2023 (Section 4I.06 read)
+    description: FHWA PDF of Part 4, pages dated December 2023 (Section 4I.06 read; Chapter 4H, bicycle signals, read 2026-10-01)
   - kind: url
     value: https://mutcd.fhwa.dot.gov/kno_11th_Edition.htm
     description: FHWA landing page for the 11th edition
@@ -146,3 +146,16 @@ Later, from the full-edition PDF, §4I.06 ¶19–24 and §4D.02.
 - §1B.02 ¶02 (Standard): States with their own MUTCDs or Supplements "shall revise these
   MUTCDs or Supplements to be in substantial conformance with changes to the National MUTCD
   within 2 years of the effective date of the Final Rule for the changes".
+
+**Bicycle signals, read later from Part 4, Chapter 4H (pp. 714–718).**
+
+- §4H.01 ¶01 (Option): a bicycle signal face may be used "To provide a protected bicycle
+  signal phase or a leading or lagging bicycle interval".
+- §4H.01 ¶09 (Standard): a bicycle signal face "shall only be used to control bicyclist
+  movements where bicyclists moving on a GREEN BICYCLE or YELLOW BICYCLE signal indication are
+  not in conflict with any simultaneous motor vehicle movement at the signalized location,
+  including right (or left) turns on red."
+- §4H.11 ¶02 (Guidance): "The minimum duration of the yellow change interval of a bicycle
+  signal phase should be 3 seconds." No minimum or typical duration for a leading bicycle
+  interval was found in Chapter 4H. By contrast §4I.06 ¶22 says a leading pedestrian interval
+  "should be at least 3 seconds in duration".
