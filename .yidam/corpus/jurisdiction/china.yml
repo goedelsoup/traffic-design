@@ -1,0 +1,75 @@
+class: jurisdiction
+label: China
+description: |
+  China, the source of several field studies in this corpus. They cover:
+  - two-wheeler riders at signals in Changsha, see [Ning et al. 2024](../../catalog/ning-2024-changsha-two-wheeler-red-light-running.md);
+  - e-bike riders at signals in Hangzhou, see [Xu et al. 2024](../../catalog/xu-2024-hangzhou-ebike-riding-practices.md);
+  - a 25-car platoon on a suburban road in Hefei, see [Jiang et al. 2014](../../catalog/jiang-2014-car-following-platoon-experiment.md);
+  - curve speeds on two-lane highways in Henan and Shandong, see [Hu et al. 2024](../../catalog/hu-2024-curve-radius-operating-speed.md);
+  - drone video of seven highway weaving sections, see [Yuan et al. 2025](../../catalog/yuan-2025-weaving-driving-style-drone.md).
+  [verified]
+  No Chinese design standard is held. [verified]
+
+  **Rules set at two levels.** On 1 June 2020 the national government launched the One Helmet,
+  One Seatbelt campaign, aimed at helmet use by motorcyclists and e-bike riders and seatbelt
+  use by drivers and passengers. Its strategies included helmet donations, law
+  enforcement, education, police warnings and fines. [verified] Source: Ning et
+  al. 2024, Introduction. Zhejiang's own e-bike regulations took effect on 1 July 2020. They
+  require riders and passengers to wear helmets. They also bar illegal passenger-carrying
+  and unauthorised modification, and require a standard vehicle that is registered. [verified] The authors write that
+  "similar regulations on e-bikes have only been implemented in a few provinces in China".
+  [verified] Source: Xu et al. 2024 §1. So the rules an e-bike rider rides under depend on
+  the province, and a result from one city should be tagged with its province. [inference]
+
+  **Why no national rate is held.** In Changsha in 2021, 41.5% of observed two-wheeler riders
+  ran the red, and 35.2% of e-bike riders. [verified] Source: Ning et al. 2024 Table 2. In
+  Hangzhou in June 2021, 4.26% of 99,407 e-bike riders did. [verified] Source: Xu et al. 2024
+  Table 5. Both divide by every rider observed. [verified] But the methods differ. Changsha
+  used video at randomly sampled mid-sized junctions. Hangzhou used checklist observation at
+  sites with no police within 200 m, avoiding heavy-traffic areas. [verified] Sources: the
+  two catalog entries. The e-bike rates differ about eightfold, 35.2% against 4.26%. A gap between methods this
+  different cannot be read as a
+  difference between the cities, let alone a national figure. [inference] See
+  [e-bike red-light running](../behavior/e-bike-red-light-running.yml).
+  China has "nearly 300 million e-bikes", by a figure Xu et al. cite from a source not read.
+  [verified]
+properties:
+  level: national
+  drives_on: right
+links:
+  - target: ../road-user-type/e-bike-rider.yml
+    relationship: related-to
+    claim_tag: verified
+    source: xu-2024-hangzhou-ebike-riding-practices
+  - target: ../behavior/e-bike-red-light-running.yml
+    relationship: related-to
+    claim_tag: verified
+    source: ning-2024-changsha-two-wheeler-red-light-running
+  - target: ../behavior/cyclist-red-light-running.yml
+    relationship: related-to
+    claim_tag: verified
+    source: ning-2024-changsha-two-wheeler-red-light-running
+  - target: ../flow-phenomenon/platoon-oscillation-growth.yml
+    relationship: related-to
+    claim_tag: verified
+    source: jiang-2014-car-following-platoon-experiment
+  - target: ../design-parameter/horizontal-curve-radius.yml
+    relationship: related-to
+    claim_tag: verified
+    source: hu-2024-curve-radius-operating-speed
+  - target: ../facility/freeway-weaving-section.yml
+    relationship: related-to
+    claim_tag: verified
+    source: yuan-2025-weaving-driving-style-drone
+  - target: ../../catalog/ning-2024-changsha-two-wheeler-red-light-running.md
+    relationship: cites
+  - target: ../../catalog/xu-2024-hangzhou-ebike-riding-practices.md
+    relationship: cites
+  - target: ../../catalog/jiang-2014-car-following-platoon-experiment.md
+    relationship: cites
+  - target: ../../catalog/hu-2024-curve-radius-operating-speed.md
+    relationship: cites
+  - target: ../../catalog/yuan-2025-weaving-driving-style-drone.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of
