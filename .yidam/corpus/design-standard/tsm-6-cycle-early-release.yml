@@ -1,0 +1,64 @@
+class: design-standard
+label: Traffic Signs Manual cycle early release duration
+description: |
+  The UK guidance on how long a [cycle early release](../control-scheme/cycle-early-release.yml)
+  should run. The rule is a criterion with a default. The release "should be long enough to
+  allow cyclists to travel beyond the left turn conflict point before other vehicles reach that
+  point". "Experience so far suggests an early start phase of 4 s gives cyclists good priority
+  without unduly delaying traffic." Designers may use 4 s as a default but "should confirm this
+  is suitable through on-site observations once installed". "An early start phase of less than
+  3 s is not recommended." [verified] Source:
+  [Traffic Signs Manual Chapter 6](../../catalog/dft-2019-traffic-signs-manual-chapter-6.md)
+  §12.4.9. Where a green cycle aspect replaces low-level cycle signals, "Typically an extra 2 s
+  are required", because there is no red and amber to warn riders. [verified] Source: §12.13.3.
+  The design guide repeats the 4 s and the 3 s floor. [verified] Source:
+  [LTN 1/20](../../catalog/dft-2020-ltn-1-20-cycle-infrastructure-design.md) §10.6.40. The
+  left turn there is the near-side turn of left-hand traffic. [inference]
+
+  **What the numbers rest on.** The 4 s comes from "Experience so far". Neither document
+  gives data, a site count or a derivation in the passages read. [verified] The criterion
+  itself depends on how far the conflict point lies from the stop line and how fast a cyclist
+  gets going from rest. [inference] The manual quantifies neither in the passages read.
+  [verified] In a 7.5 m deep
+  [advanced stop line](../design-parameter/advanced-stop-line-depth.yml) a cyclist may wait up
+  to 7.5 m behind its front line, against 4 m in the shallowest. Those at the back have further
+  to go to the conflict point, so a fixed 4 s cannot fit every depth equally well. [inference] The extra 2 s for a green aspect is the manual's allowance for
+  [perception-reaction time](../human-factor/perception-reaction-time.yml) with no warning.
+  [inference] How many cyclists clear the conflict point within 3 or 4 s is [open].
+
+  **Against the US rules.** The MUTCD permits a leading bicycle interval but gives it no
+  duration in its bicycle signal chapter. Its leading pedestrian interval "should be at least
+  3 seconds". [verified] Source: [MUTCD 11th edition](../../catalog/mutcd-11th-2023.md)
+  §4H.01 ¶01; §4I.06 ¶22. So the British floor for cyclists equals the US floor for
+  pedestrians. [inference] Neither text ties that figure to a measured outcome in the passages
+  read. [verified] See the [MUTCD leading pedestrian interval](mutcd-leading-pedestrian-interval.yml).
+properties:
+  document: Traffic Signs Manual, Chapter 6, Traffic Control (Department for Transport and the devolved administrations, 2019)
+  clause: Sections 12.4.8–12.4.9 and 12.13.3
+  force: guidance
+links:
+  - target: ../control-scheme/cycle-early-release.yml
+    relationship: prescribes
+    claim_tag: verified
+    source: dft-2019-traffic-signs-manual-chapter-6
+  - target: ../jurisdiction/united-kingdom.yml
+    relationship: applies-in
+    claim_tag: verified
+    source: dft-2019-traffic-signs-manual-chapter-6
+  - target: ../human-factor/perception-reaction-time.yml
+    relationship: assumes
+    claim_tag: inference
+  - target: ../design-parameter/advanced-stop-line-depth.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: mutcd-leading-pedestrian-interval.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/dft-2019-traffic-signs-manual-chapter-6.md
+    relationship: cites
+  - target: ../../catalog/dft-2020-ltn-1-20-cycle-infrastructure-design.md
+    relationship: cites
+  - target: ../../catalog/mutcd-11th-2023.md
+    relationship: cites
+  - target: ../design-standard.ont.yml
+    relationship: instance-of

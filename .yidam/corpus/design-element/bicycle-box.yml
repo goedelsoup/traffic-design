@@ -53,7 +53,13 @@ description: |
   7.5 m. [verified] Source:
   [Traffic Signs Manual Chapter 6](../../catalog/dft-2019-traffic-signs-manual-chapter-6.md)
   §12.14.5. Neither limit comes with a stated basis. [verified] Portland's boxes were judged
-  by conflicts, not by these rules. [inference]
+  by conflicts, not by these rules. [inference] British practice often pairs the box with a
+  [cycle early release](../control-scheme/cycle-early-release.yml), which gives cyclists in it
+  green a few seconds before the cars. [verified] Source: Traffic Signs Manual §12.4.8. The Portland
+  report calls a "separate cyclist-specific signal, giving cyclists a brief head start" a common
+  Dutch practice but "rare in the United States". [verified] Source: Dill et al. §1.2. Its
+  description of the typical installation lists no such signal. [verified] So its results most
+  likely describe the box without a release. [inference]
 properties:
   element_kind: surface
   primary_function: hold cyclists ahead of the car queue on red
@@ -70,6 +76,10 @@ links:
     relationship: related-to
   - target: ../design-parameter/advanced-stop-line-depth.yml
     relationship: has-parameter
+  - target: ../control-scheme/cycle-early-release.yml
+    relationship: related-to
+    claim_tag: verified
+    source: dft-2019-traffic-signs-manual-chapter-6
   - target: ../../catalog/dill-2010-bike-boxes-portland-draft.md
     relationship: cites
   - target: ../../catalog/dft-2020-ltn-1-20-cycle-infrastructure-design.md
