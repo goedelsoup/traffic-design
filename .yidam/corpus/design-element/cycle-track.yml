@@ -27,6 +27,14 @@ description: |
   The barrier protects only while the track is clear. When a vehicle or garbage blocked a
   Manhattan protected lane, 88% of riders went round it through the traffic lane. [verified]
   See the [finding](../finding/basch-2023-bike-lane-obstruction.yml).
+  A rule that bars the fastest riders from the track does not fully empty it of them. Dutch
+  speed-pedelec riders, required since 2017 to use the 50 km/h roadway, still rode 22.5% of
+  that distance on the adjacent bicycle path. The reason 63% of riders gave was feeling
+  unsafe on the roadway. [verified] On the paths they averaged 29.0 km/h and overtook another
+  cyclist about every 0.78 km. [verified] Source:
+  [Stelling et al. 2021](../../catalog/stelling-vlakveld-twisk-2021-speed-pedelec-naturalistic.md)
+  §3.2–3.3. So a track sized for bicycle speeds can carry a faster class that its design did not
+  plan for. [inference] See the [speed pedelec](../vehicle-type/speed-pedelec.yml).
   How far the barrier sits from the traffic is a design choice of its own. England's guidance
   recommends a buffer of 0.5 m beside a 30 mph road, rising to 3.5 m beside a 70 mph one, and
   allows none at 30 mph as an absolute minimum. [verified] Source:
@@ -63,6 +71,12 @@ links:
     claim_tag: verified
     source: xiao-2022-paris-lyon-cycle-infrastructure-its
   - target: ../../catalog/xiao-2022-paris-lyon-cycle-infrastructure-its.md
+    relationship: cites
+  - target: ../vehicle-type/speed-pedelec.yml
+    relationship: related-to
+    claim_tag: verified
+    source: stelling-vlakveld-twisk-2021-speed-pedelec-naturalistic
+  - target: ../../catalog/stelling-vlakveld-twisk-2021-speed-pedelec-naturalistic.md
     relationship: cites
   - target: ../design-element.ont.yml
     relationship: instance-of

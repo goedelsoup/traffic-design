@@ -11,13 +11,23 @@ description: |
   It is distinct from the [conventional bicycle](conventional-bicycle.yml) by the motor, and
   from the [electric kick scooter](electric-kick-scooter.yml) by being pedalled and seated.
   [inference] Its mass, length and front height were not measured in any source read, so the
-  properties are left empty. [open] Faster classes, such as 45 km/h speed pedelecs, are not
-  covered here. [inference]
+  properties are left empty. [open] Faster classes are a separate node: the
+  [speed pedelec](speed-pedelec.yml) assists to 45 km/h. [verified] Source:
+  [Stelling et al. 2021](../../catalog/stelling-vlakveld-twisk-2021-speed-pedelec-naturalistic.md)
+  §1.1. On Dutch bicycle paths its riders averaged 29.0 km/h, against 20.6 km/h for urban
+  pedelec commuters in a study the authors cite. [verified] Source: Table 2, §4.3. So the two
+  classes share a path but not a speed. [inference]
 properties: {}
 links:
   - target: ../road-user-type/e-bike-rider.yml
     relationship: carries
   - target: ../../catalog/riiser-2026.md
+    relationship: cites
+  - target: speed-pedelec.yml
+    relationship: related-to
+    claim_tag: verified
+    source: stelling-vlakveld-twisk-2021-speed-pedelec-naturalistic
+  - target: ../../catalog/stelling-vlakveld-twisk-2021-speed-pedelec-naturalistic.md
     relationship: cites
   - target: ../vehicle-type.ont.yml
     relationship: instance-of
