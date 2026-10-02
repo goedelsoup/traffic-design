@@ -73,9 +73,9 @@ Sorted by: kind, then alphabetically.
 | [belisha-beacon.yml](control-device/belisha-beacon.yml) | control-device | Belisha beacon (flashing yellow globe at a Zebra crossing) | 7 | 8v / 8i / 1o | 0v / 1i / 0o | 58 |
 | [blister-tactile-paving.yml](control-device/blister-tactile-paving.yml) | control-device | Blister tactile paving | 4 | 9v / 5i / 2o | 0v / 1i / 0o | 55 |
 | [chevron-alignment-sign.yml](control-device/chevron-alignment-sign.yml) | control-device | Chevron alignment sign | 10 | 13v / 5i / 2o | 1v / 0i / 0o | 74 |
-| [countdown-pedestrian-signal.yml](control-device/countdown-pedestrian-signal.yml) | control-device | Countdown pedestrian signal | 6 | 8v / 9i / 3o | — | 65 |
+| [countdown-pedestrian-signal.yml](control-device/countdown-pedestrian-signal.yml) | control-device | Countdown pedestrian signal | 8 | 13v / 13i / 2o | — | 91 |
 | [dynamic-speed-feedback-sign.yml](control-device/dynamic-speed-feedback-sign.yml) | control-device | Dynamic speed feedback sign | 6 | 7v / 5i / 1o | 0v / 2i / 0o | 55 |
-| [flashing-yellow-arrow.yml](control-device/flashing-yellow-arrow.yml) | control-device | Flashing yellow arrow (permissive left-turn display) | 9 | 14v / 5i / 1o | 5v / 1i / 0o | 85 |
+| [flashing-yellow-arrow.yml](control-device/flashing-yellow-arrow.yml) | control-device | Flashing yellow arrow (permissive left-turn display) | 10 | 20v / 7i / 1o | 5v / 1i / 0o | 105 |
 | [in-street-pedestrian-crossing-sign.yml](control-device/in-street-pedestrian-crossing-sign.yml) | control-device | In-street pedestrian crossing sign (R1-6) | 10 | 14v / 12i / 2o | 4v / 3i / 0o | 90 |
 | [longitudinal-pavement-marking.yml](control-device/longitudinal-pavement-marking.yml) | control-device | Longitudinal pavement marking (lane, centre and edge lines) | 9 | 11v / 9i / 2o | — | 74 |
 | [pedestrian-guardrail.yml](control-device/pedestrian-guardrail.yml) | control-device | Pedestrian guardrail | 6 | 13v / 7i / 1o | 0v / 2i / 0o | 54 |
@@ -105,7 +105,7 @@ Sorted by: kind, then alphabetically.
 | [max-pressure-signal-control.yml](control-scheme/max-pressure-signal-control.yml) | control-scheme | Max-pressure signal control | 9 | 14v / 6i / 2o | 1v / 3i / 0o | 81 |
 | [pedestrian-actuated-red-indication.yml](control-scheme/pedestrian-actuated-red-indication.yml) | control-scheme | Pedestrian-actuated red indication | 5 | 4v / 3i / 0o | — | 34 |
 | [pedestrian-priority-at-uncontrolled-crosswalk.yml](control-scheme/pedestrian-priority-at-uncontrolled-crosswalk.yml) | control-scheme | Pedestrian priority at an uncontrolled crosswalk | 3 | 2v / 2i / 0o | — | 22 |
-| [protected-left-turn-phasing.yml](control-scheme/protected-left-turn-phasing.yml) | control-scheme | Protected left-turn phasing | 12 | 13v / 8i / 3o | 1v / 0i / 0o | 89 |
+| [protected-left-turn-phasing.yml](control-scheme/protected-left-turn-phasing.yml) | control-scheme | Protected left-turn phasing | 13 | 15v / 10i / 2o | 1v / 0i / 0o | 99 |
 | [ramp-metering.yml](control-scheme/ramp-metering.yml) | control-scheme | Ramp metering | 3 | 10v / 5i / 1o | 0v / 1i / 0o | 45 |
 | [red-light-camera-enforcement.yml](control-scheme/red-light-camera-enforcement.yml) | control-scheme | Red light camera enforcement | 10 | 10v / 9i / 2o | 3v / 5i / 0o | 87 |
 | [right-turn-on-red.yml](control-scheme/right-turn-on-red.yml) | control-scheme | Right turn on red | 3 | 16v / 5i / 2o | — | 63 |
