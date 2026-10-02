@@ -1,0 +1,66 @@
+class: demand-profile
+label: Commercial street delivery and service peak
+description: |
+  The goods vehicles and service vans that arrive at a block of shops and stop at the kerb.
+  Each one parks for the time it takes to unload, walk to the shop, deliver and walk back.
+  [verified] Source:
+  [Campbell et al. 2018](../../catalog/campbell-2018-freight-service-parking-needs.md) §6. So
+  the profile loads the kerb as much as the travel lanes. [inference]
+
+  **How many, and when.** For 21 shops in a section of SoHo, New York City, trip attraction
+  models gave 127.57 freight trips and 7.72 service trips a day. For a 19-business suburban strip
+  mall in Troy, NY, they gave 48.02 and 6.81. [verified] Source: §3; §6. The authors put 25% of
+  freight trips in the 7–8 am hour and 63% between 6 am and noon. Service trips are spread evenly
+  over office hours, with 25% from 7 to 9 am. [verified] That gives a peak hour of 32.86 vehicles
+  in SoHo and 12.86 in Troy. [verified] Source: Table 1. The volume recorded here is the SoHo
+  figure. [inference] These are model outputs, not counts. The hourly shares came "in the absence
+  of hard data" from informal interviews with carriers. [verified] Source: §6. The model also
+  counts each delivery as its own truck trip, which the authors call the worst case. [verified]
+  Source: §5. So the true peak is likely lower where one truck serves several shops. [inference]
+  How arrivals fall within the peak hour is not given. [open]
+
+  **Kerb space needed.** At a dwell of 0.5 h per freight vehicle and 1.5 h per service vehicle,
+  SoHo needs 17.39 spaces in the peak hour and Troy 7.28. At 0.25 and 0.75 h the figures are 8.70
+  and 3.64; at 2 and 6 h they are 69.58 and 29.12. [verified] Source: Table 1. Each figure is
+  peak vehicles per hour times dwell time. [inference] So halving dwell time halves the kerb
+  space needed. [inference] In SoHo the 28 commercial spaces in front of the shops are taken by
+  "passenger vehicles with commercial license plates", and the authors judge the freight supply
+  "inadequate". [verified] Source: §5.2; §6.1. The paper ties distant parking to longer
+  cruising, congestion and emissions. [verified] Source: §7. What a delivery vehicle does when no
+  space is free, and what that does to the travel lanes, is [open].
+
+  **Distance raises dwell.** In a SoHo simulation, a loading place mid-block gave the shortest
+  dwell. At the end of the block, dwell rose about 4%; one block away 44%; two blocks away 79%.
+  [verified] Source: §6.1. Each added minute of walking holds the space longer, so local loading
+  places need fewer spaces than central ones. [verified] Source: §6.1. For the
+  [on-street parking lane](../design-element/on-street-parking-lane.yml), this argues for short
+  loading bays spread along each block, not one large one. [inference]
+
+  **Moving the peak.** Shifting all deliveries to 7 pm – 6 am cut morning peak parking needs by
+  about 80% in Troy and 70% in SoHo. Staggering deliveries over working hours cut them by about
+  60%. Moving 30% to the night, or one fewer delivery a day per shop, cut them by 10–25%.
+  [verified] Source: §6.2. The authors call the full night shift possibly "unrealistic".
+  [verified] Source: §7. These too rest on the assumed profile, and none is a field trial. [inference]
+  Service trips were left out of every scenario. [verified] Source: §6.2.
+
+  Both sites are in one state, and the paper offers them as a range for American cities.
+  [verified] Source: §5. How far the shares carry to other cities is [open]. Who drives these
+  vehicles, and in what mix of vans and trucks, is not reported. [verified] What share of the
+  peak is [light goods vehicles](../vehicle-type/light-goods-vehicle.yml) is [open].
+properties:
+  volume: 32.86
+  period: peak-hour
+  arrival_pattern: random
+links:
+  - target: ../road-user-type/driver.yml
+    relationship: composed-of
+  - target: ../design-element/on-street-parking-lane.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../vehicle-type/light-goods-vehicle.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/campbell-2018-freight-service-parking-needs.md
+    relationship: cites
+  - target: ../demand-profile.ont.yml
+    relationship: instance-of

@@ -14,11 +14,29 @@ description: |
   setting down passengers in a traffic lane are included as well as parked ones. [verified]
   Source: Material and methods. How wide the door zone is, and how far from it a cyclist rides
   where a bike lane is marked beside parking, is [open]; no source read gives either.
+
+  The same kerb serves deliveries. For 21 shops in a section of SoHo, New York City, a model
+  study put 32.86 delivery and service vehicles in the morning peak hour, needing 17.39 kerb
+  spaces at base dwell times and 69.58 at long ones. [verified] Source:
+  [Campbell et al. 2018](../../catalog/campbell-2018-freight-service-parking-needs.md) Table 1.
+  The 28 commercial spaces in front of the shops were taken by passenger vehicles with
+  commercial plates. [verified] Source: §6.1. In a simulation, loading one block from the shop
+  raised dwell by 44%, and two blocks by 79%. [verified] Source: §6.1. So where loading space
+  sits along the lane changes how much of it deliveries need. [inference] The time-of-day shares
+  behind these figures were assumed, not counted; see the
+  [commercial street delivery peak](../demand-profile/commercial-street-delivery-peak.yml).
+  [verified]
 properties:
   element_kind: edge-treatment
   primary_function: store stopped and parked vehicles at the kerb
 links:
+  - target: ../demand-profile/commercial-street-delivery-peak.yml
+    relationship: related-to
+    claim_tag: verified
+    source: campbell-2018-freight-service-parking-needs
   - target: ../../catalog/chao-2025.md
+    relationship: cites
+  - target: ../../catalog/campbell-2018-freight-service-parking-needs.md
     relationship: cites
   - target: ../design-element.ont.yml
     relationship: instance-of
