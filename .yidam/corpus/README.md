@@ -10,6 +10,10 @@ or one open question. Every node must have at least one outgoing link.
 See [corpus conventions](../.vendor/prelude/guidelines/directories.md#corpus) for authoring rules,
 the authored/generated node distinction, and `[verified]`/`[inference]`/`[open]` claim tags.
 
+Every class declares `edge_policy: characteristic`: its typed edges are what define it, and
+`related-to` is the one deliberate untyped cross-reference. See
+[the edge-policy decision](../decisions/edge-policy.yml).
+
 ## Node index
 
 <!-- REGEN: yidam corpus-index
