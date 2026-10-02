@@ -14,6 +14,12 @@ description: |
   passes the mean was 1.44 m in towns and 1.59 m on rural roads. 40% of urban passes met the
   1.5 m legal minimum and 19% of rural passes met the 2.0 m one. [verified] Source:
   [Fian et al. 2025](../../catalog/fian-2025-passing-distance-austria.md) Table 2, Fig. 3.
+  The law behind those minimums has applied since 1 October 2022. It allows a smaller gap
+  where the overtaking vehicle goes no faster than 30 km/h. [verified] Source:
+  [StVO 1960 § 15](../../catalog/austria-stvo-1960-s15-overtaking.md) § 15(4). The law does
+  not say between which points the gap is measured, so a handlebar-end reading is one choice
+  among several. [inference] See
+  [the Austrian rule](../design-standard/austria-stvo-cyclist-passing-distance.yml).
   Passes of 0.30 m or less were discarded as implausible, and only passes the rider confirmed
   were kept. [verified] Source: §2.1. So the closest passes are undercounted. [inference]
   In towns, a painted lane did not buy room in these data. [inference] Passes averaged 1.07 m beside multi-purpose
@@ -29,6 +35,12 @@ properties:
   unit: m
   better_when: higher
 links:
+  - target: ../design-standard/austria-stvo-cyclist-passing-distance.yml
+    relationship: related-to
+    claim_tag: verified
+    source: austria-stvo-1960-s15-overtaking
+  - target: ../../catalog/austria-stvo-1960-s15-overtaking.md
+    relationship: cites
   - target: ../interaction/motor-vehicle-overtaking-cyclist.yml
     relationship: measures
   - target: ../../catalog/perez-zuriaga-2021.md
