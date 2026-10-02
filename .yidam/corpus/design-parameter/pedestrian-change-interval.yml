@@ -1,0 +1,71 @@
+class: design-parameter
+label: Pedestrian change interval
+description: |
+  How long the flashing don't-walk is shown after the WALK ends. It is the time for people
+  already on the crossing to finish it; nobody should start in it. [verified] Source:
+  [FHWA Signal Timing Manual](../../catalog/fhwa-hop-08-024-signal-timing-manual.md)
+  pp.5-15 to 5-16. Unlike the [walk interval](walk-interval-duration.yml), whose recommended
+  length rises with pedestrian volume, this one is set by crossing distance and walking speed.
+  [inference]
+  The MUTCD times it from a walking speed of 3.5 ft/s, from the kerb at the end of WALK to the
+  far side or to a median wide enough to wait on. After it comes a steady don't-walk buffer of
+  at least 2 s before conflicting traffic is released. The change interval and the buffer
+  together must be no shorter than the calculated clearance time. [verified] Source:
+  [MUTCD 11th edition](../../catalog/mutcd-11th-2023.md) §4I.06 ¶04, ¶07. Earlier editions
+  timed it only to the centre of the farthest lane. [verified] Source: FHWA Signal Timing
+  Manual p.5-15. The manual itself still quotes the older 4.0 ft/s, which the 2009 edition
+  replaced. [inference]
+  The clearance time is distance over speed. At 3.5 ft/s it is 11 s for a 40 ft crossing,
+  17 s for 60 ft, 23 s for 80 ft and 29 s for 100 ft. [verified] Source: Table 5-9. Skew
+  lengthens it: a 61 ft crossing becomes 76 ft at a 60-degree skew, and the clearance goes
+  from 18 s to 22 s. [verified] Source: p.3-2. Agencies differ on whether part of it may
+  run during the vehicles' yellow and red. [verified] Source: p.5-16.
+  The 3.5 ft/s is about 1.07 m/s. [inference] Pedestrians over 60 had a 15th-percentile speed
+  of 0.92 m/s; see [walking speed](../human-factor/walking-speed.yml). At that speed a
+  15 m crossing takes about 2.2 s longer than the timing assumes, and a 25 m crossing about
+  3.7 s longer. [inference] If the buffer is counted toward the clearance time, as the
+  standard allows, a slow walker who left at the end of WALK can still be in the road when
+  conflicting traffic is released. [inference] That is the gap that
+  [detector-extended clearance](../control-scheme/detector-extended-pedestrian-clearance.yml)
+  is meant to close. [inference]
+  The interval is also when many people start anyway. At six Brisbane crossings, 7.3% of
+  crossings began on the flashing red man, which local rules forbid. [verified] Source:
+  [King et al. 2009](../../catalog/king-2009.md) Table 1; see
+  [crossing against the signal](../behavior/pedestrian-red-light-crossing.yml). Whether a
+  longer change interval invites more late starts is [open].
+properties:
+  symbol: PC
+  unit: s
+  quantity_kind: time
+  typical_min: 11
+  typical_max: 29
+links:
+  - target: ../control-scheme/fixed-time-signal-control.yml
+    relationship: parameter-of
+    claim_tag: inference
+  - target: ../control-device/pedestrian-signal-head.yml
+    relationship: related-to
+    claim_tag: verified
+    source: mutcd-11th-2023
+  - target: walk-interval-duration.yml
+    relationship: related-to
+    claim_tag: verified
+    source: mutcd-11th-2023
+  - target: ../human-factor/walking-speed.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../control-scheme/detector-extended-pedestrian-clearance.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../behavior/pedestrian-red-light-crossing.yml
+    relationship: related-to
+    claim_tag: verified
+    source: king-2009
+  - target: ../../catalog/mutcd-11th-2023.md
+    relationship: cites
+  - target: ../../catalog/fhwa-hop-08-024-signal-timing-manual.md
+    relationship: cites
+  - target: ../../catalog/king-2009.md
+    relationship: cites
+  - target: ../design-parameter.ont.yml
+    relationship: instance-of

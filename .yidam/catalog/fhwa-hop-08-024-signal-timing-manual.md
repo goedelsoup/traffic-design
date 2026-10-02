@@ -28,6 +28,23 @@ Associates, Inc. Bibliographic details are from the technical report documentati
   be used if pedestrian volumes are low". Table 5-8 gives 10 to 15 s for high pedestrian
   volume areas, 7 to 10 s for typical volume and a longer cycle, 7 s for typical volume and a
   shorter cycle, and 4 s for negligible volume.
+- **Pedestrian clearance** (pp.5-15 to 5-16, Table 5-9).
+  - "When the pedestrian clearance interval begins, pedestrians should either complete their
+    crossing if already in the intersection or refrain from entering the intersection until
+    the next pedestrian walk interval is displayed."
+  - "Note that previous editions of the MUTCD only required the clearance time to be as long
+    as needed for the pedestrian to reach the center of the farthest traveled lane."
+  - "Pedestrian clearance time is computed as the crossing distance divided by the walking
+    speed." "The MUTCD recommends a walking speed value of 4.0 feet per second (ft/s)."
+  - Table 5-9, PCT = Dc / vp: at 3.5 ft/s, 11 s for 40 ft, 17 s for 60 ft, 23 s for 80 ft and
+    29 s for 100 ft; at 3.0 ft/s, 13 to 33 s; at 4.0 ft/s, 10 to 25 s.
+  - Two agency practices: the clearance ends at the onset of yellow (PC = PCT), or part of it
+    runs in the change period (PC = PCT − (Y + R)). "The practice of exclusing the change and
+    clearance intervals may place pedestrians at risk if a concurrent permissive left turn
+    movement is receiving a yellow".
+- **Skew** (§3, p.3-2): a 61-foot crosswalk "can extend to 76 feet if the intersection is
+  skewed to 60 degrees"; "for a pedestrian walking speed of 3.5 ft/s, the clearance interval
+  increases from 18 seconds to 22 seconds."
 - **Cycle length, critical intersection methods** (pp.6-32 to 6-35).
   - "Webster used computer simulation and field observation to develop a cycle-optimization
     equation intended to minimize delays when arrivals are random."
@@ -54,6 +71,9 @@ Webster's own report (Road Research Technical Paper No. 30, HMSO, 1958; referenc
 obtained. The formula is taken from this manual.
 
 **Defects noticed:**
+- The 4.0 ft/s walking speed the manual attributes to the MUTCD is the pre-2009 value; the
+  2009 and 2023 editions use 3.5 ft/s. Table 5-9 and the equation numbering (PC = PCT is
+  labelled 5-3 but called "Equation 5-4") are otherwise consistent with the text.
 - Equation 6-2 does not address "pedestrian crossing requirements" (p.6-33), and Equation
   6-1 is described as resting on vehicular delay. Neither gives pedestrian delay.
 - The manual gives no source or data for the claim that long cycles reduce pedestrian

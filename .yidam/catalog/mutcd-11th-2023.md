@@ -37,6 +37,17 @@ Later, from the full-edition PDF, §4I.06 ¶19–24 and §4D.02.
   curb face or pavement edge, to the far side.
 - Figure 4I-4 adds a **Buffer Interval** of at least 2 s after the pedestrian change interval;
   its legend says the buffer "shall always be provided and displayed".
+- **¶04** (Standard, pp.723–724): "A pedestrian change interval consisting of a flashing
+  UPRAISED HAND (symbolizing DONT WALK) signal indication shall begin immediately following
+  the WALKING PERSON (symbolizing WALK) signal indication. Following the pedestrian change
+  interval, a buffer interval consisting of a steady UPRAISED HAND (symbolizing DONT WALK)
+  signal indication shall be displayed for at least 2 seconds prior to the release of any
+  conflicting vehicular movement. The sum of the time of the pedestrian change interval and
+  the buffer interval shall not be less than the calculated pedestrian clearance time".
+- **¶13** (Support): "The pedestrian clearance time is intended to allow pedestrians who
+  started crossing during the walk interval to complete their crossing."
+- **¶16** (Standard): where clearance reaches only a median, "median-mounted pedestrian
+  signals ... shall be provided".
 - **Leading pedestrian interval.**
   - ¶19 (Option, p.725): at intersections with high pedestrian volumes and high conflicting
     turning volumes, "a brief leading pedestrian interval … may be used to reduce conflicts
