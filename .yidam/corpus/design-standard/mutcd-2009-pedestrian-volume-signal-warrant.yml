@@ -35,7 +35,29 @@ description: |
   [daily pedestrian demand](../demand-profile/signalised-intersection-daily-pedestrians.yml)
   profile allows. [inference] At the floor, four hours need at least 428 pedestrians
   crossing, more than eight times the mean daily total at that profile's suburban Arizona
-  sites. [inference] Whether the 11th edition kept these curves was not read here. [open]
+  sites. [inference]
+
+  **What the current edition says.** The 11th edition with Revision 1 keeps the warrant at
+  §4C.05 and keeps its purpose. [verified] Source:
+  [MUTCD 11th edition with Revision 1](../../catalog/mutcd-11th-r1-2025.md) §4C.05, pp. 656–660.
+  - The floors of 107 and 133 pedestrians an hour are unchanged, and so are the 70% floors of
+    75 and 93. [verified] Source: Figures 4C-5 to 4C-8. The curve shapes are images and were
+    compared only at their floors. [verified]
+  - The figures now also print the halved floors for slow crossers: 53, 66, 37 and 46.
+    [verified]
+  - The 70% captions now read "ABOVE 35 MPH". This was marked Rev. 1 and matches ¶03.
+    [verified] Source: p. 659.
+  - The warrant is weaker in force. ¶02 now reads "should be considered if an engineering
+    study finds" a criterion is met, which is Guidance where 2009 had a Standard ("shall be
+    considered"). [verified] Source: §4C.05 ¶02. So this node's `force: mandatory` describes the
+    2009 text only. [inference]
+  - The 1-hour criterion now names "any four consecutive 15-minute periods". [verified]
+  - A divided street with a refuge may be tested one direction at a time. [verified] Source:
+    ¶04.
+  - A signal "may not be needed" where adjacent coordinated signals already give adequate gaps.
+    [verified] Source: ¶09.
+  - The 300 ft rule is unchanged, and so are the pedestrian-head Standard and the 50% reduction.
+    [verified] Source: ¶05, ¶06, ¶08.
 properties:
   document: Manual on Uniform Traffic Control Devices, 2009 edition (FHWA)
   clause: Section 4C.05, Warrant 4, Pedestrian Volume
@@ -52,6 +74,8 @@ links:
   - target: ../demand-profile/signalised-intersection-daily-pedestrians.yml
     relationship: related-to
   - target: ../../catalog/mutcd-2009.md
+    relationship: cites
+  - target: ../../catalog/mutcd-11th-r1-2025.md
     relationship: cites
   - target: ../design-standard.ont.yml
     relationship: instance-of

@@ -23,7 +23,31 @@ description: |
   MUTCD guidance, though inside the conditions where Zegeer et al. found more crashes.
   [inference] A 45 mph two-lane road also falls outside the MUTCD guidance, though inside
   Zegeer's speed rule. [inference] Whether the 2009 text drew on Zegeer et al. is not stated
-  in the section read. [verified] Whether the 11th edition changed ¶09 is [open].
+  in the section read. [verified]
+
+  **What the current edition says.** The 11th edition with Revision 1 moves this guidance to
+  §3C.02 ¶06 and changes it. [verified] Source:
+  [MUTCD 11th edition with Revision 1](../../catalog/mutcd-11th-r1-2025.md) §3C.02 ¶06, p. 589,
+  marked Rev. 1. The conditions are now alternatives joined by "or", and any one of them is
+  enough:
+  - A: four or more lanes, no raised median or refuge, and ADT of 12,000 or more;
+  - B: four or more lanes with one, and ADT of 15,000 or more;
+  - C: "The posted speed limit is 40 mph or greater";
+  - D: multiple-threat crashes are the predominant type on a multi-lane approach;
+  - E: "adequate visibility cannot be provided by parking prohibitions".
+
+  [verified] The 2009 wording, "should not be installed", is gone. Other measures "should be
+  considered in addition to a new marked crosswalk and signs". [verified] It is still Guidance,
+  and the section still cites no study. [verified] So both gaps named above close: the 35 mph
+  four-lane road at 20,000 a day meets condition A, and the 45 mph two-lane road meets
+  condition C. [inference] The speed threshold is now "40 mph or greater" where 2009 had
+  "exceeds 40 mph", so a road posted at exactly 40 mph is now included. [inference] The
+  wording changed from withholding the marking to adding measures alongside it. This node
+  reads that as the manual no longer telling agencies to omit the crosswalk where Zegeer et
+  al. found marking alone did worse, but to pair it with something. [inference] ¶04 also asks
+  for an engineering study at every uncontrolled approach, weighing fourteen criteria from
+  approach lanes to pedestrian ages and delays. [verified] Source: §3C.02 ¶04. The rest of
+  this node describes the 2009 text, which the properties name.
 
   The rule a marked crosswalk carries is
   [pedestrian priority at an uncontrolled crosswalk](../control-scheme/pedestrian-priority-at-uncontrolled-crosswalk.yml).
@@ -40,6 +64,8 @@ links:
   - target: ../jurisdiction/united-states.yml
     relationship: applies-in
   - target: ../../catalog/mutcd-2009.md
+    relationship: cites
+  - target: ../../catalog/mutcd-11th-r1-2025.md
     relationship: cites
   - target: ../../catalog/zegeer-2005.md
     relationship: cites
