@@ -12,10 +12,43 @@ description: |
   - The Manual for Streets research found carriageway width correlated with speed in the UK.
     [verified] Source: [Manual for Streets](../../catalog/manual-for-streets-2007.md).
 
-  All three are comparisons across sites. Wide lanes come with higher limits and more
-  important roads, so none separates width from those. No before–after study of narrowing has
-  been read. [inference] It is a central point of dispute between the capacity-oriented and
-  the self-explaining-street traditions, and the corpus holds it unresolved.
+  - On 19 US urban and suburban arterials posted at 35–45 mph, NCHRP 783 measured speeds on
+    either side of a lane-width transition on the same road, within about 2 miles. Lanes
+    averaged 9.5 ft on the narrow side and 11.8 ft on the wide; mean speeds were 41.8 and
+    41.7 mph. "Lane width was not statistically significant (p = 0.97)", with a 95% interval
+    of −0.96 to 0.99 mph. [verified] An earlier five-pair study had found 4 mph; the report
+    judges its own larger sample "more credible". [verified] Source:
+    [NCHRP Report 783](../../catalog/nchrp-783.md) Table 51, pp. 50–51.
+
+  Those are comparisons across sites, or across sections of one road. Wide lanes come with
+  higher limits and more important roads, and the paired sections can still differ in frontage.
+  [inference] Two before–after studies change the lane on the same road.
+  - Narrowing by colour alone. A collector street in Richmond Hill, Ontario, posted 50 km/h,
+    was given a coloured slurry strip 1.2 m wide along each kerb, which drivers could still
+    drive on. The 24-hour 85th percentile went from 52.6 km/h before to 50.8 km/h at one month
+    and 53.6 km/h at four months, against 55.5, 55.5 and 56.2 km/h on six comparison streets.
+    No change was significant. [verified] Source:
+    [Hadayeghi et al. 2006](../../catalog/hadayeghi-2006-coloured-slurry-lane-narrowing.md)
+    Tables 1, 3 and 4. The test treats speeds as crash counts, which inflates the error, so
+    the null is weak evidence either way. [inference]
+  - Narrowing with rumble strips. At nine high-speed rural approaches to two-way stop
+    intersections, rumble strips on the shoulder and in a painted median narrowed the smooth
+    lane to 9–10.5 ft. At least three months on, the 85th percentile fell 4.5 mph (95% CI
+    3.9–5.1) between the start of the taper and the intersection, where it had not fallen
+    before; the mean fell 3.5 mph. [verified] The reduction "was not linearly proportional to
+    lane width", and "a large number of vehicles routinely contacted the rumble strips".
+    [verified] Source: [FHWA-HRT-08-063](../../catalog/fhwa-hrt-08-063.md) Table 3, p. 14.
+    Signs, the median marking and the strips' noise and vibration all came with the narrower
+    lane, so width is not isolated. [inference]
+
+  So where narrowing is only visual on an urban street, no study read finds a speed fall,
+  while narrowing bounded by something a driver feels does slow traffic. [inference] That
+  pattern fits the pathway's step through steering corrections and perceived risk, which a
+  painted or coloured edge that costs nothing to cross may not engage. [inference] Whether a
+  narrower lane with a kerb or other hard edge, rather than a rumble strip, slows urban traffic
+  is not tested in the sources read. [open] It is a central point of dispute between the
+  capacity-oriented and the self-explaining-street traditions, and the corpus holds the
+  mechanism open.
 properties:
   pathway: |
     A narrower lane reduces the lateral margin between the vehicle and the lane edge or
@@ -34,6 +67,12 @@ links:
   - target: ../../catalog/nchrp-504.md
     relationship: cites
   - target: ../../catalog/manual-for-streets-2007.md
+    relationship: cites
+  - target: ../../catalog/nchrp-783.md
+    relationship: cites
+  - target: ../../catalog/hadayeghi-2006-coloured-slurry-lane-narrowing.md
+    relationship: cites
+  - target: ../../catalog/fhwa-hrt-08-063.md
     relationship: cites
   - target: ../mechanism.ont.yml
     relationship: instance-of
