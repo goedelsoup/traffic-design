@@ -36,8 +36,20 @@ description: |
   [shopping-street profile](../demand-profile/high-street-retail-footfall.yml), whose
   footway widths are not recorded. [inference]
   The laboratory peak is reached at a crowded, uncomfortable density, so a footway designed
-  to it would be full. [inference] The width a design should give at a stated comfort
-  level, rather than at capacity, is [open] here.
+  to it would be full. [inference]
+  London's guidance sets the width by comfort instead. It grades crowding in pedestrians per
+  metre of clear width per minute, people per hour ÷ 60 ÷ clear width, and recommends PCL B+,
+  9 to 11, "for all area types", where 31% of people have to change speed or route, brush
+  shoulders or bump. [verified] Source: [TfL Pedestrian Comfort Guidance](../../catalog/tfl-2010-pedestrian-comfort-guidance.md) pp. 6, 10, 13. At B the share is 41% and "in retail
+  areas, people start to consider avoiding the area". [verified] Source: p. 13. The scale rests
+  on over 75 London sites, filmed and surveyed, whose technical report was not read.
+  [verified] Source: p. 24; catalog defects. So the clear width for a stated comfort is flow
+  ÷ 60 ÷ 11: about 1.8 m for 1,200 people an hour and 3.0 m for 2,000. [inference] B+ is 11
+  people per metre per minute against the laboratory peak of about 90, an eighth of capacity.
+  [inference] Its recommended total widths, with no furniture, are 2 m under 600 people an
+  hour, 2.2 m up to 1,200 and 3.3 m up to 2,000; with a large piece of furniture, 2.9 m, 4.2 m
+  and 5.3 m. [verified] Source: p. 25. The bands are London-derived, and their transfer
+  elsewhere is asserted, not tested. [verified] Source: p. 24.
   Works shrink the width. Inclusive Mobility asks for at least 1200 mm, and 1000 mm absolute,
   for a walkway in the carriageway during works, and 1200 mm in lightly used areas or 1500 mm
   in busier ones beside scaffolding. [verified] Source: §4.9, pp. 38–39. See the
@@ -51,8 +63,14 @@ description: |
   [Scotland](../jurisdiction/scotland.yml).
   On a stair the comparable quantity is the
   [effective width](stair-effective-width.yml), which subtracts a boundary layer from the
-  clear width; whether a footway needs the same deduction for kerbs and building fronts is
-  [open] here.
+  clear width. London's guidance makes the same deduction on footways: on busy footways
+  "people keep at least 200mm between the building edge or kerb and their position", so the
+  clear width is the total "minus 400mm" before any furniture, and a gap under 0.6 m between
+  buffers is not counted. [verified] Source: [TfL Pedestrian Comfort Guidance](../../catalog/tfl-2010-pedestrian-comfort-guidance.md) pp. 9, 26. On empty footways people keep
+  well clear of both edges. [verified] Source: p. 26. The 200 mm comes from CCTV passing
+  distances at London sites, not from a stated sample. [verified] Source: p. 24; catalog
+  defects. The width a design should give at a stated comfort level, outside London, is still
+  [open].
 properties:
   symbol: w_fw
   unit: m
@@ -78,6 +96,8 @@ links:
     relationship: related-to
     claim_tag: inference
   - target: ../../catalog/corbetta-2018-pedestrian-pairwise-avoidance.md
+    relationship: cites
+  - target: ../../catalog/tfl-2010-pedestrian-comfort-guidance.md
     relationship: cites
   - target: ../design-parameter.ont.yml
     relationship: instance-of
