@@ -34,6 +34,7 @@ a road safety campaign, China." *Bulletin of the World Health Organization* 102(
 
 ## Method
 
+- Cameras were "placed at eight four-leg intersections in Changsha, Hunan province, China".
 - Eight four-leg intersections in Changsha, from a multistage random sample of 20. Four were
   dropped as having "at least one crossroad with 10 or more vehicle lanes", and eight as having
   "less than 100 motorcyclists and cyclists passing in a 6-hour videotaped segment".
