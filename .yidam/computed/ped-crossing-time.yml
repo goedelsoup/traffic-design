@@ -1,0 +1,267 @@
+format_version: 1
+method:
+  calculator: .yidam/capabilities/ped-crossing-time.py
+  rule: |
+    Crossing time = length / walking speed. US: change interval at 3.5 ft/s from the
+    kerb; walk the larger of 7 s and the ¶14 check, which carries a 3.0 ft/s walker from
+    6 ft behind the kerb, net of the change interval; the older-pedestrian walk carries
+    3.0 ft/s to the centre. UK: clearance at 1.2 m/s, or 1.0 m/s, rounded up to whole
+    seconds. Shortfall is the extra time a 15th-percentile walker over 60 (0.92 m/s,
+    NCHRP 562) needs beyond the timing. Lengths are illustrative. The flow-rule checks
+    use the crossing-width node's own 90 s cycle and the 1.5 ped/m/s corridor peak.
+    A check agrees when the computed figure is within the tolerance named on its row.
+signals:
+  - node: design-parameter/pedestrian-change-interval
+    pct_change_15m_s: 14.1
+    pct_shortfall_older_p15_15m_s: 2.2
+  - node: design-standard/tsm-6-pedestrian-clearance-period
+    pct_shortfall_older_p15_15m_s: 3.8
+  - node: scenario/fixed-time-signal-added-at-a-mixed-traffic-t-junction
+    pct_p15_crossing_before_s: 20.5
+    pct_p15_crossing_after_s: 28.8
+    pct_design_crossing_s: 12.5
+checks:
+  - node: "design-parameter/pedestrian-change-interval"
+    claim: "Table 5-9: 11 s for a 40 ft crossing at 3.5 ft/s"
+    stated: 11
+    computed: 11.43
+    unit: "s"
+    difference: 0.43
+    tolerance: 0.5
+    agrees: true
+  - node: "design-parameter/pedestrian-change-interval"
+    claim: "Table 5-9: 17 s for a 60 ft crossing at 3.5 ft/s"
+    stated: 17
+    computed: 17.14
+    unit: "s"
+    difference: 0.14
+    tolerance: 0.5
+    agrees: true
+  - node: "design-parameter/pedestrian-change-interval"
+    claim: "Table 5-9: 23 s for a 80 ft crossing at 3.5 ft/s"
+    stated: 23
+    computed: 22.86
+    unit: "s"
+    difference: -0.14
+    tolerance: 0.5
+    agrees: true
+  - node: "design-parameter/pedestrian-change-interval"
+    claim: "Table 5-9: 29 s for a 100 ft crossing at 3.5 ft/s"
+    stated: 29
+    computed: 28.57
+    unit: "s"
+    difference: -0.43
+    tolerance: 0.5
+    agrees: true
+  - node: "design-parameter/pedestrian-change-interval"
+    claim: "skew example: 18 s for 61 ft at 3.5 ft/s"
+    stated: 18
+    computed: 17.43
+    unit: "s"
+    difference: -0.57
+    tolerance: 0.5
+    agrees: false
+    note: "17.4 s; the source appears to round up here, where Table 5-9 rounds 11.4 s down to 11"
+  - node: "design-parameter/pedestrian-change-interval"
+    claim: "skew example: 22 s for 76 ft at 3.5 ft/s"
+    stated: 22
+    computed: 21.71
+    unit: "s"
+    difference: -0.29
+    tolerance: 0.5
+    agrees: true
+  - node: "design-parameter/pedestrian-change-interval"
+    claim: "a 0.92 m/s walker needs about 2.2 s more than the timing on 15 m"
+    stated: 2.2
+    computed: 2.24
+    unit: "s"
+    difference: 0.04
+    tolerance: 0.05
+    agrees: true
+  - node: "design-parameter/pedestrian-change-interval"
+    claim: "a 0.92 m/s walker needs about 3.7 s more than the timing on 25 m"
+    stated: 3.7
+    computed: 3.74
+    unit: "s"
+    difference: 0.04
+    tolerance: 0.05
+    agrees: true
+  - node: "design-parameter/walk-interval-duration"
+    claim: "the ¶14 check needs a walk of about 4.3 s on 15 m"
+    stated: 4.3
+    computed: 4.34
+    unit: "s"
+    difference: 0.04
+    tolerance: 0.05
+    agrees: true
+  - node: "design-parameter/walk-interval-duration"
+    claim: "the ¶14 check needs a walk of about 5.9 s on 25 m"
+    stated: 5.9
+    computed: 5.91
+    unit: "s"
+    difference: 0.01
+    tolerance: 0.05
+    agrees: true
+  - node: "design-parameter/walk-interval-duration"
+    claim: "the ¶14 walk exceeds 7 s only beyond about 32 m"
+    stated: 32
+    computed: 32.0
+    unit: "m"
+    difference: 0.0
+    tolerance: 0.5
+    agrees: true
+  - node: "design-parameter/walk-interval-duration"
+    claim: "the older-pedestrian rule gives about 8.2 s on 15 m"
+    stated: 8.2
+    computed: 8.2
+    unit: "s"
+    difference: 0.0
+    tolerance: 0.05
+    agrees: true
+  - node: "design-parameter/walk-interval-duration"
+    claim: "the older-pedestrian rule gives about 13.7 s on 25 m"
+    stated: 13.7
+    computed: 13.67
+    unit: "s"
+    difference: -0.03
+    tolerance: 0.05
+    agrees: true
+  - node: "design-parameter/walk-interval-duration"
+    claim: "3.0 ft/s is about 0.91 m/s"
+    stated: 0.91
+    computed: 0.91
+    unit: "m/s"
+    difference: 0.0
+    tolerance: 0.005
+    agrees: true
+  - node: "design-standard/tsm-6-pedestrian-clearance-period"
+    claim: "7 m at 1.0 m/s gives 7 s, rounded up"
+    stated: 7
+    computed: 7
+    unit: "s"
+    difference: 0.0
+    tolerance: 0
+    agrees: true
+  - node: "design-standard/tsm-6-pedestrian-clearance-period"
+    claim: "7 m at 1.2 m/s gives 6 s, rounded up"
+    stated: 6
+    computed: 6
+    unit: "s"
+    difference: 0.0
+    tolerance: 0
+    agrees: true
+  - node: "design-standard/tsm-6-pedestrian-clearance-period"
+    claim: "a 0.92 m/s walker needs about 7.6 s for 7 m"
+    stated: 7.6
+    computed: 7.61
+    unit: "s"
+    difference: 0.01
+    tolerance: 0.05
+    agrees: true
+  - node: "scenario/fixed-time-signal-added-at-a-mixed-traffic-t-junction"
+    claim: "a 15th-percentile 0.52 m/s takes about 29 s to cross the 15 m approach"
+    stated: 29
+    computed: 28.85
+    unit: "s"
+    difference: -0.15
+    tolerance: 0.5
+    agrees: true
+  - node: "design-parameter/crossing-width"
+    claim: "the flow rule reaches 10 m at about 2,500 pedestrians an hour"
+    stated: 2500
+    computed: 2500.0
+    unit: "ped/h"
+    difference: 0.0
+    tolerance: 25
+    agrees: true
+  - node: "design-parameter/crossing-width"
+    claim: "the rule keeps 250 pedestrians an hour per metre"
+    stated: 250
+    computed: 250.0
+    unit: "ped/h/m"
+    difference: 0.0
+    tolerance: 0
+    agrees: true
+  - node: "design-parameter/crossing-width"
+    claim: "on a 90 s cycle, about 6 people per metre waiting each cycle"
+    stated: 6
+    computed: 6.25
+    unit: "ped/m"
+    difference: 0.25
+    tolerance: 0.5
+    agrees: true
+  - node: "design-parameter/crossing-width"
+    claim: "at 1.5 ped/m/s they step off in about 4 s"
+    stated: 4
+    computed: 4.17
+    unit: "s"
+    difference: 0.17
+    tolerance: 0.5
+    agrees: true
+by_length:
+  - length_m: 7.0
+    us_change_s: 6.6
+    us_walk_check_s: 3.1
+    us_walk_s: 7.0
+    us_older_walk_s: 3.8
+    uk_clearance_s: 6
+    uk_clearance_slow_s: 7
+    p15_younger_s: 6.1
+    p15_older_s: 7.6
+    p15_older_shortfall_us_s: 1.0
+    p15_older_shortfall_uk_s: 1.8
+  - length_m: 10.0
+    us_change_s: 9.4
+    us_walk_check_s: 3.6
+    us_walk_s: 7.0
+    us_older_walk_s: 5.5
+    uk_clearance_s: 9
+    uk_clearance_slow_s: 10
+    p15_younger_s: 8.7
+    p15_older_s: 10.9
+    p15_older_shortfall_us_s: 1.5
+    p15_older_shortfall_uk_s: 2.5
+  - length_m: 15.0
+    us_change_s: 14.1
+    us_walk_check_s: 4.3
+    us_walk_s: 7.0
+    us_older_walk_s: 8.2
+    uk_clearance_s: 13
+    uk_clearance_slow_s: 15
+    p15_younger_s: 13.0
+    p15_older_s: 16.3
+    p15_older_shortfall_us_s: 2.2
+    p15_older_shortfall_uk_s: 3.8
+  - length_m: 20.0
+    us_change_s: 18.7
+    us_walk_check_s: 5.1
+    us_walk_s: 7.0
+    us_older_walk_s: 10.9
+    uk_clearance_s: 17
+    uk_clearance_slow_s: 20
+    p15_younger_s: 17.4
+    p15_older_s: 21.7
+    p15_older_shortfall_us_s: 3.0
+    p15_older_shortfall_uk_s: 5.1
+  - length_m: 25.0
+    us_change_s: 23.4
+    us_walk_check_s: 5.9
+    us_walk_s: 7.0
+    us_older_walk_s: 13.7
+    uk_clearance_s: 21
+    uk_clearance_slow_s: 25
+    p15_younger_s: 21.7
+    p15_older_s: 27.2
+    p15_older_shortfall_us_s: 3.7
+    p15_older_shortfall_uk_s: 6.3
+  - length_m: 30.0
+    us_change_s: 28.1
+    us_walk_check_s: 6.7
+    us_walk_s: 7.0
+    us_older_walk_s: 16.4
+    uk_clearance_s: 25
+    uk_clearance_slow_s: 30
+    p15_younger_s: 26.1
+    p15_older_s: 32.6
+    p15_older_shortfall_us_s: 4.5
+    p15_older_shortfall_uk_s: 7.6

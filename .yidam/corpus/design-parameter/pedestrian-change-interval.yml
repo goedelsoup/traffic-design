@@ -18,7 +18,9 @@ description: |
   The clearance time is distance over speed. At 3.5 ft/s it is 11 s for a 40 ft crossing,
   17 s for 60 ft, 23 s for 80 ft and 29 s for 100 ft. [verified] Source: Table 5-9. Skew
   lengthens it: a 61 ft crossing becomes 76 ft at a 60-degree skew, and the clearance goes
-  from 18 s to 22 s. [verified] Source: p.3-2. Agencies differ on whether part of it may
+  from 18 s to 22 s. [verified] Source: p.3-2. At 3.5 ft/s, 61 ft takes 17.4 s, so that 18 s
+  is rounded up, while Table 5-9 rounds 11.4 s down to 11; the other figures here recompute
+  within 0.5 s. [inference] Source: [the ped-crossing-time calculator](../../computed/ped-crossing-time.yml). Agencies differ on whether part of it may
   run during the vehicles' yellow and red. [verified] Source: p.5-16.
   The 3.5 ft/s is about 1.07 m/s. [inference] Pedestrians over 60 had a 15th-percentile speed
   of 0.92 m/s; see [walking speed](../human-factor/walking-speed.yml). At that speed a

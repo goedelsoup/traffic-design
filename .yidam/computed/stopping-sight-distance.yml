@@ -1,0 +1,194 @@
+format_version: 1
+method:
+  calculator: .yidam/capabilities/stopping-sight-distance.py
+  rule: |
+    d = v·t + v²/(2a), with each standard's reaction time t and deceleration a:
+    Manual for Streets 1.5 s and 4.41 m/s²; DMRB (Design Bulletin 32) 2 s and 2.45 m/s²;
+    Highway Code 0.67 s and 6.57 m/s²; AASHTO 2018 2.5 s and 11.2 ft/s² (3.41 m/s²).
+    The MfS bonnet allowance adds 2.4 m. The MUTCD 2009 Table 2C-4 stop case uses
+    2.5 s and 11.2 ft/s², less 180 ft of legibility. Level road, no grade term.
+    The envelope spans MfS up to 60 km/h (its stated scope), DMRB and AASHTO, over
+    20–120 km/h; the Highway Code's figures are not a design standard and are left out.
+    A check agrees when the computed figure is within the tolerance named on its row,
+    which is set by how the stated figure was rounded.
+signals:
+  - node: design-parameter/stopping-sight-distance
+    ssd_envelope_min_m: 11.8
+    ssd_envelope_max_m: 293.4
+    ssd_envelope_min_case: "mfs at 20 km/h"
+    ssd_envelope_max_case: "dmrb at 120 km/h"
+  - node: design-standard/manual-for-streets-stopping-sight-distance
+    ssd_at_50kmh_m: 42.7
+  - node: design-standard/aashto-green-book-stopping-sight-distance
+    ssd_at_50kmh_m: 63.0
+checks:
+  - node: "design-standard/manual-for-streets-stopping-sight-distance"
+    claim: "MfS Table 7.1 at 30 km/h: SSD 20 m"
+    stated: 20
+    computed: 20.4
+    unit: "m"
+    difference: 0.4
+    tolerance: 1.0
+    agrees: true
+  - node: "design-standard/manual-for-streets-stopping-sight-distance"
+    claim: "MfS Table 7.1 at 30 km/h: SSD adjusted for bonnet length 23 m"
+    stated: 23
+    computed: 22.8
+    unit: "m"
+    difference: -0.2
+    tolerance: 1.0
+    agrees: true
+  - node: "design-standard/manual-for-streets-stopping-sight-distance"
+    claim: "MfS Table 7.1 at 40 km/h: SSD 31 m"
+    stated: 31
+    computed: 30.7
+    unit: "m"
+    difference: -0.3
+    tolerance: 1.0
+    agrees: true
+  - node: "design-standard/manual-for-streets-stopping-sight-distance"
+    claim: "MfS Table 7.1 at 40 km/h: SSD adjusted for bonnet length 33 m"
+    stated: 33
+    computed: 33.1
+    unit: "m"
+    difference: 0.1
+    tolerance: 1.0
+    agrees: true
+  - node: "design-standard/manual-for-streets-stopping-sight-distance"
+    claim: "MfS Table 7.1 at 48 km/h: SSD 40 m"
+    stated: 40
+    computed: 40.2
+    unit: "m"
+    difference: 0.2
+    tolerance: 1.0
+    agrees: true
+  - node: "design-standard/manual-for-streets-stopping-sight-distance"
+    claim: "MfS Table 7.1 at 48 km/h: SSD adjusted for bonnet length 43 m"
+    stated: 43
+    computed: 42.6
+    unit: "m"
+    difference: -0.4
+    tolerance: 1.0
+    agrees: true
+  - node: "design-standard/manual-for-streets-stopping-sight-distance"
+    claim: "MfS Table 7.1 at 60 km/h: SSD 56 m"
+    stated: 56
+    computed: 56.5
+    unit: "m"
+    difference: 0.5
+    tolerance: 1.0
+    agrees: true
+  - node: "design-standard/manual-for-streets-stopping-sight-distance"
+    claim: "MfS Table 7.1 at 60 km/h: SSD adjusted for bonnet length 59 m"
+    stated: 59
+    computed: 58.9
+    unit: "m"
+    difference: -0.1
+    tolerance: 1.0
+    agrees: true
+  - node: "design-parameter/stopping-sight-distance"
+    claim: "AASHTO via MDOT p. 42: 200 ft of stopping sight distance at 30 mph"
+    stated: 200
+    computed: 196.4
+    unit: "ft"
+    difference: -3.6
+    tolerance: 5.0
+    agrees: true
+    note: "the design value appears to be rounded up to the next 5 ft; the rounding rule is not in the source read"
+  - node: "design-standard/aashto-green-book-stopping-sight-distance"
+    claim: "AASHTO's deceleration is 1 m/s² gentler than MfS's 4.41 m/s²"
+    stated: 1.0
+    computed: 1.0
+    unit: "m/s²"
+    difference: 0.0
+    tolerance: 0.05
+    agrees: true
+  - node: "design-parameter/advance-warning-sign-distance"
+    claim: "at 60 mph, 2.5 s and 11.2 ft/s² take about 566 ft"
+    stated: 566
+    computed: 565.7
+    unit: "ft"
+    difference: -0.3
+    tolerance: 1.0
+    agrees: true
+  - node: "design-parameter/advance-warning-sign-distance"
+    claim: "MUTCD 2009 Table 2C-4, stop case: 100 ft at 35 mph"
+    stated: 100
+    computed: 66.0
+    unit: "ft"
+    difference: -34.0
+    tolerance: 15.0
+    agrees: false
+    note: "the table lists 100 ft for every speed up to 35 mph, a floor above the formula"
+  - node: "design-parameter/advance-warning-sign-distance"
+    claim: "MUTCD 2009 Table 2C-4, stop case: 400 ft at 60 mph"
+    stated: 400
+    computed: 385.7
+    unit: "ft"
+    difference: -14.3
+    tolerance: 15.0
+    agrees: true
+  - node: "design-parameter/advance-warning-sign-distance"
+    claim: "MUTCD 2009 Table 2C-4, stop case: 650 ft at 75 mph"
+    stated: 650
+    computed: 635.2
+    unit: "ft"
+    difference: -14.8
+    tolerance: 15.0
+    agrees: true
+by_speed:
+  - speed_kmh: 20
+    mfs_m: 11.8
+    dmrb_m: 17.4
+    highway_code_m: 6.1
+    aashto_m: 18.4
+  - speed_kmh: 30
+    mfs_m: 20.4
+    dmrb_m: 30.8
+    highway_code_m: 10.9
+    aashto_m: 31.0
+  - speed_kmh: 40
+    mfs_m: 30.7
+    dmrb_m: 47.4
+    highway_code_m: 16.8
+    aashto_m: 45.9
+  - speed_kmh: 50
+    mfs_m: 42.7
+    dmrb_m: 67.1
+    highway_code_m: 24.0
+    aashto_m: 63.0
+  - speed_kmh: 60
+    mfs_m: 56.5
+    dmrb_m: 90.0
+    highway_code_m: 32.3
+    aashto_m: 82.4
+  - speed_kmh: 70
+    mfs_m: 72.0
+    dmrb_m: 116.0
+    highway_code_m: 41.8
+    aashto_m: 104.0
+  - speed_kmh: 80
+    mfs_m: 89.3
+    dmrb_m: 145.2
+    highway_code_m: 52.5
+    aashto_m: 127.9
+  - speed_kmh: 90
+    mfs_m: 108.4
+    dmrb_m: 177.6
+    highway_code_m: 64.3
+    aashto_m: 154.0
+  - speed_kmh: 100
+    mfs_m: 129.2
+    dmrb_m: 213.0
+    highway_code_m: 77.3
+    aashto_m: 182.5
+  - speed_kmh: 110
+    mfs_m: 151.7
+    dmrb_m: 251.7
+    highway_code_m: 91.5
+    aashto_m: 213.1
+  - speed_kmh: 120
+    mfs_m: 176.0
+    dmrb_m: 293.4
+    highway_code_m: 106.9
+    aashto_m: 246.1

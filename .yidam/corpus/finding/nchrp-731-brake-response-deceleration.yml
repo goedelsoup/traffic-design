@@ -10,7 +10,10 @@ description: |
   Drivers who decelerated harder also took longer to brake, and faster drivers braked sooner.
   [verified] A slow reaction and a gentle stop therefore seldom fall on the same driver. A
   yellow timed on the means protects more drivers than the two separate 85th percentiles
-  suggest. [inference]
+  suggest. [inference] A yellow timed on the means differs from ITE's by under 0.05 s at 30
+  to 60 mph. One sized for the slow 85th-percentile response (1.33 s) and the gentle
+  15th-percentile deceleration (7.32 ft/s²) together would need 5.8 s at 45 mph, against
+  4.3 s. [inference] Source: [the clearance-interval calculator](../../computed/clearance-interval.yml).
   Only drivers who chose to stop were measured, and anyone already braking at yellow onset was
   excluded. These values describe drivers who stop, not those who went or would have needed
   to stop harder. [verified] As evidence on the dilemma zone, then, the finding is biased

@@ -16,7 +16,11 @@ description: |
   lane-change case allows a perception-response time of 14.0 to 14.5 s, the stop case 2.5 s,
   and each subtracts 180 ft of legibility. [verified] Source: Table 2C-4 notes 2 and 3. At
   60 mph, 2.5 s of travel and braking at 11.2 ft/s² take about 566 ft; less 180 ft that is
-  386 ft, close to the 400 ft listed. [inference] So the stop values are stopping sight
+  386 ft, close to the 400 ft listed. [inference] At 75 mph the same arithmetic gives 635 ft
+  against 650 ft listed, and at 35 mph 66 ft against the 100 ft listed for every speed up to
+  35 mph. [inference] Source: [the stopping-sight-distance calculator](../../computed/stopping-sight-distance.yml). The listed values
+  at 60 and 75 mph sit 14 to 15 ft above the formula, which fits rounding up to the next
+  50 ft, and at low speed the 100 ft entry is a floor above it. [inference] So the stop values are stopping sight
   distance moved forward by the sign's reading distance, and they inherit its assumptions.
   [inference] See [stopping sight distance](stopping-sight-distance.yml).
   The 14 s case is almost six times the 2.5 s case because a lane change in traffic needs a

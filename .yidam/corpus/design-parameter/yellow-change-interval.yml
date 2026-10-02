@@ -13,7 +13,9 @@ description: |
   [the MUTCD 2009 rule](../design-standard/mutcd-2009-yellow-change-interval.yml). With
   t = 1 s and a = 3.05 m/s² on the level, the formula reaches 6 s at about 30 m/s
   (110 km/h) and gives 3 s at about 12 m/s (44 km/h). [inference] So the 3 s floor binds on
-  slower urban approaches, where the formula alone would give less. [inference] Other
+  slower urban approaches, where the formula alone would give less. [inference] Recomputed,
+  the two speeds are 43.9 and 109.7 km/h. [inference] Source:
+  [the clearance-interval calculator](../../computed/clearance-interval.yml). Other
   jurisdictions' values are not in the sources read. [open]
 properties:
   symbol: y

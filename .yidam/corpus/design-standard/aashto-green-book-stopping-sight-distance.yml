@@ -9,7 +9,9 @@ description: |
   itself, which is catalogued as `aashto-green-book-2018` but not obtained.
   The 2.5 s value is chosen to cover most drivers, including older drivers facing a complex
   situation, rather than the typical driver. [inference] It is 1 s longer than the UK Manual
-  for Streets' 1.5 s for streets, with a deceleration 1 m/s² gentler. [verified] Whether that conservatism raises the design speed of
+  for Streets' 1.5 s for streets, with a deceleration 1 m/s² gentler. [verified] Together they
+  make the AASHTO distance at 50 km/h 63.0 m against MfS's 42.7 m, about half as long again.
+  [inference] Source: [the stopping-sight-distance calculator](../../computed/stopping-sight-distance.yml). Whether that conservatism raises the design speed of
   the street it protects is [open].
 properties:
   document: AASHTO A Policy on Geometric Design of Highways and Streets, 7th edition (2018)

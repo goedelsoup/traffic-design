@@ -5,6 +5,10 @@ description: |
   85th-percentile speeds up to 60 km/h. It computes SSD = vt + v²/2d with a 1.5 s
   perception–reaction time and 0.45 g (4.41 m/s²) on a level road. It recommends adding 2.4 m
   for the distance from the driver to the vehicle front. [verified]
+  Recomputed from those values, its Table 7.1 figures at 30, 40, 48 and 60 km/h, with and
+  without the bonnet allowance, come out within 0.5 m of the rounded values printed.
+  [inference] Source:
+  [the stopping-sight-distance calculator](../../computed/stopping-sight-distance.yml).
   It replaces, for streets, the Design Manual for Roads and Bridges values that Design Bulletin
   32 had adopted: 2 s and 0.25 g. [verified] It gives four grounds [verified]:
   - practice abroad is less conservative;

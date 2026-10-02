@@ -1,8 +1,9 @@
 # What may run in this repository. An entry without a `run` is declared and not built, and
 # `yidam run` refuses it by name until one is written. Approved at bootstrap in
 # .yidam/decisions/proposals.yml; idm-ring in .yidam/decisions/idm-ring.yml; osm-facility,
-# cmf-composition and finding-dispersion withdrawn, and impact-energy replaced by impact-speed,
-# in .yidam/decisions/capabilities-review.yml.
+# cmf-composition and finding-dispersion withdrawn, impact-energy replaced by impact-speed, and
+# the three signal-timing and sight-distance calculators built, in
+# .yidam/decisions/capabilities-review.yml.
 
 # ── connectors (stubs in crates/) ─────────────────────────────────────────────
 
@@ -29,27 +30,32 @@ verb   = "extract"
 
 # ── calculators ───────────────────────────────────────────────────────────────
 
-# Stopping sight distance d = v·t + v²/(2a) for each design standard's assumed reaction time
-# and deceleration. Returns metres per (standard, design speed).
+# Stopping sight distance d = v·t + v²/(2a) under the reaction time and deceleration each
+# standard assumes (MfS, DMRB, Highway Code, AASHTO), checked against the figures the corpus
+# states. Decided in .yidam/decisions/capabilities-review.yml.
 [capability.stopping-sight-distance]
 kind   = "calculator"
-reads  = [".yidam/corpus/design-standard/**", ".yidam/corpus/human-factor/**", ".yidam/corpus/design-parameter/**"]
-writes = [".yidam/computed/**"]
+run    = ["python3", ".yidam/capabilities/stopping-sight-distance.py"]
+reads  = [".yidam/capabilities/stopping-sight-distance.py", ".yidam/corpus/design-parameter/stopping-sight-distance.yml", ".yidam/corpus/design-parameter/advance-warning-sign-distance.yml", ".yidam/corpus/design-standard/manual-for-streets-stopping-sight-distance.yml", ".yidam/corpus/design-standard/aashto-green-book-stopping-sight-distance.yml", ".yidam/corpus/human-factor/perception-reaction-time.yml"]
+writes = [".yidam/computed/stopping-sight-distance.yml"]
 verb   = "compute"
 
-# Yellow change interval y = t + v/(2a + 2Gg) plus all-red clearance (w + L)/v.
-# Returns seconds per approach.
+# Yellow change interval y = t + v/(2a + 2Gg) plus all-red clearance (w + L)/v, under ITE's
+# inputs and NCHRP 731's field values, with the Type I dilemma zone a 3 s yellow leaves.
 [capability.clearance-interval]
 kind   = "calculator"
-reads  = [".yidam/corpus/human-factor/**", ".yidam/corpus/design-parameter/**", ".yidam/corpus/control-scheme/**"]
-writes = [".yidam/computed/**"]
+run    = ["python3", ".yidam/capabilities/clearance-interval.py"]
+reads  = [".yidam/capabilities/clearance-interval.py", ".yidam/corpus/design-parameter/yellow-change-interval.yml", ".yidam/corpus/design-standard/mutcd-2009-yellow-change-interval.yml", ".yidam/corpus/finding/nchrp-731-brake-response-deceleration.yml", ".yidam/corpus/finding/retting-2002-change-interval-retiming.yml", ".yidam/corpus/mechanism/yellow-interval-dilemma-zone.yml", ".yidam/corpus/vehicle-type/passenger-car.yml"]
+writes = [".yidam/computed/clearance-interval.yml"]
 verb   = "compute"
 
-# Pedestrian clearance time = crossing width / design walking speed. Returns seconds.
+# Pedestrian crossing time = length / walking speed under the US and UK timing rules, with
+# the shortfall for slow walkers and the British crossing-width flow rule.
 [capability.ped-crossing-time]
 kind   = "calculator"
-reads  = [".yidam/corpus/human-factor/**", ".yidam/corpus/design-parameter/**", ".yidam/corpus/design-standard/**"]
-writes = [".yidam/computed/**"]
+run    = ["python3", ".yidam/capabilities/ped-crossing-time.py"]
+reads  = [".yidam/capabilities/ped-crossing-time.py", ".yidam/corpus/design-parameter/pedestrian-change-interval.yml", ".yidam/corpus/design-parameter/walk-interval-duration.yml", ".yidam/corpus/design-parameter/crossing-width.yml", ".yidam/corpus/design-standard/tsm-6-pedestrian-clearance-period.yml", ".yidam/corpus/design-standard/mutcd-pedestrian-walking-speed.yml", ".yidam/corpus/human-factor/walking-speed.yml", ".yidam/corpus/scenario/fixed-time-signal-added-at-a-mixed-traffic-t-junction.yml"]
+writes = [".yidam/computed/ped-crossing-time.yml"]
 verb   = "compute"
 
 # Speed at which a vehicle reaches a pedestrian standing at a given distance, after a

@@ -5,7 +5,13 @@ description: |
   object in the lane: the distance covered during the perception-reaction time plus the
   braking distance, d = v·t + v² / (2a). [inference] It depends entirely on the design speed
   and the two human-factor values assumed, which is why standards that agree on the formula
-  disagree on the result. [inference]
+  disagree on the result. [inference] Recomputed from each standard's constants, at 50 km/h
+  the Manual for Streets gives 42.7 m, AASHTO 63.0 m and DMRB 67.1 m; the Highway Code's
+  stopping distance is 24.0 m. [inference] Over 20 to 120 km/h the design standards run from
+  about 12 m (MfS at 20 km/h) to 293 m (DMRB at 120 km/h), and AASHTO reaches 246 m at
+  120 km/h. [inference] Source: [the stopping-sight-distance calculator](../../computed/stopping-sight-distance.yml). A typical
+  maximum of 250 m would fit AASHTO but not DMRB's constants above about 110 km/h, so it is
+  set at 295 m here. [inference]
   The values in standards are sized for a passenger car. A truck brakes over a longer
   distance, but its driver's eye is higher. NCHRP Report 505 judges that the 2.4 m eye height
   "may partially or completely offset" the longer braking distance on a crest, but not on a
@@ -34,7 +40,7 @@ properties:
   unit: m
   quantity_kind: length
   typical_min: 20
-  typical_max: 250
+  typical_max: 295
 links:
   - target: ../design-element/travel-lane.yml
     relationship: parameter-of

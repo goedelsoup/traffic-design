@@ -25,7 +25,9 @@ description: |
   1.15 m/s for ages 13 to 60 and 0.92 m/s for those over 60; see
   [walking speed](../human-factor/walking-speed.yml). By that measure even the conventional
   value is faster than more than 15% of younger crossers, and a 0.92 m/s walker needs about
-  7.6 s for the 7 m example rather than the 6 s allowed. [inference] The manual gives no
+  7.6 s for the 7 m example rather than the 6 s allowed. [inference] On a 15 m crossing that
+  walker needs 3.8 s more than the 1.2 m/s timing, against 2.2 s more than the US 3.5 ft/s
+  timing. [inference] Source: [the ped-crossing-time calculator](../../computed/ped-crossing-time.yml). The manual gives no
   derivation for 1.2 m/s and reports no evaluation of how many people are left on the
   crossing at either speed. [verified] Whether UK walkers match the US figures is [open].
 properties:
