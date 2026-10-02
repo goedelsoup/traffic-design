@@ -68,7 +68,7 @@ The whole manuscript except the figures, which were not examined.
   pedestrians prefer to yield for the cyclist." Table 7: cyclists approached at 3.36 m/s
   where the pedestrian crossed first against 4.61 where the cyclist did (p = 0.01). Behaviour
   began to change about "5.95 m with a standard deviation of 2.73 m" from the crossing point.
-- **Limits** (Conclusion, p. 21): "Limitations of the current work are mainly related to the
+- **Limits** (Conclusion, p. 22): "Limitations of the current work are mainly related to the
   sample size of the interactions analyzed."
 
 ## Defects and cautions
