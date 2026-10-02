@@ -339,7 +339,7 @@ Sorted by: kind, then alphabetically.
 | [stop-go-rear-end-conflict.yml](interaction/stop-go-rear-end-conflict.yml) | interaction | Rear-end conflict between a stopping and a proceeding driver at yellow | 11 | 7v / 4i / 1o | 1v / 0i / 0o | 65 |
 | [trail-user-street-crossing.yml](interaction/trail-user-street-crossing.yml) | interaction | Trail user crossing a street at a trail junction | 5 | 6v / 4i / 1o | 1v / 2i / 0o | 43 |
 | [turning-vehicle-pedestrian-conflict.yml](interaction/turning-vehicle-pedestrian-conflict.yml) | interaction | Turning vehicle–pedestrian conflict | 8 | 2v / 6i / 1o | — | 41 |
-| [two-lane-overtaking.yml](interaction/two-lane-overtaking.yml) | interaction | Overtaking through the opposing lane on a two-lane road | 5 | 10v / 7i / 1o | 1v / 0i / 0o | 53 |
+| [two-lane-overtaking.yml](interaction/two-lane-overtaking.yml) | interaction | Overtaking through the opposing lane on a two-lane road | 7 | 11v / 8i / 1o | 1v / 1i / 0o | 64 |
 | [two-way-cycle-track-meeting.yml](interaction/two-way-cycle-track-meeting.yml) | interaction | Meeting an oncoming rider on a two-way cycle track | 6 | 9v / 4i / 2o | 0v / 3i / 0o | 53 |
 | [vehicle-meets-pedestrian-crossing-elsewhere.yml](interaction/vehicle-meets-pedestrian-crossing-elsewhere.yml) | interaction | Vehicle meets a pedestrian crossing away from a crossing | 6 | 8v / 11i / 1o | — | 49 |
 | [australia.yml](jurisdiction/australia.yml) | jurisdiction | Australia | 4 | 3v / 1i / 1o | — | 27 |
@@ -372,6 +372,7 @@ Sorted by: kind, then alphabetically.
 | [late-merge-at-lane-closure.yml](maneuver/late-merge-at-lane-closure.yml) | maneuver | Late merge (zipper merge) at a lane closure | 10 | 18v / 9i / 1o | 2v / 6i / 0o | 92 |
 | [moving-off-from-rest.yml](maneuver/moving-off-from-rest.yml) | maneuver | Moving off from rest | 13 | 10v / 13i / 2o | 1v / 1i / 0o | 77 |
 | [overtake-cyclist.yml](maneuver/overtake-cyclist.yml) | maneuver | Overtake a cyclist | 4 | 3v / 1i / 0o | — | 21 |
+| [overtake-on-two-lane-road.yml](maneuver/overtake-on-two-lane-road.yml) | maneuver | Overtake a slower vehicle through the opposing lane | 10 | 11v / 8i / 2o | 1v / 3i / 0o | 75 |
 | [proceed-through-on-yellow.yml](maneuver/proceed-through-on-yellow.yml) | maneuver | Proceeding through on yellow | 6 | 2v / 1i / 0o | — | 24 |
 | [reversing.yml](maneuver/reversing.yml) | maneuver | Reversing | 12 | 9v / 12i / 1o | 0v / 3i / 0o | 75 |
 | [ride-along-segment.yml](maneuver/ride-along-segment.yml) | maneuver | Ride along a road segment | 5 | 2v / 2i / 0o | — | 25 |
