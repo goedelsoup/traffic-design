@@ -113,6 +113,7 @@ Sorted by: kind, then alphabetically.
 | [pre-christmas-retail-footfall.yml](demand-profile/pre-christmas-retail-footfall.yml) | demand-profile | Pre-Christmas and Boxing Day footfall on a city-centre shopping street | 8 | 2v / 14i / 2o | — | 55 |
 | [recreational-path-cycling-season.yml](demand-profile/recreational-path-cycling-season.yml) | demand-profile | Recreational path cycling across the week and season | 3 | 13v / 5i / 2o | 1v / 0i / 0o | 48 |
 | [saturday-midday-peak.yml](demand-profile/saturday-midday-peak.yml) | demand-profile | Saturday midday peak | 6 | 6v / 7i / 1o | 0v / 1i / 0o | 45 |
+| [shared-e-scooter-trip-demand.yml](demand-profile/shared-e-scooter-trip-demand.yml) | demand-profile | Shared e-scooter trips across the day and season | 6 | 8v / 4i / 1o | 3v / 1i / 0o | 47 |
 | [signalised-intersection-daily-pedestrians.yml](demand-profile/signalised-intersection-daily-pedestrians.yml) | demand-profile | Daily pedestrian demand at a signalised intersection | 5 | 11v / 4i / 0o | — | 50 |
 | [stadium-event-pulse.yml](demand-profile/stadium-event-pulse.yml) | demand-profile | Pedestrian arrival and departure pulses on a park path to a stadium | 7 | 3v / 18i / 2o | — | 63 |
 | [summer-holiday-month-traffic.yml](demand-profile/summer-holiday-month-traffic.yml) | demand-profile | Summer holiday month traffic (motorways up, towns down) | 8 | 12v / 11i / 1o | 2v / 4i / 0o | 73 |
@@ -460,7 +461,7 @@ Sorted by: kind, then alphabetically.
 | [cyclist.yml](road-user-type/cyclist.yml) | road-user-type | Cyclist | 14 | 11v / 11i / 1o | — | 104 |
 | [driver.yml](road-user-type/driver.yml) | road-user-type | Driver | 10 | 5v / 4i / 0o | 1v / 0i / 0o | 53 |
 | [e-bike-rider.yml](road-user-type/e-bike-rider.yml) | road-user-type | E-bike rider | 5 | 12v / 9i / 6o | — | 70 |
-| [e-scooter-rider.yml](road-user-type/e-scooter-rider.yml) | road-user-type | E-scooter rider | 5 | 6v / 5i / 2o | — | 47 |
+| [e-scooter-rider.yml](road-user-type/e-scooter-rider.yml) | road-user-type | E-scooter rider | 7 | 7v / 5i / 2o | 1v / 0i / 0o | 57 |
 | [horse-rider.yml](road-user-type/horse-rider.yml) | road-user-type | Horse rider or handler | 2 | 11v / 5i / 2o | — | 40 |
 | [mobility-scooter-rider.yml](road-user-type/mobility-scooter-rider.yml) | road-user-type | Mobility scooter rider | 8 | 11v / 8i / 1o | 0v / 1i / 0o | 56 |
 | [motorcycle-delivery-rider.yml](road-user-type/motorcycle-delivery-rider.yml) | road-user-type | Motorcycle delivery rider | 4 | 9v / 6i / 3o | 1v / 0i / 0o | 51 |

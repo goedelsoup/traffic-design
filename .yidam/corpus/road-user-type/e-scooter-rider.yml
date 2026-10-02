@@ -32,6 +32,10 @@ description: |
   The rider stands on an [electric kick scooter](../vehicle-type/electric-kick-scooter.yml).
   In German crash samples of light electric vehicles, a group that includes powered bicycles,
   most crashes were loss of control or solo falls. [verified] Source: Gulino et al. §4.2–4.3.
+  On shared, rented scooters in one Canadian city, only 4% of trips began in the morning and
+  most began between 10 a.m. and 7 p.m., more at weekends and in summer. [verified] Source:
+  [Orvin et al. 2021](../../catalog/orvin-2021-kelowna-shared-e-scooter-demand.md); see
+  [shared e-scooter trip demand](../demand-profile/shared-e-scooter-trip-demand.yml).
 properties:
   protection: unprotected
 links:
@@ -42,6 +46,12 @@ links:
   - target: ../../catalog/gulino-2025.md
     relationship: cites
   - target: ../../catalog/jafari-liu-2024-escooter-pedestrian-pttc.md
+    relationship: cites
+  - target: ../demand-profile/shared-e-scooter-trip-demand.yml
+    relationship: related-to
+    claim_tag: verified
+    source: orvin-2021-kelowna-shared-e-scooter-demand
+  - target: ../../catalog/orvin-2021-kelowna-shared-e-scooter-demand.md
     relationship: cites
   - target: ../road-user-type.ont.yml
     relationship: instance-of

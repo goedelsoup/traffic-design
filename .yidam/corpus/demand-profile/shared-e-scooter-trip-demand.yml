@@ -1,0 +1,47 @@
+class: demand-profile
+label: Shared e-scooter trips across the day and season
+description: |
+  When riders start trips on rented, dockless e-scooters in a city. Its shape is a leisure
+  shape rather than a commuting one: little in the morning, most from late morning to early
+  evening, more at weekends and in summer. [verified] Source:
+  [Orvin et al. 2021](../../catalog/orvin-2021-kelowna-shared-e-scooter-demand.md). That
+  puts the load on cycle tracks and footways in the hours when people walking are also most
+  numerous. [inference]
+  The figures come from Kelowna, a mid-sized Canadian city, in the first fifteen weeks of the
+  service: 22,720 trips from 13 July to 25 October 2019. [verified] That is about 216 trips a
+  day across the whole city. [inference] Mid-day (10 a.m.–3 p.m.) held about 34% of trips,
+  afternoon (3–7 p.m.) 36% and evening (7–10 p.m.) 20%, against 4% in the morning (6–10
+  a.m.) and 5% at night. [verified] About 70% of trips came in July and August. [verified]
+  About 91% started in downtown and urban-centre areas, and 114 of the 167 census areas saw
+  no trip at all. [verified] The scooters are taken off the street at night and set out again
+  each morning, and the counts do not record how many were available where. [verified] So
+  part of the profile is the operators' supply, not the riders' demand. [inference]
+  In the count model, summer, mid-day at weekends and afternoons on weekdays raised trips,
+  and rain lowered them; so did higher ground and an older population. [verified] Trips
+  rose with the density of cycle tracks, on which e-scooters are allowed in that city.
+  [verified] Compare the [recreational path](recreational-path-cycling-season.yml), whose
+  midday plateau and summer swing this profile resembles. [inference]
+  Whether the shape holds in larger cities, in later years once the novelty fades, and in
+  places where riders may use the carriageway, is [open].
+properties:
+  period: daily
+links:
+  - target: ../road-user-type/e-scooter-rider.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: orvin-2021-kelowna-shared-e-scooter-demand
+  - target: ../vehicle-type/electric-kick-scooter.yml
+    relationship: related-to
+    claim_tag: verified
+    source: orvin-2021-kelowna-shared-e-scooter-demand
+  - target: recreational-path-cycling-season.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../context/precipitation.yml
+    relationship: related-to
+    claim_tag: verified
+    source: orvin-2021-kelowna-shared-e-scooter-demand
+  - target: ../../catalog/orvin-2021-kelowna-shared-e-scooter-demand.md
+    relationship: cites
+  - target: ../demand-profile.ont.yml
+    relationship: instance-of
