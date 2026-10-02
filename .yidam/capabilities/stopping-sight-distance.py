@@ -106,6 +106,15 @@ def checks():
         rows.append(check("design-parameter/advance-warning-sign-distance",
                           f"MUTCD 2009 Table 2C-4, stop case: {listed} ft at {mph} mph",
                           listed, d, "ft", 15.0, note))
+    # MUTCD 11th edition with Revision 1, Table 2C-3 note 3 (design-parameter/
+    # advance-warning-sign-distance): the stop case is the same 2.5 s and 11.2 ft/s², with no
+    # legibility distance named.
+    for mph, listed in ((20, 115), (35, 250), (60, 570), (75, 820), (85, 1010)):
+        d = ssd(mph * MPH, WARNING_T, WARNING_A) / FT
+        rows.append(check("design-parameter/advance-warning-sign-distance",
+                          f"MUTCD 11th edition Rev. 1 Table 2C-3, stop case: {listed} ft at {mph} mph",
+                          listed, d, "ft", 5.0,
+                          "full stopping sight distance with no legibility distance subtracted; the listed values sit 3 to 5 ft above it, which fits AASHTO rounding up to the next 5 ft"))
     return rows
 
 
@@ -177,7 +186,8 @@ def main():
         "    Manual for Streets 1.5 s and 4.41 m/s²; DMRB (Design Bulletin 32) 2 s and 2.45 m/s²;",
         "    Highway Code 0.67 s and 6.57 m/s²; AASHTO 2018 2.5 s and 11.2 ft/s² (3.41 m/s²).",
         f"    The MfS bonnet allowance adds {BONNET} m. The MUTCD 2009 Table 2C-4 stop case uses",
-        "    2.5 s and 11.2 ft/s², less 180 ft of legibility. Level road, no grade term.",
+        "    2.5 s and 11.2 ft/s², less 180 ft of legibility; the 11th edition Rev. 1 Table 2C-3",
+        "    stop case uses the same inputs with no legibility subtracted. Level road, no grade term.",
         "    The envelope spans MfS up to 60 km/h (its stated scope), DMRB and AASHTO, over",
         "    20–120 km/h; the Highway Code's figures are not a design standard and are left out.",
         "    A check agrees when the computed figure is within the tolerance named on its row,",
