@@ -51,6 +51,38 @@ Tydfil". All but one of the collisions so assigned to Wales were recorded by pol
   | England, pedestrians | 15,366 | 17,846 | 17,760 | 17,809 | 18,657 |
   | England, pedestrians killed | 309 | 332 | 340 | 352 | 324 |
 
+## By speed limit, years from October
+
+A later reading added each collision's `speed_limit`, split into 20 and 30 mph ("low") and 40
+mph and over ("high"); other codes were left out. Years run October to September, so that the
+change of 17 September 2023 falls between them. Before is the mean of October 2021–September
+2022 and October 2022–August 2023, the second scaled by 12/11; September 2023 is left out.
+Casualties a year:
+
+| | Before (a year) | Oct 2023–Sep 2024 | ratio | Oct 2024–Sep 2025 | ratio |
+|---|---:|---:|---:|---:|---:|
+| Wales, low, all casualties | 2,325 | 1,816 | 0.781 | 1,807 | 0.777 |
+| Wales, high, all casualties | 2,128 | 2,205 | 1.036 | 2,226 | 1.046 |
+| England, low, all casualties | 82,655 | 78,133 | 0.945 | 77,755 | 0.941 |
+| England, high, all casualties | 42,306 | 41,115 | 0.972 | 40,491 | 0.957 |
+| Wales, low, pedestrians | 520 | 407 | 0.783 | 398 | 0.766 |
+| Wales, high, pedestrians | 60 | 58 | 0.969 | 53 | 0.885 |
+| England, low, pedestrians | 16,471 | 16,615 | 1.009 | 17,021 | 1.033 |
+| England, high, pedestrians | 1,291 | 1,221 | 0.946 | 1,167 | 0.904 |
+
+The reader's ratios of ratios, with approximate 95% intervals that treat each count as Poisson
+(log scale, before counts summed over both years):
+
+| | Year 1 | Year 2 |
+|---|---|---|
+| All casualties, Wales low over England low | 0.83 (0.78–0.87) | 0.83 (0.78–0.87) |
+| All casualties, the same over high roads in each country | 0.78 (0.72–0.84) | 0.76 (0.70–0.82) |
+| Pedestrians, Wales low over England low | 0.78 (0.69–0.87) | 0.74 (0.66–0.83) |
+| Pedestrians, the same over high roads | 0.76 (0.54–1.07) | 0.76 (0.53–1.08) |
+
+English roads of 20 and 30 mph include English 20 mph zones and limits; the speed of traffic
+on any of these roads is not in the files.
+
 ## Defects noticed
 
 - **No exposure.** Neither file holds traffic or walking volumes, so a change in counts is
@@ -61,5 +93,7 @@ Tydfil". All but one of the collisions so assigned to Wales were recorded by pol
   short and not clean.
 - **2023 is split.** The Welsh default changed on 17 September 2023, inside the year.
 - **Small counts.** Welsh pedestrian deaths are 13 to 20 a year, too few to compare.
+- **Intervals ignore overdispersion.** Poisson intervals are too narrow if counts vary more
+  than chance from year to year.
 - **Region by district code.** Assignment uses the local authority of the collision, which the
   file records; the reader did not check it against coordinates.
