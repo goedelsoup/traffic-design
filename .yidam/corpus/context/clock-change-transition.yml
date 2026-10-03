@@ -28,8 +28,21 @@ description: |
   The reviewers would not let the literature settle a time-zone policy either way.
   [verified] Source: Conclusions. Their caution concerns all collisions. The pedestrian
   results point the same way across the US studies reported. [inference] None of the primary
-  studies was read, and all but the Irish one are from the USA. [verified] How much of the
-  pedestrian jump is light rather than a change in who walks at that hour is [open].
+  studies was read, and all but the Irish one are from the USA. [verified]
+  In Great Britain, 2021–2025, weekday pedestrian casualties in the 17:00 hour rose from 334
+  in the three weeks before the autumn change to 660 in the three weeks after. Collisions
+  there coded dark went from 16% to 91%. At hours that stayed light or stayed dark, the rise
+  was about a tenth (×1.09 and ×1.10), so relative to them the 17:00 hour rose 1.81 times.
+  The spring change ran the other way: 259 to 143 at 19:00, 0.59 relative to its controls.
+  [verified] Source:
+  [STATS19 clock-change reading](../../catalog/dft-stats19-2021-2025-clock-change-pedestrians.md).
+  The rise was not in children. Under-16s went from 100 to 111 and people aged 65 and over
+  from 33 to 123; KSI went from 87 to 250 and deaths from 2 to 16. [verified] Source: same,
+  "Who was hurt in the switch hour". Walking in the hours either side barely changed. A
+  change in who walks, confined to one hour, would have to take in more older walkers just
+  as it got dark, the reverse of what avoiding the dark would do. So most of the jump is
+  light. [inference] Its exact share is still [open], because no count of walkers by hour is
+  held and holidays fall unevenly in the windows.
   The [Ramadan fasting month](ramadan-fasting-month.yml) runs the experiment the other way:
   light keeps its solar time while trips move toward sunset, when the fast is broken.
   [inference] In Saudi Arabia in 2021, 24.47% of Ramadan road injuries attended by the
@@ -48,6 +61,8 @@ links:
     relationship: conditions
     claim_tag: inference
   - target: ../../catalog/carey-sarma-2017-dst-review.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-clock-change-pedestrians.md
     relationship: cites
   - target: ramadan-fasting-month.yml
     relationship: related-to
