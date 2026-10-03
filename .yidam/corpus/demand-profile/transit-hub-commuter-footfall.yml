@@ -24,8 +24,16 @@ description: |
   The working week was not even. The Friday mean was 11,585 and the Monday mean 14,255,
   against 18,334 to 19,416 from Tuesday to Thursday. [inference] Friday is thus about 40%
   below the midweek days. [inference] That fits the authors' suggestion that the station's
-  post-pandemic shortfall "may reflect" working from home, but neither the paper nor the
-  dataset tests that cause. [open]
+  post-pandemic shortfall "may reflect" working from home. [inference]
+  The Friday gap is in the commuting hours. With public holidays removed, Friday counts were
+  0.54 of the midweek mean at 8:00 and 0.48 at 17:00, but 0.80 at noon and 1.16 after 19:00.
+  [inference] Of the Friday shortfall, 83% fell in the three morning and three evening peak
+  hours, which carry 65.5% of a midweek day. [inference] Bourke Street Mall, a shopping
+  street, was busier on Fridays than midweek, at 1.18. [inference] Source: the 2025 extract
+  above. So fewer people commute through the station on a Friday, while the evening
+  activity around it does not fall. [inference] That fits working from home on Fridays, but
+  leave, part-time work or a compressed week would leave the same mark. Without a count from
+  before the pandemic, the dataset as read cannot tell them apart. [open]
   For a design check this means a footway or concourse by a commuter station should be sized
   from a Tuesday-to-Thursday morning count. [inference] A count taken on a Friday or Monday
   would understate it by roughly a quarter to two-fifths. [inference] The arrivals are taken
