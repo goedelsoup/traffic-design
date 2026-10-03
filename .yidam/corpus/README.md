@@ -179,7 +179,7 @@ Sorted by: kind, then alphabetically.
 | [stair-effective-width.yml](design-parameter/stair-effective-width.yml) | design-parameter | Stair effective width | 3 | 3v / 3i / 1o | — | 30 |
 | [stopping-sight-distance.yml](design-parameter/stopping-sight-distance.yml) | design-parameter | Stopping sight distance | 7 | 5v / 7i / 0o | — | 58 |
 | [walk-interval-duration.yml](design-parameter/walk-interval-duration.yml) | design-parameter | Walk interval duration | 10 | 5v / 9i / 1o | 1v / 0i / 0o | 60 |
-| [yellow-change-interval.yml](design-parameter/yellow-change-interval.yml) | design-parameter | Yellow change interval | 3 | 2v / 4i / 1o | — | 32 |
+| [yellow-change-interval.yml](design-parameter/yellow-change-interval.yml) | design-parameter | Yellow change interval | 4 | 4v / 5i / 1o | — | 45 |
 | [aashto-green-book-stopping-sight-distance.yml](design-standard/aashto-green-book-stopping-sight-distance.yml) | design-standard | AASHTO Green Book stopping sight distance | 5 | 2v / 2i / 1o | — | 30 |
 | [adb-volume-2-escape-route-and-exit-width.yml](design-standard/adb-volume-2-escape-route-and-exit-width.yml) | design-standard | Approved Document B, width and number of escape routes and exits | 6 | 13v / 7i / 1o | — | 57 |
 | [austria-stvo-cyclist-passing-distance.yml](design-standard/austria-stvo-cyclist-passing-distance.yml) | design-standard | Austrian minimum distance for overtaking a cyclist (StVO § 15(4)) | 10 | 9v / 4i / 1o | 3v / 2i / 0o | 77 |

@@ -63,6 +63,18 @@ Puffin crossings) in full.
   recommended; variable all-red 0–30 s at Puffin and 0–22 s at Toucan crossings, 0 s "if there
   are no pedestrians on the crossing", running to the maximum while pedestrians are present
   or gapping out when they leave.
+- Read later, for the amber period (2026-10-03). §6.1.2 (p.35): "The period during which an
+  amber signal is displayed is fixed at 3 seconds (s) and the red/amber signal at 2 s, with a
+  tolerance of 0.25 s either way. This is prescribed in S14‑1‑4. No variations to these
+  values are permitted. There are no other fixed time periods within the signal sequence."
+  §9.3.5 (p.56): "On high speed roads (those where the 85th percentile approach speeds at a
+  junction are 35 mph or above) the decision becomes more difficult with increasing vehicle
+  speeds." §9.3.6: the "dilemma zone" lies between "The distance at which 10% of drivers stop
+  when the signals change to amber" and "The distance at which 90% of drivers stop". §9.3.7:
+  above an 85th-percentile approach speed of 35 mph, vehicle actuation "should be supplemented
+  with Speed Assessment (SA) or Speed Discrimination (SD) equipment. These systems provide
+  green extensions to enable drivers to clear the dilemma zone safely". §10.4.5 (p.60): SA
+  extends green by "a fixed period of 5 s" when detectors read "a speed of 28 mph or more".
 - §19.1.1: a Puffin crossing is at least 2.4 m wide and uses nearside pedestrian demand
   units; §19.1.4: units 0.5 m from the line of studs so that people on the tactile paving can
   reach them.
