@@ -25,6 +25,18 @@ description: |
   author does not claim the fall is causal. [verified] The weight concern remains untested,
   because the severity model has no vehicle mass. [inference] Whether a heavier electric car
   would injure more severely, like for like, is [open].
+  Later British records narrow it. Of pedestrians hit by a single car in 2021–2025, 28.8% of
+  1,529 struck by an electric car were killed or seriously injured, against 32.5% for petrol
+  and 33.6% for diesel. [verified] Source:
+  [STATS19 pedestrians by car propulsion](../../catalog/dft-stats19-2021-2025-pedestrians-by-car-propulsion.md).
+  Holding speed limit, urban or rural area, light, the pedestrian's age band and the car's age
+  band, the odds ratio against combustion cars is 0.87 (0.77–0.99) for serious or fatal
+  injury and 0.49 (0.28–0.85) for death. [inference] Hybrids, not usually thought of as
+  heavy, came out the same, 0.86 (0.80–0.92). [inference] So, as a class, electric cars did
+  not injure pedestrians more severely; if anything less. [inference] That the hybrids match
+  them suggests the difference lies in who drives them, where and how fast, or in their
+  equipment, not in their weight. [inference] Mass is still not recorded, so whether the
+  same car made heavier would injure more is [open].
   Whether the acoustic alert is heard is a separate question. In a listening test with a
   synthesized alert at the Chinese regulatory minimum of 46 or 51 dBA, played against replayed
   traffic noise, young adults detected it less than 20% of the time under every condition.
@@ -35,6 +47,8 @@ links:
   - target: ../road-user-type/driver.yml
     relationship: carries
   - target: ../../catalog/wadud-2025.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-pedestrians-by-car-propulsion.md
     relationship: cites
   - target: ../../catalog/hsieh-2021-ev-warning-sound-detectability.md
     relationship: cites
