@@ -353,7 +353,7 @@ Sorted by: kind, then alphabetically.
 | [emergency-vehicle-right-of-way-conflict.yml](interaction/emergency-vehicle-right-of-way-conflict.yml) | interaction | Emergency vehicle right-of-way conflict | 10 | 8v / 5i / 1o | 0v / 2i / 0o | 61 |
 | [entry-circulating-merge-conflict.yml](interaction/entry-circulating-merge-conflict.yml) | interaction | Entry–circulating merge conflict | 6 | 3v / 2i / 1o | — | 29 |
 | [far-side-turn-opposing-through-conflict.yml](interaction/far-side-turn-opposing-through-conflict.yml) | interaction | Far-side turner meets an oncoming vehicle going straight on | 12 | 13v / 14i / 2o | 2v / 1i / 0o | 99 |
-| [lane-change-sideswipe-conflict.yml](interaction/lane-change-sideswipe-conflict.yml) | interaction | Lane changer meets a vehicle going ahead in the target lane | 8 | 10v / 11i / 3o | 1v / 1i / 0o | 75 |
+| [lane-change-sideswipe-conflict.yml](interaction/lane-change-sideswipe-conflict.yml) | interaction | Lane changer meets a vehicle going ahead in the target lane | 8 | 12v / 13i / 3o | 1v / 1i / 0o | 83 |
 | [motor-vehicle-overtaking-cyclist.yml](interaction/motor-vehicle-overtaking-cyclist.yml) | interaction | Motor vehicle overtaking a cyclist | 5 | 5v / 2i / 1o | — | 35 |
 | [multiple-threat-conflict.yml](interaction/multiple-threat-conflict.yml) | interaction | Multiple-threat conflict | 6 | 5v / 3i / 1o | 0v / 1i / 0o | 42 |
 | [pedestrian-head-on-avoidance.yml](interaction/pedestrian-head-on-avoidance.yml) | interaction | Two pedestrians avoiding each other head-on | 9 | 17v / 9i / 2o | 3v / 3i / 0o | 92 |
