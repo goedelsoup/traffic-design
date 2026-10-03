@@ -15,8 +15,19 @@ description: |
   (110 km/h) and gives 3 s at about 12 m/s (44 km/h). [inference] So the 3 s floor binds on
   slower urban approaches, where the formula alone would give less. [inference] Recomputed,
   the two speeds are 43.9 and 109.7 km/h. [inference] Source:
-  [the clearance-interval calculator](../../computed/clearance-interval.yml). Other
-  jurisdictions' values are not in the sources read. [open]
+  [the clearance-interval calculator](../../computed/clearance-interval.yml).
+  **The UK fixes it.** "The period during which an amber signal is displayed is fixed at 3
+  seconds (s) and the red/amber signal at 2 s, with a tolerance of 0.25 s either way", and
+  "No variations to these values are permitted." [verified] Source:
+  [Traffic Signs Manual Chapter 6](../../catalog/dft-2019-traffic-signs-manual-chapter-6.md)
+  §6.1.2, p.35. Speed is handled before the amber, not by lengthening it. Where the
+  85th-percentile approach speed is above 35 mph, detection should add speed assessment or
+  speed discrimination, which "provide green extensions to enable drivers to clear the
+  dilemma zone safely". The dilemma zone is defined as lying between the distances at which
+  10% and 90% of drivers stop at the amber. [verified] Source: §§9.3.5–9.3.7, p.56. So
+  where the US formula would give a longer yellow on a fast approach, the UK holds 3 s and
+  tries not to end the green while a driver is in the zone. [inference] Values in
+  jurisdictions other than the US and UK are not in the sources read. [open]
 properties:
   symbol: y
   unit: s
@@ -27,6 +38,8 @@ links:
   - target: ../control-scheme/fixed-time-signal-control.yml
     relationship: parameter-of
   - target: ../../catalog/mutcd-2009.md
+    relationship: cites
+  - target: ../../catalog/dft-2019-traffic-signs-manual-chapter-6.md
     relationship: cites
   - target: ../design-parameter.ont.yml
     relationship: instance-of
