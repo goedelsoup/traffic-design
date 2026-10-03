@@ -61,8 +61,16 @@ properties:
     sees, or is seen by, a walker on the second half, not to the island. [inference] For
     walkers aged 65 and over the counts are too few to be sure. At refuges in daylight they
     give 12 of 186 against 12 of 259, odds 1.42 (0.62–3.23). So a daylight excess for older
-    walkers is not ruled out. [inference] Which darkness mechanism is at work, the driver's
-    view or the walker's judgment of an approaching car's speed, is [open]. See
+    walkers is not ruled out. [inference] Split by lighting, the refuge excess is under lit
+    street lamps: 19 of 301 offside against 7 of 355 nearside, odds 3.35 (1.39–8.08). Unlit
+    and unlighted refuge cases are 1 of 23 against 1 of 21. [verified] Source: the same
+    catalog, by lighting code. With no facility, the odds are 1.70 (1.27–2.28) under lit lamps
+    and 1.18 (0.75–1.87) with no lighting at all. [inference] So the excess is not confined
+    to roads where only headlamps light the walker, and headlamp reach alone does not explain
+    it. [inference] At 30 mph refuges under lit lamps the counts are 9 of 216 against 6 of
+    263, 1.86 (0.65–5.32), too few to settle the limit this scenario names. [inference]
+    Which mechanism is at work under street lighting, the driver's view of a walker in
+    lamp-lit contrast or the walker's judgment of an approaching car's speed, is [open]. See
     [gap acceptance](../behavior/gap-acceptance.yml).
 
     **What would change it is [open].** No source read compares a refuge with a Zebra or a
