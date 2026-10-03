@@ -1,0 +1,87 @@
+---
+name: "City of Melbourne — Pedestrian Counting System (counts per hour), every sensor, August–October 2025 and August–1 October 2026, read for the AFL Grand Final days"
+description: "Hourly counts at every sensor in the dataset for August to October 2025 and August to 1 October 2026; each sensor's arrival (10:00–13:00) and departure (17:00–19:00) counts on the two Grand Final Saturdays against the median of other Saturdays, to see which counted paths carried the stadium crowd."
+type: dataset
+obtained: true
+retrieved: 2026-10-03
+ttl_days: 365
+location:
+  - kind: url
+    value: "https://data.melbourne.vic.gov.au/api/explore/v2.1/catalog/datasets/pedestrian-counting-system-monthly-counts-per-hour/exports/csv?select=location_id,sensing_date,hourday,direction_1,direction_2,pedestriancount&where=sensing_date>=date'2025-08-01' and sensing_date<date'2025-11-01' or sensing_date>=date'2026-08-01' and sensing_date<date'2026-10-02'"
+    description: CSV export as downloaded (query parameters URL-encoded in the request); 349,491 rows, 102 locations, 1 August 2025 to 1 October 2026
+  - kind: url
+    value: https://data.melbourne.vic.gov.au/explore/dataset/pedestrian-counting-system-sensor-locations/
+    description: sensor locations dataset, exported as CSV and used to name locations and their directions
+---
+
+City of Melbourne, *Pedestrian Counting System (counts per hour)*, open dataset published
+on data.melbourne.vic.gov.au. This is a fourth extract of the dataset; the
+[Birrarung Marr extract](melbourne-pedestrian-counting-system-birrarung-marr-grand-final.md)
+read one sensor, location 161, on the same two days. Event dates are from the
+[AFL match reports](afl-2025-2026-grand-final-match-reports.md).
+
+## What was read
+
+Every row's `location_id`, `sensing_date`, `hourday`, `direction_1` and `direction_2`, with
+sensor names, directions and coordinates from the locations dataset. Hours with no row count
+as zero. For each sensor, the reader summed both directions over hours 10, 11 and 12
+(arrival) and 17 and 18 (departure) on Saturday 27 September 2025 and Saturday 26 September
+2026, and took the median of the same windows over every other Saturday of the same year in
+the extract that had all those hours: 12 Saturdays in 2025, 7 or 8 in 2026. Excess is the
+Grand Final count less that median. 100 sensors qualified in 2025 and 97 in 2026.
+
+**Location 136.** "COM Pole 1120 - Towards the City, Near Federation Square Bridge",
+installed 2023-11-03, `direction_1` East and `direction_2` West, latitude −37.8184141,
+longitude 144.97357915. That is about 200 m east of location 161 (longitude 144.97131336)
+along the same riverside reach. Hourly counts, East / West:
+
+| Hour | 2025 East | 2025 West | 2026 East | 2026 West |
+|---|---:|---:|---:|---:|
+| 09:00 | 1,017 | 132 | 707 | 138 |
+| 10:00 | 2,391 | 145 | 1,827 | 223 |
+| 11:00 | 5,748 | 70 | 5,396 | 247 |
+| 12:00 | 7,643 | 71 | 6,170 | 47 |
+| 13:00 | 1,870 | 112 | 1,002 | 135 |
+| 16:00 | 107 | 145 | 116 | 154 |
+| 17:00 | 80 | 5,967 | 100 | 5,867 |
+| 18:00 | 21 | 6,101 | 89 | 7,669 |
+| 19:00 | 19 | 368 | 59 | 300 |
+
+Day totals: 2025, East 20,111 and West 14,145; 2026, East 16,300 and West 16,042. The 2026
+day has rows for 22 hours.
+
+## Arrival and departure excess, largest
+
+| Location | 2025 arrival: GF / median / excess | 2025 departure excess | 2026 arrival: GF / median / excess | 2026 departure excess |
+|---|---|---:|---|---:|
+| 161 Birrarung Marr - COM - Pole 1109 | 17,894 / 956 / 16,938 | 11,262 | 12,587 / 1,044 / 11,544 | 11,559 |
+| 136 COM Pole 1120 | 16,068 / 578 / 15,490 | 11,771 | 13,910 / 508 / 13,402 | 13,420 |
+| 35 Southbank Promenade | 9,809 / 5,886 / 3,922 | 3,373 | 4,487 / 5,687 / −1,200 | 1,766 |
+| 5 Princes Bridge | 8,053 / 5,782 / 2,271 | 2,262 | — | — |
+| 142 Hamer Hall Entrance | 4,780 / 2,712 / 2,068 | 2,139 | — | — |
+| 72 Flinders St- ACMI | 3,181 / 1,350 / 1,830 | 1,142 | 2,733 / 1,077 / 1,656 | 1,936 |
+| 14 Sandridge Bridge | 2,966 / 1,383 / 1,583 | 643 | 1,734 / 1,348 / 386 | 274 |
+| 117 114 Flinders Street Car Park Footpath | 2,338 / 822 / 1,516 | 964 | 1,770 / 828 / 942 | 2,026 |
+| 79 Flinders St (South) | 4,045 / 2,682 / 1,362 | 776 | 4,229 / 2,468 / 1,761 | 1,336 |
+| 41 Flinders La-Swanston St (West) | 9,704 / 8,470 / 1,234 | −152 | 9,581 / 7,059 / 2,522 | 469 |
+| 123 Birrarung Marr East - Batman Ave Bridge Entry | 630 / 200 / 430 | 294 | 630 / 190 / 440 | 162 |
+
+A dash: the sensor was not among the 15 largest that year and its row was not kept.
+
+Excluding 136 and 161, the positive excesses summed to 22,768 at arrival and 14,734 at
+departure in 2025, and 9,069 and 11,363 in 2026. Sensors other than 136 and 161 with an
+arrival excess over 1,000: 8 in 2025, 3 in 2026.
+
+## Defects noticed
+
+- **Excess is not crowd.** A sensor's excess may count the same people as another's, on a
+  walk past several sensors; and ordinary Saturday traffic varies, so small excesses may be
+  noise. The summed excesses are not a count of distinct people.
+- **The median base is small.** 7 to 12 Saturdays per year, some with their own events.
+- **No coverage of the ground's other approaches.** The sensors are in the central city and
+  Southbank; the dataset has none at Richmond, Jolimont or the stations, so walks from them
+  are not counted.
+- **Direction headings.** As in the Birrarung Marr extract, `direction_1` and `direction_2`
+  are matched to East and West by order.
+- **Location 136's name.** "Towards the City" names the sensor, not the direction of either
+  count.
