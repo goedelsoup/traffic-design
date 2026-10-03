@@ -37,12 +37,23 @@ listed there.
   authors "cannot conclude whether the merging behavior itself or the congestions caused by
   it lead to the difference"; with all three legs the same width, "the congestion after
   merging is obvious".
+- **Plotted values** (Fig 4, PDF p. 5; read by eye 2026-10-03, about ±0.05 m/s and ±0.1
+  1/(m·s) for the centre of each cloud). The branches overlap and are read as one. At 1.0
+  persons/m², speed was about 0.95–1.0 m/s in the stem and 0.75 in the branches; at 1.5,
+  0.9 and 0.55–0.6; at 2.0, 0.8 and 0.45; at 2.5, 0.7 and 0.35–0.4. Branch speed falls to
+  about 0.3 m/s at 3.0–3.4. Specific flow in the branches levels off at about 0.9–1.0
+  1/(m·s) from about 1.2 to 3.4 persons/m². In the stem it is about 1.4–1.5 at 1.5, 1.6–1.7
+  at 2.0 and 1.7–1.8 at 2.5, with the highest points near 1.9–2.0 and two near 2.1–2.2.
+  Below about 0.5 persons/m² the clouds coincide. The paper prints no table of these values.
+  Equal widths are stated in the paper itself: "the same corridor width b = 2.4 m" (§2) and
+  2.4 m wide measurement areas in every leg (Table 1).
 - **Profiles** (§3.2.2; Fig 6): density is highest near the junction and on the inner side of
   each branch near the corners; speed rises along the stem after the merge.
 
 **Defects noticed:**
 - "Significantly lower" carries no statistical test.
 - Flow and speed values are given in figures only, apart from the density ranges quoted.
+  The values above are by-eye readings of point clouds whose own scatter is about ±0.15–0.2.
 - The stem is as wide as each branch, so it must carry up to twice a branch's flow; merging
   and downstream capacity are confounded by design, as the authors acknowledge.
 - The corner runs' participants and date are not stated; whether they share the 2009

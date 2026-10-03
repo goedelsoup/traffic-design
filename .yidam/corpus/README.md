@@ -310,7 +310,7 @@ Sorted by: kind, then alphabetically.
 | [multichannel-bicycle-queue.yml](flow-phenomenon/multichannel-bicycle-queue.yml) | flow-phenomenon | Multichannel bicycle queue | 9 | 15v / 9i / 2o | 1v / 6i / 0o | 82 |
 | [opposite-direction-rubbernecking-slowdown.yml](flow-phenomenon/opposite-direction-rubbernecking-slowdown.yml) | flow-phenomenon | Rubbernecking slowdown in the opposite direction | 4 | 12v / 6i / 3o | 0v / 2i / 0o | 57 |
 | [pedestrian-counterflow-lanes.yml](flow-phenomenon/pedestrian-counterflow-lanes.yml) | flow-phenomenon | Lane formation and capacity loss in pedestrian counterflow | 5 | 15v / 7i / 3o | 0v / 1i / 0o | 70 |
-| [pedestrian-merge-congestion.yml](flow-phenomenon/pedestrian-merge-congestion.yml) | flow-phenomenon | Congestion before a pedestrian merge | 4 | 11v / 7i / 2o | 0v / 1i / 0o | 53 |
+| [pedestrian-merge-congestion.yml](flow-phenomenon/pedestrian-merge-congestion.yml) | flow-phenomenon | Congestion before a pedestrian merge | 4 | 11v / 12i / 1o | 0v / 1i / 0o | 63 |
 | [pedestrian-social-group-formation.yml](flow-phenomenon/pedestrian-social-group-formation.yml) | flow-phenomenon | Social-group walking formations | 9 | 6v / 8i / 1o | — | 57 |
 | [pedestrian-speed-density-relation.yml](flow-phenomenon/pedestrian-speed-density-relation.yml) | flow-phenomenon | Pedestrian fundamental diagram | 13 | 16v / 8i / 2o | 0v / 1i / 0o | 102 |
 | [platoon-dispersion.yml](flow-phenomenon/platoon-dispersion.yml) | flow-phenomenon | Platoon dispersion between signals | 6 | 8v / 4i / 2o | 0v / 3i / 0o | 48 |
