@@ -42,8 +42,24 @@ description: |
   only centreline and edge signs, and to 27% with blank panels in place of signs. [verified]
   Source: pp. 2–3. So signs alone raise yielding a lot, and the gateway raises it most.
   [inference] The legend matters, not just objects in the road. [inference] How much a
-  single centreline sign gives without enforcement, and whether the gain lasts past a short
-  trial, are still [open].
+  single centreline sign gives without enforcement is still [open].
+
+  **Over a season.** At 15 Michigan crosswalks, permanent gateways went in during August and
+  September 2015 and were scored monthly into November 2016, with signs out over the winter.
+  [verified] Source: [Van Houten and Hochmuth 2017](../../catalog/van-houten-hochmuth-2017-gateway-follow-up.md) p. 1. At the 11 midblock and intersection sites, yielding averaged 15%
+  at baseline and 75% with a temporary gateway. [verified] Source: p. 6. Once permanent,
+  yielding "remained consistently high at all sites with little evidence of decline unless
+  most of the signs were damaged". [verified] Source: p. 6. The monthly mean across these
+  sites was 60–76% in 2015 and 66–78% from May to November 2016. [verified] Source: Table 3.1,
+  p. 7. The authors read this as "not a novelty effect". [verified] Source: p. 7. Losing one
+  element left a partial effect. At one site where two of three signs were lost, "yielding
+  returned to close to baseline levels". [verified] Source: p. 38. At four roundabout and
+  traffic circle crosswalks the gain was smaller: 13% at baseline, 43% with the temporary
+  gateway, and 34–47% as a monthly mean in 2016. Yielding declined at two of the sites that
+  lost a sign. [verified] Source: Table 3.2, pp. 9–10. There was no comparison site, no crash
+  data and no observation after dark. [inference] So the yielding gain persists for at least
+  one season on straight approaches while the signs stand. [inference] Whether it lasts past
+  about 15 months, and whether it cuts crashes, is still [open].
 
   **Where it works less well.** More lanes meant less yielding at both treated and untreated
   sites (standardized b −0.35 and −0.307). [verified] Source: Table 5.7, p. 63. On a multi-lane
@@ -62,14 +78,25 @@ description: |
   [verified] Source: p. 79. So the sign is cheap to buy but, on wide roads, a maintenance
   item. [inference]
 
+  The mount matters. In the Michigan follow-up, none of 33 lane-line signs on a curb-type base
+  were destroyed. Five of 12 on a flush, spring-loaded pivot base were sheared off. One of 20
+  flexible delineators was lost. [verified] Source: Van Houten and Hochmuth 2017, Table 7.1,
+  pp. 36–37. "All of the signs destroyed were located on the right side of the road and were
+  mounted on the lane line." No sign in the gutter pan or on a curb top was destroyed.
+  [verified] Source: p. 36. Signs on the road must come out for winter ploughing; only curb-top
+  ones are likely to survive winter. [verified] Source: p. 38. The report gives no replacement
+  cost. [inference]
+
   **What a designer can take from this.** On a two-lane, 25–30 mph street an in-street sign
   is associated with high yielding. [inference] On four lanes it is struck often, and the
   St. Paul evaluation pairs it with enforcement. [inference] As a gateway,
   without enforcement, it reached 92–98% yielding at one four-lane, 35 mph site. [verified]
   Source: Hochmuth et al. 2024 p. 8. The authors cite the gateway as giving "similar rates of
   yielding" to hybrid and rapid flashing beacons. [verified] Source: p. 2. That rests on one
-  such site here, over a short trial. [inference] Whether it can stand in for a beacon on
-  such roads over years, and at what replacement cost, is [open].
+  such site here, over a short trial. [inference] A season-long follow-up found the gain held
+  on straight approaches while signs stood, and that survival depended on the mount. [inference] Whether
+  it can stand in for a beacon on four-lane roads over years, and at what replacement cost,
+  is [open].
 properties:
   device_kind: sign
   modality: visual
@@ -104,6 +131,8 @@ links:
   - target: ../../catalog/morris-2019-saint-paul-crosswalk-enforcement-engineering.md
     relationship: cites
   - target: ../../catalog/nchrp-562.md
+    relationship: cites
+  - target: ../../catalog/van-houten-hochmuth-2017-gateway-follow-up.md
     relationship: cites
   - target: ../control-device.ont.yml
     relationship: instance-of
