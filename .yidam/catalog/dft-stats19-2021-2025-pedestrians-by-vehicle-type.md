@@ -1,6 +1,6 @@
 ---
 name: "Department for Transport — road safety open data (STATS19), collision, vehicle and casualty files 2021–2025, pedestrian casualties by striking vehicle type"
-description: "Police-recorded personal injury collisions on public roads in Great Britain, 2021–2025; the three files joined to count pedestrian casualties by the type and manoeuvre of the vehicle that struck them and by urban or rural area, for cars, taxis and vans; vans also grouped by make and model into size classes."
+description: "Police-recorded personal injury collisions on public roads in Great Britain, 2021–2025; the three files joined to count pedestrian casualties by the type and manoeuvre of the vehicle that struck them and by urban or rural area, for cars, taxis, vans and buses; vans also grouped by make and model into size classes."
 type: dataset
 obtained: true
 retrieved: 2026-10-01
@@ -51,7 +51,12 @@ Every row of the three files, and the 2024 code list of the 2025 data guide.
   | on footway or verge | 7,198 | 240 | 1,280 |
   | on footway or verge, vehicle reversing | 1,006 | 43 | 203 |
 
-  The remaining 14,706 were struck by other vehicle types. Van-struck casualties by year,
+  The remaining 14,706 were struck by other vehicle types. A later reading (2026-10-03)
+  counted `vehicle_type` 11 "Bus or coach (17 or more pass seats)": 3,217 pedestrians struck,
+  102 killed; urban 2,997 and 88; rural 220 and 14. `vehicle_type` 10 "Minibus (8 - 16
+  passenger seats)" struck 213, 10 killed. Pedal cyclists (`casualty_type` 1, `casualty_class`
+  1) hurt in two-vehicle collisions whose other vehicle was a bus or coach: 1,123, 13 killed,
+  1,011 urban; a car 56,333, urban 47,603; a taxi 2,705, urban 2,605. Van-struck casualties by year,
   2021 to 2025: 1,347, 1,427, 1,429, 1,392, 1,514.
 - **Vans by make and model.** A later reading took `generic_make_model` from the vehicle file
   and grouped van models (`vehicle_type` 19) into three size classes. The grouping is the
