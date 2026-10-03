@@ -417,7 +417,7 @@ Sorted by: kind, then alphabetically.
 | [darkness-detection-delay.yml](mechanism/darkness-detection-delay.yml) | mechanism | Darkness delays detection of pedestrians | 7 | 4v / 5i / 1o | — | 45 |
 | [density-limits-walking-speed.yml](mechanism/density-limits-walking-speed.yml) | mechanism | Crowding forces walkers to slow down | 7 | 5v / 5i / 1o | 0v / 1i / 0o | 44 |
 | [driver-indecision-at-yellow.yml](mechanism/driver-indecision-at-yellow.yml) | mechanism | Drivers differ in when they stop at yellow (Type II dilemma zone) | 8 | 5v / 3i / 1o | — | 47 |
-| [egress-width-bottleneck.yml](mechanism/egress-width-bottleneck.yml) | mechanism | Effective width caps egress flow | 15 | 17v / 11i / 4o | 0v / 2i / 0o | 106 |
+| [egress-width-bottleneck.yml](mechanism/egress-width-bottleneck.yml) | mechanism | Effective width caps egress flow | 15 | 18v / 13i / 3o | 0v / 2i / 0o | 111 |
 | [lane-narrowing-speed-reduction.yml](mechanism/lane-narrowing-speed-reduction.yml) | mechanism | Lane narrowing lowers chosen speed | 9 | 8v / 5i / 3o | — | 78 |
 | [marked-crosswalk-multiple-threat.yml](mechanism/marked-crosswalk-multiple-threat.yml) | mechanism | Marking alone on a multilane road sets up multiple-threat crashes | 6 | 4v / 4i / 0o | 0v / 3i / 0o | 44 |
 | [oncoming-traffic-compresses-passing-clearance.yml](mechanism/oncoming-traffic-compresses-passing-clearance.yml) | mechanism | Oncoming traffic and a narrow half-carriageway compress the clearance drivers leave cyclists | 5 | 3v / 4i / 1o | — | 42 |

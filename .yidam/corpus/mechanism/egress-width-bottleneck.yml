@@ -33,8 +33,13 @@ description: |
   [verified] Source:
   [Approved Document B volume 2](../../catalog/mhclg-approved-document-b-volume-2-2019-2026.md)
   Table 2.3. If flow grows smoothly with width, those steps buy capacity in uneven amounts:
-  100 mm more for 50 more people, then 200 mm more for 110 more. [inference] The guidance gives
-  no flow rate behind its door widths, so whether the steps track a flow line is [open]. See
+  100 mm more for 50 more people, then 200 mm more for 110 more. [inference] The table states
+  no flow rate, but the document's one exit formula, in §2.23, runs at 80 people a minute per
+  metre over 2.5 minutes. [verified] Source: §2.23. At that rate 60 people need 0.30 m, 110
+  need 0.55 m and 220 need 1.10 m. [inference] So the steps do not track the guidance's own
+  flow line: the 220-person step sits near it, and the 750 mm and 850 mm steps are about two
+  and a half and one and a half times as wide as it asks. [inference] What sets the narrow
+  steps, perhaps the width one person needs to pass, the document does not say; see
   [the width standard](../design-standard/adb-volume-2-escape-route-and-exit-width.yml).
 
   **Who is in the crowd.** Geoerg et al. say estimated capacities "usually rely on data from
