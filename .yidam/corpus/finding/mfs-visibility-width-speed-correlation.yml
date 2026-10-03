@@ -6,8 +6,7 @@ description: |
   visibility, or more visibility at a given width, raised speed. The same relationship held at
   junctions as on links. [verified] Source:
   [Manual for Streets](../../catalog/manual-for-streets-2007.md) §7.4 and Figure 7.16. The
-  manual names TRL Report 661 as the full account; the corpus has registered that report but
-  not obtained it.
+  manual names [TRL Report 661](../../catalog/trl-661.md) as the full account.
   The finding is about carriageway width, not lane width, and it is a correlation across
   sites, not a before–after change. It is evidence that wider streets carry faster traffic,
   not that narrowing a given street will slow it. [inference]
@@ -15,19 +14,44 @@ description: |
   Figure 7.16 plots fitted curves. Read approximately from the rendered figure: at 60 m forward
   visibility, the 85th-percentile speed is about 19 mph at a 5 m carriageway and about 40 mph
   at 10 m, roughly 4 mph per metre of width. At about 115 m visibility the values are about 27
-  and 55 mph. [verified] These are readings of fitted curves, not tabulated data. The manual
-  does not say which other factors the fit controls for. [open]
+  and 55 mph. [verified] These are readings of fitted curves, not tabulated data.
+  **What the fit controls for.** TRL 661 fits "In(speed) = a + b(road width) + c(forward
+  visibility) + d(parking) + e(surface type)". It was fitted once to speed-gun samples on 23
+  links and once to week-long automatic counts on 18 links. [verified] Source: TRL 661 p. 15.
+  So width and visibility are each adjusted for the other, for on-street parking and for
+  block paving. [inference] Half the sites had some speed-restricting measure such as humps
+  or horizontal deflections. [verified] Source: p. 12. Neither those measures nor traffic flow
+  are terms in the model. [inference] Speeds are weekday 0700–1900, and the authors
+  name night, weather, driver age and other traffic as factors they could not take account
+  of. [verified] Source: p. 13. "The regressions explained only between 20 and 22% of the
+  total variation in the data". [verified] Source: p. 15.
+  **Which model the manual shows.** The curves in TRL Figure 5.2, the speed-gun model, give
+  the same values as the readings above from MfS Figure 7.16: about 19 and 40 mph at 60 m,
+  27 and 55 mph at 110 m. [inference] Source: TRL 661 Figure 5.2, p. 16, read from the
+  rendered figure. TRL's own judgement goes the other way. For a 10 m to 5 m width cut, the
+  speed-gun data imply "between 9 to 20 mph" and the counter data "between 2 and 4 mph". "It
+  is the conservative estimate from the ATC data that is most likely to be accurate".
+  [verified] Source: p. 16. The counter model gives a much larger effect for visibility:
+  from 110 to 20 m, "an average driver reduces their speeds by approximately 20 mph".
+  [verified] Source: p. 16. The preferred model gives 2–4 mph for the whole 5 m, about
+  0.4–0.8 mph per metre. So the 4 mph per metre read from the manual's figure is five to ten
+  times the width effect on that model. Forward visibility, not width, carries most of the effect.
+  [inference]
   The correlation is consistent with the lane-narrowing mechanism's direction of effect. It
   says nothing about the mechanism's pathway (steering workload and perceived risk).
-  [inference] The standing stays at inference because the primary research (TRL 661) is unread
-  and the manual reports only a summary of it. [inference]
+  [inference] The standing stays at inference. The primary research is now read, but it is
+  cross-sectional, explains about a fifth of the variation, and its two models disagree on
+  the width effect several times over. [inference]
 properties:
   method: cross-sectional
   conditions: |
     UK streets and junctions studied for the Manual for Streets (published 2007). Vehicle speed
     was reported as 85th-percentile speed in mph and related to forward visibility and
     carriageway width. 20 residential and mixed-use areas; forward visibility about 8–115 m;
-    carriageway width 5–10 m. [verified] Controls and site-level counts are unread. [open]
+    carriageway width 5–10 m. [verified] Twenty sites, surveyed January–March 2006; speed-gun
+    samples on 23 links and automatic counts on 18; Belgravia excluded as an outlier.
+    [verified] Source: TRL 661 pp. 9, 11, 13. Controls are road width, forward visibility,
+    parking and surface type. [verified] Source: p. 15.
   effect_value: 4
   effect_unit: mph of 85th-percentile speed per metre of carriageway width at 60 m forward visibility, approximate, read from Figure 7.16
   standing: inference
@@ -40,6 +64,8 @@ links:
   - target: ../jurisdiction/united-kingdom.yml
     relationship: observed-in
   - target: ../../catalog/manual-for-streets-2007.md
+    relationship: cites
+  - target: ../../catalog/trl-661.md
     relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of
