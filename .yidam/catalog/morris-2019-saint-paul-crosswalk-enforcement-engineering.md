@@ -1,9 +1,9 @@
 ---
 name: "Morris, Craig & Van Houten 2019 — Evaluation of sustained enforcement, education, and engineering measures on pedestrian crossings (MN/RC 2019-29)"
-description: "University of Minnesota HumanFIRST report for MnDOT on an 18-month program at 16 marked, unsignalized 30 mph crosswalks in one city: driver yielding to staged pedestrians measured through baseline, four police high-visibility enforcement waves, social-norming feedback signs, and in-street R1-6 signs installed singly and then in gateway configurations at the eight enforcement sites; read in full apart from the appendices."
+description: "University of Minnesota HumanFIRST report for MnDOT on an 18-month program at 16 marked, unsignalized 30 mph crosswalks in one city: driver yielding to staged pedestrians measured through baseline, four police high-visibility enforcement waves, social-norming feedback signs, and in-street R1-6 signs installed singly and then in gateway configurations at the eight enforcement sites; read in full apart from most appendices; Appendix F and the generalization-site charts of Appendix G read."
 type: report
 obtained: true
-retrieved: 2026-10-01
+retrieved: 2026-10-03
 location:
   - kind: url
     value: https://mdl.mndot.gov/_flysystem/fedora/2023-01/201929.pdf
@@ -18,8 +18,11 @@ repeats, Craig, Morris, Van Houten and Mayou (2019), were not read.
 
 ## What was read
 
-The Executive Summary and Chapters 1–6, printed pp. 1–80; the appendices were not read. Page
-numbers are the printed ones (printed page = PDF page − 15).
+The Executive Summary and Chapters 1–6, printed pp. 1–80. A later reading added Appendix F
+(per-site baseline means, p. F-1) and the generalization-site charts of Appendix G
+(pp. G-5 to G-8); the other appendices were not read. Page numbers are the printed ones
+(printed page = PDF page − 15 in the main text; appendix pages are numbered within each
+appendix).
 
 - **Sites (p. 19; Table 3.2, pp. 20–21).** "Sixteen sites spread throughout Saint Paul",
   "all marked crosswalks, with no signalization or stop signs on the crossed direction of
@@ -58,6 +61,19 @@ numbers are the printed ones (printed page = PDF page − 15).
 - **Authors' reading (p. 77).** "although the initial positive impact of HVE on drivers
   stopping for pedestrians was found prior to implementation of engineering […] the effect was
   significantly larger after engineering was implemented (see Table 5.7 and Figure 5.1)."
+- **Baseline by site (Appendix F, p. F-1).** "AVERAGE BASELINE SCORES SEPARATED BY SITE".
+  "Cars Yielding Percent", mean (SD): Rice & Magnolia 32.41 (14.55); Arcade & Jessamine 23.73
+  (8.94); Cretin & Goodrich 42.41; Hamline & Hartford 47.66; Maryland & Duluth 32.35; Randolph &
+  Davern 42.79; Snelling & Fairmount 50.73; University & Kent 34.06. Rice & Magnolia and Arcade
+  & Jessamine are the two three-lane generalization sites, and only Rice & Magnolia has an
+  in-street sign (Table 3.2, p. 21).
+- **Weekly yielding (Appendix G).** Charts, read from the rendered pages; no values are
+  printed. Figure G.14, "Drivers Yielding by Week (Rice & Magnolia)" (p. G-8): baseline weeks
+  about 35%, 18% and 37%; study weeks mostly between about 17% and 35%, with one week at
+  about 50% (week 17) and a last point near 16% (week 26). The dotted trend line runs from
+  about 25% to about 27% over weeks −6 to 26. Figure G.9, Arcade & Jessamine (p. G-5): about
+  13–30% at baseline and mostly 15–33% later, with peaks near 50% and 57% (weeks 16 and 21);
+  trend line from about 18% to about 32%.
 - **Cost (pp. 78–79).** "The in-street signs are estimated to cost $360". "Forty total
   in-street signs were used at the eight enforcement sites over the course of the study, with
   22 signs initially installed and 18 replacement signs put into place." Vehicle strikes "were
@@ -75,7 +91,9 @@ numbers are the printed ones (printed page = PDF page − 15).
   wave 4 mean at enforcement sites is 72.46% (Table 5.5).
 - **Groups not balanced at baseline.** Generalization sites yielded more at baseline (38.84
   against 28.67%), and enforcement sites were more often multi-lane (p. 19).
-- **Contamination.** A generalization site already had an in-street sign (Table 3.2).
+- **Contamination.** A generalization site already had an in-street sign (Table 3.2). The
+  report does not say how many signs stood there, where, or whether they stayed up through
+  the study.
 - **Regression tables have errors.** Table 5.9 lists Season as significant at p 0.1, though the
   inclusion criterion was p .05 (p. 62); Table 5.10 gives a t-value of −0.396 with p < .001;
   Table 5.11 gives b −0.0137 with t −2.513; at generalization sites, 85th-percentile speed has
