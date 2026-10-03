@@ -27,8 +27,10 @@ description: |
   entering, crashes in the zone down 7% and traffic injuries down 8%. [verified] It also
   reports weekday vehicle speeds in the zone up 4%. [verified] Source: [New York Governor 2026](../../catalog/nys-governor-2026-congestion-pricing-first-year.md). That is the
   faster traffic the authors suspected, and it is small. [inference] The release gives no
-  comparison area, baseline or interval, and its 40% fall in deaths "as of July" rests on very
-  few deaths. [verified] Source: catalog defects. So an 8% fall in injuries over the year fits
+  comparison area, baseline or interval. [verified] Source: catalog defects. Its 40% fall in
+  deaths "as of July" gives no counts. [verified] With about 17 serious or fatal crashes a
+  month in the zone, deaths there must number very few, so the percentage is fragile.
+  [inference] So an 8% fall in injuries over the year fits
   the six-month estimate of 0.96 without separating it from the trend outside the zone.
   [inference] Whether harmful crashes fall once a controlled design is applied to the longer
   period is still [open].
