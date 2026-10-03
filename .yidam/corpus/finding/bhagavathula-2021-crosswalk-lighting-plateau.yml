@@ -5,7 +5,10 @@ description: |
   child-sized mannequin at a lit intersection or midblock crosswalk while driving at 56 km/h.
   [verified] Raising the light level lengthened detection, but not beyond the medium level:
   10 lux average vertical illuminance at midblock and 14 lux average horizontal illuminance at
-  the intersection. Above those levels there were no significant differences. [verified]
+  the intersection. Above those levels there were no significant differences, the authors
+  conclude. [verified] Source: p. 41. One design is an exception. With approach lighting at the
+  intersection, high beat medium significantly. [verified] Source: p. 28. Read from Figure 16,
+  that is about 183 m against 162 m. [inference]
   At the intersection, younger drivers (18–35) detected at a mean 192 m and older drivers
   (65+) at 130 m without glare; with glare from an opposing vehicle's headlamps, 162 m and
   102 m. [verified] Source: [Bhagavathula et al. 2021](../../catalog/bhagavathula-2021-ict.md)
@@ -27,8 +30,21 @@ properties:
     the authors expect to be detected later than an adult. No other traffic; signals off.
     Lit levels only: 8–24 lux horizontal at the intersection, 2–20 lux vertical at midblock.
     [verified] There is no unlit baseline, so the study does not measure lit against dark,
-    only more light against less. [verified] The per-condition means are plotted, not
-    tabulated, and were not read. [open]
+    only more light against less. [verified]
+    The per-condition means are given only as bar charts. Read by eye to about ±5 m, they are
+    as follows. [inference] Source: Figures 16–21, pp. 29–34.
+    Intersection, no glare, low/medium/high: approach 162/162/183 m, exit 148/173/179, IDOT
+    121/174/171, box 148/150 (two levels only). With glare, at the three near mannequin
+    positions: approach 135/118/132, exit 80/53/128, IDOT 56/131/130, box 74/82. [inference]
+    Midblock at 2/10/20 lux vertical: staggered 110/193/203, positive contrast 102/170/172,
+    negative contrast 91/143/157. Adding a flashing sign or RRFB to positive contrast gave
+    83/139/161 and 84/138/156. The flashing sign or RRFB alone gave about 80 m, and
+    crosswalk illuminators about 170 m. [inference]
+    So the step from low to medium is large at midblock, about 60–85 m. Medium to high is
+    about 0–15 m. [inference] At the intersection the low-to-medium step is large only for the
+    IDOT and exit designs. [inference] With glare, the exit design at medium fell to about
+    53 m, well under the 76.2 m SSD. [inference] So with glare, more light does not always
+    lengthen detection. [inference]
   standing: verified
 links:
   - target: ../mechanism/darkness-detection-delay.yml
