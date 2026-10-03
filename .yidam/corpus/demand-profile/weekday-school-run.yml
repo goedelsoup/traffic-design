@@ -24,7 +24,7 @@ description: |
   children walk. [inference]
   These are national shares. No arrivals per hour at any school gate are in the source, and
   start times are by clock hour, so how sharp the pulse is within the hour, which sets the
-  peak quarter hour at a crossing, is [open]. The 2025 diaries moved mostly to digital, which
+  peak quarter hour at a crossing, is [open] in this survey; crash times below narrow it. The 2025 diaries moved mostly to digital, which
   the survey says cut recorded short walks, so the walk share may be understated against
   earlier years. [verified] Source: NTS0613 cover sheet. Shares elsewhere, where school travel
   is organised differently, are [open].
@@ -33,8 +33,18 @@ description: |
   site in 2021–2025, 274 pedestrians were hurt between 07:00 and 09:59 and 324 between 15:00
   and 17:59, out of 806. [verified] Source:
   [STATS19 school crossing patrol sites](../../catalog/dft-stats19-2021-2025-school-crossing-patrol-sites.md).
-  The windows are three hours wide, so they cannot show the one-hour sharpness of the trip
-  pulse. [inference] The afternoon excess may reflect children leaving in looser groups than
+  By quarter hour the two pulses are sharp. 211 pedestrians were hurt between 08:00 and 08:59
+  and 233 between 15:00 and 15:59, 444 of the 806 in two clock hours. [verified] In the
+  morning, 153 of the 211 fell in 08:30–08:59, and 93 in 08:30–08:44 alone. [verified] In the
+  afternoon, 207 of the 233 fell in 15:00–15:44, spread evenly over its three quarters.
+  [verified] Recorded times heap on round minutes, but the casualties timed off a multiple of
+  five show the same shape: 34 of 72 at 08:30–08:44, and 71 of 86 at 15:00–15:44. [verified]
+  Source: the catalog entry's quarter-hour table. So at patrol sites the morning risk is
+  packed into the last half hour before school starts, and the afternoon risk is spread over
+  about 45 minutes after it ends. [inference] That fits a morning where everyone must
+  arrive by the bell and an afternoon of staggered leaving and clubs. [inference] These are
+  crash times at patrol sites, not arrivals at a gate. They show where risk peaks, not the
+  flow of children through each quarter hour, which stays [open]. The afternoon excess may reflect children leaving in looser groups than
   they arrive, which no source here measures, so it is [open].
 properties:
   period: peak-hour
