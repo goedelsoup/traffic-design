@@ -14,7 +14,7 @@ location:
     description: "The release's data tables as an OpenDocument spreadsheet"
   - kind: url
     value: https://tfw.wales/sites/default/files/2025-07/20mph-National-Monitoring-Report_July-2025_ENG.pdf
-    description: "Default 20mph speed limit on restricted roads national monitoring report, Final, July 2025, 47 pages; pages 3, 6, 10 and 12 read for method and results"
+    description: "Default 20mph speed limit on restricted roads national monitoring report, Final, July 2025, 47 pages; pages 3, 6, 10, 12, 18–19 and 38 read"
 ---
 
 Transport for Wales (TfW), *Vehicle speed monitoring data: July 2023 to September 2025*,
@@ -77,6 +77,25 @@ table. The report is cited by page.
   to winter 2024/25. Footnote 15 on the same page cites Taylor, Lynam and Baruya (2000, TRL) for
   "every 1mph reduction in urban mean speeds is associated with a reduction in the frequency of
   collisions of between 2% and 7%".
+- **p. 18, Ordnance Survey telematics.** "The OS dataset is sourced from in-vehicle telematics
+  across a relatively small sample of vehicles, which means that it is likely to be most
+  reliable for the busier A and B classified roads." "as the OS data provides the average speed
+  for an entire road link, the data is affected by vehicles travelling at lower speeds when
+  approaching junctions." "We have obtained the average speeds from the OS data for all A and B
+  roads which had a speed limit of 30mph in April 2023 and 20mph in April 2025, totalling 1,065
+  km of road", each "1km of two-way road" (footnote 19). Six-month periods ending April 2023 and
+  April 2025. "a mean speed reduction in the OS data of between 2.2mph and 4.5mph across all time
+  periods ... This is a similar scale of change to the 3.8mph decrease in mean speeds recorded
+  from the 43 monitoring sites."
+- **p. 19, Table 5.** Mean speed April 2023 → April 2025: weekday AM peak 24.4 → 20.5, PM peak
+  24.9 → 21.3, weekday 0400–0700 27.8 → 23.3 (−4.5, −16.2%), weekend 2200–0400 28.2 → 26.1
+  (−2.2, −7.4%). "Adherence to the new speed limit is particularly notable during weekdays
+  between 0700 and 1900, with mean speeds below 22 mph."
+- **p. 38, casualties by road type.** Table 15: 20 mph roads 870 → 13,000 km, 30 mph roads
+  13,100 → 980 km. Comparing 2022 Q4–2023 Q3 with 2023 Q4–2024 Q3, "casualties on 20mph and
+  30mph roads fell by 630 (-26.2%) in the four quarters post-implementation. On roads with a
+  40mph and above speed limit casualties increased by 93 (+4.2%)." Figure 18: 2,402 → 1,772 and
+  2,164 → 2,257.
 
 ## Defects
 
@@ -90,4 +109,6 @@ table. The report is cited by page.
 - **Season.** Summer and winter periods are not directly comparable. Summer 2023 to summer 2025
   is the like-for-like comparison.
 - **Not read.** The by-site spreadsheet was not read, and the Ordnance Survey telematics on
-  pp. 18–19 were not checked against their source.
+  pp. 18–19 were not checked against their source dataset.
+- **Telematics cover classified roads only.** The OS figures are for A and B roads, which the
+  report says is where the sample is reliable; unclassified streets are not reported.

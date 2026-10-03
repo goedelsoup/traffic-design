@@ -387,7 +387,7 @@ Sorted by: kind, then alphabetically.
 | [united-kingdom.yml](jurisdiction/united-kingdom.yml) | jurisdiction | United Kingdom | 8 | 3v / 4i / 0o | 1v / 1i / 0o | 42 |
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 9 | 4v / 4i / 0o | 3v / 0i / 0o | 49 |
 | [victoria.yml](jurisdiction/victoria.yml) | jurisdiction | Victoria | 9 | 8v / 6i / 2o | 0v / 1i / 0o | 65 |
-| [wales.yml](jurisdiction/wales.yml) | jurisdiction | Wales | 7 | 10v / 10i / 2o | 1v / 0i / 0o | 61 |
+| [wales.yml](jurisdiction/wales.yml) | jurisdiction | Wales | 7 | 14v / 13i / 2o | 1v / 0i / 0o | 74 |
 | [crossing-away-from-crosswalk.yml](maneuver/crossing-away-from-crosswalk.yml) | maneuver | Crossing away from a crosswalk | 12 | 8v / 11i / 1o | 1v / 0i / 0o | 71 |
 | [crosswalk-crossing.yml](maneuver/crosswalk-crossing.yml) | maneuver | Crossing at a crosswalk | 5 | 0v / 3i / 0o | — | 22 |
 | [escalator-boarding.yml](maneuver/escalator-boarding.yml) | maneuver | Boarding an escalator | 3 | 8v / 7i / 3o | — | 45 |
