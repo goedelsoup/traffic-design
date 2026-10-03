@@ -529,7 +529,7 @@ Sorted by: kind, then alphabetically.
 | [battery-electric-car.yml](vehicle-type/battery-electric-car.yml) | vehicle-type | Battery electric car | 5 | 11v / 3i / 1o | — | 44 |
 | [cargo-bicycle.yml](vehicle-type/cargo-bicycle.yml) | vehicle-type | Cargo bicycle | 3 | 12v / 7i / 2o | 0v / 1i / 0o | 51 |
 | [city-bus.yml](vehicle-type/city-bus.yml) | vehicle-type | City bus | 6 | 11v / 7i / 3o | 1v / 1i / 0o | 61 |
-| [conventional-bicycle.yml](vehicle-type/conventional-bicycle.yml) | vehicle-type | Conventional bicycle | 4 | 9v / 10i / 2o | — | 56 |
+| [conventional-bicycle.yml](vehicle-type/conventional-bicycle.yml) | vehicle-type | Conventional bicycle | 4 | 13v / 14i / 2o | — | 69 |
 | [electric-kick-scooter.yml](vehicle-type/electric-kick-scooter.yml) | vehicle-type | Electric kick scooter | 3 | 9v / 5i / 1o | — | 39 |
 | [emergency-response-vehicle.yml](vehicle-type/emergency-response-vehicle.yml) | vehicle-type | Emergency response vehicle | 7 | 12v / 8i / 1o | 1v / 2i / 0o | 68 |
 | [full-size-pickup.yml](vehicle-type/full-size-pickup.yml) | vehicle-type | Full-size pickup truck | 5 | 4v / 1i / 1o | — | 34 |
