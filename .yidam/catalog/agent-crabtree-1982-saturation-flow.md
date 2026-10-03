@@ -40,7 +40,17 @@ Signalized Intersections". Details are from the title and documentation pages.
   21,700–40,400, 2.25, 1,600; cities of 5,400–10,600, 2.51, 1,434.
 - **Vehicle type** (Tables 3–4): through headways car 2.19 s, single-unit truck 2.98, combination
   truck 4.42, bus 3.39, motorcycle 1.87. Through-car equivalents: 1.4, 2.0, 1.6, 0.9.
-  Right-turning cars 2.46 s (TCE 1.1).
+  Right-turning cars 2.46 s (TCE 1.1). A later reading took the definitions and counts (p. 6;
+  Table 3, p. 25; Table 4, p. 26): "A combination commercial vehicle was defined as any
+  regular combination truck or truck with a trailer." The data were "limited to locations
+  with lane widths of 10 to 15 feet, grades from minus three to plus three percent, speed
+  limits of 35 to 45 mph". The through headways rest on 13,495 car and 122 combination
+  headways; left-turning combinations 5.27 s from 12 headways; right-turning combinations
+  none. "One through combination commercial vehicle was equivalent to 2.0 through passenger
+  cars. Turning combination commercial vehicles were equivalent to 2.4 through passenger
+  cars." Table 4's right-turn value is marked "Because of insufficient data, tnis value is an
+  estimate" (OCR as printed). The literature review cites another study's "2.4 for a large
+  truck or semi-trailer" (second hand).
 - **Other factors** (pp. 5–9): lane width had no effect at 10 ft or more, and 9–10 ft gave
   "a five percent reduction"; grade "about a 1.1 percent decrease in saturation flow for every
   one percent increase in grade"; parking showed no effect; loaded cycles were "about a one
