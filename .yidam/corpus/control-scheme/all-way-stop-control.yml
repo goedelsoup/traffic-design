@@ -27,9 +27,22 @@ description: |
 
   **Stopping.** At two four-way and two two-way stops in St. Cloud, Minnesota, 35% of drivers
   stopped completely, 52% rolled and 13% did not stop; the paper does not split the rate by
-  control type. [verified] Source: [Woldeamanuel 2012](../../catalog/woldeamanuel-2012-stop-sign-behaviour.md) p. 112. So how many drivers fully stop at an all-way
-  stop specifically, what queueing delay it adds, and how it compares with a roundabout or a
-  signal for pedestrians are still [open].
+  control type. [verified] Source: [Woldeamanuel 2012](../../catalog/woldeamanuel-2012-stop-sign-behaviour.md) p. 112.
+  In Washington DC, 13,956 vehicles at 57 all-way stops were coded from video, off-peak, in 2017.
+  Each stop lay 142–885 ft from a signal. Compliance meant "a complete stop at the STOP bar
+  for at least one (1) second". [verified] Source: [Arhin et al. 2019](../../catalog/arhin-2019-awsc-stop-compliance-near-signals.md) pp. 1023–1024. Compliance averaged
+  69.84% across sites, ranging from 55% to 92%. [verified] Source: Table 1, p. 1024. It was
+  lower the closer the signal: CR = 99.99 − 66.907 exp(−0.002 D), with D in feet and R² 0.738.
+  [verified] Source: pp. 1024–1025. That fit gives about 50% at 142 ft and 89% at 885 ft.
+  [inference] The authors say drivers "speed through" the stop when the signal ahead shows
+  green. [verified] Source: p. 1025. They put 95% compliance at about 1,300 ft. [verified] That
+  is past the farthest site observed. [inference]
+  So at all-way stops near signals, about three drivers in ten do not make a full one-second
+  stop. [inference] Spacing from the next signal is a design lever on that. [inference] The
+  St. Cloud 35% and the DC 70% are not comparable: the cities, hours, sites and stop
+  definitions all differ. [inference] A full-stop rate for all-way stops away from signals,
+  what queueing delay the scheme adds, and how it compares with a roundabout or a signal for
+  pedestrians are still [open].
 properties:
   control_type: stop-control
   right_of_way: |
@@ -63,6 +76,8 @@ links:
   - target: ../../catalog/mutcd-2009.md
     relationship: cites
   - target: ../../catalog/simpson-hummer-2010-all-way-stop-conversion.md
+    relationship: cites
+  - target: ../../catalog/arhin-2019-awsc-stop-compliance-near-signals.md
     relationship: cites
   - target: ../../catalog/woldeamanuel-2012-stop-sign-behaviour.md
     relationship: cites
