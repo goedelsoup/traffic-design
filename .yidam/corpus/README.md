@@ -155,7 +155,7 @@ Sorted by: kind, then alphabetically.
 | [roadside-clear-zone.yml](design-element/roadside-clear-zone.yml) | design-element | Roadside clear zone | 7 | 14v / 10i / 2o | 2v / 2i / 0o | 74 |
 | [roundabout-entry.yml](design-element/roundabout-entry.yml) | design-element | Roundabout entry | 3 | 2v / 1i / 0o | — | 21 |
 | [speed-hump.yml](design-element/speed-hump.yml) | design-element | Speed hump | 5 | 2v / 1i / 0o | — | 26 |
-| [street-lighting.yml](design-element/street-lighting.yml) | design-element | Street lighting | 5 | 14v / 8i / 1o | 0v / 1i / 0o | 60 |
+| [street-lighting.yml](design-element/street-lighting.yml) | design-element | Street lighting | 6 | 19v / 11i / 2o | 0v / 1i / 0o | 77 |
 | [streetcar-track.yml](design-element/streetcar-track.yml) | design-element | Streetcar or train track in the riding surface | 3 | 4v / 2i / 0o | — | 28 |
 | [travel-lane.yml](design-element/travel-lane.yml) | design-element | Travel lane | 3 | 0v / 2i / 0o | — | 16 |
 | [advance-warning-sign-distance.yml](design-parameter/advance-warning-sign-distance.yml) | design-parameter | Advance warning sign placement distance | 5 | 6v / 10i / 1o | 0v / 1i / 0o | 56 |
