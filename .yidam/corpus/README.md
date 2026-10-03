@@ -152,7 +152,7 @@ Sorted by: kind, then alphabetically.
 | [on-street-parking-lane.yml](design-element/on-street-parking-lane.yml) | design-element | On-street parking lane | 4 | 7v / 5i / 1o | 1v / 0i / 0o | 42 |
 | [painted-cycle-lane.yml](design-element/painted-cycle-lane.yml) | design-element | Painted cycle lane | 14 | 10v / 8i / 2o | 6v / 2i / 0o | 100 |
 | [raised-crosswalk.yml](design-element/raised-crosswalk.yml) | design-element | Raised crosswalk | 2 | 0v / 2i / 0o | — | 14 |
-| [roadside-clear-zone.yml](design-element/roadside-clear-zone.yml) | design-element | Roadside clear zone | 7 | 10v / 7i / 2o | 2v / 2i / 0o | 63 |
+| [roadside-clear-zone.yml](design-element/roadside-clear-zone.yml) | design-element | Roadside clear zone | 7 | 14v / 10i / 2o | 2v / 2i / 0o | 74 |
 | [roundabout-entry.yml](design-element/roundabout-entry.yml) | design-element | Roundabout entry | 3 | 2v / 1i / 0o | — | 21 |
 | [speed-hump.yml](design-element/speed-hump.yml) | design-element | Speed hump | 5 | 2v / 1i / 0o | — | 26 |
 | [street-lighting.yml](design-element/street-lighting.yml) | design-element | Street lighting | 5 | 14v / 8i / 1o | 0v / 1i / 0o | 60 |
