@@ -19,8 +19,28 @@ description: |
   enforcement did not differ significantly. [verified] Source: Results.
   The study measured travel mode from children's hands-up surveys. It did not count traffic,
   measure speed or record injuries. Whether risk moved to the streets at the boundary was not
-  examined. [verified] Source: Discussion. So what a school street does to conflicts outside
-  the gate, and on the street where parents now park, is [open]. The nearest evidence is from a
+  examined. [verified] Source: Discussion.
+  One before-and-after study at two Birmingham schools did measure the boundary. [verified]
+  Source: [Sustrans 2022](../../catalog/sustrans-2022-school-streets-traffic-displacement.md) p. 4. During closure hours, traffic on the closed section of Hillstone Road fell
+  44%, from 698 to 388 vehicles, and was still 36% down seven months later. [verified]
+  Source: p. 27. The parallel roads also fell. The main side road, Freasley Road, rose 5%,
+  from 1,310 to 1,381 vehicles, while a control road rose 3%. [verified] Source: pp. 27–28.
+  The 71 extra vehicles there were under a third of the 248 lost from the closed section.
+  [verified] Source: p. 28. So most school-run traffic did not reappear on the counted
+  boundary roads. [inference] Speeds on the closed section rose, from 16.3 to 17.4 mph in the
+  morning, which was significant. Speeds on Freasley Road fell from 21.7 to 19.2 mph.
+  [verified] Source: pp. 39–40.
+  Conflicts moved to the junction with the side road. Cars parked on its grass verge rose
+  from 16 to 26, and those in a level 1 interaction from 3 to 10.
+  [verified] Source: p. 43, Table 9. Driver-to-driver interactions in the junction rose from
+  58 to 78 in the first weeks, then fell back to 62. [verified] Source: p. 44, Table 10.
+  Most were level 2, where both road users adjust "with ample time". Junction near misses (level 3)
+  stayed at one per phase; one verge parker had a near miss in the first weeks only; no collision was seen. [verified] Source: pp. 43–45, p. 80
+  Table 27. So the street where parents now park gets more low-severity conflicts, not more
+  near misses. The junction excess shrank by month seven, while verge parking kept rising. [inference] Two schools, short video
+  windows and an autumn-2020 Covid baseline cannot show an injury effect either way.
+  [inference] Whether school streets change injury
+  crashes on boundary streets is [open]. The nearest evidence is from a
   wider closure. Around London's 2020 low traffic neighbourhoods, which close a whole area to
   through traffic, boundary-road injuries did not change relative to the rest of London (ratio
   1.05, p = 0.35). [verified] Source:
@@ -42,6 +62,8 @@ links:
     relationship: subject-to
     claim_tag: inference
   - target: ../../catalog/patterson-2025-school-streets.md
+    relationship: cites
+  - target: ../../catalog/sustrans-2022-school-streets-traffic-displacement.md
     relationship: cites
   - target: ../facility.ont.yml
     relationship: instance-of
