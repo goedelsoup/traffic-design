@@ -76,7 +76,7 @@ Sorted by: kind, then alphabetically.
 | [countdown-pedestrian-signal.yml](control-device/countdown-pedestrian-signal.yml) | control-device | Countdown pedestrian signal | 8 | 13v / 13i / 2o | — | 91 |
 | [dynamic-speed-feedback-sign.yml](control-device/dynamic-speed-feedback-sign.yml) | control-device | Dynamic speed feedback sign | 6 | 7v / 5i / 1o | 0v / 2i / 0o | 55 |
 | [flashing-yellow-arrow.yml](control-device/flashing-yellow-arrow.yml) | control-device | Flashing yellow arrow (permissive left-turn display) | 10 | 20v / 7i / 1o | 5v / 1i / 0o | 105 |
-| [in-street-pedestrian-crossing-sign.yml](control-device/in-street-pedestrian-crossing-sign.yml) | control-device | In-street pedestrian crossing sign (R1-6) | 10 | 14v / 12i / 2o | 4v / 3i / 0o | 90 |
+| [in-street-pedestrian-crossing-sign.yml](control-device/in-street-pedestrian-crossing-sign.yml) | control-device | In-street pedestrian crossing sign (R1-6) | 11 | 21v / 15i / 2o | 4v / 3i / 0o | 109 |
 | [longitudinal-pavement-marking.yml](control-device/longitudinal-pavement-marking.yml) | control-device | Longitudinal pavement marking (lane, centre and edge lines) | 9 | 11v / 9i / 2o | — | 74 |
 | [pedestrian-guardrail.yml](control-device/pedestrian-guardrail.yml) | control-device | Pedestrian guardrail | 7 | 19v / 9i / 2o | 0v / 2i / 0o | 75 |
 | [pedestrian-hybrid-beacon.yml](control-device/pedestrian-hybrid-beacon.yml) | control-device | Pedestrian hybrid beacon (HAWK) | 7 | 9v / 3i / 0o | — | 49 |

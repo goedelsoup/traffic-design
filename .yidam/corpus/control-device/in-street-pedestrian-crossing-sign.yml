@@ -30,7 +30,20 @@ description: |
   more points, by the same comparison. [inference] The authors read it the other way, that the
   effect "was significantly larger after engineering was implemented". [verified] Source:
   p. 77. Their regression cannot separate the two, since its wave term covers both. [inference]
-  What a sign does without enforcement, at sites like these, is [open].
+
+  **Without enforcement.** Field experiments in Michigan set signs out and took them away
+  again, with staged pedestrian crossings and no enforcement described. [verified] Source:
+  [Hochmuth et al. 2024](../../catalog/hochmuth-2024-gateway-width-yielding.md) pp. 4, 7. At a 30 mph trail crossing with one lane each way, yielding rose from 29.3%
+  with no signs to 72.6–85.8% with a gateway, more as the gap between signs narrowed from
+  18 ft to 12 ft. [verified] Source: p. 5. At three Ann Arbor sites it rose from 39.6% to
+  86–93%, from 15.2% to 59–70%, and from 61.8% to 92–98%. [verified] The last was a 35 mph
+  road with two lanes each way and 19,700 vehicles a day. [verified] Source: pp. 6–8. The
+  study cites an earlier one where yielding fell from 79% with the full gateway to 36% with
+  only centreline and edge signs, and to 27% with blank panels in place of signs. [verified]
+  Source: pp. 2–3. So signs alone raise yielding a lot, and the gateway raises it most.
+  [inference] The legend matters, not just objects in the road. [inference] How much a
+  single centreline sign gives without enforcement, and whether the gain lasts past a short
+  trial, are still [open].
 
   **Where it works less well.** More lanes meant less yielding at both treated and untreated
   sites (standardized b −0.35 and −0.307). [verified] Source: Table 5.7, p. 63. On a multi-lane
@@ -51,12 +64,18 @@ description: |
 
   **What a designer can take from this.** On a two-lane, 25–30 mph street an in-street sign
   is associated with high yielding. [inference] On four lanes it is struck often, and the
-  only multi-site evaluation read pairs it with enforcement. [inference] Whether it can stand
-  in for a beacon on such roads is [open].
+  St. Paul evaluation pairs it with enforcement. [inference] As a gateway,
+  without enforcement, it reached 92–98% yielding at one four-lane, 35 mph site. [verified]
+  Source: Hochmuth et al. 2024 p. 8. The authors cite the gateway as giving "similar rates of
+  yielding" to hybrid and rapid flashing beacons. [verified] Source: p. 2. That rests on one
+  such site here, over a short trial. [inference] Whether it can stand in for a beacon on
+  such roads over years, and at what replacement cost, is [open].
 properties:
   device_kind: sign
   modality: visual
 links:
+  - target: ../../catalog/hochmuth-2024-gateway-width-yielding.md
+    relationship: cites
   - target: ../control-scheme/pedestrian-priority-at-uncontrolled-crosswalk.yml
     relationship: communicates
     claim_tag: inference
