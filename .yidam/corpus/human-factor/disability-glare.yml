@@ -25,9 +25,16 @@ description: |
   across drivers, and how much is cataract rather than age, is [open]. The study measured a
   horn press, not braking, in a simulator. [verified] Source: Methods.
   For a design, this falls where a pedestrian crosses an undivided, two-way street at night
-  near oncoming traffic. [inference] Whether a median, street lighting or lower-glare
-  headlamps restore detection time is [open]: no source read tests them. See
-  [darkness](../context/darkness.yml).
+  near oncoming traffic. [inference] British crash records give an indirect check. After
+  dark, the share of crossing pedestrians struck from the driver's offside rises from about
+  38% to about 43%, odds 1.22–1.38 against daylight. It rises as much under lit street lamps
+  as without them, and as much on dual carriageways as on single ones. [verified] Source:
+  [STATS19 crossing type and darkness](../../catalog/dft-stats19-2021-2025-crossing-type-darkness.md),
+  by road type and lighting. So in crash records neither street lighting nor a central
+  reservation removes the night-time shift towards the far side. [inference] The records
+  hold no glare, detection time or exposure, so the shift may have other causes.
+  [inference] Whether a median, street lighting or lower-glare headlamps restore detection
+  time is still [open]: no source read measures it. See [darkness](../context/darkness.yml).
 properties:
   factor_kind: perceptual
   unit: s
@@ -37,6 +44,8 @@ links:
     claim_tag: verified
     source: hwang-2018-headlight-glare-cataract
   - target: ../../catalog/hwang-2018-headlight-glare-cataract.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-crossing-type-darkness.md
     relationship: cites
   - target: ../human-factor.ont.yml
     relationship: instance-of
