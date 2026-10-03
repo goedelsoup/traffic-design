@@ -14,9 +14,24 @@ description: |
   wave that moves upstream at 11–14 km/h. But the cars average about 8 km/h, not 30, none
   stops, and the wave is slower than the ring's roughly 20 km/h. [verified] Source:
   [the idm-ring simulation](../finding/idm-ring-table-i-simulation.yml). So the freeway
-  calibration reproduces the ring qualitatively and not quantitatively. [inference] Whether
-  parameters fitted to the ring, probably with a shorter T, would reproduce all three
-  quantities is [open].
+  calibration reproduces the ring qualitatively and not quantitatively. [inference]
+  The same calculator then ran 180 parameter sets on the ring, with v0 of 50, 60 or 120 km/h,
+  T from 0.4 to 1.0 s, a of 1.0 or 1.5 m/s², b of 2.0 or 3.0 m/s² and s0 of 1.0, 1.5 or
+  2.0 m. Each was tested against four bands set by the calculator around Sugiyama's figures:
+  - uniform speed 25–35 km/h;
+  - fastest car 35–45 km/h;
+  - three to eight cars stopped;
+  - a wave moving upstream at 17–23 km/h.
+  Seven sets passed all four, every one with T of 0.5 or 0.6 s and s0 of 1 m. [verified]
+  For example, v0 50 km/h, T 0.6 s, a 1.5 m/s², b 3.0 m/s² and s0 1 m gave a uniform speed of
+  25.6 km/h, a fastest car at 39.0 km/h, up to five cars stopped and a wave at 22.4 km/h.
+  With 23 cars the wave moved at the same speed in every passing set, as on the real ring.
+  [verified] Source: the refit block of `.yidam/computed/idm-ring.yml`.
+  So, refitted, the model reproduces all three quantities. Doing so needs a time headway
+  about a third of the freeway value and half the jam distance, as the shorter-T guess
+  supposed. [inference] v0, a and b were not pinned: passing sets range from 50 to 120 km/h
+  and over both values of a and of b. So the ring supports the model's form but fixes only T
+  and s0. [inference]
   It is a model of following only. Lane changes, which Stern et al. name as the further
   trigger on multi-lane roads, are outside it. [verified]
   Its authors' group supplied the missing decision as a separate rule, the
