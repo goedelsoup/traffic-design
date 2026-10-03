@@ -32,15 +32,28 @@ description: |
   **Deaths do not follow as closely.** Motorcyclist deaths on all roads, set against motorcycle
   traffic the same way, run from 0.59 in February to 1.30 in August. [inference] They came to
   57 in January and 249 in August. [verified] So in summer, deaths rise faster than riding,
-  while injuries rise a little slower. [inference] Why is [open] here: faster leisure riding on
-  rural roads, different riders, or both, would fit. [inference] 1,233 of the 1,701
-  motorcyclists killed were in rural collisions. [verified] That is 72%. [inference]
+  while injuries rise a little slower. [inference] Faster leisure riding on rural roads,
+  different riders, or both, would fit. [inference] 1,233 of the 1,701 motorcyclists killed
+  were in rural collisions. [verified] That is 72%. [inference]
+  Where and on what the summer rider rides explains about half of it. An injured rider died in
+  2.86% of cases in summer (667 of 23,325) and 1.23% in winter (174 of 14,110). [verified]
+  Source: the STATS19 entry's summer-and-winter section. At winter death shares, 287.6 summer
+  deaths would be expected. Holding urban or rural and the speed limit raises that to 414.6.
+  Holding engine size over 500cc as well raises it to 492.8. [verified] So about 54% of the
+  summer excess comes from more riding on fast rural roads and on big bikes. [inference]
+  Adding the rider's age, or whether another vehicle was involved, changes nothing (488.4 and
+  498.1). [verified] The summer rider is older: 26.0% aged 46 and over against 17.1%.
+  [inference] But that adds nothing once bike size is held. [inference] An excess of about
+  1.35 times remains. Even among riders of big bikes on rural 60 mph roads, 9.68% of the
+  injured died in summer against 7.77% in winter. [verified] What makes up that remainder is
+  [open]. Speed, which is not recorded, is one candidate. [inference]
 
   **Limits.** The traffic table's urban and rural split follows the ONS classification, and
   STATS19 may draw the line differently. [verified] Source: the catalog entries' defects.
   Month carries weather, daylight and holidays together, and these data do not separate them.
-  [verified] Nothing here counts riders, so whether the summer rider is a different person from
-  the winter rider is [open].
+  [verified] The injured summer rider is more often on a big bike and older. [inference]
+  Nothing counts riders, so whether those are different people from the winter riders, or the
+  same people on other bikes, is [open].
 properties:
   period: daily
 links:
