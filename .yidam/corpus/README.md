@@ -544,7 +544,7 @@ Sorted by: kind, then alphabetically.
 | [speed-pedelec.yml](vehicle-type/speed-pedelec.yml) | vehicle-type | Speed pedelec (pedal assistance to 45 km/h) | 8 | 13v / 4i / 3o | 4v / 2i / 0o | 75 |
 | [sport-utility-vehicle.yml](vehicle-type/sport-utility-vehicle.yml) | vehicle-type | Sport utility vehicle | 7 | 10v / 3i / 2o | 0v / 1i / 0o | 55 |
 | [taxi-or-private-hire-car.yml](vehicle-type/taxi-or-private-hire-car.yml) | vehicle-type | Taxi or private hire car | 8 | 8v / 14i / 1o | — | 62 |
-| [tractor-semitrailer.yml](vehicle-type/tractor-semitrailer.yml) | vehicle-type | Tractor-semitrailer (combination truck) | 8 | 13v / 8i / 1o | 1v / 1i / 0o | 69 |
+| [tractor-semitrailer.yml](vehicle-type/tractor-semitrailer.yml) | vehicle-type | Tractor-semitrailer (combination truck) | 10 | 17v / 9i / 1o | 1v / 1i / 0o | 84 |
 | [tram.yml](vehicle-type/tram.yml) | vehicle-type | Tram | 3 | 12v / 5i / 1o | 0v / 1i / 0o | 44 |
 <!-- /REGEN -->
 
