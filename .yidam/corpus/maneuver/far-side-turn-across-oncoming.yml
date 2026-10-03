@@ -15,8 +15,20 @@ description: |
   in front of a car doing 37.5 m/s than one doing 22.5 m/s. [inference] Had the drivers
   judged by [time to arrival](../human-factor/time-to-arrival-judgement.yml) alone, distance
   would not have mattered. Leaning on distance as well favours going in front of the faster
-  car, the one with less margin for error. [inference] How large the effect is cannot be read
-  from the paper, because the coding of its predictors is not given. [open]
+  car, the one with less margin for error. [inference] The paper's regression does not state how
+  its predictors were coded, so its estimates give no size per second or per metre. [open]
+  The authors' released trial data do give the size. [verified] Source: the catalog entry's
+  OSF data. Drivers went in 27% of turns at 4 s, 48% at 5 s and 66% at 6 s. By distance
+  they went in 22% at 90 m, 44% at 120 m and 75% at 150 m. [inference] Source: computed here
+  from measures.csv. At one approach speed of 30 m/s, the go share was 21% at 4 s and 120 m
+  and 81% at 5 s and 150 m. At 4 s alone, it was 5% for a car at 22.5 m/s and 54% for one
+  at 37.5 m/s. [inference] In the fitted model, the group weight on distance is β = 0.04 s
+  per metre, set against the gap in seconds. [verified] Source: Zgonnikov et al.
+  Supplementary Information Table 1, p. 4. So 60 m more distance counts for about as much as
+  2.4 s more gap. [inference] Thirteen turns came within about 5 m of the oncoming car,
+  every one a go decision. Six of them were at 4 s and 37.5 m/s, the fastest car.
+  [inference] Source: the data's undocumented is_collision flag, read against min_distance.
+  The margin the distance cue takes away showed up as near-collisions. [inference]
   Among drivers who went, the time to press the accelerator grew with the time gap. It did
   not change detectably with distance (p = 0.16). [verified] Source: Table 3. A short gap
   thus made those who went decide sooner. [inference] At 4 s and 90 m, only 11 of the
