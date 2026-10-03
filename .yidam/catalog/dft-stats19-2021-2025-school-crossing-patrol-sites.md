@@ -3,7 +3,7 @@ name: "Department for Transport — road safety open data (STATS19), collision a
 description: "Police-recorded personal injury collisions in Great Britain, 2021–2025, coded with human crossing control by a school crossing patrol, against those coded at a Zebra crossing; casualties by class, pedestrian age, severity, hour, weekday and month."
 type: dataset
 obtained: true
-retrieved: 2026-10-01
+retrieved: 2026-10-03
 ttl_days: 365
 location:
   - kind: url
@@ -12,6 +12,9 @@ location:
   - kind: url
     value: https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-casualty-last-5-years.csv
     description: casualty file, last 5 years, as read
+  - kind: url
+    value: https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-vehicle-last-5-years.csv
+    description: vehicle file, last 5 years, as read (first point of impact, manoeuvre)
   - kind: url
     value: https://assets.publishing.service.gov.uk/media/6ab2a71d997a4b2950cced58/dft-road-casualty-statistics-road-safety-open-dataset-data-guide-2025.xlsx
     description: open dataset data guide 2025 (code lists), as read
@@ -51,6 +54,25 @@ Of the 1,223 code 11 collisions with no pedestrian casualty, 969 involved two ve
 one vehicle. By year, code 11 collisions numbered 438, 488 and 435 in 2021–2023, all with the
 older field's code 1; 377 in 2024 (200 with code 1, 177 with it missing); 257 in 2025 (45 and
 212).
+
+**Vehicle file (read 2026-10-03).** Each vehicle row's `first_point_of_impact` (1 "Front",
+2 "Back", 3 "Offside", 4 "Nearside", 9 unknown, -1 missing) and `vehicle_manoeuvre` (3
+"Waiting to go ahead", 4 "Slowing or stopping", 19 "Going ahead", 99 unknown), for the two-vehicle
+collisions with no pedestrian casualty. A collision counts as front-to-back when one vehicle's
+first point of impact is the front and the other's the back.
+
+| Two vehicles, no pedestrian casualty | Code 11, patrol | Code 13, Zebra |
+|---|---:|---:|
+| Collisions | 969 | 10,976 |
+| Front-to-back | 235 (24.3%) | 2,873 (26.2%) |
+| Front-to-front | 190 | 1,653 |
+| Front-to-offside / front-to-nearside | 127 / 110 | 1,453 / 1,447 |
+| Either vehicle's impact point unknown or missing | 149 | 2,046 |
+| Front-to-back share of those with both known | 235 of 820 (28.7%) | 2,873 of 8,930 (32.2%) |
+
+In the 235 front-to-back collisions at patrol sites, the vehicle struck from behind was going
+ahead in 58, unknown in 40, slowing or stopping in 38, waiting to go ahead in 37 and parked
+in 26.
 
 ## Defects noticed
 
