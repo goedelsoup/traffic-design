@@ -19,8 +19,19 @@ description: |
   a = 0.266 m²/person, and 0.33/1.26 is about 0.26, so eq. (7) is that speed times density.
   [inference] That makes it persons per metre of effective width per second. [inference] The
   report never says so in words, and in eq. (6) the same symbol is a whole-stair flow.
-  [verified] Source: p.75. The capped flow of a queued stair has not been measured in any source held, so it
-  is [open].
+  [verified] Source: p.75.
+  **Measured maxima, second hand.** NIST's literature review reports stair flows from earlier
+  studies. The one where queues are said to have formed, Hostikka et al.'s Finnish office
+  drill, gave "0.80 persons/m-s to 0.83 persons/m-s" on the lower floors. [verified] Source:
+  NIST TN 1839 p.16. Other reported maxima are 1.00 persons/m-s in Khisty's emergency drills
+  (p.15), 1.1 persons/m-s at 1.6 persons/m² in London Underground stations, where flow was
+  "approximately constant for most densities studied" (p.18), and NBS maxima of 0.71, 1.53 and
+  1.86 persons/m-s on three stairs, the highest on the narrowest (p.17). [verified] So
+  observed capped flows run from about 0.8 to 1.9 persons/m-s, bracketing the SFPE maximum
+  of about 1.20, and the one queued drill sits below it. [inference] Whether the queued stair
+  carries the SFPE value stays [open]: every figure is NIST's summary of a source not held,
+  only one study reports queues, and the review mostly does not say whether flows are per
+  nominal or effective width. [verified] Source: pp.15–18.
 properties:
   scale: macroscopic
   medium: pedestrian
