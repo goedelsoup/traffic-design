@@ -38,6 +38,21 @@ description: |
   the fatal figure rests on the day-time comparison alone. [verified] Source: p. 8. Whether
   lighting brings an unlit road all the way to the fatal share of lit roads, and how large the
   effect is for people walking rather than all road users, is [open].
+  British police records narrow the second part for deaths given a crash. Of pedestrians
+  hurt in 2021–2025, 13.0% died in unlit darkness against 3.0% in lit darkness and 1.3% by
+  day. [verified] But at the same limit, unlit and lit are close below 60 mph: 2.7% against
+  2.8% at 30 mph and 14.0% against 9.7% at 40 mph. [verified] Standardised over speed limit
+  and urban or rural area, unlit darkness had 1.43 times the deaths expected at lit rates,
+  and 1.07 times on 20–50 mph roads alone. [verified] Lit darkness had 2.39 times the
+  deaths expected at daytime rates. [verified] Source:
+  [STATS19 crossing type and darkness](../../catalog/dft-stats19-2021-2025-crossing-type-darkness.md),
+  all pedestrian casualties by lighting. So most of the crude fourfold gap between unlit and
+  lit is where unlit roads are, at 60 and 70 mph. [inference] Darkness on a lit road still
+  more than doubles the fatal share against daylight. Lighting a road would not be expected
+  to bring a night crash down to daytime severity. [inference] The fast-road excess rests on
+  few lit cases, 74 and 83 at 60 and 70 mph. [verified] These are deaths per casualty, not
+  crashes per walk, and no lighting was assigned. [inference] Whether lighting changes
+  pedestrian crash numbers in Britain is still [open].
   The authors recommend that lighting "on roads with speed limits ≥ 70 km/h should be
   prioritised, or speed limits reduced where lighting upgrades are not feasible". [verified]
   Source: Abstract. The fatal ratio for the speed limit was 1.03 per km/h (1.01–1.05).
@@ -55,6 +70,8 @@ links:
   - target: ../../catalog/clifford-2026-northern-territory-pedestrian-crashes.md
     relationship: cites
   - target: ../../catalog/beyer-2009-cochrane-street-lighting.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-crossing-type-darkness.md
     relationship: cites
   - target: ../design-element.ont.yml
     relationship: instance-of
