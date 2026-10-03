@@ -128,7 +128,7 @@ Sorted by: kind, then alphabetically.
 | [signalised-intersection-daily-pedestrians.yml](demand-profile/signalised-intersection-daily-pedestrians.yml) | demand-profile | Daily pedestrian demand at a signalised intersection | 5 | 11v / 4i / 0o | — | 50 |
 | [stadium-event-pulse.yml](demand-profile/stadium-event-pulse.yml) | demand-profile | Pedestrian arrival and departure pulses on a park path to a stadium | 7 | 3v / 18i / 2o | — | 63 |
 | [summer-holiday-month-traffic.yml](demand-profile/summer-holiday-month-traffic.yml) | demand-profile | Summer holiday month traffic (motorways up, towns down) | 9 | 15v / 14i / 1o | 2v / 4i / 0o | 87 |
-| [summer-weekday-commuter-trail-cycling.yml](demand-profile/summer-weekday-commuter-trail-cycling.yml) | demand-profile | Summer weekday cycling on a commuter trail, Monday to Friday | 4 | 12v / 11i / 3o | 1v / 0i / 0o | 67 |
+| [summer-weekday-commuter-trail-cycling.yml](demand-profile/summer-weekday-commuter-trail-cycling.yml) | demand-profile | Summer weekday cycling on a commuter trail, Monday to Friday | 4 | 14v / 14i / 2o | 1v / 0i / 0o | 74 |
 | [transit-hub-commuter-footfall.yml](demand-profile/transit-hub-commuter-footfall.yml) | demand-profile | Pedestrian footfall outside a city rail terminal on a weekday morning | 6 | 3v / 13i / 3o | 0v / 1i / 0o | 62 |
 | [weekday-am-peak.yml](demand-profile/weekday-am-peak.yml) | demand-profile | Weekday morning peak hour | 3 | 4v / 3i / 0o | — | 28 |
 | [weekday-evening-zebra-crossing-cyclists.yml](demand-profile/weekday-evening-zebra-crossing-cyclists.yml) | demand-profile | Weekday late-afternoon cyclists and pedestrians at a German zebra crossing | 5 | 6v / 7i / 2o | — | 45 |
