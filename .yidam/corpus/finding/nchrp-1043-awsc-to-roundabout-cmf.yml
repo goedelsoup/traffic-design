@@ -10,8 +10,17 @@ description: |
   measurable. [inference]
   That contradicts the conflict-point reduction as a mechanism in its own right. It fits the
   speed mechanism: at an all-way stop, every vehicle already stops before entering, so the
-  roundabout has no speed to take away. [inference] Without an injury CMF, a shift in severity
-  cannot be ruled out. [open]
+  roundabout has no speed to take away. [inference]
+  The before–after study behind such numbers does give an injury figure. At 10 converted
+  all-way stops there were 17 injury crashes after conversion, against 12.6 expected without
+  it: an index of 1.282 (standard error 0.406), against 1.033 (0.146) for all crashes.
+  [verified] Source: [NCHRP Report 572](../../catalog/nchrp-572.md) Table 28, p. 33. Its
+  all-crash index rounds to the HSM's 1.03, which suggests this is the HSM's source.
+  [inference] The injury estimate spans roughly 0.5 to 2.1, so neither a fall nor a rise of
+  a quarter is ruled out. [inference] The expected counts rest on rural Minnesota models
+  "due to lack of urban data". [verified] Source: Table 27, p. 32. So there is no sign that
+  conversion cuts injuries, as it does from signals or two-way stops, and a rise is possible
+  but unproven. [inference] Whether severity rises is [open] on 17 crashes.
 properties:
   method: before-after
   effect_value: 1.03
@@ -35,6 +44,8 @@ links:
     relationship: observed-in
     claim_tag: inference
   - target: ../../catalog/nchrp-1043.md
+    relationship: cites
+  - target: ../../catalog/nchrp-572.md
     relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of
