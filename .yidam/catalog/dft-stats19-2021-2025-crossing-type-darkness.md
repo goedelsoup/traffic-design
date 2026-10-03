@@ -118,6 +118,25 @@ killed or seriously injured, 1,413 against 1,299.0 (1.09). Lit darkness against 
 668 deaths against 279.3 (2.39). Unlit against lit on 20–50 mph roads only, 105 deaths
 against 98.1 (1.07).
 
+## Side crossed from, by road type and lighting
+
+A later reading (2026-10-03) took every pedestrian casualty crossing the road
+(`pedestrian_movement` 1–2, from the driver's nearside; 3–4, from the offside, masked or not)
+and joined the collision's `road_type` (6 "Single carriageway", 3 "Dual carriageway") and
+`light_conditions` (1 "Daylight"; 4 "Darkness - lights lit"; 5 "Darkness - lights unlit" and
+6 "Darkness - no lighting" counted together as unlit).
+
+| Road | Light | Nearside | Offside | Offside share | Odds of offside, against daylight |
+|---|---|---:|---:|---:|---|
+| Single | Daylight | 20,364 | 12,368 | 37.8% | — |
+| Single | Dark, lit | 6,348 | 4,902 | 43.6% | 1.27 (1.22–1.33) |
+| Single | Dark, unlit | 499 | 382 | 43.4% | 1.26 (1.10–1.44) |
+| Dual | Daylight | 2,243 | 1,410 | 38.6% | — |
+| Dual | Dark, lit | 1,021 | 783 | 43.4% | 1.22 (1.09–1.37) |
+| Dual | Dark, unlit | 83 | 72 | 46.5% | 1.38 (1.00–1.91) |
+
+Odds ratios and Woolf 95% intervals by the reader.
+
 ## Defects noticed
 
 - **No beacon field.** The files say a crossing was a Zebra, not whether its globes were lit,
