@@ -60,6 +60,13 @@ The whole published PDF.
 - **Who is affected.** "participants with luggage or in wheelchairs slowed down
   individually and affected those immediately behind them. However, those passing through
   the bottleneck before them remained largely unaffected." (§4.)
+- **Figure 1, measured** (re-read 2026-10-03, arXiv v1 p. 4 rendered at 250 dpi and the
+  published p. 4, which shows the same layout). The plot is drawn to scale, with both axes in
+  metres. The opening at the blue measurement line spans about 0.8 m, from y ≈ −0.4 to +0.4;
+  measured between the centres of the drawn wall lines it is about 0.9 m. The wall stubs run
+  from x = 0 to about 0.5 m, so the passage is about 0.5 m deep. Start cells are 0.6 m on a
+  side, so the text's "0.6 m2" probably means 0.6 m squares. The start grid is 4 columns by 7
+  rows; the plotted trial has 25 numbered starts. No upstream corridor walls are drawn.
 - **The authors' claim.** "egress calculations that do not consider heterogeneous movement
   profiles likely generate overly optimistic results." (§4.)
 - **Their limits.** "the relatively small sample and relying on simulated mobility
@@ -67,8 +74,9 @@ The whole published PDF.
 
 ## Defects noticed
 
-- **No bottleneck width.** The text does not give the bottleneck's width or length, so the
-  times cannot be turned into a specific flow or compared with other bottleneck data.
+- **No bottleneck width in the text.** The text does not give the bottleneck's width or
+  length. The figure gives about 0.8 m (above), which is a reading of a drawing, not a stated
+  dimension.
 - **Two wheelchair users, both trained experimenters.** Neither uses a wheelchair daily;
   the other participants did not know that.
 - **Medians and means only.** No spread is given in the text and no statistical test is

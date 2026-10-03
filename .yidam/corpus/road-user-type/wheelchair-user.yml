@@ -34,9 +34,10 @@ description: |
   [Geoerg et al. 2024](../../catalog/geoerg-2024-heterogeneous-crowd-bottleneck.md) §3. That is
   about 5 s, or a quarter, longer to clear the group. [inference] People behind the wheelchair
   users were slowed, and those ahead "remained largely unaffected". [verified] Source: §4.
-  The two wheelchair users were trained experimenters, not everyday users, and the paper gives
-  no bottleneck width. [verified] Source: §2.2 and the catalog entry's defects. So the
-  delay a daily user would cause, at a door of a given width, is [open]. A
+  The two wheelchair users were trained experimenters, not everyday users, and the text gives
+  no bottleneck width. [verified] Source: §2.2 and the catalog entry's defects. The scaled
+  Figure 1 shows about 0.8 m. [inference] So the delay a daily user would cause, at a door
+  of another width, is [open]. A
   [pedestrian with luggage](pedestrian-with-luggage.yml) slowed the same bottleneck less.
   [verified] Source: §3.
 properties:
