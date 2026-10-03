@@ -35,8 +35,17 @@ description: |
   heavy, came out the same, 0.86 (0.80–0.92). [inference] So, as a class, electric cars did
   not injure pedestrians more severely; if anything less. [inference] That the hybrids match
   them suggests the difference lies in who drives them, where and how fast, or in their
-  equipment, not in their weight. [inference] Mass is still not recorded, so whether the
-  same car made heavier would injure more is [open].
+  equipment, not in their weight. [inference]
+  Comparing a model with its own petrol or diesel version takes away much of the model mix.
+  Across nine models sold both ways, from the Corsa to the MG ZS, 70 of 231 pedestrians hit by
+  the electric version were killed or seriously injured, against 1,708 of 5,012. Stratified by
+  model, the odds ratio is 0.93 (0.68–1.27); adding speed limit, area, light and pedestrian age
+  band, 1.00 (0.71–1.42). [verified] Source: the same reading, section "Within the same
+  model". Battery versions are heavier than their combustion twins, though no source read
+  gives the weights. [inference] So within a model, the heavier electric version injured
+  pedestrians no more severely, and the class-wide 0.87 owes part of its advantage to which
+  models are electric. [inference] The nine-model sample cannot rule out a modest penalty from
+  weight, and mass is still not recorded, so the size of any such penalty is [open].
   Whether the acoustic alert is heard is a separate question. In a listening test with a
   synthesized alert at the Chinese regulatory minimum of 46 or 51 dBA, played against replayed
   traffic noise, young adults detected it less than 20% of the time under every condition.
