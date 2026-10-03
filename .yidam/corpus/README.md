@@ -133,7 +133,7 @@ Sorted by: kind, then alphabetically.
 | [weekday-am-peak.yml](demand-profile/weekday-am-peak.yml) | demand-profile | Weekday morning peak hour | 3 | 4v / 3i / 0o | — | 28 |
 | [weekday-evening-zebra-crossing-cyclists.yml](demand-profile/weekday-evening-zebra-crossing-cyclists.yml) | demand-profile | Weekday late-afternoon cyclists and pedestrians at a German zebra crossing | 5 | 6v / 7i / 2o | — | 45 |
 | [weekday-pm-peak.yml](demand-profile/weekday-pm-peak.yml) | demand-profile | Weekday evening peak hour | 7 | 5v / 7i / 1o | 0v / 1i / 0o | 51 |
-| [weekday-school-run.yml](demand-profile/weekday-school-run.yml) | demand-profile | Weekday school run | 7 | 7v / 6i / 3o | — | 56 |
+| [weekday-school-run.yml](demand-profile/weekday-school-run.yml) | demand-profile | Weekday school run | 7 | 11v / 7i / 4o | — | 66 |
 | [weekend-late-night-footfall.yml](demand-profile/weekend-late-night-footfall.yml) | demand-profile | Weekend late-night footfall | 7 | 1v / 12i / 2o | 0v / 1i / 0o | 44 |
 | [weekend-small-hours-traffic.yml](demand-profile/weekend-small-hours-traffic.yml) | demand-profile | Weekend small-hours motor traffic | 8 | 9v / 12i / 1o | 0v / 5i / 0o | 66 |
 | [advance-yield-line.yml](design-element/advance-yield-line.yml) | design-element | Advance yield or stop line | 3 | 5v / 1i / 0o | — | 29 |
