@@ -71,7 +71,7 @@ Deaths, masked against not masked: 0–4, 2 and 6; 5–11, 3 and 16; 12–15, 6 
 
 - **No exposure.** These are casualty mixes, not risks per crossing; how often children
   cross from behind parked cars is not known.
-- **Movement unknown for a fifth.** Code 9 or missing for 2,012 of 10,193 aged 5–11.
+- **Movement unknown for a fifth.** Code 0, 9 or missing for 2,012 of 10,193 aged 5–11.
 - **Masking is the officer's coding.** It records a parked or stationary vehicle, not why
   the child crossed there or whether the child looked.
 - **Severity recording changed.** Forces moved to injury-based reporting over these years;
