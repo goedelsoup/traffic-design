@@ -19,8 +19,18 @@ description: |
   **Performance.** The 85th-percentile acceleration of bicyclists from a stop was 0.5 m/s² over
   0–12.2 m, 1.4 m/s² over 12.2–24.4 m and 0.2 m/s² over each of the next two 12.2 m bands.
   [verified] Source: Table 10, p. 72. The text says bicyclists met the AASHTO range of
-  0.5–1 m/s² only "for distances of up to 12.2 m", which does not match the 1.4 in the table;
-  the two cannot be reconciled from the pages read. [open] Braking after a STOP sign took a mean of 4.8 m (85th percentile
+  0.5–1 m/s² only "for distances of up to 12.2 m", which does not match the 1.4 in the table.
+  [verified] The bands really are 12.2 m: times were taken at lines 12.2 m apart, and the
+  Segway text reads the same 12.2–24.4 m column as the peak. [verified] Source: pp. 55, 97.
+  So the sentence fits the table only if it means up to 24.4 m, probably a slip in the text.
+  [inference] The report gives no formula for its acceleration. [verified] The Segway band-1
+  range, 0.29–0.36 m/s², is exactly 12.2 m ÷ (2t²) for the 4.1–4.6 s times in the same table.
+  [inference] Source: Table 22, p. 96. That is a quarter of the constant-acceleration value,
+  2d/t², so the low first band and the jump in the second may be partly an artefact of the
+  method. [inference] The Segway 85th-percentile acceleration sits near the top of its range,
+  so it is likely the fast tail, not a slow design value. [inference] What a slow-tail rider
+  manages is not in the report. [open] The report itself says acceleration rises and then
+  falls, so a single constant rate misstates it. [verified] Source: p. 7. Braking after a STOP sign took a mean of 4.8 m (85th percentile
   7.0 m), at a mean deceleration of 2.3 m/s² (85th percentile 3.3 m/s²). [verified] Source:
   Tables 15–16, pp. 78–79. These are dry, level, solo riders who knew they were being tested.
   [verified] Source: pp. 44, 66.
