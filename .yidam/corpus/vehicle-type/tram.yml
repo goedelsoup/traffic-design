@@ -31,7 +31,16 @@ description: |
   The dummy is male, adult and standing still, and is validated only for frontal impact.
   [verified] Source: §7.3. Being run over by the wheels is not tested. [verified] So these
   numbers bound the first blow at low speed, not the death or injury risk of a tram strike.
-  [inference] How that risk changes above 20 km/h is [open].
+  [inference]
+  **What police records show.** In Great Britain in 2021–2025, trams struck 39 pedestrians
+  and killed 3, 7.7%. Cars killed 1.79% of the pedestrians they struck. On 30 mph roads it
+  was 3 of 27 against 669 of 49,081, 1.36%. [verified] Source:
+  [STATS19 pedestrians by striking vehicle](../../catalog/dft-stats19-2021-2025-pedestrians-by-vehicle-type.md).
+  The differences pass an exact test, p = 0.033 overall and 0.006 at 30 mph, but rest on
+  three deaths. [inference] So a real tram strike is likelier to kill than a car strike on
+  roads with the same limit, which the dummy's low head scores do not show. [inference] That fits the
+  harm the test left out: the secondary impact and the wheels. [inference] STATS19 records
+  the limit, not the speed at impact, so how the risk changes above 20 km/h is still [open].
   A tram's driver is in the role of a [driver](../road-user-type/driver.yml): one person
   controlling a vehicle that endangers others. [inference]
 links:
@@ -39,6 +48,8 @@ links:
     relationship: carries
     claim_tag: inference
   - target: ../../catalog/lopot-2023-tram-pedestrian-crash-tests.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-pedestrians-by-vehicle-type.md
     relationship: cites
   - target: ../vehicle-type.ont.yml
     relationship: instance-of
