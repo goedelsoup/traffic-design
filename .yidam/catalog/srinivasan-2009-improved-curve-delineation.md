@@ -3,7 +3,7 @@ name: "Srinivasan, Baek, Carter, Persaud, Lyon, Eccles, Gross and Lefler (2009) 
 description: "An Empirical Bayes before-after evaluation of new or upgraded curve signs on rural two-lane roads: fluorescent yellow warning and delineation signs at 89 curves in Connecticut, and chevrons alone at 139 curves in Washington."
 type: report
 obtained: true
-retrieved: 2026-10-01
+retrieved: 2026-10-03
 location:
   - kind: url
     value: https://ntlrepository.blob.core.windows.net/lib/65000/65600/65672/FHWA-HRT-09-045.pdf
@@ -18,7 +18,7 @@ Low-Cost Safety Improvements Pooled Fund Study, Phase II (Foreword).
 
 **What was read:** the Foreword, the abstract, the Connecticut and Washington background
 sections, Tables 3 and 5–7, the aggregate and disaggregate analysis text, the conclusions
-and Table 12.
+and Table 12. A later reading added Table 8, the radius split for Connecticut (p. 27).
 
 - **Abstract.** "Geometric, traffic, and crash data were obtained at 89 treated curves in
   Connecticut and 139 treated curves in Washington". "All sites were on two-lane rural roads.
@@ -58,6 +58,14 @@ and Table 12.
   In Connecticut, "sites with more signs added or replaced (more than seven per curve) seemed
   to have experienced a larger reduction in crashes". "there were indications that the
   treatment was more effective for sites with higher AADT".
+- **Table 8, Connecticut by radius** (p. 27; EB expected without treatment / observed /
+  percent reduction (SE)): lane departure "< 150" m 92.5 / 70 / 24.7 (10.4), "≥ 150" m 66.3 /
+  61 / 8.6 (13.7); dark "< 150" 44.6 / 26 / 42.3 (12.5), "≥ 150" 27.6 / 21 / 24.8 (18.1); lane
+  departure in the dark "< 150" 38.6 / 22 / 43.6 (13.2), "≥ 150" 21.8 / 18 / 18.4 (21.2). "1 m =
+  3.28 ft". Text (pp. 26–27): "Curve radius was examined with combined data from Washington
+  and Connecticut. There were no clear trends regarding the effectiveness of the treatment
+  with respect to the radius of the curve." No table for Washington or for the combined data
+  is printed.
 - **Conclusions.** "An economic analysis revealed that improving curve delineation with signing
   improvements is a very cost-effective treatment with the benefit-cost ratio exceeding 8:1."
 
