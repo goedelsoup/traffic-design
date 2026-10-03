@@ -19,12 +19,21 @@ description: |
   motorcycle was coded as overtaking in 640 of the 2,212 (28.9%), against 23.6% for right
   turns. [verified] Source: same catalog. A vehicle that starts a U-turn from the nearside
   edge, where a rider is passing it on the offside, would produce that pattern. [inference]
-  That reading of where the turn started is not recorded in the data. [open]
+  That reading of where the turn started is not recorded in the data. [open] The offside share was
+  higher away from junctions: 709 of 1,285 motorcycle collisions (55.2%) against 403 of 904
+  (44.6%) at them. [verified] That fits the reading, since a turn from the kerb is likelier
+  mid-block. [inference]
   The share of collisions killing or seriously injuring someone was 25.7% for U-turns and
   25.8% for right turns. [verified] With a motorcycle as the other vehicle, it was 34.2%
   against 40.6%. [verified] U-turn collisions were more often under a 20 mph limit, 23.4%
-  against 13.9%, which may explain part of the gap. [inference] The data do not separate
-  U-turns at junctions from those mid-block. [open]
+  against 13.9%, which may explain part of the gap. [inference]
+  **Where.** 2,978 of 5,287 U-turn collisions (56.3%) were coded "Not at junction or within 20
+  metres", against 8,802 of 61,843 (14.2%) for right turns. [verified] Source: same catalog.
+  So most U-turn collisions happen mid-block. [inference] The motorcycle was the other vehicle
+  in 43.1% of those away from junctions and 40.7% of those at them. [verified] For right turns
+  the shares were 21.8% and 26.6%. [verified] So the motorcycle excess in U-turns is not a
+  junction effect. [inference] Killed or serious was 27.9% away from junctions and 23.1% at
+  them. [verified]
   Taxis and private hire cars were the turning vehicle in 6.5% of U-turn collisions, against
   1.6% of right-turn collisions. [verified] Whether that reflects how often they U-turn, to
   pick up or set down, is [open].

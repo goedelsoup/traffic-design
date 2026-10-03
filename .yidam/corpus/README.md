@@ -409,7 +409,7 @@ Sorted by: kind, then alphabetically.
 | [stair-descent.yml](maneuver/stair-descent.yml) | maneuver | Descending a stair | 8 | 9v / 7i / 1o | — | 57 |
 | [stop-at-signal.yml](maneuver/stop-at-signal.yml) | maneuver | Stopping at a signal | 4 | 1v / 1i / 0o | — | 18 |
 | [turn-across-crosswalk.yml](maneuver/turn-across-crosswalk.yml) | maneuver | Turn across a crosswalk | 5 | 2v / 4i / 1o | — | 34 |
-| [u-turn.yml](maneuver/u-turn.yml) | maneuver | U-turn | 8 | 8v / 6i / 3o | 2v / 2i / 0o | 59 |
+| [u-turn.yml](maneuver/u-turn.yml) | maneuver | U-turn | 8 | 13v / 9i / 2o | 2v / 2i / 0o | 68 |
 | [advance-yield-line-clears-sightline.yml](mechanism/advance-yield-line-clears-sightline.yml) | mechanism | An advance yield line moves the yielding car back so it does not hide the pedestrian | 6 | 9v / 5i / 2o | 0v / 2i / 0o | 58 |
 | [car-following-instability.yml](mechanism/car-following-instability.yml) | mechanism | Above a critical density, car following amplifies small speed fluctuations into a jam | 8 | 5v / 5i / 2o | 0v / 1i / 0o | 56 |
 | [conflicting-flow-limits-entry-capacity.yml](mechanism/conflicting-flow-limits-entry-capacity.yml) | mechanism | Circulating flow limits roundabout entry capacity | 8 | 10v / 3i / 0o | — | 59 |

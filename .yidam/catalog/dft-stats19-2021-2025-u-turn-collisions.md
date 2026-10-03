@@ -68,6 +68,32 @@ Where the other vehicle was a motorcycle:
 | Motorcycle's first impact front | 1,658 | 11,405 |
 | Rider casualties fatal / serious / slight | 27 / 709 / 1,442 | 287 / 5,959 / 9,118 |
 
+**Junction split** (read 2026-10-03). The collision file's `junction_detail` (0 "Not at
+junction or within 20 metres", 13 "T or staggered junction", 16 "Crossroads", 17 "Junction
+with more than four arms (not roundabout)", 18 "Using private drive or entrance", 19 "Other
+junction", 99 unknown, -1 missing) and the turning vehicle's `junction_location` (0 "Not at
+or within 20 metres of junction", 1 "Approaching junction or waiting/parked at junction
+approach", 8 "Mid Junction - on roundabout or on main road") were read for the same sets.
+
+| | U-turn | Turning right |
+|---|---:|---:|
+| `junction_detail` 0 (not at or within 20 m) | 2,978 (56.3%) | 8,802 (14.2%) |
+| T or staggered / crossroads / other / 4+ arms / private drive | 1,319 / 298 / 396 / 109 / 98 | 33,058 / 8,884 / 5,321 / 1,438 / 3,022 |
+| Missing or unknown | 89 | 1,318 |
+| Turner's `junction_location` 0 / 1 / 8 | 2,742 / 893 / 793 | 5,169 / 11,506 / 17,409 |
+
+U-turn collisions with a known `junction_detail`, split at 0 against any junction:
+
+| | Not at a junction | At a junction (incl. private drive) |
+|---|---:|---:|
+| Collisions | 2,978 | 2,220 |
+| Killed or serious | 830 (27.9%) | 513 (23.1%) |
+| Other vehicle a motorcycle | 1,285 (43.1%) | 904 (40.7%) |
+| Of those, turner's first impact offside | 709 (55.2%) | 403 (44.6%) |
+
+For right turns the motorcycle share was 1,919 of 8,802 (21.8%) away from junctions and
+13,767 of 51,723 (26.6%) at them.
+
 By collision year, vehicle rows coded U-turn numbered 1,289, 1,280, 1,236, 1,168 and 1,207
 for 2021 to 2025. The older field `vehicle_manoeuvre_historic` carried code 6 on 4,517 of them
 and was missing (-1) on 1,663.
@@ -80,5 +106,5 @@ and was missing (-1) on 1,663.
   those where both vehicles were coded with the manoeuvre are left out.
 - **Rider casualties only.** The rider row is matched by vehicle reference and casualty class
   "Driver or rider"; pillion passengers are not counted.
-- **Location not split.** Junction and mid-block U-turns are pooled; `junction_location` was
-  not read.
+- **Junction coding is by 20 m.** "Not at junction" means more than 20 m from one; a U-turn
+  just past a side road counts as at a junction. Roundabout codes do not appear in this set.
