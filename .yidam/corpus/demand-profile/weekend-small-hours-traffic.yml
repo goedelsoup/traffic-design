@@ -37,8 +37,19 @@ description: |
   most of the weekend excess is between motor vehicles, by drivers of the same age and sex
   as on weekday nights. [inference] That narrows the cause to state and behaviour, such as
   drink, fatigue or speed. Those are not recorded in the open files. [inference] Those crash shares cannot give each group's risk per mile
-  without the mix of drivers in traffic. [inference] Which of the remaining causes carries
-  the excess stays [open]. The ratio also mixes pedestrian and cyclist
+  without the mix of drivers in traffic. [inference]
+  **The weekend crashes are the same kind, only more of them.** Of motor-only collisions in
+  those hours, 44.0% at weekends involved one vehicle, against 45.0% on weekday nights.
+  A vehicle left the road in 42.8% against 44.0%, and 28.3% against 28.2% were killed or
+  serious. [verified] Source: the catalog entry's motor-only table. So the run-off and
+  single-vehicle crashes often linked to drink and sleep loss do not take a larger share at
+  weekends. They rise with the rest. [inference] What does differ is a passenger hurt, 36.7%
+  against 31.5%, and taxis, 7.7% against 4.2%. Goods vehicles were 9.3% against 13.9%.
+  [verified] So weekend cars carry more people, and weekday nights more freight.
+  [inference] The traffic index counts all motor vehicles together. If goods vehicles crash
+  less per mile than cars, a weekday night with more of them would show a lower ratio
+  without any change in drivers. [inference] How much of the gap that mix explains, and
+  which of drink, fatigue or speed carries the rest, stays [open]. The ratio also mixes pedestrian and cyclist
   collisions with a motor-only traffic index, so it is an indicator of risk, not a rate per
   kilometre. [inference]
 properties: {}
