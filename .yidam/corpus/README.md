@@ -526,7 +526,7 @@ Sorted by: kind, then alphabetically.
 | [zebra-crossing-on-a-lit-street-after-dark.yml](scenario/zebra-crossing-on-a-lit-street-after-dark.yml) | scenario | Zebra crossing on a lit 20 or 30 mph street, after dark | 9 | 9v / 10i / 1o | — | 70 |
 | [agricultural-vehicle.yml](vehicle-type/agricultural-vehicle.yml) | vehicle-type | Agricultural vehicle (tractor and farm machinery on the public road) | 9 | 13v / 11i / 2o | — | 69 |
 | [automated-driving-system-vehicle.yml](vehicle-type/automated-driving-system-vehicle.yml) | vehicle-type | Automated driving system vehicle | 5 | 8v / 6i / 1o | 0v / 2i / 0o | 44 |
-| [battery-electric-car.yml](vehicle-type/battery-electric-car.yml) | vehicle-type | Battery electric car | 5 | 11v / 3i / 1o | — | 44 |
+| [battery-electric-car.yml](vehicle-type/battery-electric-car.yml) | vehicle-type | Battery electric car | 6 | 12v / 7i / 2o | — | 58 |
 | [cargo-bicycle.yml](vehicle-type/cargo-bicycle.yml) | vehicle-type | Cargo bicycle | 3 | 12v / 7i / 2o | 0v / 1i / 0o | 51 |
 | [city-bus.yml](vehicle-type/city-bus.yml) | vehicle-type | City bus | 8 | 13v / 14i / 3o | 1v / 1i / 0o | 82 |
 | [conventional-bicycle.yml](vehicle-type/conventional-bicycle.yml) | vehicle-type | Conventional bicycle | 4 | 13v / 14i / 2o | — | 69 |
