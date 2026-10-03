@@ -13,7 +13,7 @@ location:
     description: publisher DOI
   - kind: url
     value: https://zenodo.org/records/18098714
-    description: the dataset (videos and trajectories), not downloaded
+    description: the dataset (videos and trajectories); TRAJECTORIES.zip (21 sequence files) downloaded and analysed, the videos not
 ---
 
 K. Riehl, S. K. El-Baklish, Y.-C. Ni, A. Kouvelas and M. A. Makridis, "BikeZ-ETH – A
@@ -62,6 +62,19 @@ The whole article text, tables and figure captions. The figures themselves were 
   conducted at one location"; helpers, artificial interruptions and a closed loop mean the
   setting "can only partially be considered 'fully naturalistic'" (Usage Notes).
 
+- **Released trajectories** (Zenodo TRAJECTORIES.zip, analysed here). One CSV per sequence,
+  with columns Vehicle_ID, Frame_ID, Global_Time, Cartesian_X/Y, Polar_X/Y, v_Vel and
+  others. The file-to-width mapping follows Table 3. The analysis kept frames where every
+  rider was above 1.5 m/s. Flow is riders ÷ ring length × mean speed, with ring length 2π
+  times the mean rider radius, about 84–89 m. Speed at 2.5 m was 3.51 m/s with 6 riders,
+  3.67 with 10, 3.45–3.72 with 14, 3.63 with 19 and 3.67 with 22, which is about 3,350
+  bicycles an hour at 3.95 m of ring per rider. Speed at 3.75 m was 3.31 with 6, 3.71 with
+  9, 3.79 with 12, 3.53 with 16 and 3.49–3.63 with 17, about 2,500–2,630 an hour. In the
+  22-rider sequence, the mean speed held about 3.7 m/s from 15 s to 70 s and fell towards 0
+  from about 80 s. Table 6 lists "Bikes stop, motorised vehicles cross" from 01:22 in that
+  video. Rider radius p5–p95 was 12.26–14.91 m (spread 2.65 m) in the 2.5 m lane and
+  11.64–14.97 m (3.32 m) in the 3.75 m lane, with medians 13.83 and 13.81 m.
+
 ## Defects noticed
 
 - No numbers are given for any width comparison: no flows, densities, speeds, overtaking
@@ -75,6 +88,9 @@ The whole article text, tables and figure captions. The figures themselves were 
   1,675; the column total of 29,367 sums the listed values. Sequence 5 is named "PfART_1X".
 - Table 4 places sequences 17 and 18 (Stage 4, 3.75 m stop-and-go) in video file 0010, which
   Table 3 lists as Stage 3 only.
+- Table 5 swaps the polar columns. It labels Polar_X "(radius)" and Polar_Y "(angle)", but in
+  the data Polar_Y equals the distance from the origin of Cartesian_X/Y and Polar_X equals
+  −atan2(Y, X).
 - "more than 16,054 bicycle-frame observations" (Background) cannot be right if Table 4
   holds: frames times riders sums to about 486,000.
 - The ring is 10–14 m in radius, so riders were always turning; the outer-boundary
