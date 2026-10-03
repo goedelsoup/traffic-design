@@ -46,10 +46,24 @@ properties:
     [inference] With no facility the two were 2.2% and 1.8%, and at Zebras they were equal.
     [inference] Thirty-six deaths are few, and this could narrow with more years. [inference]
     The offside share of casualties at refuges, 41%, is the same as at Zebras. [inference]
-    So the refuge does not shift where walkers are hit, only, possibly, how hard. Why is
-    [open]: faster traffic in the far lane, a shorter look before stepping off, or a walker
-    hurrying from a cramped island are all readings with no test in this corpus. [inference]
-    See [gap acceptance](../behavior/gap-acceptance.yml).
+    So the refuge does not shift where walkers are hit, only, possibly, how hard. Faster
+    traffic in the far lane, a shorter look before stepping off, or a walker hurrying from a
+    cramped island were all offered as reasons. [inference] Splitting by light tests the last of
+    these. In daylight the refuge offside and nearside death shares were equal: 15 of 820
+    against 21 of 1,255. After dark they were 21 of 345 against 8 of 397. [verified] Source:
+    [STATS19 central-refuge pedestrians](../../catalog/dft-stats19-2021-2025-central-refuge-pedestrians.md),
+    side by light. The odds of death from the offside are 1.09 (95% CI 0.56–2.14) in daylight
+    and 3.15 (1.38–7.21) in darkness. Within speed, road type and age they are 1.23 and 2.40
+    (0.97–5.95). [inference] With no facility the same split appears: 0.92 in daylight,
+    1.46 (1.13–1.87) in darkness. [inference] So most of the offside excess is a darkness
+    pattern that roads without a refuge share. [inference] A cramped island would act in
+    daylight too, so it explains little of it. [inference] That points to how well a driver
+    sees, or is seen by, a walker on the second half, not to the island. [inference] For
+    walkers aged 65 and over the counts are too few to be sure. At refuges in daylight they
+    give 12 of 186 against 12 of 259, odds 1.42 (0.62–3.23). So a daylight excess for older
+    walkers is not ruled out. [inference] Which darkness mechanism is at work, the driver's
+    view or the walker's judgment of an approaching car's speed, is [open]. See
+    [gap acceptance](../behavior/gap-acceptance.yml).
 
     **What would change it is [open].** No source read compares a refuge with a Zebra or a
     signal at the same site, or tests a deeper refuge. [verified] The crash evidence held

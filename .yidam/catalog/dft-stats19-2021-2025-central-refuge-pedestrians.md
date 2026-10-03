@@ -1,6 +1,6 @@
 ---
 name: "Department for Transport — road safety open data (STATS19), collision and casualty files 2021–2025, pedestrian casualties at a central refuge with no other controls"
-description: "Police-recorded pedestrian casualties in Great Britain, 2021–2025, in collisions coded at a central refuge with no other controls, against Zebra crossings and places with no crossing facility within 50 m; by pedestrian location, side crossed from, speed limit, road type and age."
+description: "Police-recorded pedestrian casualties in Great Britain, 2021–2025, in collisions coded at a central refuge with no other controls, against Zebra crossings and places with no crossing facility within 50 m; by pedestrian location, side crossed from, speed limit, road type, age and light."
 type: dataset
 obtained: true
 retrieved: 2026-10-01
@@ -25,8 +25,8 @@ last 5 years; the same release as
 [pedestrian casualties by crossing type and darkness](dft-stats19-2021-2025-crossing-type-darkness.md),
 whose central-refuge row this entry breaks down.
 
-**What was read:** every collision row's `pedestrian_crossing`, `road_type` and
-`speed_limit`; every casualty row's `casualty_class`, `casualty_severity`,
+**What was read:** every collision row's `pedestrian_crossing`, `road_type`,
+`speed_limit` and, in a later reading, `light_conditions`; every casualty row's `casualty_class`, `casualty_severity`,
 `pedestrian_location`, `pedestrian_movement` and `age_of_casualty`. Pedestrians are casualty
 class 3. Counts are by this catalog's own tally.
 
@@ -91,6 +91,33 @@ traffic.
 | From driver's offside | 1,165 | 2,449 | 11,743 |
 | — KSI / killed | 425 / 36 | 589 / 17 | 4,114 / 264 |
 | Movement unknown or other (9) | 657 | 1,687 | 18,798 |
+
+## Side crossed from, by light
+
+`light_conditions` 1 "Daylight"; 4 "Darkness - lights lit"; 5 "Darkness - lights unlit"; 6
+"Darkness - no lighting"; 7 "Darkness - lighting unknown". Darkness here is codes 4–7.
+Killed over casualties:
+
+| | Refuge, offside | Refuge, nearside | None, offside | None, nearside |
+|---|---:|---:|---:|---:|
+| Daylight | 15 / 820 | 21 / 1,255 | 103 / 8,242 | 182 / 13,723 |
+| Darkness | 21 / 345 | 8 / 397 | 161 / 3,501 | 140 / 4,612 |
+| Daylight, aged 65+ | 12 / 186 | 12 / 259 | 71 / 1,460 | 107 / 2,073 |
+| Darkness, aged 65+ | 11 / 61 | 5 / 59 | 68 / 587 | 40 / 666 |
+
+At Zebras: daylight offside 8 / 1,603, nearside 15 / 2,512; darkness 9 / 846 and 8 / 973.
+
+The reader computed odds ratios for death, offside against nearside, Mantel–Haenszel with
+Robins–Breslow–Greenland 95% intervals, on strata of speed limit × road type × age band
+(0–15, 16–64, 65+, unknown):
+- Refuge, daylight: crude 1.09 (0.56–2.14); stratified 1.23 (0.60–2.51).
+- Refuge, darkness: crude 3.15 (1.38–7.21); stratified 2.40 (0.97–5.95).
+- No facility, daylight: 0.92 (0.71–1.18). No facility, darkness: 1.46 (1.13–1.87).
+- Zebra, daylight: 0.96 (0.40–2.28). Zebra, darkness: 1.35 (0.51–3.60).
+- Aged 65+, crude: refuge daylight 1.42 (0.62–3.23); refuge darkness 2.38 (0.77–7.32); no
+  facility daylight 0.94 (0.69–1.28); no facility darkness 2.05 (1.36–3.08).
+- All lights, refuge: stratified by speed × road type 1.84 (1.11–3.03); adding age and
+  dark/daylight 1.60 (0.92–2.78).
 
 ## Age, of casualties with age recorded
 
