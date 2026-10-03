@@ -1,7 +1,8 @@
 """idm-ring: the Intelligent Driver Model on Sugiyama et al.'s ring, with Table I parameters.
 
 Asks whether the freeway parameters of Treiber, Hennecke and Helbing (2000, Table I) reproduce
-the ring experiment of Sugiyama et al. (2008): 22 or 23 cars on a single-lane 230 m ring.
+the ring experiment of Sugiyama et al. (2008): 22 or 23 cars on a single-lane 230 m ring,
+and which driver parameters on a grid would reproduce it.
 Writes one signal table to $YIDAM_OUT/.yidam/computed/idm-ring.yml. Standard library only;
 deterministic for a given script, because the perturbation is seeded.
 
@@ -41,6 +42,28 @@ PERTURBATION = 0.1
 SENSITIVITY_LENGTHS = (4.5, 4.0)
 SENSITIVITY_PERTURBATION = 1.0
 
+# Refit, outside the Table I run: a grid of driver parameters (v0 km/h, T s, a m/s², b m/s²,
+# s0 m), each run with 22 cars and the Table I perturbation, tested against what Sugiyama et
+# al. report: cars cruising at "about 30 km/h" before the jam, about 40 km/h outside the
+# cluster, "a jam of five vehicles" that stop, and a cluster that "travels backward with a
+# velocity of roughly 20 km h−1" (finding/sugiyama-2008-jam-without-bottleneck.yml; the
+# 40 km/h is in catalog/sugiyama-2008.md). The grid
+# and the bands below are choices of this calculator, not of either source.
+REFIT_GRID = {
+    "v0_kmh": (50, 60, 120),
+    "t_s": (0.4, 0.5, 0.6, 0.7, 1.0),
+    "a_ms2": (1.0, 1.5),
+    "b_ms2": (2.0, 3.0),
+    "s0_m": (1.0, 1.5, 2.0),
+}
+REFIT_BANDS = {
+    "equilibrium_speed_kmh": (25.0, 35.0),
+    "max_speed_kmh": (35.0, 45.0),
+    "stopped_max": (3, 8),
+    "wave_speed_kmh": (-23.0, -17.0),
+}
+STOPPED = 1 / 3.6    # a car below 1 km/h counts as stopped, m/s
+
 
 def equilibrium_speed(gap, v0, t, s0, delta):
     lo, hi = 0.0, v0
@@ -53,7 +76,8 @@ def equilibrium_speed(gap, v0, t, s0, delta):
     return lo
 
 
-def simulate(cars, length, perturbation):
+def simulate(cars, length, perturbation, params=None):
+    V0, T, A, B, S0 = params or (globals()["V0"], globals()["T"], globals()["A"], globals()["B"], globals()["S0"])
     spacing = RING / cars
     v_eq = equilibrium_speed(spacing - length, V0, T, S0, DELTA)
     rng = random.Random(SEED)
@@ -61,7 +85,7 @@ def simulate(cars, length, perturbation):
     v = [v_eq] * cars
     root_ab = 2 * math.sqrt(A * B)
     every = round(SAMPLE / DT)
-    samples = []  # (t, mean, sd, min, first-mode phase)
+    samples = []  # (t, mean, sd, min, first-mode phase, max, cars stopped)
     for k in range(1, round(DURATION / DT) + 1):
         acc = []
         for i in range(cars):
@@ -81,7 +105,8 @@ def simulate(cars, length, perturbation):
             mean = sum(v) / cars
             sd = math.sqrt(sum((u - mean) ** 2 for u in v) / cars)
             mode = sum(v[i] * cmath.exp(-2j * math.pi * x[i] / RING) for i in range(cars))
-            samples.append((k * DT, mean, sd, min(v), cmath.phase(mode)))
+            samples.append((k * DT, mean, sd, min(v), cmath.phase(mode), max(v),
+                            sum(u < STOPPED for u in v)))
     return v_eq, samples
 
 
@@ -102,8 +127,8 @@ def wave_speed(samples):
     return -slope * RING / (2 * math.pi)
 
 
-def run(cars, length, perturbation):
-    v_eq, samples = simulate(cars, length, perturbation)
+def run(cars, length, perturbation, params=None):
+    v_eq, samples = simulate(cars, length, perturbation, params)
     tail = [s for s in samples if s[0] > DURATION - FIT_WINDOW]
     onset = next((s[0] for s in samples if s[3] < 0.5 * v_eq), None)
     kmh = lambda ms: round(ms * 3.6, 1)
@@ -117,7 +142,23 @@ def run(cars, length, perturbation):
         "speed_sd_kmh": kmh(sum(s[2] for s in tail) / len(tail)),
         "min_speed_kmh": kmh(min(s[3] for s in tail)),
         "wave_speed_kmh": kmh(wave_speed(samples)),
+        "max_speed_kmh": kmh(max(s[5] for s in tail)),
+        "stopped_max": max(s[6] for s in tail),
     }
+
+
+def refit():
+    """Every grid set, 22 cars; the sets inside all four bands are rerun with 23 cars."""
+    import itertools
+    rows = []
+    for v0, t, a, b, s0 in itertools.product(*REFIT_GRID.values()):
+        row = run(22, LENGTH, PERTURBATION, (v0 / 3.6, t, a, b, s0))
+        fits = all(lo <= row[k] <= hi for k, (lo, hi) in REFIT_BANDS.items())
+        rows.append(({"v0_kmh": v0, "t_s": t, "a_ms2": a, "b_ms2": b, "s0_m": s0}, row, fits))
+    fitting = [(p, r, run(23, LENGTH, PERTURBATION, (p["v0_kmh"] / 3.6, p["t_s"], p["a_ms2"],
+                                                      p["b_ms2"], p["s0_m"])))
+               for p, r, fits in rows if fits]
+    return rows, fitting
 
 
 def require_nodes():
@@ -141,6 +182,8 @@ def main():
     sensitivity = [run(n, LENGTH, SENSITIVITY_PERTURBATION) for n in CARS]
     sensitivity += [run(n, l, PERTURBATION) for l in SENSITIVITY_LENGTHS for n in CARS]
     primary = table_i[0]
+    refit_rows, fitting = refit()
+    unstable = [r for _, r, _ in refit_rows if r["speed_sd_kmh"] > 1.0]
 
     lines = [
         "format_version: 1",
@@ -163,12 +206,42 @@ def main():
     for key in ("equilibrium_speed_kmh", "onset_s", "mean_speed_kmh", "speed_sd_kmh",
                 "min_speed_kmh", "wave_speed_kmh"):
         lines.append(f"    idm_ring_{key}: {fmt(primary[key])}")
+    lines.append(f"    idm_ring_refit_sets_fitting: {len(fitting)}")
     for label, rows in (("table_i_runs", table_i), ("sensitivity_runs", sensitivity)):
         lines.append(f"{label}:")
         for row in rows:
             items = list(row.items())
             lines.append(f"  - {items[0][0]}: {fmt(items[0][1])}")
             lines.extend(f"    {k}: {fmt(v)}" for k, v in items[1:])
+    lines += [
+        "refit:",
+        "  rule: |",
+        "    Every combination of the grid below, 22 cars, length and perturbation as in the",
+        "    Table I run. A set fits when all four figures lie inside their bands; max_speed_kmh",
+        "    is the fastest car and stopped_max the most cars below 1 km/h in any sample, both",
+        "    over the final window. Fitting sets are rerun with 23 cars. Unstable means a mean",
+        "    speed standard deviation above 1 km/h; below it the perturbation died away and the",
+        "    wave speed is not meaningful.",
+        "  grid:",
+    ]
+    lines.extend(f"    {k}: {list(v)}" for k, v in REFIT_GRID.items())
+    lines.append("  bands:")
+    lines.extend(f"    {k}: {list(v)}" for k, v in REFIT_BANDS.items())
+    lines += [
+        f"  sets: {len(refit_rows)}",
+        f"  sets_fitting: {len(fitting)}",
+        f"  sets_unstable: {len(unstable)}",
+        f"  unstable_wave_speed_kmh_range: [{min(r['wave_speed_kmh'] for r in unstable)}, "
+        f"{max(r['wave_speed_kmh'] for r in unstable)}]",
+        "  fitting_runs:",
+    ]
+    for params, row, row23 in fitting:
+        lines.append("    - " + ", ".join(f"{k}: {fmt(v)}" for k, v in params.items()).join("{}"))
+        lines.extend(f"      {k}: {fmt(row[k])}" for k in (
+            "equilibrium_speed_kmh", "mean_speed_kmh", "speed_sd_kmh", "max_speed_kmh",
+            "stopped_max", "wave_speed_kmh"))
+        lines.append(f"      wave_speed_kmh_23_cars: {fmt(row23['wave_speed_kmh'])}")
+        lines.append(f"      stopped_max_23_cars: {fmt(row23['stopped_max'])}")
 
     out = os.path.join(os.environ["YIDAM_OUT"], ".yidam", "computed")
     os.makedirs(out, exist_ok=True)
