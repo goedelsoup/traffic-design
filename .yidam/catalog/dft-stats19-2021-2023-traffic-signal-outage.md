@@ -1,6 +1,6 @@
 ---
 name: "Department for Transport — road safety open data (STATS19), 2021–2023, collisions recorded with an automatic traffic signal out"
-description: "Police-recorded personal injury collisions in Great Britain, 2021–2023, with special conditions at site coded 'Auto traffic signal - out', against collisions at junctions coded as signal-controlled with no special condition; junction type, coded control, severity, vehicles, area, light, police force and casualties by class and type."
+description: "Police-recorded personal injury collisions in Great Britain, 2021–2023, with special conditions at site coded 'Auto traffic signal - out', against collisions at junctions coded as signal-controlled with no special condition; junction type, coded control, severity, vehicles, area, light, police force, crossing facility, road classes and casualties by class and type."
 type: dataset
 obtained: true
 retrieved: 2026-10-01
@@ -92,6 +92,25 @@ signal-controlled.
 | Pedestrians killed or seriously injured | 22 of 92 (23.9%) | 9 of 44 | 1,795 of 5,269 (34.1%) |
 | Cyclists | 84 (12.3%) | — | 4,964 (14.3%) |
 | All killed or seriously injured | 101 (14.8%) | — | 5,978 (17.2%) |
+
+**Outage collisions coded give way, against both kinds of junction** (read 2026-10-03). Same
+junction types and years. Adds `first_road_class` and `second_road_class` (1 "Motorway", 2
+"A(M)", 3 "A", 4 "B", 5 "C", 6 "Unclassified"; here 1–3 count as A-class and the rest as minor)
+and `pedestrian_crossing` 15 "Pedestrian phase at traffic signal". "Ordinary give way" is
+`junction_control` 4 with `special_conditions_at_site` 0.
+
+| | Signal out, coded give way (4) | Working signals | Ordinary give way |
+|---|---:|---:|---:|
+| Collisions | 205 | 27,384 | 98,607 |
+| Pedestrian phase at traffic signal (15) | 17 (8.3%) | 13,646 (49.8%) | 2,448 (2.5%) |
+| No crossing facility within 50 m (0) | 140 (68.3%) | 6,529 (23.8%) | 79,872 (81.0%) |
+| Both roads minor | 109 (53.2%) | 6,209 (22.7%) | 58,443 (59.3%) |
+| Both roads A-class | 17 (8.3%) | 6,851 (25.0%) | 2,733 (2.8%) |
+| T or staggered (13) | 142 (69.3%) | 9,320 (34.0%) | 70,519 (71.5%) |
+| Urban (1) | 161 (78.5%) | 25,585 (93.4%) | 75,248 (76.3%) |
+
+The historic facility field `pedestrian_crossing_physical_facilities_historic` 5 (the older
+pedestrian-phase code) gives 18, 14,487 and 2,638.
 
 **Police attendance** (read 2026-10-03). `did_police_officer_attend_scene_of_accident`: 1
 "Yes"; 2 "No"; 3 "No - accident was reported using a self completion  form (self rep only)";
