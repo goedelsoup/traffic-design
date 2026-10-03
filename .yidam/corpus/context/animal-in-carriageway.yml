@@ -33,8 +33,19 @@ description: |
     161 collisions were fatal or serious. [verified] That is 81.4%, 69.2% and 24.6%.
     [inference]
   The pattern fits a car driver swerving or braking off the road to miss the animal, and a
-  motorcyclist hitting it. [inference] The data record no avoidance manoeuvre, so whether
-  "not struck" means "swerved" is [open]. Motorcyclists hurt in these collisions were killed
+  motorcyclist hitting it. [inference] The data record no avoidance manoeuvre. [verified]
+  Skidding is recorded, and it separates the two. Of cars that did not strike the animal,
+  56.4% skidded or overturned, against 25.4% of cars that struck it and 22.1% of all other
+  single-car crashes. [verified] Source: the catalog entry's skidding table. The contrast is
+  sharpest among cars that stayed on the road: 49.2% of not-struck cars skidded, against 10.0%
+  and 7.3%. [verified] Part of this is road mix. On rural 60 mph roads, other single cars
+  skid more too, and the not-struck shares are 65.2% against 46.4% for cars that stayed on,
+  and equal, about 64%, for cars that left. [verified] So a car that misses the animal has
+  more often lost grip without striking anything in its path. That fits hard braking or a
+  swerve. [inference] Braking cannot be told from steering here. Some not-struck collisions
+  are something else, since 36 pedestrians were among their casualties. [verified] So
+  "not struck" means a loss of control consistent with avoiding the animal, and which
+  avoiding action was taken is [open]. Motorcyclists hurt in these collisions were killed
   or seriously injured in 156 of 282 cases, against 27,712 of 81,166 motorcyclist casualties
   overall. [verified] That is 55.3% against 34.1%. [inference]
 
