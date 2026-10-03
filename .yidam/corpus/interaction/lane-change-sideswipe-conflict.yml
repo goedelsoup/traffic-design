@@ -46,8 +46,18 @@ description: |
   of the 6,216, and in 557 of the 1,429 on motorways. Such vehicles made up 14,047 of the
   635,834 vehicles in two-vehicle collisions. [verified] So heavy goods vehicles are about
   2% of the vehicles in two-vehicle collisions but 17% of the lane changers here, and 39% on
-  motorways. [inference] A large blind area beside the cab is a likely reason, but the data
-  do not say. [open] A motorcycle was the vehicle going ahead in 981 collisions and the
+  motorways. [inference] A large blind area beside the cab is a likely reason. The side the
+  driver sits on tests it. Right-hand-drive heavy goods changers moved left in 562 cases and
+  right in 286. Left-hand-drive ones moved left in 17 and right in 151. Cars, right-hand drive,
+  split 1,842 and 1,829. [verified] Source: the catalog entry's drive-side table. So a heavy
+  goods vehicle's lane-change collisions fall about two to one, or more, on the side away
+  from its driver, and the side flips when the driver's seat does. [inference]
+  Left-hand-drive lorries were 5.5% of heavy goods vehicles in two-vehicle collisions, but
+  35% of the heavy goods changers that moved right. [inference] Left-hand-drive cars show no
+  such flip, 20 left against 29 right. [verified] That fits a blind area on the passenger
+  side of a high cab, which a car driver's lower seat and nearer windows do not share.
+  [inference] Visibility was not measured, and these are crash mixes with no count of lane
+  changes, so how large that blind area is stays [open]. A motorcycle was the vehicle going ahead in 981 collisions and the
   changer in 316. [verified] A motorcycle was in 1,274 of the 6,216, about the same share as
   in two-vehicle collisions overall, 64,704 of 317,917. [inference] When the motorcycle was
   going ahead, 307 of 981 were killed or serious, 31%. [inference] See
