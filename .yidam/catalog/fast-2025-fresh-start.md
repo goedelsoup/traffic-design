@@ -11,6 +11,9 @@ location:
   - kind: url
     value: https://doi.org/10.1186/s12966-025-01785-w
     description: publisher DOI
+  - kind: url
+    value: https://static-content.springer.com/esm/art%3A10.1186%2Fs12966-025-01785-w/MediaObjects/12966_2025_1785_MOESM1_ESM.docx
+    description: Additional file 1 (appendix eFigures 1–5 and R code), as read
 ---
 
 I. Fast, S. Sobhan, N. Klaprat, T. George, N. Vik, D. Prowse, J. Collett and J. McGavock,
@@ -44,6 +47,18 @@ of Winnipeg's transportation division, a coffee shop and Manitoba Hydro.
   the beginning to the end of the work week.
 - **Adjustment** (Statistical analyses): weather and holidays "were included and adjusted
   for in all analyses of daily cycling patterns".
+- **Appendix** (Additional file 1, read later): eFigures 1–5 and the R code with its printed
+  output. eFigure 3, "Hourly trail counts for all five trails separated for commuting and
+  non-commuting windows of time", plots mean counts per hour by weekday and trail. Read by
+  eye: in the commuting windows AM falls from about 48 on Monday to about 25 on Friday, NEP
+  from about 35 to 17 and YRG from about 33 to 16; TRT from about 21 to 15; HRT stays near
+  12. In the non-commuting windows all five stay between about 11 and 25 with no Monday-to-
+  Friday fall. eFigure 1 plots "Weekly Bicycle Counts", 2014–2019, all months: AM peaks at
+  about 5,000–6,300 a week in summer and every trail sits near zero, a few hundred at most,
+  in winter (read by eye). The R code says "first 2 are leisure trails" of "HRT, TRT, AM,
+  NEP, YRG". Its first model, fit1, is a linear model of mean hourly count on day of the
+  week, trail type, year and commuting window, with no interaction; it prints "DayoftheWeekFriday
+  -5.56 1.56 -3.56 5.59e- 4 -8.66 -2.46".
 - **Limits** (Discussion): descriptive, no individual-level data, no origin or destination,
   "a medium sized urban setting in a northern climate".
 
@@ -54,7 +69,10 @@ of Winnipeg's transportation division, a coffee shop and Manitoba Hydro.
 - The abstract gives the bike-parking decline as "~ 14%"; the Results give "~ 20%".
 - The daily means behind the 22% are not tabulated, so the Monday and Friday volumes must be
   back-calculated.
-- Only weekdays in summer are analysed; weekend and winter profiles are not reported in the
-  text read (an appendix figure on weekend use was not read).
+- Only weekdays in summer are analysed. eFigure 1 shows all months but no weekday split.
+- The paper's "5 fewer cyclists per hour (95% CI: -7.75 to -2.04)" is described as restricted
+  to commuting windows, but the closest printed model (fit1) pools both trail types and both
+  windows, and its interval (-8.66 to -2.46) differs. Which fit gives the paper's figure is
+  not shown.
 - The motor-traffic comparison is one road in one year, so it cannot show that cyclists
   switched to cars.

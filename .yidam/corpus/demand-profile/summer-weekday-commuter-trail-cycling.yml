@@ -17,9 +17,15 @@ description: |
   [inference] Those back-calculated figures are per trail only if the model's estimate is
   per trail, which the paper does not state. [open]
   In the two commuting windows the drop was 5 cyclists an hour (95% CI 2 to 8). [verified]
-  Source: Results. Six window hours at 5 an hour is about 30 of the 147. [inference] So most
-  of the weekly drop would fall outside the commuting windows. [inference] The paper does not
-  explain that. [open]
+  Source: Results. That figure is not specific to commuter trails. The printed R model
+  closest to it pools all five trails and both time windows, giving −5.56 an hour on Friday.
+  [verified] Source: appendix R code, fit1. The appendix plots each trail separately.
+  On the three commuter trails the commuting-window rate falls from about 33–48 an hour on
+  Monday to about 16–25 on Friday, a drop of about 17–23 an hour. Outside those windows the
+  rate stays flat at about 13–25. [inference] Source: appendix eFigure 3, read by eye. Six
+  window hours at about 20 an hour is about 120 of the 147. [inference] So the weekly drop
+  falls almost entirely in the commuting windows. The 5 an hour reflects pooling with the
+  leisure trails and the flat off-peak hours. [inference]
   A secure bike-parking room at a large downtown employer showed the same shape. From
   Tuesday, its usual first working day, to Friday, use fell by about 20%, or 12 cyclists a
   day. [verified] Source: Results. The abstract gives that drop as about 14%. [verified]
@@ -40,8 +46,12 @@ description: |
   Whether a Monday peak holds outside a northern Canadian summer is [open]. Weekends on
   those sites ran about a third below the average day; see also the
   [recreational path profile](recreational-path-cycling-season.yml), where the weekend is
-  the busier part. [inference] What winter looks like is [open]. The authors say only that cycling falls "by ~ 90% during winter months in Winnipeg",
-  citing a source not read. [verified] Source: Methods.
+  the busier part. [inference] The authors say cycling falls "by ~ 90% during winter months in Winnipeg",
+  citing a source not read. [verified] Source: Methods. Their own weekly counts agree. The
+  busiest trail peaks at about 5,000–6,300 cyclists a week in summer, and every trail drops to
+  a few hundred a week or fewer in winter. [inference] Source: appendix eFigure 1, read by
+  eye. Whether the Monday-to-Friday shape survives in winter is [open]. The appendix has no
+  weekday split for winter.
 properties:
   period: daily
 links:
