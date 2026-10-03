@@ -50,8 +50,18 @@ description: |
   (+4.2%). [verified] Source: p. 38, Figure 18. Faster roads serve as a rough internal
   comparison. The gap of about 30 points is far larger than the all-road Wales–England
   difference above. [inference] But faster roads are not a like-for-like control, and one
-  year is short. [inference] An estimate pairing Welsh speed and casualty data on the same
-  roads against an English control has not been found. [open]
+  year is short. [inference]
+  **Against England, by speed limit.** Counting in years from October, Welsh casualties on 20
+  and 30 mph roads were 0.78 of their before level in each of the two years after; English
+  ones on 20 and 30 mph roads were 0.945 and 0.94. Welsh roads of 40 mph and over were 1.04
+  and 1.05, English 0.97 and 0.96. [verified] Source: STATS19 Wales–England entry, "By speed
+  limit, years from October". Taking both controls at once, the reader's ratio is 0.78
+  (about 0.72–0.84) in the first year and 0.76 (0.70–0.82) in the second; for pedestrians
+  against England alone, 0.78 and then 0.74. [verified] Source: same. So the fall on Welsh
+  restricted roads is about a fifth beyond what English roads and Welsh faster roads show,
+  and it held into a second year. [inference] Casualties on the same roads now have an
+  English control. Speeds do not: neither the files nor the monitoring record English speeds,
+  so an estimate per mph is still [open].
 properties:
   level: subnational
   drives_on: left
