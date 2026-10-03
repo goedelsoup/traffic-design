@@ -39,6 +39,16 @@ text read is the revised meeting manuscript; the journal version may differ.
 - **Table 4, monthly factors**: Vélo Québec (recreational) Apr 0.66, May 1.44, Jun 1.51, Jul
   2.15, Aug 2.12, Sep 0.91, Oct 0.28, Nov 0.14; utilitarian Montreal Jul 1.29, Nov 0.53;
   Vancouver Jul 1.30, Nov 1.04.
+- **§4.5, expansion factors** (p.20, read 2026-10-03). "Expansion factors were calculated
+  using the traditional approach, as done for highways (7)": "divide each daily average by the
+  overall average to obtain the daily expansion factors. Similarly, divide the monthly average
+  by the overall average to obtain monthly expansion factors." "Because monthly expansion
+  factors vary so heavily across regions, in addition to across classifications, general
+  monthly expansion factors for the four classifications are not feasible. Monthly expansion
+  factors must be specific to a given climate and classification." "Great care must be taken
+  to ensure that the factors are applied only to locations that exhibit the same patterns as
+  the classification group being utilized." The section does not say how the daily and
+  monthly factors are combined.
 - **Table 5**: weekend-to-weekday index (WWI) mean 0.65 for 15 utilitarian sites and 1.97
   for 5 recreational sites (range 1.77–2.26); AM-to-midday index (AMI) means 1.97 and 0.28.
   Recreational daily volumes 112–359; utilitarian 156–4,869.
