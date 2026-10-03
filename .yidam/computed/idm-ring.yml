@@ -135,7 +135,7 @@ refit:
   sets_unstable: 157
   unstable_wave_speed_kmh_range: [-26.4, -11.7]
   fitting_runs:
-    - {v0_kmh: 50, t_s: 0.6, a_ms2: 1.0, b_ms2: 2.0, s0_m: 1.0}
+    - params: {v0_kmh: 50, t_s: 0.6, a_ms2: 1.0, b_ms2: 2.0, s0_m: 1.0}
       equilibrium_speed_kmh: 25.6
       mean_speed_kmh: 14.0
       speed_sd_kmh: 13.5
@@ -144,7 +144,7 @@ refit:
       wave_speed_kmh: -17.5
       wave_speed_kmh_23_cars: -17.5
       stopped_max_23_cars: 9
-    - {v0_kmh: 50, t_s: 0.6, a_ms2: 1.5, b_ms2: 3.0, s0_m: 1.0}
+    - params: {v0_kmh: 50, t_s: 0.6, a_ms2: 1.5, b_ms2: 3.0, s0_m: 1.0}
       equilibrium_speed_kmh: 25.6
       mean_speed_kmh: 17.5
       speed_sd_kmh: 14.3
@@ -153,7 +153,7 @@ refit:
       wave_speed_kmh: -22.4
       wave_speed_kmh_23_cars: -22.4
       stopped_max_23_cars: 7
-    - {v0_kmh: 60, t_s: 0.5, a_ms2: 1.0, b_ms2: 2.0, s0_m: 1.0}
+    - params: {v0_kmh: 60, t_s: 0.5, a_ms2: 1.0, b_ms2: 2.0, s0_m: 1.0}
       equilibrium_speed_kmh: 30.7
       mean_speed_kmh: 13.8
       speed_sd_kmh: 14.3
@@ -162,7 +162,7 @@ refit:
       wave_speed_kmh: -17.0
       wave_speed_kmh_23_cars: -17.0
       stopped_max_23_cars: 10
-    - {v0_kmh: 60, t_s: 0.6, a_ms2: 1.0, b_ms2: 2.0, s0_m: 1.0}
+    - params: {v0_kmh: 60, t_s: 0.6, a_ms2: 1.0, b_ms2: 2.0, s0_m: 1.0}
       equilibrium_speed_kmh: 26.1
       mean_speed_kmh: 14.0
       speed_sd_kmh: 13.8
@@ -171,7 +171,7 @@ refit:
       wave_speed_kmh: -17.5
       wave_speed_kmh_23_cars: -17.5
       stopped_max_23_cars: 9
-    - {v0_kmh: 60, t_s: 0.6, a_ms2: 1.5, b_ms2: 3.0, s0_m: 1.0}
+    - params: {v0_kmh: 60, t_s: 0.6, a_ms2: 1.5, b_ms2: 3.0, s0_m: 1.0}
       equilibrium_speed_kmh: 26.1
       mean_speed_kmh: 17.5
       speed_sd_kmh: 15.1
@@ -180,7 +180,7 @@ refit:
       wave_speed_kmh: -22.4
       wave_speed_kmh_23_cars: -22.4
       stopped_max_23_cars: 7
-    - {v0_kmh: 120, t_s: 0.5, a_ms2: 1.0, b_ms2: 2.0, s0_m: 1.0}
+    - params: {v0_kmh: 120, t_s: 0.5, a_ms2: 1.0, b_ms2: 2.0, s0_m: 1.0}
       equilibrium_speed_kmh: 32.0
       mean_speed_kmh: 13.8
       speed_sd_kmh: 14.6
@@ -189,7 +189,7 @@ refit:
       wave_speed_kmh: -17.0
       wave_speed_kmh_23_cars: -17.0
       stopped_max_23_cars: 10
-    - {v0_kmh: 120, t_s: 0.6, a_ms2: 1.0, b_ms2: 2.0, s0_m: 1.0}
+    - params: {v0_kmh: 120, t_s: 0.6, a_ms2: 1.0, b_ms2: 2.0, s0_m: 1.0}
       equilibrium_speed_kmh: 26.7
       mean_speed_kmh: 14.0
       speed_sd_kmh: 14.1
