@@ -1,6 +1,6 @@
 ---
 name: "Department for Transport — road safety open data (STATS19), collision and vehicle files 2021–2023, vehicles going ahead on a left-hand or right-hand bend"
-description: "Police-recorded personal injury collisions in Great Britain, 2021–2023: every vehicle coded as going ahead on a left-hand bend, on a right-hand bend, or going ahead otherwise; collision severity, single-vehicle share, side the vehicle left the carriageway, front-to-front impacts, skidding, motorcycles, road, light and surface."
+description: "Police-recorded personal injury collisions in Great Britain, 2021–2023: every vehicle coded as going ahead on a left-hand bend, on a right-hand bend, or going ahead otherwise; collision severity, single-vehicle share, side the vehicle left the carriageway, front-to-front impacts, skidding, motorcycles, road, light and surface; and, from 2021–2025, overturning of cars and vans that left the carriageway, by object struck."
 type: dataset
 obtained: true
 retrieved: 2026-10-01
