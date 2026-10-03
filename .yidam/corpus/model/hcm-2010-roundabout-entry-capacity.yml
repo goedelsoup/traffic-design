@@ -12,8 +12,19 @@ description: |
   [verified]
   The current HCM uses a 2015 FHWA-sponsored update of these models. [verified] Source:
   [NCHRP Research Report 1043](../../catalog/nchrp-1043.md) §8.7. That update, FHWA-SA-15-070, could not be
-  obtained, so its constants are [open]. So is how far its capacities exceed those of 2010.
-  [open]
+  obtained, and the guide prints the current curves but not their equations, so the
+  constants are [open]. [verified] Source: §8.7, Exhibit 8.9, p.8-16.
+  **How far the current curves exceed 2010.** Read off Exhibit 8.9, one entry lane against
+  one circulating lane gives about 1,375, 840, 500 and 330 veh/h at conflicting flows of 0,
+  500, 1,000 and 1,400. [verified] The 2010 equation gives 1,130, 685, 416 and 279, so the
+  current curve is about a fifth higher across the whole range. [inference] Those readings
+  fit 1,380e^(−1.02×10⁻³ vc) to within about 1%. That is a fit made here, not the HCM's
+  printed constants. [inference] For a one-lane entry or the right lane of a two-lane entry
+  against two circulating lanes, the readings are about 1,420, 910, 605 and 430. [verified]
+  Against the 2010 equation, 1,130e^(−0.7×10⁻³ vc), the gain is about 26% with no circulating
+  traffic and shrinks to almost nothing by 1,400. [inference] The exhibit labels its axes
+  veh/hr while the 2010 equations are in pc/h. [verified] The comparison treats the two as
+  the same. [inference]
   Worked by hand on NCHRP 672's own example, a northbound entry of 451 pc/h facing 841 pc/h
   circulating, with T = 0.25 h and pc/h used as veh/h:
   - capacity 1,130e^(−0.841) ≈ 487 pc/h, so v/c ≈ 0.93;
@@ -22,7 +33,9 @@ description: |
   Lower the circulating flow to 500 pc/h and capacity rises to about 685 and v/c falls to
   about 0.66. Delay drops to about 18 s/veh (LOS C) and the queue to about 5 vehicles.
   [inference] These are computed here from Eqs. 4-3, 4-10 and 4-13, not printed in the
-  source.
+  source. On the current curve the same entry has a capacity of about 585, so v/c is about
+  0.77 rather than 0.93. [inference] The 2010 equations therefore overstate how close such an
+  entry is to failing. [inference]
   Two consequences follow. A third less conflicting flow cuts delay to about a third, so a
   design near v/c 0.9 is sensitive to small forecast errors. [inference] That fits the
   guide's call for sensitivity analysis above 0.85. [verified] Also, the delay formula assumes
