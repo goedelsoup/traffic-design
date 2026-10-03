@@ -236,7 +236,7 @@ def main():
         "  fitting_runs:",
     ]
     for params, row, row23 in fitting:
-        lines.append("    - " + ", ".join(f"{k}: {fmt(v)}" for k, v in params.items()).join("{}"))
+        lines.append("    - params: " + ", ".join(f"{k}: {fmt(v)}" for k, v in params.items()).join("{}"))
         lines.extend(f"      {k}: {fmt(row[k])}" for k in (
             "equilibrium_speed_kmh", "mean_speed_kmh", "speed_sd_kmh", "max_speed_kmh",
             "stopped_max", "wave_speed_kmh"))
