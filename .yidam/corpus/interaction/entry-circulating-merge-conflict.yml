@@ -21,8 +21,18 @@ description: |
   lane enters beside one leaving from the left circulating lane, both in the correct lane,
   and "the entering driver does not perceive the potential conflict". [verified] Source:
   §7.2.1, p.7-7, Exhibit 7.6. So the geometry that spreads the merge out in space and angle
-  goes with fewer of these crashes. [inference] What share of all roundabout crashes they
-  are sits in NCHRP Report 888, which is not read. [open]
+  goes with fewer of these crashes. [inference]
+  In the earlier US study, entering–circulating crashes were 141 of 605 crashes on 139
+  approaches at 39 roundabouts, 23%. [verified] Source:
+  [NCHRP Report 572](../../catalog/nchrp-572.md) Table 6, p.17. They were 29% on single-lane
+  legs and 22% on multilane legs. [verified] On multilane legs, exit–circulating crashes were
+  the largest share, 38%. [verified] Source: Table 6. So in that data this conflict was not
+  the commonest roundabout crash; exit–circulating and approach rear-end crashes each
+  outnumbered it. [inference] In UK fatal
+  and injury crashes it was 43.3%, the largest single type. [verified] Source: Table 13, p.25,
+  from Maycock and Hall. The two counts differ in severity and in how the other types are
+  grouped, so the gap between 23% and 43% is not a measured difference. [inference] What
+  share it is of US fatal and injury crashes today is [open].
 properties:
   interaction_type: merging
   is_conflict: "yes"
@@ -36,6 +46,8 @@ links:
   - target: ../design-element/circulatory-roadway.yml
     relationship: located-at
   - target: ../../catalog/nchrp-1043.md
+    relationship: cites
+  - target: ../../catalog/nchrp-572.md
     relationship: cites
   - target: ../interaction.ont.yml
     relationship: instance-of

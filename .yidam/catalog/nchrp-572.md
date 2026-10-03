@@ -1,6 +1,6 @@
 ---
 name: NCHRP Report 572 — Roundabouts in the United States
-description: "Rodegerdts et al. 2007, NCHRP Project 3-65; the 2003 US field study behind the HCM 2010 roundabout capacity model; summary and Chapter 4 (operational findings: model assessment, gap acceptance, parametric analysis, capacity model development) read."
+description: "Rodegerdts et al. 2007, NCHRP Project 3-65; the 2003 US field study behind the HCM 2010 roundabout capacity model; summary and Chapter 4 (operational findings: model assessment, gap acceptance, parametric analysis, capacity model development) read, and the crash data of Chapters 2–3 (Tables 6, 7 and 13)."
 type: report
 obtained: true
 retrieved: 2026-10-01
@@ -74,7 +74,40 @@ the field-data description in Chapter 2 (pp. 18–19).
   roundabout performance, calibration of the models to account for local driver behavior and
   changes in driver experience over time is highly recommended".
 
-Not read: Chapters 3, 5, 6 and 7 beyond the contents list, the delay-model section beyond its
+**Crash types, read 2026-10-03** (Chapter 2, pp. 16–17; Chapter 3, p. 25).
+- **Approach-level dataset** (p. 16). "A total of 139 legs were included in the approach-
+  level dataset." Legs needed "detailed crash records (e.g., police reports), detailed geometry
+  … and approaching and circulating daily traffic volumes". "the majority of the crashes in the
+  dataset occurred at multilane roundabouts and were either exiting-circulating or rear-end
+  crashes."
+- **Table 6, "Incidence of approach-level crashes by type"** (p. 17). "Number of legs = 139 (at
+  39 roundabouts)", "Mean length of crash history = 3.8 years". Incidence and percentage, all /
+  single lane / multilane:
+
+  | Crash type | All | Single lane | Multilane |
+  |---|---|---|---|
+  | Entering-circulating | 141 (23%) | 40 (29%) | 101 (22%) |
+  | Exit-circulating | 187 (31%) | 10 (7%) | 177 (38%) |
+  | Rear-end on approach | 187 (31%) | 42 (30%) | 145 (31%) |
+  | Loss of control on approach | 77 (13%) | 42 (30%) | 35 (7%) |
+  | Pedestrian | 5 (1%) | 1 (1%) | 4 (1%) |
+  | Bicyclist | 8 (1%) | 3 (2%) | 5 (1%) |
+  | Sum | 605 | 138 | 467 |
+
+  The table does not say which severities it counts.
+- **Table 7** (p. 17) gives mean crashes per leg-year: entering-circulating 0.32 (single lane
+  0.22, multilane 0.41); exit-circulating 0.57 (0.57, 0.97); rear-end 0.40 (0.17, 0.64).
+- **Table 13, "Comparison of disaggregated crash data in the U.S. and UK databases"** (p. 25).
+  UK percentages, footnoted "Only fatal plus injury crashes": entering-circulating 43.3%;
+  "other", which includes exiting-circulating and circulating-circulating, 14.5%; "approach",
+  mostly rear-ends, 17.0%; loss of control 20.1%, which in the UK "includes single-vehicle
+  crashes on circulating part of roadway"; pedestrian 5.1%. The UK figures are from Maycock
+  and Hall.
+- **Discrepancy noticed.** Table 7 gives single-lane exit-circulating crashes a mean of 0.57 a
+  leg-year, the same as all legs, although Table 6 counts only 10 such crashes on single-lane
+  legs against 177 on multilane ones. One of the two single-lane entries looks wrong.
+
+Not read: Chapters 3 (beyond Table 13), 5, 6 and 7 beyond the contents list, the delay-model section beyond its
 summary, and the appendixes (doi 10.17226/21999). The number of queued minutes behind the
 single-lane regression is not stated in the pages read. Table 46 lists n for 18 single-lane
 entries.
