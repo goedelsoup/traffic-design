@@ -65,5 +65,15 @@ The whole paper. Page numbers are the journal's.
   is in line with the observation in the unhindered case" (p. 843) conflates lateral speed with
   forward speed.
 - **Preliminary.** Two of thirteen scenarios analysed; overtaking and crossing were not.
-- **Path width not given.** The paper does not state the width of the path, so the 30 m onset
-  and 1 m evasion cannot be tied to a design width.
+- **Path width only in a schematic.** The prose never states the width. Fig. 1(b), p. 837,
+  "a schematized aerial view of the experimental area", labels the 40 m test path "3.5 m"
+  (re-read 2026-10-03). It is a drawn width, not a surveyed one. An earlier version of this
+  entry said the width was not given.
+- **Onset at the edge of the plot.** Figs. 4 and 6 (pp. 841–842) plot x ≈ 5–35 m only, and the
+  mean lateral curves have already left the unhindered line at the first point plotted. Riders
+  "started pedaling few meters beyond the boundary of the surveyed area" (p. 837).
+- **What "1 m" measures.** In Fig. 6 each rider's mean curve peaks at about 0.4–0.55 m
+  (male–male) and 0.5–0.75 m (female–female), one to each side. Fig. 7 (p. 843), each rider's
+  maximum deviation from the centre line, has medians of about 0.54 m (men), 0.74 m (women)
+  and 0.65 m (total), with whiskers to about 1.4 m. Both read by eye. So "at the order of 1 m"
+  fits the pair's combined separation better than one rider's shift.
