@@ -26,18 +26,28 @@ description: |
   authors put it as "no unique fundamental diagram ... for the complete system". [verified]
   Source: §3.2.1. See [the pedestrian fundamental diagram](pedestrian-speed-density-relation.yml).
   In the experiment the stem was no wider than each branch. [verified] Source: Table 3 of
-  Zhang et al. 2011. So it had to carry up to twice a branch's flow. [inference] The authors cannot
+  Zhang et al. 2011; Zhang et al. 2012 §2 and Table 1. So it had to carry up to twice a branch's flow. [inference] The authors cannot
   say whether the slowdown comes from the act of merging or from the queue that an
   undersized stem causes. [verified] If it is the queue, the stem is acting as an
   [egress bottleneck](../mechanism/egress-width-bottleneck.yml). Widening it to the sum of
   the branch widths would then remove most of the effect. [inference] If it is the merging
-  itself, some loss would remain at any stem width. [inference] Which applies is [open]. No
-  T-junction with a wider stem was tested in the sources read.
+  itself, some loss would remain at any stem width. [inference] The branch plateau, about
+  0.9–1.0 per metre per second, is close to half the stem's highest flow of about 1.8–2.0.
+  [inference] Source: Fig 4, read by eye. Two branches at that flow are what a stem of the
+  same width at capacity can take, which fits the queue reading. [inference] It does not
+  rule out an added loss from merging. Which applies is [open]. No T-junction with a wider
+  stem was tested in the sources read.
 
   **Limits.** The participants were young, paid and instructed, with free speed 1.55 m/s.
   [verified] No statistical test backs "significantly". [verified] Flows and speeds appear
-  in figures, not in the text. [verified] So no number for the size of the loss is held
-  here. [open]
+  in figures, not in the text. [verified]
+  **Size of the loss.** Read by eye from Fig 4, at 1.5–2.5 persons/m² branch walkers moved
+  at about 0.6 down to 0.35 m/s, against 0.9 down to 0.7 m/s in the stem. Branch specific
+  flow held at about 0.9–1.0 per metre per second while the stem's rose to about 1.6–1.8.
+  [inference] Source: Zhang et al. 2012 Fig 4, p. 5. So at the same density the branches
+  lost about 40–45% of speed and flow at 1.5–2.5 persons/m², about 20–25% near 1 person/m²,
+  and nothing measurable below about 0.5. [inference] These are centres of scattered point
+  clouds, not tabulated values. [inference]
 properties:
   scale: macroscopic
   medium: pedestrian
