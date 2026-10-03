@@ -1,6 +1,6 @@
 ---
 name: "Department for Transport — road safety open data (STATS19), collision, vehicle and casualty files 2021–2025, pedestrian casualties by striking vehicle type"
-description: "Police-recorded personal injury collisions on public roads in Great Britain, 2021–2025; the three files joined to count pedestrian casualties by the type and manoeuvre of the vehicle that struck them and by urban or rural area, for cars, taxis, vans and buses; vans also grouped by make and model into size classes."
+description: "Police-recorded personal injury collisions on public roads in Great Britain, 2021–2025; the three files joined to count pedestrian casualties by the type and manoeuvre of the vehicle that struck them and by urban or rural area, for cars, taxis, vans, buses and trams; vans also grouped by make and model into size classes."
 type: dataset
 obtained: true
 retrieved: 2026-10-01
@@ -58,6 +58,11 @@ Every row of the three files, and the 2024 code list of the 2025 data guide.
   1) hurt in two-vehicle collisions whose other vehicle was a bus or coach: 1,123, 13 killed,
   1,011 urban; a car 56,333, urban 47,603; a taxi 2,705, urban 2,605. Van-struck casualties by year,
   2021 to 2025: 1,347, 1,427, 1,429, 1,392, 1,514.
+  A further reading counted `vehicle_type` 18 "Tram": 39 pedestrians struck, 3 killed; 37
+  urban, 2 rural. By the collision's `speed_limit`: 20 mph, 11 struck, none killed; 30 mph, 27
+  struck, 3 killed; 50 mph, 1 struck. Cars at 30 mph struck 49,081 pedestrians and killed 669.
+  Fisher's exact test by the reader, fatal against not, tram against car: all limits
+  p = 0.033; 30 mph only p = 0.006.
 - **Vans by make and model.** A later reading took `generic_make_model` from the vehicle file
   and grouped van models (`vehicle_type` 19) into three size classes. The grouping is the
   reader's own:
