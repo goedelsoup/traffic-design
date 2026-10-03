@@ -119,7 +119,7 @@ Sorted by: kind, then alphabetically.
 | [freeway-weekday-pm-peak.yml](demand-profile/freeway-weekday-pm-peak.yml) | demand-profile | Freeway weekday evening peak hour | 5 | 8v / 9i / 2o | 0v / 1i / 0o | 53 |
 | [high-street-retail-footfall.yml](demand-profile/high-street-retail-footfall.yml) | demand-profile | Pedestrian footfall on a city-centre high street, by hour and day of week | 8 | 8v / 13i / 3o | 0v / 1i / 0o | 76 |
 | [indian-arterial-mixed-traffic.yml](demand-profile/indian-arterial-mixed-traffic.yml) | demand-profile | Mixed motor traffic on an Indian urban arterial, weekday daytime | 5 | 6v / 3i / 1o | — | 33 |
-| [motorcycle-riding-season.yml](demand-profile/motorcycle-riding-season.yml) | demand-profile | Motorcycle riding season (summer peak, winter trough) | 7 | 8v / 13i / 2o | 1v / 0i / 0o | 62 |
+| [motorcycle-riding-season.yml](demand-profile/motorcycle-riding-season.yml) | demand-profile | Motorcycle riding season (summer peak, winter trough) | 7 | 12v / 18i / 2o | 1v / 0i / 0o | 75 |
 | [new-years-eve-midnight-dispersal.yml](demand-profile/new-years-eve-midnight-dispersal.yml) | demand-profile | Pedestrian dispersal after midnight on New Year's Eve, at a city riverfront | 6 | 3v / 18i / 3o | — | 79 |
 | [pre-christmas-retail-footfall.yml](demand-profile/pre-christmas-retail-footfall.yml) | demand-profile | Pre-Christmas and Boxing Day footfall on a city-centre shopping street | 8 | 2v / 14i / 2o | — | 55 |
 | [recreational-path-cycling-season.yml](demand-profile/recreational-path-cycling-season.yml) | demand-profile | Recreational path cycling across the week and season | 3 | 15v / 7i / 1o | 1v / 0i / 0o | 57 |
