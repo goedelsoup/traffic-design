@@ -50,6 +50,35 @@ along the same riverside reach. Hourly counts, East / West:
 Day totals: 2025, East 20,111 and West 14,145; 2026, East 16,300 and West 16,042. The 2026
 day has rows for 22 hours.
 
+## Weekday commuter direction check
+
+A later reading took, from the same extract, every Monday–Friday hour starting 08:00 and
+17:00, summed over the 110 weekdays held (66 at location 108), at sensors next to a railway
+station or on the walk between one and the office grid. The predicted morning direction is
+the reader's: away from the named station. Counts are `direction_1` / `direction_2`, with
+the share in `direction_1`; directions are as the locations dataset lists them.
+
+| Location | Listed 1 / 2 | Predicted at 08:00 (from) | 08:00 | 17:00 |
+|---|---|---|---|---|
+| 58 Bourke St - Spencer St (North) | East / West | East (Southern Cross) | 162,540 / 19,021 (90%) | 85,063 / 123,947 (41%) |
+| 24 Spencer St-Collins St (North) | East / West | East (Southern Cross) | 173,665 / 112,136 (61%) | 129,211 / 206,360 (39%) |
+| 23 Spencer St-Collins St (South) | East / West | East (Southern Cross) | 88,148 / 39,414 (69%) | 35,922 / 80,435 (31%) |
+| 9 Southern Cross Station | East / West | West, to Docklands (Southern Cross) | 12,211 / 290,422 (4%) | 241,565 / 18,092 (93%) |
+| 72 Flinders St- ACMI | East / West | East (Flinders Street) | 55,060 / 10,114 (84%) | 21,201 / 75,080 (22%) |
+| 84 Elizabeth St - Flinders St (East) | North / South | North (Flinders Street) | 140,043 / 38,886 (78%) | 112,905 / 208,325 (35%) |
+| 41 Flinders La-Swanston St (West) | North / South | North (Flinders Street) | 156,134 / 48,262 (76%) | 162,170 / 214,375 (43%) |
+| 5 Princes Bridge | North / South | South (Flinders Street) | 39,623 / 83,631 (32%) | 144,856 / 126,811 (53%) |
+| 14 Sandridge Bridge | North / South | South (Flinders Street) | 29,201 / 61,128 (32%) | 94,883 / 21,780 (81%) |
+| 47 Melbourne Central-Elizabeth St (East) | North / South | South (Melbourne Central) | 27,048 / 66,148 (29%) | 140,172 / 99,882 (58%) |
+| 107 Royal Mint 280 William St | North / South | South (Flagstaff) | 7,952 / 25,936 (23%) | 23,455 / 16,641 (58%) |
+| 108 William St - Little Lonsdale St (West) | North / South | South (Flagstaff) | 13,646 / 135,575 (9%) | 96,193 / 16,557 (85%) |
+
+At all twelve the 08:00 majority is in the predicted direction, and the 17:00 share moves
+the other way. Locations 18 "Collins Place (North)" and 17 "Collins Place (South)", both
+listed East / West and about 20 m apart, run opposite ways: North 7% at 08:00 and 88% at
+17:00, South 86% and 30%. That spot lies between Parliament and Flinders Street stations,
+so the reader made no prediction there.
+
 ## Arrival and departure excess, largest
 
 | Location | 2025 arrival: GF / median / excess | 2025 departure excess | 2026 arrival: GF / median / excess | 2026 departure excess |
@@ -73,6 +102,10 @@ departure in 2025, and 9,069 and 11,363 in 2026. Sensors other than 136 and 161 
 arrival excess over 1,000: 8 in 2025, 3 in 2026.
 
 ## Defects noticed
+
+- **Direction check is behavioural.** The commuter check shows that listed directions fit
+  predicted flows; it is not a statement by the publisher, and station positions and
+  predictions are the reader's.
 
 - **Excess is not crowd.** A sensor's excess may count the same people as another's, on a
   walk past several sensors; and ordinary Saturday traffic varies, so small excesses may be
