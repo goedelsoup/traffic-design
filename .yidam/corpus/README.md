@@ -219,7 +219,7 @@ Sorted by: kind, then alphabetically.
 | [school-street.yml](facility/school-street.yml) | facility | School street (timed motor-vehicle restriction outside a school) | 6 | 16v / 7i / 1o | 0v / 1i / 0o | 69 |
 | [shared-space-street.yml](facility/shared-space-street.yml) | facility | Shared-space street | 6 | 11v / 6i / 1o | 2v / 1i / 0o | 61 |
 | [signal-controlled-midblock-crossing.yml](facility/signal-controlled-midblock-crossing.yml) | facility | Signal-controlled midblock crossing | 12 | 16v / 9i / 2o | — | 90 |
-| [single-lane-roundabout.yml](facility/single-lane-roundabout.yml) | facility | Single-lane four-leg roundabout | 9 | 9v / 2i / 1o | — | 52 |
+| [single-lane-roundabout.yml](facility/single-lane-roundabout.yml) | facility | Single-lane four-leg roundabout | 10 | 15v / 4i / 1o | — | 67 |
 | [station-egress-route.yml](facility/station-egress-route.yml) | facility | Station platform egress route | 4 | 1v / 3i / 1o | — | 29 |
 | [turbo-roundabout.yml](facility/turbo-roundabout.yml) | facility | Turbo roundabout | 7 | 15v / 3i / 2o | — | 52 |
 | [two-lane-rural-road.yml](facility/two-lane-rural-road.yml) | facility | Two-lane rural road | 6 | 3v / 3i / 0o | 0v / 1i / 0o | 39 |
