@@ -26,9 +26,21 @@ description: |
   phases. [inference]
   The study is one site, simulated, with vehicles only; how pedestrians behave during a long
   closure is not measured. [verified] The authors say long delays may lead "impatient drivers
-  [to] break traffic rules", citing studies not read. [verified] Source: §1. Whether
-  shorter closures reduce barrier violations by drivers or pedestrians is [open], and so is
-  whether the 54 s design is safe, since no safety measure was computed. [verified]
+  [to] break traffic rules", citing studies not read. [verified] Source: §1.
+  For drivers, one before-and-after field study measured it. At a two-lane Knoxville crossing
+  with flashing lights and no gates, train predictors cut the mean warning time from 75.2 s
+  to 41.7 s. [verified] Source: [Richards et al. 1990](../../catalog/richards-1990-constant-warning-time-grade-crossing.md) p. 63, Table 1. Vehicles crossing while the lights
+  flashed fell from 10.86 to 3.35 per train. [verified] Source: p. 64, Table 2. Those
+  crossing within 20 s of the train fell from 1.82 to 0.78 per train, and within 10 s, which
+  the authors call "risky", from 0.39 to 0.13. [verified] Source: pp. 66–67, Tables 4 and
+  6; p. 70. Even at the same 40–50 s warning, 10.0 vehicles crossed per train before and 4.33
+  after. The authors attribute this to "shorter and more consistent warning times".
+  [verified] Source: p. 65, Table 3. So drivers learn how long a warning usually runs, and
+  cross less once it reliably means a train is near. [inference] Shorter gated closures would
+  then plausibly cut barrier violations by drivers too. [inference] That evidence is one crossing
+  without barriers, in different seasons, with no control site. [verified] Source: the
+  catalog entry's defects. How pedestrians respond to closure length is still [open], and so
+  is whether the 54 s design is safe, since no safety measure was computed. [verified]
 properties:
   facility_type: intersection
   setting: suburban
@@ -37,6 +49,8 @@ links:
     relationship: composed-of
     claim_tag: inference
   - target: ../../catalog/zawodny-2023-level-crossing-closure.md
+    relationship: cites
+  - target: ../../catalog/richards-1990-constant-warning-time-grade-crossing.md
     relationship: cites
   - target: ../facility.ont.yml
     relationship: instance-of
