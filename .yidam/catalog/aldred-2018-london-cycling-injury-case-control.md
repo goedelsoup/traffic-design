@@ -16,8 +16,8 @@ location:
 R. Aldred, A. Goodman, J. Gulliver and J. Woodcock, "Cycling injury risk in London: A
 case-control study exploring the impact of cycle volumes, motor vehicle volumes, and road
 characteristics including speed limits." *Accident Analysis & Prevention* 117, 75–84 (2018).
-Bibliographic details from Crossref. The main text was read; the Appendix and Supplementary
-Material were not.
+Bibliographic details from Crossref. The main text was read, and later Appendix A (tables A.1–A.3) from the
+Europe PMC full-text XML; the Supplementary Material was not.
 
 ## What was read
 
@@ -57,7 +57,15 @@ Material were not.
 - **Junction status (§3.4).** "Interactions with junction status were all non-significant
   (all p > 0.1), except for bus lane (p = 0.04) and cycle volume (p = 0.004). For buses, there
   is a weak trend towards bus lanes being slightly protective at junctions and slightly
-  harmful away from junctions." The stratified tables are in the Appendix, which was not read.
+  harmful away from junctions."
+- **Appendix A (junction-stratified and KSI tables).** Table A.1, "non-junction points (N = 4285
+  points)": bus lane "1.03 (0.85, 1.25)" in model 2 and "1.13 (0.94, 1.37)" in model 3.
+  Table A.2, "junction points (N = 8005 points)": bus lane "0.82 (0.73, 0.93)" in model 2 and
+  "0.84 (0.75, 0.96)" in model 3. Table A.3, KSI injuries ("N = 6607 points, of which 561
+  injury and 6046 control"): bus lane "0.85 (0.67, 1.07)" in model 2 and "0.89 (0.70, 1.12)"
+  in model 3. Footnote 8: "Police attribution of junction status is somewhat subjective tending
+  to be done from a sketch plan and potentially influenced by an officer's view of whether the
+  junction contributed to the incident".
 - **Severity (§3.5).** For KSI against slight, "Power was low, but in the equivalent of model
   3 all variables were non-significant (p > 0.05)."
 - **Policy reading (§4.4).** "Fig. 3 suggests for instance that reducing motor traffic volumes
@@ -85,4 +93,5 @@ Material were not.
 - **Weekday daytime only,** 7 a.m.–7 p.m.; night and weekend injuries were dropped.
 - **Odds ratios, not risks per km,** though the control sampling makes them approximate
   per-distance relative risks.
-- **Appendix and Supplementary Material not read,** including the junction-stratified tables.
+- **Supplementary Material not read.** Appendix A was read for the bus-lane rows only.
+- **Junction coding by police,** which footnote 8 calls "somewhat subjective".
