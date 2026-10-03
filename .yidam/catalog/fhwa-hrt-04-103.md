@@ -17,7 +17,8 @@ B.W. Landis, T.A. Petritsch and H.F. Huang, *Characteristics of Emerging Road an
 and Their Safety*, FHWA-HRT-04-103. Sprinkle Consulting, Inc. for the Federal Highway
 Administration, Turner-Fairbank Highway Research Center, October 2004. Final report, January
 2002–January 2004. Details from the Technical Report Documentation Page. No DOI. Printed page
-numbers are used below; printed page = PDF page − 9.
+numbers are used below; printed page = PDF page − 12 (checked 2026-10-03 at PDF 19 = p. 7,
+67 = p. 55, 84 = p. 72; an earlier version of this entry said − 9).
 
 **What was read:** the documentation page and abstract, the field data collection plan
 (pp. 43–46), Study Limitations (p. 66) and the results for eye height, length, width,
@@ -57,6 +58,17 @@ and crash-data chapters were not read.
 - **Acceleration** (Table 10, p. 72; active only; 85th percentile): N = 122; 0.5 m/s² over
   0–12.2 m, 1.4 over 12.2–24.4 m, 0.2 over 24.4–36.6 m and 0.2 over 36.6–48.8 m. "Bicyclists met or exceeded the AASHTO range for distances
   of up to 12.2 m (40 ft). At greater distances, the acceleration rates were much lower".
+  The text calls the columns "6.1-m (20-ft) increments", though each is 12.2 m. Method (p. 55):
+  times were taken from video as each rider crossed "lines at 12.2-m (40-ft) spacings" along
+  a 61 m section, after being "asked to accelerate to their normal running speed". No formula
+  for turning times into acceleration is given, and which tail the 85th percentile takes is
+  not said. p. 7: "The AASHTO equation assumes a constant acceleration rate; however, this
+  research shows that the assumption is not accurate. After an initial increase to the
+  acceleration rate, the rate decreases with increasing speed."
+- **Segways** (Table 22, p. 96; min–max, N = 4; read 2026-10-03): acceleration 0.29–0.36,
+  0.49–0.98, 0.05–0.12 and 0.03–0.95 m/s² over the four bands; time to travel 12.2, 24.4, 36.6
+  and 48.8 m 4.1–4.6, 6.6–7.8, 8.7–11.1 and 10.9–14.7 s. p. 97: "The highest acceleration
+  rates for Segways were measured between 12.2 and 24.4 m"; "the value of 0.94 m/sec2".
 - **Speed** (Table 12, p. 74; active and in situ): bicycle N = 367, mean 17 km/h, SD 6, 15th
   11, 85th 22. Pedestrian N = 38, mean 7 km/h. Recumbent bicycle N = 24, mean 23, 85th 29.
   "the AASHTO value [30 km/h minimum design speed for shared use paths] is higher than the
