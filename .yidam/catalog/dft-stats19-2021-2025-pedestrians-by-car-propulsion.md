@@ -1,6 +1,6 @@
 ---
 name: "Department for Transport — road safety open data (STATS19), 2021–2025, pedestrians hit by a car in single-vehicle collisions, by the car's propulsion"
-description: "Police-recorded pedestrian casualties in Great Britain, 2021–2025, in collisions involving one car and no other vehicle, by the car's propulsion code (petrol, diesel, electric, hybrid electric) and age; killed or seriously injured shares and odds ratios stratified by speed limit, urban or rural area, light and pedestrian age band, and then vehicle age."
+description: "Police-recorded pedestrian casualties in Great Britain, 2021–2025, in collisions involving one car and no other vehicle, by the car's propulsion code (petrol, diesel, electric, hybrid electric) and age; killed or seriously injured shares and odds ratios stratified by speed limit, urban or rural area, light and pedestrian age band, and then vehicle age; electric against combustion versions of the same model."
 type: dataset
 obtained: true
 retrieved: 2026-10-03
@@ -68,6 +68,34 @@ Vehicle age: electric 801 aged 0–3, 150 aged 4–7, 28 aged 8 or more, 550 unk
 Most frequent electric models: Nissan Leaf 168, Tesla Model 3 110, Kia Niro 92, Tesla Model
 Y 70, MG ZS 66, Renault Zoe 62.
 
+## Within the same model
+
+A later reading kept only models recorded under one `generic_make_model` both as electric
+(code 3) and as petrol or diesel (1, 2), with at least 10 pedestrian casualties each way; the
+redacted label and the unknown code −1 were left out. Nine models qualified. KSI / casualties
+/ killed, electric then petrol or diesel:
+
+| Model | Electric | Petrol or diesel |
+|---|---|---|
+| Fiat 500 | 5 / 15 / 0 | 142 / 411 / 5 |
+| Hyundai Kona | 5 / 24 / 0 | 4 / 21 / 0 |
+| MG ZS | 19 / 66 / 0 | 31 / 85 / 0 |
+| Mini Cooper | 6 / 19 / 0 | 143 / 403 / 7 |
+| Peugeot 2008 | 10 / 25 / 0 | 63 / 236 / 6 |
+| Peugeot 208 | 5 / 19 / 0 | 110 / 317 / 3 |
+| Vauxhall Corsa | 9 / 26 / 0 | 545 / 1,669 / 32 |
+| Vauxhall Mokka | 4 / 24 / 0 | 134 / 415 / 7 |
+| Volkswagen Golf | 7 / 13 / 1 | 536 / 1,455 / 34 |
+| All nine | 70 / 231 / 1 | 1,708 / 5,012 / 94 |
+
+Mantel–Haenszel odds ratios, electric against petrol or diesel, Robins–Breslow–Greenland 95%
+intervals:
+- KSI, crude over the nine: 0.84 (0.63–1.12). Stratified by model: 0.93 (0.68–1.27). By model
+  × speed limit × urban or rural: 0.94 (0.68–1.30). Adding light and pedestrian age band:
+  1.00 (0.71–1.42).
+- Killed, stratified by model: 0.41 (0.06–2.89); by model × limit × area × light × age: 0.64
+  (0.06–6.85).
+
 ## Defects noticed
 
 - **No mass.** The files record no kerb weight, so "heavier" cannot be tested directly; the
@@ -79,4 +107,7 @@ Y 70, MG ZS 66, Renault Zoe 62.
   stands in for the last only roughly, and is unknown for 550 electric cars.
 - **Severity is the police record.** The KSI split uses `casualty_severity`, not the adjusted
   severity columns.
+- **A model name is not one car.** `generic_make_model` does not give the generation, body or
+  battery, so an electric and a combustion "Corsa" may differ in more than propulsion; and
+  the files give no weight for either.
 - **Converted codes.** For 2021–2023 fields are converted to the 2024 specification.
