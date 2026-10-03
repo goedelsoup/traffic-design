@@ -31,8 +31,17 @@ description: |
   "more sensitive to cold weather". [verified] Source: §4.3.
   For a design check this means a count on a leisure path depends on the day and month far
   more than one on a commuter route. [inference] A weekday count in late autumn could
-  understate a summer Sunday many times over; how many times is not given, because the paper
-  does not combine day and month factors. [open] Whether the pattern holds for leisure paths
+  understate a summer Sunday many times over. The paper does not combine day and month
+  factors. It computes each as an average over the overall average daily volume, "the
+  traditional approach, as done for highways". [verified] Source: §4.5, p.20. Under that
+  method's usual reading the two multiply. A July Sunday is then 1.41 × 2.15 ≈ 3.0 times the
+  average day. A late-autumn weekday is 0.10–0.14 in November (Thursday to Friday) and
+  0.20–0.27 in October. So the summer Sunday is about 22–30 times a November weekday and
+  11–15 times an October one. [inference] The product assumes the weekly pattern is the same
+  in every month. It also mixes the class-wide daily factors with the Vélo Québec monthly
+  ones, and the authors warn that monthly factors are specific to climate and class.
+  [verified] Source: p.20. So the multiple is an order of magnitude, not a figure. [inference]
+  Whether the pattern holds for leisure paths
   in a city, or in a warmer climate, is [open]. The counts were not corrected for loops
   missing riders. [verified] Source: §2.2.
 properties:
