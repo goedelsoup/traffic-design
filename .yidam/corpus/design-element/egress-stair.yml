@@ -13,8 +13,12 @@ description: |
   egress route. [inference] But in the NIST drills no queue formed at the stair exits, and exit
   flow followed how many people used the stair and how far they travelled. [verified] So in
   those buildings the stair's descent time, not its exit capacity, set the pace. [inference]
-  Flow per unit width on a stair under a standing queue is not held here. It is [open] whether
-  it is lower than on level ground, and by how much.
+  Flow per unit width on a stair under a standing queue has not been measured in any source
+  held. The SFPE handbook relation that NIST quotes peaks at about 1.2 persons per metre of
+  effective width per second, near 1.9 persons/m². [inference] Source:
+  [NIST TN 1839](../../catalog/nist-tn-1839.md) pp.75, 97. That is a handbook correlation,
+  not a queue observed here, so whether a queued stair really runs that far below level
+  ground is [open].
   Geometry matters beyond width. The NIST stairs with steeper risers (up to 198 mm) and deeper
   treads (up to 305 mm) gave higher flows. [verified] NIST TN 1839 p.125.
 properties:
