@@ -34,18 +34,24 @@ Meteorological Institute.
   in Kouvola. Winter here takes in October to April (§3.2).
 - **Temperature** (§3.3): "The mean temperature of peak days varies between −3.3 °C
   (Helsinki) and −0.7 °C (Joensuu)". Some peak days fell below −20 °C.
-- **Zero crossings** (§3.4): a day with maximum above and minimum below 0 °C. On peak days
+- **Zero crossings** (§3.3): a day with maximum above and minimum below 0 °C. On peak days
   they were "most typical in Kouvola (65.3%) and least typical in Helsinki (38.0%)".
-- **Precipitation** (§3.5): 0.3 mm or more fell on 50.7% (Helsinki) to 72.3% (Joensuu) of
+- **Precipitation** (§3.4): 0.3 mm or more fell on 50.7% (Helsinki) to 72.3% (Joensuu) of
   peak days, and 2 mm or more on 30.1% to 49.2%.
-- **Snow** (§3.6): "snow cover raises the number of slip injuries over three-fold". The ratio
+- **Snow** (§3.4): "snow cover raises the number of slip injuries over three-fold". The ratio
   is "lowest in Helsinki (3.2), and highest in Kouvola (5.5)". Snow means 1 cm or more at
   06 UTC. "Measured snow cover doesn't necessarily mean icy or snowy sidewalk conditions and
   vice versa".
-- **Worst day** (§3.6): 24 November 2008, in Helsinki, Espoo and Vantaa. "Snow accumulation
+- **Worst day** (§3.4): 24 November 2008, in Helsinki, Espoo and Vantaa. "Snow accumulation
   was almost 30 cm" over that day and the one before, at about −1 °C. Their explanation is
   packed snow compressed by walkers, maintenance crews kept busy, and people not yet
   prepared. They say these reasons "can only be speculated".
+- **Sections** (re-read 2026-10-03): Results run §3.1–§3.5 only. §3.3 is temperature and zero
+  crossings, §3.4 precipitation and snow, §3.5 weather before peak days. Citations to a §3.6
+  in earlier versions of this entry were wrong.
+- **Peak-day load** (Table 1): days at or above the potential-peak threshold numbered 2549
+  across the 16 cities, 481 in Helsinki, whose threshold is 18 a day against 30,658 winter
+  slip injuries. Walking exposure "has not been considered in this study" (§2).
 
 **Defects:**
 - There is no exposure. The snow ratio compares injury counts on snowy and snowless days
