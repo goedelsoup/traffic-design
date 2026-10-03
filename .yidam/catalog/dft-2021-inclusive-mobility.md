@@ -24,7 +24,9 @@ content record.
 purpose statement. A later reading added §3.2 (p. 19), the opening of §4 (p. 27), §4.2
 Width and height clearance (p. 28) and the street works passages of §4.9 (pp. 38–39).
 A third reading added §3.4 Walking distances (p. 26) and §4.5 Seating (p. 31). A fourth
-added the refuge-island paragraph of §4.10 (p. 43). Other sections were not read.
+added the refuge-island paragraph of §4.10 (p. 43). A fifth searched the whole text for
+age-specific guidance and read §3.1 (p. 19) and §9.1 The siting of bus stops (p. 84).
+Other sections were not read closely.
 
 - Status: "This document is a guide to best practice on access to pedestrian and transport
   infrastructure" (§1.1). It "supersedes Inclusive Mobility first published by the Department
