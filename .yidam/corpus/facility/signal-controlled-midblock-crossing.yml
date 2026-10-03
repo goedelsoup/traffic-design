@@ -40,8 +40,18 @@ description: |
   against 26.0%. For pedestrians on the crossing itself at 30 mph it was 33.2% against 24.7%.
   [verified] A driver approaching a Zebra may expect to give way, while one approaching a
   green signal has little reason to slow. That would explain a faster impact when a pedestrian
-  steps out against the signal or a driver runs the red. [inference] Neither impact speed nor
-  signal state is recorded, so this is untested here. [open]
+  steps out against the signal or a driver runs the red. [inference] What the striking
+  vehicle was doing fits that. At light crossings 72.9% of pedestrians were struck by a
+  vehicle going ahead, against 64.4% at Zebras. [verified] The severity gap sits in those
+  strikes: 37.9% against 27.6% killed or seriously injured, and 35.5% against 25.9% for
+  pedestrians on the crossing at 30 mph. [verified] For vehicles moving off it vanishes, at
+  29.1% against 30.9%. [verified] Of the deaths, 87 of 100 at light crossings were by
+  vehicles going ahead. [verified] Source:
+  [STATS19 midblock crossings](../../catalog/dft-stats19-2021-2025-midblock-crossing-pedestrian-location.md),
+  the striking vehicle table. So the gap is not a different mix of manoeuvres. It is in
+  vehicles that did not stop, which fits a driver keeping speed on a green. [inference]
+  Impact speed and signal state are still not recorded, so whether those drivers had a
+  green, and how fast they were going, is [open].
   Children were 27.9% of the casualties of known age at light crossings, against 22.7% at
   Zebras. [verified]
 
