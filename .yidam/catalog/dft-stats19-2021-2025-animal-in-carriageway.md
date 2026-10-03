@@ -1,6 +1,6 @@
 ---
 name: "Department for Transport — road safety open data (STATS19), collision, vehicle and casualty files 2021–2025, collisions with an animal in the carriageway"
-description: "Police-recorded personal injury collisions in Great Britain, 2021–2025, where any animal other than a ridden horse was recorded in the carriageway: year, severity, area, speed limit, road type, light, vehicles, month and day, whether a vehicle struck the animal and whether it left the carriageway, and casualties by road user type, against all collisions."
+description: "Police-recorded personal injury collisions in Great Britain, 2021–2025, where any animal other than a ridden horse was recorded in the carriageway: year, severity, area, speed limit, road type, light, vehicles, month and day, whether a vehicle struck the animal, left the carriageway or skidded, and casualties by road user type, against all collisions."
 type: dataset
 obtained: true
 retrieved: 2026-10-01
@@ -105,6 +105,30 @@ By month, January to December, hazard 20: 102, 97, 101, 110, 132, 140, 136, 156,
   | Pedal cycle | 26 | 18 |
   | Van (type 19) | 12 | 29 |
 
+## Skidding, single-vehicle cars
+
+A later reading added the vehicle file's `skidding_and_overturning`: 0 "None", 1 "Skidded",
+2 "Skidded and overturned", 3 "Jackknifed", 4 "Jackknifed and overturned", 5 "Overturned", 9
+"unknown (self reported)", -1 "Data missing or out of range". Codes 1–5 count as skidded or
+overturned. Cars (`vehicle_type` 9) in single-vehicle collisions; rows with skidding or
+leaving coded 9 or −1 are left out.
+
+| Car, single vehicle | Skidded or overturned | Left carriageway: skidded | Stayed on: skidded |
+|---|---:|---:|---:|
+| Hazard 20, animal struck | 48 / 189 (25.4%) | 36 / 69 (52.2%) | 12 / 120 (10.0%) |
+| Hazard 20, animal not struck | 296 / 525 (56.4%) | 236 / 403 (58.6%) | 60 / 122 (49.2%) |
+| All other single-vehicle cars | 21,201 / 96,139 (22.1%) | 16,526 / 31,756 (52.0%) | 4,675 / 64,383 (7.3%) |
+
+Rural roads at 60 mph only: animal struck 29 / 102 (28.4%), stayed on 7 / 61; animal not
+struck 180 / 280 (64.3%), left 150 / 234 (64.1%), stayed on 30 / 46 (65.2%); other cars
+8,931 / 14,680 (60.8%), left 7,414 / 11,411 (65.0%), stayed on 1,517 / 3,269 (46.4%).
+
+In the 655 single-vehicle hazard-20 collisions where no vehicle struck the animal,
+`hit_object_in_carriageway` was 0 "None" for 504 vehicles, 11 "Other object" for 66 and 10
+"Kerb" for 52. Their casualties were 550 drivers or riders, 227 passengers and 36
+pedestrians (`casualty_class` 1, 2, 3). The 122 not-struck cars that stayed on the
+carriageway had 20 pedestrian casualties.
+
 ## Casualties
 
 | Casualty | Hazard 20 | fatal | serious | single-vehicle | All collisions | fatal | serious | single-vehicle |
@@ -126,7 +150,8 @@ By month, January to December, hazard 20: 102, 97, 101, 110, 132, 140, 136, 156,
   began before the field changed.
 - **Which animal is not recorded.** Code 20 lumps deer, livestock, dogs and the rest, and
   the historic dog code is not used in these years.
-- **"No vehicle struck it" is not "swerved".** The files record no avoidance manoeuvre. A
+- **"No vehicle struck it" is not "swerved".** The files record no avoidance manoeuvre;
+  `vehicle_manoeuvre` has no swerve or evasive code. A
   vehicle that left the road without hitting the animal may have swerved, braked or been
   struck by another vehicle.
 - **Injury collisions only.** Strikes with damage only, or that no police attended, are
