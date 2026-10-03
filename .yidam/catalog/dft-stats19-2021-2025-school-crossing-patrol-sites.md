@@ -55,6 +55,23 @@ one vehicle. By year, code 11 collisions numbered 438, 488 and 435 in 2021–202
 older field's code 1; 377 in 2024 (200 with code 1, 177 with it missing); 257 in 2025 (45 and
 212).
 
+**Quarter hours (read 2026-10-03).** The 806 pedestrian casualties by the quarter hour of
+`time`, from the minutes already read. Recorded times heap on round minutes: 503 of 806 fall
+on a multiple of five, 71 on :00 and 81 on :30. The second row of each pair keeps only the
+303 casualties whose minute is not a multiple of five.
+
+| Hour | :00–:14 | :15–:29 | :30–:44 | :45–:59 | Hour total |
+|---|---:|---:|---:|---:|---:|
+| 07:00 | 1 | 3 | 1 | 8 | 13 |
+| 08:00 | 21 | 37 | 93 | 60 | 211 |
+| 08:00, minute not a multiple of 5 | 8 | 12 | 34 | 18 | 72 |
+| 09:00 | 29 | 11 | 2 | 8 | 50 |
+| 14:00 | 7 | 10 | 4 | 18 | 39 |
+| 15:00 | 63 | 76 | 68 | 26 | 233 |
+| 15:00, minute not a multiple of 5 | 25 | 26 | 20 | 15 | 86 |
+| 16:00 | 14 | 9 | 17 | 8 | 48 |
+| 17:00 | 13 | 14 | 8 | 8 | 43 |
+
 **Vehicle file (read 2026-10-03).** Each vehicle row's `first_point_of_impact` (1 "Front",
 2 "Back", 3 "Offside", 4 "Nearside", 9 unknown, -1 missing) and `vehicle_manoeuvre` (3
 "Waiting to go ahead", 4 "Slowing or stopping", 19 "Going ahead", 99 unknown), for the two-vehicle
@@ -83,4 +100,6 @@ in 26.
   older field went missing, which may reflect recording rather than safety.
 - **Code 11 hides the physical crossing.** A patrol at a Zebra or signalled crossing takes code
   11, not 13 or 14, in the new field.
+- **Rounded times.** Most times are rounded to five minutes, and the police record the time
+  of the collision, which may be estimated after the fact.
 - **No exposure.** No count of patrol sites, patrol hours or children crossing.
