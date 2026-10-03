@@ -519,7 +519,7 @@ Sorted by: kind, then alphabetically.
 | [school-zone-camera-crossing.yml](scenario/school-zone-camera-crossing.yml) | scenario | Uncontrolled crossing on a school-zone street with a speed camera | 7 | 6v / 8i / 3o | — | 58 |
 | [signalised-crossing-outside-a-hospital.yml](scenario/signalised-crossing-outside-a-hospital.yml) | scenario | A four-lane signalised crossing outside a hospital | 11 | 5v / 15i / 2o | 1v / 0i / 0o | 84 |
 | [signalized-intersection-evening-peak.yml](scenario/signalized-intersection-evening-peak.yml) | scenario | Signalized intersection in the evening peak after dark | 10 | 1v / 3i / 2o | — | 45 |
-| [snowy-commuter-footway.yml](scenario/snowy-commuter-footway.yml) | scenario | A city-centre footway through a Nordic winter | 6 | 10v / 6i / 3o | — | 54 |
+| [snowy-commuter-footway.yml](scenario/snowy-commuter-footway.yml) | scenario | A city-centre footway through a Nordic winter | 6 | 13v / 9i / 2o | — | 62 |
 | [station-platform-evacuation.yml](scenario/station-platform-evacuation.yml) | scenario | Station platform evacuation | 9 | 1v / 7i / 2o | — | 53 |
 | [three-to-one-work-zone-closure-with-many-trucks.yml](scenario/three-to-one-work-zone-closure-with-many-trucks.yml) | scenario | Freeway work zone closing three lanes to one, with 30% trucks, under late merge signing | 10 | 8v / 12i / 2o | 1v / 3i / 0o | 85 |
 | [tractor-turning-off-as-a-motorcyclist-overtakes-its-queue.yml](scenario/tractor-turning-off-as-a-motorcyclist-overtakes-its-queue.yml) | scenario | Tractor turning off a 60 mph rural road as a motorcyclist overtakes its queue | 9 | 9v / 13i / 2o | 0v / 1i / 0o | 75 |
