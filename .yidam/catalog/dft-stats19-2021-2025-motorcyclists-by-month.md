@@ -1,6 +1,6 @@
 ---
 name: "Department for Transport — road safety open data (STATS19), 2021–2025, motorcyclist casualties by month, urban or rural"
-description: "Police-recorded motorcyclist casualties in Great Britain, 2021–2025, by calendar month of the collision and by urban or rural area, with those killed, and car occupant casualties for comparison; summer against winter rider deaths standardised for area, speed limit, engine size, rider age and single-vehicle collisions."
+description: "Police-recorded motorcyclist casualties in Great Britain, 2021–2025, by calendar month of the collision and by urban or rural area, with those killed, and car occupant casualties for comparison; summer against winter rider deaths standardised for area, speed limit, engine size, rider age and single-vehicle collisions; riders and car drivers hurt and killed, urban and rural, for rates per vehicle mile."
 type: dataset
 obtained: true
 retrieved: 2026-10-01
@@ -93,6 +93,30 @@ one factor at a time. Observed summer deaths are 667 throughout.
 | + rider 46 and over or not | 488.4 | 1.37 | 1.41 |
 | + single vehicle or not | 498.1 | 1.34 | 1.40 |
 
+## Riders and car drivers, for rates per mile
+
+A third reading counted riders and drivers only (`casualty_class` 1), 2021–2025: motorcycle
+riders under `casualty_type` 2, 3, 4, 5 and 97, and car and taxi drivers under 9 "Car
+occupant" and 8 "Taxi/Private hire car occupant". Code 23 was left out. The 2024 code list
+gives it to "Personal Powered Transporter" as well as to electric motorcycles, and its yearly
+count rose from 181 in 2021 to 481 in 2025. Collisions were split as in the
+[TRA0104](dft-tra0101-tra0104-vehicle-miles.md) mileage: urban means `urban_or_rural_area` 1
+and `first_road_class` not 1 "Motorway" or 2 "A(M)"; everything else, including the few not
+coded urban or rural, is counted with rural and motorway.
+
+| Drivers or riders | All: hurt / killed | Urban: hurt / killed | Rural and motorway: hurt / killed |
+|---|---:|---:|---:|
+| Motorcycle riders | 77,234 / 1,622 | 53,010 / 415 | 24,224 / 1,207 |
+| Car and taxi drivers | 247,694 / 2,435 | 126,608 / 467 | 121,086 / 1,968 |
+
+Killed or seriously injured: riders 25,954, car and taxi drivers 35,177.
+
+Divided by the reader by TRA0101 and TRA0104 miles for 2021–2025 (motorcycles 14.2, 7.8 and
+6.1 billion; cars and taxis 1,235.2, 453.3 and 781.8 billion), riders killed per billion
+vehicle miles are 114.2 on all roads, 53.2 urban and 197.9 rural and motorway. Car and taxi
+drivers: 1.97, 1.03 and 2.52. The rider-to-driver ratio is about 58 for deaths and 27 for all
+casualties on all roads; 52 and 24 urban; 79 and 26 rural and motorway.
+
 ## Defects noticed
 
 - **No exposure here.** These are counts. Any rate needs traffic from elsewhere, such as the
@@ -103,6 +127,10 @@ one factor at a time. Observed summer deaths are 667 throughout.
   separated here.
 - **Riders and passengers together.** The motorcyclist codes include pillion passengers. The
   summer-and-winter section uses riders only.
+- **Per vehicle mile, not per trip or per hour.** A rider and a driver count once per
+  vehicle mile; passengers are left out of both sides. Motorcycle mileage is a small sample in
+  the traffic survey, and its urban and rural cells are rounded to 0.1 billion (see the
+  TRA catalog).
 - **Death given a casualty.** The standardised comparison is of the share of injured riders
   who died, not of deaths per mile ridden.
 - **Reporting.** Injury collisions not reported to the police are missing, and single-vehicle
