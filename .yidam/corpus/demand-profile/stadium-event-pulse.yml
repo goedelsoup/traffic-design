@@ -34,7 +34,23 @@ description: |
   of the announced crowd, and 12,298 in 2026, about 12%. [inference] The rest came another
   way. [inference] The dataset does not record which. [verified] More walked east than west in 2025,
   21,593 against 15,389 over the day, and fewer in 2026, 15,411 against 17,851. [inference]
-  Which other paths took the difference is [open].
+  Every sensor in the city's network was then read on the same two days, each against its
+  own median of other Saturdays. [verified] Source:
+  [Melbourne Pedestrian Counting System, all sensors](../../catalog/melbourne-pedestrian-counting-system-grand-final-all-sensors.md).
+  One other sensor, about 200 m further east on the same riverside reach, carried the same
+  pulse: its three arrival hours were 15,490 above the ordinary median in 2025 and 13,402 in
+  2026, against 16,938 and 11,544 here. [inference] That is the same stream counted twice,
+  not a second route. [inference] Elsewhere the arrival excesses were small. In 2025 the next
+  largest were Southbank Promenade, about 3,900, and Princes Bridge, about 2,300. Eight
+  sensors exceeded 1,000, and the positive excesses of all 98 others summed to about 22,800.
+  In 2026 only three exceeded 1,000 and the sum was about 9,100. [inference] Those sums count
+  the same walkers at more than one sensor, so the distinct number is smaller still.
+  [inference] The Batman Avenue bridge entry, the sensor nearest the ground, rose by only
+  about 430 both years. [inference] So no other counted path carried a pulse like this one,
+  and most of the 100,000 reached the ground by routes the network does not count. [inference]
+  Those are presumably the trains to Richmond and Jolimont, trams and cars. [inference] The
+  network has no sensor at those stations, and how the crowd divided among them is
+  [open].
 
   **For a design check.** A path sized from ordinary Saturday counts, a few hundred an hour,
   would meet 15 to 27 times that at an event, and the outflow would be tidal: nearly all of it
@@ -52,6 +68,8 @@ links:
   - target: ../../catalog/melbourne-pedestrian-counting-system-birrarung-marr-grand-final.md
     relationship: cites
   - target: ../../catalog/afl-2025-2026-grand-final-match-reports.md
+    relationship: cites
+  - target: ../../catalog/melbourne-pedestrian-counting-system-grand-final-all-sensors.md
     relationship: cites
   - target: new-years-eve-midnight-dispersal.yml
     relationship: related-to
