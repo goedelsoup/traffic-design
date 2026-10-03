@@ -1,6 +1,6 @@
 ---
 name: "Chen & Manley 2026 — Geographic determinants of goods vehicle speeding in British cities"
-description: "Link-level speeding by light and heavy goods vehicles in 13 British city regions, from connected-vehicle GPS points in October 2023, modelled against speed limit, OpenStreetMap traffic-calming and junction features, road form and network metrics, with propensity-score checks; read in full from Europe PMC."
+description: "Link-level speeding by light and heavy goods vehicles in 13 British city regions, from connected-vehicle GPS points in October 2023, modelled against speed limit, OpenStreetMap traffic-calming and junction features, road form and network metrics, with propensity-score checks; main text and supplement read from Europe PMC."
 type: paper
 obtained: true
 retrieved: 2026-10-01
@@ -10,7 +10,10 @@ location:
     description: npj Sustainable Mobility and Transport 3, 38 (2026), open access
   - kind: url
     value: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13233316/fullTextXML
-    description: Europe PMC full text (PMC13233316), as read; the supplementary tables were not read
+    description: Europe PMC full text (PMC13233316), as read
+  - kind: url
+    value: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13233316/supplementaryFiles
+    description: Europe PMC supplementary files (zip); 44333_2026_106_MOESM1_ESM.pdf, 27 pp., read for the road-direction rows
 ---
 
 L. Chen and E. Manley, "Geographic determinants of goods vehicle speeding in British cities."
@@ -70,6 +73,26 @@ grids and were not read off.
   in both models." "traffic islands and motorway junctions are associated with elevated
   speeding behaviours." (Results, Causal associations.)
 
+- **Supplement (ESM1).** Printed page = PDF page. Read for the "Link Bidirection" rows.
+  "Binary variables, including engineering features and road direction, were coded as
+  indicator variables taking values of zero or one." (p. 3.) Per GPS point, IRR on all links
+  0.663, 0.695, 0.570 (0.563, 0.577) and 0.540 at network radii of 400 m, 800 m, 2 km and
+  5 km (Table S3, p. 10). On 20 mph links: "-0.011 (-0.030, 0.008), 0.267, 0.989" at 400 m,
+  "0.017 (-0.003, 0.036), 0.091, 1.017" at 800 m, "-0.152 (-0.172, -0.132), 0.000***, 0.859"
+  at 2 km and 0.922 at 5 km (Table S4, p. 11). On 30 mph links: 0.422 at 2 km (Table S5,
+  p. 12). Propensity matching at 2 km: "Link bidirection 871524 (7.693, 6.339), −1.355
+  (55.392, 27.149), −28.243 82842 / 82842 0.051, (<0.1)" (Table S19, p. 25); 400 m (7.174,
+  6.022), −1.152; 800 m (7.817, 6.085), −1.732; 5 km (7.819, 7.559), −0.260 (Tables S17,
+  S18, S20, pp. 24–25). "For the treatment variable, all models adjust for covariates
+  including road engineering features, road attributes, network metrics, and posted speed
+  limits." (Table S19 note.) Post-adjustment IRR for the speeding rate, with E-value: 0.89
+  (1.496), 0.784 (1.867), 0.825 (0.809, 0.841; 1.720) and 0.936 (1.340) at 400 m, 800 m, 2 km
+  and 5 km (Table S21, p. 26). "E-values quantify the minimum strength of association, on the
+  risk-ratio scale, that an unmeasured confounder would need to have with both the treatment
+  and the outcome, conditional on observed covariates, to fully explain away the estimated
+  effect." (Table S21 note.) The identifying assumptions "may be imperfectly satisfied in a
+  single cross-sectional design." (p. 3.)
+
 ## Defects noticed
 
 - **The causal wording outruns the design.** The abstract says geometry and connectivity "have
@@ -87,5 +110,7 @@ grids and were not read off.
 - **The 4.75% figure.** The text does not say whether the traffic-calming effect is percentage points
   or a relative change. Fig. 2's caption calls the values "differences of speeding rates
   (%)", which suggests percentage points.
-- **Supplementary tables not read.** Per-limit coefficients (Tables S3–S9) and the propensity
-  results (Tables S17–S22) were not obtained.
+- **Supplement read only for road direction.** Tables S3–S22 were read for the "Link
+  Bidirection" rows; other rows were not transcribed. The pair order in Tables S17–S20 is not
+  labelled. In every row the stated difference equals the second value minus the first, so the
+  pair is (control, treated).
