@@ -77,13 +77,37 @@ casualties is among them. GB has 3 collisions with the speed limit coded -1.
 
 Killed, all road users: NI 200 at 60 mph and 63 at 30 mph; GB 2,629 and 2,392.
 
+## Severity mix standardised by speed limit
+
+A later reading (2026-10-03) took STATS19 `collision_severity` (1 "Fatal", 2 "Serious",
+3 "Slight") and `collision_injury_based` (0 "Based on severity reporting", 1 "Based on Injury
+code reporting") for every GB collision, by speed limit.
+
+| GB, 2021–2025 | Fatal | Serious | Slight | Injury-based reporting |
+|---|---:|---:|---:|---:|
+| 20 mph | 410 | 16,904 | 70,782 | 32,395 |
+| 30 mph | 2,325 | 58,222 | 206,778 | 169,944 |
+| 40 mph | 804 | 10,691 | 33,255 | 29,654 |
+| 50 mph | 654 | 5,771 | 16,241 | 14,114 |
+| 60 mph | 2,409 | 19,219 | 41,075 | 42,292 |
+| 70 mph | 951 | 6,005 | 21,302 | 20,648 |
+| All | 7,553 | 116,813 | 389,435 | 309,049 |
+
+Applying each GB limit's fatal, serious and slight shares to Northern Ireland's 24,641
+collisions at 20–70 mph, by this catalog's arithmetic, gives 523 fatal, 6,175 serious and
+17,943 slight. Northern Ireland recorded 280, 3,803 and 20,563 over all limits, so 0.54,
+0.62 and 1.15 times the expected. By limit, the fatal ratio is 62 / 106.9 = 0.58 at 30 mph
+and 182 / 322.0 = 0.57 at 60 mph. Fatal as a share of fatal and serious is 7.8% expected and
+6.9% recorded.
+
 ## Defects noticed
 
 - **No exposure.** Neither source gives traffic or road length by speed limit, so these are
   crash mixes, not risks.
 - **Severity is not comparable between the two.** The guides were not compared on how a
   serious injury is defined. Within GB, forces using injury-based reporting record more
-  injuries as serious; which forces do so was not read here. Comparisons here lean on fatal
+  injuries as serious; which forces do so was not read here. 309,049 of 513,801 GB
+  collisions were reported that way. Comparisons here lean on fatal
   counts.
 - **Slight collisions lack detail in Northern Ireland.** Where a crossing was, the light,
   the weather and the pedestrian's movement are known only for fatal and serious collisions.
