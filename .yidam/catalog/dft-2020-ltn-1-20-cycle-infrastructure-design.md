@@ -97,6 +97,17 @@ Later read: §5.4.1 with Table 5-1, and §10.4.7.
   70, 3.5, 3.0. Footnote: "*Separation strip should be at least 0.5m alongside kerbside
   parking and 1.5m where wheelchair access is required."
 
+- **Parked cars and doors, read later (2026-10-03).** §6.2.42 (p. 59): "Kerbed island
+  separation or light segregation (see Figure 6.15) that provides a buffer zone of at least
+  0.5m between cyclists and parked vehicles is recommended to minimise risk of collision
+  between cyclists and vehicle doors." §6.3.9 (p. 61): "A buffer strip is preferred to allow
+  for car doors to be opened safely without compromising the safety of cyclists." §6.4.19
+  (p. 64): "Cycle lanes can be designed to continue past parking and loading bays, provided
+  there is a buffer zone of at least 0.5m width between the cycle lane and the bay".
+  Table 7-3 (p. 77), "Minimum widths of other carriageway features": "Car parking bay 2.0m
+  1.8m Allow 0.5m buffer to any cycle lane"; "Bus lane where off-peak parking is permitted
+  4.5m 4.5m Allows 1.5m space alongside parked cars." No source or measurement is given for
+  the 0.5 m.
 - **Contraflow lanes, §6.4.21–6.4.23 (p. 64).** "There should be a general presumption in favour
   of cycling in both directions in one way streets, unless there are safety, operational or cost
   reasons why it is not feasible." "Cycle lanes and tracks may operate in the opposite direction
