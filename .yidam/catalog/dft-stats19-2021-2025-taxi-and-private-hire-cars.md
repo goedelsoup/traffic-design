@@ -80,6 +80,35 @@ Every collision row with a taxi or a car carried a time.
 | U-turn | 363 | 3,685 |
 | Reversing | 362 | 7,387 |
 
+## U-turns by place and purpose, urban, 2021–2025
+
+A later reading (2026-10-03) added the collision's `junction_detail` (0 "Not at junction or
+within 20 metres"; 13–19 junctions of each kind and private drives; 99 and −1 unknown) and
+`speed_limit`, and the hour from `time` (night is 22:00–04:59). It kept urban vehicles with a
+known manoeuvre, as in the table above. `journey_purpose_of_driver` codes: 1 "Journey as part
+of work", 2 "Commuting to or from work", 9 "Personal business or leisure", 6 "Not known or not
+requested"; 7 and 8 are grouped as other.
+
+U-turns over vehicles, urban:
+
+| | Taxi or private hire car | Car |
+|---|---:|---:|
+| 20 mph, not at a junction | 105 / 1,114 (9.43%) | 464 / 20,496 (2.26%) |
+| 20 mph, at a junction | 86 / 2,274 (3.78%) | 509 / 36,376 (1.40%) |
+| 30 mph, not at a junction | 89 / 2,494 (3.57%) | 1,258 / 106,858 (1.18%) |
+| 30 mph, at a junction | 67 / 3,764 (1.78%) | 1,102 / 146,778 (0.75%) |
+| All, not at a junction | 205 / 4,053 (5.06%) | 1,892 / 155,950 (1.21%) |
+| All, at a junction | 154 / 6,327 (2.43%) | 1,733 / 198,759 (0.87%) |
+| Journey as part of work | 253 / 7,051 (3.59%) | 433 / 26,615 (1.63%) |
+| Commuting | 10 / 341 (2.93%) | 289 / 31,482 (0.92%) |
+| Personal business or leisure | 10 / 316 (3.16%) | 329 / 31,581 (1.04%) |
+| Purpose not known | 90 / 2,864 (3.14%) | 2,543 / 266,247 (0.96%) |
+
+The reader computed odds ratios for a U-turn, taxi against car, Mantel–Haenszel with
+Robins–Breslow–Greenland 95% intervals: crude 3.45 (3.09–3.85); by speed limit 3.01
+(2.70–3.37); by speed limit × junction or not 3.07 (2.74–3.43); adding police attendance and
+night 3.06 (2.73–3.42); adding journey purpose 2.26 (1.98–2.57).
+
 ## Occupant casualties, 2021–2025
 
 | | Taxi or private hire car occupant (8) | Car occupant (9) |
@@ -102,4 +131,6 @@ Every collision row with a taxi or a car carried a time.
 - **Self-reported collisions.** A taxi was more often in a collision reported on a
   self-completion form, and those carry more unknown manoeuvres. Shares of known manoeuvres
   are affected by which collisions get a police attendance.
+- **Junction detail is converted for 2021–2023.** The 2024 code list is used for all five
+  years. No field records whether the taxi was hired, stopping for a fare or cruising.
 - **Severity is the collision's.** It is the worst casualty's, not the taxi occupants'.
