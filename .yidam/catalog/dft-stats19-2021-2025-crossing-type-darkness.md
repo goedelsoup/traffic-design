@@ -93,8 +93,8 @@ in daylight, 32 in darkness; at light crossings 104 and 108.
   casualties number 106, 65 of them on 30 mph urban roads. Zebra and light crossings
   together, crossing type as a further stratum, 1.40 (1.05–1.86). The four coded crossing
   types 13, 14, 15 and 17 together, 1.35 (1.08–1.70). Speed limit and area come from the
-  collision row; four Zebra strata (the urban 20 mph and 30 mph ones and the two rural ones)
-  hold 97% of the unlit casualties.
+  collision row; the two urban Zebra strata hold 105 of the 111 unlit casualties. Age band
+  uses the casualty row's `age_of_casualty`.
 
 ## Defects noticed
 
