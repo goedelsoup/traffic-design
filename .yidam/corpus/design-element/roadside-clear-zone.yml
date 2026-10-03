@@ -27,6 +27,17 @@ description: |
   varies no width. [verified] Source: the catalog entry's defects. So no width effect is taken
   from this paper. [inference] Each case was simulated once, in one program. [verified] Source:
   Table 5. Whether loose ground trips sliding vehicles into rolls on real roadsides is [open].
+  British records give the outcome but not the ground. Of cars, taxis and vans that left
+  the carriageway on 50–70 mph roads in 2021–2025 and hit nothing beside it, 3,286 of 16,502
+  (19.9%) overturned. [verified] On 20–40 mph roads the share was 6.8%. [verified] Where the
+  vehicle entered a ditch it was 31.4%. [verified] Source:
+  [STATS19 vehicles on bends](../../catalog/dft-stats19-2021-2023-vehicles-going-ahead-on-bends.md),
+  run-offs and overturning. Of the 3,286, 1,573 had skidded first. [verified] So on fast
+  roads, one run-off in five that clears every object still rolls, and about half of those
+  rolls follow a skid. That fits a sliding vehicle being tripped by the ground. [inference]
+  A clear zone without objects is therefore not enough at speed; its slope and surface
+  matter too. [inference] The record holds no soil, slope or width, so it cannot say which
+  ground trips the roll. [inference]
 
   **For design.** A clear zone has to be judged by width, slope and surface together. [inference]
   Where a vehicle leaves a [bend](../maneuver/going-ahead-on-a-bend.yml) on the outside, the
