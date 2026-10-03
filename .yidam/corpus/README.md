@@ -319,7 +319,7 @@ Sorted by: kind, then alphabetically.
 | [signal-queue-discharge.yml](flow-phenomenon/signal-queue-discharge.yml) | flow-phenomenon | Queue discharge at a signal | 7 | 19v / 8i / 1o | 0v / 2i / 0o | 76 |
 | [single-file-bicycle-flow-breakdown.yml](flow-phenomenon/single-file-bicycle-flow-breakdown.yml) | flow-phenomenon | Single-file bicycle flow breakdown | 4 | 7v / 12i / 3o | 0v / 1i / 0o | 66 |
 | [stair-bottleneck-flow.yml](flow-phenomenon/stair-bottleneck-flow.yml) | flow-phenomenon | Bottleneck flow at an egress stair | 4 | 8v / 7i / 1o | — | 46 |
-| [stop-and-go-wave.yml](flow-phenomenon/stop-and-go-wave.yml) | flow-phenomenon | Stop-and-go wave (phantom jam) | 9 | 14v / 6i / 2o | — | 78 |
+| [stop-and-go-wave.yml](flow-phenomenon/stop-and-go-wave.yml) | flow-phenomenon | Stop-and-go wave (phantom jam) | 10 | 15v / 7i / 3o | — | 85 |
 | [tidal-commuter-pedestrian-flow.yml](flow-phenomenon/tidal-commuter-pedestrian-flow.yml) | flow-phenomenon | Tidal commuter pedestrian flow | 7 | 2v / 14i / 2o | 0v / 2i / 0o | 58 |
 | [urban-network-critical-accumulation.yml](flow-phenomenon/urban-network-critical-accumulation.yml) | flow-phenomenon | Urban network congestion past a critical accumulation | 7 | 11v / 2i / 2o | 1v / 4i / 0o | 61 |
 | [alcohol-impairment.yml](human-factor/alcohol-impairment.yml) | human-factor | Alcohol impairment of lane keeping | 8 | 15v / 11i / 3o | 1v / 0i / 0o | 80 |
@@ -445,7 +445,7 @@ Sorted by: kind, then alphabetically.
 | [generalized-centrifugal-force-model.yml](model/generalized-centrifugal-force-model.yml) | model | Generalized centrifugal force model | 8 | 11v / 3i / 1o | 2v / 3i / 0o | 74 |
 | [hcm-2010-roundabout-entry-capacity.yml](model/hcm-2010-roundabout-entry-capacity.yml) | model | HCM 2010 roundabout entry capacity, delay and queue | 8 | 14v / 8i / 1o | — | 83 |
 | [hcm-pedestrian-critical-gap.yml](model/hcm-pedestrian-critical-gap.yml) | model | HCM pedestrian critical gap at an unsignalized crossing | 5 | 4v / 3i / 0o | 0v / 1i / 0o | 35 |
-| [intelligent-driver-model.yml](model/intelligent-driver-model.yml) | model | Intelligent Driver Model (IDM) | 8 | 15v / 2i / 1o | 0v / 1i / 0o | 70 |
+| [intelligent-driver-model.yml](model/intelligent-driver-model.yml) | model | Intelligent Driver Model (IDM) | 8 | 17v / 4i / 0o | 0v / 1i / 0o | 85 |
 | [intend-wait-cross-pedestrian-model.yml](model/intend-wait-cross-pedestrian-model.yml) | model | Intend-Wait-Cross pedestrian crossing model | 8 | 15v / 5i / 1o | 5v / 1i / 0o | 80 |
 | [mobil-lane-changing.yml](model/mobil-lane-changing.yml) | model | MOBIL lane-changing model | 4 | 9v / 3i / 1o | 1v / 0i / 0o | 52 |
 | [nist-tn-1839-stair-exit-flow-correlation.yml](model/nist-tn-1839-stair-exit-flow-correlation.yml) | model | NIST TN 1839 stair exit-flow correlation | 4 | 8v / 2i / 0o | 0v / 1i / 0o | 35 |
