@@ -14,6 +14,12 @@ location:
   - kind: url
     value: https://data.melbourne.vic.gov.au/explore/dataset/pedestrian-counting-system-sensor-locations/
     description: sensor locations dataset, used to name locations 5, 35 and 72 and their directions
+  - kind: url
+    value: https://data.melbourne.vic.gov.au/api/explore/v2.1/catalog/datasets/pedestrian-counting-system-monthly-counts-per-hour
+    description: counts dataset metadata (description and field list), read 2026-10-03
+  - kind: url
+    value: https://data.melbourne.vic.gov.au/api/explore/v2.1/catalog/datasets/pedestrian-counting-system-sensor-locations
+    description: sensor locations dataset metadata (description and field list), read 2026-10-03
 ---
 
 City of Melbourne, *Pedestrian Counting System (counts per hour)*, open dataset published
@@ -70,13 +76,30 @@ extract of the dataset described in
   and 19); Southbank Promenade 9,836 (6 Apr 2025, hour 9), then 7,117 (31 Dec 2025, hour 20);
   Princes Bridge 7,381 (15 Mar 2025, hour 18), then 6,270 (20 Dec 2025, hour 21).
 
+- **Dataset descriptions** (portal metadata, read 2026-10-03). The counts dataset: "The
+  sensor_id column can be used to merge the data with the Pedestrian Counting System - Sensor
+  Locations dataset which details the location, status and directional readings of sensors."
+  Its fields are `direction_1`, "Direction 1 sensor reading (count of pedestrians)", and
+  `direction_2` likewise. The locations dataset "contains status, location and directional
+  information for each pedestrian sensor device"; sensors "record bi-directional pedestrian
+  movements through the zone"; its fields are `direction_1`, "Direction 1 of the sensor
+  reading", and `direction_2`, "Direction 2 of the sensor reading". Neither field list has a
+  `sensor_id` column; both have `location_id`.
+
 **Defects noticed:**
 - The dataset does not say whether hour 0 means 00:00–00:59 or the hour ending at 00:00,
   nor what time zone `sensing_date` uses. The corpus reads hour 0 as the hour starting at
   midnight local time, which is an assumption.
 - The dataset does not say which of `direction_1` and `direction_2` corresponds to the
-  sensor-location dataset's "direction_1" and "direction_2" columns; matching them by name
-  is an assumption.
+  sensor-location dataset's "direction_1" and "direction_2" columns in so many words. The
+  field descriptions name the same "Direction 1" and "Direction 2" in both, and the counts
+  description points to the locations dataset for "directional readings", so matching by
+  name is how the publisher's wording reads; it is still not stated outright.
+- The counts description names "The sensor_id column" as the join key, but neither field
+  list has one; the shared column is `location_id`.
+- The counts description still says "Directional readings are not included, though we hope
+  to make this available later in the year", yet the dataset carries `direction_1` and
+  `direction_2`, and the extracts above returned values for them. The note is stale.
 - Neither dataset records events, closures, or fireworks times, so nothing in this extract
   says why the evening and midnight hours differ from the baseline.
 - The Princes Bridge hour 20 count of 224 on 31 December 2024 is under a tenth of its
