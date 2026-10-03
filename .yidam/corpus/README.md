@@ -145,7 +145,7 @@ Sorted by: kind, then alphabetically.
 | [corner-curb.yml](design-element/corner-curb.yml) | design-element | Corner kerb return | 3 | 0v / 2i / 0o | — | 16 |
 | [cycle-path-chicane.yml](design-element/cycle-path-chicane.yml) | design-element | Cycle-path chicane (kerb extension and serpentine curve) | 7 | 12v / 6i / 3o | — | 66 |
 | [cycle-track.yml](design-element/cycle-track.yml) | design-element | Cycle track | 11 | 13v / 7i / 2o | 2v / 0i / 0o | 82 |
-| [egress-stair.yml](design-element/egress-stair.yml) | design-element | Egress stair | 4 | 4v / 5i / 1o | — | 35 |
+| [egress-stair.yml](design-element/egress-stair.yml) | design-element | Egress stair | 5 | 6v / 6i / 1o | — | 41 |
 | [footway.yml](design-element/footway.yml) | design-element | Footway (sidewalk) | 10 | 8v / 6i / 0o | — | 63 |
 | [marked-crosswalk.yml](design-element/marked-crosswalk.yml) | design-element | Marked crosswalk | 6 | 9v / 5i / 0o | — | 50 |
 | [median-refuge-island.yml](design-element/median-refuge-island.yml) | design-element | Median refuge island | 8 | 5v / 5i / 0o | — | 51 |
