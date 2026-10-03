@@ -28,8 +28,21 @@ description: |
   [inference] Source: Table 22, p. 96. That is a quarter of the constant-acceleration value,
   2d/t², so the low first band and the jump in the second may be partly an artefact of the
   method. [inference] The Segway 85th-percentile acceleration sits near the top of its range,
-  so it is likely the fast tail, not a slow design value. [inference] What a slow-tail rider
-  manages is not in the report. [open] The report itself says acceleration rises and then
+  so it is likely the fast tail, not a slow design value. [inference]
+  **The slow tail.** Table 11 gives the 85th-percentile time to cover each distance from
+  rest. A bicyclist takes 4.8 s for 12.2 m, 7.7 s for 24.4 m, 10.3 s for 36.6 m and 12.7 s for
+  48.8 m. [verified] Source: Table 11, p. 73. The report calls the user type with the highest
+  times critical for minimum green. [verified] Source: p. 73. For Segways, the four
+  85th-percentile times sit at or near the top of the four riders' ranges, so the
+  percentile is the slow end of time. [inference] Source: Tables 11 and 22. So 85% of active
+  riders cover 12.2 m within 4.8 s, an average of 2.5 m/s, and 48.8 m within 12.7 s, about
+  3.8 m/s. [inference] Constant acceleration over the first 12.2 m would need 2 × 12.2 / 4.8²,
+  about 1.1 m/s². [inference] The report's own AASHTO row, using 0.5 m/s², gives 5.2, 9.8,
+  11.4 and 12.8 s, at or above the slow-tail times at every distance. [verified] So up to
+  about 50 m the AASHTO timing covers 85% of these riders, with the least margin at 48.8 m.
+  [inference] Riders were registered participants who knew
+  they were watched, on flat trails. [verified] Source: pp. 44, 66. Whether everyday riders at
+  a kerb start as fast is [open]. The report itself says acceleration rises and then
   falls, so a single constant rate misstates it. [verified] Source: p. 7. Braking after a STOP sign took a mean of 4.8 m (85th percentile
   7.0 m), at a mean deceleration of 2.3 m/s² (85th percentile 3.3 m/s²). [verified] Source:
   Tables 15–16, pp. 78–79. These are dry, level, solo riders who knew they were being tested.
