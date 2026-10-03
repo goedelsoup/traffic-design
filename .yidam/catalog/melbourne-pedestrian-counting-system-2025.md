@@ -45,6 +45,16 @@ the portal's dataset metadata.
   - Bourke Street Mall, 88 weekend days: mean 25,647; Saturday 28,713, Sunday 22,439.
     Peak share 15:00 (11.7%, mean 3,010). Weekday means: Monday 20,199, Tuesday 20,963,
     Wednesday 21,724, Thursday 24,477, Friday 26,065.
+- **Hour against the peak hour** (a later local summary, same complete days): mean count at
+  each hour as a share of the mean count at the peak hour, and the per-day median of that
+  hour's count over the day's own busiest hour (10th–90th percentile in brackets).
+  - Bourke Street Mall, weekdays (peak 13:00): 8:00 0.17, per day 0.17 (0.13–0.20); 12:00
+    0.94, per day 0.93 (0.84–1.00); 17:00 0.92, per day 0.91 (0.77–1.00); 18:00 0.69.
+  - Bourke Street Mall, weekends (peak 15:00): 8:00 0.06; 12:00 0.82, per day 0.80
+    (0.73–0.89); 17:00 0.77, per day 0.76 (0.63–0.87). The weekday 13:00 mean, 2,583, is 0.86
+    of the weekend 15:00 mean, 3,010.
+  - Southern Cross, weekdays (peak 8:00): 12:00 0.43, per day 0.42 (0.35–0.63); 17:00 0.88,
+    per day 0.89 (0.69–0.98); 13:00 0.32.
 
 **Defects noticed:**
 - Public holidays are not flagged and are counted here with their weekday; the largest
