@@ -41,8 +41,20 @@ description: |
   Results. That is the share of points over the limit, not speed, and a one-month
   cross-section, not a conversion of streets. [verified] Source: the catalog entry's defects.
   It does point the other way from the injury mix above: on these data a one-way street is
-  where goods vehicles more often exceed the limit. [inference] Whether that comes from the
-  single direction, or from the kind of road made one-way, is [open].
+  where goods vehicles more often exceed the limit. [inference]
+  **Direction or the kind of road.** The supplement tests this. Matched on calming features,
+  road attributes, network measures and the posted limit, two-way links had 6.3% of points
+  over the limit against 7.7% on matched one-way links at the 2 km scale. [verified] Source:
+  Chen & Manley 2026 supplement, Table S19, p. 25. The pair order is not labelled; it is read
+  from the stated differences. [inference] After matching the IRR is 0.825, against 0.570
+  before, with an E-value of 1.72. [verified] Source: Tables S3 and S21, pp. 10, 26. On 20 mph
+  links alone, before matching, two-way links show no difference at 400 m or 800 m (IRR 0.989
+  and 1.017, p 0.267 and 0.091) and IRR 0.859 at 2 km. [verified] Source: Table S4, p. 11. So
+  most of the raw gap goes with the kind of road made one-way and its limit, and a smaller
+  gap of about one and a half points survives the measured covariates. [inference] An
+  unmeasured factor tied to both direction and speeding by a risk ratio of about 1.7 could
+  remove what is left. [inference] Whether the residual comes from the single direction
+  itself is still [open].
 
   **Where pedestrians were.** Crossing the carriageway away from a crossing was 32.6% of
   pedestrian casualties on one-way streets, against 39.5%. In the carriageway but not
