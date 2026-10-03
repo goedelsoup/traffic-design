@@ -1,6 +1,6 @@
 ---
 name: NCHRP Report 572 — Roundabouts in the United States
-description: "Rodegerdts et al. 2007, NCHRP Project 3-65; the 2003 US field study behind the HCM 2010 roundabout capacity model; summary and Chapter 4 (operational findings: model assessment, gap acceptance, parametric analysis, capacity model development) read, and the crash data of Chapters 2–3 (Tables 6, 7 and 13), the before–after analysis of Chapter 3 (pp. 31–33), the speed analysis of Chapter 5 (pp. 65–78) and its bicyclist observations (pp. 89–94)."
+description: "Rodegerdts et al. 2007, NCHRP Project 3-65; the 2003 US field study behind the HCM 2010 roundabout capacity model; summary and Chapter 4 (operational findings: model assessment, gap acceptance, parametric analysis, capacity model development) read, and the crash data of Chapters 2–3 (Tables 6, 7 and 13), the before–after analysis of Chapter 3 (pp. 31–33), the speed analysis of Chapter 5 (pp. 65–78), its pedestrian comparison with other controls (pp. 85–87) and its bicyclist observations (pp. 89–94)."
 type: report
 obtained: true
 retrieved: 2026-10-01
@@ -73,6 +73,31 @@ the field-data description in Chapter 2 (pp. 18–19).
 - **Calibration** (p. 2). "Because driver behavior appears to be the largest variable affecting
   roundabout performance, calibration of the models to account for local driver behavior and
   changes in driver experience over time is highly recommended".
+
+**Pedestrians against other controls, read 2026-10-03** (pp. 85–87).
+- **Source of the comparison** (pp. 85–86). The roundabout results were compared with "an
+  ongoing FHWA-sponsored project titled 'Safety Index for Assessing Pedestrian and Bicyclist
+  Safety at Intersections'", which collected behaviour "at 68 signalized and stop-controlled
+  intersections". "For the 54 sites included, a total of 2,881 pedestrian crossing events were
+  observed." A site is a crosswalk. "At signalized and all-way-stop–controlled intersections,
+  all sites are subject to the same type of traffic control. However, at two-way-stop–
+  controlled intersections, there are two stop-controlled sites and two sites with no
+  control." Results are "based on events where there was a vehicle present", averaged per
+  site.
+- **Table 62** (p. 86), crossing by control on the leg with the crosswalk, signal / stop sign
+  / none: proceeded normally 90% / 100% / 70%; stopped to let vehicle pass 4% / 0% / 27%;
+  went around blocking vehicle 5% / 0% / 1%; ran to avoid 1% / 0% / 2%.
+- **Table 63** (p. 87), motorists who did not yield: roundabout 32%, signal 15%, stop sign 4%,
+  none 48%. "the stop-controlled and signalized intersections produced non-yielding vehicles
+  percentages of 4% and 15%, respectively."
+- **Table 64** (p. 87), average pedestrian waiting time: roundabout 2.1 s, signal 10.7 s,
+  stop sign 0.3 s, none 3.0 s. "Crossings at stop-controlled sites resulted in virtually no
+  waiting time (0.3 s) for pedestrians."
+- **Pace** (p. 87). "the crossing paces were very similar, ranging only from 4.4 to 5.0 ft/s
+  (1.3 to 1.5 m/s). The type of traffic control that is present at a crossing does not appear
+  to produce any practical differences in the walking pace of crossing pedestrians."
+- **Not stated.** How many of the 54 sites were at each control, and how many were all-way
+  rather than two-way stops, is not given on these pages. Behaviour is not crashes.
 
 **Before–after analysis, read 2026-10-03** (Chapter 3, pp. 31–33).
 - **Method** (pp. 31–32). "The empirical Bayes before-after procedure (31) was employed to
