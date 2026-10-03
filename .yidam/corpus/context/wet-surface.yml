@@ -11,9 +11,17 @@ description: |
   wet crossing is not known. [open]
   The freeway weather studies measure the reverse: falling precipitation, taken from airport
   stations, not the state of the road. The FHWA study names the missing surface data as a
-  limit. [verified] Source: [FHWA-HOP-07-073](../../catalog/fhwa-hop-07-073.md) p. 6-1. How
-  much of rain's 10–11% capacity loss is due to the wet surface, and how much to falling rain
-  and lower visibility, is therefore [open]. See [precipitation](precipitation.yml).
+  limit. [verified] Source: [FHWA-HOP-07-073](../../catalog/fhwa-hop-07-073.md) p. 6-1.
+  The studies the report reviews disagree on whether a wet road alone slows traffic. An FHWA
+  table from 1977 gives a wet road 0% speed loss, and Lamm et al. found speeds unchanged by
+  wet pavement "until visibility is affected". [verified] On an Idaho interstate, Kyte et al.
+  put a wet road at 9.5 km/h slower, with visibility and wind held as separate terms.
+  [verified] Source: the same report, pp. 2-3, 2-7 and 2-9, at second hand.
+  Kyte's regression, as reported, has no term for falling rain, so its wet-road figure may
+  carry rain too. [inference] Of the studies reviewed, only Prevedouros and Chang, in
+  Honolulu, are said to have measured "wet pavement (no rain)" as its own condition. The review gives only its pooled 8.3% capacity loss. [verified] Source: p. 2-4.
+  How much of rain's 10–11% capacity loss is due to the wet surface, and how much to falling
+  rain and lower visibility, therefore remains [open]. See [precipitation](precipitation.yml).
   In British injury collisions, 2021–2025, 11.0% of vehicles on a wet or damp surface skidded,
   against 5.7% on a dry one. [verified] Source:
   [STATS19 flooded surface](../../catalog/dft-stats19-2021-2025-flooded-surface.md). One vehicle
