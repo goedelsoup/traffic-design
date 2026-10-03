@@ -15,7 +15,14 @@ description: |
   The paper does not tabulate the daily means. [verified] If 147 is 22% of Monday's volume,
   a commuter trail carried about 670 cyclists on a summer Monday and about 520 on a Friday.
   [inference] Those back-calculated figures are per trail only if the model's estimate is
-  per trail, which the paper does not state. [open]
+  per trail, which the paper does not state. [verified]
+  The appendix points to per trail. Read by eye, eFigure 3 shows each commuter trail's
+  commuting-window rate falling by about 23, 18 and 17 an hour from Monday to Friday.
+  [verified] Source: [Fast et al. 2025](../../catalog/fast-2025-fresh-start.md) appendix
+  eFigure 3. Over the six window hours that is about 138, 108 and 102 a day, about 116 on
+  average and about 350 summed over the three trails. [inference] The paper's interval of 95
+  to 199 a day contains the per-trail figure and excludes the sum, so the 147 is on a
+  per-trail scale. [inference] The 670 and 520 still rest on the 22% and are rough. [inference]
   In the two commuting windows the drop was 5 cyclists an hour (95% CI 2 to 8). [verified]
   Source: Results. That figure is not specific to commuter trails. The printed R model
   closest to it pools all five trails and both time windows, giving −5.56 an hour on Friday.
