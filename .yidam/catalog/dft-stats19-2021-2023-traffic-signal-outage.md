@@ -27,7 +27,7 @@ last 5 years; the same release as
 **What was read:** every collision row's `special_conditions_at_site` by year; for 2021–2023,
 the `junction_detail`, `junction_control`, `collision_severity`, `number_of_vehicles`,
 `urban_or_rural_area`, `light_conditions`, `speed_limit`, `pedestrian_crossing` and
-`police_force` of the selected collisions; and the `casualty_class`, `casualty_type` and
+`police_force` of the selected collisions, and later `did_police_officer_attend_scene_of_accident`; and the `casualty_class`, `casualty_type` and
 `casualty_severity` of their casualties. Counts are by this catalog's own tally.
 
 Code labels, from the data guide, sheet 1:
@@ -93,6 +93,22 @@ signal-controlled.
 | Cyclists | 84 (12.3%) | — | 4,964 (14.3%) |
 | All killed or seriously injured | 101 (14.8%) | — | 5,978 (17.2%) |
 
+**Police attendance** (read 2026-10-03). `did_police_officer_attend_scene_of_accident`: 1
+"Yes"; 2 "No"; 3 "No - accident was reported using a self completion  form (self rep only)";
+-1 "Data missing or out of range" (data guide, sheet 1). Same selection as the tables above,
+coded control 2:
+
+| | Signal out | Working signals |
+|---|---:|---:|
+| Officer attended (1) | 236 of 311 (75.9%) | 19,012 of 27,384 (69.4%) |
+| Not attended (2) / self-reported (3) | 29 / 46 | 3,185 / 5,187 |
+| Killed or seriously injured, attended | 34 of 236 (14.4%) | 4,712 of 19,012 (24.8%) |
+| Killed or seriously injured, not attended or self-reported | 12 of 75 (16.0%) | 886 of 8,372 (10.6%) |
+| Killed or seriously injured, Metropolitan Police | 17 of 128 (13.3%) | 1,939 of 11,134 (17.4%) |
+| Killed or seriously injured, other forces | 29 of 183 (15.8%) | 3,659 of 16,250 (22.5%) |
+
+No collisions in the selection had the field missing.
+
 ## Defects
 
 - **No exposure.** Nothing records how many signals failed, for how long, or how much traffic
@@ -105,6 +121,7 @@ signal-controlled.
   signals at road works are one possibility. [inference]
 - **Recording varies by force.** One force supplied over a third of the records. [verified]
   Whether that reflects more outages or a different habit of coding is not known. [open]
-- **No outage cause, duration or police presence** is recorded, nor whether an officer was
-  directing traffic. [verified]
+- **No outage cause or duration** is recorded, nor whether an officer was directing traffic.
+  Whether an officer attended the scene is recorded; an earlier reading of this entry said it
+  was not. [verified]
 - **Small numbers.** The pedestrian severity comparison rests on 92 casualties. [verified]
