@@ -19,13 +19,24 @@ description: |
   [inference]
   Effects were larger in Manhattan and Brooklyn, at buffers with more violations, and at
   buffers with more traffic beforehand. [verified] Violations fell 26.5% from the first month
-  to the second and were 47.7% below "baseline" by the fifth. [verified] The text does not say
-  what the baseline is. [verified] Source: Results. Vehicle speeds were not
+  to the second and were 47.7% below "baseline" by the fifth. [verified] Source: Results. The
+  SI shows the baseline is the first month after activation: its column is "Percent Change
+  from Month 1", and it adds -48.8% at month 10 and -58.1% at month 20. [verified] Source:
+  SI Table S13, p. 17. So the fall is measured from a camera already ticketing, not from
+  speeding before it. [inference] Fewer cameras are counted at month 20 (1,645 against 1,863
+  at month 2). So part of the later fall may be a change in which cameras are counted.
+  [inference] Vehicle speeds were not
   measured. That drivers slowed is therefore inferred from the fall in violations of more than
   10 mph over the limit. [inference]
   Pedestrian and cyclist injuries are not reported separately in the main text. [verified]
-  The record says nothing yet about whether the camera protects people walking more or less
-  than people in cars. [open]
+  The SI appendix does not report them separately either. Every table gives total collisions
+  and total injuries only, and "pedestrian" appears only in a reference title. [verified]
+  Source: SI Tables S1–S15. With covariates the pooled injury estimate is -0.032 on the log
+  scale (95% CI -0.053 to -0.011). [verified] Source: SI Table S3, p. 7. A placebo that sets
+  activation 12 months early gives -0.014 for collisions and 0.025 for injuries, neither
+  significant. [verified] Source: SI Table S8. So whether the camera protects people walking
+  more or less than people in cars cannot be answered from this paper. It would need the
+  city's collision records split by role. [open]
 properties:
   method: before-after
   effect_value: -5
