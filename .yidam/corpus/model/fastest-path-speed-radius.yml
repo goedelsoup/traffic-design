@@ -12,8 +12,22 @@ description: |
   checked. [inference] [NCHRP Research Report 1043](../../catalog/nchrp-1043.md), which supersedes
   Report 672, says fastest-path speeds "are higher than the average speeds exhibited at a
   roundabout". It reports that NCHRP Report 572 found they "can reasonably represent
-  anticipated 85th-percentile speeds for free-flowing vehicles". [verified] Report 572 was not
-  read, so that validation is [inference] here.
+  anticipated 85th-percentile speeds for free-flowing vehicles". [verified]
+  Report 572 itself bears that out for circulating speeds, but not for entry speeds.
+  [verified] Source: [NCHRP Report 572](../../catalog/nchrp-572.md) Chapter 5. For the
+  left-turn circulating path, at 43 sites with 15 or more observations, the relation's
+  prediction ran 0.2 mph above the measured 85th percentile, with an RMSE of 1.7 mph. [verified]
+  Source: Table 51, p.67. For the through circulating path it ran 2.6 mph high. [verified]
+  Source: Table 53. At entry, the speed from the entry path radius alone ran 9.1 mph above the
+  measured 85th percentile, with an RMSE of 11.0 mph: 6.6 mph at single-lane sites and 13.2
+  mph at multilane sites. [verified] Source: Table 58, p.78. The report concludes that "Current
+  speed prediction methods significantly overestimate entry and exit speeds". [verified]
+  Source: p.78. Capping the entry speed by a 4.2 ft/s² deceleration to the predicted
+  circulating speed cut the error to 2.0 mph. Most entries "appear to be governed by
+  deceleration into an anticipated circulating speed rather than ... entry path radius
+  alone". [verified] Source: p.76. So the relation predicts the speed on a curve that drivers
+  actually hold, and overpredicts on a curve they are slowing into. [inference] A design
+  entering speed from R1 alone is an upper bound, not a forecast. [inference]
   Using it for a corner turn assumes drivers trade speed against lateral friction in the same
   way. The TTI right-turn study advises against using
   horizontal-curve equations for right turns. [verified] Source:
@@ -50,6 +64,8 @@ links:
   - target: ../../catalog/tti-0-4365-4.md
     relationship: cites
   - target: ../../catalog/nchrp-1043.md
+    relationship: cites
+  - target: ../../catalog/nchrp-572.md
     relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of
