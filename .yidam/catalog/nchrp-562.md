@@ -75,6 +75,11 @@ Site counts are given per treatment (Tables 21 and 22); the study's total was no
 - **Table 18** (p.44), walking speed in ft/s (m/s), sample, 15th and 50th percentile, both
   genders: young 2,324, 3.77 (1.15), 4.74 (1.45); old 106, 3.03 (0.92), 4.25 (1.30); all 2,430,
   3.70 (1.13), 4.72 (1.44). Male old 75, 3.11 (0.95); female old 31, 2.82 (0.86).
+- **Table 20** (p.46), "Walking speed by age groups for Knoblauch et al. and TCRP/NCHRP
+  studies", ft/s, sample, 15th and 50th percentile. Knoblauch et al. (data from 1993): young
+  2081, 4.02, 4.79; "Old 2378 3.10 3.94"; all 4459, 3.53, 4.34, the all row "Calculated
+  using values provided in Knoblauch et al. paper". TCRP/NCHRP: young 2335, 3.77, 4.74; old
+  106, 3.03, 4.25; all 2441, 3.70, 4.72. The table does not give Knoblauch's age bands.
 - **Age and gender** (pp.43–45, Table 19). The older groups' 15th-percentile speeds "were
   statistically different from the 15th percentile walking speeds of the younger pedestrians"
   (both genders F = 35.25, p = 0.0001). "In most cases, the walking speeds of the male and
@@ -104,3 +109,9 @@ Site counts are given per treatment (Tables 21 and 22); the study's total was no
 
 Not read: Appendixes M and N (walking-speed literature and detailed findings), which are
 published separately; the Chapter 7 analyses of speed by roadway condition were not read.
+
+**Defects noticed:**
+- Table 20 gives the TCRP/NCHRP samples as 2335 young and 2441 all; Table 18 gives 2,324 and
+  2,430 for the same data. The old sample (106) and the percentiles agree.
+- Ages were estimated by observers ("pedestrians whose ages could not be estimated" were
+  dropped, p.43), so "older than 60" is a judgement, not a recorded age.

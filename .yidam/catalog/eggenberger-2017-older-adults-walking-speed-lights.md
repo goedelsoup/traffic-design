@@ -44,7 +44,11 @@ single- and dual-task conditions." *PLOS ONE* 12(7) (2017) e0182180, published o
   preferred ST 27.1% / 68.9%; preferred DT 40.7% / 77.0%; fast DT 20.3% / 57.4%. Share
   strictly slower than 0.91 m/s (3.0 ft/s): preferred ST 10.2% / 41.0%; preferred DT 20.3% /
   60.7%; fast DT 10.2% / 37.7%. Share slower than 0.81 m/s: preferred DT 15.3% / 54.1%;
-  fast DT 5.1% / 29.5%. Slowest fast dual-task speed 0.18 m/s.
+  fast DT 5.1% / 29.5%. Slowest fast dual-task speed 0.18 m/s. Percentiles (linear
+  interpolation), 15th and 50th in m/s, 70–79 y / ≥80 y: preferred ST 0.99, 1.20 / 0.69,
+  0.96; fast ST 1.27, 1.60 / 0.93, 1.30; preferred DT 0.82, 1.14 / 0.57, 0.80; fast DT 1.04,
+  1.30 / 0.71, 1.03. Share strictly slower than 0.92 m/s: preferred ST 10.2% / 41.0%;
+  preferred DT 22.0% / 63.9%; fast DT 10.2% / 37.7%.
 
 **Defects noticed:**
 - Table 1 and the abstract label the age spread "mean ± SD" as ±0.4–0.5 y for a 70–79 group;
