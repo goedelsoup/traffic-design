@@ -51,8 +51,29 @@ description: |
   earlier or harder at the strip would fit that pattern, adding minor rear-end crashes while
   preventing some high-speed entries, but the study does not measure it. [inference] The Iowa
   strips were installed between 1992 and 2005, and the summary does not split results by time
-  since installation. [verified] So whether drivers habituate to strips they cross every day
-  is still [open].
+  since installation. [verified]
+
+  **Over months.** At eight rural stop approaches in St. Louis County, Minnesota, behaviour
+  was recorded before, one month after and nine months after strips were milled in.
+  [verified] Source: [Hallmark et al. 2023](../../catalog/hallmark-2023-mndot-transverse-rumble-strips.md) Executive Summary. The share of drivers making a full or slow rolling
+  stop rose at six of eight sites after a month. At Site 108 West it went from 75.6% to
+  91.4%, then fell back to 84.1% at nine months. At Site 117 it went from 94.4% to 98.5%, then
+  95.9%. [verified] Source: p. 50, Table 3-4. The authors find the increases "generally
+  smaller for the 9-month after period than for the 1-month after period". [verified] Source:
+  p. 51. One site ran the other way, rising from 83.1% to 88.4% and then 95.4%. Another lost
+  stops at both visits. [verified] Source: Table 3-4.
+  At one month, all but one site showed more slowing between the upstream and downstream
+  speed points. At nine months the slowing was minimal or less than before installation, at
+  every site but one. The authors call this "unexpected" and found no error. [verified]
+  Source: pp. 48–49. No driver steered around the strips before installation. Evasive moves
+  over the centreline or towards the shoulder appeared at every site after a month, and grew
+  by nine months, which the authors put down to regular drivers "choosing to avoid striking
+  them". [verified] Source: p. 55.
+  So the strip's effect on stopping fades within a year at most sites without vanishing. Its
+  effect on slowing fades further. Local drivers learn to steer around it, sometimes across
+  the centreline. [inference] There were no control intersections and no crash data, and one
+  site was not observed at nine months. [verified] Source: the catalog entry's defects. How far
+  the fade goes past a year, and whether it explains the crash pattern above, is [open].
 properties:
   device_kind: marking
   modality: multimodal
@@ -60,6 +81,8 @@ links:
   - target: ../../catalog/sallam-2026-transverse-rumble-strip-noise.md
     relationship: cites
   - target: ../../catalog/fhwa-hrt-12-047.md
+    relationship: cites
+  - target: ../../catalog/hallmark-2023-mndot-transverse-rumble-strips.md
     relationship: cites
   - target: ../control-device.ont.yml
     relationship: instance-of

@@ -85,7 +85,7 @@ Sorted by: kind, then alphabetically.
 | [shared-lane-marking.yml](control-device/shared-lane-marking.yml) | control-device | Shared lane marking (sharrow) | 11 | 34v / 15i / 4o | — | 125 |
 | [speed-limit-sign.yml](control-device/speed-limit-sign.yml) | control-device | Speed limit sign | 9 | 3v / 8i / 1o | 0v / 1i / 0o | 54 |
 | [stop-sign.yml](control-device/stop-sign.yml) | control-device | STOP sign | 4 | 8v / 4i / 1o | — | 47 |
-| [transverse-rumble-strip.yml](control-device/transverse-rumble-strip.yml) | control-device | Transverse rumble strip | 3 | 12v / 6i / 2o | — | 65 |
+| [transverse-rumble-strip.yml](control-device/transverse-rumble-strip.yml) | control-device | Transverse rumble strip | 4 | 19v / 7i / 2o | — | 88 |
 | [variable-message-sign.yml](control-device/variable-message-sign.yml) | control-device | Variable message sign | 9 | 9v / 6i / 1o | 1v / 5i / 0o | 69 |
 | [vehicle-signal-head.yml](control-device/vehicle-signal-head.yml) | control-device | Vehicle signal head | 4 | 1v / 3i / 0o | — | 26 |
 | [wildlife-warning-reflector.yml](control-device/wildlife-warning-reflector.yml) | control-device | Wildlife warning reflector | 8 | 13v / 7i / 2o | 2v / 3i / 0o | 77 |
