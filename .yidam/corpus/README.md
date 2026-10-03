@@ -533,7 +533,7 @@ Sorted by: kind, then alphabetically.
 | [electric-kick-scooter.yml](vehicle-type/electric-kick-scooter.yml) | vehicle-type | Electric kick scooter | 3 | 9v / 5i / 1o | — | 39 |
 | [emergency-response-vehicle.yml](vehicle-type/emergency-response-vehicle.yml) | vehicle-type | Emergency response vehicle | 7 | 12v / 8i / 1o | 1v / 2i / 0o | 68 |
 | [full-size-pickup.yml](vehicle-type/full-size-pickup.yml) | vehicle-type | Full-size pickup truck | 5 | 4v / 1i / 1o | — | 34 |
-| [light-goods-vehicle.yml](vehicle-type/light-goods-vehicle.yml) | vehicle-type | Light goods vehicle (van) | 8 | 4v / 8i / 3o | — | 50 |
+| [light-goods-vehicle.yml](vehicle-type/light-goods-vehicle.yml) | vehicle-type | Light goods vehicle (van) | 8 | 5v / 12i / 3o | — | 62 |
 | [mobility-scooter.yml](vehicle-type/mobility-scooter.yml) | vehicle-type | Mobility scooter | 6 | 9v / 3i / 1o | — | 43 |
 | [motorized-three-wheeler.yml](vehicle-type/motorized-three-wheeler.yml) | vehicle-type | Motorized three-wheeler (auto-rickshaw, tuk-tuk) | 10 | 10v / 4i / 2o | 4v / 3i / 0o | 69 |
 | [motorized-two-wheeler.yml](vehicle-type/motorized-two-wheeler.yml) | vehicle-type | Motorized two-wheeler (motorcycle, scooter, moped) | 5 | 6v / 5i / 3o | 1v / 0i / 0o | 42 |

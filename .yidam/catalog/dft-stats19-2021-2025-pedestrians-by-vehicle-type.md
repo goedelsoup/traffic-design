@@ -1,6 +1,6 @@
 ---
 name: "Department for Transport — road safety open data (STATS19), collision, vehicle and casualty files 2021–2025, pedestrian casualties by striking vehicle type"
-description: "Police-recorded personal injury collisions on public roads in Great Britain, 2021–2025; the three files joined to count pedestrian casualties by the type and manoeuvre of the vehicle that struck them and by urban or rural area, for cars, taxis and vans."
+description: "Police-recorded personal injury collisions on public roads in Great Britain, 2021–2025; the three files joined to count pedestrian casualties by the type and manoeuvre of the vehicle that struck them and by urban or rural area, for cars, taxis and vans; vans also grouped by make and model into size classes."
 type: dataset
 obtained: true
 retrieved: 2026-10-01
@@ -53,6 +53,37 @@ Every row of the three files, and the 2024 code list of the 2025 data guide.
 
   The remaining 14,706 were struck by other vehicle types. Van-struck casualties by year,
   2021 to 2025: 1,347, 1,427, 1,429, 1,392, 1,514.
+- **Vans by make and model.** A later reading took `generic_make_model` from the vehicle file
+  and grouped van models (`vehicle_type` 19) into three size classes. The grouping is the
+  reader's own:
+  - Small, car-derived: Transit Connect, Partner, Berlingo, Combo, Caddy and Caddy Maxi,
+    Kangoo, NV200, Transit Courier, Doblo, Citan, Bipper.
+  - Mid: Transit Custom, Vivaro, Trafic, Transporter, Vito, Expert, Dispatch, Proace, Hiace.
+  - Large: Transit, Sprinter, Crafter, Master (Renault and Renault Trucks), Movano, Daily,
+    Relay, Boxer, Ducato, NV400, TGE, Deliver.
+
+  `generic_make_model` was "-1" for 1,564 van-struck pedestrians, and 26 rows were "MAKE AND
+  MODEL REDACTED". Pickups coded as vans (Ranger, L200, D-Max, Navara) and other models fall
+  into neither class.
+
+  | striking vehicle | pedestrians | fatal | fatal share |
+  |---|---:|---:|---:|
+  | car | 69,475 | 1,243 | 1.79% |
+  | small van | 1,009 | 24 | 2.38% |
+  | mid van | 1,810 | 51 | 2.82% |
+  | large van | 2,429 | 84 | 3.46% |
+  | van, other or unknown model | 1,861 | 37 | 1.99% |
+
+  Mantel–Haenszel odds ratios for a fatal outcome against car, with Robins–Breslow–Greenland
+  95% intervals, were computed by the reader. The strata are speed limit × urban/rural ×
+  dark/daylight × casualty age band (0–15, 16–64, 65+, unknown) × manoeuvre (going ahead,
+  reversing, other). Results: small 1.16 (0.75–1.81), mid 1.57 (1.15–2.14), large 1.90
+  (1.49–2.42). Large against small, on the same strata (with manoeuvre split as going ahead or
+  reversing): 2.07 (1.19–3.60). All vans against car on those strata: 1.49 (1.26–1.75); crude
+  1.56 (1.34–1.81).
+
+  Going ahead on urban 30 mph roads, fatal over struck: car 447/24,452, small 10/288, mid
+  12/451, large 21/589.
 
 ## Defects noticed
 
@@ -64,5 +95,7 @@ Every row of the three files, and the 2024 code list of the 2025 data guide.
 - **The join is the reader's reading.** As in the reversing extract, that `vehicle_reference`
   on a pedestrian casualty names the striking vehicle is the usual reading of STATS19, not a
   quoted sentence.
+- **Make and model are not size.** The files carry no mass, length or front height. The size
+  classes stand in for them, and within a class models vary.
 - **Severity recording changed.** Only fatal and total counts are used here, which the change
   to injury-based severity reporting does not alter.

@@ -17,9 +17,21 @@ description: |
   Given a crash, vans were more often fatal. On urban roads, 2.3% of pedestrians struck by a
   van died, against 1.4% struck by a car or taxi. [inference] Per urban mile vans still
   killed fewer: about 1.6 pedestrians per billion van-miles against 1.9 per billion car-miles.
-  [inference] Why the van case is more often fatal is not shown by these data. Front-end
-  height, as for [pickups](full-size-pickup.yml), is one candidate, but no van front-end
-  measurement has been read. [open]
+  [inference] Why the van case is more often fatal is not fully shown by these data.
+  The excess is not explained by where, when, how or whom vans strike. Stratified by speed
+  limit, urban or rural, light, the walker's age band and manoeuvre, the odds of a fatal
+  outcome against a car are 1.49 (95% CI 1.26–1.75). The crude figure is 1.56. [inference]
+  Source: STATS19 counts above, recomputed. The excess grows with van size. Pedestrians struck
+  by car-derived small vans died in 2.38% of cases, mid-size panel vans 2.82% and large panel
+  vans 3.46%, against 1.79% for cars. [verified] Source: STATS19, make and model grouped
+  by the reader. On the same strata the odds against a car are 1.16 (0.75–1.81) for small
+  vans, 1.57 (1.15–2.14) for mid vans and 1.90 (1.49–2.42) for large vans. Large against
+  small gives 2.07 (1.19–3.60). [inference] So a small van built on a car platform cannot be
+  told apart from a car, and the van excess sits in the bigger panel vans. [inference] That fits
+  front-end height, mass, or both. Front-end height is one candidate, as for
+  [pickups](full-size-pickup.yml). These data cannot separate height from mass, and no van
+  front-end measurement has been read. [open] The size classes are the reader's grouping of
+  model names, not measured sizes. [inference]
   How vans strike pedestrians differs too. A reversing vehicle struck 12.5% of van-struck
   pedestrians, against 6.1% of car-struck ones, and 18.0% were on a footway or verge, against
   10.4%. [inference] Source: STATS19 counts above. Kerbside loading puts vans
