@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/stopping-sight-distance.py
-input_state: 4ad1dca64cbc8226f53c12ed97da0198eddac4b5db650b54bdabfb66f8bd1da3
+input_state: 0b758df90348fe9cd7b68cfcf24f1791bce9ba3770b016c21977290a72a22616
 input:
-  commit: 0e990793fe93ab3510e5411346cc059c6953af84
+  commit: 5116caf1513e63d3ad5cff3e75fdce0797c8c59e
   manifest_sha256: fd83b96d530baf4f7d35b51705f10645db69e969ebf9448f72a7da1ab800be67
   config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
   reads:
@@ -27,10 +27,10 @@ input:
   - path: .yidam/corpus/design-standard/aashto-green-book-stopping-sight-distance.yml
     sha256: 978b347cc8104325f8ad6360146928ea3ab210f062e5017537ae92ceddfe7b16
   - path: .yidam/corpus/design-standard/manual-for-streets-stopping-sight-distance.yml
-    sha256: 9e2df2f1f333326739e37ea480bc8c7a1e1657df11fcec7a94258480aafa8c4d
+    sha256: 185397183ac35bbe36a1665d14d903f469032915cb2f9a3070a774b124cb4a1d
   - path: .yidam/corpus/human-factor/perception-reaction-time.yml
     sha256: 803e6e0b49743ede65f716ed050a7684a7d165c56f56bbe41ab7220630428d02
-  resolved_graph_sha256: 37a3e7978b94c192d5a09f31784db6b1c04ea2ffa848b4615ee8ff61e458c3a3
+  resolved_graph_sha256: 4f84e5b513b46271364bd76be779ec9958a8df2c23e701473210fea25d121ec6
 writes:
 - .yidam/computed/stopping-sight-distance.yml
 outputs:
