@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/impact-speed.py
-input_state: f8e1ef7e25361581aaeae97569a2e41d510501d7fc9e7841bd0f278470cb9611
+input_state: dee923a16dd6246262e4f4138fb7e0fb31f6142e702be34ca8fd68a45cd90d41
 input:
-  commit: 9f659325221b0ff164d1a7b294806e696e8d7781
+  commit: b9e6b5f238fd55011366286cd84527d975d38c8e
   manifest_sha256: fd83b96d530baf4f7d35b51705f10645db69e969ebf9448f72a7da1ab800be67
   config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
   reads:
@@ -26,7 +26,7 @@ input:
   - path: .yidam/corpus/design-standard/aashto-green-book-stopping-sight-distance.yml
     sha256: 978b347cc8104325f8ad6360146928ea3ab210f062e5017537ae92ceddfe7b16
   - path: .yidam/corpus/design-standard/manual-for-streets-stopping-sight-distance.yml
-    sha256: 9e2df2f1f333326739e37ea480bc8c7a1e1657df11fcec7a94258480aafa8c4d
+    sha256: 185397183ac35bbe36a1665d14d903f469032915cb2f9a3070a774b124cb4a1d
   - path: .yidam/corpus/finding/tefft-impact-speed-fatality-risk.yml
     sha256: 3d1cb60fb20ab1a97acbabbe1bd3357026b7e13bb3ac4a816c787fe725caac94
   - path: .yidam/corpus/human-factor/pedestrian-impact-tolerance.yml
@@ -39,7 +39,7 @@ input:
     sha256: 49a148a46df47322853e388b7514153ee259ca23b1072670eb46ff7159ba78e8
   - path: .yidam/corpus/scenario/school-zone-camera-crossing.yml
     sha256: afe6cea379b1dddaf3b63138e1971d3ef8e6290c751480cfacdf3a0c4f129f36
-  resolved_graph_sha256: f39595f2541f7ec999ae2d0e1fd34a9fd46fb2098d0a965f4ec81463b21e0140
+  resolved_graph_sha256: b88ead1a47fa4146a80498ff7d14110fbed13bd4a10e7c96cf1227309663587f
 writes:
 - .yidam/computed/impact-speed.yml
 outputs:
