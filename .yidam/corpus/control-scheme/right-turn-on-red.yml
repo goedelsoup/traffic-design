@@ -36,9 +36,31 @@ description: |
   about frequency, not about what the rule adds. [inference] The report itself says the
   number of crashes due to RTOR "can not be determined from available data". [verified]
   Source: Executive Summary.
-  What the rule saves in delay is [open]: no source read measures it. The report only
-  summarises an FHWA study as finding "substantial economic benefits". [verified] Source:
-  Previous Research. How current rates compare with the 1970s is [open].
+  The report only summarises an FHWA study as finding "substantial economic benefits".
+  [verified] Source: Previous Research.
+
+  **Delay saved.** The rule was "intended primarily as an energy conservation measure", and
+  earlier studies put its potential fuel saving on urban streets at "about 5 percent".
+  [verified] Source: [Lin 1985](../../catalog/lin-1985-rtor-characteristics-right-turn-lanes.md) p. 9, citing earlier work. In Syracuse, New York, red was 70 to 80
+  percent of the cycle at 16 right lanes, yet in 12 of them under 30 percent of right-turners
+  turned on red. [verified] Source: pp. 9–10, Table 1. Drivers turning on red needed a gap of
+  about 8.4 s, some 70 percent longer than an opposed left-turner's. A queue with a clear
+  cross street turned on red at about one vehicle per 4.7 s, so a red phase was "only 60
+  percent as useful as a green phase of the same length". [verified] Source: pp. 10, 15.
+  Lin simulated the rule from an added right-turn lane on a 60 s cycle. With 10 percent right
+  turns it "has little influence on right-turn delays"; with 40 percent it may cut them
+  "substantially". [verified] Source: p. 12. As the cross flow nears its capacity, turning on
+  red becomes "virtually impossible". [verified] Source: p. 12. Where right-turn delay without
+  the rule is under 15 s per vehicle, allowing it "would have negligible effects". It cuts
+  delay well only where the cross flow's saturation ratio is under 0.6 and delay without the
+  rule exceeds 30 s per vehicle. [verified] Source: p. 15. Without a right-turn lane, a
+  shoulder let more than six times as many vehicles turn on red as a plain traffic lane.
+  [verified] Source: p. 15.
+  So the delay the rule saves is concentrated: long reds, many right-turners, room to queue
+  past through traffic, and a light cross street. Elsewhere it saves little. [inference] The
+  figures are one 1985 city sample and a simulation of pretimed
+  signals; a measured network-wide or present-day delay saving is still [open]. How current
+  rates compare with the 1970s is [open].
   The rule also weakens a cue that blind pedestrians use. The MUTCD lists right turn on red,
   "which masks the beginning of the through phase", among the things that defeat crossing
   by the sound of traffic. [verified] Source:
@@ -56,6 +78,8 @@ properties:
     [verified]
 links:
   - target: ../../catalog/nhtsa-1995-rtor.md
+    relationship: cites
+  - target: ../../catalog/lin-1985-rtor-characteristics-right-turn-lanes.md
     relationship: cites
   - target: ../../catalog/mutcd-2009.md
     relationship: cites
