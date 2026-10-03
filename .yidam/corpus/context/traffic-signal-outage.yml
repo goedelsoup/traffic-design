@@ -28,7 +28,20 @@ description: |
   lean towards less severe crashes between vehicles. [inference] That fits drivers slowing
   and negotiating when the signals are dark, so that impacts happen at lower speed. [inference]
   It fits equally a recording effect, if officers attending for the outage log minor
-  collisions they would otherwise not see. [inference] Which of the two holds is [open].
+  collisions they would otherwise not see. [inference]
+  The records say whether an officer attended. Officers attended 75.9% of the outage
+  collisions, against 69.4% at working signals. [verified] Among attended collisions, 14.4%
+  of outage collisions killed or seriously injured someone, against 24.8%. Among those not
+  attended or self-reported, the figures were 16.0% against 10.6%, so outages were not less
+  severe there. [verified] The gap holds both inside and outside the Metropolitan Police
+  area, at 13.3% against 17.4% and 15.8% against 22.5%. [verified] Source:
+  [STATS19 signal-outage extract](../../catalog/dft-stats19-2021-2023-traffic-signal-outage.md).
+  On the attended-only gap z is about −3.7; on the unattended one, about +1.5. [inference]
+  At working signals attendance follows severity. At an outage an officer may already be on
+  hand, so minor collisions get attended and logged too. [inference] The deficit sits wholly
+  in the attended group, which fits the recording explanation better than general slowing.
+  [inference] With 75 unattended outage collisions this leans and does not settle, so which
+  of the two holds stays [open].
 
   **Limits.** 205 of the 539 junction outage collisions were coded give way or uncontrolled,
   and 142 of those were at T-junctions. [verified] Whether those were signal junctions coded
