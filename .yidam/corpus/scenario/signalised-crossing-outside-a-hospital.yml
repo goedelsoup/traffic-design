@@ -53,9 +53,22 @@ properties:
     0.91 m/s raises it to 15.8 s and covers all but 37.7% of the over-80s walking fast with a
     task. [inference] A refuge
     island halfway halves the distance each stage needs. [inference] Neither fully covers
-    the slowest, whose fast dual-task speed fell to 0.18 m/s. [inference] How older walkers'
-    speed in a real crosswalk compares with the walkway figures, and whether these changes
-    lower deaths at such sites, are not in any source read. [open]
+    the slowest, whose fast dual-task speed fell to 0.18 m/s. [inference]
+    **Crosswalk against walkway.** Two US field studies timed real crossings. In 2003, 106
+    crossers judged older than 60 had a 15th-percentile speed of 0.92 m/s and a median of
+    1.30 m/s. [verified] Source: NCHRP Report 562 Table 18, p.44, and Chapter 7, p.43. In
+    Knoblauch et al.'s 1993 data, 2,378 older crossers had 3.10 and 3.94 ft/s, about 0.94 and
+    1.20 m/s. [verified] Source: NCHRP Report 562 Table 20, p.46. On the walkway, the 70–79s
+    at preferred pace without a task had a 15th percentile of 0.99 m/s and a median of 1.20
+    m/s. The over-80s had 0.69 and 0.96 m/s, and reached about 0.93 and 1.30 m/s only when
+    walking as fast as they could. [inference] Source: computed here from the Eggenberger S1
+    dataset, linear-interpolated percentiles. So older people crossing in the field moved
+    about as fast as the 70–79s walk at their own pace, a little slower in the slow tail.
+    Nothing here shows a real crosswalk speeding them beyond that. [inference] The field
+    studies cannot speak for the over-80s, whom this scenario turns on. Their "old" groups
+    start at 60 or are undefined in the table, ages were judged by eye, and those who cross
+    are self-selected. [inference] So the over-80s' crosswalk speed, and whether these
+    changes lower deaths at such sites, are not in any source read. [open]
   basis: hypothetical
 links:
   - target: ../facility/four-leg-signalized-intersection.yml
