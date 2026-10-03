@@ -26,7 +26,9 @@ description: |
   The rules also differed. Zhejiang, the province containing Hangzhou, brought in its own e-bike
   regulations on 1 July 2020, and Xu et al. write that only a few provinces had similar ones.
   [verified] Source: Xu et al. 2024 §1. Neither paper says whether Hunan, where Changsha lies,
-  was among them. [verified] Whether the regulations account for any of the gap is [open]. See
+  was among them. [verified] As Xu et al. list them, the Zhejiang rules cover helmets,
+  passengers, modification and registration; red-light running is not named. [verified]
+  Source: §1. Whether the regulations account for any of the gap is [open]. See
   [China](../jurisdiction/china.yml). See
   [cyclist running a red light](cyclist-red-light-running.yml).
 
@@ -52,9 +54,15 @@ description: |
   doubling. [inference] The paper does not break the rate down by movement, so this is [open].
 
   **Caveats.** The odds ratios are crude two-way ratios with no adjustment, and they
-  reproduce from the Table 5 counts. [inference] Area, lane separation and intersection shape
-  are properties of sites, and there were only 16 sites, so these three cannot be separated
-  from one another or from other site differences. [inference] Sites were chosen with no
+  reproduce from the Table 5 counts. [inference] The 16 sites were balanced: in each area,
+  two sites for each combination of intersection shape and lane separation. [verified]
+  Source: Xu et al. 2024 Table S1. So the three factors are crossed, not confounded with one
+  another. [inference] With two sites per combination and no per-site red-light counts, each
+  factor is still inseparable from other differences between sites. [inference] Counts are
+  weighted by volume, not by site. One Shangcheng T-junction with a lane averaged 1,237 riders
+  an hour, and it makes up about a quarter of all riders, a third of the lane-separated group
+  and nearly half the T-shaped group. [inference] Source: Table 3, at about 20 hours per site.
+  So the lane and T-shape rates lean heavily on that one site. [inference] Sites were chosen with no
   police within 200 m and away from heavy traffic. [verified] Source: §2.2. So the rates are
   for unpoliced intersections of moderate volume. [inference]
   What "separate non-motorised lane" means physically is not stated. [verified] Whether a
@@ -63,7 +71,9 @@ description: |
   The paper's e-bikes include "standard-exceeding" ones and are not further defined.
   [verified] Whether they correspond to the pedal-assisted
   [e-bike rider](../road-user-type/e-bike-rider.yml) of this corpus is [open]. Crash risk per
-  red-light run is not measured in the source. [open]
+  red-light run is not measured in the source. [open] The questionnaire asked about e-bike
+  crashes in the past six months, but no answers are reported. [verified] Source: the
+  supplementary questionnaire, section VI.
 properties:
   behavior_kind: compliance
 links:

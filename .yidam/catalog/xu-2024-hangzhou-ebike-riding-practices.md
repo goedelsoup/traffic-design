@@ -51,6 +51,16 @@ Authors, title, journal, volume, issue, article number and year are from Crossre
   are attributed to its enforcement and publicity campaign. Limitations named: cross-sectional
   design, manual counting with possible "inaccuracies and omissions", self-report bias.
 
+- **Supplement** (read 2026-10-03, from the Europe PMC supplementary-files service for the
+  same record, PMC10907736). Table S1 lists the 16 sites. In each area, sites a and b are
+  T-junctions with a "Separate non-motorized vehicle lane", c and d T-junctions without, e and
+  f crossroads with, g and h crossroads without. The second file is the questionnaire; its
+  section VI asks "In the past 6 months, have you been involved in any road traffic accident
+  related to e-bikes?"
+- **Volumes by site** (Table 3): hourly averages by site and period. Shangcheng site a averaged
+  1237 per hour, the next highest 773. Dividing each area's Table 5 total by the sum of its
+  site averages gives about 20 hours of observation per site in both areas.
+
 **Defects noticed:**
 - Red-light running is not defined, and its denominator is every rider observed, not riders
   arriving on red. The rate therefore mixes compliance with the share of riders who met a
@@ -66,4 +76,8 @@ Authors, title, journal, volume, issue, article number and year are from Crossre
   kerb, a barrier or paint is not stated.
 - Sites were chosen without police nearby and away from heavy traffic, so the rates are for
   unpoliced, moderate-volume intersections.
-- The supplementary site table S1 was not read.
+- §2.2 calls the sites "16 randomly selected intersections" and then lists selection rules.
+- The questionnaire's crash question is not reported anywhere in the paper.
+- One site carries much of two groups. At about 20 hours per site, Shangcheng site a is about
+  25% of all riders observed, 33% of the lane-separated group and 47% of the T-shaped group
+  (computed from Table 3).
