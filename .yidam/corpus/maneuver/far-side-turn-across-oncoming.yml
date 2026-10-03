@@ -15,8 +15,14 @@ description: |
   in front of a car doing 37.5 m/s than one doing 22.5 m/s. [inference] Had the drivers
   judged by [time to arrival](../human-factor/time-to-arrival-judgement.yml) alone, distance
   would not have mattered. Leaning on distance as well favours going in front of the faster
-  car, the one with less margin for error. [inference] The paper's regression does not state how
-  its predictors were coded, so its estimates give no size per second or per metre. [open]
+  car, the one with less margin for error. [inference] The paper does not state how its
+  regression's predictors were coded. The authors' analysis notebook standardises them: time
+  gap, distance and response time are each z-scored before fitting. [verified] Source: the
+  catalog entry's OSF notebook. Dividing Table 2's estimates by the data's standard
+  deviations (0.817 s, 24.5 m) gives log-odds of going +1.28 per second of gap, an odds ratio
+  of about 3.6, and +0.057 per metre, about 1.8 per 10 m, each holding the other fixed.
+  [inference] Source: computed here from the notebook output and measures.csv. Among go
+  decisions, response time rose about 0.04 s per second of gap. [inference]
   The authors' released trial data do give the size. [verified] Source: the catalog entry's
   OSF data. Drivers went in 27% of turns at 4 s, 48% at 5 s and 66% at 6 s. By distance
   they went in 22% at 90 m, 44% at 120 m and 75% at 150 m. [inference] Source: computed here

@@ -391,7 +391,7 @@ Sorted by: kind, then alphabetically.
 | [crossing-away-from-crosswalk.yml](maneuver/crossing-away-from-crosswalk.yml) | maneuver | Crossing away from a crosswalk | 12 | 8v / 11i / 1o | 1v / 0i / 0o | 71 |
 | [crosswalk-crossing.yml](maneuver/crosswalk-crossing.yml) | maneuver | Crossing at a crosswalk | 5 | 0v / 3i / 0o | — | 22 |
 | [escalator-boarding.yml](maneuver/escalator-boarding.yml) | maneuver | Boarding an escalator | 3 | 8v / 7i / 3o | — | 45 |
-| [far-side-turn-across-oncoming.yml](maneuver/far-side-turn-across-oncoming.yml) | maneuver | Far-side turn across oncoming traffic | 6 | 10v / 11i / 2o | 1v / 1i / 0o | 70 |
+| [far-side-turn-across-oncoming.yml](maneuver/far-side-turn-across-oncoming.yml) | maneuver | Far-side turn across oncoming traffic | 6 | 11v / 13i / 1o | 1v / 1i / 0o | 76 |
 | [filtering-past-stationary-traffic.yml](maneuver/filtering-past-stationary-traffic.yml) | maneuver | Filtering past stationary traffic | 12 | 13v / 8i / 2o | 2v / 3i / 0o | 83 |
 | [freeway-lane-change.yml](maneuver/freeway-lane-change.yml) | maneuver | Freeway lane change | 9 | 11v / 6i / 2o | 2v / 1i / 0o | 70 |
 | [going-ahead-on-a-bend.yml](maneuver/going-ahead-on-a-bend.yml) | maneuver | Going ahead on a bend | 10 | 13v / 18i / 3o | 0v / 2i / 0o | 89 |
