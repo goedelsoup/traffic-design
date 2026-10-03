@@ -499,7 +499,7 @@ Sorted by: kind, then alphabetically.
 | [pedestrian-with-low-vision.yml](road-user-type/pedestrian-with-low-vision.yml) | road-user-type | Pedestrian with low vision | 4 | 12v / 4i / 3o | 1v / 1i / 0o | 48 |
 | [pedestrian-with-luggage.yml](road-user-type/pedestrian-with-luggage.yml) | road-user-type | Pedestrian with luggage | 6 | 8v / 5i / 1o | 1v / 3i / 0o | 52 |
 | [pedestrian.yml](road-user-type/pedestrian.yml) | road-user-type | Pedestrian | 6 | 2v / 5i / 1o | — | 36 |
-| [runner.yml](road-user-type/runner.yml) | road-user-type | Runner | 8 | 11v / 8i / 1o | 0v / 5i / 0o | 63 |
+| [runner.yml](road-user-type/runner.yml) | road-user-type | Runner | 8 | 12v / 11i / 1o | 0v / 5i / 0o | 74 |
 | [wheelchair-user.yml](road-user-type/wheelchair-user.yml) | road-user-type | Wheelchair user | 7 | 11v / 6i / 3o | 1v / 2i / 0o | 63 |
 | [younger-driver.yml](road-user-type/younger-driver.yml) | road-user-type | Younger driver | 5 | 8v / 7i / 1o | — | 47 |
 | [cyclist-riding-a-kerbside-bus-lane-past-stops.yml](scenario/cyclist-riding-a-kerbside-bus-lane-past-stops.yml) | scenario | Cyclist riding a kerbside bus lane past stops | 13 | 6v / 10i / 2o | 1v / 4i / 0o | 85 |
