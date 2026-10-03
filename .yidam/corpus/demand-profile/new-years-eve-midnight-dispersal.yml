@@ -35,8 +35,16 @@ description: |
   Direction is partly readable. At Princes Bridge in the first two hours of 2026 about three
   in four pedestrians went in the sensor's first direction, which the location dataset lists
   as north, towards the city side; at ACMI in the first hour about three in four went in the
-  second, listed as west. [inference] The mapping between the two datasets' direction
-  columns is not stated, so the compass headings are an assumption. [open]
+  second, listed as west. [inference] The publisher's field descriptions use the same terms
+  in both datasets: counts carry "Direction 1 sensor reading (count of pedestrians)" and the
+  locations list "Direction 1 of the sensor reading", and the counts dataset points to the
+  locations dataset as the one that "details the location, status and directional readings
+  of sensors". [verified] Source: [New Year's Eve extract](../../catalog/melbourne-pedestrian-counting-system-new-years-eve.md),
+  dataset metadata. So matching the columns by name follows the publisher's wording.
+  [inference] The same description is out of date, saying directional readings "are not
+  included", and names a `sensor_id` join column that neither dataset has. [verified] So it
+  is not careful enough to settle the mapping by itself, and no sentence says that
+  direction 1 in one is direction 1 in the other. The compass headings stay [open].
   For a design check this means a riverfront footway, bridge or station approach that
   serves a recurring night event should be checked against the post-event hour, with the
   surge reaching tens of times the ordinary night count, rather than against the day's
