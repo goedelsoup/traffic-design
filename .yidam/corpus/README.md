@@ -325,7 +325,7 @@ Sorted by: kind, then alphabetically.
 | [alcohol-impairment.yml](human-factor/alcohol-impairment.yml) | human-factor | Alcohol impairment of lane keeping | 8 | 15v / 11i / 3o | 1v / 0i / 0o | 80 |
 | [auditory-detection-of-quiet-vehicles.yml](human-factor/auditory-detection-of-quiet-vehicles.yml) | human-factor | Hearing a quiet vehicle approach | 7 | 11v / 5i / 1o | 0v / 2i / 0o | 49 |
 | [cannabis-impairment.yml](human-factor/cannabis-impairment.yml) | human-factor | Cannabis impairment of lane keeping | 3 | 11v / 6i / 1o | 1v / 0i / 0o | 46 |
-| [child-pedestrian-crossing-skill.yml](human-factor/child-pedestrian-crossing-skill.yml) | human-factor | Child pedestrian road-crossing skill | 6 | 10v / 7i / 2o | — | 62 |
+| [child-pedestrian-crossing-skill.yml](human-factor/child-pedestrian-crossing-skill.yml) | human-factor | Child pedestrian road-crossing skill | 7 | 13v / 9i / 2o | — | 75 |
 | [disability-glare.yml](human-factor/disability-glare.yml) | human-factor | Disability glare from oncoming headlights | 3 | 8v / 3i / 2o | 1v / 0i / 0o | 42 |
 | [driver-attention-to-cyclists.yml](human-factor/driver-attention-to-cyclists.yml) | human-factor | Driver attention to cyclists | 5 | 14v / 9i / 1o | 0v / 1i / 0o | 61 |
 | [driver-phone-distraction.yml](human-factor/driver-phone-distraction.yml) | human-factor | Driver distraction by smartphone use | 5 | 8v / 7i / 1o | 2v / 0i / 0o | 52 |

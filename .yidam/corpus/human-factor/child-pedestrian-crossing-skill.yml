@@ -24,7 +24,18 @@ description: |
   - **A driver not yielding** went with 1.5 times as much crossing between vehicles.
     [verified] Source: Table 6.
   The levers are the crossing and its control, not only the child. [inference] The study
-  coded no ages, speeds or crashes, so how these behaviours translate into injury is [open].
+  coded no ages, speeds or crashes. [verified]
+  British police records give the injury side of one of these behaviours. Of injured
+  pedestrians aged 5–11 who were crossing in 2021–2025, 24.4% were crossing from behind a
+  parked or stationary vehicle, against 10.0% of those aged 25–59. Of children whose location
+  was known, 56.2% were crossing away from any facility, against 32.9% of adults. [verified]
+  Source: [STATS19 masked crossings by age](../../catalog/dft-stats19-2021-2025-child-pedestrians-masked.md).
+  Masked child crossers were also killed or seriously injured more often, 31.8% against 26.9%,
+  odds 1.27 (1.13–1.42). [verified] So the Kampala behaviour of crossing between vehicles is
+  over-represented among Britain's injured child crossers, and it goes with worse injury.
+  [inference] These are casualty mixes with no count of crossings, and Kampala is not
+  Britain. [inference] How not waiting, not looking and running translate into injury is
+  still [open]; STATS19 does not code them.
   Children with an adult failed to look more often than those without (30.9% against 7.5%),
   which the paper does not explain. [verified] Source: Table 4. One reading is that the
   child leaves the looking to the adult. [inference]
@@ -57,6 +68,8 @@ links:
   - target: ../../catalog/osuret-2024.md
     relationship: cites
   - target: ../../catalog/chung-2020.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-child-pedestrians-masked.md
     relationship: cites
   - target: ../human-factor.ont.yml
     relationship: instance-of
