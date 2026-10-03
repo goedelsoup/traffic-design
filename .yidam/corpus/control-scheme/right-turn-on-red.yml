@@ -59,8 +59,18 @@ description: |
   So the delay the rule saves is concentrated: long reds, many right-turners, room to queue
   past through traffic, and a light cross street. Elsewhere it saves little. [inference] The
   figures are one 1985 city sample and a simulation of pretimed
-  signals; a measured network-wide or present-day delay saving is still [open]. How current
-  rates compare with the 1970s is [open].
+  signals; a measured network-wide or present-day delay saving is still [open].
+  **Then and now.** The report itself rules out carrying the 1970s rises forward. "it is not
+  possible to know or estimate the extent the observed increases in right-turning crashes
+  resulting from adoption of RTOR during the 1970's is predictive of the current
+  situation". [verified] Source: [NHTSA RTOR report](../../catalog/nhtsa-1995-rtor.md) p.8.
+  Its own later counts also vary by state more than its summary says. The RTOR share of
+  signalized-intersection injury crashes was about 0.2% in Maryland, 0.25% in Indiana and
+  0.72% in Missouri. The pedestrian share of RTOR injury crashes ran from 35% in Missouri to
+  about 56–57% in the other two. [verified] Source: pp.A-1 to A-4. A threefold spread
+  between states coding the same manoeuvre suggests the frequency figures are only good to
+  that factor. [inference] So the sources read cannot give a rate to set against the 1970s.
+  How current rates compare stays [open].
   The rule also weakens a cue that blind pedestrians use. The MUTCD lists right turn on red,
   "which masks the beginning of the through phase", among the things that defeat crossing
   by the sound of traffic. [verified] Source:
