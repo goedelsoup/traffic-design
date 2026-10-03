@@ -1,6 +1,6 @@
 ---
 name: "Department for Transport — road safety open data (STATS19), collision and vehicle files 2021–2023, vehicles going ahead on a left-hand or right-hand bend"
-description: "Police-recorded personal injury collisions in Great Britain, 2021–2023: every vehicle coded as going ahead on a left-hand bend, on a right-hand bend, or going ahead otherwise; collision severity, single-vehicle share, side the vehicle left the carriageway, front-to-front impacts, skidding, motorcycles, road, light and surface."
+description: "Police-recorded personal injury collisions in Great Britain, 2021–2023: every vehicle coded as going ahead on a left-hand bend, on a right-hand bend, or going ahead otherwise; collision severity, single-vehicle share, side the vehicle left the carriageway, front-to-front impacts, skidding, motorcycles, road, light and surface; and, from 2021–2025, overturning of cars and vans that left the carriageway, by object struck."
 type: dataset
 obtained: true
 retrieved: 2026-10-01
@@ -92,6 +92,28 @@ Each row is a vehicle; collision-level fields are those of its collision.
 | Both vehicles' first impact at the front | 3,482 | 3,608 | 36,496 |
 | — fatal / serious / slight | 185 / 1,237 / 2,060 | 160 / 1,246 / 2,202 | 990 / 10,013 / 25,493 |
 
+## Run-offs and overturning, 2021–2025
+
+A later reading (2026-10-03) went beyond the bend subset. It took every car, taxi or van
+(`vehicle_type` 9, 8 and 19) in 2021–2025 that left the carriageway, whatever its manoeuvre.
+It read `hit_object_off_carriageway` (0 "None", 4 "Tree", 9 "Entered ditch", 10 "Other
+permanent object", 11 "Wall or fence") and `skidding_and_overturning` (1 "Skidded",
+2 "Skidded and overturned", 4 "Jackknifed and overturned", 5 "Overturned"). Overturned is
+codes 2, 4 and 5. Rows coded unknown or missing on leaving, object or skidding are left
+out. Speed limit is the collision's: 50–70 mph against 20–40 mph.
+
+| Left the carriageway | 50–70 mph: overturned | of which skidded first | 20–40 mph: overturned |
+|---|---:|---:|---:|
+| Hit nothing off the road | 3,286 / 16,502 (19.9%) | 1,573 | 1,174 / 17,378 (6.8%) |
+| Entered ditch | 1,119 / 3,564 (31.4%) | 586 | 188 / 717 (26.2%) |
+| Tree | 1,510 / 6,224 (24.3%) | 778 | 430 / 2,953 (14.6%) |
+| Wall or fence | 1,006 / 3,224 (31.2%) | 516 | 636 / 7,003 (9.1%) |
+| Other permanent object | 1,336 / 3,670 (36.4%) | 630 | 488 / 3,711 (13.2%) |
+| Any object | 6,442 / 24,080 (26.8%) | 3,162 | 2,673 / 21,991 (12.2%) |
+
+"Skidded first" is code 2. Code 5 "Overturned" without a skid was 1,707 of the 3,286 that
+hit nothing at 50–70 mph.
+
 ## Defects noticed
 
 - **No exposure.** Nothing counts vehicles through bends, or bends at all. These are
@@ -104,4 +126,6 @@ Each row is a vehicle; collision-level fields are those of its collision.
 - **No geometry.** No radius, superelevation, sight distance or warning sign is recorded.
 - **Front-to-front is a proxy.** Both first impacts at the front includes some collisions
   that were not head-on, and the opposing vehicle's direction is not checked.
+- **No roadside record.** Nothing records the ground, slope or width beside the road, so
+  "hit nothing" may be open grass, a verge or an embankment.
 - **Only three years.** 2024 and 2025 cannot be split by bend side with this field.
