@@ -421,7 +421,7 @@ Sorted by: kind, then alphabetically.
 | [lane-narrowing-speed-reduction.yml](mechanism/lane-narrowing-speed-reduction.yml) | mechanism | Lane narrowing lowers chosen speed | 9 | 8v / 5i / 3o | — | 78 |
 | [marked-crosswalk-multiple-threat.yml](mechanism/marked-crosswalk-multiple-threat.yml) | mechanism | Marking alone on a multilane road sets up multiple-threat crashes | 6 | 4v / 4i / 0o | 0v / 3i / 0o | 44 |
 | [oncoming-traffic-compresses-passing-clearance.yml](mechanism/oncoming-traffic-compresses-passing-clearance.yml) | mechanism | Oncoming traffic and a narrow half-carriageway compress the clearance drivers leave cyclists | 5 | 3v / 4i / 1o | — | 42 |
-| [pedestrian-head-start.yml](mechanism/pedestrian-head-start.yml) | mechanism | A pedestrian head start establishes priority over turning vehicles | 6 | 2v / 2i / 1o | — | 36 |
+| [pedestrian-head-start.yml](mechanism/pedestrian-head-start.yml) | mechanism | A pedestrian head start establishes priority over turning vehicles | 7 | 9v / 4i / 1o | — | 57 |
 | [physical-separation-lowers-cyclist-injury.yml](mechanism/physical-separation-lowers-cyclist-injury.yml) | mechanism | A physical barrier between cyclists and motor traffic lowers cyclist injury risk | 6 | 9v / 8i / 2o | 0v / 1i / 0o | 69 |
 | [rail-groove-wheel-capture.yml](mechanism/rail-groove-wheel-capture.yml) | mechanism | Rail grooves in the riding surface catch bicycle wheels | 5 | 6v / 4i / 3o | — | 44 |
 | [rail-surface-slip.yml](mechanism/rail-surface-slip.yml) | mechanism | A bicycle tyre slips on the smooth steel of a rail head, especially when wet | 5 | 4v / 3i / 1o | — | 37 |
