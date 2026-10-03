@@ -30,6 +30,14 @@ title, journal, volume and pages are from Crossref and the first page.
   women. Surfaces were coded "dry, wet, dry snow, wet snow, ice and ice covered by snow".
   Exposure is km walked from the 2013–14 national travel survey. For example, women aged
   25–34 in February had 19.74 injuries per million km, with a standard error of 40.8%.
+- **Rates by group** (Figs. 2–4, pp.362–363). The bars carry printed data labels, read from
+  the rendered pages. Whole year (Fig. 2), women/men per million km: 13–17 9.55/11.83, 18–24
+  17.03/13.50, 25–34 8.31/9.43, 35–44 10.57/7.99, 45–54 17.74/13.70, 55–64 24.88/14.77, 65–74
+  24.66/15.41, 75+ 36.46/26.76, All 15.60/12.06. Summer/winter, women (Fig. 3): 13–17
+  5.44/20.57, 18–24 11.96/27.01, 25–34 5.70/13.47, 35–44 6.29/16.67, 45–54 11.23/30.88, 55–64
+  18.01/33.12, 65–74 16.17/36.51, 75+ 30.10/46.01, All 10.43/24.46. Men (Fig. 4): 13–17
+  9.42/15.29, 18–24 8.42/22.81, 25–34 6.54/13.01, 35–44 6.31/9.76, 45–54 10.49/16.89, 55–64
+  8.52/22.96, 65–74 11.56/19.51, 75+ 16.70/43.63, All 8.46/16.43.
 - **Level** (§4, p.362): car occupants are injured at about 0.14 per million person km, and
   "Pedestrian risk is roughly 90–110 times higher than this."
 - **Season** (§4, p.362): winter surfaces were found only from November to March, which the
