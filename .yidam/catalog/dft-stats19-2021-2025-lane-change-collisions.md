@@ -94,6 +94,24 @@ First point of impact, within the 6,216:
 
 The remainder in each row is "Did not impact", unknown or missing.
 
+**Impact points paired.** A later reading paired the two vehicles' `first_point_of_impact`
+within each collision of the same-direction set. `first_point_of_impact` 0 "Did not impact",
+9 "unknown (self reported)", -1 "Data missing or out of range". Vehicle going ahead struck
+first on its front:
+
+| Changer's first point of impact | Changing left (of 700) | Changing right (of 963) |
+|---|---:|---:|
+| Back | 287 | 434 |
+| Nearside | 212 | 58 |
+| Offside | 50 | 287 |
+| Front | 117 | 123 |
+| Did not impact, unknown or missing | 34 | 61 |
+
+The reverse, changer struck first on its front and the vehicle going ahead on its back: 344
+changing left, 255 changing right. Side to side on the side moved towards (going-ahead
+offside with changer nearside when moving left; going-ahead nearside with changer offside
+when moving right): 1,293 and 1,198.
+
 ## Defects noticed
 
 - **No exposure.** No count of lane changes made or of traffic on each road class, so these
