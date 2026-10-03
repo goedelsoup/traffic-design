@@ -190,7 +190,7 @@ Sorted by: kind, then alphabetically.
 | [mutcd-2009-advance-warning-sign-placement.yml](design-standard/mutcd-2009-advance-warning-sign-placement.yml) | design-standard | MUTCD 2009 — advance placement of warning signs (Table 2C-4) | 6 | 12v / 3i / 0o | 2v / 0i / 0o | 57 |
 | [mutcd-2009-marked-crosswalk-at-uncontrolled-location.yml](design-standard/mutcd-2009-marked-crosswalk-at-uncontrolled-location.yml) | design-standard | MUTCD 2009 — when a marked crosswalk alone should not be installed at an uncontrolled location | 6 | 14v / 6i / 0o | — | 73 |
 | [mutcd-2009-multi-way-stop.yml](design-standard/mutcd-2009-multi-way-stop.yml) | design-standard | MUTCD 2009 multi-way stop criteria | 6 | 19v / 4i / 1o | — | 76 |
-| [mutcd-2009-no-turn-on-red.yml](design-standard/mutcd-2009-no-turn-on-red.yml) | design-standard | MUTCD 2009 turn-on-red rule and No Turn on Red sign conditions | 6 | 11v / 7i / 2o | — | 57 |
+| [mutcd-2009-no-turn-on-red.yml](design-standard/mutcd-2009-no-turn-on-red.yml) | design-standard | MUTCD 2009 turn-on-red rule and No Turn on Red sign conditions | 7 | 15v / 9i / 3o | — | 71 |
 | [mutcd-2009-pedestrian-hybrid-beacon.yml](design-standard/mutcd-2009-pedestrian-hybrid-beacon.yml) | design-standard | MUTCD 2009 pedestrian hybrid beacon | 8 | 21v / 5i / 0o | 0v / 1i / 0o | 88 |
 | [mutcd-2009-pedestrian-volume-signal-warrant.yml](design-standard/mutcd-2009-pedestrian-volume-signal-warrant.yml) | design-standard | MUTCD 2009 pedestrian volume signal warrant (Warrant 4) | 7 | 22v / 6i / 0o | 1v / 0i / 0o | 81 |
 | [mutcd-2009-yellow-change-interval.yml](design-standard/mutcd-2009-yellow-change-interval.yml) | design-standard | MUTCD 2009 — yellow change and red clearance intervals | 4 | 11v / 2i / 1o | 1v / 0i / 0o | 45 |

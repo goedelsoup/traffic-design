@@ -37,7 +37,19 @@ description: |
   or more portion(s) of a particular cycle". [verified] Source: §2B.54 ¶04–05. A blank-out
   sign lit only while pedestrians have WALK would ban the turn when it conflicts with them
   and allow it otherwise. [inference] No source read measures that. [open]
-  The 11th edition's wording has not been read. [verified]
+  The current 11th edition keeps both provisions. [verified] Source:
+  [MUTCD 11th edition, Revision 1](../../catalog/mutcd-11th-r1-2025.md) §4A.03 ¶01 C.1 and
+  §2B.60, pages dated December 2023. The default turn is word for word the 2009 Standard.
+  [verified] The conditions are still Guidance and still give no number for "unacceptable".
+  [verified] So the crash count is still the only countable trigger. [inference] The changes
+  are in wording. C reads "An exclusive pedestrian or bicycle phase". D reads "An unacceptable
+  number of conflicting pedestrian movements with right-turn-on-red maneuvers". E reads "More
+  than three right-turn-on-red crashes", keeping the threshold of three. [verified] Source:
+  §2B.60 ¶03. One option is new: "White LEDs may be used in the border and activated during
+  periods of turn prohibition to enhance the sign conspicuity." [verified] Source: §2B.60
+  ¶06; the 2009 §2B.54 has no such paragraph. That makes a part-time ban, such as one lit
+  only during WALK, easier for a driver to see. [inference] Whether drivers obey it more is
+  [open].
 properties:
   document: Manual on Uniform Traffic Control Devices, 2009 edition
   clause: Section 4D.04 ¶03 (meaning of steady red indications) and Section 2B.54 (No Turn on Red signs)
@@ -48,6 +60,8 @@ links:
   - target: ../jurisdiction/united-states.yml
     relationship: applies-in
   - target: ../../catalog/mutcd-2009.md
+    relationship: cites
+  - target: ../../catalog/mutcd-11th-r1-2025.md
     relationship: cites
   - target: ../../catalog/nhtsa-1995-rtor.md
     relationship: cites

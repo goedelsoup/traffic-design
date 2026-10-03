@@ -1,6 +1,6 @@
 ---
-name: "MUTCD 11th edition with Revision 1 (December 2025) — §§2B.12–2B.17, 2C.04, 3C.02, 4C.05 and Chapters 4J–4K"
-description: "The current US Manual on Uniform Traffic Control Devices, 11th edition with Revision 1, read where the corpus's 2009 nodes left the current text open: all-way stop warrants (§§2B.12–2B.17), advance placement of warning signs (§2C.04, Table 2C-3), marked crosswalks at uncontrolled approaches (§3C.02), the pedestrian volume signal warrant (§4C.05), pedestrian hybrid beacons (Chapter 4J) and accessible pedestrian signals (Chapter 4K)."
+name: "MUTCD 11th edition with Revision 1 (December 2025) — §§2B.12–2B.17, 2B.60, 2C.04, 3C.02, 4A.03, 4C.05 and Chapters 4J–4K"
+description: "The current US Manual on Uniform Traffic Control Devices, 11th edition with Revision 1, read where the corpus's 2009 nodes left the current text open: all-way stop warrants (§§2B.12–2B.17), advance placement of warning signs (§2C.04, Table 2C-3), marked crosswalks at uncontrolled approaches (§3C.02), the pedestrian volume signal warrant (§4C.05), No Turn on Red signs and the turn-on-red rule (§§2B.60, 4A.03), pedestrian hybrid beacons (Chapter 4J) and accessible pedestrian signals (Chapter 4K)."
 type: standard
 obtained: true
 retrieved: 2026-10-02
@@ -8,7 +8,7 @@ ttl_days: 730
 location:
   - kind: url
     value: https://mutcd.fhwa.dot.gov/pdfs/11th_Editionr1/mutcd11theditionr1hl.pdf
-    description: FHWA PDF of the full 11th edition with Revision 1, 1,162 pages, Rev. 1 changes marked in the margin; §§2B.12–2B.17 (pp. 78–79), §2C.04 with Table 2C-3 (p. 152), §3C.02 (pp. 589–590), §4C.05 with Figures 4C-5 to 4C-8 (pp. 656–660), Chapter 4J (pp. 727–730) and Chapter 4K (pp. 731–735) read
+    description: FHWA PDF of the full 11th edition with Revision 1, 1,162 pages, Rev. 1 changes marked in the margin; §§2B.12–2B.17 (pp. 78–79), §2B.60 (p. 134), §2C.04 with Table 2C-3 (p. 152), §3C.02 (pp. 589–590), §4A.03 (pp. 643–644), §4C.05 with Figures 4C-5 to 4C-8 (pp. 656–660), Chapter 4J (pp. 727–730) and Chapter 4K (pp. 731–735) read
   - kind: url
     value: https://mutcd.fhwa.dot.gov/kno_11th_Editionr1.htm
     description: FHWA landing page for the 11th edition with Revision 1
@@ -269,3 +269,43 @@ The 2009 edition's §§4E.09–4E.13 now sit here. Every page is dated December 
   hybrid beacon where audible beaconing is used".
 - The chapter cites no evaluation of the device, though §4K.03 ¶01 says "Research indicates"
   that a rapid percussive tone is unambiguous.
+
+## §2B.60 No Turn on Red Signs and §4A.03 turn on red (pp. 134, 643–644, read 2026-10-03)
+
+The 2009 edition's §2B.54 and §4D.04 ¶03 now sit here. Both pages are dated December 2023, so
+Revision 1 left them unchanged.
+
+- **§2B.60 ¶01 (Standard, p. 134).** Where a turn on a circular red "is to be prohibited, a NO
+  TURN ON RED (R10-11, R10-11b) word message sign (see Figure 2B-28) shall be used. A NO TURN ON
+  RED (symbolic circular red) (R10-11a) sign (see Figure 2B-28) shall be used when the approach
+  is controlled by both circular red and red arrow indications."
+- **§2B.60 ¶03 (Guidance).** "A No Turn on Red sign should be considered when an engineering
+  study finds that one or more of the following conditions exists:" A, sight distance to
+  vehicles from the left "(or right, if applicable)"; B, geometrics or operations "that might
+  result in unexpected conflicts"; "C. An exclusive pedestrian or bicycle phase;" "D. An
+  unacceptable number of conflicting pedestrian movements with right-turn-on-red maneuvers,
+  especially involving children, older pedestrians, or persons with disabilities;" "E. More
+  than three right-turn-on-red crashes reported in a 12-month period for the particular
+  approach; or" F, skew.
+- **§2B.60 ¶04 (Standard).** A far-side sign more than 120 feet from the stop line needs "a
+  duplicate sign" on the near side.
+- **§2B.60 ¶05 (Option).** Where the restriction applies "during certain time periods only": a
+  blank-out sign "for the time period or one or more portion(s) of a particular cycle of the
+  traffic control signal during which the prohibition is applicable", or a static sign with a
+  supplemental legend or R10-20aP plaque.
+- **§2B.60 ¶06 (Option).** "White LEDs may be used in the border and activated during periods of
+  turn prohibition to enhance the sign conspicuity."
+- **§2B.60 ¶07–09.** Lane-specific signs (R10-11c, R10-11d), the RED ARROW sign (R10-17a) and
+  the U-turn yield sign (R10-30), as in the 2009 ¶06–08.
+- **§4A.03 ¶01 C.1 (Standard, p. 644).** "Except when a traffic control device is in place
+  prohibiting a turn on red or a steady RED ARROW signal indication is displayed, vehicular
+  traffic facing a steady CIRCULAR RED signal indication is permitted to enter the intersection
+  to turn right, or to turn left from a one-way street into a one-way street, after stopping.
+  The right to proceed with the turn shall be subject to the rules applicable after making a
+  stop at a STOP sign." The same words as the 2009 §4D.04 ¶03 C.
+- **Against the 2009 §2B.54, by the reader.** The 2009 ¶01 made the symbolic sign the R10-11
+  and offered word signs; here the word sign is the default and the symbolic sign is required
+  only with red arrows. C adds "or bicycle". D reads "conflicting pedestrian movements" for
+  "pedestrian conflicts". E reads "crashes" for "accidents". F adds "(or right, if
+  applicable)". ¶06, the white LED border, has no counterpart in the 2009 text. The section
+  cites no study for the threshold of three crashes.
