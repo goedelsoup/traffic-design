@@ -11,6 +11,15 @@ location:
   - kind: url
     value: https://doi.org/10.1177/00187208221144561
     description: publisher DOI
+  - kind: url
+    value: https://osf.io/x3ns6/
+    description: the authors' OSF project, named in the paper's data-availability statement
+  - kind: url
+    value: https://osf.io/download/fqesa/
+    description: the authors' OSF release (osf.io/x3ns6), data/measures.csv, one row per turn, as read
+  - kind: url
+    value: https://osf.io/download/5nksg/
+    description: the authors' OSF release, Supplementary Information PDF, as read
 ---
 
 A. Zgonnikov, D. Abbink and G. Markkula, "Should I Stay or Should I Go? Cognitive Modeling of
@@ -41,11 +50,30 @@ Crossref.
   trials may include a change of mind; the model does not cover the acceleration after a
   decision.
 
+- **Released data** (OSF, measures.csv): the paper says "Supplementary information, data
+  collection code, analysis scripts, and the data are available at https://osf.io/x3ns6/".
+  The file has 1,878 rows from 16 subjects, with columns including tta_condition, d_condition,
+  v_condition, is_go_decision, is_collision and min_distance. The go share computed here is
+  0.470. By condition (TTA s, distance m, speed m/s: turns, go share, rows flagged
+  is_collision): 4/90/22.5: 199, 0.055, 1. 4/120/30: 219, 0.215, 1. 4/150/37.5: 213, 0.535,
+  6. 5/90/18: 226, 0.204, 0. 5/120/24: 196, 0.449, 2. 5/150/30: 202, 0.807, 3. 6/90/15: 203,
+  0.394, 0. 6/120/20: 210, 0.671, 0. 6/150/25: 210, 0.914, 0. By TTA the go share is 0.273,
+  0.476 and 0.663; by distance 0.218, 0.442 and 0.750. All 13 flagged rows are go decisions,
+  with min_distance 0.99–4.09 m; the smallest min_distance among other go decisions is 5.54 m.
+- **Supplementary Information** (p. 4): Table 1, "Model parameters fitted to individual
+  participants and group-averaged data ("all")". The "all" row: α 1.14, β 0.04, θcrit 9.89,
+  b0 0.90, k 0.29, τ 4.15, µND 0.37, σND 0.06. Across the 16 participants β runs 0.01–0.19.
+
 **Defects noticed:**
 - Sixteen young drivers in a fixed-base simulator. Each faced one oncoming car that appeared
   suddenly while they were stopped; real gaps arrive in a stream that drivers can watch.
 - The coding of the condition variables in Tables 2 and 3 is not stated, so the estimates
   cannot be turned into odds per second or per metre. The RT intercept of −0.63 suggests a
   transformed or centred scale that the text does not give.
-- The go probability for each condition appears only in Figure 5, which was not read as
-  numbers. The fitted parameter values are in the OSF material (osf.io/x3ns6), not read.
+- The go probability for each condition appears in the paper only in Figure 5. It was later
+  computed from the released data instead.
+- The is_collision column in the released data is not described in the paper or the SI.
+  Here it is taken to mean that a turn came within about 5 m of the oncoming car, which fits
+  the min_distance values but is not documented.
+- The OSF folder also holds a parameter CSV with a slightly different group fit (α 1.166,
+  β 0.045, θcrit 10.41); SI Table 1 is the version cited here.
