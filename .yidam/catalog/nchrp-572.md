@@ -1,6 +1,6 @@
 ---
 name: NCHRP Report 572 — Roundabouts in the United States
-description: "Rodegerdts et al. 2007, NCHRP Project 3-65; the 2003 US field study behind the HCM 2010 roundabout capacity model; summary and Chapter 4 (operational findings: model assessment, gap acceptance, parametric analysis, capacity model development) read, and the crash data of Chapters 2–3 (Tables 6, 7 and 13) and the speed analysis of Chapter 5 (pp. 65–78)."
+description: "Rodegerdts et al. 2007, NCHRP Project 3-65; the 2003 US field study behind the HCM 2010 roundabout capacity model; summary and Chapter 4 (operational findings: model assessment, gap acceptance, parametric analysis, capacity model development) read, and the crash data of Chapters 2–3 (Tables 6, 7 and 13), the speed analysis of Chapter 5 (pp. 65–78) and its bicyclist observations (pp. 89–94)."
 type: report
 obtained: true
 retrieved: 2026-10-01
@@ -106,6 +106,39 @@ the field-data description in Chapter 2 (pp. 18–19).
 - **Discrepancy noticed.** Table 7 gives single-lane exit-circulating crashes a mean of 0.57 a
   leg-year, the same as all legs, although Table 6 counts only 10 such crashes on single-lane
   legs against 177 on multilane ones. One of the two single-lane entries looks wrong.
+
+**Bicyclists, read 2026-10-03** (Chapter 5, Bicyclist Analysis, pp. 89–94; Chapter 7, p. 110).
+- **Sample** (p. 89). "Data were collected for 690 bicyclist events at 19 legs distributed
+  among seven roundabouts. Only two of these sites had two lanes, so the analysis did not
+  include any one-lane/two-lane site comparisons." The study area ran from the circulating
+  lanes near the leg to "the end of the splitter island".
+- **Position** (pp. 90–91). Table 65, 450 events entering, exiting or circulating: edge of
+  lane, shoulder or bike lane 54%; "Possessing Lane" 28%; sidewalk 18%. Possessing the lane
+  "was defined as a bicyclist riding close to the center of the lane such that motorists would
+  not attempt to pass". Figure 71: entering 73% at the edge, 15% possessing, 12% sidewalk;
+  exiting 61%, 16%, 23%; circulating 0%, 83%, 17%. Table 66, by motor vehicle presence,
+  possessing the lane: none 113 of 268 (42%); leading 17 of 48 (35%); trailing 14 of 62
+  (23%); passing 1 of 37 (3%).
+- **Entering** (pp. 91–92). "Out of 238 bicyclists that entered a roundabout, 70% proceeded
+  into the circulating lane without stopping, 11% waited before entering the circulating lane,
+  and 19% entered on the sidewalk." Of 193 roadway entries, "188 (97%) occurred with no
+  vehicle present". Circulating volumes were "not available to confirm" that waiting rose with
+  traffic.
+- **Conflicts** (p. 93). "During the 690 bicyclist events, only four conflicts were observed
+  (0.6%)": two at crosswalks, both by riders crossing from the exit side with little or no
+  slowing; one circulating, where a rider "on the outside of the circulatory roadway" met a
+  vehicle exiting to the rider's left and "Both parties swerve and brake suddenly"; one by a
+  rider entering "the wrong way on the exit lane". Seven wrong-way entries in all (p. 94).
+- **Authors' reading** (p. 94). The circulating conflict was in "one of the most vulnerable
+  positions to be in as a bicyclist". Chapter 7 (p. 110): "Bicyclists appear to have very few
+  problems interacting with motorists and maneuvering through a roundabout", and the findings
+  apply until "use of the roundabout by all modes and their subsequent interactions are
+  greater than studied herein".
+- **Limits noticed.** The section gives no bicycle or motor vehicle counts per hour, and does
+  not say which two roundabouts had two lanes or how the 690 events split between one-lane and
+  two-lane legs. Conflicts are a surrogate; no crash was observed. With 97% of roadway entries
+  made with no vehicle present, few events tested an interaction. There is no comparison with
+  the intersections the roundabouts replaced.
 
 **Speed prediction, read 2026-10-03** (Chapter 5, pp. 65–78). The team compared speeds
 predicted from path radius with measured speeds at entry (V1), through-movement circulating
