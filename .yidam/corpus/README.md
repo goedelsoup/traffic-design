@@ -164,7 +164,7 @@ Sorted by: kind, then alphabetically.
 | [carriageway-width.yml](design-parameter/carriageway-width.yml) | design-parameter | Carriageway width | 5 | 6v / 6i / 1o | 0v / 1i / 0o | 42 |
 | [corner-radius.yml](design-parameter/corner-radius.yml) | design-parameter | Corner radius | 4 | 2v / 2i / 0o | — | 28 |
 | [crossing-width.yml](design-parameter/crossing-width.yml) | design-parameter | Pedestrian crossing width | 11 | 8v / 7i / 2o | — | 67 |
-| [cycle-lane-width.yml](design-parameter/cycle-lane-width.yml) | design-parameter | Cycle lane width | 7 | 8v / 6i / 2o | 1v / 1i / 0o | 63 |
+| [cycle-lane-width.yml](design-parameter/cycle-lane-width.yml) | design-parameter | Cycle lane width | 7 | 9v / 9i / 2o | 1v / 1i / 0o | 69 |
 | [entry-path-radius.yml](design-parameter/entry-path-radius.yml) | design-parameter | Roundabout entry path radius (R1) | 3 | 2v / 2i / 0o | — | 23 |
 | [footway-clear-width.yml](design-parameter/footway-clear-width.yml) | design-parameter | Footway clear width | 12 | 19v / 8i / 3o | 0v / 1i / 0o | 103 |
 | [footway-gradient.yml](design-parameter/footway-gradient.yml) | design-parameter | Footway gradient (longitudinal slope and crossfall) | 10 | 15v / 10i / 2o | 1v / 0i / 2o | 85 |
@@ -317,7 +317,7 @@ Sorted by: kind, then alphabetically.
 | [platoon-oscillation-growth.yml](flow-phenomenon/platoon-oscillation-growth.yml) | flow-phenomenon | Growth of speed oscillations along a platoon | 8 | 10v / 7i / 1o | — | 69 |
 | [roundabout-entry-queue.yml](flow-phenomenon/roundabout-entry-queue.yml) | flow-phenomenon | Roundabout entry queue | 5 | 3v / 1i / 0o | — | 28 |
 | [signal-queue-discharge.yml](flow-phenomenon/signal-queue-discharge.yml) | flow-phenomenon | Queue discharge at a signal | 7 | 19v / 8i / 1o | 0v / 2i / 0o | 76 |
-| [single-file-bicycle-flow-breakdown.yml](flow-phenomenon/single-file-bicycle-flow-breakdown.yml) | flow-phenomenon | Single-file bicycle flow breakdown | 4 | 6v / 11i / 3o | 0v / 1i / 0o | 61 |
+| [single-file-bicycle-flow-breakdown.yml](flow-phenomenon/single-file-bicycle-flow-breakdown.yml) | flow-phenomenon | Single-file bicycle flow breakdown | 4 | 7v / 12i / 3o | 0v / 1i / 0o | 66 |
 | [stair-bottleneck-flow.yml](flow-phenomenon/stair-bottleneck-flow.yml) | flow-phenomenon | Bottleneck flow at an egress stair | 4 | 5v / 6i / 1o | — | 35 |
 | [stop-and-go-wave.yml](flow-phenomenon/stop-and-go-wave.yml) | flow-phenomenon | Stop-and-go wave (phantom jam) | 9 | 14v / 6i / 2o | — | 78 |
 | [tidal-commuter-pedestrian-flow.yml](flow-phenomenon/tidal-commuter-pedestrian-flow.yml) | flow-phenomenon | Tidal commuter pedestrian flow | 7 | 2v / 14i / 2o | 0v / 2i / 0o | 58 |

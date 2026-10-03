@@ -36,7 +36,12 @@ description: |
   riders passing on the inner side. [verified] Source:
   [Riehl et al. 2026](../../catalog/riehl-2026-bikez-eth.md) Technical Validation. That fits
   the reading of this relation as a floor. [inference] The paper reports no flows or densities
-  at either width, so where breakdown sets in once riders can pass is still [open]; see
+  at either width. [verified] Its released trajectories show the 2.5 m lane carrying 22
+  riders at about 3.7 m/s, about 0.25 riders per metre and 3,350 bicycles an hour, with no
+  slowdown until an imposed stop. [inference] Source: computed here from the dataset; see
+  the catalog entry. That density is just below the single-file breakdown at about one
+  rider per 3.3–3.5 m. So the data cannot show whether passing room moves the breakdown
+  point. Where breakdown sets in once riders can pass is still [open]; see
   [cycle lane width](../design-parameter/cycle-lane-width.yml).
   The 5.5 m/s desired speed sits above the 4.7 m/s typical
   [cyclist](../road-user-type/cyclist.yml) speed on US paths, and the paper attributes it
