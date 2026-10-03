@@ -96,6 +96,28 @@ in daylight, 32 in darkness; at light crossings 104 and 108.
   collision row; the two urban Zebra strata hold 105 of the 111 unlit casualties. Age band
   uses the casualty row's `age_of_casualty`.
 
+## All pedestrian casualties, by lighting and speed limit
+
+A later reading (2026-10-03) took every pedestrian casualty, whatever the crossing code, in
+daylight (light code 1), lit darkness (4) and unlit darkness (5 and 6 pooled). Lighting
+unknown (7) is left out. Fatal is casualty severity 1.
+
+| Speed limit | Daylight: killed | Dark, lit: killed | Dark, unlit or none: killed |
+|---|---:|---:|---:|
+| 20 mph | 137 / 17,411 (0.8%) | 81 / 5,935 (1.4%) | 4 / 338 (1.2%) |
+| 30 mph | 500 / 45,730 (1.1%) | 424 / 15,247 (2.8%) | 31 / 1,166 (2.7%) |
+| 40 mph | 79 / 2,374 (3.3%) | 98 / 1,007 (9.7%) | 32 / 228 (14.0%) |
+| 50 mph | 25 / 423 (5.9%) | 27 / 151 (17.9%) | 38 / 177 (21.5%) |
+| 60 mph | 70 / 1,142 (6.1%) | 10 / 74 (13.5%) | 108 / 548 (19.7%) |
+| 70 mph | 56 / 219 (25.6%) | 28 / 83 (33.7%) | 141 / 265 (53.2%) |
+| All | 867 / 67,300 (1.3%) | 668 / 22,497 (3.0%) | 354 / 2,722 (13.0%) |
+
+Indirectly standardised over speed limit by urban or rural area, by this catalog's
+arithmetic: unlit against lit, 354 deaths against 247.6 expected at lit rates (1.43); for
+killed or seriously injured, 1,413 against 1,299.0 (1.09). Lit darkness against daylight,
+668 deaths against 279.3 (2.39). Unlit against lit on 20–50 mph roads only, 105 deaths
+against 98.1 (1.07).
+
 ## Defects noticed
 
 - **No beacon field.** The files say a crossing was a Zebra, not whether its globes were lit,
@@ -105,5 +127,7 @@ in daylight, 32 in darkness; at light crossings 104 and 108.
   2024 specification.
 - **No exposure.** There is no count of pedestrians crossing in daylight or darkness, so the
   darkness share is the make-up of casualties, not a rate.
+- **Few lit fast roads.** Lit darkness at 60 and 70 mph has 74 and 83 pedestrian casualties,
+  so the lit rates that the unlit fast roads are set against are unstable.
 - **Severity is the police record.** The KSI split uses `casualty_severity`, not the adjusted
   severity columns.
