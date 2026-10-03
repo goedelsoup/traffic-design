@@ -1,6 +1,6 @@
 ---
 name: "Department for Transport — road safety open data (STATS19), casualty and vehicle files 2021–2025, bus and coach passenger casualties"
-description: "Police-recorded bus and coach passenger casualties in Great Britain, 2021–2025: severity by whether the passenger was boarding, alighting, standing or seated, age 65 and over, and whether the bus itself struck or was struck by anything, with the bus's manoeuvre where it was not."
+description: "Police-recorded bus and coach passenger casualties in Great Britain, 2021–2025: severity by whether the passenger was boarding, alighting, standing or seated, age 65 and over, and whether the bus itself struck or was struck by anything, with the bus's manoeuvre where it was not; and severity by age band within each position and event."
 type: dataset
 obtained: true
 retrieved: 2026-10-01
@@ -84,6 +84,36 @@ other or unknown 144.
 
 By the collision's speed limit, all 9,573: 20 mph 2,870, 30 mph 5,415, 40 mph 608, 50 mph
 185, 60 mph 362, 70 mph 133. Urban 8,198, rural 1,375.
+
+## Severity by age, within the same event
+
+A later reading (2026-10-03) took the 9,573 passengers (`casualty_type` 11, `casualty_class`
+2) with age known and position coded 1–4, and split them by age band, position and whether
+the bus's `first_point_of_impact` was 0 "Did not impact" or 1–4. Killed or seriously injured
+(KSI) is `casualty_severity` 1 or 2. Counts are this catalog's own tally.
+
+| Bus did not impact | Under 65: n, KSI | 65–79: n, KSI | 80+: n, KSI |
+|---|---|---|---|
+| Standing | 1,228, 15.8% | 548, 22.1% | 283, 33.2% |
+| Seated | 1,555, 8.0% | 433, 14.5% | 233, 18.0% |
+| Boarding | 120, 15.8% | 91, 27.5% | 77, 31.2% |
+| Alighting | 219, 16.9% | 69, 37.7% | 63, 25.4% |
+| All four | 3,122, 12.0% (1 killed) | 1,141, 20.6% (6 killed) | 656, 26.8% (8 killed) |
+
+Where the bus did impact, all four positions: under 65, 2,759, 11.3%; 65–79, 509, 16.1%;
+80+, 148, 22.3%. Seated: 2,494, 11.0%; 440, 16.6%; 132, 17.4%.
+
+`casualty_adjusted_severity_serious`, DfT's probability that a casualty would have been
+coded serious under injury-based reporting, gives shares within 1.2 points of these
+throughout.
+
+The reader computed Mantel–Haenszel odds ratios for KSI, with Robins–Breslow–Greenland 95%
+intervals:
+- Bus did not impact, aged 65+ against under 65: stratified by position, 2.01 (1.71–2.35); by
+  position × bus manoeuvre × sex, 2.00 (1.70–2.34). Aged 80+ against under 65: 2.47
+  (2.00–3.04); 2.38 (1.92–2.95).
+- Bus impacted, aged 65+ against under 65: by position, 1.63 (1.29–2.06); by position ×
+  manoeuvre × sex, 1.64 (1.29–2.07). Aged 80+: 2.24 (1.49–3.37); 2.19 (1.44–3.33).
 
 ## Defects noticed
 
