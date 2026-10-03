@@ -36,8 +36,19 @@ description: |
 
   **A puzzle.** At each of the 30 and 60 mph limits, a smaller share of Northern Ireland's
   collisions were fatal than Great Britain's: 0.50% against 0.87%, and 2.2% against 3.8%.
-  [inference] Whether that reflects safer roads, or more slight collisions being reported, is
-  [open]. The guides were not compared on that. [verified] Source: the catalog entry's defects.
+  [inference] The shortfall is not in deaths alone. With each GB limit's severity mix applied
+  to Northern Ireland's collisions, it would have had 523 fatal, 6,175 serious and 17,943
+  slight. It recorded 280, 3,803 and 20,563. [verified] Source: the catalog entry's
+  standardised table. So fatal collisions were 0.54 and serious ones 0.62 of the expected,
+  and slight ones 1.15. [inference] Fatal and serious fall short together, and fatal as a share
+  of the two is close: 6.9% against 7.8% expected. [verified] That is the pattern of more
+  collisions sorted as slight, whether by more slight ones being reported or by a stricter
+  line for "serious". [inference] Deaths fall short only a little more than serious
+  injuries, so less deadly roads can add at most a small part. [inference] GB's own serious counts are raised in the
+  60% of collisions under injury-based reporting, which widens the serious gap.
+  [inference] Which of reporting, classification or real severity carries it is still
+  [open], but it is a gap in the whole severity mix, not in deaths. The guides were not
+  compared on that. [verified] Source: the catalog entry's defects.
   Cycle infrastructure guidance, [LTN 1/20](../../catalog/dft-2020-ltn-1-20-cycle-infrastructure-design.md), covers Northern Ireland with England, not with
   Scotland or Wales. [verified] Source: §1.2.1–1.3.1.
 properties:
