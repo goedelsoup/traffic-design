@@ -23,7 +23,22 @@ description: |
   Darkness and low flow are shared with weekday nights, so they cannot by themselves explain a
   ratio nearly twice as high. [inference] The likelier differences lie in who drives and in
   what state, such as after drinking or without sleep, and in speed on empty roads. [inference]
-  These data cannot separate those causes. [open] The ratio also mixes pedestrian and cyclist
+  **Who was involved.** The drivers in these collisions are not younger or more often male at
+  weekends than on weekday nights. Aged 17–24 was 28.6% against 27.2%, male 83.4% against
+  84.1%, and within 5 km of home 46.0% against 43.8%. [verified] Both nights differ sharply
+  from the weekday peaks, where 14.5% were aged 17–24 and 65.8% male. [verified] Source: the
+  catalog entry's second table. So the young male driver marks night, not the weekend, among
+  those who crash. [inference] What does differ is pedestrians and taxis. A pedestrian was a
+  casualty in 16.9% of weekend small-hours collisions against 11.3% on weekday nights, and
+  taxis were 5.8% of vehicles against 3.2%. [verified] That fits the
+  [late-night footfall](weekend-late-night-footfall.yml) leaving bars and clubs. [inference]
+  Pedestrians do not explain the excess alone. Motor-only collisions, set against the same
+  traffic expectation, give 2.48 at weekends against 1.36 on weekday nights. [verified] So
+  most of the weekend excess is between motor vehicles, by drivers of the same age and sex
+  as on weekday nights. [inference] That narrows the cause to state and behaviour, such as
+  drink, fatigue or speed. Those are not recorded in the open files. [inference] Those crash shares cannot give each group's risk per mile
+  without the mix of drivers in traffic. [inference] Which of the remaining causes carries
+  the excess stays [open]. The ratio also mixes pedestrian and cyclist
   collisions with a motor-only traffic index, so it is an indicator of risk, not a rate per
   kilometre. [inference]
 properties: {}
