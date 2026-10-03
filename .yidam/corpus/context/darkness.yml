@@ -42,8 +42,18 @@ description: |
   motor-vehicle crashes. [verified] Source:
   [Carey & Sarma 2017](../../catalog/carey-sarma-2017-dst-review.md) Results, reporting
   Sullivan and Flannagan. So darkness weighs on pedestrians far more than on drivers.
-  [inference] The primary study was not read, and whether lit and unlit roads differ in that
-  ratio is [open].
+  [inference] The primary study was not read.
+  British data give the same contrast on lit roads. In the weekday 17:00 hour, pedestrian
+  casualties rose 1.78 times relative to hours that kept their light (about 1.52–2.09) on 20
+  and 30 mph roads, where 86% of the pedestrian collisions coded dark were coded lights lit.
+  All collisions there rose 1.42 times. On roads of 40 mph and over, where only half were
+  lit, pedestrians rose 2.22 times (about 1.23–4.02) on 21 and then 48 casualties.
+  [verified] Source:
+  [STATS19 clock-change reading](../../catalog/dft-stats19-2021-2025-clock-change-pedestrians.md).
+  So street lighting does not remove the extra weight of darkness on pedestrians. [inference]
+  Whether unlit roads add more cannot be told from these counts: the intervals overlap, and
+  speed limit stands in only roughly for lighting. [inference] So a difference between lit and
+  unlit roads is still [open].
   Daylight has its own visibility hazard near sunrise and sunset. In Taiwan, pedestrians in
   daytime crashes classed as glare-related died more often than those in other daytime crashes
   (2.46% against 1.83%). [verified] Source: [Ma et al. 2019](../../catalog/ma-2019.md)
@@ -88,6 +98,8 @@ links:
   - target: ../../catalog/ma-2019.md
     relationship: cites
   - target: ../../catalog/carey-sarma-2017-dst-review.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-clock-change-pedestrians.md
     relationship: cites
   - target: ../../catalog/hwang-2018-headlight-glare-cataract.md
     relationship: cites
