@@ -29,6 +29,11 @@ description: |
   [inference] Whether the 15 and 20 km/h
   values are one constant measured on different roads, or vary with the driving population,
   is [open].
+  In the model they vary. In the 157 runs of the IDM on Sugiyama's ring where a wave formed,
+  which differ only in driver parameters, it moved upstream at 11.7–26.4 km/h. [verified] Source: the refit block of `.yidam/computed/idm-ring.yml`; see
+  [the IDM](../model/intelligent-driver-model.yml). So the model does not force one wave
+  speed; drivers who keep shorter headways or brake harder give a faster wave. [inference]
+  Whether real drivers' wave speed varies the same way is still [open].
   A drone study on a Milan urban freeway, co-authored by Treiber, read lower speeds from its
   trajectories: about 4.3 m/s in dense traffic, about 4 m/s in full stop-and-go, and about
   4.6 m/s from the flow-density plot. [verified] Source:
@@ -58,6 +63,8 @@ properties:
   scale: macroscopic
   medium: vehicular
 links:
+  - target: ../model/intelligent-driver-model.yml
+    relationship: related-to
   - target: ../behavior/car-following.yml
     relationship: emerges-from
   - target: ../../catalog/sugiyama-2008.md
