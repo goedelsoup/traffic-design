@@ -1,0 +1,9 @@
+format_version: 1
+phase: area-wide-limit-second-year
+type: Investigation
+input:
+  commit: ef11d14263c974a213e52098c9d0896a1860dc99
+  manifest_sha256: fd83b96d530baf4f7d35b51705f10645db69e969ebf9448f72a7da1ab800be67
+  config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
+  kuten: inquiry
+  kuten_revision: 2
