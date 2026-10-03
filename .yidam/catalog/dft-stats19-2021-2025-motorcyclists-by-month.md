@@ -1,6 +1,6 @@
 ---
 name: "Department for Transport — road safety open data (STATS19), 2021–2025, motorcyclist casualties by month, urban or rural"
-description: "Police-recorded motorcyclist casualties in Great Britain, 2021–2025, by calendar month of the collision and by urban or rural area, with those killed, and car occupant casualties for comparison."
+description: "Police-recorded motorcyclist casualties in Great Britain, 2021–2025, by calendar month of the collision and by urban or rural area, with those killed, and car occupant casualties for comparison; summer against winter rider deaths standardised for area, speed limit, engine size, rider age and single-vehicle collisions."
 type: dataset
 obtained: true
 retrieved: 2026-10-01
@@ -12,6 +12,9 @@ location:
   - kind: url
     value: https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-casualty-last-5-years.csv
     description: casualty file, last 5 years, as read
+  - kind: url
+    value: https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-vehicle-last-5-years.csv
+    description: vehicle file, last 5 years, read for the riders' vehicle type and age band
   - kind: url
     value: https://assets.publishing.service.gov.uk/media/6ab2a71d997a4b2950cced58/dft-road-casualty-statistics-road-safety-open-dataset-data-guide-2025.xlsx
     description: open dataset data guide 2025 (code lists), as read
@@ -60,6 +63,36 @@ passenger" and 23 "Electric motorcycle rider or passenger" (the guide also gives
 
 The "all" column includes a few casualties whose collision was not coded urban or rural.
 
+## Summer against winter, riders
+
+A later reading took motorcyclist riders only (`casualty_class` 1 "Driver or rider"), joined by
+`collision_index` and `vehicle_reference` to the vehicle file's `vehicle_type` (5 "Motorcycle
+over 500cc") and `age_band_of_driver` (8 "46 - 55" to 11 "Over 75" counted as 46 and over),
+and to the collision's `speed_limit` and `number_of_vehicles`. Summer is June to August,
+winter December to February.
+
+| Riders | Winter: killed / casualties | Summer: killed / casualties |
+|---|---:|---:|
+| All riders | 174 / 14,110 (1.23%) | 667 / 23,325 (2.86%) |
+| On a motorcycle over 500cc | 84 / 2,477 | 472 / 7,654 |
+| Aged 46 and over | 48 / 2,406 | 290 / 6,059 |
+| Rural, 60 mph, over 500cc | 31 / 399 (7.77%) | 237 / 2,449 (9.68%) |
+
+All motorcyclist casualties, riders and passengers, were rural in 3,142 of 14,443 in winter
+(21.8%) and 9,108 of 24,223 in summer (37.6%).
+
+The reader computed expected summer rider deaths at winter death shares within strata, adding
+one factor at a time. Observed summer deaths are 667 throughout.
+
+| Strata | Expected | Observed / expected | Mantel–Haenszel odds ratio |
+|---|---:|---:|---:|
+| None | 287.6 | 2.32 | 2.36 |
+| Urban or rural | 399.1 | 1.67 | 1.73 |
+| + speed limit up to 40 or 50 and over | 414.6 | 1.61 | 1.64 |
+| + over 500cc or not | 492.8 | 1.35 | 1.41 |
+| + rider 46 and over or not | 488.4 | 1.37 | 1.41 |
+| + single vehicle or not | 498.1 | 1.34 | 1.40 |
+
 ## Defects noticed
 
 - **No exposure here.** These are counts. Any rate needs traffic from elsewhere, such as the
@@ -68,6 +101,9 @@ The "all" column includes a few casualties whose collision was not coded urban o
   the same boundaries.
 - **Month only.** Weather, daylight and holidays all vary with the month and are not
   separated here.
-- **Riders and passengers together.** The motorcyclist codes include pillion passengers.
+- **Riders and passengers together.** The motorcyclist codes include pillion passengers. The
+  summer-and-winter section uses riders only.
+- **Death given a casualty.** The standardised comparison is of the share of injured riders
+  who died, not of deaths per mile ridden.
 - **Reporting.** Injury collisions not reported to the police are missing, and single-vehicle
   motorcycle falls may be reported less often than collisions with another vehicle.
