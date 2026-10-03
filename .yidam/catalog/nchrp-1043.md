@@ -1,6 +1,6 @@
 ---
 name: NCHRP Research Report 1043 — Guide for Roundabouts (2023)
-description: "The current US roundabout guide, superseding NCHRP Report 672; Chapter 7 (conflict points, crash types, conversion CMFs), Chapter 8 §8.2–8.3, 8.6.2 and 8.7 (operations), Chapter 9 §9.2–9.4 (speed targets, fastest paths), Exhibit 2.2, §2.4.2 and §12.2.1 read."
+description: "The current US roundabout guide, superseding NCHRP Report 672; Chapter 7 (conflict points, crash types, conversion CMFs), Chapter 8 §8.2–8.3, 8.6.2 and 8.7 (operations, with Exhibit 8.9 read off), Chapter 9 §9.2–9.4 (speed targets, fastest paths), Exhibit 2.2, §2.4.2 and §12.2.1 read."
 type: report
 obtained: true
 retrieved: 2026-09-30
@@ -158,6 +158,17 @@ PMC PDF route returned an HTML challenge page, as for Jacobsen 2003, and neither
 - **The HCM method** (§8.7, pp.8-16 to 8-17).
   - It "is based on a 2015 FHWA-sponsored update of the original NCHRP Report 572 study".
   - "This Guide presents an overview of the HCM method but not the formulas".
+  - "the HCM employs simple empirical regression models to reflect the capacity of
+    roundabouts with up to two lanes, as shown in Exhibit 8.9." (p.8-16)
+  - Exhibit 8.9, "HCM capacities of single-lane and multilane entries", "SOURCE: HCM (1)",
+    where (1) is the HCM 7th edition, 2022. Four curves against "Conflicting Flow Rate
+    (veh/hr)", with capacity in "veh/hr": one entry lane against one conflicting lane; one-lane
+    entry or right lane of two-lane entry against two conflicting lanes; left lane of two-lane
+    entry against two conflicting lanes; either lane of two-lane entry against one conflicting
+    lane. No equations are printed. Read from the page rendered at 300 dpi against the
+    gridlines. One lane against one: about 1,375 at zero conflicting flow, 840 at 500, 500 at
+    1,000 and 330 at 1,400. One-lane or right lane against two: about 1,420, 910, 605 and
+    430. The other two curves cross and overlap these and were not read.
   - The HCM's scope limitations include "Priority reversal under extremely high flows" and "High
     pedestrian or bicyclist activity levels", and "Flared entry lanes, such as an entry that
     widens from one approach lane to two entry lanes over a short distance".
