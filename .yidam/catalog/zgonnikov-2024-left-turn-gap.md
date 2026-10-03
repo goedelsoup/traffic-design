@@ -20,6 +20,9 @@ location:
   - kind: url
     value: https://osf.io/download/5nksg/
     description: the authors' OSF release, Supplementary Information PDF, as read
+  - kind: url
+    value: https://osf.io/download/n5uwh/
+    description: the authors' OSF project (GitHub add-on), data_and_model_analysis/02_stats.ipynb, the R notebook behind Tables 2 and 3, with its saved outputs, as read
 ---
 
 A. Zgonnikov, D. Abbink and G. Markkula, "Should I Stay or Should I Go? Cognitive Modeling of
@@ -63,13 +66,31 @@ Crossref.
 - **Supplementary Information** (p. 4): Table 1, "Model parameters fitted to individual
   participants and group-averaged data ("all")". The "all" row: α 1.14, β 0.04, θcrit 9.89,
   b0 0.90, k 0.29, τ 4.15, µND 0.37, σND 0.06. Across the 16 participants β runs 0.01–0.19.
+- **Analysis notebook** (OSF, 02_stats.ipynb; code cells, no page numbers). The data loader
+  standardises every predictor: "data$tta_condition <- scale(data$tta_condition)",
+  "data$d_condition <- scale(data$d_condition)", "data$RT <- scale(data$RT)". The decision
+  model is "glmer(decision ~ tta_condition + d_condition + (d_condition + tta_condition |
+  subj_id), data, family = binomial)", with Stay as reference. Its saved output: "Number of
+  obs: 1879"; "tta_condition 1.0445 0.1141 9.153"; "d_condition 1.3984 0.1492 9.371";
+  intercept −0.2827. The RT model is fitted to go decisions only, with a random intercept
+  ("Model with rnd2 fails to converge"): "Number of obs: 883"; intercept "-0.628820";
+  "tta_condition 0.020211 0.005071 ... 3.986"; "d_condition -0.008337 0.005414 ... -1.540
+  0.124". RT is scaled over all trials, stay decisions included, before the go rows are
+  selected.
+- **Recomputed scales** (from measures.csv, 1,878 rows): TTA mean 4.996 s, SD 0.8174 s;
+  distance mean 119.95 m, SD 24.51 m; RT over all rows mean 1.545 s, SD 1.562 s; go-decision
+  RT mean 0.540 s (882 rows).
 
 **Defects noticed:**
 - Sixteen young drivers in a fixed-base simulator. Each faced one oncoming car that appeared
   suddenly while they were stopped; real gaps arrive in a stream that drivers can watch.
-- The coding of the condition variables in Tables 2 and 3 is not stated, so the estimates
-  cannot be turned into odds per second or per metre. The RT intercept of −0.63 suggests a
-  transformed or centred scale that the text does not give.
+- The paper does not state the coding of the condition variables in Tables 2 and 3. The
+  analysis notebook shows they were z-scored, which the paper's −0.63 RT intercept had hinted
+  at. The −0.63 is the go-only mean on a scale centred over all trials.
+- The notebook's saved RT output (t = 3.986 for TTA; t = −1.540, p = 0.124 for distance) is
+  not the paper's Table 3 as quoted in its text (t = 4.7; t = −1.4, p = 0.16). The decision
+  output matches (z = 9.153 and 9.371 against 9.1 and 9.4). The notebook also reports 1,879
+  decision rows and 883 go rows, one more of each than the released file.
 - The go probability for each condition appears in the paper only in Figure 5. It was later
   computed from the released data instead.
 - The is_collision column in the released data is not described in the paper or the SI.
