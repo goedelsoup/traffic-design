@@ -30,7 +30,18 @@ description: |
   For a design check this means a footway count should be taken at the hour the street's
   function sets: midday or Saturday afternoon on a shopping street, the evening commute in an
   office district. [inference] How far a count at the wrong hour falls short is not given,
-  since the paper tabulates only maxima and means. [open]
+  since the paper tabulates only maxima and means. [verified]
+  Melbourne's 2025 counts give one answer for two kinds of site. On the shopping mall's
+  weekdays, an 8:00 count reaches about a sixth of the 13:00 peak, while 12:00 and 17:00 reach
+  0.94 and 0.92. At the commuter station, a 12:00 count reaches 0.43 of the 8:00 peak, and on
+  some days only about a third. A weekday count at the mall misses its weekend peak hour by
+  about 14%. [inference] Source:
+  [Melbourne Pedestrian Counting System, 2025 extract](../../catalog/melbourne-pedestrian-counting-system-2025.md),
+  hour against the peak hour. So the cost of the wrong hour runs from a few percent to more
+  than half, and is largest when a commuter-peak street is counted at midday or a shopping
+  street in the morning commute. [inference] A 17:00 count came within about 10% of the peak
+  at both sites, but that rests on two sensors in one city. [inference] How far it carries to
+  British high streets is [open].
   The Saturday walking peak meets a car peak. British motor traffic on Saturday peaked at
   12:00–13:00 in 2025, with cars and taxis at 198.1 on an index where Tuesday's evening peak
   was 213.7. [verified] Source:
