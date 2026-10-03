@@ -11,9 +11,13 @@ properties:
     per second gives about 526 s, or roughly 9 minutes. [inference] On a stair the specific
     flow is lower than the level-bottleneck value used here, so this is an optimistic lower
     bound. [inference] If the SFPE stair relation's peak of about 1.2 is read as persons per
-    metre of width per second, the same load takes about 833 s, or 14 minutes. [inference] That
-    unit is not stated in the source held, so this figure is [open]. Source:
-    [NIST TN 1839](../../catalog/nist-tn-1839.md) p.75. Time for the first arrivals to reach the
+    metre of width per second, the same load takes about 833 s, or 14 minutes. [inference] The
+    report restates that form as "the flow per unit stair width", and its speed relation is
+    in m/s, so the reading holds by dimensions though no unit is printed. [inference] Source:
+    [NIST TN 1839](../../catalog/nist-tn-1839.md) pp.34, 75, 97. Effective width is usable
+    width less "a certain distance" each side; the only boundary the report gives is 0.15 m
+    at stair side-walls, from a model description. [verified] Source: pp.34, 111. So 2 m
+    effective is roughly 2.3 m of clear stair between walls. [inference] Time for the first arrivals to reach the
     stair, and for stragglers, comes on top of this. In NIST's stairs, the first and last 5 % of
     evacuees each took about a fifth of the stair's total evacuation time. [verified] Table 10.
     On an everyday station stair, observed density times speed reached only about 0.8 per metre
