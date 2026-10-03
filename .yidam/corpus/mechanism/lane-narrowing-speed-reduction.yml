@@ -44,9 +44,15 @@ description: |
   So where narrowing is only visual on an urban street, no study read finds a speed fall,
   while narrowing bounded by something a driver feels does slow traffic. [inference] That
   pattern fits the pathway's step through steering corrections and perceived risk, which a
-  painted or coloured edge that costs nothing to cross may not engage. [inference] Whether a
-  narrower lane with a kerb or other hard edge, rather than a rumble strip, slows urban traffic
-  is not tested in the sources read. [open] It is a central point of dispute between the
+  painted or coloured edge that costs nothing to cross may not engage. [inference]
+  A kerb alone does not show that effect in cross-section. Across 78 US sites, "Roadways with
+  curb and gutter had speeds across the entire range seen on roadways with shoulders (25 to
+  almost 60 mph). There is no evidence that the presence of curb and gutter results in lower
+  speeds for a facility." [verified] Source: [NCHRP 504](../../catalog/nchrp-504.md) Table 13,
+  plot 13.10, p.33. The plot does not give the kerbed lanes' widths, and the sites differed in
+  much else. [verified] So a hard edge alone is not shown to slow traffic, and whether a
+  narrower lane bounded by a kerb slows urban traffic is still not tested in the sources read.
+  [open] It is a central point of dispute between the
   capacity-oriented and the self-explaining-street traditions, and the corpus holds the
   mechanism open.
 properties:
