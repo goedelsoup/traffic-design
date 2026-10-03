@@ -119,7 +119,9 @@ Expected for Northern Ireland at each subset's shares by limit, by this catalog'
 | GB severity-based only | 483 / 5,021 / 19,137 | 0.58 / 0.76 / 1.07 | 8.8% |
 | GB injury-based only | 545 / 6,792 / 17,304 | 0.51 / 0.56 / 1.19 | 7.4% |
 
-Northern Ireland recorded 6.9%. The two GB subsets are different forces and, by 2025, mostly
+Northern Ireland recorded 6.9%. Its own mix, fatal / serious / slight: 30 mph 62 / 1,549 /
+10,683 (0.50% / 12.60% / 86.90%); 60 mph 182 / 1,755 / 6,445 (2.17% / 20.94% / 76.89%).
+The two GB subsets are different forces and, by 2025, mostly
 different years; which forces report which way was not read.
 
 ## Defects noticed
