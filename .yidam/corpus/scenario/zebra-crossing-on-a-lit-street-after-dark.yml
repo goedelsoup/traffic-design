@@ -30,8 +30,20 @@ properties:
     [inference]
     Unlit darkness is worse but rare. Of Zebra casualties in darkness, 111 were where lights
     were unlit or absent, and 45 of them (40.5%) were killed or seriously injured. [verified]
-    Source: the same tally. The count is too small to separate from the speed mix of unlit
-    sites, so the effect of lighting at a Zebra is [open].
+    Source: the same tally. The excess is not the speed mix. Within the same speed limit and
+    urban or rural area, unlit Zebra casualties had 1.66 times the odds of being killed or
+    seriously injured (95% interval 1.12–2.45), and 1.59 (1.07–2.37) with pedestrian age
+    band added. [verified] Source: the catalog entry's unlit-against-lit table, by its own
+    arithmetic. Most unlit cases are on urban 20 and 30 mph roads: 16 of 35 and 25 of 70
+    were killed or seriously injured, against 194 of 797 and 386 of 1,236 where lit.
+    [verified] At light crossings the same comparison gives 1.24 (0.82–1.86), which does not
+    separate from no effect. [verified] So at a Zebra, an injury in an unlit street is more
+    often serious than one in a lit street on a road of the same limit. [inference] That
+    fits a driver seeing the pedestrian later and braking less before impact. [inference]
+    Unlit streets may differ in other ways the record does not hold, such as traffic speed
+    within the limit, road layout or beacons. The causal effect of street lighting at a
+    Zebra therefore stays [open], narrowed: the association survives speed limit, area and
+    age.
     The same street with a signalled light crossing would not be safer by this measure. At
     light crossings, 32.0% of pedestrian casualties were killed or seriously injured by day
     and 42.3% in lit darkness. [verified] Source: the same tally. Light crossings are more
