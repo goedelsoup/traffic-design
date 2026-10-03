@@ -36,7 +36,19 @@ description: |
   a driver-population factor below 1 where many drivers are recreational; see the
   [freeway weekday PM peak](freeway-weekday-pm-peak.yml). Whether August motorway traffic in
   Great Britain has enough unfamiliar drivers to warrant that factor is [open]: no source read
-  counts them.
+  counts them in traffic.
+  Drivers in injury collisions give a proxy. Among car drivers in motorway collisions, the
+  share on personal business or leisure was 41.0% in August against 35.0% in other months,
+  the highest of the year. The share over 100 km from home was 16.2% against 14.1%, within
+  the spread of other months. [verified] On rural roads off the motorway, the share over 100 km
+  from home rose to 8.4% in August against 5.3%, again the year's highest. [verified] Source:
+  [STATS19 collisions by hour, car drivers by month](../../catalog/dft-stats19-2021-2025-collisions-per-traffic-by-hour.md).
+  So in August the motorway carries more leisure trips but not clearly more drivers far from
+  home, since many motorway drivers are far from home in any month. [inference] The
+  far-from-home holiday driver shows up more on rural roads. [inference] These are drivers who
+  crashed, not drivers in traffic, and distance from home is not the same as not knowing the
+  road. [inference] Distance is known only for 2024–2025, and purpose for about a third of motorway car
+  drivers. [verified]
 
   **Limits.** The indices are daily averages for a whole month. [verified] Source: TRA0305
   note 7. They say nothing about the peak hour or the weekend; holiday traffic may be
@@ -47,6 +59,8 @@ description: |
 properties:
   period: daily
 links:
+  - target: ../../catalog/dft-stats19-2021-2025-collisions-per-traffic-by-hour.md
+    relationship: cites
   - target: ../road-user-type/driver.yml
     relationship: composed-of
     claim_tag: inference

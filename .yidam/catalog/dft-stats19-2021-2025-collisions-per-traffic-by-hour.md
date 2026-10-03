@@ -1,6 +1,6 @@
 ---
 name: "Department for Transport — STATS19 collisions 2021–2025 by hour of the week, set against TRA0307 traffic indices"
-description: "Police-recorded personal injury collisions in Great Britain, 2021–2025, counted by year, day of week and hour, divided among hours in proportion to each year's TRA0307 traffic index to give collisions per unit of motor traffic relative to the average hour; a derived tally."
+description: "Police-recorded personal injury collisions in Great Britain, 2021–2025, counted by year, day of week and hour, divided among hours in proportion to each year's TRA0307 traffic index to give collisions per unit of motor traffic relative to the average hour; with crash-involved car drivers' distance from home and journey purpose by month and road type; a derived tally."
 type: dataset
 obtained: true
 retrieved: 2026-10-01
@@ -76,6 +76,28 @@ Against the expected counts in the first table, motor-only collisions give 9,454
 2.48 at weekends and 9,959 / 7,306 = 1.36 on weekday nights; pedestrian collisions 0.54 and
 0.19. These reuse the all-collision expectation, so they compare the two nights; they are
 not ratios to the average hour by type.
+
+## Car drivers by month
+
+A further reading took car drivers (`vehicle_type` 9 "Car") in every collision, by the month
+of the collision's `date`, on motorways (`first_road_class` 1 "Motorway") and on rural roads
+(`urban_or_rural_area` 2) other than motorways. `driver_distance_banding` is filled only for
+2024 and 2025 (codes 1–5); for 2021–2023 every row is −1. Bands 4 "between 20.001 and 100km"
+and 5 "over 100km of drivers home postcode". Purpose shares are of codes 1, 2, 7, 8 and 9,
+leaving out 6 "Not known or not requested".
+
+| Car drivers | August | Other months |
+|---|---:|---:|
+| Motorway, over 100 km from home (2024–2025) | 126 / 776 (16.2%) | 1,103 / 7,797 (14.1%) |
+| Motorway, over 20 km from home (2024–2025) | 60.8% | 56.7% |
+| Motorway, personal business or leisure (2021–2025) | 305 / 743 (41.0%) | 2,745 / 7,841 (35.0%) |
+| Rural non-motorway, over 100 km from home (2024–2025) | 534 / 6,358 (8.4%) | 3,417 / 64,848 (5.3%) |
+| Rural non-motorway, over 20 km from home (2024–2025) | 30.6% | 23.9% |
+
+By month, the motorway leisure share ran from 30.4% in January to 41.0% in August, the
+highest; October was 37.0%. Motorway drivers over 100 km from home ranged from 11.8% (March)
+to 16.6% (May); October 15.7%. On rural non-motorway roads the share over 100 km from home
+rose from 3.6% in January to 8.4% in August, the highest, and 5.9% in September.
 
 ## Defects noticed
 
