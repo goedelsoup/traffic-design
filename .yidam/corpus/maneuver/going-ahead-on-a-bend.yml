@@ -48,8 +48,20 @@ description: |
   right-hand bends it was 1,039 of 1,897 (55%). [verified] So on the left-hand bend, where the
   outside is the opposing lane, a rider's crash more often involved another vehicle.
   [inference] Of motorcycles on left-hand bends, 146 were in fatal collisions (6.8%), against
-  2.6% elsewhere. [inference] Whether riders run wide over the centre line, or oncoming
-  drivers cut the corner, the data do not say. [open] See
+  2.6% elsewhere. [inference]
+
+  **Who crossed the line, as far as skids show.** In head-on pairs, travelling in opposite
+  directions with one vehicle on each kind of bend, a rider on the left-hand bend met a car on
+  the right-hand bend 185 times. The reverse happened 50 times. [verified] Car against other
+  vehicles was 295 to 231. [verified] So the excess is in riders on the left-hand bend.
+  [inference] Of the 185, the rider alone skidded in 61 and the car driver alone in 8.
+  [verified] Between two cars the left-hand bend car alone skidded 154 times, the other 67.
+  [verified] So even between cars, the vehicle with the opposing lane on its outside loses
+  grip or brakes hard more often. That fits running wide being common. [inference] But riders
+  skid more on either bend: 38.4% on the left-hand bend and 24.0% on the right-hand one.
+  [verified] A rider braking hard for a car cutting the corner would also skid. [inference]
+  Whether riders run wide over the centre line, or oncoming drivers cut the corner, the data
+  still do not say. No field records which vehicle crossed. [open] See
   [motorcyclist](../road-user-type/motorcyclist.yml).
 
   **Conditions.** Wet or damp surfaces were recorded for 30.9% and 32.1% of bend vehicles,

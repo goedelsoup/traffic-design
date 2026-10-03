@@ -394,7 +394,7 @@ Sorted by: kind, then alphabetically.
 | [far-side-turn-across-oncoming.yml](maneuver/far-side-turn-across-oncoming.yml) | maneuver | Far-side turn across oncoming traffic | 6 | 11v / 13i / 1o | 1v / 1i / 0o | 76 |
 | [filtering-past-stationary-traffic.yml](maneuver/filtering-past-stationary-traffic.yml) | maneuver | Filtering past stationary traffic | 12 | 16v / 9i / 2o | 2v / 3i / 0o | 93 |
 | [freeway-lane-change.yml](maneuver/freeway-lane-change.yml) | maneuver | Freeway lane change | 9 | 11v / 6i / 2o | 2v / 1i / 0o | 70 |
-| [going-ahead-on-a-bend.yml](maneuver/going-ahead-on-a-bend.yml) | maneuver | Going ahead on a bend | 10 | 13v / 18i / 3o | 0v / 2i / 0o | 89 |
+| [going-ahead-on-a-bend.yml](maneuver/going-ahead-on-a-bend.yml) | maneuver | Going ahead on a bend | 10 | 18v / 21i / 3o | 0v / 2i / 0o | 101 |
 | [late-merge-at-lane-closure.yml](maneuver/late-merge-at-lane-closure.yml) | maneuver | Late merge (zipper merge) at a lane closure | 10 | 18v / 9i / 1o | 2v / 6i / 0o | 92 |
 | [motorway-exit-diverge.yml](maneuver/motorway-exit-diverge.yml) | maneuver | Motorway exit diverge | 8 | 13v / 6i / 3o | 3v / 3i / 0o | 71 |
 | [moving-off-from-rest.yml](maneuver/moving-off-from-rest.yml) | maneuver | Moving off from rest | 13 | 10v / 13i / 2o | 1v / 1i / 0o | 77 |

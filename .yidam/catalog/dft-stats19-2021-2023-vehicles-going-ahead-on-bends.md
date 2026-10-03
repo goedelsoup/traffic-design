@@ -1,6 +1,6 @@
 ---
 name: "Department for Transport — road safety open data (STATS19), collision and vehicle files 2021–2023, vehicles going ahead on a left-hand or right-hand bend"
-description: "Police-recorded personal injury collisions in Great Britain, 2021–2023: every vehicle coded as going ahead on a left-hand bend, on a right-hand bend, or going ahead otherwise; collision severity, single-vehicle share, side the vehicle left the carriageway, front-to-front impacts, skidding, motorcycles, road, light and surface; and, from 2021–2025, overturning of cars and vans that left the carriageway, by object struck."
+description: "Police-recorded personal injury collisions in Great Britain, 2021–2023: every vehicle coded as going ahead on a left-hand bend, on a right-hand bend, or going ahead otherwise; collision severity, single-vehicle share, side the vehicle left the carriageway, front-to-front impacts, skidding, motorcycles, road, light and surface; head-on pairs on opposite bends and which vehicle skidded; and, from 2021–2025, overturning of cars and vans that left the carriageway, by object struck."
 type: dataset
 obtained: true
 retrieved: 2026-10-01
@@ -92,6 +92,29 @@ Each row is a vehicle; collision-level fields are those of its collision.
 | Both vehicles' first impact at the front | 3,482 | 3,608 | 36,496 |
 | — fatal / serious / slight | 185 / 1,237 / 2,060 | 160 / 1,246 / 2,202 | 990 / 10,013 / 25,493 |
 
+## Head-on pairs on bends, who skidded, 2021–2023
+
+A later reading (2026-10-03) took two-vehicle collisions in 2021–2023 in which one vehicle
+was coded going ahead on a left-hand bend (16), the other on a right-hand bend (17), and both
+were first struck at the front (`first_point_of_impact` 1). It added each vehicle's
+`vehicle_direction_from` and `vehicle_direction_to` (1 "North" to 8 "North West"; 0
+"Parked", 9 unknown and −1 left out) and kept pairs in which the left-hand bend vehicle came
+from within one compass point of where the other was going, that is, travelling in opposite
+directions. Skidded here is `skidding_and_overturning` 1 or 2; "other" is any vehicle that is
+neither a car (9) nor a motorcycle.
+
+| Left-hand bend / right-hand bend | Pairs | Left-hand vehicle skidded | Right-hand vehicle skidded | Only left skidded / only right / both / neither |
+|---|---:|---:|---:|---|
+| Car / car | 1,280 | 230 (18.0%) | 143 (11.2%) | 154 / 67 / 76 / 983 |
+| Motorcycle / car | 185 | 71 (38.4%) | 18 (9.7%) | 61 / 8 / 10 / 106 |
+| Car / motorcycle | 50 | 4 (8.0%) | 12 (24.0%) | 3 / 11 / 1 / 35 |
+| Car / other | 295 | | | 35 / 20 / 17 / 223 |
+| Other / car | 231 | | | 29 / 15 / 13 / 174 |
+
+Code 5 "Overturned" without a skid: riders on the left-hand bend 11 of 185, on the
+right-hand bend 1 of 50. Before the direction check there were 197 motorcycle / car pairs
+and 55 car / motorcycle pairs; 1,378 car / car.
+
 ## Run-offs and overturning, 2021–2025
 
 A later reading (2026-10-03) went beyond the bend subset. It took every car, taxi or van
@@ -128,4 +151,6 @@ hit nothing at 50–70 mph.
   that were not head-on, and the opposing vehicle's direction is not checked.
 - **No roadside record.** Nothing records the ground, slope or width beside the road, so
   "hit nothing" may be open grass, a verge or an embankment.
+- **Skidding is not position.** Nothing records which vehicle crossed the centre line. A
+  skid marks hard braking or lost grip, which either driver may show whoever crossed.
 - **Only three years.** 2024 and 2025 cannot be split by bend side with this field.
