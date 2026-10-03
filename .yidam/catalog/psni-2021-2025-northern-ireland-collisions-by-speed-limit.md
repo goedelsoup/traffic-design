@@ -100,6 +100,28 @@ collisions at 20–70 mph, by this catalog's arithmetic, gives 523 fatal, 6,175 
 and 182 / 322.0 = 0.57 at 60 mph. Fatal as a share of fatal and serious is 7.8% expected and
 6.9% recorded.
 
+### By GB reporting system
+
+A further reading split the GB collisions by `collision_injury_based` before standardising.
+GB collisions by year, severity-based (0) / injury-based (1): 2021 50,929 / 50,158; 2022
+50,275 / 55,729; 2023 48,241 / 56,017; 2024 41,630 / 59,297; 2025 13,677 / 87,848.
+
+| GB collisions | 30 mph: fatal / serious / slight | 60 mph: fatal / serious / slight |
+|---|---|---|
+| Severity-based (0) | 0.71% / 17.15% / 82.14% of 97,381 | 3.58% / 25.52% / 70.91% of 20,411 |
+| Injury-based (1) | 0.96% / 24.43% / 74.61% of 169,944 | 3.97% / 33.13% / 62.90% of 42,292 |
+
+Expected for Northern Ireland at each subset's shares by limit, by this catalog's arithmetic:
+
+| Standard | Expected fatal / serious / slight | NI recorded over expected | Fatal share of fatal and serious |
+|---|---|---|---|
+| All GB | 523 / 6,175 / 17,943 | 0.54 / 0.62 / 1.15 | 7.8% |
+| GB severity-based only | 483 / 5,021 / 19,137 | 0.58 / 0.76 / 1.07 | 8.8% |
+| GB injury-based only | 545 / 6,792 / 17,304 | 0.51 / 0.56 / 1.19 | 7.4% |
+
+Northern Ireland recorded 6.9%. The two GB subsets are different forces and, by 2025, mostly
+different years; which forces report which way was not read.
+
 ## Defects noticed
 
 - **No exposure.** Neither source gives traffic or road length by speed limit, so these are
