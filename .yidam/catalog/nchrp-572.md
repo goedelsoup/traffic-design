@@ -1,6 +1,6 @@
 ---
 name: NCHRP Report 572 — Roundabouts in the United States
-description: "Rodegerdts et al. 2007, NCHRP Project 3-65; the 2003 US field study behind the HCM 2010 roundabout capacity model; summary and Chapter 4 (operational findings: model assessment, gap acceptance, parametric analysis, capacity model development) read, and the crash data of Chapters 2–3 (Tables 6, 7 and 13)."
+description: "Rodegerdts et al. 2007, NCHRP Project 3-65; the 2003 US field study behind the HCM 2010 roundabout capacity model; summary and Chapter 4 (operational findings: model assessment, gap acceptance, parametric analysis, capacity model development) read, and the crash data of Chapters 2–3 (Tables 6, 7 and 13) and the speed analysis of Chapter 5 (pp. 65–78)."
 type: report
 obtained: true
 retrieved: 2026-10-01
@@ -107,7 +107,44 @@ the field-data description in Chapter 2 (pp. 18–19).
   leg-year, the same as all legs, although Table 6 counts only 10 such crashes on single-lane
   legs against 177 on multilane ones. One of the two single-lane entries looks wrong.
 
-Not read: Chapters 3 (beyond Table 13), 5, 6 and 7 beyond the contents list, the delay-model section beyond its
+**Speed prediction, read 2026-10-03** (Chapter 5, pp. 65–78). The team compared speeds
+predicted from path radius with measured speeds at entry (V1), through-movement circulating
+(V2), exit (V3) and left-turn circulating (V4) points. Mean deviation is predicted minus
+measured, at sites with 15 or more observations.
+- **The relation tested** (p. 65). The FHWA guide's fitted curves, "V = 3.4415 R0.3861, for e
+  = +0.02" and "V = 3.4614 R0.3673, for e = −0.02" (Eqs. 5-2a, 5-2b), "with a coefficient of
+  determination exceeding 0.997" to the AASHTO V = √(15R(e + f)) relation.
+- **Left-turn circulating, V4** (pp. 66–67). 69 sites, 1,231 observations, 1,007 of them at 43
+  sites with 15 or more (Table 50). Table 51: against mean speed, mean deviation 2.1 mph and
+  RMSE 2.6; against the 85th percentile, 0.2 and 1.7 mph; against the 95th, −1.0 and 2.4. "the
+  current V4 method predicts 85th-percentile speeds remarkably well." "The V4 method is a
+  reasonable predictor of 85th-percentile speed" (p. 66).
+- **Through circulating, V2** (pp. 66–69). 58 sites, 990 observations (Table 52). The method
+  "generally overestimates 85th-percentile speeds by an average of 2 to 3 mph" (p. 66); Table
+  53 gives mean deviation 2.6 mph and RMSE 3.2. Drivers were "not cutting as straight a path as
+  the method suggests".
+- **Exit, V3 and V6** (pp. 69–74). 108 site-movements, 1,767 observations (Table 54). Radius
+  alone overpredicts: mean deviation 9.1 mph, RMSE 11.6 (Table 55; single lane 8.3 and 11.5,
+  multilane 12.0 and 13.7). Capping the exit speed by acceleration from the circulating speed
+  at 6.9 ft/s² cut this to 1.8 and 3.6 mph.
+- **Entry, V1 and V1L** (pp. 73–78). 124 site-movements, 1,503 observations (Table 57). "As can
+  be seen from the figures, the pattern is similar to that observed for exit speeds, with
+  considerable overestimation of 85th-percentile speeds" (p. 73). Table 58, radius alone: mean
+  deviation 9.1 mph and RMSE 11.0 at all sites; 6.6 and 8.6 at single-lane sites; 13.2 and
+  14.6 at multilane sites. Capping by deceleration to the predicted circulating speed at
+  4.2 ft/s² (Eq. 5-5): 2.0 and 3.8, 2.6 and 4.2, 1.5 and 4.0. "for most sites, entry speeds
+  appear to be governed by deceleration into an anticipated circulating speed rather than an
+  entry speed governed by entry path radius alone" (p. 76). Tangential entries "were
+  arbitrarily assigned an entry speed of 45 mph" (p. 73).
+- **Caution** (p. 77). "given the hesitancy currently exhibited by drivers under capacity
+  conditions, the observed entry speeds may increase over time after drivers acclimate
+  further. Therefore, the research team believes that an analyst should be cautious when using
+  deceleration as a limiting factor when establishing entry speeds for design."
+- **Conclusion** (p. 78). "Current speed prediction methods significantly overestimate entry
+  and exit speeds, particularly for entry paths and exit paths that are tangential or nearly
+  tangential."
+
+Not read: Chapters 3 (beyond Table 13), 5 (beyond the speed analysis), 6 and 7 beyond the contents list, the delay-model section beyond its
 summary, and the appendixes (doi 10.17226/21999). The number of queued minutes behind the
 single-lane regression is not stated in the pages read. Table 46 lists n for 18 single-lane
 entries.
