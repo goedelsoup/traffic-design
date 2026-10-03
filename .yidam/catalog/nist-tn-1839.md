@@ -104,8 +104,27 @@ Page numbers below are the printed page numbers.
   0–700, with "Bayesian Power Law y = 2.2 x^-0.32", Table 11's Model 2. This axis label is the
   only place found that gives Dexit's unit, metres.
 
-Not read: Chapter 2's literature review beyond the tables, Section 5.4's point-process model
-in detail, Appendices A–C, and the reference list's entry for [59].
+Not read: Chapter 2's literature review beyond the tables and §§2.2.2–2.2.3 (pp. 15–18),
+Section 5.4's point-process model in detail, Appendices A–C, and the reference list's entry
+for [59].
+- **Chapter 2, stair flows in earlier studies** (§§2.2.2–2.2.3, pp. 15–18, read 2026-10-03).
+  These are NIST's summaries of other studies, not its own data. Khisty, 21 unannounced
+  dormitory drills: "The maximum specific flow increased from 0.90 persons/m-s to 1.00
+  persons/m-s" from normal to emergency use (p. 15). Hostikka et al., a 7-storey office in
+  Finland: "Queues formed under two different scenarios", and "From video images, the flow
+  rates on the lower floors ranged from 0.80 persons/m-s to 0.83 persons/m-s" (p. 16). Pauls,
+  58 Canadian evacuations: "the optimum evacuation conditions (maximum flow) occurred when the
+  density was 2.0 p/m2 for which the speed was 0.5 m/s" (p. 16). Kagawa et al., 53 storeys:
+  "Stagnation of the flow was reported in several locations, but the density did not exceed 3
+  persons/m2" (p. 16). NBS, three stairs in normal use: average 0.60 and maximum 0.71
+  persons/m-s on a 1900 mm stair; 1.04 and 1.53 on a 1520 mm stair; on a 914 mm stair "The
+  average discharge rate was 1.70 persons/m-s and the maximum specific flow was 1.86
+  persons/m-s" (p. 17). Eight further NBS stairs, 1260–2220 mm wide: "average flows from 0.77
+  persons/m-s to 1.59 persons/m-s" (p. 18). London Transport Board, nine stations: "At maximum
+  flow conditions, the flow was 1.1 persons/m-s and the density was 1.6 persons/m2", and "the
+  flow rate was approximately constant for most densities studied" (p. 18). Only the NBS
+  1520 mm stair mentions "assumed effective width", and only for its densities; elsewhere the
+  review does not say whether flows are per nominal or effective width.
 - **Units of the flow relations** (re-read 2026-10-03). p.34, eq. (1): speed "s = k − akD",
   "s is the speed of the occupant (m/s)", "The value of a is taken to be 0.266 m2/person", with
   stair k from 1.00 to 1.23 m/s by riser and tread. Eq. (2) on the same page: "Fave (people/s )
