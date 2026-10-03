@@ -27,6 +27,20 @@ left-turn phasing results (pp.57–60), the LPI results (pp.61–63) and the con
   - Charlotte 0.54 (SE 0.38, not significant).
 - **Conclusions** (p.69). LPIs reduce "vehicle–pedestrian crashes by approximately 13 percent".
   Also: "The LPI results did not lead to any particular guidance on implementation."
+- **Interval lengths by city** (data section, read 2026-10-03). "Chicago typically provides a
+  period of 3 s for the LPI" (p.21); "NYC typically provides 7 s for the LPI" (p.28);
+  "Charlotte typically provides a period of 3 to 10 s for the LPI" (p.31). In all three
+  cities the LPIs were retrofits where pedestrian signal heads already existed (pp.21, 31).
+- **No site-level functions** (p.63). The team "explored the potential for developing
+  CMFunctions that would relate the effect of major site characteristics on the effectiveness
+  of the LPI. However, the low magnitude of the sample size available led to convergence
+  issues, and the team was unable to develop any meaningful functions for any of the studied
+  crash types."
+- **Cities compared** (p.69). "There were clear differences in some aspects of the treatment
+  cities used in the evaluation; for instance, NYC almost entirely prohibits RTORs, and Chicago
+  allows RTORs in most cases, but the results for each city were similar. NYC also had
+  generally higher pedestrian volumes than Chicago (sometimes by a factor of 3 to 4), but
+  again, the effect of LPIs were similar." Interval length is not among the differences named.
 
 ## Protected left-turn phasing (pp.57–60)
 
