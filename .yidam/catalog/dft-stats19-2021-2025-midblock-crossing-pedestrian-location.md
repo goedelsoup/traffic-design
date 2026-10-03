@@ -13,6 +13,9 @@ location:
     value: https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-casualty-last-5-years.csv
     description: casualty file, last 5 years, as read
   - kind: url
+    value: https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-vehicle-last-5-years.csv
+    description: vehicle file, last 5 years, read for the striking vehicle's manoeuvre
+  - kind: url
     value: https://assets.publishing.service.gov.uk/media/6ab2a71d997a4b2950cced58/dft-road-casualty-statistics-road-safety-open-dataset-data-guide-2025.xlsx
     description: open dataset data guide 2025 (code lists), as read
   - kind: url
@@ -78,10 +81,37 @@ Killed or seriously injured (KSI) is severity 1 or 2.
 **Movement of those hit on the crossing.** Light crossing: from the driver's nearside 1,160,
 from the offside 680, masked 144, unknown 190. Zebra: 991, 742, 72 and 278.
 
+## What the striking vehicle was doing
+
+A later reading (2026-10-03) joined each pedestrian casualty to the vehicle that struck it,
+by `collision_index` and the casualty row's `vehicle_reference`, and read that vehicle's
+`vehicle_manoeuvre`: 19 "Going ahead", 5 "Moving off", 4 "Slowing or stopping", 1
+"Reversing", 3 "Waiting to go ahead", 14 "Overtaking stationary vehicle on its offside",
+99 "unknown (self reported)", -1 "Data missing or out of range". Overtaking pools 13, 14 and
+15; turning pools 6, 7 and 9.
+
+| Midblock, 2021–2025 | Light crossing: casualties | KSI | Zebra: casualties | KSI |
+|---|---:|---:|---:|---:|
+| All | 4,455 | 1,567 (35.2%) | 3,440 | 885 (25.7%) |
+| Going ahead | 3,247 | 1,230 (37.9%) | 2,217 | 613 (27.6%) |
+| Moving off | 340 | 99 (29.1%) | 230 | 71 (30.9%) |
+| Slowing or stopping | 160 | 36 (22.5%) | 166 | 30 (18.1%) |
+| Overtaking | 158 | 59 (37.3%) | 95 | 27 (28.4%) |
+| Turning | 146 | 49 (33.6%) | 115 | 34 (29.6%) |
+| Reversing | 125 | 23 (18.4%) | 120 | 35 (29.2%) |
+| Unknown (99) | 92 | — | 301 | — |
+| 30 mph, on the crossing, going ahead | 1,270 | 451 (35.5%) | 1,026 | 266 (25.9%) |
+
+Killed while struck by a vehicle going ahead: 87 at light crossings and 28 at Zebras, of 100
+and 30. Overtaking a stationary vehicle (code 14) struck 102 at light crossings and 52 at
+Zebras.
+
 ## Defects
 
 - **No exposure.** Nothing counts crossings, pedestrians using them, or vehicles passing. These
   are shares of casualties, not risks per crossing or per pedestrian. [verified]
+- **Manoeuvre is not speed.** "Going ahead" covers a vehicle at any speed, and Zebras have
+  more manoeuvres coded unknown, 301 against 92.
 - **Signal state is not recorded.** Nothing says whether the pedestrian or the driver had a
   red. [verified]
 - **The crossing field is converted.** For 2021–2023 it was "converted to the 2024 STATS19
