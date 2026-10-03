@@ -59,7 +59,15 @@ description: |
   volumes of total motor traffic" where bus lanes are, "rather than a protective effect from
   bus lanes in themselves". [verified] Source: §4.3.4. Their stratified models showed "a weak
   trend towards bus lanes being slightly protective at junctions and slightly harmful away
-  from junctions". [verified] Source: §3.4. So, for a cyclist, a bus lane on a busy road is
+  from junctions". [verified] Source: §3.4. In the appendix tables, with both volumes in
+  the model, the odds ratio is 0.84 (0.75–0.96) at junctions and 1.13 (0.94–1.37) away from
+  them. [verified] Source: Appendix A, Tables A.1–A.2. Bus lane was one of only two variables
+  whose effect differed by junction status (p = 0.04). [verified] Source: §3.4. Police code
+  junction status from a sketch plan, and the authors call it "somewhat subjective". [verified]
+  Source: footnote 8. So bus lanes may go with fewer cyclist injuries at junctions and
+  slightly more between them. That rests on one interaction just under 0.05 and on a
+  subjective junction code. [inference] For killed or seriously injured cyclists the odds
+  ratio is 0.89 (0.70–1.12), consistent with no effect. [verified] Source: Table A.3. So, for a cyclist, a bus lane on a busy road is
   about as risky as the same road without one, at the same volumes. [inference] This is one
   city and a before-and-after effect of adding a lane was not measured. [verified]
 properties:
