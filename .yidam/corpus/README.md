@@ -517,7 +517,7 @@ Sorted by: kind, then alphabetically.
 | [puffin-crossing-at-school-dismissal.yml](scenario/puffin-crossing-at-school-dismissal.yml) | scenario | A Puffin crossing outside a primary school at dismissal | 9 | 13v / 10i / 4o | — | 91 |
 | [quiet-electric-car-in-a-low-traffic-neighbourhood.yml](scenario/quiet-electric-car-in-a-low-traffic-neighbourhood.yml) | scenario | Quiet electric car in a low-traffic neighbourhood | 9 | 5v / 7i / 1o | 0v / 2i / 0o | 57 |
 | [school-zone-camera-crossing.yml](scenario/school-zone-camera-crossing.yml) | scenario | Uncontrolled crossing on a school-zone street with a speed camera | 7 | 6v / 8i / 3o | — | 58 |
-| [signalised-crossing-outside-a-hospital.yml](scenario/signalised-crossing-outside-a-hospital.yml) | scenario | A four-lane signalised crossing outside a hospital | 11 | 5v / 15i / 2o | 1v / 0i / 0o | 84 |
+| [signalised-crossing-outside-a-hospital.yml](scenario/signalised-crossing-outside-a-hospital.yml) | scenario | A four-lane signalised crossing outside a hospital | 11 | 7v / 18i / 2o | 1v / 0i / 0o | 97 |
 | [signalized-intersection-evening-peak.yml](scenario/signalized-intersection-evening-peak.yml) | scenario | Signalized intersection in the evening peak after dark | 10 | 1v / 3i / 2o | — | 45 |
 | [snowy-commuter-footway.yml](scenario/snowy-commuter-footway.yml) | scenario | A city-centre footway through a Nordic winter | 6 | 14v / 10i / 2o | — | 66 |
 | [station-platform-evacuation.yml](scenario/station-platform-evacuation.yml) | scenario | Station platform evacuation | 9 | 2v / 9i / 1o | — | 57 |
