@@ -36,8 +36,16 @@ description: |
   "The actual effect of reduced visibilities on accidents is not fully resolved in this
   study." [verified] Source: p. 24. So "no relationship" means none could be detected, not
   that none exists, even at the study sites. [inference] The low-visibility junctions in
-  Table 7.1 were not the worst, which fits drivers slowing for short sight lines.
-  [inference] Whether shorter SSDs carry more casualties on a larger sample, here or
+  Table 7.1 were not the worst. [verified] The same report's braking model does not explain
+  that by drivers slowing. Drivers do slow as the Y-distance falls, "However, it is
+  insufficient to fully compensate for the potential reduced stopping distance available".
+  Below 20 m, "an accident would be more likely to occur". [verified] Source: TRL 661 Chapter
+  6, p. 20. On links, the margin left at 20 m forward visibility is about 5 m, and under 20 m
+  is "relatively unsafe" unless other speed-reducing features are added. [verified] Source:
+  pp. 18–19. So the model predicts more crashes at the shortest sight lines than the accident
+  table shows. [inference] Table 7.1's lowest band runs to 25 m, mixing the junctions the model
+  calls unsafe with ones it calls acceptable, and the counts are small. So the data cannot
+  test the 20 m threshold. [inference] Whether shorter SSDs carry more casualties on a larger sample, here or
   elsewhere, is still [open].
 properties:
   document: Manual for Streets (Department for Transport, 2007)
