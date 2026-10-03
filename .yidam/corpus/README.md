@@ -109,7 +109,7 @@ Sorted by: kind, then alphabetically.
 | [ramp-metering.yml](control-scheme/ramp-metering.yml) | control-scheme | Ramp metering | 3 | 10v / 5i / 1o | 0v / 1i / 0o | 45 |
 | [red-light-camera-enforcement.yml](control-scheme/red-light-camera-enforcement.yml) | control-scheme | Red light camera enforcement | 11 | 16v / 10i / 2o | 3v / 5i / 0o | 107 |
 | [right-turn-on-red.yml](control-scheme/right-turn-on-red.yml) | control-scheme | Right turn on red | 4 | 23v / 6i / 2o | — | 87 |
-| [school-crossing-patrol.yml](control-scheme/school-crossing-patrol.yml) | control-scheme | School crossing patrol | 7 | 8v / 8i / 2o | — | 57 |
+| [school-crossing-patrol.yml](control-scheme/school-crossing-patrol.yml) | control-scheme | School crossing patrol | 7 | 10v / 10i / 1o | — | 63 |
 | [signed-area-wide-low-speed-limit.yml](control-scheme/signed-area-wide-low-speed-limit.yml) | control-scheme | Signed area-wide low speed limit (30 km/h, 20 mph) | 6 | 9v / 8i / 2o | — | 55 |
 | [transit-signal-priority.yml](control-scheme/transit-signal-priority.yml) | control-scheme | Transit signal priority (green extension) | 9 | 27v / 8i / 1o | 3v / 4i / 0o | 105 |
 | [variable-mandatory-speed-limit.yml](control-scheme/variable-mandatory-speed-limit.yml) | control-scheme | Variable mandatory speed limit (controlled motorway) | 6 | 10v / 7i / 1o | 0v / 1i / 0o | 68 |

@@ -28,8 +28,14 @@ description: |
   Most crashes there do not hurt a pedestrian. Of the 1,995 collisions, 1,223 had no
   pedestrian casualty, and 969 of those involved two vehicles. [verified] Source: the same
   tally. A rule that stops traffic suddenly in a stream may produce rear-end crashes.
-  [inference] That these are rear-end shunts is [open], since the tally did not read
-  the first point of impact.
+  [inference] Mostly they are not. In 235 of the 969 (24.3%), one vehicle was hit first at the
+  front and the other at the back, against 26.2% at Zebras. Of those where both impact points
+  are known, the share is 28.7% at patrol sites and 32.2% at Zebras. [verified] Source: the
+  same catalog entry, vehicle file. The struck vehicle was slowing, stopping or waiting to
+  go ahead in 75 of the 235. [verified] So rear-end shunts are about a quarter of these
+  collisions, no larger a share than at Zebras. The data do not show patrol stops adding a
+  rear-end excess. [inference] The code marks a patrol site, not a patrol on duty, so stops
+  under the sign cannot be picked out. [inference]
   Severity was no higher than at Zebras: 24.3% of pedestrians hurt at patrol sites were killed
   or seriously injured, against 25.0% at Zebras. [verified] Source: the same tally. The
   effect of a patrol on crash numbers, against the same site without one, is [open].
