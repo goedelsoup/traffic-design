@@ -1,6 +1,6 @@
 ---
 name: "Department for Transport — road safety open data (STATS19), collision and vehicle files 2021–2025, two-vehicle collisions between a vehicle changing lane and a vehicle going ahead from the same direction"
-description: "Police-recorded personal injury collisions in Great Britain, 2021–2025, between exactly two vehicles: one changing lane to the left or right, the other going ahead from the same compass direction; severity, road class, speed limit, area, junction, lighting, each vehicle's type and first point of impact, against all two-vehicle collisions."
+description: "Police-recorded personal injury collisions in Great Britain, 2021–2025, between exactly two vehicles: one changing lane to the left or right, the other going ahead from the same compass direction; severity, road class, speed limit, area, junction, lighting, each vehicle's type, first point of impact and drive side, against all two-vehicle collisions."
 type: dataset
 obtained: true
 retrieved: 2026-10-01
@@ -112,6 +112,27 @@ changing left, 255 changing right. Side to side on the side moved towards (going
 offside with changer nearside when moving left; going-ahead nearside with changer offside
 when moving right): 1,293 and 1,198.
 
+**Drive side.** A later reading added the vehicle file's `vehicle_left_hand_drive`: 1 "No",
+2 "Yes", 9 "Unknown", -1 "Data missing or out of range" (sheet `2024_code_list`). Lane
+changers in the same-direction set, by type and drive side:
+
+| Lane changer | Changing left | Changing right |
+|---|---:|---:|
+| Goods over 3.5 t or unknown weight, right-hand drive (1) | 562 | 286 |
+| Goods over 3.5 t or unknown weight, left-hand drive (2) | 17 | 151 |
+| Goods over 3.5 t or unknown weight, drive side unknown (9) | 29 | 23 |
+| Car, right-hand drive (1) | 1,842 | 1,829 |
+| Car, left-hand drive (2) | 20 | 29 |
+
+One further heavy goods changer had the field missing. Across the 635,834 vehicle rows in
+two-vehicle collisions, the heavy goods types were 11,908 right-hand drive, 771 left-hand
+drive, 1,364 unknown and 4 missing. Cars were 359,968, 4,913, 48,417 and 72.
+
+Most common paired impact points: right-hand-drive heavy goods changing left, going-ahead
+vehicle offside with changer nearside, 310 of 562; left-hand-drive heavy goods changing
+right, going-ahead nearside with changer offside, 77 of 151. The vehicle going ahead was a car
+(type 9) in 531 of 562 and 141 of 151.
+
 ## Defects noticed
 
 - **No exposure.** No count of lane changes made or of traffic on each road class, so these
@@ -129,3 +150,5 @@ when moving right): 1,293 and 1,198.
 - **Severity coding changed across forces.** Forces using injury-based reporting record more
   injuries as serious. The adjusted severity fields were not used.
 - **Driving side.** Great Britain keeps left, so the nearside is the left.
+- **Drive side is the vehicle's, not the driver's view.** The field records where the steering
+  wheel is. It says nothing of mirrors, cameras or what the driver could see.
