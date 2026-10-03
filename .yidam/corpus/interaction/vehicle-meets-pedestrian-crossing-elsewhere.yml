@@ -25,8 +25,21 @@ description: |
   though a posted limit is not an impact speed. [inference]
   At the same limit, crossing away from a crossing was not more often fatal than crossing on
   one: at 30 mph, 1.45% against 1.41%. [verified] Source: as above. Within 50 m of a crossing
-  the share was higher, 2.17% at 30 mph. [verified] Why that band differs is not shown.
-  [open] The Louisiana arterial models found midblock crossing raised the fatal-or-severe
+  the share was higher, 2.17% at 30 mph. [verified] Stratifying narrows why. The band held
+  a few more casualties aged 70 or over, 12.8% against 9.2% on crossings, and more masked
+  by a parked or stationary vehicle, 14.5% against 5.2%. [inference] Neither explains it.
+  Among those under 70, 1.59% died within 50 m against 0.81% both on crossings and
+  elsewhere. Among those 70 or over, the band was not worse: 6.33% against 7.53% and 6.17%.
+  [verified] The excess also held in daylight (1.67% against 1.07%), when a car or taxi
+  struck (1.70% against 1.09%), and when the pedestrian was not masked (2.35% against
+  1.55%). [verified] Source: the catalog entry's stratified table. Against crossing
+  elsewhere, the gap lay on B, C and unclassified roads (2.00% against 1.16%), not on A
+  roads (2.34% against 2.25%). [verified] For under-70s, z is about 3.8 against crossings
+  and 4.3 against elsewhere. [inference] So age, darkness, vehicle type and masking do not
+  account for it. A younger pedestrian crossing near, but not on, a facility is the case
+  that is more often fatal. [inference] Whether that is speed, an unexpected crossing
+  point, or how officers code the band is not shown, and it rests on 80 deaths. [open]
+  The Louisiana arterial models found midblock crossing raised the fatal-or-severe
   share. [verified] Source:
   [Hossain et al. 2025](../../catalog/hossain-2025-arterial-pedestrian-crash-severity.md)
   Table 8. Those roads were faster arterials, which the 30 mph comparison holds fixed.
