@@ -1,6 +1,6 @@
 ---
 name: NCHRP Report 572 — Roundabouts in the United States
-description: "Rodegerdts et al. 2007, NCHRP Project 3-65; the 2003 US field study behind the HCM 2010 roundabout capacity model; summary and Chapter 4 (operational findings: model assessment, gap acceptance, parametric analysis, capacity model development) read, and the crash data of Chapters 2–3 (Tables 6, 7 and 13), the speed analysis of Chapter 5 (pp. 65–78) and its bicyclist observations (pp. 89–94)."
+description: "Rodegerdts et al. 2007, NCHRP Project 3-65; the 2003 US field study behind the HCM 2010 roundabout capacity model; summary and Chapter 4 (operational findings: model assessment, gap acceptance, parametric analysis, capacity model development) read, and the crash data of Chapters 2–3 (Tables 6, 7 and 13), the before–after analysis of Chapter 3 (pp. 31–33), the speed analysis of Chapter 5 (pp. 65–78) and its bicyclist observations (pp. 89–94)."
 type: report
 obtained: true
 retrieved: 2026-10-01
@@ -73,6 +73,27 @@ the field-data description in Chapter 2 (pp. 18–19).
 - **Calibration** (p. 2). "Because driver behavior appears to be the largest variable affecting
   roundabout performance, calibration of the models to account for local driver behavior and
   changes in driver experience over time is highly recommended".
+
+**Before–after analysis, read 2026-10-03** (Chapter 3, pp. 31–33).
+- **Method** (pp. 31–32). "The empirical Bayes before-after procedure (31) was employed to
+  properly account for regression-to-the-mean while normalizing, where possible, for
+  differences in traffic volume between the before and after periods." The index of
+  effectiveness θ is after-period crashes over the EB expected count, adjusted for the
+  variance of that expectation (Eq. 3-9); "The percentage change in crashes is equal to
+  100(1 – θ)".
+- **Injury** (p. 32). "Injury crashes are defined as those involving definite injury or
+  fatality. In other words, PDOs and possible injury are excluded."
+- **Base model for all-way stops** (Table 27, p. 32). Urban all-way stop SPFs come from
+  "Minnesota – rural sites used due to lack of urban data"; injury k = 1.67, against 0.18–1.25
+  for the other rows.
+- **Table 28** (p. 33), all-way stop before, 10 sites, all settings and lanes: crashes in the
+  after period 93 all and 17 injury; EB expected without roundabouts 89.2 and 12.6; index of
+  effectiveness "1.033 (0.146)" all and "1.282 (0.406)" injury, a point estimate of "-3.3%"
+  and "-28.2%". For comparison, all 55 sites: 0.646 (0.034) and 0.242 (0.032).
+- **Conclusion** (p. 32). "There are large and highly significant safety benefits of
+  converting signalized and two-way-stop–controlled intersections to roundabouts. The benefits
+  are larger for injury crashes than for all crash types combined. For the conversions from
+  all-way-stop–controlled intersections, there was no apparent safety effect."
 
 **Crash types, read 2026-10-03** (Chapter 2, pp. 16–17; Chapter 3, p. 25).
 - **Approach-level dataset** (p. 16). "A total of 139 legs were included in the approach-
