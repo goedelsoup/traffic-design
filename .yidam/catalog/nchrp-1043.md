@@ -56,6 +56,22 @@ PMC PDF route returned an HTML challenge page, as for Jacobsen 2003, and neither
     studies … confirm … up to an 87 percent reduction in injury crashes compared with two-way
     stop-control intersections and 78 percent compared with signalized intersections (1, 2, 6,
     7)."
+- **Multilane entry sideswipes** (§7.2.1, p.7-7, Exhibit 7.6). Of a not-recommended
+  multilane design: "this design has increased crash numbers, particularly those involving
+  property damage at each exit-circulating junction". "Failure to yield on entry (Exhibit
+  7.6a). The most common failure to yield conflict occurs when a driver in the right entry
+  lane enters next to a driver exiting from the left circulating lane. Both drivers are using
+  the correct lanes for their intended movements, but the entering driver does not perceive
+  the potential conflict." Exhibit 7.6 is captioned "Multilane sideswipe crashes caused by
+  (a) failure to yield on entry and (b) improper lane use."
+- **Leg-level models** (§7.6.4, p.7-20). "NCHRP Research Report 888 developed leg-level crash
+  prediction models to predict the average frequency of crashes associated with a specific
+  roundabout leg and its design features, disaggregated by specific crash type."
+  "Entering–circulating crash models. An increased ICD, increased angle to the next leg, and
+  the presence of a bypass lane are associated with a reduction in crashes. For legs with two
+  circulating lanes, crashes decrease with increased circulating width." Exiting–circulating,
+  rear-end approach, single-vehicle approach and circulating–circulating models are listed
+  alongside. No model coefficients or crash shares are given; NCHRP 888 was not read.
 - **Pedestrian conflict points** (Exhibit 7.11, p.7-12). "Total vehicle–pedestrian conflict
   points": 24 at TWSC, AWSC and signalized intersections, and 8 at a roundabout. The
   signalized count assumes protected major-street left turns.
