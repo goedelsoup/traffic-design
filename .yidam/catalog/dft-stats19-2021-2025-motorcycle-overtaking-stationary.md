@@ -29,7 +29,7 @@ for the last 5 years; the same release as
 
 **What was read:** every vehicle row's `vehicle_type`, `vehicle_manoeuvre`,
 `junction_location` and `first_point_of_impact`; the `collision_severity`, `speed_limit`,
-`urban_or_rural_area` and `junction_detail` of the selected collisions; and the
+`urban_or_rural_area`, `junction_detail` and `light_conditions` of the selected collisions; the motorcycle's `age_of_driver`; and the
 `casualty_class` and `casualty_severity` of riders, matched by vehicle reference. Counts are
 by this catalog's own tally.
 
@@ -81,6 +81,37 @@ mostly not at a junction (164 of 230).
 
 Junction detail of the 14 set: T or staggered 871, not at a junction 629, other junction 167,
 private drive or entrance 133, crossroads 104.
+
+## Severity within strata (later reading)
+
+A later reading kept the two-vehicle collisions where exactly one vehicle was a motorcycle
+coded 14 or 19 and the other was not a motorcycle: 1,896 and 32,952 collisions. It added the
+motorcycle's `vehicle_type` engine band and `age_of_driver`, and the collision's
+`light_conditions` (1 "Daylight" against codes 4–7, darkness) and `junction_detail` (0 "Not
+at junction or within 20 metres"). Killed or serious, by stratum:
+
+| Stratum | Overtaking stationary (14) | Going ahead (19) |
+|---|---:|---:|
+| All in this set | 572 of 1,896 (30.2%) | 12,739 of 32,952 (38.7%) |
+| Motorcycle 50cc and under (2) | 27 of 107 (25.2%) | 585 of 2,158 (27.1%) |
+| 125cc and under (3) | 247 of 977 (25.3%) | 4,903 of 15,755 (31.1%) |
+| Over 125cc up to 500cc (4) | 66 of 221 (29.9%) | 1,581 of 3,999 (39.5%) |
+| Over 500cc (5) | 210 of 535 (39.3%) | 4,841 of 9,156 (52.9%) |
+| Rider under 25 | 182 of 616 (29.5%) | 3,913 of 10,690 (36.6%) |
+| Rider 25–44 | 200 of 796 (25.1%) | 4,784 of 13,460 (35.5%) |
+| Rider 45 and over | 180 of 439 (41.0%) | 3,845 of 7,876 (48.8%) |
+| Daylight | 492 of 1,601 (30.7%) | 9,392 of 24,076 (39.0%) |
+| Darkness | 80 of 295 (27.1%) | 3,347 of 8,876 (37.7%) |
+| At or within 20 m of a junction | 391 of 1,283 (30.5%) | 7,846 of 20,517 (38.2%) |
+| Not at a junction | 181 of 613 (29.5%) | 4,893 of 12,435 (39.3%) |
+| Other vehicle a car or taxi | 466 of 1,619 (28.8%) | 10,687 of 28,040 (38.1%) |
+| Other vehicle not a car or taxi | 106 of 277 (38.3%) | 2,052 of 4,912 (41.8%) |
+| Rural | 161 of 369 (43.6%) | 5,078 of 9,754 (52.1%) |
+
+The reader's odds ratio, overtaking stationary against going ahead: crude 0.685;
+Mantel–Haenszel across engine band × speed limit × rider age band × light × junction ×
+other vehicle a car × urban or rural, 0.742 (95% CI 0.668–0.824), with 1,888 and 27,848
+collisions in strata holding both.
 
 ## Motorcycle overtaking on the nearside (15)
 
