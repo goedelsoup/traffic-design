@@ -34,8 +34,18 @@ description: |
   when the motorcycle was going ahead. At 30 mph it was 29.4% against 35.6%. With a
   right-turning vehicle at 30 mph, it was 32.6% against 39.9%. [verified] The gap holds
   within the same limit and the same kind of conflict, which fits riders passing a queue
-  more slowly than riders in free traffic. [inference] Speeds are not recorded, so this is
-  untested. [open]
+  more slowly than riders in free traffic. [inference]
+  The gap is not a matter of who rides or where. It holds for every engine band above 50cc,
+  every rider age band, daylight and darkness, at junctions and away from them, and against
+  cars as well as other vehicles. Over 500cc it is 39.3% against 52.9%; for riders 25–44,
+  25.1% against 35.5%. [verified] Stratified on all of those together with speed limit and
+  area, the odds of a serious outcome are about three-quarters as high: 0.742 (95% CI
+  0.668–0.824), against 0.685 crude. [verified] Source:
+  [STATS19 motorcycles overtaking stationary vehicles](../../catalog/dft-stats19-2021-2025-motorcycle-overtaking-stationary.md),
+  severity within strata. Mopeds of 50cc and under show almost no gap, 25.2% against 27.1%.
+  [verified] A moped is slow in either manoeuvre, so that fits the speed reading too.
+  [inference] Speeds are not recorded, so the speed reading is narrowed but still untested.
+  [open]
   80.5% of the collisions were urban, against 70.1%. [verified]
 
   **Cyclists.** For 915 two-vehicle collisions with a pedal cycle overtaking a stationary
