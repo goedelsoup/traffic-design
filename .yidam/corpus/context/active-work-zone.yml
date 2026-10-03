@@ -56,6 +56,20 @@ description: |
   The US manual expects a pedestrian denied a usable route to step off the kerb or cross
   mid-block, and cites no study for it. [verified] How often that happens past a
   work zone is [open].
+  British injury records give the casualty side. Leaving out road workers, 518 pedestrians
+  were hurt in collisions coded at roadworks in 2021–2025, against 61,713 where no special
+  condition was coded. [verified] Source:
+  [STATS19 pedestrian casualties at roadworks](../../catalog/dft-stats19-2021-2025-roadworks-pedestrians.md).
+  In both groups 10.8% were in the carriageway but not crossing; with urban or rural area and
+  speed limit held, the odds ratio is 1.02 (0.77–1.36). [inference] Standing in or walking
+  along the carriageway was 13.7% against 11.7%, 1.25 (0.97–1.62). [inference] The clearer
+  excess was at crossings: on a crossing facility, 21.2% against 16.8%, 1.28 (1.03–1.58), and
+  within 50 m of one, 10.6% against 6.0%, 1.84 (1.38–2.44). [inference] So pedestrians hurt at
+  works were not markedly more often in the carriageway along it, as stepping off a closed
+  footway would predict; they were more often at or near a crossing. [inference] They were
+  somewhat more often killed or seriously injured, 34.9% against 30.3%, 1.20 (1.00–1.44).
+  [inference] The record does not say whether a footway was closed, and nothing counts the
+  pedestrians who passed, so these are mixes of the injured, not risks. [verified]
 properties:
   context_kind: temporal
 links:
@@ -76,6 +90,8 @@ links:
     claim_tag: verified
     source: beacher-2004-late-merge-work-zone
   - target: ../../catalog/beacher-2004-late-merge-work-zone.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-roadworks-pedestrians.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
