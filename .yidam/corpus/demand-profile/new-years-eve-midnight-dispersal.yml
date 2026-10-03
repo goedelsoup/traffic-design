@@ -44,7 +44,17 @@ description: |
   [inference] The same description is out of date, saying directional readings "are not
   included", and names a `sensor_id` join column that neither dataset has. [verified] So it
   is not careful enough to settle the mapping by itself, and no sentence says that
-  direction 1 in one is direction 1 in the other. The compass headings stay [open].
+  direction 1 in one is direction 1 in the other. [verified]
+  The commuter peaks settle it in practice. At twelve sensors beside a station or on the walk
+  from one to the office grid, the weekday 08:00 majority ran away from the station in the
+  listed direction, from 61% to 96%, and the 17:00 flow turned back at every one. [verified]
+  Source: [all-sensors extract](../../catalog/melbourne-pedestrian-counting-system-grand-final-all-sensors.md),
+  "Weekday commuter direction check". Both sensors above are among them. At ACMI, 84% went
+  east at 08:00 and 78% west at 17:00; at Princes Bridge, 68% went south in the morning. [verified]
+  So the listed headings hold, and after midnight both flows ran back towards Flinders
+  Street station. [inference] No sensor tested contradicts the mapping. A publisher's
+  statement is still lacking, so the headings rest on behaviour, not on documentation.
+  [inference]
   For a design check this means a riverfront footway, bridge or station approach that
   serves a recurring night event should be checked against the post-event hour, with the
   surge reaching tens of times the ordinary night count, rather than against the day's
@@ -74,6 +84,8 @@ links:
   - target: stadium-event-pulse.yml
     relationship: related-to
   - target: ../../catalog/melbourne-pedestrian-counting-system-birrarung-marr-grand-final.md
+    relationship: cites
+  - target: ../../catalog/melbourne-pedestrian-counting-system-grand-final-all-sensors.md
     relationship: cites
   - target: ../demand-profile.ont.yml
     relationship: instance-of
