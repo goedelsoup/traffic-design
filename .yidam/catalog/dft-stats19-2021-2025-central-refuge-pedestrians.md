@@ -119,6 +119,19 @@ Robins–Breslow–Greenland 95% intervals, on strata of speed limit × road typ
 - All lights, refuge: stratified by speed × road type 1.84 (1.11–3.03); adding age and
   dark/daylight 1.60 (0.92–2.78).
 
+A later reading split darkness by its `light_conditions` code. Killed over casualties,
+offside / nearside, with the crude odds ratio for death where no cell is empty:
+
+| Light | Refuge | No facility | Zebra |
+|---|---|---|---|
+| 4 Lights lit | 19 / 301; 7 / 355; 3.35 (1.39–8.08) | 105 / 2,957; 82 / 3,876; 1.70 (1.27–2.28) | 9 / 763; 7 / 880; 1.49 (0.55–4.02) |
+| 5 Lights unlit | 0 / 9; 1 / 11 | 7 / 105; 6 / 170; 1.95 (0.64–5.98) | 0 / 28; 1 / 32 |
+| 6 No lighting | 1 / 14; 0 / 10 | 45 / 243; 44 / 273; 1.18 (0.75–1.87) | 0 / 11; 0 / 13 |
+| 7 Lighting unknown | 1 / 21; 0 / 21 | 4 / 196; 8 / 293; 0.74 (0.22–2.50) | 0 / 44; 0 / 48 |
+
+At 30 mph only, lights lit: refuge 9 / 216 against 6 / 263, 1.86 (0.65–5.32); no facility
+68 / 2,163 against 58 / 2,850, 1.56 (1.10–2.23).
+
 ## Age, of casualties with age recorded
 
 | | Central refuge | Zebra | None within 50 m |
