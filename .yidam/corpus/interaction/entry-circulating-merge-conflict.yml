@@ -10,7 +10,19 @@ description: |
   differences: "Lower relative velocities result in less severe crashes." [verified] The
   paths also meet at a shallow angle rather than a right angle. [inference] At US roundabouts, rear-end crashes are 29.7% of fatal and injury crashes and
   right-angle crashes 11.0%. [verified] Source: Exhibit 7.12. Which of these happen at the
-  entry, and so belong to this conflict, the guide does not break out. [open]
+  entry, and so belong to this conflict, the guide does not break out. [verified] It does
+  treat entering–circulating crashes as a crash type of their own. The leg-level models it
+  reports from NCHRP Report 888 predict them separately from exiting–circulating, rear-end
+  approach, single-vehicle and circulating–circulating crashes. [verified] Source: §7.6.4,
+  p.7-20. Fewer were associated with a larger inscribed circle diameter, a larger angle to
+  the next leg and a bypass lane. With two circulating lanes, a wider circulatory roadway
+  also went with fewer. [verified] Source: p.7-20. At multilane entries, the guide names
+  failure to yield on entry as one of two causes of sideswipes. A driver in the right entry
+  lane enters beside one leaving from the left circulating lane, both in the correct lane,
+  and "the entering driver does not perceive the potential conflict". [verified] Source:
+  §7.2.1, p.7-7, Exhibit 7.6. So the geometry that spreads the merge out in space and angle
+  goes with fewer of these crashes. [inference] What share of all roundabout crashes they
+  are sits in NCHRP Report 888, which is not read. [open]
 properties:
   interaction_type: merging
   is_conflict: "yes"
