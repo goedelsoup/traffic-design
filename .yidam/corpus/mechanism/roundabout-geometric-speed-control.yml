@@ -9,7 +9,12 @@ description: |
   Fastest-path speeds "are higher than the average speeds exhibited at a roundabout because
   drivers react to other vehicles and traffic control devices". NCHRP Report 572 found that
   they "can reasonably represent anticipated 85th-percentile speeds for free-flowing
-  vehicles". [verified] Source: §9.4.1, reporting NCHRP 572, which was not read.
+  vehicles". [verified] Source: §9.4.1, reporting NCHRP 572. Report 572 found that true of
+  circulating speeds, but entry speeds from the entry path radius alone ran 9.1 mph above
+  the measured 85th percentile. Most drivers' entry speeds were set by slowing towards the
+  circulating speed. [verified] Source: [NCHRP Report 572](../../catalog/nchrp-572.md)
+  Tables 51 and 58, p.76. So the circulating path, not the entry radius alone, is what held
+  the measured entry speeds down. [inference]
   The same raised edges are what a driver strikes who does not slow. 85% of US roundabout
   fatal crashes in 2005–2013 involved a fixed object and 76% the curb, against 11% fixed-object
   fatal crashes at other intersections. Speed was cited in 57% and impaired driving in 52%.
@@ -23,9 +28,9 @@ properties:
     A small entry path radius requires more lateral acceleration at a given speed → drivers
     slow before and through the entry → lower speeds at every conflict point → fewer crashes,
     and less severe ones. [inference] The design relation that turns the radius into a speed is
-    [the fastest-path model](../model/fastest-path-speed-radius.yml). [verified] That it
-    predicts the 85th-percentile free-flow speed comes from NCHRP 572 as reported, and is
-    [inference] here.
+    [the fastest-path model](../model/fastest-path-speed-radius.yml). [verified] It
+    predicts the 85th-percentile circulating speed closely and overpredicts the entry speed.
+    [verified] Source: NCHRP 572 Tables 51 and 58.
   direction_of_effect: decreases
   standing: inference
 links:
@@ -34,6 +39,8 @@ links:
   - target: ../behavior/speed-choice.yml
     relationship: produces
   - target: ../../catalog/nchrp-1043.md
+    relationship: cites
+  - target: ../../catalog/nchrp-572.md
     relationship: cites
   - target: ../mechanism.ont.yml
     relationship: instance-of
