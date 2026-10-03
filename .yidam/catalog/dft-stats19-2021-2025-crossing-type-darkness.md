@@ -25,7 +25,7 @@ last 5 years; the same release as
 [crashes in high winds](dft-stats19-2021-2025-high-winds.md).
 
 **What was read:** every collision row's `pedestrian_crossing`, `light_conditions` and
-`speed_limit`; every casualty row's `casualty_class` and `casualty_severity`. Pedestrians are
+`speed_limit`, later `urban_or_rural_area`; every casualty row's `casualty_class`, `casualty_severity` and `age_of_casualty`. Pedestrians are
 casualty class 3. Counts are by this catalog's own tally.
 
 Code labels, from the data guide, sheet 1: crossing 13 "Zebra crossing"; 14 "Pedestrian light
@@ -73,6 +73,28 @@ in daylight, 32 in darkness; at light crossings 104 and 108.
   (27.8%); 65 and over, 319 of 755 (42.3%) against 93 of 191 (48.7%). Light crossing: 0–15,
   26.9% against 32.2%; 16–64, 31.4% against 41.3%; 65 and over, 474 of 1,013 (46.8%) against
   227 of 366 (62.0%). Age is `age_of_casualty`; rows with age missing are left out.
+- **Unlit against lit, by speed limit and area (read 2026-10-03).** Zebra pedestrian
+  casualties in darkness, killed or seriously injured over all, by `speed_limit` and
+  `urban_or_rural_area` (1 "Urban", 2 "Rural"), lights unlit or none (codes 5, 6) against lit
+  (code 4):
+
+  | Zebra stratum | Unlit or none | Lit |
+  |---|---:|---:|
+  | 20 mph, urban | 16 / 35 | 194 / 797 |
+  | 20 mph, rural | 1 / 2 | 7 / 21 |
+  | 30 mph, urban | 25 / 70 | 386 / 1,236 |
+  | 30 mph, rural | 2 / 3 | 15 / 57 |
+  | 40 mph, rural | 1 / 1 | 1 / 3 |
+
+  Mantel–Haenszel odds ratio for KSI, unlit against lit, with Robins–Breslow–Greenland 95%
+  limits, by this catalog's arithmetic: strata of speed limit by area, 1.66 (1.12–2.45);
+  adding pedestrian age band (0–15, 16–64, 65 and over, unknown), 1.59 (1.07–2.37). Light
+  crossings, same method: 1.36 (0.92–2.01), and 1.24 (0.82–1.86) with age; their unlit
+  casualties number 106, 65 of them on 30 mph urban roads. Zebra and light crossings
+  together, crossing type as a further stratum, 1.40 (1.05–1.86). The four coded crossing
+  types 13, 14, 15 and 17 together, 1.35 (1.08–1.70). Speed limit and area come from the
+  collision row; four Zebra strata (the urban 20 mph and 30 mph ones and the two rural ones)
+  hold 97% of the unlit casualties.
 
 ## Defects noticed
 
