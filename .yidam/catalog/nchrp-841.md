@@ -179,3 +179,9 @@ below was checked against the page image; the OCR misread several table cells.
     time" (p.52).
   - Advance markings "worked well when placed 30 to 50 feet in advance of the crosswalk"
     (p.52), citing references 59–61.
+
+**Defect noticed (2026-10-03, from the record above, not re-read):** the PHB cross-sectional
+pedestrian CMF is recorded as 0.675 (0.206) from Table 4-19 but as 0.526 (0.206) in Table
+4-22's cross-sectional column. exp(−0.3930) = 0.675 and exp(−0.6427) = 0.526, so 0.675 fits
+the PHB coefficient and 0.526 is the RRFB value. Whether the report repeats the RRFB value in
+Table 4-22 or this record mis-transcribed it has not been checked against the page.

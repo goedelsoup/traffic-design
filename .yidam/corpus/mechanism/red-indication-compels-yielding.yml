@@ -30,8 +30,21 @@ description: |
   So a red indication is one way to get drivers in every lane to stop, not the only one.
   [inference] What red still adds is a legal duty that does not depend on the driver seeing a
   pedestrian. An RRFB works only once activated, and at night it does not light the
-  pedestrian. [inference] Whether red and RRFB sites differ in crashes, as against yielding,
-  has not been compared in the sources read. [open]
+  pedestrian. [inference]
+  **Crashes, red against RRFB.** NCHRP 841 fitted both devices in the same kind of
+  cross-sectional model, with each site-year as an observation. The pedestrian-crash
+  coefficient for PHB presence is −0.3930 (0.3013), a CMF of 0.675 with p-value 0.1921; for
+  RRFB presence it is −0.6427 (0.6672), a CMF of 0.526 with p-value 0.3354. [verified]
+  Source: NCHRP 841 Tables 4-18 to 4-21, pp.43–45. The recommended CMFs are 0.453 (0.167)
+  for the PHB, a median of two studies, and 0.526 (0.377) for the RRFB, from the
+  cross-section alone. [verified] Source: Table S-1, p.2. No test of one device against the
+  other is recorded from the chapters read. [inference] Taking the two coefficients as
+  independent, their difference is 0.25 with a standard error of about 0.73, so z ≈ 0.3: no
+  detectable difference. [inference] Neither estimate alone is significant at 0.05.
+  [verified] Device is also bound up with city: "approximately 90 percent of the PHBs under
+  study were found in Tucson" and "approximately 75 percent of the RRFB sites" in St.
+  Petersburg. [verified] Source: p.49. So the one comparison in hand cannot separate red from
+  RRFB, or either from its city. Whether they differ in crashes stays [open].
 properties:
   pathway: |
     Pedestrian call → drivers shown a red indication → stopping becomes a legal requirement
