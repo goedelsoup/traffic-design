@@ -1,0 +1,9 @@
+format_version: 1
+phase: ped-near-crossing-fatality-strata
+type: Investigation
+input:
+  commit: 45c5eaacb5c1cf9e2a175407501031c2f210a2b2
+  manifest_sha256: fd83b96d530baf4f7d35b51705f10645db69e969ebf9448f72a7da1ab800be67
+  config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
+  kuten: inquiry
+  kuten_revision: 2
