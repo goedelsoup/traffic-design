@@ -378,7 +378,7 @@ Sorted by: kind, then alphabetically.
 | [japan.yml](jurisdiction/japan.yml) | jurisdiction | Japan | 2 | 1v / 1i / 0o | — | 15 |
 | [netherlands.yml](jurisdiction/netherlands.yml) | jurisdiction | Netherlands | 3 | 2v / 1i / 0o | — | 21 |
 | [new-york-city.yml](jurisdiction/new-york-city.yml) | jurisdiction | New York City | 10 | 4v / 4i / 1o | 0v / 1i / 0o | 51 |
-| [northern-ireland.yml](jurisdiction/northern-ireland.yml) | jurisdiction | Northern Ireland | 9 | 11v / 11i / 2o | 2v / 3i / 0o | 71 |
+| [northern-ireland.yml](jurisdiction/northern-ireland.yml) | jurisdiction | Northern Ireland | 9 | 13v / 15i / 2o | 2v / 3i / 0o | 82 |
 | [norway.yml](jurisdiction/norway.yml) | jurisdiction | Norway | 2 | 2v / 1i / 0o | — | 16 |
 | [scotland.yml](jurisdiction/scotland.yml) | jurisdiction | Scotland | 9 | 9v / 4i / 2o | — | 53 |
 | [south-australia.yml](jurisdiction/south-australia.yml) | jurisdiction | South Australia | 3 | 2v / 0i / 0o | — | 20 |
