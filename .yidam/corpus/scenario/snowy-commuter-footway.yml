@@ -28,12 +28,16 @@ properties:
     Single monthly cells carried standard errors of about 40%. [verified] Source: §3.
     Day to day, snow sets the count. Finnish commuter slip injuries were 3.2 times as many on
     days with at least 1 cm of snow cover as on days without, in Helsinki, and up to 5.5 times
-    elsewhere. [verified] Source: [Hippi & Kangas 2022](../../catalog/hippi-2022.md) §3.6.
+    elsewhere. [verified] Source: [Hippi & Kangas 2022](../../catalog/hippi-2022.md) §3.4.
     Those are counts without exposure. [verified] So a snowy day's risk per walk is at least
     as high as the ratio suggests, unless people walk more on snowy days. [inference] The
     worst days come at temperatures near or just below freezing, often after a zero crossing
-    or fresh snow, not on the coldest days. [verified] Source: §§3.3–3.6. How large a share
-    of a winter's injuries falls on such days is [open].
+    or fresh snow, not on the coldest days. [verified] Source: §§3.3–3.4. In Helsinki, 481
+    days over 14 winters reached the high-risk threshold of 18 injuries, against 30,658
+    winter slip injuries. [verified] Source: Table 1. So those days, about one winter day in
+    six, carried at least 28% of the winter's injuries; across the 16 cities the floor is
+    about 24%. [inference] The true share is higher, since many such days exceed the
+    threshold, but the paper gives no daily counts to say how much. [open]
     These injuries happen without any vehicle. Road-crash statistics, which count only crashes
     with a vehicle, will miss them. [verified] Source: Elvik & Bjørnskau, Introduction. In Oslo
     such falls outnumbered pedestrians struck by vehicles about 30 to 1. [inference] (6,109
