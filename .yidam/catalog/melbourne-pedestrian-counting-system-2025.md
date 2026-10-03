@@ -56,7 +56,24 @@ the portal's dataset metadata.
   - Southern Cross, weekdays (peak 8:00): 12:00 0.43, per day 0.42 (0.35–0.63); 17:00 0.88,
     per day 0.89 (0.69–0.98); 13:00 0.32.
 
+- **Monday and Friday by hour** (a later local summary, 2026-10-03, same complete weekdays).
+  The reader removed eleven Victorian public holidays falling on weekdays in 2025 (1 and 27
+  January, 10 March, 18, 21 and 25 April, 9 June, 26 September, 4 November, 25 and 26
+  December), a list from general knowledge, not from a source held here. Each figure is the
+  Monday or Friday mean count in those hours over the Tuesday–Thursday mean.
+  - Southern Cross, n = 42 Mondays, 46 Fridays, 141 Tuesday–Thursday days (midweek mean
+    19,344 a day). Friday: whole day 0.64; 6:00–7:59 0.58; 8:00 0.54; 9:00 0.59; 10:00–15:59
+    0.78; 12:00 0.80; 16:00 0.56; 17:00 0.48; 18:00 0.61; 19:00–23:59 1.16. Monday: day 0.79;
+    8:00 0.76; 12:00 0.84; 17:00 0.83; 19:00–23:59 0.67.
+  - Of Southern Cross's Friday shortfall, 6,953 a day, 5,771 (83%) falls in 7:00–9:59 and
+    16:00–18:59, hours that carry 65.5% of the midweek day. On Mondays it is 2,655 of 3,985
+    (67%).
+  - Bourke Street Mall, n = 40 Mondays, 42 Fridays, 132 midweek days (mean 22,398). Friday:
+    day 1.18; 8:00 0.91; 12:00 0.98; 17:00 1.10; 19:00–23:59 1.76. Monday: day 0.90.
+
 **Defects noticed:**
+- No year before October 2024 could be read from the same export, so the Friday pattern
+  cannot be compared with one from before the pandemic.
 - Public holidays are not flagged and are counted here with their weekday; the largest
   Southern Cross weekday hour, 4,513, falls on 1 January 2025.
 - Counts are summed over both directions, so the share of arrivals against departures at
