@@ -46,6 +46,19 @@ file name is an estimate.
   and 1.0% (4) fatal. Those 4 were 0.18% of 2,194 fatal pedestrian and bicyclist crashes.
   Of the 248 pedestrian RTOR crashes, 74.6% fell between 6:01 a.m. and 6 p.m. 20.6% of the
   pedestrians were aged 0–15 and 16.9% over 64.
+- Previous Research (p.8): "It is important to note that these studies are all based on the
+  adoption of RTOR laws almost twenty years ago. Estimates of the current safety impact of
+  RTOR derived from these older studies and data are clearly not appropriate. Unfortunately,
+  it is not possible to know or estimate the extent the observed increases in right-turning
+  crashes resulting from adoption of RTOR during the 1970's is predictive of the current
+  situation." (Read 2026-10-03, with the appendix.)
+- Per-state appendix (pp.A-1 to A-4, read 2026-10-03). RTOR injury and fatal crashes as a share
+  of injury and fatal crashes at signalized intersections: Indiana "about 0.25 percent
+  (94/36,300)", Maryland "approximately 0.2 percent (102/48,972)", Missouri "0.72 percent
+  (245/33,996)". Illinois gives only the all-crash share, "approximately 0.04 percent
+  (121/326,900)". Pedestrian crashes as a share of RTOR injury crashes: Indiana "about 57
+  percent (54/94)", Maryland "about 56 percent (57/102)", Missouri "about 35 percent
+  (86/245)". All RTOR crashes, of every severity: Indiana 212, Maryland 145, Missouri 920.
 - Conclusion: "Because the number of crashes due to RTOR is small, the impact on traffic
   safety, therefore, has also been small."
 
@@ -63,4 +76,8 @@ file name is an estimate.
   number "can not be determined from available data".
 - RTOR crashes were identified by a state maneuver code. Its accuracy is not assessed.
 - Not read: Preusser et al. 1981; Zador et al. 1982; Zador 1984; McGee et al. 1976;
-  AASHTO 1979. The per-state appendix tables were not used.
+  AASHTO 1979.
+- The analysis says the state patterns "were remarkably similar" (p.13), but the appendix's
+  signalized-intersection share runs from about 0.2% in Maryland to 0.72% in Missouri, and
+  the pedestrian share of RTOR injury crashes from 35% to 57%. Each state codes the manoeuvre
+  its own way, which may account for some of this.
