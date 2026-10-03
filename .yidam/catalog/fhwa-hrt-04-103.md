@@ -65,6 +65,14 @@ and crash-data chapters were not read.
   not said. p. 7: "The AASHTO equation assumes a constant acceleration rate; however, this
   research shows that the assumption is not accurate. After an initial increase to the
   acceleration rate, the rate decreases with increasing speed."
+- **Elapsed time** (Table 11, p. 73; active only; read 2026-10-03): "85th percentile elapsed
+  time (sec)" to travel 12.2, 24.4, 36.6 and 48.8 m. Bicycle (N = 122) 4.8, 7.7, 10.3, 12.7;
+  hand cycle 6.6, 10.6, 14.6, 17.9; recumbent bicycle 3.3, 6.1, 8.5, 9.7; Segway 4.5, 7.8,
+  10.7, 13.9; "AASHTO calculation" 5.2, 9.8, 11.4, 12.8. "The AASHTO minimum green time
+  calculation was performed using the AASHTO 0.5-m/sec2 (1.5-ft/sec2) acceleration rate"
+  (p. 72). "recumbent bicyclists had the lowest 85th percentile elapsed times and manual
+  wheelchair users had the highest"; "the critical users for minimum green time would be
+  hand cyclists, as they had the highest elapsed time of the vehicular-type devices" (p. 73).
 - **Segways** (Table 22, p. 96; min–max, N = 4; read 2026-10-03): acceleration 0.29–0.36,
   0.49–0.98, 0.05–0.12 and 0.03–0.95 m/s² over the four bands; time to travel 12.2, 24.4, 36.6
   and 48.8 m 4.1–4.6, 6.6–7.8, 8.7–11.1 and 10.9–14.7 s. p. 97: "The highest acceleration
@@ -85,3 +93,8 @@ and crash-data chapters were not read.
   seconds seems adequate for the majority of bicyclists" (p. 76).
 - **Braking** (Tables 15–16, pp. 78–79; active only): bicycle N = 130, braking distance mean
   4.8 m, 85th 7.0 m, friction factor 0.32; deceleration mean 2.3 m/s², 85th 3.3 m/s².
+
+**Defects noticed:**
+- Table 11's "AASHTO calculation" row gives 5.2 s for 12.2 m, but constant acceleration at
+  0.5 m/s² from rest takes √(2 × 12.2 / 0.5) ≈ 7.0 s. The report gives no formula for the
+  row, so how it was computed is unknown.
