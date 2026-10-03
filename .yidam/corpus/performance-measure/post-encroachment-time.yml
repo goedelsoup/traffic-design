@@ -15,7 +15,16 @@ description: |
   A drone study recorded values under 5 s and saw minima of 0.8 s at the end of yellow.
   [verified] Source: [Islam et al. 2023](../finding/islam-2023-pet-at-yellow-end.yml).
   Which PET value separates a serious conflict from ordinary close following is still
-  [open].
+  [open]. One data-driven severity split has been read. Zhu 2025 clustered truck-turn
+  conflicts on TTC, deceleration needed and PET together, separately for two pairs of sites.
+  The serious clusters centred at a PET of 2.08–2.82 s, and the general clusters of the
+  control sites at 4.22–4.42 s. [verified] Source:
+  [Zhu 2025](../../catalog/zhu-2025-nanjing-right-turn-trucks.md) Tables 4–5. At the other
+  two sites PET did not order severity. The "minor" centre sat at 2.43 s against 2.36 s for
+  "serious", and with two clusters 2.34 s against 2.12 s. [verified] Source: Tables 4–5.
+  There TTC and deceleration did the separating. [inference] The tables give centres, not
+  cut-offs between classes. [verified] So serious conflicts in that study came near 2–3 s,
+  well inside SSAM's 5.0 s screen, but PET alone did not mark them out. [inference]
   For conflicts between right-turning large trucks and pedestrians or two-wheelers at four
   Nanjing intersections, mean PET by site was 2.72–3.60 s and minima 1.04–1.27 s.
   [verified] Source: [Zhu 2025](../../catalog/zhu-2025-nanjing-right-turn-trucks.md)

@@ -33,6 +33,12 @@ volume, issue and date (26 August 2025) are from Crossref.
 - **Severity** (§2.2.2, §3.1): K-means with K = 3 and K = 2, run separately for each group
   (Tables 4–5). With K = 3, serious conflicts were 48% in the control group and 28% in the
   experimental group (Fig. 4). Silhouette 0.61 for K = 2 against 0.57 for K = 3.
+- **Cluster centres** (§3.1.1 "Clustering centers K = 3"; Tables 4–5, both titled
+  "Clustering threshold"). TTC/s, DST3/(m/s²), PET/s. K = 3, control: minor 3.61, 0.58,
+  4.38; general 0.65, 2.01, 4.22; serious 0.57, 3.24, 2.08. Experimental: minor 1.67, 1,
+  2.43; general 0.59, 2, 4.94; serious 0.3, 3.06, 2.36. K = 2, control: general 3.32, 0.67,
+  4.42; serious 0.59, 2.51, 2.82. Experimental: general 1.34, 1.36, 2.34; serious 0.48, 3.2,
+  2.12.
 - **Site means** (Table 6): mean PET 2.72–3.60 s, mean DST3 1.90–3.01 m/s², mean TTC
   0.58–1.48 s across the four intersections.
 - **Road users** (Table 2): pedestrians 11, bicycles 11, "Electric car" 149 (87.4%);
@@ -59,4 +65,6 @@ volume, issue and date (26 August 2025) are from Crossref.
 - Whether the control intersections were outside the stopping rule, or only lacked the
   barriers and signs, is not clear.
 - The "Electric car" category is presumably e-bikes; the translation is loose throughout.
+- Tables 4–5 are titled "Clustering threshold" but hold cluster centres (§3.1.1), so they
+  give no cut-off between classes.
 - The model appendices S1–S3 were not read.
