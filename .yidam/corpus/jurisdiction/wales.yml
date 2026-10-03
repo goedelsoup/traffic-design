@@ -35,10 +35,23 @@ description: |
   mean speeds (July 2025 report, p. 12, footnote 15). [verified] That would predict roughly
   7% to 23%, which brackets the 9% all-casualty fall. [inference] It is consistent, not
   shown: the speeds and casualties come from different roads, and without a control the
-  speed fall cannot be separated from other change. [inference] Whether side streets slowed
-  as much as main roads has not been measured in what was read. [open] An estimate pairing
-  Welsh speed and casualty data on the same roads against an English control has not been
-  found. [open]
+  speed fall cannot be separated from other change. [inference]
+  **Beyond the monitoring sites.** Ordnance Survey telematics on all 1,065 km of A and B roads
+  that went from 30 to 20 mph show mean speed falling 2.2–4.5 mph by time of day, and below
+  22 mph on weekdays 0700–1900. The report calls this "a similar scale of change" to the
+  monitoring sites. [verified] Source: TfW July 2025 report pp. 18–19, Table 5. The fall was
+  smallest late on weekend nights (28.2 to 26.1 mph). [verified] The telematics sample is said
+  to be reliable only on "the busier A and B classified roads". [verified] Source: p. 18. Those
+  are about a twelfth of the roughly 13,000 km now at 20 mph. [inference] Source: Table 15,
+  p. 38. So two independent measures agree on classified roads, and residential side streets
+  are still unmeasured. Whether they slowed as much is [open].
+  **Within Wales.** In the year after the change, casualties on 20 and 30 mph roads fell from
+  2,402 to 1,772 (−26.2%), while on roads of 40 mph and above they rose from 2,164 to 2,257
+  (+4.2%). [verified] Source: p. 38, Figure 18. Faster roads serve as a rough internal
+  comparison. The gap of about 30 points is far larger than the all-road Wales–England
+  difference above. [inference] But faster roads are not a like-for-like control, and one
+  year is short. [inference] An estimate pairing Welsh speed and casualty data on the same
+  roads against an English control has not been found. [open]
 properties:
   level: subnational
   drives_on: left
