@@ -23,7 +23,22 @@ description: |
   the main direction carries only 72% of the morning peak and 59% of
   the evening one. [inference] Over the day the means were 9,661
   northbound and 11,634 southbound. [inference] More people crossed south than north, so some
-  walkers returned by another route or another mode. [inference] Why is [open].
+  walkers returned by another route or another mode. [inference]
+
+  **Back by another bridge.** On 32 Tuesdays to Thursdays when Princes, Sandridge and Webb
+  bridges all reported, Princes carried a mean of 2,186 more people south than north, and
+  Sandridge 3,239 more north than south. [inference] Source:
+  [Melbourne Pedestrian Counting System, Yarra bridges](../../catalog/melbourne-pedestrian-counting-system-river-bridges-directional-2025.md).
+  The three bridges together carried 19,217 north and 18,880 south, within 2%. [inference]
+  The two excesses keep different hours. Princes's southbound excess peaks at 538 in the hour
+  from 8:00, and Sandridge's northbound excess at 816 in the hour from 17:00. [inference]
+  Days with a larger excess at one bridge tend to have a larger excess at the other, r = 0.59.
+  [inference] That fits walkers who cross south by Princes in the morning and come back by
+  Sandridge in the evening. [inference] It does not prove it, because the counts do not
+  follow anyone. [verified] Source: that entry's defects. The Princes sensor may cover only
+  one footway, so part of the gap could be which side people walk on. [open] At weekends the
+  three bridges were 10% heavier northbound, so there another mode or route also takes a
+  share. [inference]
 
   **What it means for design.** At the station's peak the footway carries close to a one-way
   stream. [inference] The laboratory capacity loss from counterflow, about 2.0 falling to 1.5
@@ -34,7 +49,7 @@ description: |
   in the hour from 8:00 was 3,542, and all but 132 of those walked west. [inference] See
   [transit-hub commuter footfall](../demand-profile/transit-hub-commuter-footfall.yml).
 
-  **Limits.** Two sensors, one autumn, hourly counts only; the busiest quarter-hour and the
+  **Limits.** Few sensors, one autumn, hourly counts only; the busiest quarter-hour and the
   per-train surges are not in the data. [verified] Source: the catalog entry's defects.
 properties:
   scale: macroscopic
@@ -53,6 +68,8 @@ links:
   - target: ../jurisdiction/victoria.yml
     relationship: related-to
   - target: ../../catalog/melbourne-pedestrian-counting-system-directional-commuter-flow-2025.md
+    relationship: cites
+  - target: ../../catalog/melbourne-pedestrian-counting-system-river-bridges-directional-2025.md
     relationship: cites
   - target: ../flow-phenomenon.ont.yml
     relationship: instance-of

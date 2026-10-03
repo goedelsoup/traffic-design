@@ -320,7 +320,7 @@ Sorted by: kind, then alphabetically.
 | [single-file-bicycle-flow-breakdown.yml](flow-phenomenon/single-file-bicycle-flow-breakdown.yml) | flow-phenomenon | Single-file bicycle flow breakdown | 4 | 7v / 12i / 3o | 0v / 1i / 0o | 66 |
 | [stair-bottleneck-flow.yml](flow-phenomenon/stair-bottleneck-flow.yml) | flow-phenomenon | Bottleneck flow at an egress stair | 4 | 8v / 7i / 1o | — | 46 |
 | [stop-and-go-wave.yml](flow-phenomenon/stop-and-go-wave.yml) | flow-phenomenon | Stop-and-go wave (phantom jam) | 10 | 15v / 7i / 3o | — | 85 |
-| [tidal-commuter-pedestrian-flow.yml](flow-phenomenon/tidal-commuter-pedestrian-flow.yml) | flow-phenomenon | Tidal commuter pedestrian flow | 7 | 2v / 14i / 2o | 0v / 2i / 0o | 58 |
+| [tidal-commuter-pedestrian-flow.yml](flow-phenomenon/tidal-commuter-pedestrian-flow.yml) | flow-phenomenon | Tidal commuter pedestrian flow | 8 | 3v / 20i / 2o | 0v / 2i / 0o | 75 |
 | [urban-network-critical-accumulation.yml](flow-phenomenon/urban-network-critical-accumulation.yml) | flow-phenomenon | Urban network congestion past a critical accumulation | 7 | 11v / 2i / 2o | 1v / 4i / 0o | 61 |
 | [alcohol-impairment.yml](human-factor/alcohol-impairment.yml) | human-factor | Alcohol impairment of lane keeping | 8 | 15v / 11i / 3o | 1v / 0i / 0o | 80 |
 | [auditory-detection-of-quiet-vehicles.yml](human-factor/auditory-detection-of-quiet-vehicles.yml) | human-factor | Hearing a quiet vehicle approach | 7 | 11v / 5i / 1o | 0v / 2i / 0o | 49 |
