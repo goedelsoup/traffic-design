@@ -28,8 +28,19 @@ description: |
   the crash figure rests on a seasonal adjustment, and there was no control corridor.
   [verified] Source: pp. ES-3, ES-10. The study was mandated after public objection to the
   meters, and only 54% of peak travellers routinely met an operating meter. [verified]
-  Source: pp. ES-1, ES-7. Where the 9% of freeway traffic went is [open]; the report suggests
-  other times and unobserved local streets. [verified] Source: p. ES-5.
+  Source: pp. ES-1, ES-7.
+  **Where the lost volume went.** The report suggests other times and unobserved local
+  streets. [verified] Source: p. ES-5. The body rules out two other destinations. The nine
+  percent was "approximately 1,200 vehicles per corridor", yet the studied parallel arterials
+  carried on average 56 vehicles fewer, not more, with the meters off. [verified] Source:
+  §5.2.2, p. 5-9; Table 5.4, p. 5-11. Bus ridership rose 1.1%, about 300 riders, "well within
+  the expected seasonal variation". [verified] Source: §5.4, p. 5-28. Among frequent freeway
+  users surveyed after the shutdown, 23% of the random sample and 36–45% of the corridor
+  samples said they had tried other routes. Another 26% and 33–42% said they sometimes left
+  earlier or later. [verified] Source: Table 6.4, p. 6-22. So neither the parallel arterials
+  nor transit took the lost volume, and the survey points to shifted trips. [inference]
+  Whether some trips were simply not made is not measured. [inference] The survey counts respondents who tried a change, not trips moved, so it cannot
+  split the 9% between hours and streets. Which streets and which hours took it stays [open].
 properties:
   control_type: access-restriction
   right_of_way: |
