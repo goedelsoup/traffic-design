@@ -20,7 +20,18 @@ the title page and technical report documentation page. Pages below are printed 
 the PDF page is the printed page plus 10.
 
 **What was read:** the abstract, the method (Chapter 2), the results text (Chapter 3), the
-discussion, limitations and conclusions.
+discussion, limitations and conclusions, and Figures 16–21 (pp. 29–34), rendered and read by eye.
+- **Plotted means** (Figures 16–21, pp. 29–34). Bar heights read from the rendered figures, to
+  about ±5 m; the report gives no table of them. Intersection without glare (Fig. 16): Approach
+  162/162/183 m at low/medium/high; Box 148/150 (low, medium only); Exit 148/173/179; IDOT
+  121/174/171. With glare (Fig. 17, three near mannequin positions only): Approach 135/118/132;
+  Box 74/82; Exit 80/53/128; IDOT 56/131/130, against an SSD line at about 77 m. Midblock
+  (Fig. 18): Staggered 110/193/203; Positive contrast 102/170/172; Negative contrast 91/143/157;
+  Flashing sign + positive contrast 83/139/161; RRFB + positive contrast 84/138/156. Flashing
+  sign alone about 81 m, RRFB alone about 80 m, crosswalk illuminators about 169 and 171 m,
+  the same in Figures 19–21.
+- **Approach design** (p. 28). "In the approach lighting design, the detection distance between
+  high and low as well as high and medium light levels were statistically significant."
 - **Setup** (pp. 14, 23–24, 27). "Twenty-four participants were recruited … Two participant age
   groups (18–35 years and 65+ years)". Testing was "on the Virginia Smart Road at night in
   relatively clear weather conditions". Drivers pressed a button on seeing "child-sized
@@ -65,6 +76,9 @@ discussion, limitations and conclusions.
   vertical illuminance of 10 lux (0.9 fc)". RRFBs and flashing signs should be used with
   lighting.
 
-Not read: the photometric figures' plotted values and the per-condition detection-distance
-means, which appear only as bar charts (Figures 15–21) and could not be extracted as text;
-Tables 9–10 beyond their titles; the literature review in Chapter 1.
+Not read: the photometric figures' plotted values (Figures 22–25); Tables 9–10
+beyond their titles; the literature review in Chapter 1.
+
+Inconsistency: the conclusions say intersection performance "plateaued consistently across all
+lighting designs at the medium light level" (p. 41), but the results text finds high above
+medium for the approach design (p. 28), and Figure 16 shows about 162 against 183 m.
