@@ -12,8 +12,14 @@ description: |
   data hold no parking variable, so they cannot confirm this. [verified]
   The STATS19 definition covers any "opening door of an automobile", so stopped taxis and cars
   setting down passengers in a traffic lane are included as well as parked ones. [verified]
-  Source: Material and methods. How wide the door zone is, and how far from it a cyclist rides
-  where a bike lane is marked beside parking, is [open]; no source read gives either.
+  Source: Material and methods. British design guidance sets a buffer of at least 0.5 m
+  between a cycle lane or track and parked cars, "to minimise risk of collision between
+  cyclists and vehicle doors", and a 1.8–2.0 m parking bay. In a bus lane with off-peak
+  parking it allows 1.5 m beside the parked cars. [verified] Source:
+  [LTN 1/20](../../catalog/dft-2020-ltn-1-20-cycle-infrastructure-design.md) §6.2.42, §6.4.19
+  and Table 7-3. The guidance gives no measurement behind the 0.5 m. [verified] So it is a
+  design allowance beyond the bay, not a measured door sweep. [inference] How wide the door zone really is, and how far from it a
+  cyclist rides where a lane is marked beside parking, is still [open].
 
   The same kerb serves deliveries. For 21 shops in a section of SoHo, New York City, a model
   study put 32.86 delivery and service vehicles in the morning peak hour, needing 17.39 kerb
@@ -30,6 +36,8 @@ properties:
   element_kind: edge-treatment
   primary_function: store stopped and parked vehicles at the kerb
 links:
+  - target: ../../catalog/dft-2020-ltn-1-20-cycle-infrastructure-design.md
+    relationship: cites
   - target: ../demand-profile/commercial-street-delivery-peak.yml
     relationship: related-to
     claim_tag: verified

@@ -149,7 +149,7 @@ Sorted by: kind, then alphabetically.
 | [footway.yml](design-element/footway.yml) | design-element | Footway (sidewalk) | 10 | 8v / 6i / 0o | — | 63 |
 | [marked-crosswalk.yml](design-element/marked-crosswalk.yml) | design-element | Marked crosswalk | 6 | 9v / 5i / 0o | — | 50 |
 | [median-refuge-island.yml](design-element/median-refuge-island.yml) | design-element | Median refuge island | 8 | 5v / 5i / 0o | — | 51 |
-| [on-street-parking-lane.yml](design-element/on-street-parking-lane.yml) | design-element | On-street parking lane | 4 | 7v / 5i / 1o | 1v / 0i / 0o | 42 |
+| [on-street-parking-lane.yml](design-element/on-street-parking-lane.yml) | design-element | On-street parking lane | 5 | 9v / 6i / 1o | 1v / 0i / 0o | 50 |
 | [painted-cycle-lane.yml](design-element/painted-cycle-lane.yml) | design-element | Painted cycle lane | 14 | 10v / 8i / 2o | 6v / 2i / 0o | 100 |
 | [raised-crosswalk.yml](design-element/raised-crosswalk.yml) | design-element | Raised crosswalk | 2 | 0v / 2i / 0o | — | 14 |
 | [roadside-clear-zone.yml](design-element/roadside-clear-zone.yml) | design-element | Roadside clear zone | 7 | 14v / 10i / 2o | 2v / 2i / 0o | 74 |
