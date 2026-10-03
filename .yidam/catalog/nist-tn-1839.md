@@ -7,7 +7,7 @@ retrieved: 2026-09-30
 location:
   - kind: url
     value: https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1839.pdf
-    description: full PDF, 213 pages, as read. PDF page = printed page + 17
+    description: full PDF, 213 pages as first read; 212 pages when re-retrieved 2026-10-03, with the same offset. PDF page = printed page + 17
   - kind: url
     value: https://doi.org/10.6028/NIST.TN.1839
     description: DOI, from the title page; Crossref gives the same title and authors
@@ -106,6 +106,16 @@ Page numbers below are the printed page numbers.
 
 Not read: Chapter 2's literature review beyond the tables, Section 5.4's point-process model
 in detail, Appendices A–C, and the reference list's entry for [59].
+- **Units of the flow relations** (re-read 2026-10-03). p.34, eq. (1): speed "s = k − akD",
+  "s is the speed of the occupant (m/s)", "The value of a is taken to be 0.266 m2/person", with
+  stair k from 1.00 to 1.23 m/s by riser and tread. Eq. (2) on the same page: "Fave (people/s )
+  is the mean flow of people out the exit route". Footnote 9: effective width is "the usable
+  width of a component", from which "a certain distance is subtracted from each side". p.75,
+  eq. (6) writes Favg/weff, so Favg there is a whole-stair flow; eq. (7), "Favg = 1.26D −
+  0.33D²", carries no width term. p.97: "For Fs, the flow per unit stair width, they found the
+  following relation Fs = kD − akD²", attributed to Fruin and Pauls, with no constants given.
+  p.111, describing the EvacuatioNZ model: "a 0.15 m boundary is used for doors or stair
+  side-walls and typically 0.09 m from the center of a stair handrail".
 
 ## Defects
 
@@ -114,4 +124,5 @@ in detail, Appendices A–C, and the reference list's entry for [59].
   exit time. The coefficient 2.4 is 1/0.42; the middle 90 % would give 0.9/0.42, about 2.1. The
   report does not remark on it.
 - **Units left to a figure.** Dexit's unit appears only on an appendix axis; Favg's in eq. (7)
-  appears nowhere.
+  is not printed beside it, and the same symbol is a whole-stair flow in eq. (6). The p.97
+  restatement names the form as a flow per unit width but gives no time unit.
