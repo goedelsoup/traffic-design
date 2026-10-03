@@ -44,10 +44,15 @@ description: |
   movement before a crush. Stop-and-go appears first, then turbulence. [inference] That
   matches the order seen at the Jamarat Bridge. [verified] Source: Helbing et al. 2007, via
   the crowd turbulence node.
-  The occupancy band cannot yet be read as a density limit for a design. The paper gives body
-  radius as mass/160 with no unit, and read in metres that is a body up to 1.25 m across.
-  [verified] Source: the catalog entry's defects. What density in persons per square metre
-  the 0.4–0.65 band means is [open]. So is whether one parameter set passes every test. [open] The
+  The paper gives body radius as mass/160 with no unit, and read in metres that is a body up
+  to 1.25 m across. [verified] Source: the catalog entry's defects. The paper's own figure
+  points to a smaller body. Its speed-occupancy plot has 16 simulated points from occupancy
+  about 0.05 to 0.80. The caption puts 6 to 96 walkers, 16 values in steps of 6, on an
+  8 × 3 m street. [inference] Source: Fig. 3A and caption, read by eye. So each walker
+  covers about 0.2 m², a radius near 0.25 m, and mass/160 is the diameter. [inference] On
+  that reading the 0.4–0.65 stop-and-go band is about 2.0–3.3 persons per m². Occupancy 0.98
+  in the turbulence run is about 4.9 per m². [inference] These are model densities with
+  bodies as circles. They are not a measured threshold for a design. [inference] So is whether one parameter set passes every test. [open] The
   two-person runs used a 75° half-field and a 10 m horizon, and the crowd runs 45° and 8 m.
   [verified] Source: Figs. 2–3.
 properties:

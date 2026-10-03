@@ -20,7 +20,8 @@ version and the Supporting Information were not.
 
 ## What was read
 
-The main text, Material and Methods, and the four figure captions.
+The main text, Material and Methods, and the four figure captions. A later reading rendered
+pp. 14–15 of the arXiv PDF and read Figs. 2A and 3A as images. Printed page = PDF page.
 
 - **The objection to force models.** Social force models "are based on the superposition of
   binary interactions". This "raises many theoretical issues, such as how to integrate the
@@ -67,6 +68,14 @@ The main text, Material and Methods, and the four figure captions.
 - **Parameters.** Fig. 2: "τ =0.5s, φ =75°, dmax=10m", "v i0 =1.3 m/s". Fig. 3: "τ =0.5s,
   φ =45°, dmax=8m", with desired speed drawn from "a normal distribution with mean value 1.3
   m/s and standard deviation 0.2". (Figure captions.)
+- **Fig. 3A as plotted** (p. 15, read by eye). The simulation curve has 16 points, at
+  occupancy about 0.05, 0.10, … 0.80. The caption's 6 to 96 pedestrians on the 8 × 3 m street
+  is 16 values in steps of 6, or 0.25 to 4.0 persons per m². The circled regime markers 1–4
+  sit at about 0.25, 0.4, 0.6 and 0.75. Fig. 2A (p. 14) draws the standing pedestrian as a
+  disk, but its axes are not to equal scale (about 0.57 m tall, 0.75 m wide when read off
+  each axis), so it cannot fix body size.
+- **Contact stiffness.** In the PDF's text layer the "3" after "k=5.10" is raised and set
+  smaller than the line (p. 15), so the caption reads k = 5·10³.
 - **Proposed uses.** "the improvement of architectures and exit routes, as well as the
   organization of mass events". (Discussion.)
 
@@ -80,11 +89,13 @@ The main text, Material and Methods, and the four figure captions.
   shopping-street footways, read in this paper only as plotted dots.
 - **Stop-and-go figures are simulated.** The 0.6 m/s wave speed and the 0.4–0.65 occupancy
   band are model outputs; the paper sets no measured wave speed beside them.
-- **Contact stiffness garbled.** The captions give "k=5.103" in the arXiv text extraction;
-  the intended value, probably 5 × 10³, was not checked in the published version.
-- **Body size has no unit.** Read in metres, r = m/160 gives radii of 0.375–0.625 m for
-  60–100 kg, a body 0.75–1.25 m across. The unit is not stated, so occupancy cannot be turned
-  into persons per square metre from this text alone.
+- **Contact stiffness flattened in extraction.** Plain text extraction gives "k=5.103"; the
+  PDF sets the 3 as a superscript, so k = 5·10³.
+- **Body size has no unit, and the printed formula does not fit the figures.** Read in
+  metres, r = m/160 gives radii of 0.375–0.625 m for 60–100 kg, a body 0.75–1.25 m across.
+  Fig. 3A's occupancies imply about 0.2 m² per body, a radius near 0.25 m, which is m/320 at
+  80 kg. So m/160 reads as the diameter. That is an inference from
+  plotted points, not stated.
 - **Turbulence run.** The Fig. 4 caption gives "360 pedestrians during 240 seconds in a
   corridor of length l=10m and width w=6m, with a bottleneck of width 4 m, assuming periodic
   boundary conditions". The bottleneck's length is not given, so the crowd's area, and its
