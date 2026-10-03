@@ -61,6 +61,28 @@ Every row of the three files; the 2024 code list and the 2011-to-2024 conversion
 - **Code 5, other splits.** Urban 30,759. Struck by a vehicle going ahead 19,652. Junction
   detail known for 33,869, of which 16,098 (47.5%) were coded not at or within 20 m of a
   junction; by year 49.6%, 48.6%, 47.7%, 45.9% and 46.1%, 2021 to 2025.
+- **Codes 1, 4 and 5 at 30 mph, stratified** (a later reading). Fatal / casualties, fatal
+  share. Further codes from the data guide: `pedestrian_movement` 1 "Crossing from driver's
+  nearside", 2 "Crossing from nearside - masked by parked or stationary vehicle", 3
+  "Crossing from driver's offside", 4 "Crossing from offside - masked by parked or
+  stationary vehicle"; `light_conditions` 1 "Daylight", 4–7 darkness; `first_road_class` 1
+  "Motorway", 2 "A(M)", 3 "A", 4 "B", 5 "C", 6 "Unclassified"; `vehicle_type` 8 and 9 taxi
+  and car, from the striking vehicle's row. Age from `age_of_casualty`.
+
+  | 30 mph | 1 on crossing | 4 within 50 m | 5 elsewhere |
+  |---|---|---|---|
+  | All | 143/10,124, 1.41% | 80/3,690, 2.17% | 352/24,358, 1.45% |
+  | Aged 0–69 | 73/9,040, 0.81% | 50/3,146, 1.59% | 169/20,812, 0.81% |
+  | Aged 70+ | 70/929, 7.53% | 30/474, 6.33% | 183/2,965, 6.17% |
+  | Daylight | 75/7,024, 1.07% | 41/2,461, 1.67% | 191/17,685, 1.08% |
+  | Darkness | 68/3,100, 2.19% | 39/1,228, 3.18% | 161/6,673, 2.41% |
+  | Struck by car or taxi | 89/8,193, 1.09% | 51/3,005, 1.70% | 240/20,647, 1.16% |
+  | Masked (movement 2, 4) | 4/530, 0.75% | 6/536, 1.12% | 26/3,453, 0.75% |
+  | Not masked (movement 1, 3) | 132/8,520, 1.55% | 68/2,897, 2.35% | 279/18,060, 1.54% |
+  | Motorway, A(M) or A road | 81/5,004, 1.62% | 42/1,792, 2.34% | 142/6,315, 2.25% |
+  | B, C or unclassified | 62/5,120, 1.21% | 38/1,898, 2.00% | 210/18,043, 1.16% |
+  | Not at or within 20 m of a junction | 54/4,242, 1.27% | 35/1,441, 2.43% | 183/11,446, 1.60% |
+  | At a junction | 88/5,596, 1.57% | 45/2,193, 2.05% | 163/12,608, 1.29% |
 
 ## Defects noticed
 
