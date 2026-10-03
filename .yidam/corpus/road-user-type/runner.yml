@@ -15,8 +15,14 @@ description: |
   in the afternoon or early evening. [verified] In one, an intoxicated driver took a pickup
   onto the sidewalk and struck four runners preparing to run. [verified] Source: Results.
   The cases were found mostly through news reports and only catastrophic injuries were
-  counted, so there is no rate and the high death share is built in. [inference] Where the
-  others were struck is not consistently reported. [verified] Source: catalog defects.
+  counted, so there is no rate and the high death share is built in. [inference] The
+  appendix tables code 4 crashes at the side of the road, 3 at an intersection and 1 in the
+  middle of the road. [verified] Source: Shore et al. Appendix Table A1. By the case
+  summaries, five of the eight runners were struck while crossing a road. That includes two
+  crossing a highway from a run, one crossing against a 'do not cross' signal at the coach's
+  word, and one climbing a median barrier. Two crashes were vehicles driving onto a
+  sidewalk. One was a car thrown into a runner on a highway by a collision between two other
+  cars. [inference] Source: Appendix Table A2, tallied here.
 
   **What runners say they want.** In an online survey of 1,228 self-selected road runners,
   mostly recruited through North American running media, 72.9% ran on asphalt or paved
@@ -36,7 +42,12 @@ description: |
   who is struck is most likely to die. [inference] A continuous, lit [footway](../design-element/footway.yml)
   or path away from the carriageway serves them, and matches what they say they want.
   [inference] Whether running facing traffic, or reflective clothing, reduces runners'
-  crashes is advised but untested for runners. [open]
+  crashes is advised but untested for runners. [open] This series cannot test it. No case
+  records clothing, and none says whether the runner faced traffic. [verified] Source:
+  Appendix Table A2. At most one of its eight crashes involved a runner struck while running
+  along a road. [inference] In this series the risk lay at crossings, including where a trail
+  meets a fast road without pedestrian control, so a crossing point is what a route design
+  for runners has to answer. [inference]
 properties:
   protection: unprotected
 links:
