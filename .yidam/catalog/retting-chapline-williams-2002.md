@@ -3,7 +3,7 @@ name: Retting, Chapline & Williams 2002 — crash risk after re-timing signal ch
 description: Accident Analysis and Prevention 34:215–220; randomized before-after study of yellow and all-red re-timing to the ITE formula at 40 New York intersections against 56 controls; full paper read.
 type: paper
 obtained: true
-retrieved: 2026-10-01
+retrieved: 2026-10-03
 location:
   - kind: url
     value: https://jarlstrom.com/PDF/Exhibit_2_FINAL_Retting_RA_2002.pdf
@@ -28,6 +28,12 @@ as "6".
 
 **Re-timing**
 - Yellow used the ITE 1985 kinematic formula, with t = 1.0 s and a = 10 ft/s².
+- Inputs (p.216): "Traffic engineering technicians visited the experimental sites to obtain
+  geometric measurements and to sample traffic speeds for use in computing the duration of
+  yellow and all-red change intervals. This information was not collected for control sites
+  as they were not visited." The formula's v is "the velocity of approaching vehicle, in
+  ft./s", and g is "the grade of approach". The paper does not say which statistic of the
+  sampled speeds (mean, 85th percentile or other) was used, and it mentions no posted limit.
 - All-red used Eq. 3, (P + L)/v, which clears to the far crosswalk, applied "At the request of
   NYSDOT".
 - Before re-timing, "yellow signal timings ranged from 3 to 4 s, with most set at 4 s, and

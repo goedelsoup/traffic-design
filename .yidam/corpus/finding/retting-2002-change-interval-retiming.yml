@@ -15,8 +15,12 @@ description: |
   yellow, and the computed values ranged from 2.6 to 5.4 s. Under the same inputs on a level
   approach, those yellows correspond to about 22 and 60 mph (35 and 97 km/h), and the shortest
   is below the 3 s floor that the 2009 MUTCD later gave as guidance. [inference] Source:
-  [the clearance-interval calculator](../../computed/clearance-interval.yml). Which speed the formula was given is not
-  recorded here. [open] The study cannot assign the effect
+  [the clearance-interval calculator](../../computed/clearance-interval.yml). The speed fed to
+  the formula was measured, not posted: technicians visited each re-timed site "to obtain
+  geometric measurements and to sample traffic speeds". [verified] Source: p.216. So 22–60 mph
+  is roughly the range of sampled approach speeds, shifted somewhat by grade, which the
+  formula also takes. [inference] Which statistic of the sample was used, mean or 85th
+  percentile, the paper does not say. [open] The study cannot assign the effect
   to the Type I dilemma zone specifically. [inference] No reduction in rear-end crashes fits
   [driver indecision at yellow](../mechanism/driver-indecision-at-yellow.yml), which a longer
   interval does not remove. [inference]
