@@ -17,7 +17,24 @@ description: |
   [inference] At 5.4 per 100 million passenger-kilometres, a bus-kilometre would match that
   with about five people aboard, and would exceed it with more. [inference] The paper gives no
   bus vehicle-kilometres or average loads. [verified] So whether a bus, kilometre for
-  kilometre, is more or less dangerous to the people around it than a car is [open]. What
+  kilometre, is more or less dangerous to the people around it than a car is not shown there.
+  British figures answer it per vehicle mile. In 2021–2025 buses and coaches struck 3,217
+  pedestrians and killed 102, over 9.7 billion vehicle miles. [verified] Cars and taxis struck
+  72,583 and killed 1,286 over 1,235.2 billion. [verified] Source:
+  [STATS19 pedestrians by vehicle type](../../catalog/dft-stats19-2021-2025-pedestrians-by-vehicle-type.md)
+  and [TRA0101 and TRA0104](../../catalog/dft-tra0101-tra0104-vehicle-miles.md). That is
+  332 against 59 pedestrians hurt per billion miles, 5.6 times, and 10.5 against 1.04
+  killed, 10 times. [inference] On urban roads alone, 2,997 hurt and 88 killed over about
+  5.5 billion bus miles, against 63,618 and 861 over 453.3 billion car and taxi miles. That
+  is about 3.9 times the injuries and 8.4 times the deaths. [inference] For cyclists in
+  two-vehicle crashes on urban roads the ratio is about 1.7. [inference] So mile for mile, a
+  bus in a British town is several times more dangerous to people on foot than a car.
+  [inference] Its weight, its long hours on the busiest streets and its stops among
+  pedestrians all fit that, and these figures cannot separate them. [inference] A full bus
+  carries far more people than a car, so per person carried the order can reverse, as in
+  Montreal. [inference] British bus occupancy is not in any source here, so the per-person
+  comparison for Britain is [open]. The urban bus miles rest on rounded cells and may be off
+  by a tenth, and coaches are counted with buses. [inference] What
   the study does show is that moving a trip from car to bus lowered the expected injuries to
   pedestrians and cyclists on these routes. [inference]
   The routes were chosen for having the most bus injuries, and bus and car injury rates moved
@@ -54,6 +71,10 @@ links:
   - target: ../../catalog/dft-stats19-2021-2025-bus-and-coach-passengers.md
     relationship: cites
   - target: ../../catalog/morency-2018-bus-vs-car-injury.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-pedestrians-by-vehicle-type.md
+    relationship: cites
+  - target: ../../catalog/dft-tra0101-tra0104-vehicle-miles.md
     relationship: cites
   - target: ../../catalog/lim-2021-wheeled-mobility-transit.md
     relationship: cites
