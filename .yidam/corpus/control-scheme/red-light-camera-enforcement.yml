@@ -56,7 +56,15 @@ description: |
   pooled evidence for it is thin. [inference] A longer yellow, which the review cites as
   associated with 36% fewer violations, works on the same drivers by different means; see
   [Retting, Ferguson and Farmer 2008](../finding/retting-2008-longer-yellow-red-light-running.yml).
-  [verified] Whether cameras add to a yellow already set to the formula is [open].
+  [verified] The FHWA multi-city study looked at timing across its 132 camera sites. "the
+  aggregate economic benefit increases with shorter cycle lengths and shorter intergreen
+  periods", a direction that held when other factors were entered. [verified] Source:
+  [FHWA-HRT-05-048](../../catalog/fhwa-hrt-05-048.md) pp.70–71. The authors give no size or
+  significance. They used each site's maximum recorded timing, since timing varied within a
+  day. [verified] Source: pp.71, 74. So cameras seem to pay least where yellow plus all-red
+  is already long. [inference] That fits a camera and a longer clearance working on the
+  same drivers, but it is a direction, not a measurement. [inference] Whether cameras add to
+  a yellow already set to the formula stays [open].
 
   **What a designer can take from this.** A camera is most likely to pay where right angle
   injury crashes dominate the record and rear end exposure is modest; where rear end crashes

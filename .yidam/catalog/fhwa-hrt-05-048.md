@@ -48,4 +48,22 @@ Red-Light Cameras*. FHWA-HRT-05-048, Federal Highway Administration, April 2005.
 - **Small injury counts.** The rear-end definite-injury estimate rests on 163 observed crashes and
   carries an SE of 11.6 points.
 - **Not read.** The economic analysis tables and the per-jurisdiction injury results were not
-  read beyond the abstract and Table 14.
+  read beyond the abstract and Table 14. The factor analysis that follows them was read
+  later.
+- **Factors in the economic effect** (pp.70–71, 74, 76; read 2026-10-03). Non-injury crashes
+  were left out because reporting thresholds differed (p.70). Univariate: "There are
+  indications that the aggregate economic benefit increases with shorter cycle lengths and
+  shorter intergreen periods. These intuitive indications were derived despite the difficulty
+  of defining these variables for a given intersection because of variation in them over the
+  years and even over a single day. The maximum recorded values for these variables in the
+  study period were used in the analysis in the absence of a more stable and pertinent
+  measure of these factors." (pp.70–71). The multivariate regression "confirmed the direction
+  of all of the effects observed except for the penalty variable and the one related to the
+  presence of a left-turn protected phase" (p.71). "The intent of the multivariate regression
+  analysis was to confirm the direction of the effect, not to establish effects with
+  statistical significance or to assess the size of the effect." (p.71). On signal timing: "It
+  was not possible to use the models to define either relative size or statistical
+  significance of the individual effects" (p.74). "research involving signalization
+  parameters such as yellow interval and cycle length is difficult." (p.76). The yellow
+  interval itself is not reported as a factor; the timing variables are cycle length and
+  intergreen.
