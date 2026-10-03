@@ -23,8 +23,10 @@ abstract (pp. 17–21).
 
 The German summary and English abstract (pp. 15–21), the research aim (p. 22), and the
 bicycle-street results and discussion from the crash summary through interactions
-(pp. 78–92). The methods chapter was read only where results depend on it. The one-way street
-results chapters were not read beyond the summary and abstract.
+(pp. 78–92). The methods chapter was read only where results depend on it. A later reading
+added the comparison basis in §2.3.1 (p. 33) and §3.3 on crash severity and type
+(pp. 59–63). The one-way street results chapters were not read beyond the summary and
+abstract.
 
 - **The rules (abstract, p. 18).** "Cycling roads are designated by means of traffic signs
   244.1 and 244.2 of the StVO. Any other traffic than cycling traffic may only exceptionally be
@@ -62,6 +64,24 @@ results chapters were not read beyond the summary and abstract.
   mehr als 50 % der Gesamtmenge des Fahrzeugverkehrs" and "Anteile von bis zu 96 %"; three
   sites had "zum Teil unter 20 %". "In der Auswertung der Ergebnisse lässt sich ein
   Zusammenhang zwischen Konflikthäufigkeit und Verkehrsstärken nicht belegen" (p. 87).
+- **Comparison bases (§2.3.1, p. 33).** Besides all urban crashes nationally, crash data "aus
+  geeigneten Nebenstraßen als kleinere Stichprobe" (footnote: n=101) and from Tempo 30 zones in
+  "Baden-Württemberg, Hessen, Sachsen und Sachsen-Anhalt als größere Stichprobe" (n=24.547)
+  were used. For category, type, kind and characteristics "wurden jedoch keine wesentlichen
+  Unterschiede zu den bundesweiten innerörtlichen Unfällen festgestellt."
+- **Severity (§3.3.1, pp. 59–60).** Fig. 30: serious shares 16% for all urban crashes
+  nationally (n=1.047.623), 14% for all crashes in bicycle streets (n=863), 15% for cyclist
+  crashes in bicycle streets (n=579) and 17% for cyclist crashes nationally (n=338.629). Fig. 31
+  adds cyclist crashes in side streets (n=101), 14% serious. "Auch ein Vergleich der Stichprobe
+  der Radverkehrsunfälle in Fahrradstraßen mit denen in „gewöhnlichen“ Nebenstraßen ergab keine
+  relevanten Unterschiede". "ein genereller Sicherheitsgewinn durch die Einrichtung einer
+  Fahrradstraße lässt sich demnach nicht ableiten." The serious share in bicycle streets (15%)
+  and side streets (14%) is below that "in Tempo 30-Straßen (20 %)" (p. 60).
+- **Crash type (§3.3.2, pp. 62–63).** "Die zusätzlich durchgeführten Auswertungen zum Unfalltyp
+  in Tempo 30-Straßen haben keine nennenswerten Unterschiede zu den Auswertungen zum Unfalltyp
+  in Fahrradstraßen ergeben. Der Vergleich der Unfallschwere (Kapitel 3.3.1) und des Unfalltyps
+  der Unfälle in Fahrradstraßen und Nebenstraßen zeigt, dass keine relevanten Unterschiede
+  zwischen beiden Kategorien bestehen." (p. 63.)
 - **Speeds (§3.4.2, p. 88; Fig. 58, p. 89).** Motor-vehicle speeds were measured on four
   bicycle streets, all signed "Kfz frei". Three had "einer nutzbaren Fahrgasse von 3,85 m bis
   5,00 m" and cycle shares of "74 % bis 93 %"; one had "einer nutzbaren Fahrgasse von bis zu

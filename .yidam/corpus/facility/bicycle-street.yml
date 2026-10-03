@@ -42,10 +42,19 @@ description: |
   traffic; see
   [a motor vehicle overtaking a cyclist](../interaction/motor-vehicle-overtaking-cyclist.yml).
   [verified] Source: p. 86. No crash rate was computed, and the authors say a rate comparison
-  was not possible on so few crashes. [verified] Source: p. 86. So whether a bicycle street
-  is safer per cyclist than a comparable [residential street](residential-street.yml) is
-  [open]. The report states without a rate that its crashes differ little from those in
-  30 km/h zones. [verified] Source: p. 20.
+  was not possible on so few crashes. [verified] Source: p. 86. The report states without a
+  rate that its crashes differ little from those in 30 km/h zones. [verified] Source: p. 20.
+  That rests on a comparison of crash mix. Of cyclist crashes in bicycle streets, 15% had a
+  serious injury (n=579), against 14% in ordinary side streets (n=101) and 20% in Tempo 30
+  streets in four states. [verified] Source: §3.3.1, Figs. 30–31, pp. 59–60. Crash types
+  showed "keine relevanten Unterschiede" between bicycle streets and side streets, nor any
+  notable difference from Tempo 30 streets. [verified] Source: p. 63. The authors conclude
+  that "ein genereller Sicherheitsgewinn durch die Einrichtung einer Fahrradstraße lässt sich
+  demnach nicht ableiten". [verified] Source: p. 60. So, given a crash, a bicycle street looks
+  like an ordinary side street. [inference] These are shares among crashes, with no count of
+  cyclists, so they say nothing about how many crashes each cyclist meets. [inference]
+  Whether a bicycle street is safer per cyclist than a comparable
+  [residential street](residential-street.yml) is still [open].
 
   **Conflicts: at junctions, over right of way.** In 5,475 junction interactions on 16 bicycle
   streets, 71 were conflicts, three of them serious. On the sections, 1,079 interactions gave
