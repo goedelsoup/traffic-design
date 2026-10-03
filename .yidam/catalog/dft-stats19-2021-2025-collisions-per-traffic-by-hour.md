@@ -77,6 +77,38 @@ Against the expected counts in the first table, motor-only collisions give 9,454
 0.19. These reuse the all-collision expectation, so they compare the two nights; they are
 not ratios to the average hour by type.
 
+## Motor-only collisions, small hours, by kind
+
+A further reading (2026-10-03) took the motor-only collisions above (no pedestrian casualty
+and no pedal cycle, `vehicle_type` 1) at 00:00–04:59 and described each from the collision
+file (`number_of_vehicles`, `urban_or_rural_area`, `speed_limit`, `first_road_class`,
+`light_conditions` 4 "Darkness - lights lit", `road_surface_conditions` 2 "Wet or damp",
+`collision_severity`), the vehicle file (any vehicle with `vehicle_leaving_carriageway` other
+than 0, 9 or −1; `skidding_and_overturning` 1 or 2; `vehicle_type` 8 taxi, 2–5 and 97
+motorcycle, 19–21 and 98 goods; `age_band_of_driver` 4 "16 - 20") and the casualty file
+(`casualty_class` 2 "Passenger"; two or more casualties). The last column divides each
+count by the expected counts of the first table, 3,818 and 7,306.
+
+| Motor-only, 00:00–04:59 | Sat and Sun | Mon–Fri | Over expected, Sat and Sun / Mon–Fri |
+|---|---:|---:|---:|
+| Collisions | 9,454 | 9,959 | 2.48 / 1.36 |
+| One vehicle | 4,159 (44.0%) | 4,484 (45.0%) | 1.09 / 0.61 |
+| A vehicle left the carriageway | 4,045 (42.8%) | 4,383 (44.0%) | 1.06 / 0.60 |
+| A vehicle skidded | 2,203 (23.3%) | 2,566 (25.8%) | 0.58 / 0.35 |
+| Killed or serious | 2,679 (28.3%) | 2,811 (28.2%) | 0.70 / 0.38 |
+| Fatal | 288 (3.0%) | 297 (3.0%) | |
+| A driver aged 16–20 | 1,892 (20.0%) | 1,985 (19.9%) | |
+| A passenger hurt | 3,473 (36.7%) | 3,133 (31.5%) | 0.91 / 0.43 |
+| Two or more casualties | 2,663 (28.2%) | 2,472 (24.8%) | |
+| Urban | 5,875 (62.1%) | 5,807 (58.3%) | 1.54 / 0.79 |
+| Speed limit 50–70 mph | 2,634 (27.9%) | 3,187 (32.0%) | |
+| Motorway or A(M) | 450 (4.8%) | 659 (6.6%) | |
+| Darkness, lights lit | 6,135 (64.9%) | 6,060 (60.8%) | |
+| Wet or damp | 2,878 (30.4%) | 3,271 (32.8%) | |
+| A taxi | 727 (7.7%) | 421 (4.2%) | |
+| A motorcycle | 986 (10.4%) | 1,320 (13.3%) | |
+| A goods vehicle | 883 (9.3%) | 1,383 (13.9%) | 0.23 / 0.19 |
+
 ## Car drivers by month
 
 A further reading took car drivers (`vehicle_type` 9 "Car") in every collision, by the month
@@ -108,4 +140,7 @@ rose from 3.6% in January to 8.4% in August, the highest, and 5.9% in September.
 - **Pandemic years.** TRA0307 flags 2020–2021 as affected; 2021 is included.
 - **Crash-involved drivers, not drivers on the road.** The driver mix is of vehicles in
   collisions. Without the mix of drivers in traffic, it cannot give each group's risk.
+- **All motor traffic is one index.** TRA0307 does not split the hourly index by vehicle
+  type, so a weekday night with more goods vehicles in its traffic cannot be told from one
+  with safer traffic.
 - **Day boundary.** Both sources use calendar days, so Saturday 01:00 is the night of Friday.
