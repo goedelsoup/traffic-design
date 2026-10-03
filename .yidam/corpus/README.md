@@ -135,7 +135,7 @@ Sorted by: kind, then alphabetically.
 | [weekday-pm-peak.yml](demand-profile/weekday-pm-peak.yml) | demand-profile | Weekday evening peak hour | 7 | 5v / 7i / 1o | 0v / 1i / 0o | 51 |
 | [weekday-school-run.yml](demand-profile/weekday-school-run.yml) | demand-profile | Weekday school run | 7 | 7v / 6i / 3o | — | 56 |
 | [weekend-late-night-footfall.yml](demand-profile/weekend-late-night-footfall.yml) | demand-profile | Weekend late-night footfall | 7 | 1v / 12i / 2o | 0v / 1i / 0o | 44 |
-| [weekend-small-hours-traffic.yml](demand-profile/weekend-small-hours-traffic.yml) | demand-profile | Weekend small-hours motor traffic | 8 | 5v / 7i / 1o | 0v / 5i / 0o | 51 |
+| [weekend-small-hours-traffic.yml](demand-profile/weekend-small-hours-traffic.yml) | demand-profile | Weekend small-hours motor traffic | 8 | 9v / 12i / 1o | 0v / 5i / 0o | 66 |
 | [advance-yield-line.yml](design-element/advance-yield-line.yml) | design-element | Advance yield or stop line | 3 | 5v / 1i / 0o | — | 29 |
 | [bicycle-box.yml](design-element/bicycle-box.yml) | design-element | Bicycle box (advanced stop line for cyclists) | 11 | 19v / 7i / 2o | 1v / 0i / 0o | 90 |
 | [bus-lane.yml](design-element/bus-lane.yml) | design-element | Bus lane | 15 | 21v / 10i / 3o | 3v / 1i / 0o | 113 |
