@@ -72,6 +72,24 @@ Code labels, from the data guide:
 | Surface wet or damp | 391 | 120,572 |
 | Surface dry | 215 | 374,268 |
 
+## Surface by weather
+
+A later reading cross-tabulated `weather_conditions` against `road_surface_conditions` 2
+"Wet or damp". Weather codes from the data guide: 3 "Snowing no high winds", 4 "Fine + high
+winds", 7 "Fog or mist", 8 "Other", 9 "Unknown", -1 "Data missing or out of range".
+
+| Weather | Hazard 14 | of which wet or damp | All collisions | of which wet or damp |
+|---|---:|---:|---:|---:|
+| 1 Fine no high winds | 360 | 153 | 413,632 | 52,297 |
+| 2 Raining no high winds | 184 | 182 | 55,834 | 53,468 |
+| 3 Snowing no high winds | 2 | 1 | 1,791 | 480 |
+| 4 Fine + high winds | 7 | 2 | 4,472 | 1,606 |
+| 5 Raining + high winds | 18 | 18 | 5,173 | 4,856 |
+| 7 Fog or mist | 4 | 4 | 2,128 | 1,415 |
+| 8 Other | 31 | 26 | 15,955 | 5,101 |
+| 9 Unknown | 8 | 5 | 14,566 | 1,293 |
+| -1 Missing | 1 | 0 | 12 | 0 |
+
 ## Casualties
 
 | Casualty | Hazard 14 | fatal | serious | single-vehicle | All collisions | fatal | serious | single-vehicle |
