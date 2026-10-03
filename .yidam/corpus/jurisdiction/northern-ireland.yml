@@ -43,12 +43,21 @@ description: |
   and slight ones 1.15. [inference] Fatal and serious fall short together, and fatal as a share
   of the two is close: 6.9% against 7.8% expected. [verified] That is the pattern of more
   collisions sorted as slight, whether by more slight ones being reported or by a stricter
-  line for "serious". [inference] Deaths fall short only a little more than serious
-  injuries, so less deadly roads can add at most a small part. [inference] GB's own serious counts are raised in the
-  60% of collisions under injury-based reporting, which widens the serious gap.
-  [inference] Which of reporting, classification or real severity carries it is still
-  [open], but it is a gap in the whole severity mix, not in deaths. The guides were not
-  compared on that. [verified] Source: the catalog entry's defects.
+  line for "serious". [inference]
+  Classification carries part of it. Standardised on GB collisions recorded under severity
+  reporting alone, Northern Ireland's serious collisions were 0.76 of the expected, not
+  0.62. Fatal ones were 0.58 and slight 1.07. [verified] Source: the catalog entry, "By GB
+  reporting system". At 30 mph, 24.4% of GB injury-based collisions were serious, against
+  17.2% under severity reporting and 12.6% in Northern Ireland. [verified] So GB's
+  injury-based coding accounts for about half to three-fifths of the serious gap.
+  [inference] Against the like-for-like standard, deaths now fall further short than
+  serious injuries, and fatal as a share of the two is 6.9% against 8.8% expected. [verified]
+  So the remaining shortfall is not only classification. Fewer deaths per collision at a
+  given limit, or more slight collisions reported, are both left. [inference] The GB forces
+  under each system differ in place and, by 2025, in year, so the split is not clean.
+  [verified] Source: same. Which of reporting or real severity carries the rest is [open].
+  The guides were not compared on how a serious injury is defined. [verified] Source: the
+  catalog entry's defects.
   Cycle infrastructure guidance, [LTN 1/20](../../catalog/dft-2020-ltn-1-20-cycle-infrastructure-design.md), covers Northern Ireland with England, not with
   Scotland or Wales. [verified] Source: §1.2.1–1.3.1.
 properties:
