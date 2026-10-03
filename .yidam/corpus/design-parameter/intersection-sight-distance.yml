@@ -46,7 +46,11 @@ description: |
   cyclists", and may bring "more shunt accidents on the minor arm". [verified] Source: §7.7.9.
   It cites TRL Report 184 as finding "that accident risk increased with greater minor-road
   sight distance". [verified] That report was not read here, so the size of the effect and
-  what else it controlled for are [open]. A driver who can judge the gap while still rolling
+  what else it controlled for are [open]. The manual's own research, [TRL Report 661](../../catalog/trl-661.md), found "little
+  correlation between the number of accidents and visibility" at 184 residential junctions
+  grouped by Y-distance, but says its sample could not show significance either way.
+  [verified] Source: TRL 661 Table 7.1, pp. 22–23. It neither confirms TRL 184 nor rules it
+  out. [inference] A driver who can judge the gap while still rolling
   is looking along the major road just as they cross the footway and any crossing on the
   minor arm. That fits [driver scanning at intersections](../behavior/driver-scanning-at-intersections.yml),
   where scans grew larger near the junction. [inference] The same manual also judges that
@@ -92,6 +96,8 @@ links:
   - target: ../finding/mfs-visibility-width-speed-correlation.yml
     relationship: related-to
   - target: ../../catalog/manual-for-streets-2007.md
+    relationship: cites
+  - target: ../../catalog/trl-661.md
     relationship: cites
   - target: ../../catalog/mdot-sight-distance-2025.md
     relationship: cites

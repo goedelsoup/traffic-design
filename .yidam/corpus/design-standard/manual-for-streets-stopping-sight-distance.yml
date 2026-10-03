@@ -20,8 +20,25 @@ description: |
   Source: [Manual for Streets](../../catalog/manual-for-streets-2007.md) §7.5.
   The manual also says that below about 20 m, shorter SSDs alone will not achieve low speeds.
   [verified] The §7.5 grounds do not include a claim that street drivers are more alert, which
-  the corpus had wrongly given as the manual's reason. [verified] Whether the no-relationship result holds beyond the manual's study sites is
-  [open].
+  the corpus had wrongly given as the manual's reason. [verified]
+  **What the no-relationship result rests on.** The study sites are those of [TRL Report 661](../../catalog/trl-661.md), the
+  research the manual names as its full account. [inference] Its accident chapter covers 19
+  sites, about 8 years of injury data each, and 131 accidents, 65 of them in Belgravia; only
+  27 casualties were serious or fatal. [verified] Source: TRL 661 p. 21. It tests visibility
+  at junctions (the Y-distance), not stopping sight distance on links. On links it found no
+  significant relationship between any site characteristic and accidents. [verified] Source:
+  pp. 22–23. So the manual's "SSD" result is a junction visibility and link result read
+  across. [inference] At junctions, accidents per junction-year were 0.03, 0.05, 0.02 and
+  0.02 for Y-distances of 0–25, 25–50, 50–80 and over 80 m. [verified] Source: Table 7.1,
+  p. 22. The authors say "the variation and sample size preclude any possibility of these
+  being significant", and that "it is possible that the sample size was insufficient given the
+  size of the effect compared with the variation". [verified] Source: pp. 22–23. They conclude
+  "The actual effect of reduced visibilities on accidents is not fully resolved in this
+  study." [verified] Source: p. 24. So "no relationship" means none could be detected, not
+  that none exists, even at the study sites. [inference] The low-visibility junctions in
+  Table 7.1 were not the worst, which fits drivers slowing for short sight lines.
+  [inference] Whether shorter SSDs carry more casualties on a larger sample, here or
+  elsewhere, is still [open].
 properties:
   document: Manual for Streets (Department for Transport, 2007)
   clause: Section 7.5, stopping sight distance
@@ -34,6 +51,8 @@ links:
   - target: ../jurisdiction/united-kingdom.yml
     relationship: applies-in
   - target: ../../catalog/manual-for-streets-2007.md
+    relationship: cites
+  - target: ../../catalog/trl-661.md
     relationship: cites
   - target: ../design-standard.ont.yml
     relationship: instance-of
