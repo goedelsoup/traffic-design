@@ -39,8 +39,16 @@ description: |
     intersection with a minor street" requires "a STOP sign ... for each minor-street
     approach" (Standard). [verified] Source: §4J.02 ¶03E, p. 728. So the current edition admits
     the beacon at the side-street setting the Tucson HAWKs were measured in, on condition that
-    the side street is under STOP control. [inference] Whether the Tucson side streets were
-    STOP-controlled was not read. [open]
+    the side street is under STOP control. [inference] The Tucson side streets were
+    STOP-controlled: "All 21 HAWKs included in this safety study were located either at a
+    minor intersection (where the minor street was controlled by a STOP sign) or at a major
+    driveway (where the driveway was controlled by a STOP sign)." [verified] Source:
+    [Fitzpatrick and Park 2010](../../catalog/fitzpatrick-park-2010.md) p. 4. So all 21
+    measured sites meet the current Standard. [inference] The report lists the siting as a way
+    the HAWKs differ from the 2009 beacon, whose Guidance set it "at least 100 feet from side streets or driveways that are controlled by STOP or YIELD
+    signs". [verified] Source: p. 4, quoting §4F.02. The crash effect measured there therefore
+    bears on beacons the current edition allows. It says less about beacons sited under the
+    2009 rule, away from side streets. [inference]
   - What 2009 called the clearance interval is now the "pedestrian change interval".
     [verified] Source: §4J.03 ¶02.
   - Options now allow a steady red clearance interval after the steady yellow, and a short
