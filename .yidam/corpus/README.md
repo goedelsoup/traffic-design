@@ -426,7 +426,7 @@ Sorted by: kind, then alphabetically.
 | [rail-groove-wheel-capture.yml](mechanism/rail-groove-wheel-capture.yml) | mechanism | Rail grooves in the riding surface catch bicycle wheels | 5 | 6v / 4i / 3o | — | 44 |
 | [rail-surface-slip.yml](mechanism/rail-surface-slip.yml) | mechanism | A bicycle tyre slips on the smooth steel of a rail head, especially when wet | 5 | 4v / 3i / 1o | — | 37 |
 | [raised-crosswalk-deflection.yml](mechanism/raised-crosswalk-deflection.yml) | mechanism | Raised crosswalk deflection slows and yields | 8 | 2v / 1i / 3o | — | 40 |
-| [red-indication-compels-yielding.yml](mechanism/red-indication-compels-yielding.yml) | mechanism | A red indication compels drivers to stop where a yield rule does not | 6 | 5v / 6i / 1o | — | 55 |
+| [red-indication-compels-yielding.yml](mechanism/red-indication-compels-yielding.yml) | mechanism | A red indication compels drivers to stop where a yield rule does not | 6 | 9v / 8i / 1o | — | 68 |
 | [refuge-island-two-stage-crossing.yml](mechanism/refuge-island-two-stage-crossing.yml) | mechanism | A refuge island halves the gap a pedestrian needs | 8 | 3v / 6i / 0o | 0v / 1i / 0o | 45 |
 | [roundabout-conflict-point-reduction.yml](mechanism/roundabout-conflict-point-reduction.yml) | mechanism | The central island removes high-speed-difference conflicts | 4 | 5v / 3i / 0o | — | 33 |
 | [roundabout-geometric-speed-control.yml](mechanism/roundabout-geometric-speed-control.yml) | mechanism | Entry geometry holds roundabout speeds down | 4 | 4v / 4i / 0o | — | 39 |
