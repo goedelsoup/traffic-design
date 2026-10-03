@@ -45,8 +45,17 @@ description: |
   498.1). [verified] The summer rider is older: 26.0% aged 46 and over against 17.1%.
   [inference] But that adds nothing once bike size is held. [inference] An excess of about
   1.35 times remains. Even among riders of big bikes on rural 60 mph roads, 9.68% of the
-  injured died in summer against 7.77% in winter. [verified] What makes up that remainder is
-  [open]. Speed, which is not recorded, is one candidate. [inference]
+  injured died in summer against 7.77% in winter. [verified] The remainder is not road
+  surface, weather, weekend riding, journey purpose, distance from home, leaving the
+  carriageway or the rider's sex: adding any one to those strata leaves it at 1.30 to 1.38.
+  [verified] Holding daylight raises it to 1.74, because many winter deaths come in the
+  dark and so flatter the winter baseline. [inference] In daylight 2.80% of injured riders
+  died in summer against 0.97% in winter; on dry roads 3.07% against 1.16%. [verified] Source:
+  [STATS19 motorcyclists by month](../../catalog/dft-stats19-2021-2025-motorcyclists-by-month.md).
+  So the excess is a dry-road, daylight, summer pattern rather than a condition one.
+  [inference] Purpose and distance are unknown for nearly two riders in three, so those two
+  tests are weak. [verified] What makes up the remainder is still [open]. Speed, which is
+  not recorded, is the candidate left. [inference]
 
   **Limits.** The traffic table's urban and rural split follows the ONS classification, and
   STATS19 may draw the line differently. [verified] Source: the catalog entries' defects.

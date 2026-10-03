@@ -93,6 +93,36 @@ one factor at a time. Observed summer deaths are 667 throughout.
 | + rider 46 and over or not | 488.4 | 1.37 | 1.41 |
 | + single vehicle or not | 498.1 | 1.34 | 1.40 |
 
+A further reading added, one at a time, a factor to the strata urban or rural × speed limit
+× over 500cc, from the collision's `road_surface_conditions` (1 "Dry"), `weather_conditions`
+(1 "Fine no high winds", 4 "Fine + high winds"), `light_conditions` (1 "Daylight") and
+`day_of_week` (1 "Sunday", 7 "Saturday"), and the rider's vehicle row:
+`journey_purpose_of_driver` (9 "Personal business or leisure"; 1 "Journey as part of work"
+and 2 "Commuting to or from work"; else unknown), `driver_distance_banding` (4 and 5, over
+20 km from home postcode; 1–3, 20 km or less; else unknown; "field introduced in 2023"),
+`vehicle_leaving_carriageway` (any code but 0 "Did not leave carriageway" and 9 unknown) and
+`sex_of_driver` (1 male). Observed summer deaths 667 throughout.
+
+| Factor added to urban or rural × limit × over 500cc | Expected | Observed / expected | Mantel–Haenszel odds ratio |
+|---|---:|---:|---:|
+| (none) | 492.8 | 1.35 | 1.41 |
+| Dry surface | 486.9 | 1.37 | 1.35 |
+| Fine weather | 498.4 | 1.34 | 1.36 |
+| Daylight | 383.7 | 1.74 | 1.81 |
+| Journey purpose | 515.0 | 1.30 | 1.34 |
+| Distance from home | 483.3 | 1.38 | 1.41 |
+| Weekend | 502.3 | 1.33 | 1.40 |
+| Left the carriageway | 507.6 | 1.31 | 1.33 |
+| Male rider | 494.9 | 1.35 | 1.40 |
+| Dry + daylight + purpose + distance + weekend | 407.9 (658 observed) | 1.61 | 1.64 |
+| … + left the carriageway | 426.2 (638 observed) | 1.50 | 1.51 |
+
+Rider deaths per casualty, summer against winter: daylight 571 of 20,388 (2.80%) against 70
+of 7,192 (0.97%); darkness 96 of 2,937 (3.27%) against 104 of 6,918 (1.50%); dry 625 of
+20,373 (3.07%) against 91 of 7,812 (1.16%). Purpose was unknown for 14,796 of 23,325 summer
+riders and distance for 15,235; where known, the remainder was 1.50 with purpose held (135
+observed, 90.2 expected) and 1.56 with distance held (251, 160.9).
+
 ## Riders and car drivers, for rates per mile
 
 A third reading counted riders and drivers only (`casualty_class` 1), 2021–2025: motorcycle
