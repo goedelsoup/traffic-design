@@ -32,8 +32,16 @@ description: |
 
   **What it does to behaviour.** The speed reductions of 1–5 mph and crash-rate reductions of
   20–30% before intersections that the paper cites were not measured in it. [verified]
-  Source: Background. Whether a quieter design keeps the speed and crash effect of the
-  traditional one is [open].
+  Source: Background. The one held test of a shorter panel is Minnesota's, of 6 strips against
+  12. The 6-strip panel was quieter only inside the car, about 15 dB above road noise against
+  about 26, and at the roadside "no significant differences were noted". [verified] Source:
+  [Hallmark et al. 2023](../../catalog/hallmark-2023-mndot-transverse-rumble-strips.md)
+  pp. 62–66. On a points score for speed, stopping and late braking, 6 strips scored below 12
+  with 3 panels (0.88 against 1.33) but above it with 2 panels (0.67 against 0.44). [verified]
+  Source: Table 3-9, p. 59. With eight sites and one 3-panel 6-strip site, fewer strips showed
+  no consistent loss of effect. [inference] No design that is quieter at the roadside, such as
+  the sinusoidal one, has been tested for behaviour or crashes in any source held, so whether
+  a roadside-quieter design keeps the speed and crash effect is still [open].
 
   **What it does to crashes.** An Empirical Bayes before-after study of strips on the stop
   approaches of 154 rural stop-controlled intersections, 20 in Minnesota and 134 in Iowa, found
