@@ -22,7 +22,7 @@ description: |
   There were no comparison streets, and the authors say they cannot rule out a secular trend.
   [verified] Source: §4. The speed-bin table counts street quarter-hour averages rather than
   vehicles, so how many drivers exceed the limit is not shown. [inference] Whether the effect
-  grows past one year, and how it compares with a physical zone on the same streets, is
+  grows past one year there, and how it compares with a physical zone on the same streets, is
   [open].
   The scheme can also be set nationally rather than city by city. From 17 September 2023,
   Wales cut the general limit on lit restricted roads from 30 to 20 mph.
@@ -34,7 +34,22 @@ description: |
   [STATS19, Wales and England](../../catalog/dft-stats19-2021-2025-wales-england-casualties.md).
   Against England over the same years, that is a fall of about a fifth. [inference] Unlike
   Edinburgh, there is a comparison region, but no speed or exposure data have been read for
-  it. [inference] How far Welsh speeds fell is [open].
+  it. [inference]
+  Welsh speeds were measured on the Welsh side only. On 38 monitored main through roads, the
+  weighted mean fell from 28.5 mph in summer 2023 to 25.1 mph in summer 2024 and 25.2 mph in
+  summer 2025. [verified] Source:
+  [TfW speed monitoring](../../catalog/tfw-20mph-speed-monitoring-2023-2025.md), December
+  2025 release, Table 1. Telematics on 1,065 km of A and B roads show falls of 2.2–4.5 mph by
+  time of day. [verified] Source: same, July 2025 report pp. 18–19. So Welsh speeds fell by
+  about 2–4.5 mph on classified roads, more than Edinburgh's 1.34 mph. [inference]
+  Unclassified side streets were not measured. [verified]
+  **Past one year.** In Wales the effect held but did not grow. Speeds in the second summer
+  matched the first: 25.1 and then 25.2 mph. [verified] Source: as above. Counted in years from
+  October against English roads and both countries' faster roads, Welsh casualties on 20 and
+  30 mph roads were 0.78 of the before level in the first year and 0.76 in the second.
+  [verified] Source: STATS19 Wales–England entry, "By speed limit, years from October". The two
+  years' intervals overlap almost entirely. [inference] For Edinburgh the question is still
+  [open], as is the comparison with a physical zone on the same streets.
 properties:
   control_type: speed-limit
   right_of_way: |
@@ -48,6 +63,8 @@ links:
   - target: ../../catalog/wsi-2022-800-restricted-roads-20mph-wales.md
     relationship: cites
   - target: ../../catalog/dft-stats19-2021-2025-wales-england-casualties.md
+    relationship: cites
+  - target: ../../catalog/tfw-20mph-speed-monitoring-2023-2025.md
     relationship: cites
   - target: ../design-standard/wales-20mph-restricted-roads-default.yml
     relationship: related-to
