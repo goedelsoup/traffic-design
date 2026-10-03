@@ -216,7 +216,7 @@ Sorted by: kind, then alphabetically.
 | [pedestrian-footbridge.yml](facility/pedestrian-footbridge.yml) | facility | Pedestrian footbridge | 9 | 18v / 12i / 2o | 0v / 2i / 0o | 96 |
 | [railway-level-crossing.yml](facility/railway-level-crossing.yml) | facility | Railway level crossing | 3 | 8v / 6i / 1o | 0v / 1i / 0o | 42 |
 | [residential-street.yml](facility/residential-street.yml) | facility | Residential street | 9 | 13v / 8i / 2o | 1v / 4i / 1o | 76 |
-| [school-street.yml](facility/school-street.yml) | facility | School street (timed motor-vehicle restriction outside a school) | 5 | 8v / 4i / 1o | 0v / 1i / 0o | 47 |
+| [school-street.yml](facility/school-street.yml) | facility | School street (timed motor-vehicle restriction outside a school) | 6 | 16v / 7i / 1o | 0v / 1i / 0o | 69 |
 | [shared-space-street.yml](facility/shared-space-street.yml) | facility | Shared-space street | 6 | 11v / 6i / 1o | 2v / 1i / 0o | 61 |
 | [signal-controlled-midblock-crossing.yml](facility/signal-controlled-midblock-crossing.yml) | facility | Signal-controlled midblock crossing | 12 | 12v / 8i / 2o | — | 80 |
 | [single-lane-roundabout.yml](facility/single-lane-roundabout.yml) | facility | Single-lane four-leg roundabout | 9 | 9v / 2i / 1o | — | 52 |
