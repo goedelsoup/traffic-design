@@ -40,8 +40,17 @@ description: |
   (about 150 m) radius, but Washington's chevron sites showed "no clear trends" by radius.
   [verified] Source:
   [Srinivasan et al. 2009](../../catalog/srinivasan-2009-improved-curve-delineation.md),
-  disaggregate analysis. So whether warning a sharp bend pays more than warning a gentle one
-  is [open]. See the [chevron alignment sign](../control-device/chevron-alignment-sign.yml).
+  disaggregate analysis. In Connecticut's table, lane-departure crashes fell 24.7% (SE 10.4)
+  on curves under 150 m and 8.6% (SE 13.7) on the rest. In the dark they fell 42.3% (12.5)
+  against 24.8% (18.1). [verified] Source: Table 8, p. 27. By the report's own rule, a change
+  at least 1.96 times its standard error, all three sharp-curve reductions are significant
+  and none of the gentle-curve ones is. [inference] But the gaps between the two groups are
+  16–25 points, with standard errors of about 17–25 if the groups are taken as independent.
+  That gives z of about 0.8–1.0, well within chance. [inference] The combined data from both
+  states showed "no clear trends" by radius. [verified] Source: pp. 26–27. So the evidence
+  held does not show that warning a sharp bend pays more than warning a gentle one, and it
+  does not rule it out. [inference] Whether it does stays [open]. See the
+  [chevron alignment sign](../control-device/chevron-alignment-sign.yml).
 properties:
   symbol: R
   unit: m

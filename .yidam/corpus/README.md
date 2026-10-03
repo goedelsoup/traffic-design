@@ -168,7 +168,7 @@ Sorted by: kind, then alphabetically.
 | [entry-path-radius.yml](design-parameter/entry-path-radius.yml) | design-parameter | Roundabout entry path radius (R1) | 3 | 2v / 2i / 0o | — | 23 |
 | [footway-clear-width.yml](design-parameter/footway-clear-width.yml) | design-parameter | Footway clear width | 12 | 19v / 8i / 3o | 0v / 1i / 0o | 103 |
 | [footway-gradient.yml](design-parameter/footway-gradient.yml) | design-parameter | Footway gradient (longitudinal slope and crossfall) | 10 | 15v / 10i / 2o | 1v / 0i / 2o | 85 |
-| [horizontal-curve-radius.yml](design-parameter/horizontal-curve-radius.yml) | design-parameter | Horizontal curve radius | 10 | 8v / 7i / 2o | 0v / 1i / 0o | 70 |
+| [horizontal-curve-radius.yml](design-parameter/horizontal-curve-radius.yml) | design-parameter | Horizontal curve radius | 10 | 10v / 10i / 2o | 0v / 1i / 0o | 79 |
 | [hump-height.yml](design-parameter/hump-height.yml) | design-parameter | Hump height | 2 | 0v / 2i / 0o | — | 18 |
 | [intersection-sight-distance.yml](design-parameter/intersection-sight-distance.yml) | design-parameter | Intersection sight distance (junction visibility splay) | 15 | 14v / 12i / 2o | — | 105 |
 | [kerb-height.yml](design-parameter/kerb-height.yml) | design-parameter | Kerb height | 6 | 6v / 7i / 2o | — | 55 |
