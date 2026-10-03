@@ -3,7 +3,7 @@ name: "Cambridge Systematics 2001 — Twin Cities Ramp Meter Evaluation, Final R
 description: "Legislatively mandated before-and-after study in which all of about 430 Twin Cities ramp meters were switched off from 16 October to 8 December 2000, measuring freeway volume, throughput, speed, travel time reliability and crashes on four corridors; read from MnDOT."
 type: report
 obtained: true
-retrieved: 2026-10-01
+retrieved: 2026-10-03
 location:
   - kind: url
     value: https://www.dot.state.mn.us/rampmeter/pdf/finalreport.pdf
@@ -19,7 +19,8 @@ Transportation pursuant to Laws 2000, Chapter 479, HF2891. 1 February 2001. Deta
 title page.
 
 **What was read:** the Executive Summary (pp. ES-1 to ES-10) closely, and the table of contents
-and §4.3.4 on crash data.
+and §4.3.4 on crash data. A later reading added §5.2.2 and Table 5.4 on arterials, §5.4 on
+transit, and §6.5.2 with Tables 6.3 and 6.4 on traveller diversion.
 
 - ES-1: about 430 ramp meters on about 210 miles of freeway; first tested in 1969. The study
   was required by the legislature after "some members of the public have recently questioned
@@ -49,6 +50,26 @@ and §4.3.4 on crash data.
   normally expected due to seasonal variation".
 - ES-5: fuel consumption was "the only criteria category which was worsened by ramp metering",
   by 5.5 million gallons a year.
+- §5.2.2 (p. 5-9): "With the meters off, a peak period volume traffic reduction of about nine
+  percent was observed for all study corridors, or approximately 1,200 vehicles per
+  corridor." "There was minimal traffic diversion onto the studied parallel arterials due to
+  the shutdown. In fact, an average decrease of 56 vehicles per studied parallel arterial was
+  observed in the "without" period". Table 5.4 (p. 5-11), "All Arterials" average volume:
+  2,458.50 with metering, 2,401.81 without, a difference of −56.69 vehicles, "0%". Individual
+  arterial directions range from −40% to +40%.
+- §5.4 (p. 5-28): "No overall change in transit ridership was observed during the "without"
+  study period." "The net transit ridership increase between the two study periods was only
+  1.1 percent (about 300 additional riders out of 30,000 from 18 bus lines). This increase was
+  well within the expected seasonal variation. Park-and-ride usage increased by 6.4 percent,
+  or approximately 300 more vehicles out of 3,000 at 18 park-and-ride lots."
+- §6.5.2 (p. 6-21): in the "without" survey, "respondents who frequently used a particular
+  freeway were asked whether following the ramp meter shutdown they experimented with
+  different routes, and whether they left earlier or later to avoid traffic congestion.
+  Roughly a quarter of the random survey respondents experimented with either route or
+  time-of-day diversions." Table 6.4 (p. 6-22), random sample and the I-494, I-35E, I-35W and
+  I-94 corridor samples: "Tried other routes since the ramp meter shutdown" 23.3%, 45.3%,
+  36.0%, 35.7%, 41.9%; "Sometimes left earlier or later to avoid traffic congestion" 25.6%,
+  40.2%, 33.9%, 41.7%, 33.1%.
 
 **Defects noticed:**
 
@@ -58,5 +79,9 @@ and §4.3.4 on crash data.
 - ES-6 to ES-7 give the peak-hour speed fall as "18 miles per hour" after a page break and a
   figure; the text layout makes that clause hard to check against the body, and it is not
   used here.
-- The body of the report beyond the Executive Summary and §4.3.4, and the separate Appendix,
-  were not read.
+- Table 5.4 in the extracted text sets the vehicle-difference row one column out of line with
+  the volume rows for some arterials; the "All Arterials" column is unaffected.
+- Table 6.4 reports shares of respondents who tried a route or time change, not the share of
+  trips moved, and gives no destination for the moved trips.
+- Beyond the sections listed above, the body of the report and the separate Appendix were
+  not read.
