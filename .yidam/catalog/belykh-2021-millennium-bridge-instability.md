@@ -63,6 +63,18 @@ article number and date are from Crossref.
   Millennium Bridge's pre-reopening tests, in which "Up to N = 275 pedestrians were added
   individually at equally spaced time intervals"; simulated walkers were added every 20 s or
   10 s.
+- **What σ̄ depends on** (a later reading). Each walker's contribution depends on "that
+  pedestrian's stride frequency ω i as well as the vibration frequency Ω of the bridge"
+  (Analytical prediction). "Any interaction between pedestrians other than indirectly through
+  the bridge motion is ignored." (Simulation results.) "For all three models, we find the
+  average value of σ ¯ to be mostly a function of the frequency ratio, being only a weak
+  function of the pedestrian or bridge frequencies independently." (Results, Frequency
+  dependence; Fig. 4 plots σ̄ and N_crit against Ω/ω̄.) In Model 3, leg switching "depends
+  on the lateral motion of the centre of mass, rather than the forward walking speed"
+  (Methods). Discussion: "inclusion of further features such as mode shapes and possible
+  pedestrian-to-pedestrian interactions in dense crowds may lead to improved guidelines for
+  bridge design. In particular, crowd congestion can cause footfall frequencies to enter into
+  bands that are more likely to trigger instability".
 - **Discussion**: designing against the instability by frequency avoidance is "potentially
   dangerous"; low-frequency bridges, near 0.4 Hz, are not safe from it; "Preventative measures
   such as tuned mass dampers are expensive, and there are incentives for arguing that they are
