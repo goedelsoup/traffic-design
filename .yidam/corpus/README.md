@@ -473,7 +473,7 @@ Sorted by: kind, then alphabetically.
 | [pedestrian-fatality-risk.yml](performance-measure/pedestrian-fatality-risk.yml) | performance-measure | Pedestrian fatality risk given a crash | 7 | 4v / 4i / 0o | 0v / 1i / 0o | 45 |
 | [pedestrian-mortality-rate.yml](performance-measure/pedestrian-mortality-rate.yml) | performance-measure | Pedestrian mortality rate per person-year | 2 | 1v / 2i / 0o | — | 22 |
 | [pedestrian-vehicle-crash-frequency.yml](performance-measure/pedestrian-vehicle-crash-frequency.yml) | performance-measure | Pedestrian–vehicle crash frequency | 4 | 1v / 2i / 0o | 0v / 1i / 0o | 26 |
-| [post-encroachment-time.yml](performance-measure/post-encroachment-time.yml) | performance-measure | Post-encroachment time | 5 | 4v / 3i / 1o | 0v / 1i / 0o | 38 |
+| [post-encroachment-time.yml](performance-measure/post-encroachment-time.yml) | performance-measure | Post-encroachment time | 5 | 7v / 5i / 1o | 0v / 1i / 0o | 47 |
 | [specific-flow.yml](performance-measure/specific-flow.yml) | performance-measure | Specific flow | 2 | 0v / 2i / 0o | — | 15 |
 | [stair-exit-flow.yml](performance-measure/stair-exit-flow.yml) | performance-measure | Stair exit flow | 3 | 2v / 1i / 0o | 0v / 1i / 0o | 21 |
 | [stair-travel-speed.yml](performance-measure/stair-travel-speed.yml) | performance-measure | Stair travel speed | 6 | 3v / 4i / 0o | 0v / 1i / 0o | 35 |
@@ -509,7 +509,7 @@ Sorted by: kind, then alphabetically.
 | [freeway-lane-drop-in-rain.yml](scenario/freeway-lane-drop-in-rain.yml) | scenario | Freeway lane drop at the evening peak in rain | 11 | 5v / 11i / 1o | 0v / 1i / 0o | 70 |
 | [greenway-trail-crossing-of-a-35-mph-street.yml](scenario/greenway-trail-crossing-of-a-35-mph-street.yml) | scenario | Greenway trail crossing a multilane 35 mph street, push-button beacon | 9 | 11v / 9i / 3o | — | 74 |
 | [multilane-rrfb-crossing-at-night.yml](scenario/multilane-rrfb-crossing-at-night.yml) | scenario | Multilane uncontrolled crosswalk with an RRFB, after dark | 8 | 5v / 4i / 1o | — | 51 |
-| [near-side-truck-turn-at-signal.yml](scenario/near-side-truck-turn-at-signal.yml) | scenario | Large truck making the near-side turn at a signalized intersection in the peak | 5 | 6v / 6i / 1o | — | 44 |
+| [near-side-truck-turn-at-signal.yml](scenario/near-side-truck-turn-at-signal.yml) | scenario | Large truck making the near-side turn at a signalized intersection in the peak | 5 | 7v / 6i / 1o | — | 47 |
 | [older-day-centre-group-leaving-by-one-door.yml](scenario/older-day-centre-group-leaving-by-one-door.yml) | scenario | Sixty older adults leaving a day-centre room by one 750 mm door | 11 | 8v / 11i / 2o | 0v / 2i / 0o | 72 |
 | [older-walker-crossing-a-30-mph-road-by-a-central-refuge.yml](scenario/older-walker-crossing-a-30-mph-road-by-a-central-refuge.yml) | scenario | Older walker crossing a 30 mph road by an uncontrolled central refuge | 8 | 10v / 14i / 5o | — | 76 |
 | [older-walker-passing-a-car-reversing-out-of-a-house-drive.yml](scenario/older-walker-passing-a-car-reversing-out-of-a-house-drive.yml) | scenario | Older walker passing a car reversing out of a house drive | 11 | 7v / 7i / 2o | 0v / 1i / 0o | 60 |
