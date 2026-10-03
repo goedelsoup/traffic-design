@@ -1,6 +1,6 @@
 ---
 name: "Department for Transport — Road traffic estimates, tables TRA0101 and TRA0104 (vehicle miles by vehicle type and road class)"
-description: "Annual vehicle miles driven in Great Britain by vehicle type, and by vehicle type and road class with an urban–rural split, from the National Road Traffic Survey; read for 2021–2025, for cars and taxis and for light commercial vehicles."
+description: "Annual vehicle miles driven in Great Britain by vehicle type, and by vehicle type and road class with an urban–rural split, from the National Road Traffic Survey; read for 2021–2025, for cars and taxis and for light commercial vehicles, later for buses and coaches and for motorcycles."
 type: dataset
 obtained: true
 retrieved: 2026-10-01
@@ -53,11 +53,27 @@ The cover sheet, notes and data sheet of each table; the 2021–2025 columns clo
   9.8, 10, 9.9. Summed by the reader: cars and taxis 453.3, light commercial 84.5.
   Motorways are not split by urban and rural.
 
+- **Buses and coaches, and motorcycles (read 2026-10-03).** TRA0101, billion vehicle miles,
+  2021–2025: "Other Vehicles: Buses and Coaches" 1.8, 2.0, 1.9, 2.0, 2.0; "Other Vehicles:
+  Motorcycles" 2.5, 2.8, 2.9, 3.0, 3.0. Summed by the reader: buses and coaches 9.7,
+  motorcycles 14.2. Note 3: "Total of all other vehicles (such as motorcycles, buses, and
+  coaches)." TRA0104, 2021–2025, buses and coaches: motorway 0.1, 0.1, 0.2, 0.2, 0.2; 'A'
+  trunk rural 0.1 each year; 'A' principal rural 0.2, 0.3, 0.3, 0.3, 0.3; 'A' trunk urban
+  0.0 each year; 'A' principal urban 0.4, 0.5, 0.5, 0.5, 0.5; minor rural 0.3 each year;
+  minor urban 0.6, 0.7, 0.6, 0.6, 0.6. Motorcycles: motorway 0.1, 0.2, 0.2, 0.2, 0.2; 'A'
+  trunk rural 0.2 each year; 'A' principal rural 0.4, 0.4, 0.4, 0.4, 0.5; 'A' trunk urban 0.0
+  each year; 'A' principal urban 0.4, 0.5, 0.5, 0.5, 0.6; minor rural 0.4, 0.5, 0.4, 0.4,
+  0.4; minor urban 1.0, 1.0, 1.1, 1.1, 1.1. Summed by the reader, urban: buses and coaches
+  5.5, motorcycles 7.8; rural and motorway: buses and coaches 4.2, motorcycles 6.1.
+
 ## Defects noticed
 
 - **Note 7 on 2020–2022.** "These figures are affected by the coronavirus (COVID-19)
   pandemic."
 - **Cars and taxis are one column.** Taxi and private-hire mileage cannot be separated.
+- **Small classes, coarse cells.** Bus and motorcycle cells are 0.0–1.1 billion at 0.1
+  precision, so urban sums of ten cells can be off by up to 0.5 billion, about a tenth. The
+  table does not say whether minibuses count as buses and coaches.
 - **Rounding.** Values are given to 0.1 billion, and the sheet says "Values in this table may
   not sum due to rounding."
 - **Urban is defined by population.** The definition in note 7 is not shown to be the one the

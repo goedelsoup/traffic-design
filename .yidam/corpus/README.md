@@ -528,7 +528,7 @@ Sorted by: kind, then alphabetically.
 | [automated-driving-system-vehicle.yml](vehicle-type/automated-driving-system-vehicle.yml) | vehicle-type | Automated driving system vehicle | 5 | 8v / 6i / 1o | 0v / 2i / 0o | 44 |
 | [battery-electric-car.yml](vehicle-type/battery-electric-car.yml) | vehicle-type | Battery electric car | 5 | 11v / 3i / 1o | — | 44 |
 | [cargo-bicycle.yml](vehicle-type/cargo-bicycle.yml) | vehicle-type | Cargo bicycle | 3 | 12v / 7i / 2o | 0v / 1i / 0o | 51 |
-| [city-bus.yml](vehicle-type/city-bus.yml) | vehicle-type | City bus | 6 | 11v / 7i / 3o | 1v / 1i / 0o | 61 |
+| [city-bus.yml](vehicle-type/city-bus.yml) | vehicle-type | City bus | 8 | 13v / 14i / 3o | 1v / 1i / 0o | 82 |
 | [conventional-bicycle.yml](vehicle-type/conventional-bicycle.yml) | vehicle-type | Conventional bicycle | 4 | 13v / 14i / 2o | — | 69 |
 | [electric-kick-scooter.yml](vehicle-type/electric-kick-scooter.yml) | vehicle-type | Electric kick scooter | 3 | 9v / 5i / 1o | — | 39 |
 | [emergency-response-vehicle.yml](vehicle-type/emergency-response-vehicle.yml) | vehicle-type | Emergency response vehicle | 7 | 12v / 8i / 1o | 1v / 2i / 0o | 68 |
