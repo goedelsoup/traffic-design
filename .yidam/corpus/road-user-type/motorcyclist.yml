@@ -12,7 +12,19 @@ description: |
   Source: Table 9, Model 6. See
   [that finding](../finding/suman-2026-patna-safety-margin.yml). Whether that comes from the
   rider's weaving or from pedestrians misjudging a small vehicle is [open].
-  No source read gives a typical speed or the rider's own crash risk. [open] The role is kept
+  **Risk per mile.** In Great Britain, 2021–2025, police recorded 1,622 motorcycle riders
+  killed and 77,234 hurt over 14.2 billion motorcycle miles. Car and taxi drivers: 2,435 killed
+  and 247,694 hurt over 1,235.2 billion miles. [verified] Sources:
+  [STATS19 motorcyclists](../../catalog/dft-stats19-2021-2025-motorcyclists-by-month.md);
+  [DfT TRA0101 and TRA0104](../../catalog/dft-tra0101-tra0104-vehicle-miles.md). That is about
+  114 rider deaths per billion vehicle miles against 2.0 for car drivers, some 58 times as many.
+  For all casualties the ratio is about 27. [inference] Urban roads give about 52 times for
+  deaths and 24 for all casualties; rural roads and motorways about 79 and 26. [inference] So
+  a rider is hurt per mile at about the same multiple of a driver's rate wherever they ride,
+  but the death multiple is higher outside towns. [inference] A rider hurt on a rural road or
+  motorway died in 5.0% of cases, against 0.8% in town. [inference] The urban split assumes that
+  the police code and the traffic survey draw urban boundaries alike, and the motorcycle
+  mileage is a rounded small sample. [inference] A typical riding speed is still [open]. The role is kept
   apart from the [driver](driver.yml), which is enclosed, and from the
   [e-scooter rider](e-scooter-rider.yml), who is not in general traffic. [inference]
   A rider at work is held as a separate role, the
@@ -76,6 +88,8 @@ links:
   - target: ../../catalog/dft-tra0305-traffic-by-month.md
     relationship: cites
   - target: ../../catalog/dft-stats19-2021-2025-motorcyclists-by-month.md
+    relationship: cites
+  - target: ../../catalog/dft-tra0101-tra0104-vehicle-miles.md
     relationship: cites
   - target: ../demand-profile/motorcycle-riding-season.yml
     relationship: related-to
