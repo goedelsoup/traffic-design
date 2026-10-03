@@ -18,8 +18,21 @@ description: |
   [local-street traffic circle](local-street-traffic-circle.yml), raised injured cyclists'
   odds of injury where two local streets met (adjusted OR 7.98). [verified] Source:
   [Harris et al. 2013](../../catalog/harris-2013.md) Abstract and Table 1. That result is
-  for the small circle, not for this form. What a full single-lane roundabout does for
-  cyclists is not settled by the sources held. [open]
+  for the small circle, not for this form. [inference]
+  For the full form, a US study filmed 690 cyclist events at 19 legs of seven roundabouts,
+  only two of which had two lanes. [verified] It saw no crash and four conflicts (0.6%).
+  [verified] Two came from riders crossing from the exit side without slowing, one from a
+  rider entering the wrong way, and one from a rider circulating at the outside edge as a
+  vehicle exited. [verified] Source:
+  [NCHRP Report 572](../../catalog/nchrp-572.md) pp. 89–94. In the circulatory roadway 83%
+  of riders took the middle of the lane; on entry 73% kept to the edge. [verified] Of 193
+  entries on the road, 188 were made with no vehicle present. [verified] Its crash records,
+  at 39 roundabouts over a mean 3.8 years, held 3 cyclist crashes of 138 on single-lane legs.
+  [verified] Source: the same catalog, Table 6. So under light traffic the form showed few
+  conflicts for cyclists, and the one in the circulatory roadway came from riding at its
+  edge. [inference] The study reports no cycle or motor volumes and no comparison with the
+  junctions these roundabouts replaced. What the form does for cyclists under busier
+  traffic, against the junction it replaces, remains [open].
   One lane per entry also caps what the form carries. A five-arm single-lane roundabout 43 m
   across, with 2550 vehicles in its morning peak hour, had two arms at level of service F by
   the Slovak capacity method. [verified] The longest 95th-percentile queue was 312.4 m.
@@ -43,6 +56,8 @@ links:
   - target: ../../catalog/nchrp-1043.md
     relationship: cites
   - target: ../../catalog/harris-2013.md
+    relationship: cites
+  - target: ../../catalog/nchrp-572.md
     relationship: cites
   - target: ../../catalog/culik-2025-turbo-roundabout-conversion.md
     relationship: cites
