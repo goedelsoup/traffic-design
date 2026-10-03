@@ -63,6 +63,18 @@ mph 240 to 135, relative 0.60; 40 mph and over 19 to 8, relative 0.47.
 All collisions, any road user, autumn switch hour: 20 and 30 mph 1,324 to 1,889, relative to
 controls 1.42; 40 mph and over 514 to 809, relative 1.64.
 
+Collisions with a pedestrian casualty in the autumn switch hour after the change, by
+`light_conditions` (4 lights lit, 5 lights unlit, 6 no lighting, 7 lighting unknown): 20 and
+30 mph, 468 / 13 / 22 / 40; 40 mph and over, 23 / 0 / 19 / 3. So of those coded dark, 86% on
+20 and 30 mph roads were lit (93% where lighting was known), and 51% on roads of 40 mph and
+over. Before the change the same hour held 47 such collisions coded dark on 20 and 30 mph
+roads and 1 on faster roads.
+
+Approximate 95% intervals for the autumn pedestrian ratios relative to controls, treating
+each count as Poisson on the log scale: 20 and 30 mph 1.78 (1.52–2.09); 40 mph and over 2.22
+(1.23–4.02). The pedestrian ratio over the all-collision ratio is 1.25 on 20 and 30 mph roads
+and 1.35 on faster roads.
+
 Weekday pedestrian casualties at all hours: autumn 4,581 before and 5,423 after; spring 4,171
 before and 3,456 after.
 
