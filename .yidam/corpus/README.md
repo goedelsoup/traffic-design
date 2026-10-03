@@ -58,7 +58,7 @@ Sorted by: kind, then alphabetically.
 | [flooded-carriageway.yml](context/flooded-carriageway.yml) | context | Flooded carriageway | 6 | 8v / 5i / 2o | 0v / 4i / 0o | 44 |
 | [fog.yml](context/fog.yml) | context | Fog | 4 | 6v / 6i / 1o | 1v / 0i / 1o | 39 |
 | [high-winds.yml](context/high-winds.yml) | context | High winds | 8 | 9v / 7i / 1o | 1v / 2i / 0o | 58 |
-| [low-sun-glare.yml](context/low-sun-glare.yml) | context | Low-sun glare | 4 | 6v / 6i / 1o | 0v / 2i / 0o | 39 |
+| [low-sun-glare.yml](context/low-sun-glare.yml) | context | Low-sun glare | 5 | 9v / 9i / 1o | 0v / 2i / 0o | 55 |
 | [mass-public-event.yml](context/mass-public-event.yml) | context | Mass public event | 4 | 14v / 7i / 1o | 0v / 1i / 0o | 65 |
 | [oil-or-diesel-on-carriageway.yml](context/oil-or-diesel-on-carriageway.yml) | context | Oil or diesel on the carriageway | 10 | 14v / 21i / 3o | 0v / 2i / 0o | 83 |
 | [pandemic-movement-restriction.yml](context/pandemic-movement-restriction.yml) | context | Pandemic movement restriction | 3 | 2v / 4i / 2o | — | 30 |
