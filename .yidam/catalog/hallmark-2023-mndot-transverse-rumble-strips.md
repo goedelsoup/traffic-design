@@ -32,6 +32,32 @@ body, which run 14 behind the PDF page index; the executive summary is cited by 
 - Noise: no significant exterior difference between 6- and 12-strip panels, Executive
   Summary and Chapter 4.
 
+A later reading (2026-10-03) added Chapter 4 in full, Table 3-9 and Chapter 5.
+
+- **Exterior noise, p. 62.** One passenger car, ten runs per site at about 45 mph. Site 108
+  West, 6 strips: "The greatest noise measures for each run ranged from 81.7 to 101.6 dB (with
+  a standard deviation of 5.9)". Site 108 East, 12 strips: "Sound levels ranged from 78.3 to
+  99.8 dB, with an average of 83.8 dB (and a standard deviation of 6.9)". "In general, no
+  significant differences were noted between 6-rumble strip panels versus 12-rumble strip
+  panels." (p. 64)
+- **Interior noise, p. 66.** "the average interior noise for the panel with 6 rumble strips
+  was 72 dB, and the maximum for the 12-rumble strip panel was 78 dB. The average upstream
+  (control) level was 56 to 58 dB. The 6-rumble strip pattern was approximately 15 dB higher,
+  and the 12-rumble strip pattern was about 26 dB higher than the measured road noise."
+  "Levels would be lower for a heavy truck. As a result, anecdotally the 12-rumble strip
+  pattern may be better for larger vehicles."
+- **Score by design, Table 3-9, p. 59, and p. 70.** One point for a moderate improvement and
+  two for a major one in average speed, share over 45 mph, type of stop and late braking, at
+  1 and 9 months; a worsening scored 0. "Table 3-9. Quantitative summary of performance by type
+  of design": 2 panels/6 strips 0.67; 2 panels/12 strips 0.44; 3 panels/6 strips 0.88;
+  3 panels/12 strips 1.33. Of 3 panels/6 strips: "this design only included one site that
+  performed well overall, so the results should be used with caution."
+- **Stops at 1 month, pp. 68–69.** "Three sites experienced no change or decreases in
+  full/rolling stops (Sites 106 and 112, which had 2 panels and 6 rumble strips, and Site
+  104, which had 3 panels and 12 rumble strips)." The five improving sites were 103 and 111
+  (2 panels, 12 strips), 108 West (3 panels, 6 strips), and 108 East and 117 (3 panels, 12
+  strips).
+
 ## Defects
 
 - No control intersections; the upstream speed location was meant as a within-site control,
@@ -44,3 +70,11 @@ body, which run 14 behind the PDF page index; the executive summary is cited by 
   p. 51.
 - Surrogate measures only; no crashes.
 - Figure 3-4 counts of evasive manoeuvres are read only from the text, not the chart values.
+- The interior comparison sets a 6-strip average against a 12-strip maximum, and 78 dB less
+  56–58 dB is 20–22 dB, not "about 26", p. 66.
+- The worked example for 2 panels/6 strips sums to "Value = 0.75" (p. 59), while Table 3-9
+  gives 0.67.
+- Exterior noise was measured at one site pair (108 West and East) with one car.
+- [Sallam et al. 2026](sallam-2026-transverse-rumble-strip-noise.md) credits this report with
+  "a reduction in external noise levels of 2.6 dBA achieved by a 6-transverse rumble strip
+  panel compared to a 12-strip panel". No such figure appears in the text read here.
