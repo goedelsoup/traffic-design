@@ -22,9 +22,17 @@ description: |
   That spacing matches the shortest limit in its own table. [inference] At the
   [design walking speed](walking-speed.yml) of 1.07 m/s, 50 m takes under a minute.
   [inference] The survey is undated and unreferenced in the guide, and how its results became
-  the table's limits is not stated. [verified] Source: §3.4. How these limits vary with age,
-  and whether a 50 m limit holds for older pedestrians without a diagnosed impairment, are
-  [open] in the source read.
+  the table's limits is not stated. [verified] Source: §3.4.
+  **Age.** The guide gives no walking distance by age. Older people appear only in general
+  terms, as in "Many disabled people, particularly older people, have more than one
+  impairment." [verified] Source: §3.1, p.19. Its one other distance rule is for bus stops:
+  "nobody in the neighbourhood is required to walk more than 400 metres from their home",
+  with "the maximum distance" cut "by 10 metres for every 1 metre of rise or fall". That rule
+  has no age term either. [verified] Source: §9.1, p.84. These are from a search of the whole
+  text, so the absence is a reading, not a printed statement. [inference] So the guide cannot
+  say whether a 50 m limit holds for older pedestrians without a diagnosed impairment; it
+  treats age only as a reason many disabled people have more than one impairment.
+  [inference] How rest distance varies with age needs another source and stays [open].
 properties:
   factor_kind: motor
   unit: m
