@@ -107,7 +107,7 @@ Sorted by: kind, then alphabetically.
 | [pedestrian-priority-at-uncontrolled-crosswalk.yml](control-scheme/pedestrian-priority-at-uncontrolled-crosswalk.yml) | control-scheme | Pedestrian priority at an uncontrolled crosswalk | 3 | 2v / 2i / 0o | — | 22 |
 | [protected-left-turn-phasing.yml](control-scheme/protected-left-turn-phasing.yml) | control-scheme | Protected left-turn phasing | 13 | 15v / 10i / 2o | 1v / 0i / 0o | 99 |
 | [ramp-metering.yml](control-scheme/ramp-metering.yml) | control-scheme | Ramp metering | 3 | 13v / 7i / 1o | 0v / 1i / 0o | 56 |
-| [red-light-camera-enforcement.yml](control-scheme/red-light-camera-enforcement.yml) | control-scheme | Red light camera enforcement | 11 | 16v / 10i / 2o | 3v / 5i / 0o | 107 |
+| [red-light-camera-enforcement.yml](control-scheme/red-light-camera-enforcement.yml) | control-scheme | Red light camera enforcement | 11 | 18v / 12i / 2o | 3v / 5i / 0o | 115 |
 | [right-turn-on-red.yml](control-scheme/right-turn-on-red.yml) | control-scheme | Right turn on red | 4 | 25v / 7i / 2o | — | 97 |
 | [school-crossing-patrol.yml](control-scheme/school-crossing-patrol.yml) | control-scheme | School crossing patrol | 7 | 10v / 10i / 1o | — | 63 |
 | [signed-area-wide-low-speed-limit.yml](control-scheme/signed-area-wide-low-speed-limit.yml) | control-scheme | Signed area-wide low speed limit (30 km/h, 20 mph) | 6 | 9v / 8i / 2o | — | 55 |
