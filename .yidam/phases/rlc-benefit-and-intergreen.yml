@@ -1,0 +1,9 @@
+format_version: 1
+phase: rlc-benefit-and-intergreen
+type: Investigation
+input:
+  commit: 0a9c8773b77ef10b864aa7bc03300b6d367e2267
+  manifest_sha256: fd83b96d530baf4f7d35b51705f10645db69e969ebf9448f72a7da1ab800be67
+  config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
+  kuten: inquiry
+  kuten_revision: 2
