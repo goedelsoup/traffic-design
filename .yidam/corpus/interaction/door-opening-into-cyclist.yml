@@ -30,7 +30,18 @@ description: |
   The other segment crash type with a passing geometry is
   [overtaking](motor-vehicle-overtaking-cyclist.yml), which is commoner on faster rural roads.
   [verified] Source: Table 5. Whether a bike lane marked between parked cars and traffic reduces dooring or
-  moves cyclists into the door zone is [open]; no source read here measures it.
+  moves cyclists into the door zone has no before-and-after study here. British police
+  records for 2021–2025 lean one way. Among cyclists in collisions, 1.63% of those in a cycle
+  lane on the carriageway hit an open door, against 0.88% of those on the main carriageway;
+  the odds ratio, adjusted for speed limit, urban or rural and junction, is 1.59
+  (1.19–2.11). [verified] Source:
+  [STATS19 pedal cycles](../../catalog/dft-stats19-2021-2025-pedal-cycles-on-footway.md),
+  "Doored in a cycle lane". The excess sits on 30 mph urban roads, 2.95 (2.04–4.27), and away
+  from junctions, 2.75; on 20 mph urban roads the lane shows no excess, 0.63 (0.39–1.03).
+  [verified] So a lane on a 30 mph street appears to carry riders through the door zone rather
+  than keep them out of it. [inference] These are shares of collisions, not rates per ride, and
+  the record does not say whether the lane ran beside parking. [verified] So whether a lane
+  raises the risk of being doored per kilometre is still [open].
   Where there is no bike lane, the US manual offers a
   [shared lane marking](../control-device/shared-lane-marking.yml) for this purpose. Beside
   parallel parking, its centre should be at least 11 ft (3.35 m) from the curb. [verified]
@@ -83,6 +94,8 @@ links:
     relationship: related-to
     claim_tag: inference
   - target: ../../catalog/chen-2018-taipei-motorcycle-door-crashes.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-pedal-cycles-on-footway.md
     relationship: cites
   - target: ../interaction.ont.yml
     relationship: instance-of
