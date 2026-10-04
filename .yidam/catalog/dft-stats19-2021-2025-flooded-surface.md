@@ -94,6 +94,28 @@ darkness (codes 4–7).
   27.6%. Wet and fine 52,297, KSI 26.6%, one vehicle 32.3%. Wet and raining 53,468, KSI
   24.1%, one vehicle 33.0%. Other weather codes on a wet surface hold 14,807 collisions.
 
+## Flood against wet, by daylight and darkness
+
+A later reading (2026-10-04) split collision severity by `light_conditions`: daylight is code
+1, darkness codes 4–7; other codes are left out. Killed or seriously injured (KSI) is
+collision severity 1 or 2. Odds ratios are the reader's, flood against wet or damp.
+
+| | Flood KSI | Wet KSI | Dry KSI |
+|---|---:|---:|---:|
+| Daylight, all roads | 102 of 371 (27.5%) | 15,178 of 65,474 (23.2%) | 68,672 of 290,973 (23.6%) |
+| Darkness, all roads | 113 of 416 (27.2%) | 15,393 of 55,095 (27.9%) | 22,226 of 83,284 (26.7%) |
+| Daylight, rural 60/70 mph | 75 of 236 (31.8%) | 4,066 of 14,447 (28.1%) | 14,615 of 44,343 (33.0%) |
+| Darkness, rural 60/70 mph | 64 of 254 (25.2%) | 3,643 of 11,030 (33.0%) | 4,107 of 11,848 (34.7%) |
+
+- **Rural 60/70 mph, flood against wet.** Daylight OR 1.19 (0.90–1.57); darkness 0.68
+  (0.51–0.91); darkness over daylight 0.57 (0.39–0.85).
+- **All roads, Mantel–Haenszel by area × limit.** Daylight 1.17 (0.93–1.47); darkness 0.85
+  (0.68–1.06).
+- **Darkness by lighting, all roads.** Lit: flood 36 of 127 (28.3%), wet 10,149 of 38,768
+  (26.2%). No street lighting: flood 73 of 268 (27.2%), wet 4,276 of 12,484 (34.3%).
+- **Flood collisions by light.** Daylight 371, of which 211 (56.9%) involved one vehicle, and
+  45.2% of vehicles skidded; darkness 416, 64.2% and 49.9%.
+
 ## Defects noticed
 
 - **No exposure.** No count of vehicle-kilometres driven on flooded roads, so the table

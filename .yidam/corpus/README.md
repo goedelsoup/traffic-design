@@ -55,7 +55,7 @@ Sorted by: kind, then alphabetically.
 | [dust-storm.yml](context/dust-storm.yml) | context | Dust storm | 8 | 7v / 4i / 1o | 1v / 2i / 2o | 55 |
 | [emergency-evacuation.yml](context/emergency-evacuation.yml) | context | Emergency evacuation | 3 | 0v / 2i / 1o | — | 17 |
 | [extreme-heat.yml](context/extreme-heat.yml) | context | Extreme heat | 7 | 11v / 5i / 1o | 0v / 4i / 0o | 55 |
-| [flooded-carriageway.yml](context/flooded-carriageway.yml) | context | Flooded carriageway | 6 | 8v / 5i / 2o | 0v / 4i / 0o | 44 |
+| [flooded-carriageway.yml](context/flooded-carriageway.yml) | context | Flooded carriageway | 6 | 11v / 6i / 2o | 0v / 4i / 0o | 51 |
 | [fog.yml](context/fog.yml) | context | Fog | 4 | 6v / 6i / 1o | 1v / 0i / 1o | 39 |
 | [high-winds.yml](context/high-winds.yml) | context | High winds | 8 | 9v / 7i / 1o | 1v / 2i / 0o | 58 |
 | [low-sun-glare.yml](context/low-sun-glare.yml) | context | Low-sun glare | 5 | 9v / 9i / 1o | 0v / 2i / 0o | 55 |
