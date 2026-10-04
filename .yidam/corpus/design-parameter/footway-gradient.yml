@@ -44,8 +44,17 @@ description: |
   [Rouvier et al. 2022](../../catalog/rouvier-2022-wheelchair-barrier-biomechanics.md) §4.1.
   Going downhill a chair can run away, so that risk of a steep footway has no data here.
   [inference]
-  How slope changes walking speed or effort for older pedestrians on a street is [open]: no
-  source read here measures it. How far a route at 1 in 20 can run before
+  For walkers in general there is a pooled curve. A 1993 review of 16 usable values put
+  horizontal walking speed uphill at 1.29 m/s on 5% and 1.19 m/s on 10%, against 1.34 m/s
+  on the level, and slightly faster downhill, 1.38 and 1.40 m/s. [verified] Five of its
+  sources found no effect at all between 0 and about 8%, and three a clear fall from 5%.
+  [verified] Energy use, it says, nearly doubles at 10–12% uphill and halves on a like
+  downhill. [verified] Source:
+  [Weidmann 1993](../../catalog/weidmann-1993-transporttechnik-der-fussganger.md) pp. 24,
+  50–51, Tab. 5 (translated). So at the 1 in 20 maximum, 5%, a walker loses only about 4% of
+  speed, but at 1 in 10 about 11%, while the effort rises much faster than the speed falls.
+  [inference] The review gives no ages, so how slope changes walking speed or effort for
+  older pedestrians on a street is still [open]: no source read here measures it. How far a route at 1 in 20 can run before
   people need the landings is [open]; see
   [walking distance without a rest](../human-factor/walking-distance-without-rest.yml).
   The footway's slope also feeds its crossings. The same guide caps a dropped kerb's approach
@@ -80,6 +89,8 @@ links:
   - target: ../../catalog/dft-2021-inclusive-mobility.md
     relationship: cites
   - target: ../../catalog/rouvier-2022-wheelchair-barrier-biomechanics.md
+    relationship: cites
+  - target: ../../catalog/weidmann-1993-transporttechnik-der-fussganger.md
     relationship: cites
   - target: ../design-parameter.ont.yml
     relationship: instance-of
