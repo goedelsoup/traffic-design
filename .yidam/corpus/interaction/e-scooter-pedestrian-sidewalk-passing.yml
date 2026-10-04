@@ -29,14 +29,27 @@ description: |
   scooter was capped at 5 m/s, and no one was hit. [verified] Source: Methods, Limitations.
   The danger and alarm bands the authors draw at 0.4 and 0.7 s for facing encounters are
   shaded from a cited braking response time, and they call them "not verified limits".
-  [verified] Source: Results. So whether a Tp below 0.4 s marks a real collision risk, or
-  only discomfort, is [open], as is whether the 1.6 m minimum holds with kerbs, experienced
+  [verified] Source: Results.
+  British police records show that footway encounters do end in injury. In 2021–2025, 611
+  pedestrians on the footway or verge were struck by an e-scooter, 56% of all pedestrians
+  e-scooters struck, and 137 of them (22.4%) were killed or seriously injured. In 448 the
+  scooter was itself on the footway. [verified] Pedal cycles struck 750 pedestrians there,
+  28% of theirs. [verified] Source:
+  [STATS19 pedestrians struck by e-scooters](../../catalog/dft-stats19-2021-2025-e-scooter-pedestrians.md).
+  So the footway is where e-scooters most often hurt pedestrians. [inference] Those struck
+  were less often badly hurt than those struck by cycles, odds ratio 0.68 (0.52–0.88), with
+  area, speed limit, age and reporting system held equal. [verified] The records do not say
+  whether the pedestrian was being passed, and minor footway collisions seldom reach the
+  police. [verified] Source: the catalog's defects. So whether a Tp below 0.4 s marks a real
+  collision risk, or only discomfort, is still [open], as is whether the 1.6 m minimum holds with kerbs, experienced
   riders or faster scooters. [open]
 properties:
   interaction_type: passing
   is_conflict: depends
 links:
   - target: ../../catalog/jafari-liu-2024-escooter-pedestrian-pttc.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-e-scooter-pedestrians.md
     relationship: cites
   - target: ../interaction.ont.yml
     relationship: instance-of
