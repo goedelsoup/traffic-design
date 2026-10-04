@@ -133,6 +133,39 @@ vehicle offside with changer nearside, 310 of 562; left-hand-drive heavy goods c
 right, going-ahead nearside with changer offside, 77 of 151. The vehicle going ahead was a car
 (type 9) in 531 of 562 and 141 of 151.
 
+**Rear-ends by junction control.** A later reading took, from the same two-vehicle file,
+collisions with exactly two vehicle rows where one was struck first on its `Back` (2), the
+lead, and the other first on its `Front` (1), the follower, both from the same
+`vehicle_direction_from` (unknown and missing excluded), with the follower's
+`vehicle_manoeuvre` 19 "Going ahead", 4 "Slowing or stopping" or 5 "Moving off": 47,761.
+It added the collision fields `junction_control` (2 "Auto traffic signal", 4 "Give way or
+uncontrolled") and `junction_location` (1 "Approaching junction or waiting/parked at
+junction approach"). Junctions are `junction_detail` 13, 16, 17 or 19; "Not at junction"
+is 0. Speed limit 20 or 30 against 40–70. Lead vehicle's manoeuvre:
+
+| Control, limit | Set | Waiting to go ahead (3) | Slowing or stopping (4) | Going ahead (19) | Moving off (5) | Other |
+|---|---:|---:|---:|---:|---:|---:|
+| Signals, 20–30 | 3,550 | 1,445 | 697 | 678 | 224 | 506 |
+| Signals, 40–70 | 944 | 353 | 267 | 166 | 50 | 108 |
+| Give way or uncontrolled, 20–30 | 7,710 | 1,627 | 1,665 | 1,686 | 203 | 2,529 |
+| Give way or uncontrolled, 40–70 | 3,144 | 482 | 711 | 464 | 66 | 1,421 |
+| Not at junction, 20–30 | 12,761 | 3,839 | 3,164 | 3,948 | 481 | 1,329 |
+| Not at junction, 40–70 | 16,894 | 3,282 | 5,080 | 6,563 | 473 | 1,496 |
+
+On the approach (`junction_location` 1) only: signals 20–30, 2,706, of which waiting 1,253
+and slowing 555; signals 40–70, 724, waiting 300 and slowing 219; give way 20–30, 4,860,
+waiting 1,104 and slowing 1,090; give way 40–70, 1,946, waiting 342 and slowing 499. No
+signal rear-end had the lead's manoeuvre unknown or missing. Fatal or serious at signals:
+104 of 964 with the lead slowing or stopping, 127 of 1,798 with it waiting.
+
+Computed here (Woolf intervals; Mantel–Haenszel across the two limit bands): odds of a lead
+slowing rather than waiting, signals against give way, 0.48 (0.44–0.53); on the approach
+0.46 (0.41–0.52). Odds of slowing rather than waiting at 40–70 against 20–30: signals 1.57
+(1.31–1.88), give way 1.44 (1.26–1.65); approach only 1.65 (1.35–2.01) and 1.48
+(1.26–1.74). Ratio of the two speed effects, signals over give way, 1.09 (0.87–1.36);
+approach only 1.12 (0.86–1.44). Fatal or serious, slowing against waiting at signals,
+1.59 (1.21–2.09).
+
 ## Defects noticed
 
 - **No exposure.** No count of lane changes made or of traffic on each road class, so these
@@ -142,6 +175,9 @@ right, going-ahead nearside with changer offside, 77 of 151. The vehicle going a
 - **Directions are compass points.** On a curving road two vehicles in the same stream may be
   given different points and fall outside the set; some opposing or crossing pairs may fall
   in.
+- **No signal phase.** STATS19 does not record whether the signal was green, amber or red,
+  so a lead "slowing or stopping" at signals may be stopping for amber, for red, or for a
+  queue ahead. "Waiting to go ahead" mixes a queue at red with traffic held up downstream.
 - **Two-vehicle set only.** A lane change that makes a third vehicle brake and be struck from
   behind is left out, as are lane changes coded with some other manoeuvre for the second
   vehicle (for example slowing or stopping).
