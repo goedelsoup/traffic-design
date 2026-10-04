@@ -99,6 +99,19 @@ because the OCR garbles them.
   and Müller-Hellmann 1989; [31] Bundesminister für Verkehr, low-floor stop design, 1992;
   [197] anonymous, the same title, c. 1992, probably the same document. The 0.5 m/s is not
   said to be measured.
+- **Stair capacity** (§4.32, pp. 67–68), read in a later pass. From the stair fundamental
+  diagram (Abb. 62): "die optimale Fussgängerdichte für das Aufwärts- wie für das
+  Abwärtsgehen mit 2.23 P/m2 gleich hoch und um rund 0.5 P/m2 höher als in der Ebene. Die
+  maximale spezifische Leistungsfähigkeit beträgt beim Aufwärtsgehen 0.850 P/sm und beim
+  Abwärtsgehen 0.979 P/sm mit Geschwindigkeiten von 0.38 m/s beziehungsweise 0.44 m/s.
+  Treppen sind somit um etwa 25 % weniger leistungsfähig als ebene Fusswege" (p. 67). The
+  mean of up and down, 0.92 P/sm, lies slightly below the mean of 46 literature values, 1.05
+  P/sm, which were "häufig im Berufsverkehr mit seiner höheren Geschwindigkeit erhoben"
+  (often collected in commuter traffic with its higher speed). [121] reduces the capacities
+  to 90% down and 75% up on stairs steeper than 48%, a statement Weidmann says "muss vor
+  ihrer Weiterverwendung verifiziert werden" (p. 67). Upward capacity is 13% below downward;
+  16 literature pairs give 17% (p. 68). The figures are for one-directional flow
+  (Richtungsverkehr).
 - **Escalators, practical capacity** (§4.33.2–4.33.3, pp. 70–73), read in a later pass. At
   the entrance of a two-person escalator "nicht mit mehr als 1.75 P/s gerechnet werden"
   [144]. Capacity "wächst auch nicht an, wenn ein Teil der Benützer zusätzlich aktiv

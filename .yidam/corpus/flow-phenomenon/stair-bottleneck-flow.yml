@@ -32,6 +32,19 @@ description: |
   carries the SFPE value stays [open]: every figure is NIST's summary of a source not held,
   only one study reports queues, and the review mostly does not say whether flows are per
   nominal or effective width. [verified] Source: pp.15–18.
+  **A held synthesis.** Weidmann's 1993 review fits a stair fundamental diagram and gives
+  maximum specific flows of 0.850 persons/m-s going up and 0.979 going down, both at 2.23
+  persons/m², about 0.5 persons/m² denser than on the level, and about 25% below a level
+  walkway. [verified] The mean of 46 literature values is 1.05, which it attributes to
+  faster commuter traffic, and upward capacity runs 13% below downward against 17% in 16
+  literature pairs. [verified] Source:
+  [Weidmann 1993](../../catalog/weidmann-1993-transporttechnik-der-fussganger.md) pp. 67–68
+  (translated). Its downward 0.98 at 2.23 persons/m² sits about 18% below the SFPE maximum
+  of 1.20 at 1.91, and the queued Finnish drill's 0.80–0.83 lies between Weidmann's up and
+  down values. [inference] So a held design value for a queued descending stair is about
+  1.0 persons/m-s, not 1.2, unless the SFPE figure is per effective width and Weidmann's per
+  clear width, which neither text read settles. [inference] Weidmann's values are for normal
+  one-directional use, not evacuation, so whether urgency raises them stays [open].
 properties:
   scale: macroscopic
   medium: pedestrian
@@ -41,6 +54,8 @@ links:
   - target: ../demand-profile/evacuation-surge.yml
     relationship: driven-by
   - target: ../../catalog/nist-tn-1839.md
+    relationship: cites
+  - target: ../../catalog/weidmann-1993-transporttechnik-der-fussganger.md
     relationship: cites
   - target: ../flow-phenomenon.ont.yml
     relationship: instance-of
