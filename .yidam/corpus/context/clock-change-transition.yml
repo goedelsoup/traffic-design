@@ -41,8 +41,20 @@ description: |
   "Who was hurt in the switch hour". Walking in the hours either side barely changed. A
   change in who walks, confined to one hour, would have to take in more older walkers just
   as it got dark, the reverse of what avoiding the dark would do. So most of the jump is
-  light. [inference] Its exact share is still [open], because no count of walkers by hour is
-  held and holidays fall unevenly in the windows.
+  light. [inference]
+  Counts of walkers by hour exist for the mirror case. At about 40 Melbourne central-city
+  sensors across the spring change of October 2025, the weekday 19:00 hour, which went from
+  dark to light, changed by 1.09 against hours that stayed light (95% range over days
+  0.96–1.21) and 0.97 against hours that stayed dark (0.85–1.12). Across three choices of
+  window it ran 1.08–1.14 and 0.94–0.97. [verified] Source:
+  [Melbourne counts, every sensor](../../catalog/melbourne-pedestrian-counting-system-grand-final-all-sensors.md),
+  "Weekday hours across the spring clock change". The switch hour is the reader's reckoning
+  of sunset. [inference] Even at 1.21, walking would account for under a third of the
+  logarithm of the British ×1.81, and light, if anything, drew walkers out, so darker
+  evenings should have meant fewer walkers, not more. [inference] So exposure works against
+  the jump rather than explaining it. [inference] The exact share is still [open]: these are
+  Australian streets in spring, the controls drift by a tenth either way, and no British
+  count of walkers by hour is held.
   The [Ramadan fasting month](ramadan-fasting-month.yml) runs the experiment the other way:
   light keeps its solar time while trips move toward sunset, when the fast is broken.
   [inference] In Saudi Arabia in 2021, 24.47% of Ramadan road injuries attended by the
@@ -66,6 +78,8 @@ links:
     relationship: cites
   - target: ramadan-fasting-month.yml
     relationship: related-to
+  - target: ../../catalog/melbourne-pedestrian-counting-system-grand-final-all-sensors.md
+    relationship: cites
   - target: ../../catalog/alsofayan-2022-ramadan-sunset-road-injuries.md
     relationship: cites
   - target: ../context.ont.yml
