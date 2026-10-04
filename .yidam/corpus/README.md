@@ -116,7 +116,7 @@ Sorted by: kind, then alphabetically.
 | [yield-on-entry.yml](control-scheme/yield-on-entry.yml) | control-scheme | Yield on entry | 5 | 5v / 3i / 0o | — | 36 |
 | [commercial-street-delivery-peak.yml](demand-profile/commercial-street-delivery-peak.yml) | demand-profile | Commercial street delivery and service peak | 5 | 16v / 7i / 4o | 0v / 2i / 0o | 66 |
 | [evacuation-surge.yml](demand-profile/evacuation-surge.yml) | demand-profile | Platform evacuation surge | 3 | 0v / 5i / 0o | — | 24 |
-| [freeway-weekday-pm-peak.yml](demand-profile/freeway-weekday-pm-peak.yml) | demand-profile | Freeway weekday evening peak hour | 5 | 9v / 10i / 2o | 0v / 1i / 0o | 60 |
+| [freeway-weekday-pm-peak.yml](demand-profile/freeway-weekday-pm-peak.yml) | demand-profile | Freeway weekday evening peak hour | 5 | 10v / 11i / 2o | 0v / 1i / 0o | 64 |
 | [high-street-retail-footfall.yml](demand-profile/high-street-retail-footfall.yml) | demand-profile | Pedestrian footfall on a city-centre high street, by hour and day of week | 9 | 11v / 18i / 4o | 0v / 1i / 0o | 105 |
 | [indian-arterial-mixed-traffic.yml](demand-profile/indian-arterial-mixed-traffic.yml) | demand-profile | Mixed motor traffic on an Indian urban arterial, weekday daytime | 5 | 6v / 3i / 1o | — | 33 |
 | [motorcycle-riding-season.yml](demand-profile/motorcycle-riding-season.yml) | demand-profile | Motorcycle riding season (summer peak, winter trough) | 7 | 15v / 20i / 2o | 1v / 0i / 0o | 84 |
@@ -127,7 +127,7 @@ Sorted by: kind, then alphabetically.
 | [shared-e-scooter-trip-demand.yml](demand-profile/shared-e-scooter-trip-demand.yml) | demand-profile | Shared e-scooter trips across the day and season | 6 | 8v / 4i / 1o | 3v / 1i / 0o | 47 |
 | [signalised-intersection-daily-pedestrians.yml](demand-profile/signalised-intersection-daily-pedestrians.yml) | demand-profile | Daily pedestrian demand at a signalised intersection | 5 | 11v / 4i / 0o | — | 50 |
 | [stadium-event-pulse.yml](demand-profile/stadium-event-pulse.yml) | demand-profile | Pedestrian arrival and departure pulses on a park path to a stadium | 8 | 4v / 25i / 2o | — | 81 |
-| [summer-holiday-month-traffic.yml](demand-profile/summer-holiday-month-traffic.yml) | demand-profile | Summer holiday month traffic (motorways up, towns down) | 9 | 15v / 14i / 1o | 2v / 4i / 0o | 87 |
+| [summer-holiday-month-traffic.yml](demand-profile/summer-holiday-month-traffic.yml) | demand-profile | Summer holiday month traffic (motorways up, towns down) | 10 | 17v / 16i / 2o | 2v / 4i / 0o | 102 |
 | [summer-weekday-commuter-trail-cycling.yml](demand-profile/summer-weekday-commuter-trail-cycling.yml) | demand-profile | Summer weekday cycling on a commuter trail, Monday to Friday | 4 | 14v / 14i / 2o | 1v / 0i / 0o | 74 |
 | [transit-hub-commuter-footfall.yml](demand-profile/transit-hub-commuter-footfall.yml) | demand-profile | Pedestrian footfall outside a city rail terminal on a weekday morning | 7 | 4v / 19i / 3o | 0v / 1i / 0o | 81 |
 | [weekday-am-peak.yml](demand-profile/weekday-am-peak.yml) | demand-profile | Weekday morning peak hour | 3 | 4v / 3i / 0o | — | 28 |
