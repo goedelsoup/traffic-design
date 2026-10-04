@@ -185,6 +185,12 @@ because the OCR garbles them.
   on stairs and ramps; these "sind indessen für allgemeine Verhältnisse ungenügend und
   gelten höchstens, wenn keine Gepäckbeförderung angenommen werden muss" (are inadequate for
   general conditions and hold at most where no luggage need be assumed) (p. 59).
+- **Handrails on stairs** (§4.22.2, p. 61), read in a later pass. Closing the list of
+  obstacle widths: "Bei Handläufen von Treppen müssen 0.31 m in Abzug gebracht werden [5]"
+  (at stair handrails 0.31 m must be deducted). [5] is Annesley, Dix, Bewick and Buchanan,
+  "Development and Application of Pedestrian Assignment Models in London Railway Station
+  Studies", *Traffic Engineering + Control*, July/August 1989, pp. 345–352. Whether the
+  deduction is per handrail or per stair is not said.
 - **Space taken by a standing person** (§2.32, pp. 14–16; §4.21.1, pp. 56–57), read in a
   later pass. Mean maximum body breadth 0.46 m and depth 0.23 m, 97.5% values about 0.50 and
   0.27 m [44] (p. 14). As an ellipse, unclothed and without luggage, "rund 0.085 m2, was
