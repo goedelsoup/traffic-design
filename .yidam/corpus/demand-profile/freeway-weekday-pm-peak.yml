@@ -29,8 +29,15 @@ description: |
   [DfT TRA0305](../../catalog/dft-tra0305-traffic-by-month.md); see the
   [summer holiday month](summer-holiday-month-traffic.yml). So in the holiday month a freeway
   may carry more traffic with a less familiar driver population at once, and a check at the
-  commuter peak alone could miss it. [inference] Whether the holiday peak hour exceeds the
-  commuter peak hour is [open]; that table gives daily averages only.
+  commuter peak alone could miss it. [inference] An hourly sheet narrows it. Cars on all
+  British roads spread their August day slightly more than in September: the busiest hour
+  held 0.0807 of the day's traffic against 0.0825, a mean over 2022–2025. [verified] Source:
+  [DfT TRA0305d](../../catalog/dft-tra0305-traffic-by-month.md), "TRA0305d, cars and taxis by
+  hour of day". If motorways share that shape, their busiest average August hour for cars is
+  4–8% above September's and the highest of the year, because the 8% daily rise outweighs
+  the flatter day. [inference] That is an hour averaged over all days of the month. Whether
+  the holiday peak hour exceeds the weekday commuter peak hour on a motorway is still
+  [open]: no motorway or weekday hourly profile is held.
   Arrivals are recorded as random because no upstream signals platoon them. Ramp metering or a
   nearby interchange could change this. [inference] No hourly volume is recorded, because
   none of the sources held reports one for a profiled freeway. [verified] Of the 249 counts
