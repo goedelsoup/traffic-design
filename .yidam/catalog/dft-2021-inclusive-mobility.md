@@ -26,7 +26,8 @@ Width and height clearance (p. 28) and the street works passages of §4.9 (pp. 3
 A third reading added §3.4 Walking distances (p. 26) and §4.5 Seating (p. 31). A fourth
 added the refuge-island paragraph of §4.10 (p. 43). A fifth searched the whole text for
 age-specific guidance and read §3.1 (p. 19) and §9.1 The siting of bus stops (p. 84). A sixth read §9.2 Raised bus
-boarding areas (p. 85) and the boarding-ramp paragraph of §9.3 (p. 86).
+boarding areas (p. 85) and the boarding-ramp paragraph of §9.3 (p. 86). A seventh read §3.3
+Wheelchair users, pp. 20–21.
 Other sections were not read closely.
 
 - Status: "This document is a guide to best practice on access to pedestrian and transport
@@ -91,6 +92,13 @@ Other sections were not read closely.
   greater than 25mm high, may otherwise find it difficult to differentiate between where the
   footway ends and the carriageway begins."
 
+- §3.3 (pp. 20–21), wheelchair users, from "A comprehensive set of measurements of
+  wheelchair users visiting the Mobility Roadshow (1999)". Height: "The overall mean height
+  for all types of wheelchair users was 1243mm, with a 5th percentile of 1076mm, 95th
+  percentile of 1374mm and a maximum of just over 1450mm"; mobility scooter users mean
+  1340 mm, 5th and 95th percentiles 1202 mm and 1438 mm (p. 20). Eye height "is around
+  120-130mm below seated height, giving a 5th-95th percentile range for wheelchair users from
+  960mm to 1250mm (1080mm to 1315mm for mobility scooter users)" (p. 21).
 - §9.2 (p. 85), raised bus boarding areas: "The standard kerb height for raised bus boarding
   areas ranges from 125 to 140mm; above this height, it is recommended that specialised bus
   stop kerbs be used, which can provide a height up to 220mm." The optimum height "is often a
@@ -106,6 +114,10 @@ Other sections were not read closely.
   carriageway, 1 in 4 (14.0°).
 
 **Defects noticed:**
+
+- §3.3's measurements are from a single 1999 event of self-selected visitors; the sample
+  size for height is not given (745 is stated only for length), and the eye-height range is
+  derived by subtracting 120–130 mm, not measured directly.
 
 - §4.2's 2000 mm and 1500 mm are justified by who can pass whom, not by pedestrian volume,
   and the guide gives no width that rises with flow.

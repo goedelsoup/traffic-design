@@ -6,8 +6,15 @@ description: |
   "restricted to a wheelchair" or as a motorised wheelchair rider. [verified] Source:
   [Kraemer and Benton 2015](../../catalog/kraemer-benton-2015.md) Methods. Like a person on
   foot, they are unprotected. [inference] Their eye and body height are lower than a standing
-  adult's, which may matter for being seen over parked cars and in headlights, but no source
-  read measures this. [open]
+  adult's. British guidance, from users measured at a 1999 roadshow, gives a seated height of
+  1076–1374 mm and an eye height of 960–1250 mm, 5th to 95th percentile. [verified] Source:
+  [Inclusive Mobility](../../catalog/dft-2021-inclusive-mobility.md) §3.3, pp. 20–21. The US
+  design eye height of a car driver is 1,080 mm. [verified] Source:
+  [NCHRP Report 505](../../catalog/nchrp-505.md) p. 49. So a wheelchair user's eye sits
+  about where a car driver's does, and for many users below it: a parked car that blocks a
+  driver's view blocks theirs too. [inference] The eye height is derived by subtracting
+  120–130 mm, not measured, and no source read tests how often a seated user is missed
+  over parked cars or in headlights, so that stays [open].
   From 2006 to 2012, US wheelchair users died in pedestrian crashes at 2.07 per 100 000
   person-years, against 1.52 for the whole population. [verified] Source: Table 1. For men it
   was 3.95 against 2.15; women's rate did not differ significantly. [verified] Source: Table 1.
@@ -66,6 +73,10 @@ links:
   - target: ../../catalog/geoerg-2024-heterogeneous-crowd-bottleneck.md
     relationship: cites
   - target: ../../catalog/weidmann-1993-transporttechnik-der-fussganger.md
+    relationship: cites
+  - target: ../../catalog/dft-2021-inclusive-mobility.md
+    relationship: cites
+  - target: ../../catalog/nchrp-505.md
     relationship: cites
   - target: ../road-user-type.ont.yml
     relationship: instance-of
