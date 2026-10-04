@@ -106,6 +106,35 @@ Killed while struck by a vehicle going ahead: 87 at light crossings and 28 at Ze
 and 30. Overtaking a stationary vehicle (code 14) struck 102 at light crossings and 52 at
 Zebras.
 
+## Severity, stratified by site and striking vehicle
+
+A later reading (2026-10-04) added `first_road_class`, `urban_or_rural_area`,
+`police_force`, `light_conditions`, `did_police_officer_attend_scene_of_accident`,
+`age_of_casualty`, `casualty_injury_based` and the striking vehicle's `vehicle_type`.
+The reader's Mantel–Haenszel odds ratios, light crossing against Zebra, midblock pedestrian
+casualties (4,455 against 3,440), with Robins–Breslow–Greenland intervals. "London" is
+police forces 1 and 48; "dark" is any `light_conditions` other than 1 (daylight); age bands
+are under 16, 16–64, 65 and over and unknown. Striking vehicle groups: car (9), bus or
+coach (10, 11), goods (19, 20, 21, 98), pedal cycle (1), other.
+
+| Strata | Killed | KSI |
+|---|---|---|
+| None (crude) | 2.61 (1.73–3.93) | 1.57 (1.42–1.73) |
+| Speed limit | 2.15 (1.42–3.27) | 1.48 (1.33–1.63) |
+| Limit × road class × urban × London | 2.02 (1.29–3.18) | 1.41 (1.27–1.57) |
+| Limit × road class × urban × force × dark × attended × age band | 1.90 (1.06–3.39) | 1.31 (1.14–1.50) |
+| The same, urban replaced by injury-based reporting | 1.87 (1.05–3.34) | 1.29 (1.13–1.48) |
+| The full strata × striking vehicle group | 2.22 (1.15–4.27) | 1.28 (1.10–1.50) |
+
+Within the full strata (limit × road class × urban × force × dark × attended × age band):
+struck by a vehicle going ahead (manoeuvre 18 or 19), KSI 1.39 (1.17–1.65); on the crossing
+(`pedestrian_location` 1), KSI 1.25 (1.01–1.54) and killed 2.55 (0.93–6.99); struck by a car,
+KSI 1.35 (1.14–1.60).
+
+**Road class.** A roads: 2,582 of 4,455 at light crossings (58.0%), 1,038 of 3,440 at Zebras
+(30.2%); unclassified 1,064 against 1,479. **Striking vehicle.** Car 3,145 against 2,677; bus
+or coach (code 11) 236 (5.3%) against 88 (2.6%); van (19) 269 against 193.
+
 ## Defects
 
 - **No exposure.** Nothing counts crossings, pedestrians using them, or vehicles passing. These
