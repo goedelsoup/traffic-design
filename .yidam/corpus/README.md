@@ -316,7 +316,7 @@ Sorted by: kind, then alphabetically.
 | [platoon-dispersion.yml](flow-phenomenon/platoon-dispersion.yml) | flow-phenomenon | Platoon dispersion between signals | 6 | 8v / 4i / 2o | 0v / 3i / 0o | 48 |
 | [platoon-oscillation-growth.yml](flow-phenomenon/platoon-oscillation-growth.yml) | flow-phenomenon | Growth of speed oscillations along a platoon | 8 | 10v / 7i / 1o | — | 69 |
 | [roundabout-entry-queue.yml](flow-phenomenon/roundabout-entry-queue.yml) | flow-phenomenon | Roundabout entry queue | 5 | 3v / 1i / 0o | — | 28 |
-| [signal-queue-discharge.yml](flow-phenomenon/signal-queue-discharge.yml) | flow-phenomenon | Queue discharge at a signal | 7 | 19v / 8i / 1o | 0v / 2i / 0o | 76 |
+| [signal-queue-discharge.yml](flow-phenomenon/signal-queue-discharge.yml) | flow-phenomenon | Queue discharge at a signal | 8 | 21v / 10i / 1o | 0v / 2i / 0o | 87 |
 | [single-file-bicycle-flow-breakdown.yml](flow-phenomenon/single-file-bicycle-flow-breakdown.yml) | flow-phenomenon | Single-file bicycle flow breakdown | 4 | 7v / 12i / 3o | 0v / 1i / 0o | 66 |
 | [stair-bottleneck-flow.yml](flow-phenomenon/stair-bottleneck-flow.yml) | flow-phenomenon | Bottleneck flow at an egress stair | 4 | 8v / 7i / 1o | — | 46 |
 | [stop-and-go-wave.yml](flow-phenomenon/stop-and-go-wave.yml) | flow-phenomenon | Stop-and-go wave (phantom jam) | 10 | 15v / 7i / 3o | — | 85 |
