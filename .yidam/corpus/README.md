@@ -542,7 +542,7 @@ Sorted by: kind, then alphabetically.
 | [school-bus.yml](vehicle-type/school-bus.yml) | vehicle-type | School bus | 6 | 13v / 10i / 2o | — | 59 |
 | [sidewalk-service-robot.yml](vehicle-type/sidewalk-service-robot.yml) | vehicle-type | Sidewalk service robot | 8 | 12v / 6i / 1o | — | 61 |
 | [speed-pedelec.yml](vehicle-type/speed-pedelec.yml) | vehicle-type | Speed pedelec (pedal assistance to 45 km/h) | 8 | 13v / 4i / 3o | 4v / 2i / 0o | 75 |
-| [sport-utility-vehicle.yml](vehicle-type/sport-utility-vehicle.yml) | vehicle-type | Sport utility vehicle | 7 | 10v / 3i / 2o | 0v / 1i / 0o | 55 |
+| [sport-utility-vehicle.yml](vehicle-type/sport-utility-vehicle.yml) | vehicle-type | Sport utility vehicle | 8 | 14v / 6i / 2o | 0v / 1i / 0o | 72 |
 | [taxi-or-private-hire-car.yml](vehicle-type/taxi-or-private-hire-car.yml) | vehicle-type | Taxi or private hire car | 8 | 10v / 16i / 2o | — | 71 |
 | [tractor-semitrailer.yml](vehicle-type/tractor-semitrailer.yml) | vehicle-type | Tractor-semitrailer (combination truck) | 10 | 17v / 9i / 1o | 1v / 1i / 0o | 84 |
 | [tram.yml](vehicle-type/tram.yml) | vehicle-type | Tram | 4 | 13v / 8i / 1o | 0v / 1i / 0o | 55 |
