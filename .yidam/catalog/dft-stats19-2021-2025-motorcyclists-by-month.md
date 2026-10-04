@@ -147,8 +147,38 @@ vehicle miles are 114.2 on all roads, 53.2 urban and 197.9 rural and motorway. C
 drivers: 1.97, 1.03 and 2.52. The rider-to-driver ratio is about 58 for deaths and 27 for all
 casualties on all roads; 52 and 24 urban; 79 and 26 rural and motorway.
 
+## Small motorcycles by journey purpose
+
+A later reading took every vehicle row with `vehicle_type` 2 "Motorcycle 50cc and under" or
+3 "Motorcycle 125cc and under", 49,803, by `journey_purpose_of_driver` (2024 specification):
+6 "Not known or not requested" 27,809; 1 "Journey as part of work" 10,786; 2 "Commuting to or
+from work" 7,675; 9 "Personal business or leisure" 2,782; missing 438; 7 "Education and
+educational escort" 313. Of the 10,786 at work, 7,735 (72%) were recorded by `police_force`
+1 "Metropolitan Police". Shares, work against commuting against leisure:
+
+| Feature of the collision or rider | Work | Commuting | Leisure |
+|---|---:|---:|---:|
+| `junction_control` 2 "Auto traffic signal" | 1,581 (14.7%) | 863 (11.2%) | 205 (7.4%) |
+| Time 19:00–23:59 | 2,759 (25.6%) | 1,258 (16.4%) | 734 (26.4%) |
+| Friday, Saturday or Sunday | 4,609 (42.7%) | 2,597 (33.8%) | 1,252 (45.0%) |
+| `age_band_of_driver` 16–20 or 21–25 | 2,918 (27.1%) | 3,087 (40.2%) | 1,657 (59.6%) |
+| Urban | 10,063 (93.3%) | 5,875 (76.5%) | 1,765 (63.4%) |
+| Only vehicle in the collision | 918 (8.5%) | 1,221 (15.9%) | 593 (21.3%) |
+| Overtaking (13, 14, 15) | 901 (8.4%) | 791 (10.3%) | 282 (10.1%) |
+| Rider casualty killed or serious | 1,247 of 10,375 (12.0%) | 1,756 of 7,427 (23.6%) | 965 of 2,653 (36.4%) |
+
+Computed here (Woolf intervals; Mantel–Haenszel across Metropolitan Police or not, urban or
+rural, and speed limit), work against commuting: at a signal 1.06 (0.97–1.17); 19:00–23:59
+1.56 (1.45–1.69); rider killed or serious 0.70 (0.64–0.76). Work against leisure: at a
+signal 1.25 (1.06–1.49); evening 0.83 (0.74–0.93); killed or serious 0.53 (0.47–0.59).
+Without the force stratum, work against commuting at a signal is 1.15 (1.05–1.26).
+
 ## Defects noticed
 
+- **Purpose is mostly unknown, and "at work" is not "delivering".** 56% of small motorcycles
+  have purpose 6 or missing, and the work code covers any paid journey, couriers and
+  delivery among them but not singled out. Whether an app-based delivery rider between jobs
+  is coded work is not stated in the guide.
 - **No exposure here.** These are counts. Any rate needs traffic from elsewhere, such as the
   monthly indices of [TRA0305](dft-tra0305-traffic-by-month.md), whose urban and rural split
   is the ONS classification; the guide does not say that STATS19's `urban_or_rural_area` uses
