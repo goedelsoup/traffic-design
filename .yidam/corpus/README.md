@@ -60,7 +60,7 @@ Sorted by: kind, then alphabetically.
 | [high-winds.yml](context/high-winds.yml) | context | High winds | 8 | 9v / 7i / 1o | 1v / 2i / 0o | 58 |
 | [low-sun-glare.yml](context/low-sun-glare.yml) | context | Low-sun glare | 5 | 9v / 9i / 1o | 0v / 2i / 0o | 55 |
 | [mass-public-event.yml](context/mass-public-event.yml) | context | Mass public event | 4 | 14v / 7i / 1o | 0v / 1i / 0o | 65 |
-| [oil-or-diesel-on-carriageway.yml](context/oil-or-diesel-on-carriageway.yml) | context | Oil or diesel on the carriageway | 10 | 14v / 21i / 3o | 0v / 2i / 0o | 83 |
+| [oil-or-diesel-on-carriageway.yml](context/oil-or-diesel-on-carriageway.yml) | context | Oil or diesel on the carriageway | 10 | 15v / 23i / 2o | 0v / 2i / 0o | 89 |
 | [pandemic-movement-restriction.yml](context/pandemic-movement-restriction.yml) | context | Pandemic movement restriction | 3 | 2v / 4i / 2o | — | 30 |
 | [precipitation.yml](context/precipitation.yml) | context | Precipitation (rain and snow) | 7 | 3v / 6i / 0o | 0v / 4i / 0o | 48 |
 | [public-transport-service-stoppage.yml](context/public-transport-service-stoppage.yml) | context | Public transport service stoppage (strike or shutdown) | 9 | 17v / 9i / 2o | 2v / 5i / 0o | 88 |
