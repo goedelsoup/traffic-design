@@ -36,9 +36,17 @@ description: |
   **For design.** A space sized for the ordinary bicycle may not fit a cargo bike. Examples are
   a 1.8 m bicycle length in a waiting area, a staggered barrier or a parking stand. [inference]
   A cargo bike starting slowly or wobbling at low speed would lengthen the time it takes to
-  clear a junction. [inference] The paper measures none of this in traffic. Cargo-bike
-  widths, field speeds and crash rates are [open] here, and the model's predictions have not
-  been checked against riders. [open]
+  clear a junction. [inference] The paper measures none of this in traffic.
+  British guidance gives cargo bikes no row of their own. It puts tricycles, quadricycles and
+  cycle trailers at about 0.8 m wide, adapted cycles at up to 1.2 m, and designs for a
+  composite "cycle design vehicle" 2.8 m long and 1.2 m wide, against 1.8 m by 0.65 m for a
+  solo upright cycle. [verified] Source:
+  [LTN 1/20](../../catalog/dft-2020-ltn-1-20-cycle-infrastructure-design.md) §5.2.1, §5.4.1,
+  Table 5-1, pp. 40–42. It names no source for those widths. [verified] A three-wheeled
+  cargo bike would fall under the tricycle's 0.8 m, and a long-john's 1.81–1.85 m wheelbase
+  leaves room within 2.8 m. [inference] So the design envelope covers the forms read here,
+  but cargo-bike widths as measured, field speeds and crash rates are still [open], and the
+  model's predictions have not been checked against riders. [open]
 properties:
   mass: 21
 links:
@@ -46,6 +54,8 @@ links:
     relationship: carries
     claim_tag: inference
   - target: ../../catalog/paudel-yap-2024-cargo-bikes.md
+    relationship: cites
+  - target: ../../catalog/dft-2020-ltn-1-20-cycle-infrastructure-design.md
     relationship: cites
   - target: ../vehicle-type.ont.yml
     relationship: instance-of
