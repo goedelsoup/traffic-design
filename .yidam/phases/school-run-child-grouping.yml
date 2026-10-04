@@ -1,0 +1,9 @@
+format_version: 1
+phase: school-run-child-grouping
+type: Investigation
+input:
+  commit: 578377a6f4311c5e2187a5e12ba71b0afd73980c
+  manifest_sha256: fd83b96d530baf4f7d35b51705f10645db69e969ebf9448f72a7da1ab800be67
+  config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
+  kuten: inquiry
+  kuten_revision: 2
