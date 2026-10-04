@@ -28,8 +28,17 @@ description: |
   [inference] The study gives no bottleneck width, so its times cannot be turned into a flow
   per metre. [verified] Source: the catalog entry's defects. The
   [effective-width rule](../mechanism/egress-width-bottleneck.yml) carries no allowance for
-  luggage in any source read. Whether luggage changes the speed–density relation in an open
-  corridor, or only at a bottleneck, is [open].
+  luggage in any source read. A 1993 review does size the walker with a load. A walker with
+  a suitcase in one hand and the other hand empty is 89 cm wide at the median and 100 cm at
+  the 85th percentile, against 64 cm and 73 cm empty-handed. [verified] Allowing for luggage
+  across all walkers raises the mean walking lane on the level from 0.71 m to 0.82 m.
+  [verified] Source:
+  [Weidmann 1993](../../catalog/weidmann-1993-transporttechnik-der-fussganger.md) pp. 59, 89
+  (translated), after a 1985 Vienna dissertation. A suitcase adds about 25 cm, some 40%, to a
+  walker's width. [inference] If a corridor filled lane by lane, a crowd all carrying
+  suitcases would need about 40% more width for the same flow. [inference] These are static
+  widths, not flows. Whether luggage changes the speed–density relation in an open corridor,
+  or only at a bottleneck, is still [open].
 properties:
   protection: unprotected
 links:
@@ -47,6 +56,8 @@ links:
     relationship: constrained-by
     claim_tag: inference
   - target: ../../catalog/geoerg-2024-heterogeneous-crowd-bottleneck.md
+    relationship: cites
+  - target: ../../catalog/weidmann-1993-transporttechnik-der-fussganger.md
     relationship: cites
   - target: ../road-user-type.ont.yml
     relationship: instance-of
