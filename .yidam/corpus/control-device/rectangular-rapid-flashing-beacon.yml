@@ -37,8 +37,16 @@ description: |
   authors read the cyclist figure as self-selection: cyclists press only when traffic is heavy.
   [verified] Source: §4. There were no data from before installation. [verified] So this does
   not contradict the St. Petersburg rise, which compared the same crossings before and after.
-  [inference] Whether yielding there stays high where the beacon is pressed this rarely is
-  [open].
+  [inference] At two Portland arterial crossings, where pedestrians pressed it in 94% and 83%
+  of crossings, drivers yielded 92% and 91% of the time with it flashing and 75% and 45%
+  without. [verified] Source:
+  [Mead et al. 2014](../../catalog/mead-2014-pedestrian-roadway-measures-review.md) p. 93,
+  after Foster, Monsere and Carlos 2014, not read. So at those sites an unpressed crossing
+  lost 17 and 46 points of yielding. [inference] That is the same with-and-without contrast
+  as New Orleans, open to the same self-selection, but unlike there it showed a clear gain
+  with the beacon on. [inference]
+  Whether yielding stays high where the beacon is pressed as rarely as on the greenway is
+  still [open].
 properties:
   device_kind: beacon
   modality: visual
@@ -55,6 +63,8 @@ links:
   - target: ../../catalog/anderson-2019-greenway-crossings.md
     relationship: cites
   - target: ../../catalog/mndot-2024-11-rrfb-phb-crashes.md
+    relationship: cites
+  - target: ../../catalog/mead-2014-pedestrian-roadway-measures-review.md
     relationship: cites
   - target: ../control-device.ont.yml
     relationship: instance-of
