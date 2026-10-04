@@ -25,7 +25,8 @@ purpose statement. A later reading added §3.2 (p. 19), the opening of §4 (p. 2
 Width and height clearance (p. 28) and the street works passages of §4.9 (pp. 38–39).
 A third reading added §3.4 Walking distances (p. 26) and §4.5 Seating (p. 31). A fourth
 added the refuge-island paragraph of §4.10 (p. 43). A fifth searched the whole text for
-age-specific guidance and read §3.1 (p. 19) and §9.1 The siting of bus stops (p. 84).
+age-specific guidance and read §3.1 (p. 19) and §9.1 The siting of bus stops (p. 84). A sixth read §9.2 Raised bus
+boarding areas (p. 85) and the boarding-ramp paragraph of §9.3 (p. 86).
 Other sections were not read closely.
 
 - Status: "This document is a guide to best practice on access to pedestrian and transport
@@ -90,6 +91,20 @@ Other sections were not read closely.
   greater than 25mm high, may otherwise find it difficult to differentiate between where the
   footway ends and the carriageway begins."
 
+- §9.2 (p. 85), raised bus boarding areas: "The standard kerb height for raised bus boarding
+  areas ranges from 125 to 140mm; above this height, it is recommended that specialised bus
+  stop kerbs be used, which can provide a height up to 220mm." The optimum height "is often a
+  compromise between providing easy access for passengers and the potential for damage to
+  buses." The transition gradient preferably "no steeper than 1 in 20 (1 in 12 maximum)".
+- §9.3 (p. 86): "The Public Service Vehicles Accessibility Regulations 2000 state that the
+  maximum acceptable angle of a boarding ramp shall be 1 in 8 from a vehicle step height of
+  250mm down to a reference kerb height of 125mm. This means a minimum ramp length of
+  1000mm." The boarding area should be 2000 mm × 2000 mm unobstructed.
+- **Ramp slope by kerb height (the reader's arithmetic).** A 1000 mm ramp from a 250 mm step
+  falls 1 in 8 (7.1°) to a 125 mm kerb, 1 in 9.1 (6.3°) to 140 mm, 1 in 14 (4.0°) to 180 mm
+  and 1 in 33 (1.7°) to 220 mm. To a 100 mm kerb it is 1 in 6.7 (8.5°); landing on the
+  carriageway, 1 in 4 (14.0°).
+
 **Defects noticed:**
 
 - §4.2's 2000 mm and 1500 mm are justified by who can pass whom, not by pedestrian volume,
@@ -107,3 +122,6 @@ Other sections were not read closely.
 - It sets a flush kerb for wheelchair users and a kerb upstand above 25 mm as the cue for
   vision impaired people without stating how the two needs were traded off beyond tactile
   paving.
+- §9.3 takes the 1000 mm ramp from the regulations' reference case and does not say whether
+  real ramps are longer, or how far from the kerb buses actually stop; §9.2 gives no study
+  for the 125–140 mm or 220 mm heights.
