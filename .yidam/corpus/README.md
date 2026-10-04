@@ -304,7 +304,7 @@ Sorted by: kind, then alphabetically.
 | [bottleneck-lane-formation.yml](flow-phenomenon/bottleneck-lane-formation.yml) | flow-phenomenon | Lane formation in a bottleneck (the zipper effect) | 9 | 14v / 8i / 2o | — | 74 |
 | [bus-bunching.yml](flow-phenomenon/bus-bunching.yml) | flow-phenomenon | Bus bunching | 4 | 8v / 5i / 1o | 0v / 1i / 0o | 44 |
 | [crossing-flow-stripe-formation.yml](flow-phenomenon/crossing-flow-stripe-formation.yml) | flow-phenomenon | Stripe formation in crossing pedestrian flows | 3 | 8v / 3i / 1o | 0v / 1i / 0o | 36 |
-| [crowd-turbulence.yml](flow-phenomenon/crowd-turbulence.yml) | flow-phenomenon | Crowd turbulence | 3 | 12v / 4i / 1o | 0v / 1i / 0o | 42 |
+| [crowd-turbulence.yml](flow-phenomenon/crowd-turbulence.yml) | flow-phenomenon | Crowd turbulence | 4 | 14v / 8i / 2o | 0v / 1i / 0o | 57 |
 | [faster-is-slower-at-exit.yml](flow-phenomenon/faster-is-slower-at-exit.yml) | flow-phenomenon | Faster-is-slower at an exit | 6 | 16v / 5i / 1o | 0v / 2i / 0o | 61 |
 | [free-flow-speed-distribution.yml](flow-phenomenon/free-flow-speed-distribution.yml) | flow-phenomenon | Free-flow speed distribution on a street | 2 | 0v / 2i / 1o | — | 17 |
 | [multichannel-bicycle-queue.yml](flow-phenomenon/multichannel-bicycle-queue.yml) | flow-phenomenon | Multichannel bicycle queue | 9 | 15v / 9i / 2o | 1v / 6i / 0o | 82 |

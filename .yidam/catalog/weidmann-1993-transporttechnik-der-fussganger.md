@@ -185,12 +185,28 @@ because the OCR garbles them.
   on stairs and ramps; these "sind indessen für allgemeine Verhältnisse ungenügend und
   gelten höchstens, wenn keine Gepäckbeförderung angenommen werden muss" (are inadequate for
   general conditions and hold at most where no luggage need be assumed) (p. 59).
+- **Space taken by a standing person** (§2.32, pp. 14–16; §4.21.1, pp. 56–57), read in a
+  later pass. Mean maximum body breadth 0.46 m and depth 0.23 m, 97.5% values about 0.50 and
+  0.27 m [44] (p. 14). As an ellipse, unclothed and without luggage, "rund 0.085 m2, was
+  einer Personendichte von 11.8 P/m2 entspricht"; as rectangles, to allow for gaps that
+  cannot be filled, "ein Platzbedarf von 0.11 P/m2 oder eine mögliche Grenzdichte von 9.3
+  P/m2" (p. 15). With feet, clothing and gaps, "im Mittel eine Fläche von etwa 0.15 m2/P …
+  Dies entspricht einer Personendichte von rund 6.6 P/m2, welche nicht überschritten werden
+  kann [25], [85], [140]"; luggage lowers it further (p. 16). "Für japanische Verhältnisse
+  gibt [83] dafür sogar 8.0 P/m2 an" (p. 56). Such densities occur only in extreme cases,
+  overfull vehicles or lifts; "Bereits bei einer Dichte von etwa 3.0 bis 3.5 P/m2 lässt
+  sich ein Körperkontakt nicht mehr vermeiden" (from about 3.0–3.5 P/m² body contact can no
+  longer be avoided), and people waiting with space to spare settle at about 2.0–2.9 P/m²
+  (p. 57).
 - **Its own caveat.** "Der mutmassliche Verlauf wird durch die hier verwendete Formel von
   Kladek noch nicht ganz befriedigend dargestellt, namentlich bei Treppen." (The formula does
   not yet represent the presumed shape fully satisfactorily, especially on stairs.) (§5.2,
   p. 91.)
 
 **Defects noticed:**
+- **A unit slip on p. 15.** The rectangle space need is printed "0.11 P/m2"; it is an area
+  per person, m²/P, and 1/0.11 gives 9.1, not the 9.3 printed beside it, so the area was
+  probably about 0.107 m² before rounding. The reader's reading.
 
 - The scan's OCR garbles the equations and figures; Eqs. 15–20 had to be read from page images.
 - Eq. 16 gives about 0.81 m/s, 60% of free speed, at 1.5 P/m², where the text's mean curve
