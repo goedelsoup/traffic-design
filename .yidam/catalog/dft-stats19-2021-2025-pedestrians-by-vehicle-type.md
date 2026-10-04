@@ -113,6 +113,29 @@ Every row of the three files, and the 2024 code list of the 2025 data guide.
   (1.36–1.62). Crude ratio of the two odds ratios, turning against going ahead, 0.69
   (0.55–0.87), Woolf interval.
 
+## Motorcycles against cars: overtaking and masking
+
+A later reading compared pedestrians struck by a motorcycle (`vehicle_type` 2, 3, 4, 5, 23
+and 97; 4,231 pedestrians) with those struck by a car (9; 69,475). Unknown codes (99, −1,
+and 0 or 9 for movement) were dropped from each share's base. Mantel–Haenszel odds ratios
+(OR) are stratified by speed limit × urban or rural area.
+
+| Measure (striking vehicle) | Motorcycle | Car | MH OR |
+|---|---|---|---|
+| Overtaking (`vehicle_manoeuvre` 13, 14, 15) | 570 of 3,677 (15.5%) | 1,705 of 63,783 (2.7%) | 6.95 (6.25–7.72) |
+| Overtaking a stationary vehicle on its offside (14) | 326 (8.9%) | 1,072 (1.7%) | 5.94 (5.20–6.79) |
+| Overtaking a moving vehicle on its offside (13) | 136 (3.7%) | 226 (0.4%) | 10.74 (8.56–13.47) |
+| Overtaking on the nearside (15) | 108 (2.9%) | 407 (0.6%) | 4.99 (3.99–6.22) |
+| Changing lane (11, 12) | 8 (0.2%) | 216 (0.3%) | 0.69 (0.34–1.39) |
+| Going ahead (19) | 2,623 (71.3%) | 38,328 (60.1%) | 1.78 (1.66–1.92) |
+| Pedestrian masked by a parked or stationary vehicle (`pedestrian_movement` 2, 4, 6) | 650 of 3,004 (21.6%) | 6,144 of 51,383 (12.0%) | 1.96 (1.79–2.15) |
+| Masked, striking vehicle going ahead only | 289 of 1,704 (17.0%) | 3,674 of 25,179 (14.6%) | 1.11 (0.97–1.26) |
+| Crossing from the driver's offside (3, 4), of those crossing (1–4) | 966 of 2,745 (35.2%) | 17,375 of 43,040 (40.4%) | 0.78 (0.72–0.85) |
+
+Masked share by manoeuvre: overtaking a stationary vehicle, 55.1% of motorcycle and 49.0% of
+car cases; going ahead, 15.9% and 13.2%. Manoeuvre was 99 (unknown) for 10.1% of the
+motorcycles and 4.9% of the cars.
+
 ## Defects noticed
 
 - **No exposure.** The files hold no vehicle miles. Any rate needs vehicle miles

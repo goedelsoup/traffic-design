@@ -11,7 +11,18 @@ description: |
   same gap and speeds, crossers kept 0.964 s less margin than from a truck or bus. [verified]
   Source: Table 9, Model 6. See
   [that finding](../finding/suman-2026-patna-safety-margin.yml). Whether that comes from the
-  rider's weaving or from pedestrians misjudging a small vehicle is [open].
+  rider's weaving or from pedestrians misjudging a small vehicle is [open] for Patna.
+  British crash records point to the manoeuvre. Of pedestrians struck in 2021–2025, 15.5%
+  of those hit by a motorcycle were hit while it overtook, against 2.7% of those hit by a car,
+  an odds ratio of 6.95 (6.25–7.72) holding speed limit and area. [verified] Source:
+  [STATS19 pedestrians by vehicle type](../../catalog/dft-stats19-2021-2025-pedestrians-by-vehicle-type.md),
+  "Motorcycles against cars". More of the motorcycles' pedestrians stepped out from behind a
+  parked or stationary vehicle (21.6% against 12.0%), but when the vehicle was simply going
+  ahead the gap almost closed (17.0% against 14.6%, OR 1.11, 0.97–1.26). [verified] So in
+  Britain the excess travels with overtaking and filtering past queues, where a pedestrian is
+  hidden, rather than with a small vehicle seen in plain view and misjudged. [inference]
+  There is no count of how often riders overtake, and crash data cannot test pedestrians'
+  judgement directly, so the Patna question stays [open]. [inference]
   **Risk per mile.** In Great Britain, 2021–2025, police recorded 1,622 motorcycle riders
   killed and 77,234 hurt over 14.2 billion motorcycle miles. Car and taxi drivers: 2,435 killed
   and 247,694 hurt over 1,235.2 billion miles. [verified] Sources:
@@ -100,6 +111,8 @@ links:
   - target: ../design-element/bus-lane.yml
     relationship: related-to
   - target: ../../catalog/dft-stats19-2021-2025-bus-lane-collisions.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-pedestrians-by-vehicle-type.md
     relationship: cites
   - target: ../road-user-type.ont.yml
     relationship: instance-of
