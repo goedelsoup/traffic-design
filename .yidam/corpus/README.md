@@ -123,7 +123,7 @@ Sorted by: kind, then alphabetically.
 | [new-years-eve-midnight-dispersal.yml](demand-profile/new-years-eve-midnight-dispersal.yml) | demand-profile | Pedestrian dispersal after midnight on New Year's Eve, at a city riverfront | 7 | 6v / 20i / 2o | — | 91 |
 | [pre-christmas-retail-footfall.yml](demand-profile/pre-christmas-retail-footfall.yml) | demand-profile | Pre-Christmas and Boxing Day footfall on a city-centre shopping street | 8 | 2v / 14i / 2o | — | 55 |
 | [recreational-path-cycling-season.yml](demand-profile/recreational-path-cycling-season.yml) | demand-profile | Recreational path cycling across the week and season | 3 | 18v / 8i / 1o | 1v / 0i / 0o | 66 |
-| [saturday-midday-peak.yml](demand-profile/saturday-midday-peak.yml) | demand-profile | Saturday midday peak | 6 | 6v / 7i / 1o | 0v / 1i / 0o | 45 |
+| [saturday-midday-peak.yml](demand-profile/saturday-midday-peak.yml) | demand-profile | Saturday midday peak | 6 | 8v / 9i / 1o | 0v / 1i / 0o | 52 |
 | [shared-e-scooter-trip-demand.yml](demand-profile/shared-e-scooter-trip-demand.yml) | demand-profile | Shared e-scooter trips across the day and season | 6 | 8v / 4i / 1o | 3v / 1i / 0o | 47 |
 | [signalised-intersection-daily-pedestrians.yml](demand-profile/signalised-intersection-daily-pedestrians.yml) | demand-profile | Daily pedestrian demand at a signalised intersection | 5 | 11v / 4i / 0o | — | 50 |
 | [stadium-event-pulse.yml](demand-profile/stadium-event-pulse.yml) | demand-profile | Pedestrian arrival and departure pulses on a park path to a stadium | 8 | 4v / 25i / 2o | — | 81 |
