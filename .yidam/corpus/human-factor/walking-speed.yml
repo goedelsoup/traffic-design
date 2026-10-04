@@ -30,6 +30,14 @@ description: |
   from a Gaussian of mean 1.34 m/s and SD 0.26 m/s. [verified] Source:
   [Helbing and Molnár 1995](../../catalog/helbing-molnar-1995.md). Whether crossing speed at a
   signal, which the field data measure, equals free walking speed on a footway is [open].
+  A 1993 review pooled both. Its 17 values for crossing the street averaged 1.28 m/s,
+  against 1.34 m/s for 52 values of walking in general; split by sex, 1.35 and 1.21 m/s
+  crossing against 1.41 and 1.27 m/s. [verified] Source:
+  [Weidmann 1993](../../catalog/weidmann-1993-transporttechnik-der-fussganger.md) pp. 43–44.
+  So pooled crossing speeds run about 4–5% below general walking speeds, not above them.
+  [inference] The two sets come from different studies, sites and years, so no paired
+  comparison of the same walkers on a footway and at a crossing is held, and the question
+  stays [open].
   Crossing time shows the same age gradient. At 20 Seattle intersections in 2012, crossers who
   looked 65 or older took 0.87 s more per lane than those who looked 18–24, and 45–64-year-olds
   0.27 s more. [verified] Distraction also slows crossers: texting added 0.55 s per lane.
@@ -85,6 +93,8 @@ links:
     claim_tag: verified
     source: asaithambi-2016-mangalore-signal-before-after
   - target: ../../catalog/asaithambi-2016-mangalore-signal-before-after.md
+    relationship: cites
+  - target: ../../catalog/weidmann-1993-transporttechnik-der-fussganger.md
     relationship: cites
   - target: ../human-factor.ont.yml
     relationship: instance-of
