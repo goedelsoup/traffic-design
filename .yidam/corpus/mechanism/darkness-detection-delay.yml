@@ -19,6 +19,13 @@ description: |
   That study tested no unlit condition, and the Tyrrell studies tested no lit one. So the size
   of the step from an unlit road to a lit one is still [open]. That the step is larger than
   any gain above 10 lux is [inference].
+  Crash studies point the same way. At 100 rural Virginia intersections, each extra lux of
+  average illuminance went with 21% fewer night crashes where the intersection was unlit,
+  against 9% where it was lit; at 63 in Minnesota the figures were 94% and 20%. [verified]
+  Source: [Bhagavathula et al. 2021](../../catalog/bhagavathula-2021-ict.md) p. 2, reporting
+  studies not read here. These are all night crashes, not pedestrians, and the Virginia models hold
+  only over 0.28 to 31.6 lux. [verified] So the first lux counts most, which fits a large
+  step from unlit to lit. [inference] The detection distance at that step is still unmeasured.
   78% of US pedestrian deaths in 2022 occurred in the dark, but that share carries no exposure
   measure. [inference]
 properties:

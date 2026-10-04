@@ -76,9 +76,27 @@ discussion, limitations and conclusions, and Figures 16–21 (pp. 29–34), rend
   vertical illuminance of 10 lux (0.9 fc)". RRFBs and flashing signs should be used with
   lighting.
 
+**Chapter 1, literature review (pp. 2–4), read 2026-10-03.** On crashes and intersection
+lighting (p. 2): "lighting data collected from 100 rural intersections in Virginia showed that
+for a 1 unit increase in the illuminance, the number of nighttime crashes decreased by 7%
+(Bhagavathula, Gibbons, & Edwards, 2015). For the lighted intersections, the same increase in
+average horizontal illuminance decreased the number of nighttime crashes by 9%. The largest
+decrease in the number of nighttime crashes was for unlighted intersections, where the
+nighttime crashes decreased by 21% for a 1 lux (0.1 fc) increase in the average horizontal
+illuminance. These relationships between illuminance and nighttime crashes may only be valid,
+however, for the tested illuminance ranges (0.28 lux [0.03 fc] to 31.6 lux [2.9 fc])." Edwards
+(2015), 63 Minnesota intersections: 9% per lux overall, and "20% and 94%" at lighted and
+unlighted intersections. On crosswalks (p. 4): "A before-and-after study conducted in Israel by
+Polus and Katz (1978) reported that lighted crosswalks had significantly lower nighttime
+pedestrian crashes." The primary studies were not read.
+
 Not read: the photometric figures' plotted values (Figures 22–25); Tables 9–10
-beyond their titles; the literature review in Chapter 1.
+beyond their titles.
 
 Inconsistency: the conclusions say intersection performance "plateaued consistently across all
 lighting designs at the medium light level" (p. 41), but the results text finds high above
 medium for the approach design (p. 28), and Figure 16 shows about 162 against 183 m.
+
+Implausible secondary figure: a 94% fall in night crashes per lux at unlighted intersections
+(Edwards 2015, as reported on p. 2) cannot hold multiplicatively over more than a lux or two;
+the review gives no model form. Reader's reading.
