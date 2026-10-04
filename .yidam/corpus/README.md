@@ -224,7 +224,7 @@ Sorted by: kind, then alphabetically.
 | [turbo-roundabout.yml](facility/turbo-roundabout.yml) | facility | Turbo roundabout | 7 | 15v / 3i / 2o | — | 52 |
 | [two-lane-rural-road.yml](facility/two-lane-rural-road.yml) | facility | Two-lane rural road | 6 | 3v / 3i / 0o | 0v / 1i / 0o | 39 |
 | [uncontrolled-pedestrian-crossing.yml](facility/uncontrolled-pedestrian-crossing.yml) | facility | Uncontrolled pedestrian crossing | 12 | 5v / 5i / 0o | — | 59 |
-| [urban-footway.yml](facility/urban-footway.yml) | facility | Urban footway (sidewalk) | 7 | 8v / 7i / 2o | 1v / 0i / 0o | 58 |
+| [urban-footway.yml](facility/urban-footway.yml) | facility | Urban footway (sidewalk) | 9 | 11v / 9i / 2o | 1v / 0i / 0o | 74 |
 | [barbosa-1995-speed-between-measures.yml](finding/barbosa-1995-speed-between-measures.yml) | finding | Barbosa 1995 — speed between calming measures follows the crossing speed of the one before | 5 | 5v / 1i / 0o | 0v / 1i / 0o | 35 |
 | [basch-2023-bike-lane-obstruction.yml](finding/basch-2023-bike-lane-obstruction.yml) | finding | Basch et al. 2023 — when a parked vehicle or garbage blocked a Manhattan protected bike lane, 88% of riders went round it through the traffic lane | 3 | 6v / 3i / 0o | — | 34 |
 | [bhagavathula-2021-crosswalk-lighting-plateau.yml](finding/bhagavathula-2021-crosswalk-lighting-plateau.yml) | finding | Bhagavathula et al. 2021 — night detection of a crossing mannequin stops improving above about 10 lux vertical at midblock and 14 lux horizontal at intersections, and older drivers detect about 60 m closer | 4 | 8v / 10i / 0o | 0v / 1i / 0o | 58 |
