@@ -97,6 +97,23 @@ footer, which matches the PDF page.
   percent of the time at the second site." Motorists yielded more to pedestrians in their
   second half of the crossing. At the second site 82 percent of pedestrians crossing used the
   crosswalk.
+- **Advanced stop lines, §8.5, pp. 75–77** (read in a later pass). The rationale: a greater
+  distance between yielding vehicles and pedestrians "increases the ability of motorists in
+  other lanes to see the pedestrian" (p. 75). Van Houten and Malenfant 1992, two Dartmouth,
+  Nova Scotia crosswalks, sign first and then a stop line 50 ft back: after the signs,
+  conflicts "decreased from 53 percent to 25 percent on Portland Street, and from 25 percent
+  to 10 percent on Prince Albert Road. The introduction of the stop lines was associated with
+  an additional reduction of pedestrian-vehicle conflicts from 25 percent to 10 percent at
+  Portland Street and from 10 percent from 6 percent on Prince Albert Road", held at one
+  year; "While the sign and advance stop line had little effect on the percentage of
+  motorists who yielded to pedestrians, they did produce an increase in motorist yielding
+  distance and a decrease in vehicle-pedestrian conflicts" (p. 76). Van Houten, Malenfant
+  and McCusker 2001: conflicts down 74, 87 and 67.1 percent at three sites with "a small
+  increase in motorist yielding" (pp. 76–77). Van Houten et al. 2002, 24 Nova Scotia
+  crosswalks in groups of four with a control group: conflicts "decreased from 11.1 percent
+  and 12.8 percent to 2.7 percent and 2.3 percent respectively at sites with the advance
+  yield bar and either white or fluorescent sign"; yielding rose from 69 to 85 percent; the
+  authors recommend markings 7 m to 18 m back (p. 77).
 
 ## Defects
 
