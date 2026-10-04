@@ -123,6 +123,36 @@ of 7,192 (0.97%); darkness 96 of 2,937 (3.27%) against 104 of 6,918 (1.50%); dry
 riders and distance for 15,235; where known, the remainder was 1.50 with purpose held (135
 observed, 90.2 expected) and 1.56 with distance held (251, 160.9).
 
+A third reading (2026-10-04) added, one at a time, a factor from the rider's vehicle row to
+the same strata: `vehicle_manoeuvre` grouped as overtaking (13–15), turning or U-turn (6–10),
+going ahead (19), unknown (99, −1) and other; overtaking or not; `junction_detail` 0 "Not at
+or within 20 metres of junction" against any junction, and missing; a pillion passenger on
+the bike (a `casualty_class` 2 motorcyclist on the same vehicle); `first_point_of_impact`
+(0 "Did not impact", 1 "Front", 2 "Back", 3 "Offside", 4 "Nearside", 9 "unknown (self
+reported)", −1 missing); `skidding_and_overturning` 1, 2 or 5; and
+`hit_object_off_carriageway` other than 0 "None" and −1. For 2021–2023 only,
+`vehicle_manoeuvre_historic` 16 "Going ahead left-hand bend" and 17 "Going ahead right-hand
+bend" against 18 "Going ahead other"; that split does not exist in the 2024 specification.
+
+| Factor added to urban or rural × limit × over 500cc | Expected | Observed / expected | Mantel–Haenszel odds ratio |
+|---|---:|---:|---:|
+| Manoeuvre group | 506.4 | 1.32 | 1.38 (1.16–1.64) |
+| Overtaking | 493.1 | 1.35 | 1.41 (1.18–1.68) |
+| Junction | 493.4 | 1.35 | 1.40 (1.17–1.66) |
+| Pillion | 502.6 | 1.33 | 1.39 (1.17–1.66) |
+| First point of impact | 531.9 | 1.25 | 1.31 (1.10–1.56) |
+| … excluding impact 9 and −1 | 529.2 | 1.26 | 1.32 (1.11–1.58) |
+| Skidded or overturned | 498.7 | 1.34 | 1.40 (1.18–1.67) |
+| Hit an object off the carriageway | 502.0 | 1.33 | 1.39 (1.17–1.65) |
+| 2021–2023: (none) | 281.7 (370 observed) | 1.31 | 1.32 (1.05–1.66) |
+| 2021–2023: bend | 298.3 | 1.24 | 1.29 (1.02–1.63) |
+| 2021–2023: bend × manoeuvre group | 302.4 | 1.22 | 1.27 (1.00–1.60) |
+
+Front impact: summer 545 killed of 13,184 riders (4.13%), 56.5% of riders; winter 134 of
+7,375 (1.82%), 52.3%. Overtaking: summer 2,768 (11.9%), 82 killed; winter 1,325 (9.4%), 17
+killed. Going ahead on a bend, 2021–2023: summer 1,475 of 14,465 riders (10.2%), 98 killed;
+winter 455 of 8,486 (5.4%), 16 killed.
+
 ## Riders and car drivers, for rates per mile
 
 A third reading counted riders and drivers only (`casualty_class` 1), 2021–2025: motorcycle

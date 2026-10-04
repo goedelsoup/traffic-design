@@ -54,8 +54,16 @@ description: |
   [STATS19 motorcyclists by month](../../catalog/dft-stats19-2021-2025-motorcyclists-by-month.md).
   So the excess is a dry-road, daylight, summer pattern rather than a condition one.
   [inference] Purpose and distance are unknown for nearly two riders in three, so those two
-  tests are weak. [verified] What makes up the remainder is still [open]. Speed, which is
-  not recorded, is the candidate left. [inference]
+  tests are weak. [verified] Nor is it what the rider was doing. Adding overtaking or the
+  manoeuvre, a junction, a pillion, skidding or hitting something off the road leaves it at
+  1.32 to 1.35. [verified] The front of the bike taking the first impact takes it to 1.25,
+  and going ahead on a bend, with the manoeuvre, to 1.22 in 2021–2023. [verified] Source:
+  [STATS19 motorcyclists by month](../../catalog/dft-stats19-2021-2025-motorcyclists-by-month.md),
+  third reading. In summer 10.2% of injured riders were on a bend, against 5.4% in winter.
+  [verified] So front impacts and bends account for a small part, and about 1.2 times
+  remains with every recorded circumstance tried. [inference] What makes up that remainder
+  is still [open]. Speed, which is not recorded, is the candidate left, and a front impact
+  on a bend is where speed would show. [inference]
 
   **Limits.** The traffic table's urban and rural split follows the ONS classification, and
   STATS19 may draw the line differently. [verified] Source: the catalog entries' defects.
