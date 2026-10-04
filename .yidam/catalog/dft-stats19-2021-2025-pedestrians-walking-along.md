@@ -66,6 +66,27 @@ crossing 1,262; centre of carriageway 836; footway or verge 483; unknown or othe
 codes 45. Back to traffic — in carriageway, not crossing 1,411; footway or verge 663; centre of
 carriageway 390; unknown or other 189; other codes 33.
 
+## Direction by light, within area and speed limit
+
+A later reading split the same casualties by `light_conditions` 1 "Daylight", 4 "Darkness -
+lights lit" and 6 "Darkness - no lighting" (codes 5 and 7, lights unlit or unknown, left out),
+within `urban_or_rural_area` × speed limit 50, 60 or 70 mph or not. Facing traffic / back to
+traffic:
+
+| Stratum | Daylight | Darkness, lit | Darkness, no lighting |
+|---|---|---|---|
+| Urban, up to 40 mph | 1,460 / 1,195 | 513 / 358 | 32 / 29 |
+| Urban, 50 mph and over | 7 / 9 | 5 / 4 | 6 / 13 |
+| Rural, up to 40 mph | 346 / 442 | 64 / 56 | 39 / 64 |
+| Rural, 50 mph and over | 178 / 217 | 9 / 9 | 113 / 207 |
+| All four | 1,991 / 1,863 | 591 / 427 | 190 / 313 |
+
+The reader computed the odds that a casualty had their back to traffic rather than facing it,
+in each light against daylight, crude (Woolf interval) and Mantel–Haenszel over the four
+strata (Robins–Breslow–Greenland 95% interval):
+- No lighting against daylight: crude 1.76 (1.45–2.13); stratified 1.37 (1.10–1.70).
+- Lit against daylight: crude 0.77 (0.67–0.89); stratified 0.83 (0.72–0.95).
+
 ## Defects noticed
 
 - **No exposure.** Nothing counts people walking in the road, or which way they face. These
