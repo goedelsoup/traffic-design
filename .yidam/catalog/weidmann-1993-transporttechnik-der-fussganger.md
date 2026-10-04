@@ -68,7 +68,18 @@ because the OCR garbles them.
   (§4.31.1, p. 64.)
 - **Counterflow.** Reported losses average about 8% in four sources and under 6% in one. Navin
   and Wheeler [122] found the loss smallest, 4%, with equal opposing streams and 14.5% at a
-  90/10 split. (§4.31.2, p. 64.)
+  90/10 split. (§4.31.2, p. 64.) A later reading took the rest of the section. Two further
+  sources expect no great effect, because the streams separate; the loss "ist nicht noch
+  grösser, weil sich die Fussgängerströme separieren und sich ein Rechtsverkehr herausbildet",
+  so the weaker stream does not come to a halt even at very high density (p. 64). Abb. 60
+  (IVT after [122]) plots the capacity of a section under counterflow as a percentage of its
+  one-way capacity against the share in one direction; its values cannot be read from the
+  scan beyond those in the text. On p. 65: "Der jeweils schwächere Fussgängerstrom beansprucht
+  überproportional viel Platz", so a stream of 20% needs about 30% of the cross-section and the
+  80% keeps 70%: "Anders ausgedrückt gehen dadurch 10 % des Querschnittes verloren, was mit
+  obigem Leistungsverlust übereinstimmt". Abb. 61, from [122], plots the division of a walkway
+  against the directional split, with a legend of "LOCATION 1, 8 FEET" and "LOCATION 3, 7
+  FEET", which the reader takes as two walkways about 2.4 and 2.1 m wide. (§4.31.2, p. 65.)
 - **Slopes** (§2.42.4, p. 24; §3.24.1, pp. 50–51), read in a later pass. Energy: "Bei zehn
   bis zwölf Prozent Steigung beispielsweise verdoppelt er sich nahezu gegenüber der Ebene.
   Bei einem Gefälle gleicher Grössenordnung halbiert er sich. Bei einem Gefälle von über

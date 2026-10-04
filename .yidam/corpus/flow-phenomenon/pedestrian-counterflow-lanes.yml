@@ -30,9 +30,20 @@ description: |
   The comparison is weaker than it looks. [inference] The one-way run was in a 3.0 m corridor
   and the two-way runs in 3.6 m. The one-way data above 2.0 persons/m² came from a run with a
   bottleneck added. No statistical test is reported. [verified] Source: pp. 8–9. The
-  participants were young, paid and walking on instruction in a hall. [verified] How the loss
-  scales with the share walking against the main flow, as at a station entrance during an
-  outflow, is [open].
+  participants were young, paid and walking on instruction in a hall. [verified]
+  A 1993 review reports field losses far smaller. Four sources give a mean loss of about 8%,
+  one under 6%, and two expect little effect because the streams separate. [verified] One
+  study looked at the split. The loss was smallest, 4%, with equal streams and rose to 14.5%
+  at 90/10. [verified] The weaker stream takes more than its share of the walkway. At 20% of
+  the flow it needs about 30% of the width, so about 10% of the section is lost, which the
+  review says matches that loss. [verified] Source:
+  [Weidmann 1993](../../catalog/weidmann-1993-transporttechnik-der-fussganger.md) §4.31.2,
+  pp. 64–65 (translated). So between equal streams and a 90/10 split, a smaller counterflow
+  costs more, not less. [inference] At 100% one way there is no counterflow and no loss, so
+  the curve must turn back somewhere above 90%. [inference] Where it turns, and what a 5% or
+  smaller counterflow costs, is not given in the text. [verified] It is [open]. The study's
+  walkways appear to be about 2.1 and 2.4 m wide. [inference] Source: p. 65, Abb. 61. Why its
+  4–14.5% is so far below the laboratory's quarter is not explained by either source. [open]
   Lanes are the head-on case of a wider pattern: groups crossing at any angle form
   [stripes](crossing-flow-stripe-formation.yml), and at 180° the stripes are lanes.
   [verified] Source:
@@ -65,6 +76,8 @@ links:
   - target: ../../catalog/mullick-2022-crossing-flow-stripes.md
     relationship: cites
   - target: ../../catalog/tordeux-2015-collision-free-speed-model.md
+    relationship: cites
+  - target: ../../catalog/weidmann-1993-transporttechnik-der-fussganger.md
     relationship: cites
   - target: ../flow-phenomenon.ont.yml
     relationship: instance-of

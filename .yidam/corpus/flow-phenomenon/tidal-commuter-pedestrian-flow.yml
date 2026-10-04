@@ -44,8 +44,12 @@ description: |
   stream. [inference] The laboratory capacity loss from counterflow, about 2.0 falling to 1.5
   persons per metre per second, was measured with two crowds walking through each other.
   See [counterflow lanes](pedestrian-counterflow-lanes.yml). [inference] With 4% walking against
-  the stream, the one-way capacity is likely the nearer guide, but how much a small
-  counterflow costs is [open]. A two-way hourly total hides the split. The station's total
+  the stream, the one-way capacity is likely the nearer guide. [inference] Field data in a 1993
+  review put the loss at 14.5% for a 90/10 split, against 4% for equal streams. [verified]
+  Source: [Weidmann 1993](../../catalog/weidmann-1993-transporttechnik-der-fussganger.md)
+  p. 64. So a small counterflow is not free; it costs more than a balanced one, at least down
+  to a tenth. [inference] At 96/4 the cost lies between none and some unknown value, since the
+  curve must fall back to zero at one way; it is not given. [open] A two-way hourly total hides the split. The station's total
   in the hour from 8:00 was 3,542, and all but 132 of those walked west. [inference] See
   [transit-hub commuter footfall](../demand-profile/transit-hub-commuter-footfall.yml).
 
@@ -70,6 +74,8 @@ links:
   - target: ../../catalog/melbourne-pedestrian-counting-system-directional-commuter-flow-2025.md
     relationship: cites
   - target: ../../catalog/melbourne-pedestrian-counting-system-river-bridges-directional-2025.md
+    relationship: cites
+  - target: ../../catalog/weidmann-1993-transporttechnik-der-fussganger.md
     relationship: cites
   - target: ../flow-phenomenon.ont.yml
     relationship: instance-of
