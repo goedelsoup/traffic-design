@@ -13,6 +13,9 @@ location:
     value: https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-casualty-last-5-years.csv
     description: casualty file, last 5 years, as read
   - kind: url
+    value: https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-vehicle-last-5-years.csv
+    description: vehicle file, last 5 years, read for the driver-age section
+  - kind: url
     value: https://assets.publishing.service.gov.uk/media/6ab2a71d997a4b2950cced58/dft-road-casualty-statistics-road-safety-open-dataset-data-guide-2025.xlsx
     description: open dataset data guide 2025 (code lists), as read
   - kind: url
@@ -166,6 +169,28 @@ For killed or seriously injured, 30 against 20 mph was 1.16 (1.08–1.25) for ch
 At the same limit, a child casualty's crude odds of death against 15–59 were 0.54
 (0.31–0.93) at 20 mph, 0.28 (0.21–0.38) at 30 and 0.19 (0.09–0.41) at 40.
 
+## Car drivers aged 70 and over, by lighting
+
+A later reading added the vehicle file. Cases: car drivers (`vehicle_type` 9) in collisions
+with one vehicle in which a pedestrian (`casualty_class` 3) was a casualty of that vehicle.
+Controls: car drivers in collisions of two or more vehicles with no pedestrian casualty.
+Drivers 70 and over (`age_of_driver`) against 30–59. Light: `light_conditions` 1
+"Daylight", 4 "Darkness - lights lit", and 5 "Darkness - lights unlit" with 6 "Darkness -
+no lighting" pooled as unlit. Mantel–Haenszel odds ratios (OR) are stratified by speed limit
+× urban or rural area; ratios of ORs use the crude tables.
+
+| Light | 70+ cases / controls | 30–59 cases / controls | Crude OR | MH OR |
+|---|---|---|---|---|
+| Daylight | 4,359 / 31,288 | 19,245 / 183,508 | 1.33 (1.28–1.38) | 1.49 (1.44–1.55) |
+| Dark, lit | 804 / 3,251 | 6,127 / 48,217 | 1.95 (1.79–2.11) | 2.02 (1.85–2.19) |
+| Dark, unlit | 111 / 1,601 | 782 / 12,639 | 1.12 (0.91–1.38) | 1.23 (0.99–1.53) |
+
+- **Ratios of ORs.** Lit darkness against daylight 1.47 (1.34–1.60); unlit against daylight
+  0.84 (0.68–1.04); unlit against lit 0.58 (0.46–0.72).
+- **Urban roads.** At 30 mph, OR 1.37 (1.31–1.43) in daylight and 1.92 (1.74–2.13) in lit
+  darkness, ratio 1.40 (1.26–1.57). At 20 mph, 1.81 (1.65–1.98) and 2.63 (2.14–3.23), ratio
+  1.46 (1.16–1.83).
+
 ## Defects noticed
 
 - **No beacon field.** The files say a crossing was a Zebra, not whether its globes were lit,
@@ -182,3 +207,7 @@ At the same limit, a child casualty's crude odds of death against 15–59 were 0
   record neither impact speed nor manoeuvre in this reading.
 - **Severity is the police record.** The KSI split uses `casualty_severity`, not the adjusted
   severity columns.
+- **Induced exposure is the reader's assumption.** The driver-age section treats drivers in
+  multi-vehicle collisions without a pedestrian as a sample of drivers on the road, without
+  filtering for fault; older drivers may drive at different hours and on different roads
+  from those controls, and unlit roads carry few pedestrians.
