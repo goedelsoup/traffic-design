@@ -22,8 +22,18 @@ description: |
   [verified] So the 18.3 partly reflects an unusual reference group. [inference]
   Loose horses, with no rider or handler, had 75 times the odds of a fatal outcome.
   [verified] Source: Table 3. Collisions were more likely on 20–40 mph roads than on 60 mph
-  roads (OR 1.9–3.2). [verified] Source: Table 2. Why lower-speed roads see more contact
-  is [open]: traffic volume and passing room were not recorded.
+  roads (OR 1.9–3.2). [verified] Source: Table 2. British police records do not show that
+  gradient once someone is hurt. Of 334 injury collisions with a ridden horse in 2021–2025,
+  174 were on roads of 40 mph or less and 160 at 50–70 mph, and in 161 the horse itself was
+  not struck. [verified] Against 20–40 mph roads, 50–70 mph roads had the same odds that the
+  horse was struck rather than not, 0.94 (0.62–1.43), and of a rider killed or seriously
+  hurt, 1.02 (0.65–1.61). [verified] Source:
+  [STATS19, ridden horses](../../catalog/dft-stats19-2021-2025-ridden-horses.md). The
+  Society's ratio compares collisions with near-misses that riders chose to report, and the
+  police files hold no near-misses, so the two are not the same comparison. [inference] The
+  excess may lie in which near-misses get reported on faster roads, not in contact.
+  [inference] Why lower-speed roads see more contact in the Society's reports stays [open]:
+  traffic volume and passing room were not recorded in either source.
   The Society advises drivers to pass "wide (2 m distance) and slow (maximum of 15 mph or
   24 km/h)". [verified] Source: §2. No source read measures the clearance drivers actually
   leave a horse, or how a horse reacts at a given gap and speed. [open]
@@ -35,6 +45,8 @@ properties:
   protection: unprotected
 links:
   - target: ../../catalog/pollard-grewar-2020-equestrian-road-safety.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-ridden-horses.md
     relationship: cites
   - target: ../road-user-type.ont.yml
     relationship: instance-of
