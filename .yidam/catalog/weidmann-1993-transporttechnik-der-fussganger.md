@@ -57,6 +57,19 @@ because the OCR garbles them.
 - **Counterflow.** Reported losses average about 8% in four sources and under 6% in one. Navin
   and Wheeler [122] found the loss smallest, 4%, with equal opposing streams and 14.5% at a
   90/10 split. (§4.31.2, p. 64.)
+- **Slopes** (§2.42.4, p. 24; §3.24.1, pp. 50–51), read in a later pass. Energy: "Bei zehn
+  bis zwölf Prozent Steigung beispielsweise verdoppelt er sich nahezu gegenüber der Ebene.
+  Bei einem Gefälle gleicher Grössenordnung halbiert er sich. Bei einem Gefälle von über
+  25 % liegt er wieder über dem Wert der ebenen Strecke." (At 10–12% uphill energy use nearly
+  doubles against the level; on a like downhill it halves; beyond 25% downhill it is again
+  above the level.) Speed: "Fünf Autoren geben an, dass im Neigungsbereich zwischen 0 und
+  etwa 8 % kein Einfluss auf die Geschwindigkeit festzustellen ist" ([26], [67], [85], [140],
+  [180]); others found "eine deutliche Geschwindigkeitsabnahme bereits bei Steigungen von
+  5 %" and a slight rise downhill from 5% ([13], [15], [94]). The authors often do not say
+  whether a figure is the mean of up and down or the uphill speed alone. From "16
+  auswertbaren Angaben" and the 1.34 m/s level mean, Tab. 5 (p. 51), horizontal speed up /
+  down: 0% 1.34 / 1.34; 5% 1.29 / 1.38; 10% 1.19 / 1.40; 15% 1.07 / 1.40 m/s. Abb. 48 marks
+  slopes over ±20% as hypothetical, the range of stairs. No ages are given.
 - **Wheelchair users and walking-impaired people** (§2.53.1, pp. 40–41), read in a later
   pass. "Die Fortbewegungsgeschwindigkeit von Personen im Rollstuhl beträgt in der Ebene etwa
   0.5 m/s [152]" (on the level, about 0.5 m/s). Walking-impaired people manage up to 11% over
