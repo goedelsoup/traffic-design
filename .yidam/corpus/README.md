@@ -176,7 +176,7 @@ Sorted by: kind, then alphabetically.
 | [leading-pedestrian-interval-duration.yml](design-parameter/leading-pedestrian-interval-duration.yml) | design-parameter | Leading pedestrian interval duration | 6 | 6v / 2i / 1o | — | 39 |
 | [pedestrian-change-interval.yml](design-parameter/pedestrian-change-interval.yml) | design-parameter | Pedestrian change interval | 10 | 7v / 7i / 1o | 3v / 3i / 0o | 73 |
 | [refuge-island-depth.yml](design-parameter/refuge-island-depth.yml) | design-parameter | Refuge island depth (along the line of crossing) | 9 | 6v / 7i / 1o | 0v / 1i / 0o | 60 |
-| [stair-effective-width.yml](design-parameter/stair-effective-width.yml) | design-parameter | Stair effective width | 3 | 3v / 3i / 1o | — | 30 |
+| [stair-effective-width.yml](design-parameter/stair-effective-width.yml) | design-parameter | Stair effective width | 4 | 5v / 6i / 1o | — | 44 |
 | [stopping-sight-distance.yml](design-parameter/stopping-sight-distance.yml) | design-parameter | Stopping sight distance | 7 | 5v / 7i / 0o | — | 58 |
 | [walk-interval-duration.yml](design-parameter/walk-interval-duration.yml) | design-parameter | Walk interval duration | 10 | 5v / 9i / 1o | 1v / 0i / 0o | 60 |
 | [yellow-change-interval.yml](design-parameter/yellow-change-interval.yml) | design-parameter | Yellow change interval | 4 | 4v / 5i / 1o | — | 45 |
