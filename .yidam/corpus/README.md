@@ -493,7 +493,7 @@ Sorted by: kind, then alphabetically.
 | [mobility-scooter-rider.yml](road-user-type/mobility-scooter-rider.yml) | road-user-type | Mobility scooter rider | 8 | 12v / 9i / 1o | 0v / 1i / 0o | 62 |
 | [motorcycle-delivery-rider.yml](road-user-type/motorcycle-delivery-rider.yml) | road-user-type | Motorcycle delivery rider | 4 | 9v / 6i / 3o | 1v / 0i / 0o | 51 |
 | [motorcyclist.yml](road-user-type/motorcyclist.yml) | road-user-type | Motorcyclist (rider of a motorized two-wheeler) | 16 | 13v / 12i / 3o | 0v / 1i / 0o | 105 |
-| [older-cyclist.yml](road-user-type/older-cyclist.yml) | road-user-type | Older cyclist | 8 | 9v / 7i / 2o | 0v / 3i / 0o | 56 |
+| [older-cyclist.yml](road-user-type/older-cyclist.yml) | road-user-type | Older cyclist | 9 | 14v / 8i / 2o | 0v / 3i / 0o | 68 |
 | [older-driver.yml](road-user-type/older-driver.yml) | road-user-type | Older driver | 16 | 15v / 11i / 1o | 0v / 2i / 0o | 104 |
 | [older-pedestrian.yml](road-user-type/older-pedestrian.yml) | road-user-type | Older pedestrian | 11 | 14v / 9i / 2o | 0v / 1i / 0o | 81 |
 | [pedestrian-with-low-vision.yml](road-user-type/pedestrian-with-low-vision.yml) | road-user-type | Pedestrian with low vision | 4 | 12v / 4i / 3o | 1v / 1i / 0o | 48 |
