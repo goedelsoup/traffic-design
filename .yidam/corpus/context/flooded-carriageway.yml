@@ -17,8 +17,15 @@ description: |
   25.4% wet and 24.3% dry. [verified] Within rural roads at 60 or 70 mph it was lower, 28.4%
   against 30.3% wet and 33.3% dry. [verified] That fits an overall excess that comes from
   where floods happen rather than from a flood making a given crash worse. [inference] Drivers may also slow for
-  visible water, which would soften a crash. [inference] No speed was recorded to test that.
-  [open]
+  visible water, which would soften a crash. [inference] No speed was recorded to test that
+  directly. [verified] Light gives an indirect test: water is easier to see by day, so if
+  slowing softened flood crashes, the softening should show most in daylight. [inference] On
+  rural 60 and 70 mph roads it shows only in darkness. Against wet-road collisions the odds of
+  a fatal or serious outcome were 1.19 (0.90–1.57) by day and 0.68 (0.51–0.91) in the dark.
+  [verified] Source: the catalog entry, "Flood against wet, by daylight and darkness". The
+  dark gap comes as much from wet roads, 33.0% serious in the dark against 28.1% by day, as
+  from floods, 25.2% against 31.8%. [verified] So the data do not support slowing for visible
+  water, and what lowers the share in the dark, on wet roads or flooded ones, is still [open].
   The surface code is all that is kept; depth, the length of the flooded stretch and how fast
   vehicles entered it are not in the data, nor is any count of how often floods occur. [verified]
   Whether a flood is more dangerous per kilometre driven than a wet road therefore cannot be
