@@ -94,7 +94,7 @@ Sorted by: kind, then alphabetically.
 | [all-way-stop-control.yml](control-scheme/all-way-stop-control.yml) | control-scheme | All-way stop control | 8 | 24v / 17i / 3o | — | 100 |
 | [automated-speed-enforcement.yml](control-scheme/automated-speed-enforcement.yml) | control-scheme | Automated speed enforcement | 7 | 17v / 13i / 1o | 1v / 0i / 0o | 84 |
 | [average-speed-enforcement.yml](control-scheme/average-speed-enforcement.yml) | control-scheme | Average speed enforcement | 8 | 19v / 8i / 2o | 2v / 3i / 0o | 88 |
-| [contraflow-cycling.yml](control-scheme/contraflow-cycling.yml) | control-scheme | Contraflow cycling on a one-way street | 12 | 31v / 8i / 1o | 1v / 1i / 0o | 120 |
+| [contraflow-cycling.yml](control-scheme/contraflow-cycling.yml) | control-scheme | Contraflow cycling on a one-way street | 12 | 33v / 9i / 1o | 1v / 1i / 0o | 130 |
 | [cordon-congestion-charge.yml](control-scheme/cordon-congestion-charge.yml) | control-scheme | Cordon congestion charge | 6 | 16v / 13i / 3o | 0v / 1i / 0o | 90 |
 | [cycle-early-release.yml](control-scheme/cycle-early-release.yml) | control-scheme | Cycle early release | 10 | 11v / 5i / 1o | 3v / 1i / 0o | 73 |
 | [detector-extended-pedestrian-clearance.yml](control-scheme/detector-extended-pedestrian-clearance.yml) | control-scheme | Detector-extended pedestrian clearance | 4 | 9v / 7i / 1o | 0v / 1i / 0o | 58 |
