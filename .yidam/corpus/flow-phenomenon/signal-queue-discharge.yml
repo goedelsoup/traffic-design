@@ -35,7 +35,16 @@ description: |
   no difference. [verified] Source: p. 9.
 
   The data are Kentucky drivers in the late 1970s and early 1980s, timed by hand. [verified]
-  Source: Procedure. Whether today's fleet and drivers discharge at the same rate is [open].
+  Source: Procedure. Later US data run higher. Compiled for a 2008 review, 124 base saturation
+  flows from four US regions averaged 1,894 passenger cars per lane per hour of green,
+  weighted by headways. Cities over 250,000 averaged about 1,900 and smaller ones about 1,750;
+  there were no data from the Northeast. [verified] Source:
+  [NCHRP Report 599](../../catalog/nchrp-599.md) pp. 52–53, Table 21. The HCM default had moved
+  from 1,800 in 1985 to 1,900 in 1994. [verified] Source: p. 24. Even the small-city value is
+  about 6% above Kentucky's 1,650, and 22% above its small towns' 1,434. [inference] So a
+  later US fleet discharged faster than the Kentucky base. [inference] Whether the gap is the
+  era, the region or the method, and how today's fleet compares, is still [open]: the review
+  does not give the years of its data.
   So is whether mixed traffic follows the same start-up pattern. Single sites behind the
   darkness and rain figures mean those two are weak. [inference]
 
@@ -64,6 +73,8 @@ links:
   - target: ../../catalog/agent-crabtree-1982-saturation-flow.md
     relationship: cites
   - target: ../../catalog/cheng-2023-platoon-dispersion-mixed-traffic.md
+    relationship: cites
+  - target: ../../catalog/nchrp-599.md
     relationship: cites
   - target: platoon-dispersion.yml
     relationship: related-to
