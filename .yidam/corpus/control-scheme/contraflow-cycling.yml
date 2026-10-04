@@ -57,8 +57,7 @@ description: |
   effect on new riders. [inference] The expected counts ignore motor traffic and speed, and no
   statistical test was run. [verified] Source: catalog defects.
   The authors' claim that contraflow is safe rests on their 2023 study, which was not
-  obtained. [verified] Whether contraflow lowers or raises risk per kilometre ridden is [open]
-  here.
+  obtained. [verified] For older German evidence on the direction of risk, see below.
   **A German count.** In a German survey published in 2016, 260 of 311 municipalities had opened a
   total of 2,373 one-way streets to contraflow cycling. They rated 25 of them, 1%, as
   problematic for safety. [verified] Source:
@@ -74,7 +73,18 @@ description: |
   these figures is a rate per kilometre ridden. [verified] The problematic streets were the
   municipalities' own choice. [verified] Source: the catalog entry's defects. So they show
   that contraflow crashes are rare in absolute terms, which is not the same as low risk.
-  [inference] For the related German
+  [inference]
+  The same report summarises earlier German work that comes closer to a before-and-after. A
+  2001 federal study ran a before-after crash analysis on selected opened sections and found
+  "Die Unfalldichte ist sogar noch geringer als vor der Öffnung", with lower severity too.
+  It also found more conflicts for riders going with the one-way flow than against it.
+  [verified] Studies of 1997 and 2001 found opened one-way streets "nicht unfallauffälliger"
+  than unopened ones. [verified] Source:
+  [UDV Forschungsbericht 41](../../catalog/udv-2016-fahrradstrassen-safety.md) pp. 106, 131;
+  the primary studies were not read. Crash density per street does not account for more
+  riders after opening, so if anything it overstates risk per kilometre. [inference] So the
+  evidence read here points to no rise in risk, and plausibly a fall. A rate per kilometre has
+  still not been measured, and its size is [open]. For the related German
   [bicycle street](../facility/bicycle-street.yml), the same report found its trouble at
   junctions too. [inference]
   National crash records do not help yet. On urban one-way streets in Great Britain,
