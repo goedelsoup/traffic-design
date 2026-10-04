@@ -83,6 +83,37 @@ Motorway cars and taxis in the remaining months: Jan 79.1, Feb 88.6, Mar 91.5, A
 103.3, Oct 104, Nov 98.7, Dec 95.8. Urban all motor vehicles: Jan 90.1, Feb 95.7, Mar 100.4,
 Apr 100.2, May 103.3, Oct 102.8, Nov 103.5, Dec 96.
 
+## TRA0305d, cars and taxis by hour of day
+
+A later reading took sheet `TRA0305d` ("TRA0305d: Monthly average hourly traffic flows
+(compared to 2019) for cars and taxis in Great Britain, annual from 2020"), rows 2020 to 2025,
+"Cars and taxis", with 24 columns from "Hour of day: 00:00 to 01:00" to "Hour of day: 23:00 to
+24:00". Units "Index number". Note 9: "Indices show average hourly flows for each month in
+the year noted relative to the average hourly flow in the equivalent month in 2019." The base
+is one value per month, so within a month the ratio of two hours' indices is the ratio of
+their flows. As a check, the 24 values average 99.6 in August 2025 and 100.5 in September
+2025. Rows for 2020–2022 carry note 5 (pandemic). No road type is given, so these are all
+roads, and all days of the week.
+
+The reader's within-month ratios, mean of 2022–2025 with the range over years:
+
+| Ratio | June | July | August | September | October |
+|---|---:|---:|---:|---:|---:|
+| 15:00 / 17:00 | 0.933 | 0.919 (0.913–0.926) | 0.899 (0.880–0.921) | 0.914 (0.903–0.921) | 0.920 |
+| 08:00 / 17:00 | 0.806 | 0.760 | 0.674 (0.669–0.684) | 0.804 (0.791–0.819) | 0.786 |
+| 16:00 / 17:00 | 1.001 | 0.994 | 0.984 | 0.991 | 1.002 |
+| 08:00 / 12:00 | 0.972 | 0.899 | 0.770 | 0.996 | 0.964 |
+| 15:00 / 12:00 | 1.125 | 1.086 | 1.027 | 1.132 | 1.128 |
+| 17:00 / 12:00 | 1.207 | 1.182 | 1.143 | 1.239 | 1.226 |
+
+In 2025 the busiest hour was 16:00 in January–June and October–December and 17:00 in
+July–September; 15:00 exceeded 17:00 only in December (190.7 against 183.2). August 2025:
+15:00 173.8, 17:00 188.7, 08:00 126.7; September 2025: 182.0, 197.9 and 162.0.
+
+The busiest hour's share of the 24-hour sum, 2022–2025 mean: January 0.0851, February
+0.0837, March 0.0833, April 0.0816, May 0.0810, June 0.0809, July 0.0802, August 0.0807
+(0.0789–0.0818), September 0.0825, October 0.0831, November 0.0831, December 0.0794.
+
 ## Defects noticed
 
 - **Indices only.** No vehicle-kilometres are given here, so the table shows the shape of the
@@ -93,3 +124,5 @@ Apr 100.2, May 103.3, Oct 102.8, Nov 103.5, Dec 96.
 - **Counter coverage.** The table does not say how many counters, or where; motorcycles are a
   small share of counted traffic and may be classified less reliably.
 - **Pandemic years.** The 5-year window includes 2021, flagged by note 5.
+- **TRA0305d has no road type or day type.** Its hourly shape is for all roads and all days,
+  so a weekday or motorway profile cannot be read from it.
