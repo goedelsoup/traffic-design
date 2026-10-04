@@ -96,7 +96,32 @@ DOI is from Crossref. Pages below are printed page numbers.
   the factor at 0.85 to 1.0, and the HCM 2000 uses 0.85 where "a significant portion of the
   driver population consists of recreational drivers".
 
-Not read: heavy-vehicle sections other than Table 16, saturation-flow and pedestrian
-sections, and the appendixes. The table does not state whether "total intersection volume" is
+- **Base saturation flow** (pp. 24, 51–53; summary pp. 7–8), read in a later pass. Sources:
+  "NCHRP Project 3-72 research; FDOT research; field measurements in Tucson, Arizona; five
+  communities in Oregon (Woodburn, Salem, Milwaukee, Tigard, and Albany); and published papers
+  reporting findings in Maryland, Indiana, Texas, and Nevada" (p. 51): 15 intersections, 33
+  Florida approaches, eight in Tucson, seven in Oregon. "No data were available from the
+  Northeast region." (p. 51). "A total of 124 observations are included. (The data
+  represented base saturation flow rates without adjustments for lane width or other input
+  parameters.) The mean, median and mode of the data are 1,850, 1,860 and 1,875 vehicles per
+  hour of green (vphg) (pc/hr/ln). [...] When the observed base saturation flow rate is
+  weighted by the number of headway observations that make up the mean at each site, the
+  resulting mean is 1,894 pc/hr/ln." (p. 52). "Consolidating the data into two groups yields a
+  mean of 1,900 pc/hr/ln for city sizes greater than 250,000 and a mean of 1,750 pc/hr/ln for
+  city sizes less than 250,000." (p. 52). Table 21 (p. 53), number / weighted mean / median /
+  ±95% limit: Southwest 22 / 1923 / 1904 / 29; Southeast 38 / 1825 / 1817 / 36; Northwest 25 /
+  1822 / 1804 / 56; Midwest 39 / 1917 / 1971 / 40; Northeast 0; >1.5M 55 / 1883 / 1865 / 27;
+  250K to 1.5M 23 / 1913 / 1899 / 37; 50K to 250K 25 / 1747 / 1688 / 40; <50K 21 / 1740 /
+  1738 / 40. Table 22 recommends 1900 for >250K and 1750 for <250K. History (p. 24): "In the
+  1985 HCM, the base saturation flow rate was 1,800 pc/hr/ln. [...] the default value in the
+  1994 HCM was changed to 1,900 pc/hr/ln." The years of the field data are not given.
+- **Saturation-flow discrepancies.** Table 20 (p. 52) sums to 134 by region and 134 by
+  population, against 124 in the text and in Table 21. The summary (p. 7) calls 1,894 the mean
+  "(for larger cities)", while p. 52 gives it as the weighted mean of all 124. Table 22 heads
+  its column "Median BSF" for values the text calls consolidated means. The Table 21 footnote
+  reads "The CL = 1.94*STDEV/ N", probably 1.96 and √N.
+
+Not read: heavy-vehicle sections other than Table 16, pedestrian sections, and the
+appendixes. The table does not state whether "total intersection volume" is
 the peak-hour count; the volume bins sum to 2,507 observations while the time-period rows sum
 to 2,320.
