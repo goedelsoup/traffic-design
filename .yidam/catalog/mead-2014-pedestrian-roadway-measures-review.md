@@ -87,6 +87,16 @@ footer, which matches the PDF page.
   2.26 to 2.77 (1.23) and 1.65 to 1.87 (1.133); total 4.42 to 3.09 (0.699) and 3.46 to 2.03
   (0.567). Under the ADA, gentler approach slopes helped wheelchair users, "but the resultant
   lengthening of ramps has also been found to discourage use of the facilities" (p. 38).
+- **RRFBs in Portland, Oregon, p. 93** (read in a later pass). Foster, Monsere and Carlos, a
+  2014 TRB presentation: 351 pedestrian crossings videotaped at two arterial crossings, one a
+  five-lane 35 mi/h arterial with a median island and eight RRFBs, one a "Z" crossing with
+  four. "When the RRFBs were activated, motorists yielded 92 percent of the time at the first
+  site, and 91 percent of the time at the second site. When the RRFBs were not activated,
+  motorist yield rates decreased to 75 percent at the first site, and 45 percent at the second
+  site." "Pedestrians activated the beacon 94 percent of the time at the first site and 83
+  percent of the time at the second site." Motorists yielded more to pedestrians in their
+  second half of the crossing. At the second site 82 percent of pedestrians crossing used the
+  crosswalk.
 
 ## Defects
 
