@@ -107,6 +107,32 @@ relative to light and 0.849–1.124 relative to dark; holidays before, 1.008–1
 median 1.061, tenth to ninetieth percentile 0.985–1.193, above 1 at 34 of 39 sensors with
 at least 50 an hour before.
 
+## Hour against the peak hour, every sensor
+
+A later reading repeated, for every sensor, the hour-against-peak method of the
+[2025 extract](melbourne-pedestrian-counting-system-2025.md): Monday–Friday of August–October
+2025, complete days only, both directions summed. Each sensor's peak hour is the highest hour
+of its mean weekday profile, and each hour is given as a share of that peak. Sensors needed
+at least 30 complete weekdays and a mean of at least 2,000 a day: 63 qualified.
+
+Peak hour: 08:00 at 6 sensors, 12:00 at 12, 13:00 at 10, 17:00 at 29, 18:00 at 4, 19:00 and
+20:00 at one each.
+
+| Hour, share of peak | Median | 10th–90th percentile | Minimum | Within 10% | Within 20% |
+|---|---:|---|---:|---:|---:|
+| 17:00 | 0.996 | 0.750–1.000 | 0.595 | 40 of 63 | 52 of 63 |
+| 17:00, median of daily shares | 0.951 | 0.739–1.000 | 0.573 | 40 of 63 | 50 of 63 |
+| 12:00 | 0.862 | 0.600–1.000 | 0.142 | 27 of 63 | 34 of 63 |
+| 08:00 | 0.536 | 0.233–0.888 | 0.097 | 6 of 63 | 8 of 63 |
+
+17:00 against the peak, by when the sensor peaks: 07:00–09:00, 6 sensors, median 0.861
+(0.662–0.956), 2 within 10%; 11:00–14:00, 22 sensors, median 0.834 (0.595–1.000), 6 within
+10%; 15:00–18:00, 33 sensors, median 1.000 (0.875–1.000), 32 within 10%; later, 2 sensors,
+0.749 and 0.801. Lowest: 162 "iHub 489 Elizabeth Street" 0.60, 40 "Lonsdale St-Spring St
+(West)" 0.61, 49 "QVM-Therry St (South)" 0.64, 17 "Collins Place (South)" 0.66. As a check,
+location 1, the Bourke Street Mall sensor, comes out at 0.939 (0.92 in the 2025 extract over
+the whole year) and location 9, Southern Cross Station, at 0.844 (0.88 there).
+
 ## Arrival and departure excess, largest
 
 | Location | 2025 arrival: GF / median / excess | 2025 departure excess | 2026 arrival: GF / median / excess | 2026 departure excess |
@@ -142,6 +168,8 @@ arrival excess over 1,000: 8 in 2025, 3 in 2026.
   every comparison, and the light controls moved by −5% to +7% depending on whether the
   before window held school holidays. The two controls bracket the switch hour rather than
   pin it.
+- **Peak-hour classes are the reader's.** Sensors are grouped by the hour they peak, not by
+  land use, and the spring weeks include school holidays.
 - **The median base is small.** 7 to 12 Saturdays per year, some with their own events.
 - **No coverage of the ground's other approaches.** The sensors are in the central city and
   Southbank; the dataset has none at Richmond, Jolimont or the stations, so walks from them
