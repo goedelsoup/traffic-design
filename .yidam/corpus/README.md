@@ -97,7 +97,7 @@ Sorted by: kind, then alphabetically.
 | [contraflow-cycling.yml](control-scheme/contraflow-cycling.yml) | control-scheme | Contraflow cycling on a one-way street | 12 | 33v / 9i / 1o | 1v / 1i / 0o | 130 |
 | [cordon-congestion-charge.yml](control-scheme/cordon-congestion-charge.yml) | control-scheme | Cordon congestion charge | 6 | 16v / 13i / 3o | 0v / 1i / 0o | 90 |
 | [cycle-early-release.yml](control-scheme/cycle-early-release.yml) | control-scheme | Cycle early release | 10 | 11v / 5i / 1o | 3v / 1i / 0o | 73 |
-| [detector-extended-pedestrian-clearance.yml](control-scheme/detector-extended-pedestrian-clearance.yml) | control-scheme | Detector-extended pedestrian clearance | 4 | 9v / 7i / 1o | 0v / 1i / 0o | 58 |
+| [detector-extended-pedestrian-clearance.yml](control-scheme/detector-extended-pedestrian-clearance.yml) | control-scheme | Detector-extended pedestrian clearance | 5 | 16v / 9i / 1o | 0v / 1i / 0o | 75 |
 | [exclusive-pedestrian-phase.yml](control-scheme/exclusive-pedestrian-phase.yml) | control-scheme | Exclusive pedestrian phase (scramble) | 7 | 27v / 10i / 2o | — | 106 |
 | [fixed-time-signal-control.yml](control-scheme/fixed-time-signal-control.yml) | control-scheme | Fixed-time signal control | 7 | 3v / 7i / 0o | — | 43 |
 | [leading-pedestrian-interval.yml](control-scheme/leading-pedestrian-interval.yml) | control-scheme | Leading pedestrian interval | 5 | 4v / 0i / 0o | — | 27 |
