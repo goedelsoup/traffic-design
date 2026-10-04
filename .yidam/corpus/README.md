@@ -171,7 +171,7 @@ Sorted by: kind, then alphabetically.
 | [horizontal-curve-radius.yml](design-parameter/horizontal-curve-radius.yml) | design-parameter | Horizontal curve radius | 10 | 10v / 10i / 2o | 0v / 1i / 0o | 79 |
 | [hump-height.yml](design-parameter/hump-height.yml) | design-parameter | Hump height | 2 | 0v / 2i / 0o | — | 18 |
 | [intersection-sight-distance.yml](design-parameter/intersection-sight-distance.yml) | design-parameter | Intersection sight distance (junction visibility splay) | 15 | 14v / 12i / 2o | — | 105 |
-| [kerb-height.yml](design-parameter/kerb-height.yml) | design-parameter | Kerb height | 7 | 7v / 8i / 2o | — | 67 |
+| [kerb-height.yml](design-parameter/kerb-height.yml) | design-parameter | Kerb height | 7 | 10v / 10i / 2o | — | 76 |
 | [lane-width.yml](design-parameter/lane-width.yml) | design-parameter | Lane width | 5 | 4v / 1i / 1o | — | 37 |
 | [leading-pedestrian-interval-duration.yml](design-parameter/leading-pedestrian-interval-duration.yml) | design-parameter | Leading pedestrian interval duration | 6 | 6v / 2i / 1o | — | 39 |
 | [pedestrian-change-interval.yml](design-parameter/pedestrian-change-interval.yml) | design-parameter | Pedestrian change interval | 10 | 7v / 7i / 1o | 3v / 3i / 0o | 73 |
