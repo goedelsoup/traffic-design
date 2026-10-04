@@ -57,6 +57,14 @@ description: |
   They skipped a side no more often than middle-aged drivers did. [verified] So the gap lay in
   scans too small, not in scans left out. [inference] See
   [driver head scanning at intersections](../behavior/driver-scanning-at-intersections.yml).
+  One junction manoeuvre shows the age gradient in crash records. In British two-vehicle
+  collisions of 2021–2025 between a driver turning right and an opposing driver going
+  ahead, drivers over 75 were the turner about twice as often as drivers aged 26–55 would
+  predict, odds ratio 2.10 (1.77–2.48); drivers aged 66–75 were not raised in daylight
+  (1.00) but were after dark (1.46, 1.11–1.92). [verified] Source:
+  [STATS19, far-side turn against opposing traffic](../../catalog/dft-stats19-2021-2025-far-side-turn-opposing.md).
+  The comparison uses the going-ahead driver as exposure, which is an assumption.
+  [inference] See [turning across oncoming traffic](../maneuver/far-side-turn-across-oncoming.yml).
 properties:
   protection: enclosed
 links:
@@ -87,6 +95,10 @@ links:
   - target: ../../catalog/bowers-2019-head-scanning-at-intersections.md
     relationship: cites
   - target: ../behavior/driver-scanning-at-intersections.yml
+    relationship: related-to
+  - target: ../../catalog/dft-stats19-2021-2025-far-side-turn-opposing.md
+    relationship: cites
+  - target: ../maneuver/far-side-turn-across-oncoming.yml
     relationship: related-to
   - target: ../road-user-type.ont.yml
     relationship: instance-of
