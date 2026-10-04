@@ -380,7 +380,7 @@ Sorted by: kind, then alphabetically.
 | [new-york-city.yml](jurisdiction/new-york-city.yml) | jurisdiction | New York City | 10 | 4v / 4i / 1o | 0v / 1i / 0o | 51 |
 | [northern-ireland.yml](jurisdiction/northern-ireland.yml) | jurisdiction | Northern Ireland | 9 | 17v / 15i / 2o | 2v / 3i / 0o | 91 |
 | [norway.yml](jurisdiction/norway.yml) | jurisdiction | Norway | 2 | 2v / 1i / 0o | — | 16 |
-| [scotland.yml](jurisdiction/scotland.yml) | jurisdiction | Scotland | 9 | 9v / 4i / 2o | — | 53 |
+| [scotland.yml](jurisdiction/scotland.yml) | jurisdiction | Scotland | 9 | 10v / 5i / 3o | — | 62 |
 | [south-australia.yml](jurisdiction/south-australia.yml) | jurisdiction | South Australia | 3 | 2v / 0i / 0o | — | 20 |
 | [south-korea.yml](jurisdiction/south-korea.yml) | jurisdiction | South Korea | 2 | 2v / 2i / 0o | — | 21 |
 | [spain.yml](jurisdiction/spain.yml) | jurisdiction | Spain | 2 | 2v / 1i / 0o | — | 17 |

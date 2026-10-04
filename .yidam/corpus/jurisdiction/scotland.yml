@@ -29,6 +29,15 @@ description: |
   why the pedestrian was in the road. [inference] Scotland has fewer than 100 such casualties
   a year, and its "Unknown or other" locations rose from 4.7% to 8.4%. [verified] Whether the
   ban changed where people walk, or how often they are hurt, is [open].
+  Set against England directly, the change is nil within wide bounds. Among casualties with a
+  known location, the odds of being in the carriageway, not crossing, moved by 1.02
+  (0.83–1.27) times England's change; with the ban's first three weeks moved out of the
+  before period, 1.00 (0.81–1.24). Counted per year, those casualties went from 87 to 80 in
+  Scotland and from 1,765 to 1,782 in England, a relative change of 0.91 (about 0.75–1.11).
+  [verified] Source: the same reading, "Scotland against England, before and after". So two
+  years of records rule out neither no effect nor a fall of about a quarter, and cannot show
+  a fall smaller than about a sixth in the share. [inference] Effects of that size need more
+  years, or exposure counts, which these records lack; the question stays [open].
 properties:
   level: subnational
   drives_on: left
