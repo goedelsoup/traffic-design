@@ -31,6 +31,19 @@ Later read: §5.4.1 with Table 5-1, and §10.4.7.
 - **Cycle design vehicle, §5.4.1 and Table 5-1 (p. 42).** The cycle design vehicle "is
   assumed as 2.8m long and 1.2m wide." Table 5-1 lists it at 2.8 (max) m long and 1.2 (max)
   m wide; a tandem 2.4 m by 0.65 m.
+- **Widths of non-standard cycles, §5.2.1 (p. 40), §5.4.1 (p. 41), Table 5-1 (p. 42) and
+  §11.2.6 (p. 132)**, read in a later pass. "A typical cyclist is about 0.8m wide at the
+  shoulder (or handlebar) and needs at least 0.2m for balance". "Tricycles, quadricycles and
+  cycle trailers typically have an axle width of 0.8m (wider for passenger carrying
+  rickshaws) and while they do not wobble to maintain balance they still require adequate
+  clearance to fixed and moving objects" (p. 40). "Cycle trailers and tricycles are usually
+  about 0.8m wide, but adapted cycles can be up to 1.2m wide" (p. 41). Table 5-1 rows,
+  length, width, outer and inner turning radius in metres: solo upright cycle 1.8, 0.65,
+  1.65, 0.85; cycle plus 850 mm wide trailer 2.7, 0.85, 2.65, 1.5; tandem 2.4, 0.65, 3.15,
+  2.25; cycle design vehicle 2.8 (max), 1.2 (max), 3.4 (max), 0.1 (min), or 2.5 m for 3 and 4
+  wheel cycles (p. 42). Cargo bikes have no row of their own. Isolated stands "should be
+  configured to bear in mind the length of cargo bikes and tandems, and the width of
+  tricycles and side-by-side cycles" (p. 132). No source is given for the widths.
 - **Refuges, §10.4.7 (p. 100).** "Refuges can be used to divide the crossing movement into
   stages (Figure 10.4). Refuges should be free of clutter, and at least 3.0m long (in the
   direction of travel for the cyclist) to protect users, including the cycle design vehicle,
