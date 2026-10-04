@@ -1,6 +1,6 @@
 ---
 name: "Department for Transport — road safety open data (STATS19), collision and casualty files 2021–2025, collisions with oil or diesel on the carriageway"
-description: "Police-recorded personal injury collisions in Great Britain, 2021–2025, where oil or diesel was recorded as a carriageway hazard; year, severity, area, number of vehicles, speed limit, road type, weather and surface, and casualties by road user type, against all collisions, with mud on the carriageway alongside."
+description: "Police-recorded personal injury collisions in Great Britain, 2021–2025, where oil or diesel was recorded as a carriageway hazard; year, severity, area, number of vehicles, speed limit, road type, weather and surface, and casualties by road user type, against all collisions, with mud on the carriageway alongside; the roundabout share with and without a two-wheeler involved."
 type: dataset
 obtained: true
 retrieved: 2026-10-01
@@ -12,6 +12,9 @@ location:
   - kind: url
     value: https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-casualty-last-5-years.csv
     description: casualty file, last 5 years, as read
+  - kind: url
+    value: https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-vehicle-last-5-years.csv
+    description: vehicle file, last 5 years, read for vehicle type
   - kind: url
     value: https://assets.publishing.service.gov.uk/media/6ab2a71d997a4b2950cced58/dft-road-casualty-statistics-road-safety-open-dataset-data-guide-2025.xlsx
     description: open dataset data guide 2025 (code lists), as read
@@ -108,6 +111,25 @@ roundabout: 50 of the 251 in hazard-14 collisions; 5,464 of all 81,166.
 1,297 collisions: 6 fatal, 335 serious, 956 slight. Rural 1,137, urban 160. One vehicle 746.
 Speed limit 60 mph 812. 1,665 casualties, of whom 338 motorcyclists (245 single-vehicle), 75
 cyclists and 1,067 car or taxi occupants.
+
+## Roundabout share, with and without a two-wheeler
+
+A later reading joined each collision to the vehicle file and split collisions by whether any
+vehicle had `vehicle_type` 1 "Pedal cycle", 2, 3, 4, 5 or 97 (motorcycles by engine size or
+unknown) or 23 "Electric motorcycle". The outcome is `road_type` 1 "Roundabout"; the
+comparison is all collisions with neither oil nor mud recorded.
+
+| Collisions | Oil: at roundabout / all | Mud | Neither |
+|---|---:|---:|---:|
+| No two-wheeler | 19 / 334 (5.7%) | 11 / 896 (1.2%) | 18,757 / 349,735 (5.4%) |
+| With a two-wheeler | 55 / 281 (19.6%) | 14 / 401 (3.5%) | 12,322 / 162,154 (7.6%) |
+
+The reader computed odds ratios for being at a roundabout against collisions with neither,
+Mantel–Haenszel over strata of urban or rural × speed limit, with Robins–Breslow–Greenland
+95% intervals:
+- Oil, no two-wheeler: 1.05 (0.66–1.68); crude 1.06 (0.67–1.69).
+- Oil, with a two-wheeler: 2.59 (1.91–3.51); crude 2.96 (2.20–3.98).
+- Mud: 0.25 (0.14–0.45) without a two-wheeler and 0.43 (0.25–0.73) with one.
 
 ## Defects noticed
 
