@@ -74,9 +74,20 @@ description: |
   carriageways 13 of 37 pedestrians died here, against 371 of 2,353 on all such roads.
   [verified] That is 35% against 16%. [inference] The numbers are small, and casualties in
   one collision are not independent. [verified] Source: the catalog entry's defects. So the gap may be partly chance, and partly a
-  difference within that road class in speed or width. [inference] Why people cross at grade
-  next to a footbridge, and whether stairs, ramps or detour length drive it, is [open] in
-  this corpus. See
+  difference within that road class in speed or width. [inference]
+  A US review gives a second-hand answer on why people cross at grade. Usage depends on
+  walking distance and convenience, measured as R, the time to cross by the bridge over the
+  time at street level. About 95% used an overpass at R = 1 and "almost no one" at R = 1.5;
+  underpasses were used less at the same R. [verified] Lengthened ADA ramps have been "found
+  to discourage use". [verified] Source:
+  [Mead et al. 2014](../../catalog/mead-2014-pedestrian-roadway-measures-review.md) §2.8,
+  pp. 37–38, after Moore and Older 1965, not read. So detour time drives it, and a bridge
+  that adds half again to the crossing time is all but unused. [inference] At 31 Tokyo sites
+  in 1980, pedestrian crossing crashes within 200 m fell to 0.144 of their earlier level
+  after overpasses went in, while other crashes rose by 23%. [verified] Source: p. 38,
+  Table 4, whose units are not stated. So a used bridge removes most crossing crashes near
+  it. [inference] The usage curve between R = 1 and 1.5, its basis for stairs against ramps,
+  and whether it holds on British roads are [open]. See
   [crossing away from a crosswalk](../maneuver/crossing-away-from-crosswalk.yml) and
   [crossing location choice](../behavior/crossing-location-choice.yml).
 properties:
@@ -100,6 +111,8 @@ links:
   - target: ../behavior/crossing-location-choice.yml
     relationship: related-to
   - target: ../../catalog/dft-stats19-2021-2025-pedestrians-near-footbridge-or-subway.md
+    relationship: cites
+  - target: ../../catalog/mead-2014-pedestrian-roadway-measures-review.md
     relationship: cites
   - target: ../facility.ont.yml
     relationship: instance-of
