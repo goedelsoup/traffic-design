@@ -24,8 +24,17 @@ description: |
   [inference]
   The paper scored distance "at the moment the pedestrian crossed in front of the target
   vehicle", but did not measure the adjacent driver's view, and it counted all evasions, not
-  multiple-threat ones. [verified] Source: p. 449; catalog defects. So the middle of the
-  pathway, a wider sightline and earlier detection by the next lane, is still [open].
+  multiple-threat ones. [verified] Source: p. 449; catalog defects.
+  An earlier sequence separates the line from the sign. At two Dartmouth, Nova Scotia
+  crosswalks, signs went in first and a stop line 50 ft back after them. The line alone cut
+  conflicts further, from 25% to 10% and from 10% to 6%, held at one year. The share of
+  drivers yielding changed little, while their yielding distance rose. [verified] Source:
+  [Mead et al. 2014](../../catalog/mead-2014-pedestrian-roadway-measures-review.md) p. 76,
+  after Van Houten and Malenfant 1992, not read. So the line works through where drivers stop,
+  not whether they stop, as the pathway says. [inference] That is two sites, no control is
+  described,
+  and the conflicts were not split by type. [inference] So the middle of the pathway, a wider
+  sightline and earlier detection by the next lane, is still [open].
   In crash data, the line with its sign went with fewer pedestrian crashes in an EB
   before-after study: CMF 0.636, p 0.031. The cross-sectional estimate, 0.863 with p 0.66,
   was weaker. [verified] Source: Tables 4-4 and 4-17. Neither tells which crash types fell.
@@ -53,6 +62,8 @@ links:
   - target: ../../catalog/nchrp-841.md
     relationship: cites
   - target: ../../catalog/huybers-2004-advance-yield-markings.md
+    relationship: cites
+  - target: ../../catalog/mead-2014-pedestrian-roadway-measures-review.md
     relationship: cites
   - target: ../mechanism.ont.yml
     relationship: instance-of
