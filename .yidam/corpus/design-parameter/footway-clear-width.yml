@@ -48,7 +48,13 @@ description: |
   at the 85th percentile. [inference] So the 2000 mm floor also lets most pairs of laden
   walkers pass without either giving way, and the 1500 mm reduced minimum does not.
   [inference] Those lanes are a desk sum of sway and width, not measured passing gaps.
-  [verified] So how much closer people pass when the width forces them is still [open].
+  [verified] One second-hand figure bears on forcing, for a fixed obstacle rather than a
+  person. Walking past obstacles, people kept up to 0.30 m from them in half of cases and
+  0.43 m in 85% where they could choose; the minimum they tolerated was 0.23 m and 0.36 m.
+  [verified] Source: Weidmann p. 61, after a 1985 Vienna dissertation (translated). So
+  constraint takes about 7 cm off each side's clearance to a fixed object. [inference] The
+  sample and the way the minimum was found are not given. [verified] How much closer two
+  walkers pass each other when the width forces them is still [open].
   On capacity alone the 2 m floor is generous for ordinary streets. In laboratory corridors
   two-way flow peaked at about 1.5 persons per metre per second. [verified] Source:
   [Zhang et al. 2012](../../catalog/zhang-2012.md) pp. 8–10. At that rate a 2 m clear width
