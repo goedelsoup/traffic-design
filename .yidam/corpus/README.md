@@ -491,7 +491,7 @@ Sorted by: kind, then alphabetically.
 | [heavy-truck-driver.yml](road-user-type/heavy-truck-driver.yml) | road-user-type | Heavy truck driver | 8 | 11v / 7i / 1o | 2v / 3i / 0o | 79 |
 | [horse-rider.yml](road-user-type/horse-rider.yml) | road-user-type | Horse rider or handler | 2 | 11v / 5i / 2o | — | 40 |
 | [mobility-scooter-rider.yml](road-user-type/mobility-scooter-rider.yml) | road-user-type | Mobility scooter rider | 8 | 12v / 9i / 1o | 0v / 1i / 0o | 62 |
-| [motorcycle-delivery-rider.yml](road-user-type/motorcycle-delivery-rider.yml) | road-user-type | Motorcycle delivery rider | 4 | 9v / 6i / 3o | 1v / 0i / 0o | 51 |
+| [motorcycle-delivery-rider.yml](road-user-type/motorcycle-delivery-rider.yml) | road-user-type | Motorcycle delivery rider | 5 | 12v / 8i / 3o | 1v / 0i / 0o | 64 |
 | [motorcyclist.yml](road-user-type/motorcyclist.yml) | road-user-type | Motorcyclist (rider of a motorized two-wheeler) | 16 | 13v / 12i / 3o | 0v / 1i / 0o | 105 |
 | [older-cyclist.yml](road-user-type/older-cyclist.yml) | road-user-type | Older cyclist | 9 | 14v / 8i / 2o | 0v / 3i / 0o | 68 |
 | [older-driver.yml](road-user-type/older-driver.yml) | road-user-type | Older driver | 16 | 15v / 11i / 1o | 0v / 2i / 0o | 104 |
