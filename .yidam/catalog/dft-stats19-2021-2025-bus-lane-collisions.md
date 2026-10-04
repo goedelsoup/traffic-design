@@ -81,6 +81,28 @@ Of the 170 on footway or verge, 141 were struck by a bus or minibus; 3 were kill
 seriously hurt. The bus was slowing or stopping in 48, moving off in 38 and going ahead in
 34.
 
+**Footway pedestrians struck by a bus, in the lane and out of it.** A later reading added
+`first_point_of_impact`, `bus_or_coach_passenger`, `age_of_casualty` and `light_conditions`.
+Of the 141, the striking bus was itself coded 2 in 140 and 99 "unknown (self reported)" in
+one. For those 140, against the 535 footway-or-verge pedestrians struck by a bus or minibus
+coded 0, on the main carriageway:
+
+| | In the bus lane (140) | On the main carriageway (535) |
+|---|---:|---:|
+| Slowing or stopping | 48 | 110 |
+| Moving off | 38 | 90 |
+| Going ahead | 33 | 270 |
+| First impact nearside | 58 | 276 |
+| First impact front | 40 | 145 |
+| Did not impact | 28 | 59 |
+| Not at or within 20 m of a junction (`junction_detail` 0) | 76 | 327 |
+| Collision had a casualty boarding or alighting (`bus_or_coach_passenger` 1 or 2) | 0 | 3 |
+| Killed / serious (`casualty_severity`) | 3 / 36 | 6 / 132 |
+
+The reader's odds ratios, bus lane against main carriageway (Woolf intervals): slowing,
+stopping or moving off 2.67 (1.82–3.91); going ahead 0.30 (0.20–0.46); first impact
+nearside 0.66 (0.46–0.97); did not impact 2.02 (1.23–3.31).
+
 **Two-vehicle collisions with exactly one vehicle in the lane: 1,548** (3 fatal, 351
 serious). The other vehicle was turning left in 417, going ahead in 415, turning right in
 330 and changing lane to the left in 79.
@@ -92,6 +114,13 @@ serious). The other vehicle was turning left in 417, going ahead in 415, turning
 | Bus or minibus | 410 | 1 | 83 | 106 | 24 | 147 |
 
 ## Defects noticed
+
+- **Severity of the 141 misattributed.** The earlier sentence "141 were struck by a bus or
+  minibus; 3 were killed and 42 seriously hurt" gives the severity of all 170 footway or
+  verge pedestrians. The 141 struck by a bus or minibus were 3 killed and 36 serious by
+  `casualty_severity` (found on recount in a later reading).
+- **No stop location.** Nothing records whether a collision was at or near a bus stop, and
+  no casualty boarding or alighting appears in any of the footway collisions above.
 
 - **No exposure.** No count of bus-lane length, of vehicles using bus lanes, or of the
   traffic beside them. These compare crash mixes, not risks.
