@@ -140,6 +140,19 @@ because the OCR garbles them.
   ihrer Weiterverwendung verifiziert werden" (p. 67). Upward capacity is 13% below downward;
   16 literature pairs give 17% (p. 68). The figures are for one-directional flow
   (Richtungsverkehr).
+- **Sizing for a defined platoon** (§4.42.2, p. 82), read in a later pass. For platoons from
+  public transport, an inflow function is built from train and platform length, exit
+  positions, alighting numbers, door capacity and walking speed; [121] found platform speeds
+  in long-distance traffic of "0.6 bis 1.0 m/s". Where the inflow exceeds the stair's
+  capacity a queue forms. Given a maximum clearing time tA, "Daraus errechnet sich die
+  notwendige nutzbare Breite" (the necessary usable width follows): Eq. 32, BN = F/(Ls·tA),
+  F being the total outflow or platoon size [P]. "Muss mit Gegenverkehr gerechnet werden, so
+  ist die nutzbare Breite BN um mindestens eine Spurbreite Bs zu vergrössern" (if counterflow
+  is expected, BN is to be increased by at least one lane width Bs); a loss width BH is added
+  for each boundary, "meist 2" (usually 2), giving the gross width "bei schwachem
+  Gegenverkehr" (with weak counterflow), Eq. 33. tA may come from comfort or from transfer
+  times. Tab. 9 (p. 83) gives stair capacities by level of service, up to 0.85 P/sm upward
+  and 0.98 downward at LOS H, 2.38 P/m².
 - **Escalators, practical capacity** (§4.33.2–4.33.3, pp. 70–73), read in a later pass. At
   the entrance of a two-person escalator "nicht mit mehr als 1.75 P/s gerechnet werden"
   [144]. Capacity "wächst auch nicht an, wenn ein Teil der Benützer zusätzlich aktiv
@@ -265,4 +278,7 @@ because the OCR garbles them.
   the stair bottleneck row's density. The normal and peak rows (0.27 and 0.65 P/sm) match the
   formula. So the density or the speed in that row is misprinted, and its 0.73 P/sm sits
   about a quarter below the formula.
+- On p. 82 the OCR drops Eq. 33 and the definition of Ls in Eq. 32. Ls is read here as
+  specific capacity in P/(s·m), as in Eq. 18, and Eq. 33 as BN + Bs + n·BH from the text
+  around it; neither was checked against a page image.
 - It is a 1993 review of sources mostly from the 1960s to 1980s.
