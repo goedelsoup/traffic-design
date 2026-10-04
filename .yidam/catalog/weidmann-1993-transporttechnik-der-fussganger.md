@@ -146,6 +146,19 @@ because the OCR garbles them.
   people still take the escalator [189]; [65] 48% down and 65% up, with queues of 4–5 m
   before up escalators against 2–3 m before down ones. About 7–8% always avoid the escalator,
   among them walking-impaired and older unsure people [125]; [7] 12% at an unfamiliar one.
+- **Older passengers and step heights** (§2.52.1, pp. 39–40), read in a later pass. For
+  boarding a vehicle, "[106] beispielsweise beobachtet, dass alle älteren Fahrgäste in der
+  Lage sind, einen Stufeneinstieg von 150 mm Höhendifferenz mit Griffstangen zu überwinden.
+  Bei einer Höhendifferenz von 300 mm sind es bereits nur noch 80 Prozent. Fehlen die
+  Griffstangen, so sinken diese Anteile auf 70 beziehungsweise 30 Prozent." (All older
+  passengers manage a 150 mm step with grab rails, only 80% at 300 mm; without grab rails
+  70% and 30%.) Abb. 37 plots the share against step height in cm, with and without grab
+  rails. A Belgian count of people over 55 [18]: 2.0% bedridden, 15.0% unable to leave the
+  house, 15.4% with difficulty leaving it, 67.6% without. "Zwischen dem fünfzigsten und dem
+  achzigsten Altersjahr verzehnfacht sich beispielsweise der Anteil der Menschen, welche keine
+  Treppen mehr zu bewältigen vermögen [82]" (between 50 and 80 the share who can no longer
+  manage stairs rises tenfold); Abb. 38 plots it by age band. Neither the sample size of
+  [106] nor how "older" is defined is given.
 - **Its own caveat.** "Der mutmassliche Verlauf wird durch die hier verwendete Formel von
   Kladek noch nicht ganz befriedigend dargestellt, namentlich bei Treppen." (The formula does
   not yet represent the presumed shape fully satisfactorily, especially on stairs.) (§5.2,
