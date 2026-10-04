@@ -185,6 +185,17 @@ because the OCR garbles them.
   on stairs and ramps; these "sind indessen für allgemeine Verhältnisse ungenügend und
   gelten höchstens, wenn keine Gepäckbeförderung angenommen werden muss" (are inadequate for
   general conditions and hold at most where no luggage need be assumed) (p. 59).
+- **Widths with luggage** (§4.21.2, p. 59; §5.13.2, p. 89), read in a later pass. Abb. 56
+  (p. 59), from [158], tabulates 50% and 85% walker widths, in cm, by what is carried in each
+  hand. In the row for one hand empty, as extracted: empty 64 and 73; small item 73 and 81;
+  medium 73 and 80; large item (suitcase) 89 and 100. The figure's other cells extract out of
+  alignment and were not read. The summary (p. 89): "Als Mittelwert für eine Fussgängerspur
+  ohne Zuschlag für Gepäck werden in der Ebene 0.71 m und auf Treppen 0.60 m gefordert. Mit
+  Berücksichtigung des Gepäcks steigt der Wert für die Ebene auf 0.82 m" (the mean walking
+  lane without a luggage allowance is 0.71 m on the level and 0.60 m on stairs; allowing for
+  luggage, the level value rises to 0.82 m). Abb. 55 puts a suitcase in one hand, the other
+  empty, at 1.6% of walkers. The text extraction of Abb. 56 is poor; the suitcase value "1CO"
+  is read as 100.
 - **Clearance to obstacles** (§4.22.2, p. 61), read in a later pass. "[158] hat ermittelt,
   dass der seitliche Abstand zu Hindernissen in 50 % der Fälle bis zu 0.30 m und in 85 % der
   Fälle bis zu 0.43 m beträgt, vorausgesetzt dass er frei gewählt werden kann. Selbst der
