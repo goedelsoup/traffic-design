@@ -90,6 +90,30 @@ before and 3,456 after.
 | Killed or seriously injured | 87 | 250 | 93 | 41 |
 | Killed | 2 | 16 | 6 | 0 |
 
+## Lit against unlit darkness, twilight hours
+
+A later reading took every collision in the clock hours 06, 07, 08, 16, 17, 18 and 19, the
+hours that are light in some seasons and dark in others, with `light_conditions` 1
+"Daylight", 4 "Darkness - lights lit", 5 "Darkness - lights unlit" or 6 "Darkness - no
+lighting" (7, lighting unknown, and −1 dropped). The outcome is whether any casualty was a
+pedestrian. Codes 5 and 6 are grouped as unlit.
+
+| Limit | Daylight | Dark, lit | Dark, unlit (5 and 6) |
+|---|---:|---:|---:|
+| 20 mph | 6,527 / 26,149 (25.0%) | 2,632 / 9,023 (29.2%) | 183 / 483 (37.9%) |
+| 30 mph | 17,551 / 79,900 (22.0%) | 7,709 / 28,292 (27.2%) | 643 / 2,257 (28.5%) |
+| 40 mph | 982 / 13,484 (7.3%) | 467 / 3,965 (11.8%) | 107 / 1,159 (9.2%) |
+| 50 mph | 170 / 6,785 (2.5%) | 67 / 1,354 (4.9%) | 72 / 1,199 (6.0%) |
+| 60 mph | 410 / 18,012 (2.3%) | 34 / 1,046 (3.3%) | 209 / 5,443 (3.8%) |
+| 70 mph | 77 / 8,046 (1.0%) | 26 / 1,793 (1.5%) | 56 / 1,899 (2.9%) |
+
+Computed here, odds that a collision involves a pedestrian (Mantel–Haenszel across speed
+limit × urban or rural × clock hour, Robins–Breslow–Greenland intervals): lit darkness
+against daylight 1.52 (1.48–1.56); unlit against daylight 1.97 (1.83–2.11); unlit against
+lit directly 1.33 (1.23–1.44). On 20 and 30 mph roads, unlit against lit 1.31
+(1.20–1.43); on 50–70 mph roads 1.63 (1.28–2.08). Split by code: 5 "lights unlit" against
+lit 1.39 (1.24–1.56); 6 "no lighting" against lit 1.30 (1.17–1.44).
+
 ## Defects noticed
 
 - **No exposure.** No count of people walking in any hour. The control hours stand in for a
