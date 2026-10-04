@@ -1,0 +1,9 @@
+format_version: 1
+phase: motorway-slip-road-queue-stats19
+type: Investigation
+input:
+  commit: b8782c9cba93fa868b29d3c3725aed05d74b9e2f
+  manifest_sha256: fd83b96d530baf4f7d35b51705f10645db69e969ebf9448f72a7da1ab800be67
+  config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
+  kuten: inquiry
+  kuten_revision: 2
