@@ -133,6 +133,37 @@ abstract.
   2001 BASt study that "Drivers drive more slowly on one-way streets when there are oncoming
   cyclists" (p. 20; that study was not read).
 
+## One-way streets: earlier studies and interim conclusions
+
+Read in a later reading: the literature section on opened one-way streets (pp. 105–106), the
+interim conclusion of the crash study (p. 127) and the closing summary (p. 131). The studies
+the report summarises were not read.
+
+- **Münster 1995 (p. 105).** A before-after comparison found no notable differences in crashes,
+  "Aufgrund der geringen Fallzahlen ist jedoch eine gesicherte Aussage kaum möglich"; the
+  report sets it aside as concerning "unechte Einbahnstraßen".
+- **BASt, PGV/BIS 2001 (p. 106).** A survey of 200 towns over 20,000 inhabitants, a crash
+  analysis with whole-city comparisons in 15 towns, and "in ausgewählten
+  Einbahnstraßenabschnitten fand zudem eine Vorher-Nachher-Analyse statt". Its findings include
+  "Es ergeben sich mehr Konfliktsituationen für Radfahrer, die in Einbahnrichtung fahren als für
+  Radfahrer, die gegen die Einbahnstraße fahren", "In der Unfallanalyse zeigte sich, dass
+  insgesamt sehr wenige Unfälle mit Radfahrerbeteiligung geschehen" and "Die Unfalldichte ist
+  sogar noch geringer als vor der Öffnung, ebenso zeigte sich eine Verringerung der
+  Unfallschwere." Also: "Für Fußgänger verringert sich das Gefährdungspotenzial, da sich der
+  Anteil an Radfahrern auf dem Gehweg deutlich reduziert."
+- **The 1997 and 2001 studies together (p. 131).** "Darin wird ausgeführt, dass geöffnete
+  Einbahnstraßen im Vergleich zu nicht geöffneten Einbahnstraßen nicht unfallauffälliger sind,
+  sondern einen positiven Einfluss auf die Verkehrssicherheit und den Verkehrsablauf haben."
+- **Severity (p. 127).** "Die Schwere der Radverkehrsunfälle in geöffneten Einbahnstraßen ist
+  mit 9 % Schwerverletzten deutlich geringer als im bundesweiten innerörtlichen Durchschnitt
+  (17 % Schwerverletzte). Betrachtet man nur den Anteil der Unfälle, die sich mit Radfahrern
+  ereignen, die in der Einbahnstraße in Gegenrichtung unterwegs sind, ist dieser noch einmal
+  geringer (4 % bzw. 6 % Schwerverletzte)." The page does not say which group each of 4% and
+  6% belongs to.
+- **Conclusion (p. 127).** "Insgesamt erweist sich die geöffnete Einbahnstraße als ein
+  grundsätzlich sehr sicheres Infrastrukturelement." Pedestrians crossing made up 30% of the
+  relevant crashes in central Cologne, nearly all on five main shopping streets (pp. 127, 131).
+
 ## Defects and cautions
 
 - **Speed numbers that disagree.** The abstract says "More than one in three motor vehicles
@@ -150,7 +181,8 @@ abstract.
   neither.
 - **Contraflow turning crashes.** The English abstract says turning-into/crossing crashes
   "accounted for over 70 percent" of contraflow-cyclist crashes at intersections (p. 20); the
-  German summary gives 57% (p. 15). The denominators may differ; the chapter was not read.
+  German summary gives 57% (p. 15), and the interim conclusion "drei Viertel aller Unfälle an
+  Knotenpunkten" (p. 127). The denominators may differ; the chapter's tables were not read.
 - **How many problematic one-way streets.** The abstract counts "25 of these one-way streets"
   rated problematic (p. 20) but analyses crashes on "31 one-way streets with contra-flow
   cycling that were mentioned by the municipalities as being problematic" (p. 17).
