@@ -16,6 +16,18 @@ description: |
   therefore turns a width choice into a walking speed. [inference] The step from density to a
   per-person speed is laboratory-measured with relaxed young subjects. How it shifts with age,
   motivation or emergency is [open].
+  A 1993 review gives the free-speed side of that shift. Normalised to its 1.34 m/s mean,
+  commuters walked 1.49 m/s, business trips 1.61, shoppers 1.16 and leisure walkers 1.10,
+  from 13 values it calls methodologically delicate; a 70-year-old reached about 72% of the
+  mean speed and an 80-year-old 50%. [verified] Source:
+  [Weidmann 1993](../../catalog/weidmann-1993-transporttechnik-der-fussganger.md) pp. 45–46
+  (translated). Its speed–density function multiplies free speed by a factor of density
+  alone, v = v_f·[1 − exp(−1.913·(1/D − 1/5.4))]. [verified] Source: Eq. 15–16, p. 62. Taken
+  at face value, that scales the whole curve: at 1.5 P/m², 0.90 m/s for a commuter crowd
+  against 0.70 for shoppers, and peak flow from about 1.36 to 1.06 P/(m·s). [inference] That
+  the density factor is the same for every group is the model's assumption, not something
+  the review measured, so whether a slow or a hurried crowd keeps the same proportional
+  shape is still [open], and emergencies are not covered at all.
 properties:
   pathway: |
     Arrivals onto a walkway of given width → density per m² → available length ahead per
@@ -39,6 +51,8 @@ links:
   - target: ../../catalog/seyfried-2005.md
     relationship: cites
   - target: ../../catalog/pouw-2024-stairways.md
+    relationship: cites
+  - target: ../../catalog/weidmann-1993-transporttechnik-der-fussganger.md
     relationship: cites
   - target: ../mechanism.ont.yml
     relationship: instance-of
