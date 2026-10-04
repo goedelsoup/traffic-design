@@ -40,8 +40,17 @@ description: |
   mile can be formed. [verified] Source: the catalog entry's defects. Taxis and private hire
   cars share one code. They were reported on a self-completion form more often than cars
   (31.3% against 17.2%), and 18.0% had their manoeuvre recorded as unknown. [inference] So
-  whether a taxi is riskier per mile than a private car, and how much of the U-turn excess is
-  hailing or pick-ups, is [open].
+  whether a taxi is riskier per mile than a private car is [open].
+  The U-turn excess is smallest when street hailing should be busiest. On Friday and Saturday
+  nights, 22:00–04:59, 2.32% of taxis in collisions were making a U-turn, against 2.92% by
+  day and 3.67% on other nights. The adjusted odds against a car were 2.03 then, against
+  2.95–3.54 at other times. [verified] Source: the catalog entry, "U-turns by time of day and
+  week". The weekend-night odds ratio is 0.60 (0.36–0.98) of the other-night one.
+  [verified] That weekend nights are the peak for hailing is the reader's assumption, not
+  something the data record. [inference] If it holds, hailing does not drive the U-turn
+  excess, and turning for booked pick-ups or set-downs, which go on at every hour, fits
+  better. [inference] With no fare or booking record, how much of the excess is pick-ups of
+  either kind is still [open].
 properties: {}
 links:
   - target: ../road-user-type/driver.yml

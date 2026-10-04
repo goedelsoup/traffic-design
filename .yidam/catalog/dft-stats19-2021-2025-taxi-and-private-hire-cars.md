@@ -109,6 +109,27 @@ Robins–Breslow–Greenland 95% intervals: crude 3.45 (3.09–3.85); by speed l
 (2.70–3.37); by speed limit × junction or not 3.07 (2.74–3.43); adding police attendance and
 night 3.06 (2.73–3.42); adding journey purpose 2.26 (1.98–2.57).
 
+## U-turns by time of day and week, 2021–2025
+
+A later reading took every taxi (type 8) and car (type 9) with a known manoeuvre, urban and
+rural, and banded the collision's `time` and `day_of_week` (1 Sunday … 7 Saturday). "Friday
+or Saturday night" is 22:00–23:59 on a Friday or Saturday and 00:00–04:59 on a Saturday or
+Sunday; "other nights" are the remaining 22:00–04:59 hours.
+
+| Band | Taxi U-turns | Car U-turns |
+|---|---:|---:|
+| Day, 07:00–18:59 | 224 / 7,674 (2.92%) | 3,501 / 437,126 (0.80%) |
+| Evening and early, 19:00–21:59 and 05:00–06:59 | 89 / 2,089 (4.26%) | 838 / 89,887 (0.93%) |
+| Other nights, 22:00–04:59 | 40 / 1,089 (3.67%) | 271 / 31,948 (0.85%) |
+| Friday or Saturday night, 22:00–04:59 | 35 / 1,509 (2.32%) | 235 / 26,511 (0.89%) |
+
+Computed here, odds of a U-turn, taxi against car (Woolf; Mantel–Haenszel across urban or
+rural by speed limit): day 3.72 (3.25–4.27), adjusted 2.95 (2.57–3.40); evening and early
+4.73, adjusted 3.54 (2.82–4.44); other nights 4.46, adjusted 3.12 (2.21–4.40); Friday or
+Saturday night 2.65 (1.85–3.80), adjusted 2.03 (1.41–2.91). Ratio of the crude odds ratios,
+Friday or Saturday night against day, 0.71 (0.49–1.05); against other nights, 0.60
+(0.36–0.98).
+
 ## Occupant casualties, 2021–2025
 
 | | Taxi or private hire car occupant (8) | Car occupant (9) |
