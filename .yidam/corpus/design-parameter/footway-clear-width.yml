@@ -38,6 +38,17 @@ description: |
   people to pass as they choose to, close to the 1500 mm reduced minimum. [inference] That
   walkway was wide, so how much closer people pass when the width forces them is [open]; see
   [two pedestrians avoiding each other head-on](../interaction/pedestrian-head-on-avoidance.yml).
+  A 1993 review sizes the space a walker sweeps rather than the body alone. Sway takes a band
+  of 28.2 cm for 85% of walkers, and three in four carry something. With both, the walking
+  lane is narrower than 0.82 m for half of walkers and 1.01 m for 85%. [verified] The 0.71 m
+  average of earlier literature, which Inclusive Mobility's "under 700 mm" matches, it calls
+  inadequate except where no one carries luggage. [verified] Source:
+  [Weidmann 1993](../../catalog/weidmann-1993-transporttechnik-der-fussganger.md) pp. 57–59
+  (translated). Two such lanes side by side need about 1.64 m for a median pair and 2.02 m
+  at the 85th percentile. [inference] So the 2000 mm floor also lets most pairs of laden
+  walkers pass without either giving way, and the 1500 mm reduced minimum does not.
+  [inference] Those lanes are a desk sum of sway and width, not measured passing gaps.
+  [verified] So how much closer people pass when the width forces them is still [open].
   On capacity alone the 2 m floor is generous for ordinary streets. In laboratory corridors
   two-way flow peaked at about 1.5 persons per metre per second. [verified] Source:
   [Zhang et al. 2012](../../catalog/zhang-2012.md) pp. 8–10. At that rate a 2 m clear width
