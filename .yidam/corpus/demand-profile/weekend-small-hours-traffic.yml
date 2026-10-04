@@ -48,8 +48,14 @@ description: |
   [verified] So weekend cars carry more people, and weekday nights more freight.
   [inference] The traffic index counts all motor vehicles together. If goods vehicles crash
   less per mile than cars, a weekday night with more of them would show a lower ratio
-  without any change in drivers. [inference] How much of the gap that mix explains, and
-  which of drink, fatigue or speed carries the rest, stays [open]. The ratio also mixes pedestrian and cyclist
+  without any change in drivers. [inference] Comparing like with like settles part of it.
+  Collisions involving only cars and taxis, set against the cars-and-taxis traffic index,
+  ran at 5.10 times expectation at weekends and 3.06 on weekday nights, a ratio of 1.67.
+  Against the all-vehicle index the same collisions give 2.00. [verified] Source:
+  [collisions per traffic by hour](../../catalog/dft-stats19-2021-2025-collisions-per-traffic-by-hour.md),
+  car-only section. So the freight in weekday-night traffic explains about a quarter of the
+  gap, and most of it remains among cars alone. [inference] Which of drink, fatigue or speed
+  carries the rest stays [open]. The ratio also mixes pedestrian and cyclist
   collisions with a motor-only traffic index, so it is an indicator of risk, not a rate per
   kilometre. [inference]
 properties: {}
