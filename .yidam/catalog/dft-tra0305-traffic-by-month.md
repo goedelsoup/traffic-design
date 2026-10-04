@@ -114,6 +114,14 @@ The busiest hour's share of the 24-hour sum, 2022–2025 mean: January 0.0851, F
 0.0837, March 0.0833, April 0.0816, May 0.0810, June 0.0809, July 0.0802, August 0.0807
 (0.0789–0.0818), September 0.0825, October 0.0831, November 0.0831, December 0.0794.
 
+The reader combined the two sheets for motorways: the busiest average hour of a month is
+taken as the month's daily index from `TRA0305` times that month's busiest-hour share from
+`TRA0305d`. This borrows the all-roads hourly shape, since no motorway hourly shape is given.
+Motorway cars and taxis, August against September: 115 / 106.5 = 1.080 by day; times the
+share ratio, 1.052 with 2022 shares, 1.077 with 2023, 1.058 with 2024, 1.039 with 2025, and
+1.056 with the four-year mean. August against June, 1.048–1.080; July against September,
+0.977–1.012. On all roads by the same method, August is 0.977 of September.
+
 ## Defects noticed
 
 - **Indices only.** No vehicle-kilometres are given here, so the table shows the shape of the
