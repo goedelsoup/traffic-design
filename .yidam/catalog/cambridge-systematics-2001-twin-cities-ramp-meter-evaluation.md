@@ -19,7 +19,7 @@ Transportation pursuant to Laws 2000, Chapter 479, HF2891. 1 February 2001. Deta
 title page.
 
 **What was read:** the Executive Summary (pp. ES-1 to ES-10) closely, and the table of contents
-and §4.3.4 on crash data. A later reading added §5.2.2 and Table 5.4 on arterials, §5.4 on
+and §4.3.4 on crash data. A later reading added §5.2.2 (pp. 5-9 to 5-14) and Table 5.4 on arterials, §5.4 on
 transit, and §6.5.2 with Tables 6.3 and 6.4 on traveller diversion.
 
 - ES-1: about 430 ramp meters on about 210 miles of freeway; first tested in 1969. The study
@@ -57,6 +57,16 @@ transit, and §6.5.2 with Tables 6.3 and 6.4 on traveller diversion.
   observed in the "without" period". Table 5.4 (p. 5-11), "All Arterials" average volume:
   2,458.50 with metering, 2,401.81 without, a difference of −56.69 vehicles, "0%". Individual
   arterial directions range from −40% to +40%.
+- §5.2.2 continued (p. 5-14): "Analysis on the temporal distribution of traffic showed limited
+  peak spreading outside the peak periods (6:00 to 9:00 a.m. or 3:00 to 6:00 p.m.). In some
+  cases, slight shifts were observed in traffic volumes away from the peak period towards
+  earlier or later departure times in the off-peak period." Its example: "Between 2:30 and
+  3:15 p.m., higher traffic volumes were observed in the "without" case than in the "with"
+  case, indicating that some commuters were leaving earlier to avoid peak period
+  congestion." It then reads the arterial result as meaning the lost volume "may have
+  diverted to arterials that were not included in this study, or shifted out of the peak
+  periods entirely. This could also suggest that the increased freeway congestion resulted in
+  some travelers foregoing their normal trips." No count of the shifted volume is given.
 - §5.4 (p. 5-28): "No overall change in transit ridership was observed during the "without"
   study period." "The net transit ridership increase between the two study periods was only
   1.1 percent (about 300 additional riders out of 30,000 from 18 bus lines). This increase was
