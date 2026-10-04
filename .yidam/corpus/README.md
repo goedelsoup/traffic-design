@@ -489,7 +489,7 @@ Sorted by: kind, then alphabetically.
 | [e-bike-rider.yml](road-user-type/e-bike-rider.yml) | road-user-type | E-bike rider | 5 | 12v / 9i / 6o | — | 70 |
 | [e-scooter-rider.yml](road-user-type/e-scooter-rider.yml) | road-user-type | E-scooter rider | 7 | 7v / 5i / 2o | 1v / 0i / 0o | 57 |
 | [heavy-truck-driver.yml](road-user-type/heavy-truck-driver.yml) | road-user-type | Heavy truck driver | 8 | 11v / 7i / 1o | 2v / 3i / 0o | 79 |
-| [horse-rider.yml](road-user-type/horse-rider.yml) | road-user-type | Horse rider or handler | 2 | 11v / 5i / 2o | — | 40 |
+| [horse-rider.yml](road-user-type/horse-rider.yml) | road-user-type | Horse rider or handler | 3 | 13v / 7i / 2o | — | 52 |
 | [mobility-scooter-rider.yml](road-user-type/mobility-scooter-rider.yml) | road-user-type | Mobility scooter rider | 8 | 12v / 9i / 1o | 0v / 1i / 0o | 62 |
 | [motorcycle-delivery-rider.yml](road-user-type/motorcycle-delivery-rider.yml) | road-user-type | Motorcycle delivery rider | 5 | 12v / 8i / 3o | 1v / 0i / 0o | 64 |
 | [motorcyclist.yml](road-user-type/motorcyclist.yml) | road-user-type | Motorcyclist (rider of a motorized two-wheeler) | 17 | 15v / 14i / 4o | 0v / 1i / 0o | 118 |
