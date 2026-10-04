@@ -166,7 +166,7 @@ Sorted by: kind, then alphabetically.
 | [crossing-width.yml](design-parameter/crossing-width.yml) | design-parameter | Pedestrian crossing width | 11 | 8v / 7i / 2o | — | 67 |
 | [cycle-lane-width.yml](design-parameter/cycle-lane-width.yml) | design-parameter | Cycle lane width | 7 | 9v / 9i / 2o | 1v / 1i / 0o | 69 |
 | [entry-path-radius.yml](design-parameter/entry-path-radius.yml) | design-parameter | Roundabout entry path radius (R1) | 3 | 2v / 2i / 0o | — | 23 |
-| [footway-clear-width.yml](design-parameter/footway-clear-width.yml) | design-parameter | Footway clear width | 13 | 27v / 16i / 4o | 0v / 1i / 0o | 133 |
+| [footway-clear-width.yml](design-parameter/footway-clear-width.yml) | design-parameter | Footway clear width | 13 | 29v / 17i / 4o | 0v / 1i / 0o | 139 |
 | [footway-gradient.yml](design-parameter/footway-gradient.yml) | design-parameter | Footway gradient (longitudinal slope and crossfall) | 11 | 18v / 11i / 2o | 1v / 0i / 2o | 96 |
 | [horizontal-curve-radius.yml](design-parameter/horizontal-curve-radius.yml) | design-parameter | Horizontal curve radius | 10 | 10v / 10i / 2o | 0v / 1i / 0o | 79 |
 | [hump-height.yml](design-parameter/hump-height.yml) | design-parameter | Hump height | 2 | 0v / 2i / 0o | — | 18 |
