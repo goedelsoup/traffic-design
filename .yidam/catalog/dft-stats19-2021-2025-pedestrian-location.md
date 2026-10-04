@@ -115,6 +115,46 @@ other forces 35.8% against 29.7%; 2021–2023 33.4% against 28.0%, 2024–2025 3
 28.5%. At 20 mph, all ages: 439/1,338 (32.8%) against 969/3,970 (24.4%), odds ratio 1.51
 (1.32–1.73).
 
+## Manoeuvre, movement, light and junction, aged 0–69 at 30 mph
+
+A later reading joined the same 32,998 pedestrians to the striking vehicle's
+`vehicle_manoeuvre`, grouped by the reader: 19 "Going ahead"; 6, 7, 9 turning (U-turn,
+left, right); 1–5, 8, 10, 20 slow or standing (reversing, parked, waiting, slowing or
+stopping, moving off, parking); 11–15 changing lane or overtaking; 99 and −1 kept as an
+unknown stratum. `pedestrian_movement` 2, 4, 6 are the codes "masked by parked or
+stationary vehicle"; 3, 4 cross from the driver's offside. Light is code 1 against the
+rest; junction is `junction_detail` other than 0.
+
+| Aged 0–69, 30 mph | 1 on crossing | 4 within 50 m | 5 elsewhere |
+|---|---|---|---|
+| Casualties | 9,040 | 3,146 | 20,812 |
+| Going ahead | 64.4% | 61.3% | 60.7% |
+| Turning | 9.8% | 15.5% | 16.6% |
+| Slow or standing | 13.7% | 15.1% | 13.7% |
+| Changing lane or overtaking | 2.1% | 5.1% | 4.0% |
+| Manoeuvre unknown | 10.0% | 3.1% | 4.9% |
+| Masked | 5.4% | 15.7% | 15.3% |
+| From the offside | 35.2% | 38.0% | 33.4% |
+| At a junction | 57.6% | 59.9% | 51.4% |
+| Dark | 31.6% | 35.3% | 28.1% |
+
+Mantel–Haenszel odds ratios, code 4 against code 1, stratified by attendance and then by
+the added fields:
+
+| Strata | KSI | Killed |
+|---|---|---|
+| Attendance | 1.19 (1.09–1.30) | 1.64 (1.14–2.36) |
+| × manoeuvre | 1.16 (1.06–1.27) | 1.65 (1.14–2.39) |
+| × manoeuvre × movement | 1.16 (1.06–1.28) | 1.80 (1.24–2.62) |
+| × manoeuvre × light × junction | 1.15 (1.05–1.26) | 1.56 (1.08–2.27) |
+
+- **Subsets, by attendance.** Going ahead only: KSI 1.13 (1.01–1.26), killed 1.47
+  (0.98–2.22). Going ahead and crossing from the nearside unmasked (movement 1): KSI 1.17
+  (1.01–1.37).
+- **Against code 5.** Attendance × manoeuvre × light × junction: KSI 1.08 (0.99–1.17),
+  killed 1.51 (1.09–2.10). Going ahead only, by attendance: KSI 1.05 (0.95–1.16), killed
+  1.66 (1.15–2.40).
+
 ## Defects noticed
 
 - **Roundabouts were folded into "not at junction".** The conversion sheet maps the historic

@@ -365,7 +365,7 @@ Sorted by: kind, then alphabetically.
 | [turning-vehicle-pedestrian-conflict.yml](interaction/turning-vehicle-pedestrian-conflict.yml) | interaction | Turning vehicle–pedestrian conflict | 9 | 5v / 9i / 1o | — | 56 |
 | [two-lane-overtaking.yml](interaction/two-lane-overtaking.yml) | interaction | Overtaking through the opposing lane on a two-lane road | 7 | 11v / 8i / 1o | 1v / 1i / 0o | 64 |
 | [two-way-cycle-track-meeting.yml](interaction/two-way-cycle-track-meeting.yml) | interaction | Meeting an oncoming rider on a two-way cycle track | 6 | 9v / 4i / 2o | 0v / 3i / 0o | 53 |
-| [vehicle-meets-pedestrian-crossing-elsewhere.yml](interaction/vehicle-meets-pedestrian-crossing-elsewhere.yml) | interaction | Vehicle meets a pedestrian crossing away from a crossing | 6 | 13v / 15i / 1o | — | 70 |
+| [vehicle-meets-pedestrian-crossing-elsewhere.yml](interaction/vehicle-meets-pedestrian-crossing-elsewhere.yml) | interaction | Vehicle meets a pedestrian crossing away from a crossing | 6 | 15v / 16i / 1o | — | 81 |
 | [australia.yml](jurisdiction/australia.yml) | jurisdiction | Australia | 4 | 3v / 1i / 1o | — | 27 |
 | [austria.yml](jurisdiction/austria.yml) | jurisdiction | Austria | 4 | 4v / 2i / 1o | 1v / 0i / 0o | 29 |
 | [canada.yml](jurisdiction/canada.yml) | jurisdiction | Canada | 2 | 2v / 1i / 0o | — | 16 |

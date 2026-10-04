@@ -46,7 +46,18 @@ description: |
   (1.04–1.22) against elsewhere; for death, 1.64 (1.14–2.36) and 1.76 (1.28–2.42).
   [verified] Source: the catalog entry's attendance section. So part of the serious-injury
   gap is which collisions an officer saw, but a gap remains, and the death gap barely moves.
-  [inference] Whether the rest is speed or an unexpected crossing point is not shown. [open]
+  [inference] The recorded signs of an unexpected crossing do not explain the rest. Holding
+  attendance together with the striking vehicle's manoeuvre, light and junction, the odds
+  ratio against crossings is still 1.15 (1.05–1.26) for serious or fatal injury and 1.56
+  (1.08–2.27) for death; adding whether the pedestrian was masked or came from the offside
+  leaves the death ratio at 1.80. [verified] Source: the catalog entry's section
+  "Manoeuvre, movement, light and junction". Masking is three times as common within 50 m
+  as on a crossing, yet holding it does not shrink the gap, and the gap persists for
+  unmasked pedestrians crossing from the nearside in front of a vehicle going ahead (KSI
+  1.17, 1.01–1.37). [verified] So what remains is something the records do not hold, most
+  plausibly the vehicle's speed at impact or the driver's readiness to stop, both of which
+  are lower where a crossing is expected. [inference] Which of the two it is is not shown.
+  [open]
   The Louisiana arterial models found midblock crossing raised the fatal-or-severe
   share. [verified] Source:
   [Hossain et al. 2025](../../catalog/hossain-2025-arterial-pedestrian-crash-severity.md)
