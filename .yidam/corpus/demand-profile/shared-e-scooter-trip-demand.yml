@@ -21,8 +21,21 @@ description: |
   rose with the density of cycle tracks, on which e-scooters are allowed in that city.
   [verified] Compare the [recreational path](recreational-path-cycling-season.yml), whose
   midday plateau and summer swing this profile resembles. [inference]
-  Whether the shape holds in larger cities, in later years once the novelty fades, and in
-  places where riders may use the carriageway, is [open].
+  British police records give a partial check, though on injury collisions rather than trips.
+  In 2021–2025, where riders use the carriageway and cycle lanes, collisions involving an
+  e-scooter fell 13.0% in the morning band, 23.0% mid-day, 37.5% in the afternoon, 16.0% in the
+  evening and 10.5% at night, against Kelowna's 4%, 34%, 36%, 20% and 5% of trips. [verified]
+  Source: [STATS19 e-scooter collisions by time](../../catalog/dft-stats19-2021-2025-e-scooter-collisions-by-time.md).
+  Weekdays, the 17:00 hour had 558 and the 08:00 hour 317. [verified] Against pedal-cycle
+  collisions, e-scooter ones were less often in the morning, odds ratio 0.53 (0.50–0.57), and
+  more often from 19:00 to 06:00, 1.63 (1.54–1.72). [verified] Counts held steady at
+  1,292–1,411 a year over the five years. [verified] So the afternoon peak and the weak
+  morning recur in a national, five-year record, while the British morning is fuller, as a
+  commuting use would make it. [inference] July and August held 20.0% of the year's
+  collisions, against about 17% if spread evenly by days. [inference] The British records
+  pool private and rented scooters, and collisions weigh each hour by its risk as well as its
+  riding. [verified] Source: the catalog's defects. So the trip profile itself, outside
+  Kelowna, is still [open].
 properties:
   period: daily
 links:
@@ -42,6 +55,8 @@ links:
     claim_tag: verified
     source: orvin-2021-kelowna-shared-e-scooter-demand
   - target: ../../catalog/orvin-2021-kelowna-shared-e-scooter-demand.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-e-scooter-collisions-by-time.md
     relationship: cites
   - target: ../demand-profile.ont.yml
     relationship: instance-of
