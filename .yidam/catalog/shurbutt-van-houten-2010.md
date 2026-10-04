@@ -73,7 +73,7 @@ because blank pages go unnumbered. No DOI was found on Crossref.
 **Defect.** The 4th Street S results disagree between the text and the summary: p. 15 gives
 the side-mounted standard beacon 15 percent and the two-beacon RRFB 87 percent "after 30
 days"; p. 33 gives "from zero to 16 percent" and "72 percent". The summary's 72 matches the
-30-day RRFB figure from experiment 4 at another 4th Street site (p. 26), so it may be a
+30-day RRFB figure from experiment 4, also on 4th Street (p. 26), so it may be a
 transposition, but the report does not say.
 
 Not read: nothing omitted. Figures 2–3 and 5–10 are graphs of values also given in text or
