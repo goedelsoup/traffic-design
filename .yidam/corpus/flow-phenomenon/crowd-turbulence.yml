@@ -36,8 +36,8 @@ description: |
   [inference] Even scaled by Helbing's 0.7, 10 becomes 7, above 6.6. [inference] Such
   values mean bodies compressed past what the review treats as their space, or a local
   radius smaller than a body, not a looser crowd. [inference] The review's Japanese figure,
-  8.0 against 6.6, is a factor of about 0.83 on area, smaller than the 0.7 Helbing applied.
-  [inference] So body size accounts for part of the scaling, not all of it, and how much is
+  8.0 against 6.6, is a factor of about 0.83 on area, a milder correction than the 0.7
+  Helbing applied. [inference] So body size accounts for part of the scaling, not all of it, and how much is
   measurement radius is still [open]. The changes made for the next Hajj
   included one-way streets and plaza, no space for crowds to accumulate, automated counting
   and scheduled arrivals, and that Hajj was safe. [verified] Source: Implications. One

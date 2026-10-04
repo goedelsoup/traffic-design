@@ -41,8 +41,19 @@ description: |
   for the quieter part of the year. [inference] At 4,620 an hour, about 77 people a minute
   passed one sensor, both directions together. [inference] Whether that crowds the mall's
   footway to a lower level of service depends on its width, which these counts do not give,
-  so it is [open]. So is whether other cities, or other years in Melbourne, show the same
-  rise; the dataset starts in October 2024. [verified] Source: the catalog entry.
+  so it is [open]. So is whether other cities, or the mall in other years, show the same
+  rise; the mall extract starts in October 2024. [verified] Source: the catalog entry.
+  Other Melbourne sensors in 2025 show that the rise belongs to the shopping street, not the
+  city centre. Over the same windows, Chinatown on Little Bourke Street rose 15% on weekdays,
+  1.15 (0.98–1.34), and 11% on Saturdays. King Street in the business district stayed flat,
+  0.97 on weekdays, and Southern Cross station fell, 0.84 on weekdays and 0.61 on Saturdays.
+  [verified] Source:
+  [City of Melbourne counts, Chinatown and King St, 2025](../../catalog/melbourne-pedestrian-counting-system-chinatown-night-2025.md),
+  "Before Christmas 2025, away from the mall". The mall's rise of about 40% is close to three
+  times Chinatown's. [inference] Friday 28 November 2025 ran at 0.99 of an ordinary Friday in
+  Chinatown, 0.85 on King Street and 1.02 at Southern Cross. [verified] So the late-November
+  surge seen in the mall in 2024 did not reach these streets in 2025. [inference] Whether it
+  recurred in the mall is still [open].
 properties:
   period: daily
 links:
@@ -58,6 +69,8 @@ links:
     relationship: related-to
   - target: ../jurisdiction/victoria.yml
     relationship: related-to
+  - target: ../../catalog/melbourne-pedestrian-counting-system-chinatown-night-2025.md
+    relationship: cites
   - target: ../../catalog/melbourne-pedestrian-counting-system-bourke-street-mall-christmas-2024.md
     relationship: cites
   - target: ../demand-profile.ont.yml

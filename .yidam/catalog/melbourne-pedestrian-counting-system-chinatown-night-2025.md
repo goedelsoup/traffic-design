@@ -43,6 +43,26 @@ covers a second extract from the same dataset.
   - King St-La Trobe St, mean night total: Monday 301, Saturday 620; share of the 24 hours
     7.8% and 14.4%. Weekday highest mean hour is 17:00 or 13:00.
 
+- **Before Christmas 2025, away from the mall** (a later local summary). Complete days
+  only. Baseline 13 October–23 November 2025 without 4 November (Melbourne Cup holiday);
+  pre-Christmas 9–23 December 2025; the windows of the
+  [Bourke Street Mall 2024 reading](melbourne-pedestrian-counting-system-bourke-street-mall-christmas-2024.md).
+  Ratios of mean daily counts, with percentile intervals from 2,000 bootstrap resamples of
+  days. Southern Cross (location 9) is taken from the
+  [2025 extract](melbourne-pedestrian-counting-system-2025.md).
+
+  | Sensor | Weekdays | Saturdays | Sundays |
+  |---|---|---|---|
+  | Chinatown-Lt Bourke St (20) | 7,530 → 8,627, 1.15 (0.98–1.34) | 11,476 → 12,752, 1.11 (1.03–1.24) | 9,554 → 10,700, 1.12 (0.94–1.32) |
+  | King St-La Trobe St (132) | 4,433 → 4,307, 0.97 (0.91–1.04) | 4,452 → 4,190, 0.94 | 3,767 → 3,355, 0.89 |
+  | Southern Cross Station (9) | 17,982 → 15,182, 0.84 (0.66–1.02) | 3,923 → 2,397, 0.61 (0.43–0.85) | 1,716 → 1,766, 1.03 |
+
+  Pre-Christmas weekday counts run on 8 days at location 20 and 11 at the others. Friday 28
+  November 2025 against the median of the six baseline Fridays: location 20, 10,176 against
+  10,317 (0.99); location 132, 4,130 against 4,860 (0.85); location 9, 13,164 against 12,904
+  (1.02, five baseline Fridays). Boxing Day 2025 at location 20: 10,095; Saturday 27
+  December, 12,379.
+
 **Defects noticed:**
 - The dataset does not say what draws people to either location. That location 20 lies in a
   restaurant and bar district is taken from its name, not from any land-use data.
