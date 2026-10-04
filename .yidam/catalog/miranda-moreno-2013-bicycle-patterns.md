@@ -52,6 +52,19 @@ text read is the revised meeting manuscript; the journal version may differ.
 - **Table 5**: weekend-to-weekday index (WWI) mean 0.65 for 15 utilitarian sites and 1.97
   for 5 recreational sites (range 1.77–2.26); AM-to-midday index (AMI) means 1.97 and 0.28.
   Recreational daily volumes 112–359; utilitarian 156–4,869.
+- **City sites, §4.1 (pp. 13–14) and Table 5 in full (p. 23)**, read 2026-10-03. Table 5 lists
+  21 city locations: 15 utilitarian and 6 mixed-utilitarian (SF6, Van1, Ott2, SF8, Van2, SF7;
+  WWI 0.84–1.59, mean 1.08). None of the five recreational or eleven mixed-recreational sites is
+  in a city; all are VQ (Route Verte) sites. Mixed-recreational WWI ranges 0.96–1.51, AMI mean
+  0.54. On SF8: "The anomalous counter is SF8, which is located on the border of Presidio
+  National Park, en route to the Golden Gate Bridge. Due to high tourist traffic to the bridge
+  and park, SF8's daily profile is very similar to that of a recreational location. However,
+  due to commuting traffic during the week, it still exhibits two distinct peaks during the
+  workweek, with slightly higher noontime traffic." (p. 13). "Although this location is clearly
+  mixed-use, it is not included in the mixed-utilitarian category for the sake of preserving
+  consistency." (p. 14). Table 5: SF8 AADT 511, WWI 1.59, AMI 1.47.
+- **Table 4, other cities.** Utilitarian monthly factors, April to November: San Francisco
+  0.96, 1.02, 1.05, 1.05, 1.10, 1.18, 1.13, 0.82; Portland 0.88 to 1.21; Ottawa 0.34 to 1.48.
 
 **Defects noticed:**
 - Table 3's hourly columns do not match the daily columns' order as labelled: the first
@@ -63,3 +76,7 @@ text read is the revised meeting manuscript; the journal version may differ.
 - The recreational group is five gravel and asphalt paths in rural Quebec; the text says the
   group "was made to contain only those facilities with very high" weekend share.
 - The Figures 2–7 profiles were not legible in the text extraction.
+- **SF8 placed both in and out of the mixed-utilitarian group.** The text says SF8 "is not
+  included in the mixed-utilitarian category" (p. 14), but Table 5 lists it in that block, and
+  the block's WWI mean of 1.08 includes it: the six values average 1.08, the five without SF8
+  0.98 (reader's arithmetic).

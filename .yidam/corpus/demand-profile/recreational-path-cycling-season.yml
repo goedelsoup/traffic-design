@@ -41,8 +41,17 @@ description: |
   in every month. It also mixes the class-wide daily factors with the Vélo Québec monthly
   ones, and the authors warn that monthly factors are specific to climate and class.
   [verified] Source: p.20. So the multiple is an order of magnitude, not a figure. [inference]
-  Whether the pattern holds for leisure paths
-  in a city, or in a warmer climate, is [open]. The counts were not corrected for loops
+  None of the 21 city count sites in the paper was classed recreational, or even
+  mixed-recreational. [verified] The nearest was SF8 in San Francisco, beside the Presidio on
+  the way to the Golden Gate Bridge. Its weekend-to-weekday ratio was 1.59, but "due to
+  commuting traffic during the week, it still exhibits two distinct peaks during the
+  workweek"; its morning-to-midday ratio was 1.47, against 0.28 on the recreational paths.
+  [verified] Source: pp. 13–14, Table 5. So in that one city case, leisure lifted the weekend
+  but did not remove the weekday commute, and a city leisure path is better read as mixed.
+  [inference] The paper has no monthly factors for a city leisure site, and San Francisco's
+  utilitarian sites varied only from 0.82 to 1.18 across April to November. [verified] Source:
+  Table 4. So whether a leisure path in a warmer climate swings as hard with the season is
+  still [open]. The counts were not corrected for loops
   missing riders. [verified] Source: §2.2.
 properties:
   period: daily
