@@ -312,7 +312,7 @@ Sorted by: kind, then alphabetically.
 | [pedestrian-counterflow-lanes.yml](flow-phenomenon/pedestrian-counterflow-lanes.yml) | flow-phenomenon | Lane formation and capacity loss in pedestrian counterflow | 5 | 15v / 7i / 3o | 0v / 1i / 0o | 70 |
 | [pedestrian-merge-congestion.yml](flow-phenomenon/pedestrian-merge-congestion.yml) | flow-phenomenon | Congestion before a pedestrian merge | 4 | 11v / 12i / 1o | 0v / 1i / 0o | 63 |
 | [pedestrian-social-group-formation.yml](flow-phenomenon/pedestrian-social-group-formation.yml) | flow-phenomenon | Social-group walking formations | 9 | 6v / 8i / 1o | — | 57 |
-| [pedestrian-speed-density-relation.yml](flow-phenomenon/pedestrian-speed-density-relation.yml) | flow-phenomenon | Pedestrian fundamental diagram | 13 | 16v / 8i / 2o | 0v / 1i / 0o | 102 |
+| [pedestrian-speed-density-relation.yml](flow-phenomenon/pedestrian-speed-density-relation.yml) | flow-phenomenon | Pedestrian fundamental diagram | 13 | 19v / 10i / 2o | 0v / 1i / 0o | 111 |
 | [platoon-dispersion.yml](flow-phenomenon/platoon-dispersion.yml) | flow-phenomenon | Platoon dispersion between signals | 6 | 8v / 4i / 2o | 0v / 3i / 0o | 48 |
 | [platoon-oscillation-growth.yml](flow-phenomenon/platoon-oscillation-growth.yml) | flow-phenomenon | Growth of speed oscillations along a platoon | 8 | 10v / 7i / 1o | — | 69 |
 | [roundabout-entry-queue.yml](flow-phenomenon/roundabout-entry-queue.yml) | flow-phenomenon | Roundabout entry queue | 5 | 3v / 1i / 0o | — | 28 |
