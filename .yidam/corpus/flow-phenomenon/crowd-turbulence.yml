@@ -25,7 +25,20 @@ description: |
   The evidence is one event at one site. [verified] The two thresholds are each one crossing
   in one time series, and the authors state that they depend on the measurement radius.
   [verified] Source: Summary. Whether 0.8 persons/(m·s) and 0.02 s⁻² carry over to other
-  crowds, body sizes or camera set-ups is [open]. The changes made for the next Hajj
+  crowds, body sizes or camera set-ups is [open]. A 1993 review sets the scale those densities
+  sit on. A standing Central European with clothing and feet takes about 0.15 m², so "rund
+  6.6 P/m2" is a density "welche nicht überschritten werden kann"; a Japanese source gives
+  8.0. [verified] The bare torso, as an ellipse, allows 11.8 persons/m², and body contact
+  becomes unavoidable at about 3.0–3.5. [verified] Source:
+  [Weidmann 1993](../../catalog/weidmann-1993-transporttechnik-der-fussganger.md) pp. 15–16,
+  56–57. So the Mina flow drop above 6 persons/m² sits at the review's ceiling for standing
+  people, and the local values over 10 lie between that ceiling and the bare-torso limit.
+  [inference] Even scaled by Helbing's 0.7, 10 becomes 7, above 6.6. [inference] Such
+  values mean bodies compressed past what the review treats as their space, or a local
+  radius smaller than a body, not a looser crowd. [inference] The review's Japanese figure,
+  8.0 against 6.6, is a factor of about 0.83 on area, smaller than the 0.7 Helbing applied.
+  [inference] So body size accounts for part of the scaling, not all of it, and how much is
+  measurement radius is still [open]. The changes made for the next Hajj
   included one-way streets and plaza, no space for crowds to accumulate, automated counting
   and scheduled arrivals, and that Hajj was safe. [verified] Source: Implications. One
   following year with many changes at once cannot show which of them worked. [inference]
@@ -37,6 +50,8 @@ links:
     relationship: emerges-from
     claim_tag: inference
   - target: ../../catalog/helbing-2007-crowd-disaster.md
+    relationship: cites
+  - target: ../../catalog/weidmann-1993-transporttechnik-der-fussganger.md
     relationship: cites
   - target: ../flow-phenomenon.ont.yml
     relationship: instance-of
