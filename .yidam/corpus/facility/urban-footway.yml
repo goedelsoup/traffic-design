@@ -34,8 +34,20 @@ description: |
   "make way for other people using the pavement". [verified] Source:
   [GOV.UK guide](../../catalog/govuk-mobility-scooter-rules.md) Classes; Driving on pavements.
   So a footway is sized for vehicles too. [inference] See the
-  [mobility scooter](../vehicle-type/mobility-scooter.yml). How often they collide with people
-  walking is [open].
+  [mobility scooter](../vehicle-type/mobility-scooter.yml). British police recorded 251
+  pedestrians hurt in collisions with a mobility scooter in 2021–2025, about 50 a year. 183
+  of them were on the footway or verge, one was killed and 85 seriously injured. [verified]
+  Source: [STATS19 mobility scooters](../../catalog/dft-stats19-2021-2025-mobility-scooter-riders.md),
+  "Pedestrians hurt by a mobility scooter". Over the same years, 406 pedestrians on the
+  footway or verge were hurt where a pedal cycle on the footway was the only vehicle.
+  [verified] Source:
+  [STATS19 pedal cycles](../../catalog/dft-stats19-2021-2025-pedal-cycles-on-footway.md).
+  So in police records a scooter hurts a walker on the footway about half as often as a
+  footway cyclist. [inference] Against the review's estimate of 350,000 scooters in use,
+  that is about one reported pedestrian casualty a year per 7,000 scooters. [inference]
+  Both counts miss collisions that no one reports, and nothing counts trips or distance on
+  the footway. [verified] So how often scooters collide with walkers per trip, and how many
+  go unreported, is still [open].
 properties:
   facility_type: segment
   setting: urban
@@ -53,6 +65,10 @@ links:
   - target: ../../catalog/philp-2022-footfall-archetypes.md
     relationship: cites
   - target: ../../catalog/govuk-mobility-scooter-rules.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-mobility-scooter-riders.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-pedal-cycles-on-footway.md
     relationship: cites
   - target: ../facility.ont.yml
     relationship: instance-of
