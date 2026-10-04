@@ -497,7 +497,7 @@ Sorted by: kind, then alphabetically.
 | [older-driver.yml](road-user-type/older-driver.yml) | road-user-type | Older driver | 17 | 17v / 13i / 1o | 0v / 2i / 0o | 115 |
 | [older-pedestrian.yml](road-user-type/older-pedestrian.yml) | road-user-type | Older pedestrian | 11 | 14v / 9i / 2o | 0v / 1i / 0o | 81 |
 | [pedestrian-with-low-vision.yml](road-user-type/pedestrian-with-low-vision.yml) | road-user-type | Pedestrian with low vision | 4 | 12v / 4i / 3o | 1v / 1i / 0o | 48 |
-| [pedestrian-with-luggage.yml](road-user-type/pedestrian-with-luggage.yml) | road-user-type | Pedestrian with luggage | 6 | 8v / 5i / 1o | 1v / 3i / 0o | 52 |
+| [pedestrian-with-luggage.yml](road-user-type/pedestrian-with-luggage.yml) | road-user-type | Pedestrian with luggage | 7 | 10v / 7i / 1o | 1v / 3i / 0o | 63 |
 | [pedestrian.yml](road-user-type/pedestrian.yml) | road-user-type | Pedestrian | 6 | 2v / 5i / 1o | — | 36 |
 | [runner.yml](road-user-type/runner.yml) | road-user-type | Runner | 8 | 12v / 11i / 1o | 0v / 5i / 0o | 74 |
 | [wheelchair-user.yml](road-user-type/wheelchair-user.yml) | road-user-type | Wheelchair user | 10 | 14v / 8i / 4o | 1v / 2i / 0o | 82 |
