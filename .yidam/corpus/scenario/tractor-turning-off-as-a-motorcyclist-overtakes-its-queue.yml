@@ -28,8 +28,15 @@ properties:
     vehicle sizes and no indicator use. [verified] Source: the catalog entry's defects. Two
     readings fit. A rider overtaking a slow queue is travelling much faster than a rider
     overtaking a car, so closing speed is high. [inference] A tractor or trailer side is
-    high and rigid, so a rider strikes it rather than glancing off. [inference] Neither is
-    tested in this corpus, so the cause of the higher fatal share is [open]. See
+    high and rigid, so a rider strikes it rather than glancing off. [inference] A heavy goods
+    vehicle also has a high, rigid side, and when one was the rural turner, 15 of 25 such
+    collisions were serious or fatal: 60%, against 58.5% for a car and 82.4% for a farm
+    vehicle. [verified] Source: the same catalog entry, by the turning vehicle's type. Against
+    a car turning, the odds ratio is 1.07 (0.47–2.41) for heavy goods and 3.31 (1.59–6.93)
+    for farm vehicles. [inference] So a high side alone does not reproduce the excess, which
+    leans toward the slow queue and the closing speed it invites. [inference] The heavy goods
+    turners are only 25, and closing speed itself is not recorded, so the cause stays [open].
+    See
     [overtaking on a two-lane road](../interaction/two-lane-overtaking.yml) and the
     [agricultural vehicle](../vehicle-type/agricultural-vehicle.yml).
 
