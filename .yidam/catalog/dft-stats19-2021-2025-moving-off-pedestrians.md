@@ -88,6 +88,21 @@ all 546.
   other or missing 16.
 - **By year.** 32 in 2021, 29 in 2022, 24 in 2023, 44 in 2024, 38 in 2025.
 
+- **By pedestrian age** (`age_of_casualty`, read later). 0–15: 14 (1 fatal); 16–59: 81 (4);
+  60–69: 28 (7); 70 and over: 44 (13). A car moving off: 1,138 (5), 3,088 (9), 480 (2), 642
+  (9), and 85 of unknown age (0). A bus or minibus moving off: 72 (0), 263 (4), 60 (3), 65
+  (4), unknown 16 (0).
+- **By pedestrian movement** (`pedestrian_movement`, read later). Crossing from the driver's
+  nearside (1): 55 (15 fatal); from the offside (3): 29 (5); unknown or other (9): 49 (2);
+  in carriageway, stationary (5): 13 (0); masked crossings (2, 4) and walking along (7, 8):
+  18 (3). Car moving off: nearside 1,493 (5), offside 1,072 (3), unknown 1,569 (12).
+
+Computed here (Woolf intervals; Mantel–Haenszel across the four age bands): fatal rather
+than not, 60 and over against under 60, goods vehicle over 3.5 t 6.92 (2.45–19.5), car
+2.98 (1.35–6.58), bus 4.91 (1.41–17.1). Goods vehicle against car, crude 37.5 (21.0–66.9),
+adjusted for age 30.7 (16.4–57.2). Nearside against offside crossing, goods vehicle 1.80
+(0.58–5.58), car 1.20 (0.29–5.02).
+
 For comparison, of the 5,433 pedestrians struck by a car moving off, 3,569 were struck by its
 front, 19 of them fatally.
 
