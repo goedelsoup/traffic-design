@@ -185,6 +185,18 @@ because the OCR garbles them.
   on stairs and ramps; these "sind indessen für allgemeine Verhältnisse ungenügend und
   gelten höchstens, wenn keine Gepäckbeförderung angenommen werden muss" (are inadequate for
   general conditions and hold at most where no luggage need be assumed) (p. 59).
+- **Clearance to obstacles** (§4.22.2, p. 61), read in a later pass. "[158] hat ermittelt,
+  dass der seitliche Abstand zu Hindernissen in 50 % der Fälle bis zu 0.30 m und in 85 % der
+  Fälle bis zu 0.43 m beträgt, vorausgesetzt dass er frei gewählt werden kann. Selbst der
+  minimal tolerierte Abstand liegt in 50 % der Fälle noch bei bis zu 0.23 m, in 85 % der
+  Fälle bei bis zu 0.36 m" (the lateral distance to obstacles is up to 0.30 m in 50% of cases
+  and up to 0.43 m in 85%, where it can be freely chosen; even the minimum tolerated distance
+  is up to 0.23 m in 50% and 0.36 m in 85%). [71] gives 0.10 m regardless of the obstacle's
+  size, "was eher wenig sein dürfte" (which is probably rather little). [158] is Schopf,
+  *Bewegungsabläufe, Dimensionierung und Qualitätsstandards für Fussgänger, Radfahrer und
+  Kraftfahrzeugverkehr*, dissertation, TU Wien, 1985; [71] is Habicht and Braaksma,
+  "Effective Width of Pedestrian Corridors", *Journal of Transportation Engineering* 110(1),
+  1984, pp. 80–93. Neither the sample nor how "minimum tolerated" was elicited is given.
 - **Handrails on stairs** (§4.22.2, p. 61), read in a later pass. Closing the list of
   obstacle widths: "Bei Handläufen von Treppen müssen 0.31 m in Abzug gebracht werden [5]"
   (at stair handrails 0.31 m must be deducted). [5] is Annesley, Dix, Bewick and Buchanan,
