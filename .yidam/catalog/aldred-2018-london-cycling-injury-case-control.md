@@ -66,6 +66,16 @@ Europe PMC full-text XML; the Supplementary Material was not.
   in model 3. Footnote 8: "Police attribution of junction status is somewhat subjective tending
   to be done from a sketch plan and potentially influenced by an officer's view of whether the
   junction contributed to the incident".
+- **Appendix A, road type and speed limit rows** (read later). Odds against residential = 1,
+  models 2 and 3 (model 1 has no road-type term; model 3 adds motor and cycle volumes). Table
+  A.1, non-junction points: tertiary "1.43 (1.11, 1.85)" and "1.40 (1.03, 1.90)"; secondary
+  "2.48 (1.86, 3.30)" and "2.07 (1.44, 2.99)"; primary "2.00 (1.61, 2.47)" and "1.79 (1.20,
+  2.67)"; unclassified "1.27 (0.94, 1.71)" and "1.77 (1.29, 2.41)"; 30 against 20 mph "1.41
+  (1.16, 1.71)" in model 3. Table A.2, junction points: tertiary "1.22 (0.97, 1.53)",
+  secondary "1.65 (1.25, 2.19)", primary "1.41 (1.07, 1.87)", unclassified "1.28 (1.01,
+  1.61)" in model 3; 30 mph "1.20 (1.04, 1.39)". Table A.3, KSI, model 3: secondary "2.30
+  (1.36, 3.87)", primary "2.31 (1.37, 3.90)", tertiary "1.54 (0.99, 2.41)"; junction "2.83
+  (2.30, 3.47)". The XML has no page numbers.
 - **Severity (§3.5).** For KSI against slight, "Power was low, but in the equivalent of model
   3 all variables were non-significant (p > 0.05)."
 - **Policy reading (§4.4).** "Fig. 3 suggests for instance that reducing motor traffic volumes
@@ -93,5 +103,6 @@ Europe PMC full-text XML; the Supplementary Material was not.
 - **Weekday daytime only,** 7 a.m.–7 p.m.; night and weekend injuries were dropped.
 - **Odds ratios, not risks per km,** though the control sampling makes them approximate
   per-distance relative risks.
-- **Supplementary Material not read.** Appendix A was read for the bus-lane rows only.
+- **Supplementary Material not read.** Appendix A was first read for the bus-lane rows only,
+  later for the road-type and speed-limit rows.
 - **Junction coding by police,** which footnote 8 calls "somewhat subjective".
