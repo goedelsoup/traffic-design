@@ -1,6 +1,6 @@
 ---
 name: NCHRP Report 599 — Default Values for Highway Capacity and Level of Service Analyses
-description: "Zegeer et al. 2008, NCHRP Project 3-82; default HCM inputs checked against US field data; the summary of findings, the K-factor table, the peak hour factor sections for intersections (Table 19) and for freeways and highways (Table 17), the freeway heavy-vehicle table and the driver-population text read."
+description: "Zegeer et al. 2008, NCHRP Project 3-82; default HCM inputs checked against US field data; the summary of findings, the K-factor table, the peak hour factor sections for intersections (Table 19) and for freeways and highways (Table 17), the freeway heavy-vehicle table, the driver-population text and the pedestrian walking-speed section read."
 type: report
 obtained: true
 retrieved: 2026-10-01
@@ -142,8 +142,35 @@ DOI is from Crossref. Pages below are printed page numbers.
   "(for larger cities)", while p. 52 gives it as the weighted mean of all 124. Table 22 heads
   its column "Median BSF" for values the text calls consolidated means. The Table 21 footnote
   reads "The CL = 1.94*STDEV/ N", probably 1.96 and √N.
+- **Pedestrian walking speeds and start-up times** (pp. 6, 55–58, PDF 14 and 61–64), read in
+  a later pass. The front-matter pages run at a different offset from the chapters. Table 24
+  (p. 56) lists HCM 2000's defaults: 4 ft/s at signals and on streets, "4 ft/s for a ped mix
+  with up to 20% elderly (65 years+)" and "3.3 ft/s for a ped mix with an excess of 20%
+  elderly" on exclusive pedestrian facilities, 5 ft/s on shared paths. The 4.0 ft/s
+  "represents the 15th percentile pedestrian population" (p. 55). "Elderly walking speed
+  observations range from 2.8 to 3.5 ft/s. Although there is no universal value for
+  pedestrian walking speeds, it is clear that the current HCM default value of 4.0 ft/s does
+  not sufficiently accommodate elderly pedestrians" (p. 56). Table 27 (p. 58), "Summary of
+  pedestrian speed studies": Fitzpatrick et al., 42 sites in seven states, 2005, "3.8 ft/s
+  15th percentile walking speeds <60 years of age" and "3.5 ft/s 15th percentile walking
+  speeds > 60 years of age or less able"; Gates et al., 11 sites, 2005, "2.9 ft/s for
+  locations with 100% peds > 65 years of age" and "3.6, 3.5, 3.4, 3.3 ft/s for 20, 30, 40,
+  and 50% mix of peds > 65 years of age"; Knoblauch et al., 4.0 and 3.1 ft/s 15th
+  percentiles under and over 65; Staplin et al., 2.8 ft/s, "Older pedestrians". "Given the
+  range of speeds collected for elderly pedestrians (between 2.8 and 3.5 ft/s), the use of
+  3.3 ft/s is a reasonable value where there is limited data regarding the proportion of
+  elderly pedestrians" (p. 58). Start-up times: the HCM default is 3.2 s (p. 55); Knoblauch
+  et al. gave "3.06 and 3.75 s start-up times" for under and over 65 (p. 6). The report
+  collected no pedestrian field data of its own; these are cited values.
+- **Pedestrian-speed discrepancies.** Table 25 (p. 57) prints the draft MUTCD row as "3.0 ft/s
+  for a minimum FDW from curb to far side" and "3.5 ft/s for a minimum Walk + FDW from 6'
+  (ramp length) behind the curb", the reverse of the text on pp. 56–57 and of Table 26's
+  footnotes, which give 3.5 ft/s for the Flashing Don't Walk and 3.0 ft/s for Walk plus
+  Flashing Don't Walk. The summary (p. 6) gives Fitzpatrick et al.'s older walkers 3.03 ft/s
+  and a recommendation of 3.0 ft/s for them, while Table 27 gives their over-60 15th
+  percentile as 3.5 ft/s. Table 27 does not say whether the Gates values are percentiles.
 
-Not read: heavy-vehicle sections other than Table 16, pedestrian sections, and the
+Not read: heavy-vehicle sections other than Table 16, and the
 appendixes. The table does not state whether "total intersection volume" is
 the peak-hour count; the volume bins sum to 2,507 observations while the time-period rows sum
 to 2,320.
