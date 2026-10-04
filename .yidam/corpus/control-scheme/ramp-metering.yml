@@ -40,7 +40,12 @@ description: |
   earlier or later. [verified] Source: Table 6.4, p. 6-22. So neither the parallel arterials
   nor transit took the lost volume, and the survey points to shifted trips. [inference]
   Whether some trips were simply not made is not measured. [inference] The survey counts respondents who tried a change, not trips moved, so it cannot
-  split the 9% between hours and streets. Which streets and which hours took it stays [open].
+  split the 9% between hours and streets. [inference] The traffic counts speak to the hours:
+  they "showed limited peak spreading outside the peak periods", with "slight shifts" earlier
+  or later, as on I-94 eastbound between 2:30 and 3:15 p.m. [verified] Source: §5.2.2,
+  p. 5-14. The authors leave open unstudied arterials and trips not made. [verified] Source:
+  the same page. So little of the 9% went to other hours, and most went to streets the study
+  did not count or was not travelled. [inference] Which of those two took it stays [open].
 properties:
   control_type: access-restriction
   right_of_way: |
