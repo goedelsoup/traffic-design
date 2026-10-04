@@ -51,9 +51,18 @@ description: |
   [verified] Source:
   [STATS19 clock-change reading](../../catalog/dft-stats19-2021-2025-clock-change-pedestrians.md).
   So street lighting does not remove the extra weight of darkness on pedestrians. [inference]
-  Whether unlit roads add more cannot be told from these counts: the intervals overlap, and
-  speed limit stands in only roughly for lighting. [inference] So a difference between lit and
-  unlit roads is still [open].
+  Those counts could not tell lit roads from unlit, since speed limit stood in for lighting.
+  [inference] The lighting code itself can. Across the twilight clock hours, 06:00–08:59 and
+  16:00–19:59, a collision in lit darkness involved a pedestrian at 1.52 times the odds of
+  one in daylight on the same kind of road at the same hour; in unlit darkness, 1.97 times.
+  Unlit against lit directly, the odds ratio is 1.33 (1.23–1.44); 1.31 on 20 and 30 mph
+  roads and 1.63 on 50–70 mph roads. [verified] Source:
+  [STATS19 clock-change reading](../../catalog/dft-stats19-2021-2025-clock-change-pedestrians.md),
+  "Lit against unlit darkness, twilight hours". So unlit roads add about a third more to
+  darkness's weight on pedestrians, and more on fast roads. [inference] This is a share of
+  collisions, with no count of walkers on either kind of road. [verified] If fewer people walk
+  unlit roads at night, the true difference per walker is larger, not smaller. [inference]
+  How much larger is [open]: no pedestrian exposure by lighting is held.
   Daylight has its own visibility hazard near sunrise and sunset. In Taiwan, pedestrians in
   daytime crashes classed as glare-related died more often than those in other daytime crashes
   (2.46% against 1.83%). [verified] Source: [Ma et al. 2019](../../catalog/ma-2019.md)
