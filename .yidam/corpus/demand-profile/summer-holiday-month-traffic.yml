@@ -37,6 +37,19 @@ description: |
   [freeway weekday PM peak](freeway-weekday-pm-peak.yml). Whether August motorway traffic in
   Great Britain has enough unfamiliar drivers to warrant that factor is [open]: no source read
   counts them in traffic.
+  The guidance behind the factor sets a high bar. It keeps 1.00 except on "tourist routes",
+  roads "used primarily by infrequent visitors", and excludes "freeways to or in resort areas
+  where most drivers are regular users of the road". [verified] Source:
+  [NCHRP 599](../../catalog/nchrp-599.md) pp. 62, 65. The only capacity data it reports are
+  11 days at one construction zone, where the p.m. peak discharged at 0.929 of the a.m. peak
+  (daily 0.895–0.967), and the weekend about 15% less. [verified] Source: p. 63, Table 31.
+  On the collision proxy below, about one August motorway car driver in six was more than
+  100 km from home, far from "primarily" visitors, so the guidance would keep 1.00 for
+  British motorways in August. [inference] The measured gap between commuter and other
+  traffic is nonetheless about 7% even on an ordinary weekday afternoon, so a smaller
+  August reduction is not excluded. [inference] The report's own method, queue discharge at a
+  bottleneck in August against the weekday morning peak, would settle it; no such British
+  measurement is held, so the size of any August reduction stays [open].
   Drivers in injury collisions give a proxy. Among car drivers in motorway collisions, the
   share on personal business or leisure was 41.0% in August against 35.0% in other months,
   the highest of the year. The share over 100 km from home was 16.2% against 14.1%, within
@@ -60,6 +73,8 @@ properties:
   period: daily
 links:
   - target: ../../catalog/dft-stats19-2021-2025-collisions-per-traffic-by-hour.md
+    relationship: cites
+  - target: ../../catalog/nchrp-599.md
     relationship: cites
   - target: ../road-user-type/driver.yml
     relationship: composed-of
