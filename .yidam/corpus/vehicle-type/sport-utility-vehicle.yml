@@ -35,8 +35,23 @@ description: |
   deaths in US car crashes to SUVs, against about 8% and 14% in Europe. [verified] Source:
   Table 3. For a design whose fleet mix is known, the useful quantity is the change in
   [pedestrian fatality risk](../performance-measure/pedestrian-fatality-risk.yml) per crash,
-  not crash frequency. How a local SUV share changes the expected harm at a given crossing is
-  [open].
+  not crash frequency.
+  British police records give a European check, with the line drawn by model name. In
+  2021–2025, of pedestrians hit by a single car, 34.1% of 2,086 struck by a large SUV or 4x4
+  were killed or seriously injured and 2.44% killed, against 32.6% and 1.82% of 37,554 struck by
+  cars that were not SUVs. [verified] With speed limit, area, light, pedestrian age, car age and
+  reporting system held equal, the odds ratios were 1.10 (0.9995–1.21) for KSI and 1.29
+  (0.94–1.78) for death. Mid-size SUVs and small crossovers did not differ from other cars.
+  [verified] Source:
+  [STATS19 pedestrians by SUV model](../../catalog/dft-stats19-2021-2025-pedestrians-by-suv-model.md).
+  The excess sat with children, KSI odds ratio 1.28 (1.07–1.54), and with people aged 65 and
+  over, 1.29 (1.02–1.62). [verified] So in Britain the point estimate for death is
+  below the meta-analysis's 1.44, though its interval includes it, and the excess is confined
+  to the largest class. [inference] The tiers are the reader's, by model name, and mass and
+  front height are not recorded. [verified] Five of seventeen age-band intervals exclude 1,
+  against about one expected by chance, but the bands were not chosen in advance. [inference]
+  So how a local SUV share changes harm at a given crossing is still [open]. On these data it
+  turns on the share of large SUVs, not of crossovers. [inference]
 links:
   - target: ../road-user-type/driver.yml
     relationship: carries
@@ -50,6 +65,8 @@ links:
   - target: ../performance-measure/pedestrian-fatality-risk.yml
     relationship: related-to
   - target: ../../catalog/robinson-2026-suv-ltv-injury-severity-meta-analysis.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-pedestrians-by-suv-model.md
     relationship: cites
   - target: ../vehicle-type.ont.yml
     relationship: instance-of
