@@ -18,7 +18,8 @@ Low-Cost Safety Improvements Pooled Fund Study, Phase II (Foreword).
 
 **What was read:** the Foreword, the abstract, the Connecticut and Washington background
 sections, Tables 3 and 5–7, the aggregate and disaggregate analysis text, the conclusions
-and Table 12. A later reading added Table 8, the radius split for Connecticut (p. 27).
+and Table 12. A later reading added Table 8, the radius split for Connecticut (p. 27), and
+the literature review on p. 6.
 
 - **Abstract.** "Geometric, traffic, and crash data were obtained at 89 treated curves in
   Connecticut and 139 treated curves in Washington". "All sites were on two-lane rural roads.
@@ -49,6 +50,18 @@ and Table 12. A later reading added Table 8, the radius split for Connecticut (p
   types that were evaluated."
 - **Table 7, combined**: non-intersection 8.6 (6.4); injury and fatal 18.0 (8.6); dark 27.5
   (7.3); lane departure in the dark 25.4 (7.8).
+- **Not dark, by subtraction (reader's).** Table 6 gives no daylight column. Non-intersection
+  less dark-condition crashes leaves 205.3 expected and 232 observed in Washington, and 115.9
+  and 108 in Connecticut. The EB method is not additive in this way and the two columns'
+  covariance is not given, so these are point figures with no standard error.
+- **Literature review, Montello 2009** (p. 6): on 15 curves of the A16 Naples–Canosa motorway,
+  "Treatments involved installation of chevron signs, curve warning signs, and sequential
+  flashing beacons along the road. An EB observational before-after study was performed.
+  There was a statistically significant reduction in total, nighttime, daytime, rainy,
+  non-rainy, run-off-road, and property damage only crashes. Total crashes decreased by 39.4
+  percent." The review adds that "the focus of Montello's study was on access-controlled
+  four-lane divided roads". The primary paper, a 2009 TRB Annual Meeting presentation, was
+  not read.
 - **Significance rule.** "If the magnitude of the percent change is at least 1.96 times higher
   than the SE, then the change is statistically significant at the 95-percent confidence
   level."

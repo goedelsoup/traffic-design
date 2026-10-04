@@ -29,8 +29,17 @@ description: |
   and fatal crashes by 16.4% (SE 10.4), neither significant. [verified] So the chevrons'
   measurable effect was at night. [inference] That fits a device whose job is to show the
   road's line when headlights reach the signs before they reach the bend's edge. [inference]
-  Whether chevrons do anything for daytime crashes is [open] on this evidence: the daytime
-  effect may be small or absent.
+  The report gives no daylight column, but subtracting the dark column from the
+  non-intersection one leaves 205.3 crashes expected and 232 observed in Washington. [verified]
+  Source: Table 6. That is about 13% more than expected rather than fewer, though the
+  subtraction carries no standard error. [inference] So chevrons alone show no daytime
+  benefit in this evidence. [inference] Where chevrons came with curve warning signs and
+  sequential flashing beacons, on 15 sharp curves of an Italian motorway, "There was a
+  statistically significant reduction in total, nighttime, daytime, rainy, non-rainy,
+  run-off-road, and property damage only crashes". [verified] Source: the same report's
+  literature review, p. 6, reporting Montello 2009, which was not read. The beacons and signs
+  could carry that daytime effect, so whether chevrons add anything by day within such a
+  package is [open].
 
   **With other curve signs.** Where Connecticut upgraded warning and delineation signs with
   fluorescent yellow sheeting at 89 curves, every crash type fell significantly, by 17.8% for
