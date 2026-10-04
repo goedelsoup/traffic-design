@@ -99,6 +99,23 @@ because the OCR garbles them.
   and Müller-Hellmann 1989; [31] Bundesminister für Verkehr, low-floor stop design, 1992;
   [197] anonymous, the same title, c. 1992, probably the same document. The 0.5 m/s is not
   said to be measured.
+- **Usable width of footways** (§4.22.1, pp. 60–61; §4.4, pp. 83–84), read in a later pass.
+  On footways [179] observed a mean distance of 0.61 m to building walls, 0.46 m to fences
+  and garden walls "und zur Fahrbahn von ebenfalls 0.46 m" (and likewise 0.46 m to the
+  carriageway) (p. 60). Weidmann's guide values "auf Trottoirs" are 0.45 m from a building
+  wall, 0.35 m from a garden fence and 0.35 m from the carriageway, against 0.20–0.25 m in
+  corridors, offered as "Richtgrössen, die mit genaueren Untersuchungen bestätigt oder
+  verworfen werden müssen" (guide values to be confirmed or rejected by more exact study).
+  "In Schaufensterbereichen von Einkaufsstrassen schliesslich sind Abzüge für stehende
+  Fussgänger zu machen. Die nutzbare Breite eines Fussweges ist hier um zwischen 0.50 und
+  0.90 m, im Mittel um 0.75 m, abzumindern ([92], [126], [134], [179])" (p. 61). On the level,
+  "Bei einer Dichte von 1.0 P/m2 liegt insofern eine weitere Grenze, als dass die Fussgänger
+  oberhalb von ihr auf die Fahrbahn auszuweichen beginnen [152]" (above 1.0 P/m² pedestrians
+  begin to step into the carriageway) (p. 83). Design values in Tab. 10 (p. 84) are 0.2 P/m²
+  for normal traffic, 0.5 for peak (Stossverkehr) and 0.9 at bottlenecks; for underpasses
+  [66] gives a design flow of 0.28 P/sm and an upper limit of 0.42, falling to about 0.19 and
+  0.29 where the underpass has shop windows, owing to people standing at the windows and
+  crossing the main stream [67] (p. 84).
 - **Stair capacity** (§4.32, pp. 67–68), read in a later pass. From the stair fundamental
   diagram (Abb. 62): "die optimale Fussgängerdichte für das Aufwärts- wie für das
   Abwärtsgehen mit 2.23 P/m2 gleich hoch und um rund 0.5 P/m2 höher als in der Ebene. Die
@@ -148,4 +165,9 @@ because the OCR garbles them.
   reports it.
 - How the 25 speed–density sources were weighted, and whether they were one-way or two-way,
   is not stated in §3.25.1.
+- Tab. 10's level "Engpässe" row (p. 84) prints 0.9 P/m², 0.81 m/s and 0.73 P/sm. Eq. 16
+  gives 1.11 m/s and Eq. 18 1.00 P/sm at 0.9 P/m²; 0.81 m/s is Eq. 16's speed at 1.5 P/m²,
+  the stair bottleneck row's density. The normal and peak rows (0.27 and 0.65 P/sm) match the
+  formula. So the density or the speed in that row is misprinted, and its 0.73 P/sm sits
+  about a quarter below the formula.
 - It is a 1993 review of sources mostly from the 1960s to 1980s.
