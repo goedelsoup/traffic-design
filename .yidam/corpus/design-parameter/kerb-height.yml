@@ -43,9 +43,18 @@ description: |
   Source: [Weidmann 1993](../../catalog/weidmann-1993-transporttechnik-der-fussganger.md)
   §2.53.1, p. 41 (translated). So the conflict the tactile guidance resolves was already
   visible in the Swiss standard: one height both had to be low enough to roll over and high
-  enough to feel. [inference] The sources behind those figures are guides, not tests, so the
-  share of users who manage a given height is [open], as is how often a kerb without a ramp
-  turns a wheelchair user onto the carriageway.
+  enough to feel. [inference] The sources behind those figures are guides, not tests.
+  [verified] For people on foot the same review does give shares, for boarding a vehicle:
+  all older passengers managed a 150 mm step with grab rails and 80% a 300 mm one; without
+  grab rails, 70% and 30%. [verified] Source: Weidmann pp. 39–40, after a study it numbers
+  [106]. Between ages 50 and 80 the share who can no longer manage stairs rises tenfold.
+  [verified] Source: p. 40. A full kerb of 100–150 mm sits at the low end of that range.
+  At 150 mm with nothing to hold, 30% of those passengers could not make the step, so a
+  dropped kerb serves older pedestrians as well as wheelchair users. [inference] That
+  is read off a vehicle step, which is narrower and climbed from a standstill, and the
+  sample and age band of [106] are not given. [inference] The share of wheelchair users
+  who manage a given height is still [open], as is how often a kerb without a ramp turns a
+  wheelchair user onto the carriageway.
 properties:
   symbol: h_k
   unit: m
