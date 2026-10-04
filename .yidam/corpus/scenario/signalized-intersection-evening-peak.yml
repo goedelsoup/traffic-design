@@ -13,6 +13,18 @@ properties:
     turning and approach speeds, so conflicts that do occur are at lower impact speeds.
     [inference] Whether the speed reduction fully compensates for the lost detection distance
     is [open]: the corpus has no finding that measures the two together.
+    British records give a partial check on severity. At signal-controlled junctions in
+    2021–2025, a pedestrian struck in lit darkness rather than daylight had 1.68 (1.49–1.89)
+    times the odds of being killed or seriously injured when the vehicle was going ahead, but
+    1.16 (0.95–1.42) when it was turning; the ratio of the two is 0.69 (0.55–0.87).
+    [verified] Source:
+    [STATS19 pedestrians by striking vehicle](../../catalog/dft-stats19-2021-2025-pedestrians-by-vehicle-type.md),
+    "At signals, by manoeuvre and light". So at the slower turning speeds, darkness added
+    little to how badly a struck pedestrian was hurt, which fits low speed offsetting late
+    detection once a conflict happens. [inference] These are casualties, not conflicts or
+    crossings, so whether darkness makes turning strikes more frequent is not shown, and the
+    sites are not known to have raised crosswalks. [inference] Whether the speed reduction
+    compensates in frequency stays [open].
     The approaches also discharge more slowly. In Kentucky counts, saturation flow at one
     site was 6% lower in darkness. Where pedestrians crossed every cycle, it was about 5%
     lower than where they were few. [verified] Source:
@@ -25,6 +37,8 @@ properties:
 links:
   - target: ../facility/four-leg-signalized-intersection.yml
     relationship: configures
+  - target: ../../catalog/dft-stats19-2021-2025-pedestrians-by-vehicle-type.md
+    relationship: cites
   - target: ../control-scheme/fixed-time-signal-control.yml
     relationship: configures
   - target: ../demand-profile/weekday-pm-peak.yml

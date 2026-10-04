@@ -95,6 +95,24 @@ Every row of the three files, and the 2024 code list of the 2025 data guide.
   Going ahead on urban 30 mph roads, fatal over struck: car 447/24,452, small 10/288, mid
   12/451, large 21/589.
 
+- **At signals, by manoeuvre and light.** A later reading (2026-10-03) took pedestrian
+  casualties in collisions with `junction_control` 2 "Auto traffic signal" at a junction
+  (`junction_detail` 13, 16, 17 or 19), in daylight (`light_conditions` 1) or "Darkness -
+  lights lit" (4), by the striking vehicle's `vehicle_manoeuvre`, any vehicle type: 7 "Turning left" or 9
+  "Turning right" as turning, 19 "Going ahead". Killed or seriously injured over struck, then
+  killed:
+
+  | Speed limit | Turning, dark lit | Turning, daylight | Going ahead, dark lit | Going ahead, daylight |
+  |---|---|---|---|---|
+  | 20 mph | 77 / 180; 3 | 99 / 285; 7 | 231 / 509; 12 | 295 / 881; 10 |
+  | 30 mph | 158 / 462; 8 | 252 / 763; 15 | 488 / 1,085; 37 | 709 / 2,107; 37 |
+  | 40–70 mph | 10 / 27; 3 | 15 / 55; 1 | 88 / 139; 17 | 93 / 225; 9 |
+
+  Odds of KSI, lit darkness against daylight, Mantel–Haenszel over the three limit groups by
+  the reader: turning 1.16 (0.95–1.42), going ahead 1.68 (1.49–1.89), all manoeuvres 1.49
+  (1.36–1.62). Crude ratio of the two odds ratios, turning against going ahead, 0.69
+  (0.55–0.87), Woolf interval.
+
 ## Defects noticed
 
 - **No exposure.** The files hold no vehicle miles. Any rate needs vehicle miles
