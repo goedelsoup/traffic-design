@@ -52,6 +52,28 @@ footer, which matches the PDF page.
   intersections decreased by 44 percent, compared to a decrease of 9 percent in the control
   group". Table 22: treatment 37 sites, −44.44%; control 4,266 sites, −9.10%; adjusted −45%,
   significant at 0.05.
+- **Automated pedestrian detection, §2.9, pp. 38–41** (read in a later pass). Some detectors
+  "monitor slower-walking pedestrians in the street, so it will extend the clearance interval
+  until the pedestrian is safe on the other side" (p. 38). Hughes, Huang, Zegeer and Cynecki
+  (FHWA-RD-00-097), before and after at intersections in Los Angeles, Phoenix and Rochester
+  NY: "a statistically significant reduction in pedestrian-vehicle conflicts as well as the
+  percent of pedestrian crossings initiated during the DON'T WALK phase"; infrared and
+  microwave sensors showed "no significant differences"; Phoenix testing "suggested a need for
+  fine turning the detection zone in order to reduce false and missed calls" (pp. 38–39).
+  Pecheux, Bauer and McLeod 2009, San Francisco video detection giving "up to 3 seconds of
+  additional time for late-crossing pedestrians", with Miami: "The only significant finding
+  measured by the researchers was a 9percent decrease in the percentage of cycles where a
+  pedestrian was trapped in the roadway. There were no significant effects on
+  pedestrian-vehicle conflicts or pedestrian clearance at the sites" (p. 39). Lovejoy,
+  Markowitz and Montufar 2012, a San Francisco intersection with detection and extension
+  installed in 2006: "a non-statistically significant decrease in late crossings", put down
+  to "low incidence of late crossing at the intersection before the installation"; the device
+  "had a relatively small impact on improving safety" (p. 40). Their table, as Table 5
+  (p. 41): late finishers 16% of 663 with the device installed against 15% of 707 without
+  (p = 0.463); very late 3% against 4% (0.306); with it installed, late 32% of 152 when
+  actuated against 12% of 512 when not (0.000); among late finishers, very late 20% of 108
+  with it installed against 30% of 105 without (0.122), and 8% of 48 when actuated against
+  31% of 61 when not (0.004).
 
 ## Defects
 
