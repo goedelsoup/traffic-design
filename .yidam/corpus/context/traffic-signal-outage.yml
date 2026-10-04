@@ -40,8 +40,14 @@ description: |
   At working signals attendance follows severity. At an outage an officer may already be on
   hand, so minor collisions get attended and logged too. [inference] The deficit sits wholly
   in the attended group, which fits the recording explanation better than general slowing.
-  [inference] With 75 unattended outage collisions this leans and does not settle, so which
-  of the two holds stays [open].
+  [inference] Holding the reporting system equal, the odds of a serious outcome at an outage
+  were 0.51 (0.35–0.73) times those at working signals when an officer attended, and 1.98
+  (1.05–3.73) times when none did. The two differ, with a ratio of 0.32 (0.15–0.65).
+  [verified] Source: the catalog entry's attendance table. General slowing would lower
+  severity in both groups. Instead the unattended outage collisions were more severe, not
+  less, though that rests on 12 serious collisions of 75. [verified] So recording explains the severity gap, and slowing is not needed to
+  account for it. [inference] Whether drivers slow at all at dark signals is not tested by
+  these records, which hold no speeds, and stays [open].
 
   **Limits.** 205 of the 539 junction outage collisions were coded give way or uncontrolled,
   and 142 of those were at T-junctions. [verified] Whether those were signal junctions coded
