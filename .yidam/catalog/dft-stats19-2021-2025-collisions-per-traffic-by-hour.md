@@ -18,6 +18,9 @@ location:
   - kind: url
     value: https://assets.publishing.service.gov.uk/media/6a0b7e78c510c3913d8267ce/tra0307-traffic-distribution-by-time-of-day.ods
     description: TRA0307 traffic indices, as read
+  - kind: url
+    value: https://assets.publishing.service.gov.uk/media/6a0b7ea0fcae986635db9142/tra0308-traffic-distribution-by-time-of-day-and-selected-vehicle-type.ods
+    description: TRA0308 traffic indices by vehicle type, 2021–2025 "Cars and Taxis" rows, read for the car-only comparison
 ---
 
 A derived tally joining the [STATS19 collision file](dft-stats19-2021-2025-crossing-type-darkness.md)
@@ -130,6 +133,26 @@ By month, the motorway leisure share ran from 30.4% in January to 41.0% in Augus
 highest; October was 37.0%. Motorway drivers over 100 km from home ranged from 11.8% (March)
 to 16.6% (May); October 15.7%. On rural non-motorway roads the share over 100 km from home
 rose from 3.6% in January to 8.4% in August, the highest, and 5.9% in September.
+
+## Car-only collisions against car traffic, small hours
+
+A later reading (2026-10-03) took collisions with no pedestrian casualty, no pedal cycle, and
+every vehicle `vehicle_type` 8 "Taxi/Private hire car" or 9 "Car": 196,951 in 2021–2025. Their
+expected counts were computed as in the first table, once with the TRA0307 all-motor-vehicle
+index and once with the 2021–2025 "Cars and Taxis" rows of
+[TRA0308](dft-tra0307-tra0308-traffic-by-hour-and-day.md).
+
+| Car-only, 00:00–04:59 | Collisions | Expected, all-vehicle index | Ratio | Expected, cars-and-taxis index | Ratio |
+|---|---:|---:|---:|---:|---:|
+| Sat and Sun | 7,265 | 1,463 | 4.97 | 1,424 | 5.10 |
+| Mon–Fri | 6,966 | 2,800 | 2.49 | 2,276 | 3.06 |
+| Sat and Sun over Mon–Fri | | | 2.00 | | 1.67 |
+
+The cars-and-taxis index gives weekday nights a smaller share of traffic than the
+all-vehicle index does, so the weekday ratio rises and the weekend-over-weekday ratio falls
+from 2.00 to 1.67, about a quarter of its logarithm. On the observed counts alone (Poisson),
+the 1.67 has an interval of about 1.62–1.72; the index carries no stated error. Reader's
+arithmetic.
 
 ## Defects noticed
 
