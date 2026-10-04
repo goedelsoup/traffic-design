@@ -45,6 +45,9 @@ sheets, converted from ODS by the reader.
   "Heavy Goods Vehicles". Cars and taxis: Saturday 198.1 at 12:00–13:00, against Tuesday 143.2
   at 12:00–13:00 and 213.7 at 17:00–18:00. Heavy goods vehicles on Saturday: 78.6 at 08:00–09:00 and 75.3 at
   12:00–13:00, against 213.1 and 219.0 on Tuesday.
+- **2021–2025 rows.** A later reading took all 168 hourly values for each year 2021–2025 from
+  TRA0307 and from the TRA0308 "Cars and Taxis" rows, for the car-only comparison in
+  [collisions per traffic by hour](dft-stats19-2021-2025-collisions-per-traffic-by-hour.md).
 - **Notes.** Note 1: "Indices show average daily flow on each weekday, relative to the average
   daily flow over the whole year for that combination of vehicle type and road type." Note 3
   flags years "affected by the coronavirus (COVID-19) pandemic".
