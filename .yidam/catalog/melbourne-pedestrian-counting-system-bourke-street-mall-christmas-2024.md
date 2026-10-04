@@ -67,6 +67,15 @@ Daily totals, North / South:
 - **Christmas Day** peaks late: North at 19:00 (2,064), South at 20:00 (972).
 - **Weekly means, North** (ISO weeks 41 to 52, 7 days each): 23,015, 22,323, 24,011, 25,038,
   25,053, 27,113, 28,890, 31,635, 31,218, 34,718, 35,998, 36,104.
+- **29 November by hour** (a later local summary). Against the median of the seven Fridays
+  from 11 October to 22 November, 29 November counted 43,789 against 26,895 at North (1.63;
+  the busiest of those Fridays 32,512) and 21,305 against 14,502 at South (1.47; busiest
+  15,953). Hourly ratios at North ran 1.35–1.63 from 09:00 to 17:00, 1.70–2.12 from 18:00 to
+  20:00 and 2.46–3.49 from 21:00 to 23:00; 1.87 at 08:00. Of North's excess over the
+  hourly medians, 17,478 in all, 4%
+  fell before 10:00, 43% at 10:00–16:59, 37% at 17:00–20:59 and 16% at 21:00–23:59; South
+  3%, 46%, 34% and 17%. The later Fridays at North counted 30,746 (6 December), 38,059
+  (13 December) and 36,827 (20 December).
 
 **Defects noticed:**
 - **One season, two sensors.** A single year at one mall; whether other streets or years

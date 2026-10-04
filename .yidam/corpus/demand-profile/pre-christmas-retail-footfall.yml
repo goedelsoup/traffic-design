@@ -23,8 +23,17 @@ description: |
   highest 4,620 at 14:00. [inference] The ordinary Saturday mean peaked at 3,267 at 15:00, so
   the Boxing Day peak hour carried about 40% more. [inference] A Friday in late November, 29
   November, counted 43,789, with the quarter's busiest hour outside Boxing Day, 4,210 at
-  17:00. [inference] Why that day stood out is [open] here: the counts record no sales or
-  events. After Boxing Day the counts fell back, to 30,473 on 31 December. [inference]
+  17:00. [inference] Its hours narrow why. Against the median of seven ordinary Fridays it
+  ran about 1.4–1.6 times through the trading day and 2–3.5 times after 20:00 at the North
+  sensor, and the South sensor showed the same shape at 1.47 for the day. [verified]
+  Source: [the mall extract](../../catalog/melbourne-pedestrian-counting-system-bourke-street-mall-christmas-2024.md),
+  "29 November by hour". About 43% of the extra walkers came between 10:00 and 17:00 and
+  half after 17:00, and the day beat the three Fridays before Christmas. [verified] That is
+  the mark of an all-day shopping event with late trading, not of a single evening event
+  or a seasonal drift. [inference] 29 November 2024 was the Black Friday sales day, which
+  fits, but the counts record no sales and that date is outside knowledge. [inference]
+  Whether it recurs each year is [open]: the mall sensor has no counts for late November
+  2025. After Boxing Day the counts fell back, to 30,473 on 31 December. [inference]
 
   **What it means for a design.** A footway sized for an ordinary Saturday's peak hour
   carries about 40% more people for a few hours in late December. [inference] A crossing's
