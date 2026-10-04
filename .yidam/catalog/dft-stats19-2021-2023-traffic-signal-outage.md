@@ -128,6 +128,21 @@ coded control 2:
 
 No collisions in the selection had the field missing.
 
+**Attendance by reporting system** (read 2026-10-04). Odds ratios for a collision killing or
+seriously injuring someone, outage against working signals, Mantel–Haenszel over
+`collision_injury_based` (0 and 1), with 95% intervals:
+
+| | Outage KSI / not, by injury-based 0 and 1 | Working KSI / not, 0 and 1 | MH OR |
+|---|---|---|---:|
+| Officer attended | 15 / 131; 19 / 71 | 2,573 / 9,185; 2,139 / 5,115 | 0.51 (0.35–0.73) |
+| Not attended or self-reported | 7 / 53; 5 / 10 | 368 / 4,703; 518 / 2,783 | 1.98 (1.05–3.73) |
+| All | 22 / 184; 24 / 81 | 2,941 / 13,888; 2,657 / 7,898 | 0.69 (0.50–0.94) |
+
+The ratio of the crude attended and unattended odds ratios is 0.32 (0.15–0.65), from 0.51
+and 1.61. Over the four strata of attendance by reporting system the MH OR is 0.65
+(0.48–0.89). All 128 Metropolitan Police outage collisions were in the non-injury-based
+stratum. Computed by the reader from the cached files.
+
 ## Defects
 
 - **No exposure.** Nothing records how many signals failed, for how long, or how much traffic
