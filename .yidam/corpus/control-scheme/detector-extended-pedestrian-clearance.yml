@@ -36,8 +36,23 @@ description: |
   fault and runs every clearance to the maximum. [verified] Source: §11.11.8. So a failed
   detector fails towards pedestrians and costs traffic time. [inference]
   The manual reports no evaluation: no detection error rates, no count of pedestrians left on
-  the crossing, no collision outcomes. Whether it reduces conflicts at the end of the crossing
-  is [open] in this corpus.
+  the crossing, no collision outcomes. [verified] A US review summarises three evaluations of
+  American systems. [verified] Source:
+  [Mead et al. 2014](../../catalog/mead-2014-pedestrian-roadway-measures-review.md) §2.9.
+  Automatic detection with push buttons, in three cities, cut pedestrian–vehicle conflicts and
+  starts during DON'T WALK. One site needed its detection zone tuned "to reduce false and
+  missed calls". [verified] Source: pp. 38–39. A San Francisco system adding up to 3 s cut
+  the share of cycles with a pedestrian trapped in the roadway by 9 percent, with no
+  significant effect on conflicts. [verified] Source: p. 39. At another San Francisco
+  intersection, late finishers were 16% of 663 with the device and 15% of 707 without
+  (p = 0.463). Among late finishers, very late ones were 20% against 30% (p = 0.122).
+  [verified] Source: p. 41, Table 5. In cycles where the extension fired, 8% of late
+  finishers were very late, against 31% where it did not (p = 0.004). [verified] Those cycles
+  were selected by someone being late, so that contrast is not an effect. [inference] So at
+  site level the extension changed little where late crossing was already rare, and errors in
+  detection are a known cost. [inference] These are US actuated signals, not the British
+  variable all-red, and none counts collisions. [verified] Whether it reduces conflicts at the
+  end of a British crossing, and its collision effect, stay [open].
 properties:
   control_type: signal-phasing
   right_of_way: |
@@ -53,6 +68,8 @@ links:
   - target: ../design-parameter/carriageway-width.yml
     relationship: has-parameter
   - target: ../../catalog/dft-2019-traffic-signs-manual-chapter-6.md
+    relationship: cites
+  - target: ../../catalog/mead-2014-pedestrian-roadway-measures-review.md
     relationship: cites
   - target: ../control-scheme.ont.yml
     relationship: instance-of
