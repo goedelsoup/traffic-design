@@ -18,8 +18,20 @@ description: |
   Source: [Retting, Chapline and Williams](../../catalog/retting-chapline-williams-2002.md).
   That fits a Type II zone the interval cannot remove. [inference] PET between following
   vehicles falls to 0.8 s at the end of yellow. [verified] Source:
-  [Islam et al. 2023](../finding/islam-2023-pet-at-yellow-end.yml). No crash data separating
-  Type II-zone rear-end crashes from others has been read. [open]
+  [Islam et al. 2023](../finding/islam-2023-pet-at-yellow-end.yml).
+  British police records bound the share. Of 3,430 two-vehicle rear-ends on a signal
+  approach in 2021–2025, the struck lead vehicle was "slowing or stopping" in 774 (23%) and
+  "waiting to go ahead" in 1,553 (45%). [verified] Source:
+  [STATS19 rear-ends by junction control](../../catalog/dft-stats19-2021-2025-lane-change-collisions.md).
+  A Type II rear-end needs a lead that is braking, so at most about a quarter of signal
+  approach rear-ends can be of that kind; the rest struck a queue. [inference] Against give
+  way junctions the odds of a braking rather than a waiting lead are about halved, 0.46
+  (0.41–0.52), and they rise with the speed limit by about the same amount at both kinds of
+  junction: ratio 1.12 (0.86–1.44). [verified] So the records show no signal-specific excess
+  of braking-lead rear-ends of the kind a Type II zone would add. [inference] Braking-lead
+  rear-ends at signals are more often fatal or serious than queue ones, 1.59 (1.21–2.09).
+  [verified] The records do not code the signal aspect, so whether any of the 774 began at
+  yellow onset is still [open]. [verified]
 properties:
   pathway: |
     Yellow onset → each driver judges, from their own speed, distance, deceleration tolerance
@@ -42,6 +54,8 @@ links:
   - target: ../../catalog/retting-chapline-williams-2002.md
     relationship: cites
   - target: ../../catalog/islam-2023-signal-timing-near-misses.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-lane-change-collisions.md
     relationship: cites
   - target: ../mechanism.ont.yml
     relationship: instance-of
