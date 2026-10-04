@@ -66,7 +66,7 @@ Sorted by: kind, then alphabetically.
 | [public-transport-service-stoppage.yml](context/public-transport-service-stoppage.yml) | context | Public transport service stoppage (strike or shutdown) | 9 | 17v / 9i / 2o | 2v / 5i / 0o | 88 |
 | [ramadan-fasting-month.yml](context/ramadan-fasting-month.yml) | context | Ramadan fasting month | 6 | 8v / 6i / 1o | 0v / 2i / 0o | 49 |
 | [snow-and-ice-on-footways.yml](context/snow-and-ice-on-footways.yml) | context | Snow and ice on footways | 5 | 10v / 5i / 3o | 1v / 0i / 0o | 52 |
-| [traffic-signal-outage.yml](context/traffic-signal-outage.yml) | context | Traffic signal outage | 11 | 14v / 14i / 2o | 0v / 2i / 0o | 89 |
+| [traffic-signal-outage.yml](context/traffic-signal-outage.yml) | context | Traffic signal outage | 11 | 16v / 15i / 2o | 0v / 2i / 0o | 95 |
 | [wet-surface.yml](context/wet-surface.yml) | context | Wet riding surface | 5 | 11v / 5i / 3o | — | 54 |
 | [accessible-pedestrian-signal.yml](control-device/accessible-pedestrian-signal.yml) | control-device | Accessible pedestrian signal | 7 | 28v / 7i / 1o | 0v / 1i / 0o | 109 |
 | [advanced-stop-line-for-two-wheelers.yml](control-device/advanced-stop-line-for-two-wheelers.yml) | control-device | Advanced stop line for motorized two-wheelers | 6 | 8v / 6i / 3o | 0v / 1i / 0o | 57 |
