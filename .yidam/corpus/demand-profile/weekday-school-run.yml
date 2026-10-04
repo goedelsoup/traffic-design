@@ -45,7 +45,16 @@ description: |
   arrive by the bell and an afternoon of staggered leaving and clubs. [inference] These are
   crash times at patrol sites, not arrivals at a gate. They show where risk peaks, not the
   flow of children through each quarter hour, which stays [open]. The afternoon excess may reflect children leaving in looser groups than
-  they arrive, which no source here measures, so it is [open].
+  they arrive. [inference] Nationally, on weekdays outside August, 3,260 pedestrians aged
+  5–15 were hurt in the 08:00 hour and 4,607 in the 15:00 hour. [verified] In the afternoon a
+  hurt child was less often hurt alongside another child, 4.3% against 5.5%, odds ratio 0.77
+  (0.62–0.94) within the same age band. [verified] The afternoon excess was larger at ages
+  5–10, ×1.59, than at 11–15, ×1.34. [verified] Source:
+  [STATS19 child pedestrians in school-run hours](../../catalog/dft-stats19-2021-2025-child-pedestrians-school-hours.md).
+  Fewer children hurt together fits looser or smaller groups in the afternoon. [inference]
+  Being hurt together is a weak proxy for walking together, and adults are not recorded as
+  companions, so whether the groups are looser, smaller or simply without an adult is still
+  [open].
 properties:
   period: peak-hour
   arrival_pattern: pulsed
@@ -57,6 +66,8 @@ links:
   - target: ../road-user-type/cyclist.yml
     relationship: composed-of
   - target: ../../catalog/dft-nts-2025-school-trips.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-child-pedestrians-school-hours.md
     relationship: cites
   - target: ../../catalog/dft-stats19-2021-2025-school-crossing-patrol-sites.md
     relationship: cites
