@@ -133,6 +133,34 @@ Peak hour: 08:00 at 6 sensors, 12:00 at 12, 13:00 at 10, 17:00 at 29, 18:00 at 4
 location 1, the Bourke Street Mall sensor, comes out at 0.939 (0.92 in the 2025 extract over
 the whole year) and location 9, Southern Cross Station, at 0.844 (0.88 there).
 
+## Monday and Friday at the commuter sensors
+
+A later reading took the twelve sensors of the commuter direction check over August–October
+2025, complete days only, both directions summed, with Friday 26 September, a public
+holiday, removed. For each sensor the Monday mean and the Friday mean are given against the
+mean of Tuesday to Thursday: the whole day, the hour from 08:00 and the hour from 17:00.
+Each sensor had 12 or 13 Mondays and Fridays and 33–39 midweek days, except location 14
+(9, 7 and 25).
+
+| Location | Fri day | Fri 08:00 | Fri 17:00 | Mon day | Mon 08:00 | Mon 17:00 |
+|---|---:|---:|---:|---:|---:|---:|
+| 58 Bourke St - Spencer St (North) | 1.00 | 0.72 | 0.85 | 0.87 | 0.83 | 0.87 |
+| 24 Spencer St-Collins St (North) | 0.91 | 0.70 | 0.75 | 0.87 | 0.84 | 0.86 |
+| 23 Spencer St-Collins St (South) | 0.82 | 0.63 | 0.66 | 0.77 | 0.76 | 0.78 |
+| 9 Southern Cross Station | 0.65 | 0.55 | 0.47 | 0.79 | 0.73 | 0.87 |
+| 72 Flinders St- ACMI | 1.09 | 0.67 | 0.81 | 0.80 | 0.75 | 0.87 |
+| 84 Elizabeth St - Flinders St (East) | 1.05 | 0.78 | 0.93 | 0.92 | 0.85 | 0.92 |
+| 41 Flinders La-Swanston St (West) | 1.17 | 0.87 | 1.07 | 0.89 | 0.93 | 0.90 |
+| 5 Princes Bridge | 1.20 | 0.73 | 1.01 | 0.93 | 0.88 | 0.89 |
+| 14 Sandridge Bridge | 0.90 | 0.62 | 0.73 | 0.84 | 0.77 | 0.87 |
+| 47 Melbourne Central-Elizabeth St (East) | 1.10 | 0.76 | 0.96 | 0.91 | 0.79 | 0.91 |
+| 107 Royal Mint 280 William St | 1.04 | 0.85 | 1.03 | 0.92 | 0.93 | 0.89 |
+| 108 William St - Little Lonsdale St (West) | 0.81 | 0.73 | 0.66 | 0.88 | 0.87 | 0.96 |
+| Median | 1.02 | 0.73 | 0.83 | 0.88 | 0.83 | 0.88 |
+
+School-term weeks only, the medians were 1.02, 0.72, 0.82, 0.87, 0.85 and 0.88, and the
+Friday 08:00 range 0.54–0.87.
+
 ## Arrival and departure excess, largest
 
 | Location | 2025 arrival: GF / median / excess | 2025 departure excess | 2026 arrival: GF / median / excess | 2026 departure excess |

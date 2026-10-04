@@ -35,8 +35,17 @@ description: |
   leave, part-time work or a compressed week would leave the same mark. Without a count from
   before the pandemic, the dataset as read cannot tell them apart. [open]
   For a design check this means a footway or concourse by a commuter station should be sized
-  from a Tuesday-to-Thursday morning count. [inference] A count taken on a Friday or Monday
-  would understate it by roughly a quarter to two-fifths. [inference] The arrivals are taken
+  from a Tuesday-to-Thursday morning count. [inference] At twelve Melbourne sensors on the
+  walks from five stations in spring 2025, the Friday 08:00 hour was below midweek at every
+  one, by 13–45% (median 27%), and the Monday 08:00 hour by 7–27% (median 17%). Whole Friday
+  days were not lower (median 1.02), and were 9–20% higher at four riverside and
+  Flinders Street sensors. [verified] Source:
+  [Melbourne counts, every sensor](../../catalog/melbourne-pedestrian-counting-system-grand-final-all-sensors.md),
+  "Monday and Friday at the commuter sensors". So a Friday morning count understates the
+  midweek peak by about a quarter near most stations and by two-fifths only at the Southern
+  Cross extreme, and a Monday count by about a sixth. [inference] The Friday shape, with the
+  commute down and the day not, recurs across the city, which fits a commuting pattern
+  rather than anything about one station. [inference] The arrivals are taken
   as pulsed, released by train arrivals, but hourly counts cannot show the pulses, so the
   peak-15-minute or per-train surge is not known here. [open] The totals used above sum
   both directions, but the dataset also splits them. In autumn 2025, from Tuesday to Thursday,
@@ -65,6 +74,8 @@ links:
   - target: ../../catalog/liddle-2025-melbourne-footfall-pca.md
     relationship: cites
   - target: ../../catalog/melbourne-pedestrian-counting-system-2025.md
+    relationship: cites
+  - target: ../../catalog/melbourne-pedestrian-counting-system-grand-final-all-sensors.md
     relationship: cites
   - target: ../demand-profile.ont.yml
     relationship: instance-of
