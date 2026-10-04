@@ -48,6 +48,12 @@ sheets, converted from ODS by the reader.
 - **2021–2025 rows.** A later reading took all 168 hourly values for each year 2021–2025 from
   TRA0307 and from the TRA0308 "Cars and Taxis" rows, for the car-only comparison in
   [collisions per traffic by hour](dft-stats19-2021-2025-collisions-per-traffic-by-hour.md).
+- **The week's 168 values together.** A later reading averaged all 168 hourly values of each
+  year and series. TRA0307: 99.99 in 2019, 2024 and 2025. TRA0308 cars and taxis: 99.99,
+  100.00 and 100.00; light commercial vehicles 99.97 in each; heavy goods vehicles 99.94,
+  99.89 and 99.93. Day means of the 24 hours, cars and taxis 2025: Monday 99.5, Tuesday
+  101.9, Wednesday 102.1, Thursday 104.1, Friday 109.2, Saturday 96.6, Sunday 86.7; heavy
+  goods vehicles 2025: 116.5, 126.5, 124.7, 127.3, 118.5, 49.7 and 36.5.
 - **Notes.** Note 1: "Indices show average daily flow on each weekday, relative to the average
   daily flow over the whole year for that combination of vehicle type and road type." Note 3
   flags years "affected by the coronavirus (COVID-19) pandemic".
@@ -57,7 +63,9 @@ sheets, converted from ODS by the reader.
 - **The index base is not stated for hourly values.** Note 1 describes daily indices, but the
   tables are hourly. The 24 hourly values for each day average to 101.3 (Monday) to 110.2
   (Friday), 91.4 (Saturday) and 81.3 (Sunday) in 2025, so 100 appears to be the average hour of
-  the year. This is the reader's arithmetic and reading.
+  the year. This is the reader's arithmetic and reading. A later check found all 168 values of
+  a year average to 100 within rounding (99.89–100.00) in every series and year read, which
+  fits that reading closely; the workbook still does not state it.
 - **No counts and no counter numbers.** The workbooks give no sample of counters, sites or road
   types behind the indices, so absolute flows cannot be recovered.
 - **All roads pooled.** Motorways, A roads and minor roads are averaged together; a single
