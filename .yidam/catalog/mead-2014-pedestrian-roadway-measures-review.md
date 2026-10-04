@@ -74,9 +74,26 @@ footer, which matches the PDF page.
   actuated against 12% of 512 when not (0.000); among late finishers, very late 20% of 108
   with it installed against 30% of 105 without (0.122), and 8% of 48 when actuated against
   31% of 61 when not (0.004).
+- **Pedestrian overpasses and underpasses, §2.8, pp. 37–38** (read in a later pass). After
+  Moore and Older (1965), via Campbell et al. 2004: "about 95percent of pedestrians opt for
+  the overpass if R=1", R being overpass crossing time over street-level crossing time; "If
+  the overpass route takes 50 percent longer (R=1.5), almost no one uses it. For similar
+  values of R, the use of underpasses by pedestrians was not as high as for overpasses"
+  (p. 37). Tokyo, 1980, 31 sites with overpasses installed: pedestrian crossing crashes
+  "decreased substantially, although non-related accidents increased by 23 percent in the
+  200 m sections"; daytime crashes fell more than night-time (p. 37). Table 4 (p. 38),
+  before and after with an index of effectiveness: pedestrian crossing crashes 2.16 to 0.31
+  (0.144) in the 200 m sections and 1.81 to 0.16 (0.088) in the 100 m sections; other crashes
+  2.26 to 2.77 (1.23) and 1.65 to 1.87 (1.133); total 4.42 to 3.09 (0.699) and 3.46 to 2.03
+  (0.567). Under the ADA, gentler approach slopes helped wheelchair users, "but the resultant
+  lengthening of ramps has also been found to discourage use of the facilities" (p. 38).
 
 ## Defects
 
+- **Tokyo table arithmetic.** Table 4 (p. 38) prints the 100 m total index as 0.567, but
+  2.03 / 3.46 = 0.587; the other five indices match their rows. The table does not state the
+  unit of its before and after figures (per site, per year, or totals), and the Moore and
+  Older usage curve between R = 1 and 1.5 is not given.
 - **Second hand.** None of the primary studies was read. Chen et al. is in *Accident Analysis and
   Prevention* and Zegeer et al. in *Transportation Research Record* 847, both behind
   paywalls.
