@@ -73,6 +73,15 @@ and crash-data chapters were not read.
   (p. 72). "recumbent bicyclists had the lowest 85th percentile elapsed times and manual
   wheelchair users had the highest"; "the critical users for minimum green time would be
   hand cyclists, as they had the highest elapsed time of the vehicular-type devices" (p. 73).
+  A later reading took the remaining rows: manual wheelchair (N = 9) 8.1, 15.4, 22.8, 30.0;
+  "Pedestrian clearance" 10.0, 20.0, 30.0, 40.0, "calculated using a walking speed of a
+  constant 1.2 m/sec (4 ft/sec)" (pp. 72–73). "For pedestrian clearance intervals, manual
+  wheelchair users would be considered the critical users; compared to other users, manual
+  wheelchair users take the longest time to cover any given distance" (p. 73). The executive
+  summary: "The manual wheelchair users evaluated were able to cross intersections within the
+  time provided for an assumed 1.2 m/sec (4 ft/sec) walking speed", and a lower speed "should
+  be considered ... at crosswalks that are routinely used by slower pedestrians, including
+  those who use wheelchairs" (p. 6).
 - **Segways** (Table 22, p. 96; min–max, N = 4; read 2026-10-03): acceleration 0.29–0.36,
   0.49–0.98, 0.05–0.12 and 0.03–0.95 m/s² over the four bands; time to travel 12.2, 24.4, 36.6
   and 48.8 m 4.1–4.6, 6.6–7.8, 8.7–11.1 and 10.9–14.7 s. p. 97: "The highest acceleration
@@ -80,10 +89,18 @@ and crash-data chapters were not read.
 - **Speed** (Table 12, p. 74; active and in situ): bicycle N = 367, mean 17 km/h, SD 6, 15th
   11, 85th 22. Pedestrian N = 38, mean 7 km/h. Recumbent bicycle N = 24, mean 23, 85th 29.
   "the AASHTO value [30 km/h minimum design speed for shared use paths] is higher than the
-  speeds observed for most bicyclists" (p. 73).
+  speeds observed for most bicyclists" (p. 73). Manual wheelchair N = 6, mean 6 km/h, SD 2,
+  15th 5, 85th 8; power wheelchair N = 12, mean 9, SD 5, 15th 5, 85th 11; stroller N = 7,
+  mean 5, 15th 4, 85th 6; pedestrian SD 2, 15th 5, 85th 10. "The lowest mean speeds were
+  observed for strollers (5 km/h (3 mi/h)) and manual wheelchairs (6 km/h (4 mi/h))" (p. 74).
 - **Active against in situ** (Table 13, p. 75): bicycle active N = 114, mean 19 km/h; in situ
   N = 235, mean 16 km/h; significant at 0.05. "Active bicyclists traveled faster than in situ
-  bicyclists" (p. 74).
+  bicyclists" (p. 74). Manual wheelchair active N = 6, mean 6 km/h; in situ N = 6, mean
+  11 km/h; significant. Power wheelchair active 8 at 10 km/h, in situ 2 at 7, not
+  significant. "active kick scooters and manual wheelchairs traveled slower than their in
+  situ counterparts" (p. 74).
+- **Participants** (Table 6, p. 46; active only): manual wheelchair N = 7, 86% male, mean
+  age 46; power wheelchair N = 5 by gender, 6 by age, 80% male, mean age 48.
 - **Perception-reaction time** (Table 14, p. 76; active only): bicycle N = 130, mean 0.9 s,
   SD 0.7, 85th 1.3 s. Measured "from when the STOP sign was displayed to when the participant
   started braking"; "participants were told in advance that at some point along the course
@@ -95,6 +112,9 @@ and crash-data chapters were not read.
   4.8 m, 85th 7.0 m, friction factor 0.32; deceleration mean 2.3 m/s², 85th 3.3 m/s².
 
 **Defects noticed:**
+- Table 12 gives manual wheelchairs N = 6 with a mean of 6 km/h and says it includes active
+  and in situ participants, but Table 13 has 6 active at 6 km/h and 6 in situ at 11 km/h,
+  which would give N = 12 and a mean near 8.5. Which count Table 12 reflects is not stated.
 - Table 11's "AASHTO calculation" row gives 5.2 s for 12.2 m, but constant acceleration at
   0.5 m/s² from rest takes √(2 × 12.2 / 0.5) ≈ 7.0 s. The report gives no formula for the
   row, so how it was computed is unknown.
