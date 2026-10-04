@@ -78,6 +78,24 @@ Speed limit 30 mph 1,033, 20 mph 203. Urban 1,160. Daylight 1,153.
 
 Of the 55 killed, 42 were in two-vehicle collisions and 9 in one-vehicle collisions.
 
+## Severity by where the scooter was
+
+A later reading took riders (`casualty_class` 1) of a `vehicle_type` 22 vehicle and split them
+by that vehicle's `vehicle_location_restricted_lane`, 9 "Footway (pavement)" against 0 "On
+main carriageway (not in restricted lane)". "With a motor vehicle" means another vehicle in
+the collision of a type other than 1 "Pedal cycle" or 22; "alone" means no other vehicle.
+KSI is `casualty_severity` 1 or 2.
+
+| Riders | Footway: KSI / hurt (killed) | Carriageway: KSI / hurt (killed) |
+|---|---:|---:|
+| All | 44 / 204 (7) | 304 / 1,047 (45) |
+| With a motor vehicle | 25 / 146 (4) | 271 / 977 (40) |
+| Alone | 16 / 48 (3) | 32 / 65 (5) |
+
+With a motor vehicle, footway against carriageway, the KSI odds ratio is 0.54 (0.34–0.85)
+crude (Woolf interval) and 0.55 (0.35–0.86) Mantel–Haenszel over speed limit × daylight or
+not, with Robins–Breslow–Greenland intervals. The reader computed both.
+
 ## Pedestrians hurt by a mobility scooter
 
 251 pedestrian casualties were joined to a mobility scooter as the vehicle involved. 183 were

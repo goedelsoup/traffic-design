@@ -31,9 +31,15 @@ description: |
 
   **Limits.** Nothing counts scooters, trips or distance, so these are counts, not risks.
   [verified] Source: the catalog entry's defects. Falls with no other party, and footway
-  collisions nobody reported, are unlikely to be recorded. [inference] Whether a rider is
-  safer on the footway or the carriageway, and how kerb and crossing design bear on it, is
-  [open] in this corpus.
+  collisions nobody reported, are unlikely to be recorded. [inference]
+  Severity, at least, differs by where the scooter was. Of riders hurt in a collision with a
+  motor vehicle, 25 of 146 on the footway were killed or seriously injured, against 271 of 977
+  on the main carriageway: an odds ratio of 0.55 (0.35–0.86) holding speed limit and daylight.
+  [verified] Source: the catalog entry's section on where the scooter was. So when a rider is
+  hit, being on the footway goes with less serious injury, plausibly because a vehicle meeting
+  them there is moving slowly, as out of a driveway. [inference] Whether a rider is
+  hit less often on the footway or the carriageway, and how kerb and crossing design bear on
+  it, is still [open], since nothing counts their trips.
 properties:
   protection: unprotected
 links:
