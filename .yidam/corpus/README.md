@@ -348,7 +348,7 @@ Sorted by: kind, then alphabetically.
 | [cyclist-bus-passenger-conflict-at-floating-bus-stop.yml](interaction/cyclist-bus-passenger-conflict-at-floating-bus-stop.yml) | interaction | Cyclist–bus passenger conflict at a floating bus stop | 9 | 10v / 4i / 1o | — | 61 |
 | [cyclist-overtaking-pedestrian-in-shared-space.yml](interaction/cyclist-overtaking-pedestrian-in-shared-space.yml) | interaction | Cyclist coming up behind a pedestrian in a shared space | 7 | 13v / 8i / 2o | 2v / 3i / 0o | 70 |
 | [cyclist-pedestrian-zebra-conflict.yml](interaction/cyclist-pedestrian-zebra-conflict.yml) | interaction | Cyclist–pedestrian conflict at a zebra crossing | 7 | 7v / 9i / 2o | — | 59 |
-| [door-opening-into-cyclist.yml](interaction/door-opening-into-cyclist.yml) | interaction | Vehicle door opening into a cyclist's path | 11 | 18v / 10i / 2o | 1v / 2i / 0o | 88 |
+| [door-opening-into-cyclist.yml](interaction/door-opening-into-cyclist.yml) | interaction | Vehicle door opening into a cyclist's path | 12 | 21v / 11i / 2o | 1v / 2i / 0o | 101 |
 | [e-scooter-pedestrian-sidewalk-passing.yml](interaction/e-scooter-pedestrian-sidewalk-passing.yml) | interaction | E-scooter passing a pedestrian on a footway | 2 | 11v / 5i / 2o | — | 42 |
 | [emergency-vehicle-right-of-way-conflict.yml](interaction/emergency-vehicle-right-of-way-conflict.yml) | interaction | Emergency vehicle right-of-way conflict | 10 | 8v / 5i / 1o | 0v / 2i / 0o | 61 |
 | [entry-circulating-merge-conflict.yml](interaction/entry-circulating-merge-conflict.yml) | interaction | Entry–circulating merge conflict | 7 | 11v / 5i / 1o | — | 53 |

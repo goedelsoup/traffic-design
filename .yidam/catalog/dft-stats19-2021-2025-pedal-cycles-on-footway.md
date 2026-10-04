@@ -107,6 +107,32 @@ odds of a low-speed manoeuvre (codes 3–10 except going ahead: waiting, slowing
 turning) rather than going ahead, 70 and over against 25–59, 0.96 (0.61–1.52); 60–69, 0.94
 (0.65–1.35).
 
+## Doored in a cycle lane
+
+A later reading took every pedal cycle with a known `hit_object_in_carriageway` (codes 99
+"unknown (self reported)" and -1 dropped), coded 8 "Open door of vehicle" or not, by its
+`vehicle_location_restricted_lane`. Hence 59,152 main-carriageway cycles here against
+59,509 above.
+
+| Location | Cycles | Hit an open door | Share |
+|---|---:|---:|---:|
+| Main carriageway (0) | 59,152 | 521 | 0.88% |
+| Cycle lane on main carriageway (4) | 3,260 | 53 | 1.63% |
+| Cycleway or shared use footway (5) | 1,199 | 7 | 0.58% |
+| Bus lane (2) | 538 | 12 | 2.23% |
+| Footway (9) | 3,000 | 9 | 0.30% |
+| Unknown, self reported (99) | 380 | 201 | 52.9% |
+
+Computed here (Woolf intervals; Mantel–Haenszel across speed limit by urban or rural by at a
+junction or not), odds of a door strike, cycle lane against main carriageway: crude 1.86
+(1.40–2.47), adjusted 1.59 (1.19–2.11). Not at or within 20 m of a junction, 29 of 835
+(3.47%) against 309 of 23,911 (1.29%), 2.75 (1.87–4.05); at a junction 0.99% against 0.60%,
+1.65 (1.08–2.52). Urban 30 mph, 33 of 1,726 (1.91%) against 209 of 31,830 (0.66%), 2.95
+(2.04–4.27); urban 20 mph, 17 of 1,236 (1.38%) against 284 of 13,154 (2.16%), 0.63
+(0.39–1.03). Doored riders killed or seriously injured: 18 of 53 (34.0%) in a cycle lane,
+142 of 516 (27.5%) on the main carriageway. Cycle-lane cycles by year, 2021 to 2025: 626,
+686, 638, 710, 921.
+
 ## Defects noticed
 
 - **No exposure.** Nothing records how much cycling happens on footways, so these are crash
@@ -125,3 +151,8 @@ turning) rather than going ahead, 70 and over against 25–59, 0.96 (0.61–1.52
   of different ages reach the record is not the same.
 - **Footway cycling unreported.** A footway rider who hits a pedestrian without injury, or who
   falls alone, is outside the data.
+- **Door strikes hide in the unknown location.** Of 380 cycles with location 99 and a known
+  object, 201 hit an open door; whether those riders were in a lane is not recorded. A
+  location of 99 with a known object is itself odd, and the guide does not explain it.
+- **No parking or lane geometry.** The record does not say whether a cycle lane ran beside
+  parked cars, or how wide it was.
