@@ -522,7 +522,7 @@ Sorted by: kind, then alphabetically.
 | [snowy-commuter-footway.yml](scenario/snowy-commuter-footway.yml) | scenario | A city-centre footway through a Nordic winter | 6 | 14v / 10i / 2o | — | 66 |
 | [station-platform-evacuation.yml](scenario/station-platform-evacuation.yml) | scenario | Station platform evacuation | 9 | 2v / 9i / 1o | — | 57 |
 | [three-to-one-work-zone-closure-with-many-trucks.yml](scenario/three-to-one-work-zone-closure-with-many-trucks.yml) | scenario | Freeway work zone closing three lanes to one, with 30% trucks, under late merge signing | 10 | 8v / 12i / 2o | 1v / 3i / 0o | 85 |
-| [tractor-turning-off-as-a-motorcyclist-overtakes-its-queue.yml](scenario/tractor-turning-off-as-a-motorcyclist-overtakes-its-queue.yml) | scenario | Tractor turning off a 60 mph rural road as a motorcyclist overtakes its queue | 9 | 9v / 13i / 2o | 0v / 1i / 0o | 75 |
+| [tractor-turning-off-as-a-motorcyclist-overtakes-its-queue.yml](scenario/tractor-turning-off-as-a-motorcyclist-overtakes-its-queue.yml) | scenario | Tractor turning off a 60 mph rural road as a motorcyclist overtakes its queue | 9 | 10v / 15i / 2o | 0v / 1i / 0o | 82 |
 | [zebra-crossing-on-a-lit-street-after-dark.yml](scenario/zebra-crossing-on-a-lit-street-after-dark.yml) | scenario | Zebra crossing on a lit 20 or 30 mph street, after dark | 9 | 9v / 10i / 1o | — | 70 |
 | [agricultural-vehicle.yml](vehicle-type/agricultural-vehicle.yml) | vehicle-type | Agricultural vehicle (tractor and farm machinery on the public road) | 9 | 13v / 11i / 2o | — | 69 |
 | [automated-driving-system-vehicle.yml](vehicle-type/automated-driving-system-vehicle.yml) | vehicle-type | Automated driving system vehicle | 5 | 8v / 6i / 1o | 0v / 2i / 0o | 44 |
