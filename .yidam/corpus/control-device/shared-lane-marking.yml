@@ -90,9 +90,18 @@ description: |
   The before counts were in July and August and the after counts in term time, near a
   university, so the riders may not be the same population. [inference] That is the opposite
   of the Santa Ana result, where sidewalk riding rose. [inference] Neither study had a
-  control street. [verified] Which of the two describes a new installation is [open]. Steep
-  grade looks like a factor: uphill riders, slow beside fast traffic, stayed on the sidewalk.
-  [inference]
+  control street. [verified] Steep grade looks like a factor: uphill riders, slow beside fast
+  traffic, stayed on the sidewalk. [inference]
+  Two earlier before-after studies, as the FHWA report summarises them, side with Chapel Hill.
+  In San Francisco both marking designs were followed by "25 to 35 percent fewer sidewalk
+  riders", though "Some potential confounding treatments were removed" at two sites
+  beforehand. In Gainesville, "sidewalk riding decreased", and riders in the street going
+  the correct way rose from 39% to 45%. [verified] Source:
+  [FHWA-HRT-10-041](../../catalog/fhwa-hrt-10-041.md) pp. 3, 7–8. The primary reports were not
+  read. [verified] So three of four uncontrolled before-after evaluations saw sidewalk riding
+  fall, and Santa Ana, the only one to see it rise, is also the one whose follow-ups fell in
+  winter. [inference] A fall is the likelier description of a new installation, but with no
+  controlled study the size of any effect is [open].
 
   No study read here counts crashes on marked streets, so the crash effect is [open]. The
   Cambridge marking was 10 ft from the curb, not the manual's 11 ft. [verified] Source:
