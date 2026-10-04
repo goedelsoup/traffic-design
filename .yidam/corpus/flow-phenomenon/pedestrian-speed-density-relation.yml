@@ -49,8 +49,17 @@ description: |
   Supplement §C. Weidmann's curve with the paper's parameters gives about 1.3 m/s there.
   [inference] So under a [mass public event](../context/mass-public-event.yml) the
   diagram is an upper bound on speed, not a prediction of it, and a capacity read from it
-  overstates what the space delivers. [inference] How far below the bound such a crowd
-  sits, as a function of its mix of walkers and standers, is [open].
+  overstates what the space delivers. [inference] One held figure sizes the effect of
+  standers. For underpasses, an East German source gives a design flow of 0.28 persons per
+  metre per second and an upper limit of 0.42; with shop windows these fall to about 0.19
+  and 0.29, because people stand at the windows and cross the main stream. [verified]
+  Source: [Weidmann 1993](../../catalog/weidmann-1993-transporttechnik-der-fussganger.md)
+  p. 84 (translated). That is about 31% less in both cases. [inference] The same review
+  takes 0.50–0.90 m off a shopping street's usable width for window-gazers. [verified]
+  Source: p. 61. So standers can cost about a third of a passage's flow, either as lost
+  width or as lower flow per metre. [inference] How far below the bound a crowd sits as a
+  continuous function of its share of standers is still [open]: the held values are design
+  figures for one kind of facility, with no stander counts behind them. [verified]
   Width scales out, location does not. In laboratory corridors 1.8, 2.4 and 3.0 m wide, the
   diagrams "agree well", so specific flow behaved as independent of width below about 3.5
   persons/m². [verified] Source:
