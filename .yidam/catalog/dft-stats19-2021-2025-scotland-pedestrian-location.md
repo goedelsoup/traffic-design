@@ -22,7 +22,7 @@ last 5 years; the same release as
 [midblock crossings by pedestrian location](dft-stats19-2021-2025-midblock-crossing-pedestrian-location.md).
 
 **What was read:** every collision row's `police_force` and every pedestrian casualty row's
-`collision_year`, `pedestrian_location` and `pedestrian_movement`. Pedestrians are casualty
+`collision_year`, later `date`, `pedestrian_location` and `pedestrian_movement`. Pedestrians are casualty
 class 3. Counts are by this catalog's own tally.
 
 Code labels, from the data guide, sheet 1:
@@ -45,6 +45,23 @@ Code labels, from the data guide, sheet 1:
 | Unknown or other (10) | 124 (4.7%) | 149 (8.4%) | 5,320 (10.4%) | 3,423 (9.4%) |
 
 Scotland by year, location 9: 82, 100, 79, 83, 77; location 10: 39, 31, 54, 57, 92.
+
+## Scotland against England, before and after
+
+A later reading (2026-10-03) set aside casualties with location 10, −1 or 99 and compared
+shares among the rest; the reader's odds ratios, after against before, Woolf intervals, and
+the ratio of the two (Scotland over England):
+
+| Location | Scotland after / before | England after / before | Ratio |
+|---|---|---|---|
+| In carriageway, not crossing (9) | 160 / 1,615 against 261 / 2,501; 0.94 (0.77–1.16) | 3,564 / 32,998 against 5,296 / 45,647; 0.92 (0.88–0.97) | 1.02 (0.83–1.27) |
+| On footway or verge (6) | 188 against 284; 1.03 (0.85–1.25) | 4,944 against 6,515; 1.06 (1.02–1.10) | 0.97 (0.80–1.19) |
+| Masked (movement 2, 4) | 205 against 335; 0.94 (0.78–1.13) | 2,474 against 3,912; 0.86 (0.82–0.91) | 1.09 (0.90–1.32) |
+
+Moving 11–31 December 2023 out of the before period (by `date`) gives 1.00 (0.81–1.24),
+0.98 (0.80–1.20) and 1.08 (0.89–1.31). As counts, location 9 averaged 87 a year in Scotland
+before and 80 after, against 1,765 and 1,782 in England: a ratio of rates of 0.91, with a
+Poisson interval of about 0.75–1.11 by the reader.
 
 ## Defects
 
