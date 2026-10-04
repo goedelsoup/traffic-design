@@ -24,9 +24,16 @@ description: |
   [high-street footfall](../demand-profile/high-street-retail-footfall.yml). So a crossing
   timed for the weekday car peaks can meet its heaviest pedestrian load and a near-peak car
   load together on Saturday. [inference]
-  The indices are national averages over all road types, and the base appears to be the
-  average hour of the year. [inference] What the profile looks like on a single urban street,
-  and in counts per hour, is [open].
+  The indices are national averages over all road types. All 168 hourly values of a year
+  average to 100 within rounding, in 2019, 2024 and 2025 and for every vehicle class.
+  [verified] Source: TRA0307, TRA0308, averaged here. So 100 is the average hour of the week
+  across the year, and an hour's share of annual average daily traffic is its index ÷ 2,400.
+  [inference] On that reading the Saturday 12:00–13:00 hour carries about 7.8% of a road's
+  annual average daily traffic, and the Tuesday 16:00–17:00 hour 8.7%; for cars alone the
+  Saturday hour is 8.3%. [inference] A street with 10,000 vehicles a day would then carry
+  about 780 an hour at Saturday midday, if it shares the national shape. [inference] Whether
+  a single urban street does share it, and so its Saturday counts per hour, is still [open]:
+  no street-level hourly counts are held. [verified]
 properties:
   period: peak-hour
 links:
