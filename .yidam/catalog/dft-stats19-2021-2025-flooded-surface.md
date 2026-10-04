@@ -63,6 +63,37 @@ of 40,022 (32.9%); dry 33,334 of 104,114 (32.0%).
 Flood collisions by year, 2021 to 2025: 135, 131, 179, 192, 151. By month they ranged from 24
 (April) to 136 (December).
 
+## Wet with and without rain
+
+A later reading split the wet-or-damp surface (`road_surface_conditions` 2) by
+`weather_conditions`: 1 "Fine no high winds" and 2 "Raining no high winds", against a dry
+surface in fine weather. Skidding is `skidding_and_overturning` 1 or 2, with codes 9 and −1
+dropped, so the shares run slightly above the table above. Mantel–Haenszel odds ratios
+(OR) are stratified by urban or rural area × speed limit × daylight (light code 1) against
+darkness (codes 4–7).
+
+| 2021–2025 vehicles | Skidded | Share |
+|---|---:|---:|
+| Dry, fine | 38,037 of 597,540 | 6.37% |
+| Wet, fine | 9,962 of 90,155 | 11.05% |
+| Wet, raining | 10,682 of 88,144 | 12.12% |
+| Dry, raining | 136 of 2,053 | 6.62% |
+
+- **Odds ratios, all vehicles.** Wet and fine against dry and fine: crude 1.83 (1.79–1.87),
+  MH 1.54 (1.50–1.57). Wet and raining against dry and fine: crude 2.03 (1.98–2.08), MH 1.83
+  (1.78–1.87). Wet and raining against wet and fine: crude 1.11 (1.08–1.14), MH 1.20
+  (1.16–1.23).
+- **Cars only** (`vehicle_type` 9). MH 1.60 (1.56–1.65), 2.00 (1.95–2.06) and 1.26
+  (1.21–1.30) for the same three comparisons.
+- **By light, rain on a wet road against no rain.** Daylight 11.9% against 10.7%, OR 1.13
+  (1.09–1.18); darkness 12.4% against 11.5%, OR 1.08 (1.03–1.13).
+- **Left the carriageway** (`vehicle_leaving_carriageway` other than 0, 9, −1). Wet and fine
+  against dry and fine MH 1.24 (1.21–1.27); rain on a wet road against no rain MH 1.04
+  (1.01–1.07).
+- **Collisions.** Dry and fine 354,164, killed or seriously injured (KSI) 24.6%, one vehicle
+  27.6%. Wet and fine 52,297, KSI 26.6%, one vehicle 32.3%. Wet and raining 53,468, KSI
+  24.1%, one vehicle 33.0%. Other weather codes on a wet surface hold 14,807 collisions.
+
 ## Defects noticed
 
 - **No exposure.** No count of vehicle-kilometres driven on flooded roads, so the table
@@ -72,3 +103,6 @@ Flood collisions by year, 2021 to 2025: 135, 131, 179, 192, 151. By month they r
 - **One value per collision.** The guide gives one surface code per collision; how it is
   judged is not stated, and a road that had drained by the time it was judged could be coded
   wet.
+- **"Fine" on a wet road.** A wet surface in fine weather may be a road still wet after rain
+  had stopped, so falling rain shortly before the collision is not ruled out; weather and
+  surface are each one code per collision, recorded by the reporting officer.
