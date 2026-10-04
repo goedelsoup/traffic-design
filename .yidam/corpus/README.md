@@ -215,7 +215,7 @@ Sorted by: kind, then alphabetically.
 | [one-way-street.yml](facility/one-way-street.yml) | facility | Urban one-way street | 9 | 14v / 19i / 3o | 0v / 4i / 0o | 95 |
 | [pedestrian-footbridge.yml](facility/pedestrian-footbridge.yml) | facility | Pedestrian footbridge | 9 | 21v / 14i / 2o | 0v / 2i / 0o | 105 |
 | [railway-level-crossing.yml](facility/railway-level-crossing.yml) | facility | Railway level crossing | 4 | 13v / 8i / 1o | 0v / 1i / 0o | 56 |
-| [residential-street.yml](facility/residential-street.yml) | facility | Residential street | 9 | 13v / 8i / 2o | 1v / 4i / 1o | 76 |
+| [residential-street.yml](facility/residential-street.yml) | facility | Residential street | 9 | 15v / 10i / 2o | 1v / 4i / 1o | 84 |
 | [school-street.yml](facility/school-street.yml) | facility | School street (timed motor-vehicle restriction outside a school) | 6 | 16v / 7i / 1o | 0v / 1i / 0o | 69 |
 | [shared-space-street.yml](facility/shared-space-street.yml) | facility | Shared-space street | 6 | 11v / 6i / 1o | 2v / 1i / 0o | 61 |
 | [signal-controlled-midblock-crossing.yml](facility/signal-controlled-midblock-crossing.yml) | facility | Signal-controlled midblock crossing | 12 | 16v / 9i / 2o | — | 90 |
