@@ -28,8 +28,17 @@ description: |
   [inference] Source: same catalog entry. Most one-way streets in this data are in
   London. [inference] Dense, slow, walking-heavy places would give the same mix
   whatever the direction of traffic. [inference] The data hold no traffic or street length,
-  so no risk can be computed. [verified] Source: the catalog entry's defects. Whether making a
-  street one-way changes its injuries, for better or worse, is [open] in this corpus.
+  so no risk can be computed. [verified] Source: the catalog entry's defects. Part of the mix
+  can be held fixed. Within the same speed limit, police force, junction or not, police
+  attendance, age band and daylight, a pedestrian hurt on a one-way street was still less
+  often killed, odds ratio 0.61 (0.41–0.89), or killed or seriously hurt, 0.84 (0.78–0.91).
+  [verified] Within London the serious-injury gap all but goes, 0.95 (0.86–1.06); outside
+  it, 0.74 (0.66–0.82). [verified] Source: the catalog entry, "Pedestrian severity,
+  stratified". So the lower severity is not only London and 20 mph limits, and most of what
+  is left lies outside London. [inference] Traffic, vehicle speeds and street width are not
+  recorded, and these are severities among the injured, not before-and-after counts.
+  [verified] Whether making a street one-way changes its injuries, for better or worse, is
+  still [open] in this corpus.
 
   **Speeding.** In October 2023 GPS data from goods vehicles in 13 British city regions,
   "Dual-directional roads are linked to lower speeding rates and fewer speeding incidents".

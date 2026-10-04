@@ -76,6 +76,29 @@ By year, 2021 to 2025, one-way street collisions numbered 2,245, 2,313, 2,164, 2
 
 Cyclist casualties killed / serious: one-way street 5 / 520, single carriageway 162 / 11,108.
 
+## Pedestrian severity, stratified
+
+A later reading added `police_force`, `junction_detail`,
+`did_police_officer_attend_scene_of_accident`, `light_conditions`, `age_of_casualty`,
+`casualty_injury_based` and `casualty_adjusted_severity_serious`. The reader's
+Mantel–Haenszel odds ratios, one-way street against single carriageway, urban pedestrian
+casualties (3,937 against 66,407), with Robins–Breslow–Greenland intervals. "London" is
+police forces 1 and 48; "junction" is `junction_detail` 0 against all others; "attended"
+is code 1 against all others; age bands are under 16, 16–64, 65 and over and unknown.
+
+| Strata | Killed | Killed or seriously injured |
+|---|---|---|
+| None (crude) | 0.51 (0.35–0.74) | 0.78 (0.72–0.84) |
+| Speed limit | 0.60 (0.42–0.88) | 0.81 (0.75–0.87) |
+| Limit × London × junction × attended | 0.66 (0.45–0.96) | 0.84 (0.78–0.91) |
+| Limit × force × junction × attended × age band × daylight | 0.61 (0.41–0.89) | 0.84 (0.78–0.91) |
+| Limit × injury-based reporting × London × junction × attended | — | 0.86 (0.80–0.93) |
+| London only: limit × junction × attended | 0.65 (0.37–1.16) | 0.95 (0.86–1.06) |
+| Outside London: limit × junction × attended | 0.66 (0.40–1.09) | 0.74 (0.66–0.82) |
+
+Adjusted-severity shares (killed plus the summed adjusted probability of serious): London
+25.5% on one-way streets against 27.4%; outside London 27.8% against 32.4%.
+
 ## Defects noticed
 
 - **No exposure.** No length of one-way street and no traffic on it. These compare crash
