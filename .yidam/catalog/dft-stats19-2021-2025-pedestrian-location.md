@@ -84,6 +84,37 @@ Every row of the three files; the 2024 code list and the 2011-to-2024 conversion
   | Not at or within 20 m of a junction | 54/4,242, 1.27% | 35/1,441, 2.43% | 183/11,446, 1.60% |
   | At a junction | 88/5,596, 1.57% | 45/2,193, 2.05% | 163/12,608, 1.29% |
 
+## Killed or seriously injured, and police attendance, aged 0–69 at 30 mph
+
+A later reading took the same pedestrians aged 0–69 at 30 mph and added `casualty_severity`
+(1 "Fatal", 2 "Serious"; killed or seriously injured, KSI, is 1 or 2) and the collision's
+`did_police_officer_attend_scene_of_accident`: 1 "Yes"; 2 "No"; 3 "No - accident was reported
+using a self completion  form (self rep only)" (data guide, sheet 1; double space in the
+guide). `police_force` 1 "Metropolitan Police".
+
+| Aged 0–69, 30 mph | 1 on crossing | 4 within 50 m | 5 elsewhere |
+|---|---|---|---|
+| All: KSI / casualties (killed) | 2,546/9,040, 28.2% (73) | 1,083/3,146, 34.4% (50) | 6,304/20,812, 30.3% (169) |
+| Officer attended (1) | 2,032/5,743 (71 killed) | 917/2,431 (50 killed) | 5,040/14,136 (163 killed) |
+| Not attended (2) | 251/1,466 | 88/392 | 799/3,938 |
+| Self-reported (3) | 263/1,831 | 78/323 | 465/2,738 |
+
+An officer attended for 77% of the band's casualties against 64% of those on a crossing.
+Every death within 50 m was in an attended collision.
+
+The reader computed odds ratios, code 4 against the others, Woolf intervals for crude ones and
+Mantel–Haenszel with Robins–Breslow–Greenland 95% intervals over the three attendance codes:
+- KSI, crude: against code 1 1.34 (1.23–1.46); against code 5 1.21 (1.12–1.31).
+- KSI, by attendance: against code 1 1.19 (1.09–1.30); against code 5 1.13 (1.04–1.22).
+- Killed, crude: against code 1 1.98 (1.38–2.85); against code 5 1.97 (1.44–2.71).
+- Killed, by attendance: against code 1 1.64 (1.14–2.36); against code 5 1.76 (1.28–2.42).
+- Attended only, against code 1: KSI 1.11 (1.00–1.22); killed 1.68 (1.16–2.42).
+
+KSI share, code 4 against code 1, by other splits: Metropolitan Police 28.4% against 23.3%,
+other forces 35.8% against 29.7%; 2021–2023 33.4% against 28.0%, 2024–2025 36.2% against
+28.5%. At 20 mph, all ages: 439/1,338 (32.8%) against 969/3,970 (24.4%), odds ratio 1.51
+(1.32–1.73).
+
 ## Defects noticed
 
 - **Roundabouts were folded into "not at junction".** The conversion sheet maps the historic

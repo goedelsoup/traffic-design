@@ -37,8 +37,16 @@ description: |
   roads (2.34% against 2.25%). [verified] For under-70s, z is about 3.8 against crossings
   and 4.3 against elsewhere. [inference] So age, darkness, vehicle type and masking do not
   account for it. A younger pedestrian crossing near, but not on, a facility is the case
-  that is more often fatal. [inference] Whether that is speed, an unexpected crossing
-  point, or how officers code the band is not shown, and it rests on 80 deaths. [open]
+  that is more often fatal. [inference]
+  The excess does not rest on deaths alone. Among those under 70 at 30 mph, 34.4% of 3,146
+  hurt within 50 m were killed or seriously injured, against 28.2% on crossings and 30.3%
+  elsewhere. [verified] An officer attended 77% of the band's collisions against 64% of those
+  on crossings, and attended collisions are more often serious. Holding attendance, the odds
+  ratio for serious or fatal injury is 1.19 (1.09–1.30) against crossings and 1.13
+  (1.04–1.22) against elsewhere; for death, 1.64 (1.14–2.36) and 1.76 (1.28–2.42).
+  [verified] Source: the catalog entry's attendance section. So part of the serious-injury
+  gap is which collisions an officer saw, but a gap remains, and the death gap barely moves.
+  [inference] Whether the rest is speed or an unexpected crossing point is not shown. [open]
   The Louisiana arterial models found midblock crossing raised the fatal-or-severe
   share. [verified] Source:
   [Hossain et al. 2025](../../catalog/hossain-2025-arterial-pedestrian-crash-severity.md)
