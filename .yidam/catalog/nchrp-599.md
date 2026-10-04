@@ -95,6 +95,28 @@ DOI is from Crossref. Pages below are printed page numbers.
   factor of 1.00", lower only for "sporting events or tourist routes". A 1997 Florida study put
   the factor at 0.85 to 1.0, and the HCM 2000 uses 0.85 where "a significant portion of the
   driver population consists of recreational drivers".
+- **Driver population, the chapter** (pp. 62–65, PDF 68–71), read in a later pass. The HCM
+  quoted on p. 62: "whereas data are sparse and reported results vary substantially,
+  significantly lower capacities have been reported on weekends, particularly in recreational
+  areas". Footnote 1 (p. 62), repeated as default guidance (p. 65): "Tourist routes refer to
+  roads used primarily by infrequent visitors, such as freeways leading to some of the western
+  National Parks. The term does not include freeways to or in resort areas where most drivers
+  are regular users of the road." Al-Kaisy and Hall (2001), at a construction zone: "the a.m.
+  peak period has 7% more capacity than the p.m. peak period and 15% more capacity than the
+  weekend peak period" (p. 63). Table 31 (p. 63), mean capacity AM / PM pcphpl over 11 days:
+  1982/1829, 2064/1952, 2057/1937, 1866/1775, 2066/1856, 1723/1634, 1961/1773, 1926/1824,
+  2001/1809, 2022/1811, 1970/1906; mean 1967/1828, ratio 0.929, daily ratios 0.895 to 0.967.
+  The reader's t interval on the 11 daily ratios is 0.912–0.946. Lu et al. (1997, Orlando)
+  is set aside because it "does not address capacity" (p. 63). The local method (pp. 63–65):
+  measure queue discharge at a bottleneck with a queue upstream and free flow downstream, in
+  the weekday a.m. peak ("from 5 a.m. to 8 a.m. consists of almost entirely commuters", p.
+  64) and at the time of interest, and take the ratio; "one can also use different times of
+  year (as Lu et al. did)" (p. 65).
+- **Driver-population discrepancies.** Table 31's printed ratios differ from the ratios of its
+  printed capacities by up to 0.001 (e.g. day 11, 1906/1970 = 0.968 against 0.967), probably
+  from unrounded capacities. The weekend 15% is stated in the text but no weekend rows are
+  printed. Pp. 7 and 26 attribute the 0.85–1.0 range to the Florida study, while p. 63 says
+  that study does not address capacity.
 
 - **Base saturation flow** (pp. 24, 51–53; summary pp. 7–8), read in a later pass. Sources:
   "NCHRP Project 3-72 research; FDOT research; field measurements in Tucson, Arizona; five
