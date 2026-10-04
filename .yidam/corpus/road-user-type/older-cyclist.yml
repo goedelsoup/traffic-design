@@ -31,7 +31,17 @@ description: |
   [Alizadehsaravi & Moore 2023](../../catalog/alizadehsaravi-2023-bicycle-balance-assist.md)
   Tables 1 and 3, Limitations. The groups rode on different surfaces, so the age gap is not
   clean. [verified] See [low-speed bicycle balance](../human-factor/low-speed-bicycle-balance.yml).
-  Whether this explains any share of older riders' crashes is [open].
+  British police records show where such falls would sit. Of injured riders aged 70 and over
+  in 2021–2025, 8.4% were hurt with no other vehicle and no pedestrian involved, against
+  3.8% at 25–59; odds ratio 1.87 (1.60–2.19) after area and speed limit. [verified] A
+  quarter of the older riders killed, 25 of 102, died alone, against 22 of 221. [verified]
+  Source: [STATS19 cyclists by age](../../catalog/dft-stats19-2021-2025-pedal-cycles-on-footway.md).
+  But the lone older riders were not more often at low speed: moving off, slowing, waiting or
+  turning, rather than going ahead, odds ratio 0.96 (0.61–1.52). [verified] So the excess of
+  lone crashes is not concentrated in the low-speed manoeuvres where balance would bite
+  hardest. [inference] It may still come from balance while going ahead, from fragility, or
+  from which falls get reported: younger lone riders are far more often self-reported.
+  [verified] How large a share low-speed balance explains is still [open]. [verified]
 properties:
   protection: unprotected
 links:
@@ -52,5 +62,7 @@ links:
     relationship: cites
   - target: ../human-factor/low-speed-bicycle-balance.yml
     relationship: related-to
+  - target: ../../catalog/dft-stats19-2021-2025-pedal-cycles-on-footway.md
+    relationship: cites
   - target: ../road-user-type.ont.yml
     relationship: instance-of
