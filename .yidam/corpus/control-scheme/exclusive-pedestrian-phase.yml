@@ -69,9 +69,17 @@ description: |
     conflicts but more pedestrians crossing on red. [verified] Source: pp. 73–74.
   So an exclusive phase roughly halves pedestrian crashes where pedestrian flows are heavy,
   mostly by removing the turning conflict. [inference] That fits the turning-crash figures.
-  [inference] Whether the diagonal adds anything is [open]. The review does not say whether
-  the New York sites had diagonals. [verified] Its effect on crashes between vehicles is not
-  given either. [open]
+  [inference] Zegeer's exclusive class counts the scramble or "Barnes Dance" as a variation
+  of exclusive timing, without saying how many of its 109 sites had one. [verified] Source:
+  p. 63. The review does not say whether the New York sites had diagonals. [verified] So both
+  estimates pool diagonal and non-diagonal designs, and neither can separate the diagonal.
+  [inference] Whether the diagonal adds anything is still [open]. On crashes between vehicles
+  one study bears. Across 320 Israeli signalised intersections, with 5,132 vehicle crashes,
+  the type of pedestrian signal timing had "no effect on vehicle injury crashes, especially
+  where vehicle volumes were low (less than 18,000 ADT)". [verified] Source: p. 64,
+  summarising a 1987 study not held. That pools concurrent and exclusive timing against none,
+  so an exclusive phase alone, and at heavier traffic, is not isolated. [inference] Its
+  effect on vehicle crashes at busy junctions is [open].
 properties:
   control_type: signal-phasing
   right_of_way: |
