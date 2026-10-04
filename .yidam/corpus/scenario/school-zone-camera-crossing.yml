@@ -29,6 +29,17 @@ properties:
     risk falls at about 22 mph, below the limit itself. [inference] Tefft's data exclude
     pedestrians under 15. [verified] The children a school zone exists for are outside the
     curve, and how their risk runs with speed is [open].
+    British casualty records narrow it by speed limit. In 2021–2025, 0.31% of child
+    pedestrian casualties aged 0–14 died on 20 mph roads and 0.31% on 30 mph roads, odds
+    ratio 0.96 (0.53–1.72) across urban and rural areas; for those aged 15–59 the share rose
+    from 0.58% to 1.09%, 1.89 (1.49–2.41). [verified] Above 30 mph the child share did rise,
+    to 1.03% at 40 mph, though less steeply than for adults. [verified] Source:
+    [STATS19 crossing type and darkness](../../catalog/dft-stats19-2021-2025-crossing-type-darkness.md),
+    "Pedestrian casualties by age and speed limit". The share killed or seriously injured rose
+    alike for all ages from 20 to 30 mph, by about 1.15. [verified] So, given a casualty, a
+    child's death risk did not climb from 20 to 30 mph as an adult's did. [inference] A limit
+    is not an impact speed, and a child is shorter and may be hit by slower vehicles, so how a
+    child's death risk runs with impact speed is still [open].
     How many drivers the camera slows is known only for New York, and only as violations.
     Violations above the tolerance fell 26.5% from the first month to the second, and police-
     reported injuries near cameras fell by an estimated 2.5% in an average month of the first
@@ -53,6 +64,8 @@ links:
   - target: ../../catalog/stagoff-belfort-2025.md
     relationship: cites
   - target: ../../catalog/tefft-2011.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-crossing-type-darkness.md
     relationship: cites
   - target: ../scenario.ont.yml
     relationship: instance-of
