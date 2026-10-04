@@ -58,8 +58,18 @@ description: |
   **Limits.** None of these are risks. Nothing counts how many crossings there are, how many
   people use them or how much traffic passes. [verified] Light crossings are often built where
   traffic is heavier and faster, and that choice alone could produce more severe casualties.
-  [inference] Whether replacing a Zebra with a signal on the same street makes pedestrians
-  safer is [open] in this corpus.
+  [inference] The recorded part of that choice can be held fixed. Light crossings sit on A
+  roads far more often, 58.0% of casualties against 30.2%. [verified] Within the same speed
+  limit, road class, urban or rural area, police force, darkness, police attendance and age
+  band, a pedestrian hurt at a light crossing was still more often killed or seriously
+  injured, odds ratio 1.31 (1.14–1.50), and killed, 1.90 (1.06–3.39). [verified] Adding the
+  kind of vehicle that struck them leaves 1.28 (1.10–1.50) and 2.22 (1.15–4.27). [verified]
+  Source: the catalog entry, "Severity, stratified by site and striking vehicle". So road
+  class, limit and the bus share explain part of the gap, about a third of the excess odds of
+  serious injury, but not all of it. [inference] Traffic volume and approach speed are not
+  recorded, and they are what a heavier road would bring beyond its class. [verified] Whether
+  replacing a Zebra with a signal on the same street makes pedestrians safer is still [open]
+  in this corpus.
 properties:
   facility_type: midblock-crossing
   setting: urban
