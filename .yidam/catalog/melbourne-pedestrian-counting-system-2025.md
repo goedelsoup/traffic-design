@@ -70,6 +70,19 @@ the portal's dataset metadata.
     (67%).
   - Bourke Street Mall, n = 40 Mondays, 42 Fridays, 132 midweek days (mean 22,398). Friday:
     day 1.18; 8:00 0.91; 12:00 0.98; 17:00 1.10; 19:00–23:59 1.76. Monday: day 0.90.
+- **Southern Cross Friday morning through the year** (a later local summary, same complete
+  weekdays and public holidays removed). The Friday 08:00 count over the Tuesday–Thursday
+  08:00 mean, by month from January to December: 0.43, 0.55, 0.56, 0.59, 0.53, 0.52, 0.46,
+  0.54, 0.56, 0.53, 0.54, 0.74. The reader split days by Victorian school holidays (1–27
+  January, 5–21 April, 28 June–13 July, 20 September–5 October, 20–31 December), also from
+  general knowledge. Intervals are 95% bootstrap intervals over days.
+  - Term weeks, 38 Fridays and 112 midweek days: Friday 0.537 (0.516–0.559), Monday 0.765
+    (0.733–0.795). School holidays, 8 Fridays and 29 midweek days: Friday 0.533
+    (0.375–0.700), Monday 0.784.
+  - Each Friday against its own week's midweek days, 37 term weeks: median 0.54,
+    interquartile range 0.51–0.56, range 0.44–0.63.
+  - School holidays against term at 08:00: midweek 0.749 (0.624–0.863), Friday 0.743
+    (0.539–0.906). The midweek 08:00 mean was 3,406 in term and 2,550 in holidays.
 
 **Defects noticed:**
 - No year before October 2024 could be read from the same export, so the Friday pattern

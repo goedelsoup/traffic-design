@@ -32,8 +32,15 @@ description: |
   street, was busier on Fridays than midweek, at 1.18. [inference] Source: the 2025 extract
   above. So fewer people commute through the station on a Friday, while the evening
   activity around it does not fall. [inference] That fits working from home on Fridays, but
-  leave, part-time work or a compressed week would leave the same mark. Without a count from
-  before the pandemic, the dataset as read cannot tell them apart. [open]
+  leave, part-time work or a compressed week would leave the same mark. Leave can be set
+  aside. The Friday 08:00 hour stayed between 0.46 and 0.59 of midweek in every month from
+  February to November, and school holidays lowered Friday and midweek mornings alike, to
+  0.74 and 0.75 of their term levels, leaving the Friday ratio at 0.53 against 0.54 in term.
+  [verified] Source: [the 2025 extract](../../catalog/melbourne-pedestrian-counting-system-2025.md),
+  "Southern Cross Friday morning through the year". Leave taken around holidays would deepen
+  the Friday gap then; it does not. [inference] So the shortfall is a fixed weekly pattern.
+  Whether it is working from home, part-time work or a compressed week, the dataset as read
+  cannot tell, having no count from before the pandemic. [open]
   For a design check this means a footway or concourse by a commuter station should be sized
   from a Tuesday-to-Thursday morning count. [inference] At twelve Melbourne sensors on the
   walks from five stations in spring 2025, the Friday 08:00 hour was below midweek at every
