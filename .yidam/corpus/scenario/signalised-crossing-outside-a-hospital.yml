@@ -67,8 +67,17 @@ properties:
     Nothing here shows a real crosswalk speeding them beyond that. [inference] The field
     studies cannot speak for the over-80s, whom this scenario turns on. Their "old" groups
     start at 60 or are undefined in the table, ages were judged by eye, and those who cross
-    are self-selected. [inference] So the over-80s' crosswalk speed, and whether these
-    changes lower deaths at such sites, are not in any source read. [open]
+    are self-selected. [inference] A third review sets out how slow a site-level design
+    speed goes. Gates et al. recommended 2.9 ft/s (0.88 m/s) "for locations with 100% peds
+    > 65 years of age", and 3.3 ft/s where half are over 65; Staplin et al. gave 2.8 ft/s
+    (0.85 m/s) for older pedestrians, and older crossers' observed speeds ran from 2.8 to
+    3.5 ft/s. [verified] Source: [NCHRP Report 599](../../catalog/nchrp-599.md) Table 27,
+    pp. 56–58. Older crossers also took 3.75 s to start, against 3.06 s for younger ones.
+    [verified] Source: p. 6. So the lowest field-based design speed in any source read is
+    about 0.85 m/s, still above the 0.69 m/s 15th percentile of the over-80s walking at
+    their own pace, and a 14.4 m crossing timed at 0.85 m/s needs a 16.9 s clearance.
+    [inference] The over-80s' crosswalk speed itself, and whether these changes lower deaths
+    at such sites, are still not in any source read. [open]
   basis: hypothetical
 links:
   - target: ../facility/four-leg-signalized-intersection.yml
@@ -92,6 +101,8 @@ links:
   - target: ../../catalog/nchrp-562.md
     relationship: cites
   - target: ../../catalog/eggenberger-2017-older-adults-walking-speed-lights.md
+    relationship: cites
+  - target: ../../catalog/nchrp-599.md
     relationship: cites
   - target: ../scenario.ont.yml
     relationship: instance-of
