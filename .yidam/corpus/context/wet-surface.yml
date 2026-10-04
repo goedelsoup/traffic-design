@@ -28,6 +28,17 @@ description: |
   was involved in 33.2% of wet-surface collisions and 27.8% of dry ones. [verified] Standing
   water is held as its own condition, the [flooded carriageway](flooded-carriageway.yml), where
   42.9% skidded. [verified]
+  The same records split surface from rain, which the freeway studies could not. Against a dry
+  road in fine weather, a wet road in fine weather had skid odds 1.54 times as high, and a wet
+  road in rain 1.83 times, holding area, speed limit and daylight; rain on a wet road added
+  an odds ratio of 1.20 (1.16–1.23). [verified] Source:
+  [STATS19 flooded surface](../../catalog/dft-stats19-2021-2025-flooded-surface.md), "Wet with
+  and without rain". On the log-odds scale the wet surface carries about 70% of the skid
+  excess in rain and falling rain the rest. [inference] Rain added less in darkness (1.08)
+  than in daylight (1.13), so lower visibility does not show as extra skidding. [inference]
+  These are crash mixes without exposure, and "fine" may mean rain had just stopped.
+  [verified] So for grip the surface dominates; whether the same holds for capacity, which
+  also turns on visibility and drivers' choice of headway, is still [open]. [inference]
 properties:
   context_kind: surface-condition
 links:
