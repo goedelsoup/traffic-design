@@ -34,8 +34,19 @@ properties:
     The fitted line comes from one run per width. [verified] Source: Ren catalog, Defects.
     Whether any of the volunteers used walking aids is not recorded in what was read. [open] A day
     centre will include people with frames, sticks and wheelchairs, and staff helping them.
-    [inference] For them the time to reach the door and to get through it is not measured by
-    any source held. [open] So 45 s is a lower bound for the door, not an evacuation time.
+    [inference] One laboratory study bears on wheelchairs, though not on frames or sticks. With
+    two manual-wheelchair users at the centre of a group of up to 25, the median time to pass
+    the bottleneck tripled, 1.9 s against 0.6 s, and the last person left
+    after a median 23.2 s against 18.3 s. [verified] Source:
+    [Geoerg et al. 2024](../../catalog/geoerg-2024-heterogeneous-crowd-bottleneck.md) §3. Those
+    ahead of them were largely unaffected; those behind were slowed. [verified] Source: §4. So
+    each wheelchair user cost the group about 2.5 s at the door, and if that held at 750 mm,
+    a few wheelchair users among 60 would add tens of seconds, not minutes. [inference] The
+    wheelchair users were trained experimenters, not daily users, the participants were not
+    older adults but aged 21–45, and the bottleneck width is not given. [verified] Source:
+    §2.2 and the catalog entry's defects. For frames, sticks and assisted occupants the time to reach the door and to get
+    through it is still not measured by any source held. [open] So 45 s is a lower bound for
+    the door, not an evacuation time.
     [inference] Approved Document B says widths may need to be increased to meet Approved
     Document M, which has not been read. [verified]
 
@@ -67,6 +78,8 @@ links:
   - target: ../../catalog/mhclg-approved-document-b-volume-2-2019-2026.md
     relationship: cites
   - target: ../../catalog/ren-2019-elderly-pedestrians-bottlenecks.md
+    relationship: cites
+  - target: ../../catalog/geoerg-2024-heterogeneous-crowd-bottleneck.md
     relationship: cites
   - target: ../scenario.ont.yml
     relationship: instance-of
