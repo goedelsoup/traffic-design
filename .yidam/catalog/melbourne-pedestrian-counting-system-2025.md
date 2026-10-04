@@ -83,6 +83,27 @@ the portal's dataset metadata.
     interquartile range 0.51–0.56, range 0.44–0.63.
   - School holidays against term at 08:00: midweek 0.749 (0.624–0.863), Friday 0.743
     (0.539–0.906). The midweek 08:00 mean was 3,406 in term and 2,550 in holidays.
+- **Weekday hours across the autumn clock change** (a later local summary). Daylight saving
+  ended in Victoria on Sunday 6 April 2025 (the date is the reader's). Weekday hourly totals,
+  both directions summed, from Bourke Street Mall North (location 1) in this extract, from
+  locations 20 and 132 in [the Chinatown extract](melbourne-pedestrian-counting-system-chinatown-night-2025.md)
+  and from locations 5, 14 and 29 in [the river bridges extract](melbourne-pedestrian-counting-system-river-bridges-directional-2025.md);
+  Southern Cross (9) and locations 8 and 138 were dropped for incomplete days. Public holidays
+  10 March, 18, 21 and 25 April were removed. By the reader's reckoning of sunset, the 18:00
+  hour went from light to dark. Each figure is the after/before ratio at that hour divided by
+  the same ratio for a control: 12:00–15:59 (light in both) or 21:00–23:59 (dark in both),
+  with 95% bootstrap intervals over days.
+
+  | Windows (weekdays before / after) | 18:00, against light | 18:00, against dark |
+  |---|---|---|
+  | 17 March–4 April against 22 April–9 May, term (15 / 13) | 0.857 (0.766–0.964) | 1.000 (0.790–1.256) |
+  | 24 March–4 April against 22 April–2 May, term (10 / 8) | 0.797 (0.711–0.896) | 0.939 (0.706–1.250) |
+  | 24 March–4 April against 7–17 April, school holidays (10 / 9) | 0.860 (0.749–0.975) | 1.008 (0.759–1.357) |
+
+  In the first pair the controls themselves moved, light ×0.877 and dark ×0.751; 16:00 and
+  17:00 against the light control were 0.998 and 0.994, and 19:00 0.789 (0.662–0.939). By
+  sensor, 18:00 against light in the first pair: location 29 0.72, 5 0.82, 1 0.83, 14 0.94,
+  20 and 132 0.96.
 
 **Defects noticed:**
 - No year before October 2024 could be read from the same export, so the Friday pattern
