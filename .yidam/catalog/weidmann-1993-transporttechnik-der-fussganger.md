@@ -25,6 +25,18 @@ because the OCR garbles them.
   Durchschnittsgeschwindigkeit des Menschen … Der Durchschnitt liegt bei 1.34 m/s
   (4.83 km/h) bei einer Spannbreite von 0.97 bis 1.65 m/s". 28 of the 52 lay between 1.25
   and 1.45 m/s; 17 values for crossing the street averaged 1.28 m/s. (§3.1, p. 43.)
+- **Sex, age and trip purpose** (§§3.22.1–3.23.1, pp. 44–46), read in a later pass. "Aus
+  43 Angaben lässt sich ermitteln, dass die Gehgeschwindigkeit von Männern im Mittel um
+  10.9 % höher liegt als jene von Frauen" (range 0.0 to 28.6%, about half between 7.5 and
+  12.5%): men 1.41 m/s, women 1.27 m/s; for crossing the street, 1.35 and 1.21 m/s (p. 44).
+  Age: twenty authors, values referred to the speed at 40 and normalised on Zurich's 1989
+  age structure so the mean is 1.34 m/s; "Eine 70-jährige Person erreicht lediglich noch
+  etwa 72 % und eine 80-jährige Person sogar nur 50 % der durchschnittlichen
+  Geschwindigkeit" (p. 45). Purpose, "methodisch heikel", from 13 values: commuting 1.34,
+  shopping 1.04, business 1.45, leisure 0.99 m/s; rescaled on the rough assumption that
+  each purpose is a quarter of traffic, 1.49, 1.16, 1.61 and 1.10 m/s (p. 46). Two leisure
+  values near commuter speed came from crowds at mass events, the rest from strollers.
+  The crossing and sex figures are pooled across studies, not paired at the same sites.
 - **Stairs.** Compared with level walking, stair walking is on average 51% slower (upward
   54%, downward 48%), "Ueberschlägig kann mit einer Halbierung der Horizontalgeschwindigkeit
   gerechnet werden" (roughly, the horizontal speed can be taken as halved). (p. 52.)
