@@ -39,8 +39,22 @@ description: |
   exiting drivers may need to cross more lanes nearer the ramp. Whether they do is [open].
 
   **Limits.** All of this is free-flow daylight driving on three ramps in one country.
-  [verified] Source: the catalog entry's defects. How the manoeuvre behaves in queues
-  backing up from the ramp terminal, and how often it ends in a conflict, is [open] here.
+  [verified] Source: the catalog entry's defects.
+  British police records give a partial check on injury collisions. On motorway and A(M)
+  roads in 2021–2025, vehicles coded as leaving the main road were changing lane to the left,
+  towards the exit, in 17 of 130 cases (13.1%), against 4.3% of 31,921 mainline vehicles
+  away from junctions. [verified] Source:
+  [STATS19 motorway slip roads](../../catalog/dft-stats19-2021-2025-motorway-slip-roads.md).
+  So a late lane change is over-represented among exiting vehicles that crash. [inference]
+  The 130 are few, and most exiting vehicles are coded otherwise. [verified] Of 2,166 injury
+  collisions on motorway slip roads, 139 (6.4%) had a vehicle queued or slowing towards the
+  junction struck from behind. [verified] They were less often serious: 9.4% killed or
+  seriously injured against 18.4%, odds ratio 0.46 (0.26–0.84) with reporting system held
+  equal. [verified] So queues at the ramp terminal yield a modest share of slip-road injury
+  collisions, mostly slight. [inference] Whether those queues reached the main carriageway is
+  not recorded, nor are entry and exit slips told apart. [verified] How queues spilling back
+  onto the motorway change the diverge, and how often it ends in a conflict without injury,
+  is [open] here.
 properties:
   maneuver_kind: diverge
 links:
@@ -66,6 +80,8 @@ links:
     claim_tag: verified
     source: van-beinum-2018-motorway-ramp-turbulence
   - target: ../../catalog/van-beinum-2018-motorway-ramp-turbulence.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-motorway-slip-roads.md
     relationship: cites
   - target: ../maneuver.ont.yml
     relationship: instance-of
