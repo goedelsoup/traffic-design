@@ -119,6 +119,25 @@ Saturday: 6, 7, 5, 7, 10, 12, 5. Speed limit: 60 mph 36, 50 mph 9, 40 mph 3, 30 
 daylight 130, darkness with no lighting 11, darkness with lights lit 2, darkness with lights
 unlit 1. The 144 by month: 3, 11, 12, 17, 14, 14, 20, 17, 15, 11, 4, 6.
 
+**By the turning vehicle's type, rural roads.** A further reading classed each such
+collision by its first turning vehicle: car (`vehicle_type` 8 "Taxi/Private hire car" or 9),
+van (19 "Van / Goods 3.5 tonnes mgw or under"), goods over 3.5 t (20, 21, or 98 "Goods vehicle
+- unknown weight") and agricultural (17), on `urban_or_rural_area` 2 "Rural". Severity is
+the collision's `collision_severity`.
+
+| Turner, rural | Collisions | Killed or serious (KSI) | Fatal |
+|---|---:|---:|---:|
+| Car | 614 | 359 (58.5%) | 23 (3.7%) |
+| Van | 96 | 54 (56.2%) | 4 |
+| Goods over 3.5 t | 25 | 15 (60.0%) | 1 |
+| Agricultural | 51 | 42 (82.4%) | 8 (15.7%) |
+
+Odds ratios against a car turning, with Woolf 95% intervals, computed by the reader: KSI,
+agricultural 3.31 (1.59–6.93), goods over 3.5 t 1.07 (0.47–2.41), van 0.91 (0.59–1.41);
+fatal, agricultural 4.78 (2.02–11.32), goods over 3.5 t 1.07 (0.14–8.26). At 60 mph
+(all areas): agricultural KSI 29 of 36, goods over 3.5 t 8 of 12, car KSI odds ratio for
+agricultural 1.97 (0.83–4.68).
+
 ## Casualties
 
 2,473 casualties in collisions involving an agricultural vehicle, 94 killed.
