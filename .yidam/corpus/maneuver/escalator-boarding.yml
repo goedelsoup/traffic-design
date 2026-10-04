@@ -6,7 +6,13 @@ description: |
   queue, each passenger waits until there is room, and the escalator moves on while they do.
   [inference] The field flows in the source are all upward. [verified] Source: Table 1.
   The node is therefore classed as an ascent, and whether a down escalator boards the same
-  way is [open].
+  way is [open]. A 1993 review finds "hardly any difference" in capacity between up and down
+  escalators, the down direction tending to be slightly worse, and reports hold-ups at the
+  entrance above 0.68 m/s going up but above 0.58 m/s going down. [verified] Source:
+  [Weidmann 1993](../../catalog/weidmann-1993-transporttechnik-der-fussganger.md) pp. 70, 73
+  (translated). So boarding a down escalator appears to give about the same flow, with the
+  hesitation setting in at a lower speed. [inference] The boarding gap itself was not
+  measured in either direction.
 
   **Why the speed rule overstates capacity.** Many guidelines and norms treat escalator
   capacity as linear in conveyor speed, a 'theoretical' capacity that observed flows never
@@ -28,8 +34,15 @@ description: |
   0.15 s as the paper states. [inference] See the catalog entry's defects.
 
   **Limits.** T is fitted, not observed at a real entrance. [verified] Agents only stand;
-  walking on the escalator is excluded. [verified] Source: Conclusions. How walkers, luggage
-  or older passengers change T is [open]. What boarding gap real queues show, measured
+  walking on the escalator is excluded. [verified] Source: Conclusions. On walkers the review
+  is direct: capacity "does not rise when some users also walk", since each walker takes at
+  least two steps and a following distance. [verified] It puts practical capacity at the
+  entrance of a two-person escalator at no more than about 1.75 persons/s, with 1.77 observed
+  under heavy load, and short surges of 2.15 over 15 s. [verified] About 7–8% of people
+  avoid an escalator in any case, walking-impaired and unsure older people among them.
+  [verified] Source: Weidmann pp. 70–73. The 1.75 matches Gnendiger's 1.70–1.80 field
+  maxima at 0.50 m/s. [inference] How luggage or the older passengers who do board change T
+  is still [open]. What boarding gap real queues show, measured
   directly, is [open] in the sources read.
   Boarding is a stepping transition like that onto a [stair](../design-element/egress-stair.yml),
   where people also slow well below level speed. [inference] For the design consequence see
@@ -40,6 +53,8 @@ links:
   - target: ../road-user-type/pedestrian.yml
     relationship: performed-by
   - target: ../../catalog/gnendiger-2023-escalator-capacity.md
+    relationship: cites
+  - target: ../../catalog/weidmann-1993-transporttechnik-der-fussganger.md
     relationship: cites
   - target: ../maneuver.ont.yml
     relationship: instance-of
