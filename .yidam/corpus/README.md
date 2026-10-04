@@ -527,7 +527,7 @@ Sorted by: kind, then alphabetically.
 | [agricultural-vehicle.yml](vehicle-type/agricultural-vehicle.yml) | vehicle-type | Agricultural vehicle (tractor and farm machinery on the public road) | 9 | 13v / 11i / 2o | — | 69 |
 | [automated-driving-system-vehicle.yml](vehicle-type/automated-driving-system-vehicle.yml) | vehicle-type | Automated driving system vehicle | 5 | 8v / 6i / 1o | 0v / 2i / 0o | 44 |
 | [battery-electric-car.yml](vehicle-type/battery-electric-car.yml) | vehicle-type | Battery electric car | 6 | 13v / 9i / 2o | — | 67 |
-| [cargo-bicycle.yml](vehicle-type/cargo-bicycle.yml) | vehicle-type | Cargo bicycle | 3 | 12v / 7i / 2o | 0v / 1i / 0o | 51 |
+| [cargo-bicycle.yml](vehicle-type/cargo-bicycle.yml) | vehicle-type | Cargo bicycle | 4 | 14v / 8i / 2o | 0v / 1i / 0o | 61 |
 | [city-bus.yml](vehicle-type/city-bus.yml) | vehicle-type | City bus | 8 | 13v / 14i / 3o | 1v / 1i / 0o | 82 |
 | [conventional-bicycle.yml](vehicle-type/conventional-bicycle.yml) | vehicle-type | Conventional bicycle | 4 | 13v / 14i / 2o | — | 69 |
 | [electric-kick-scooter.yml](vehicle-type/electric-kick-scooter.yml) | vehicle-type | Electric kick scooter | 3 | 9v / 5i / 1o | — | 39 |
