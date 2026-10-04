@@ -159,7 +159,7 @@ Sorted by: kind, then alphabetically.
 | [streetcar-track.yml](design-element/streetcar-track.yml) | design-element | Streetcar or train track in the riding surface | 3 | 4v / 2i / 0o | — | 28 |
 | [travel-lane.yml](design-element/travel-lane.yml) | design-element | Travel lane | 3 | 0v / 2i / 0o | — | 16 |
 | [advance-warning-sign-distance.yml](design-parameter/advance-warning-sign-distance.yml) | design-parameter | Advance warning sign placement distance | 5 | 6v / 10i / 1o | 0v / 1i / 0o | 56 |
-| [advanced-stop-line-depth.yml](design-parameter/advanced-stop-line-depth.yml) | design-parameter | Advanced stop line depth | 7 | 9v / 5i / 2o | 3v / 1i / 0o | 60 |
+| [advanced-stop-line-depth.yml](design-parameter/advanced-stop-line-depth.yml) | design-parameter | Advanced stop line depth | 8 | 10v / 6i / 2o | 3v / 1i / 0o | 68 |
 | [calming-device-spacing.yml](design-parameter/calming-device-spacing.yml) | design-parameter | Calming device spacing | 7 | 5v / 0i / 0o | — | 38 |
 | [carriageway-width.yml](design-parameter/carriageway-width.yml) | design-parameter | Carriageway width | 5 | 6v / 6i / 1o | 0v / 1i / 0o | 42 |
 | [corner-radius.yml](design-parameter/corner-radius.yml) | design-parameter | Corner radius | 4 | 2v / 2i / 0o | — | 28 |
