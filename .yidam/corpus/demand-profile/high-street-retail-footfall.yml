@@ -62,7 +62,16 @@ description: |
   [Melbourne Pedestrian Counting System, 2025 extract](../../catalog/melbourne-pedestrian-counting-system-2025.md).
   Its Sunday mean of 22,439 was about 5% below the other days' mean, against 26–32% in the
   British centres. [inference] So the Sunday dip is not a general property of shopping streets
-  and may depend on local trading hours, which neither source records. [open] A
+  and may depend on local trading hours, which neither source records. [open]
+  Within one city, under one set of trading hours, the Sunday change ran from −87% to +31%
+  across 59 Melbourne sensors in spring 2025; the deepest dips were at station and office
+  sensors. The 16 sensors that peaked at midday and were busier on Saturday than on weekdays
+  had a median Sunday dip of 8%, and only 2 reached the British 26%. [verified] Source:
+  [Melbourne counts, every sensor](../../catalog/melbourne-pedestrian-counting-system-grand-final-all-sensors.md),
+  "Sunday against the other days, every sensor". So street function explains most of the
+  spread within a city without any change of trading hours. [inference] Whether trading
+  hours explain the gap between the British centres and Melbourne's shopping streets is
+  still [open]. A
   [commuter station footway](transit-hub-commuter-footfall.yml) in the same city peaked at
   8:00 instead and nearly emptied at weekends, which supports the rule that the street's
   function sets the design hour. [inference]
