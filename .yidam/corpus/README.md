@@ -45,7 +45,7 @@ Sorted by: kind, then alphabetically.
 | [pedestrian-scanning-before-crossing.yml](behavior/pedestrian-scanning-before-crossing.yml) | behavior | Pedestrian scanning before crossing (looking left and right) | 7 | 7v / 2i / 1o | — | 43 |
 | [speed-choice.yml](behavior/speed-choice.yml) | behavior | Driver speed choice | 9 | 6v / 8i / 2o | 0v / 1i / 0o | 60 |
 | [stop-go-decision-at-yellow.yml](behavior/stop-go-decision-at-yellow.yml) | behavior | Stop-or-go decision at yellow onset | 3 | 0v / 2i / 0o | — | 16 |
-| [walking-direction-along-carriageway.yml](behavior/walking-direction-along-carriageway.yml) | behavior | Which way a pedestrian faces when walking along the carriageway | 12 | 14v / 13i / 1o | 1v / 3i / 0o | 89 |
+| [walking-direction-along-carriageway.yml](behavior/walking-direction-along-carriageway.yml) | behavior | Which way a pedestrian faces when walking along the carriageway | 12 | 15v / 16i / 1o | 1v / 3i / 0o | 99 |
 | [active-work-zone.yml](context/active-work-zone.yml) | context | Active road work zone | 9 | 17v / 11i / 2o | 2v / 0i / 0o | 97 |
 | [animal-in-carriageway.yml](context/animal-in-carriageway.yml) | context | Animal in the carriageway | 11 | 18v / 17i / 3o | 3v / 2i / 0o | 101 |
 | [child-protection-zone.yml](context/child-protection-zone.yml) | context | Child protection zone (school zone) | 7 | 7v / 9i / 1o | 0v / 3i / 0o | 63 |
