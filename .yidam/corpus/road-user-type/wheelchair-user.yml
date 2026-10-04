@@ -35,7 +35,20 @@ description: |
   not say it was measured. [verified] Source:
   [Weidmann 1993](../../catalog/weidmann-1993-transporttechnik-der-fussganger.md) p. 40. That
   is under half the laboratory speeds. [inference] Whether it was a conservative design value
-  or a speed for a different population cannot be told, so the crossing speed stays [open].
+  or a speed for a different population cannot be told. A US field study measured wheelchair
+  users outdoors, on a flat, smooth shared-use path. Manual wheelchair users cruised at a mean
+  of 6 km/h, with a 15th percentile of 5 km/h. [verified] Their 85th-percentile times from
+  rest were 15.4 s over 24.4 m and 30.0 s over 48.8 m, against 20 s and 40 s at a constant
+  1.2 m/s. [verified] The report concludes that they "were able to cross intersections within
+  the time provided for an assumed 1.2 m/sec" speed. [verified] Source:
+  [FHWA-HRT-04-103](../../catalog/fhwa-hrt-04-103.md) pp. 6, 73–74, Tables 11–12.
+  5 km/h is about 1.4 m/s, nearly three times Weidmann's 0.5 m/s, and over 48.8 m the
+  slow tail averaged about 1.6 m/s. [inference] So on the level, outdoors, measured speeds
+  sit with the laboratory ones, not with the planning value. [inference] The samples were 6
+  to 9 manual users, mostly men with a mean age of 46. Recruited riders went at 6 km/h,
+  slower than the 11 km/h of users observed in passing. [verified] Source: Tables 6, 13. The
+  path had no kerbs, ramps or crossfall. [verified] So the speed across a real street, and
+  for older or weaker users, stays [open].
   A raised kerb without a ramp
   is a separate barrier; see [kerb height](../design-parameter/kerb-height.yml). [inference]
 
@@ -73,6 +86,8 @@ links:
   - target: ../../catalog/geoerg-2024-heterogeneous-crowd-bottleneck.md
     relationship: cites
   - target: ../../catalog/weidmann-1993-transporttechnik-der-fussganger.md
+    relationship: cites
+  - target: ../../catalog/fhwa-hrt-04-103.md
     relationship: cites
   - target: ../../catalog/dft-2021-inclusive-mobility.md
     relationship: cites
