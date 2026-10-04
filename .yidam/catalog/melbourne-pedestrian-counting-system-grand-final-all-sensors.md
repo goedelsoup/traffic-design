@@ -79,6 +79,34 @@ listed East / West and about 20 m apart, run opposite ways: North 7% at 08:00 an
 17:00, South 86% and 30%. That spot lies between Parliament and Flinders Street stations,
 so the reader made no prediction there.
 
+## Weekday hours across the spring clock change
+
+A later reading took weekday hourly totals, both directions summed, across the start of
+daylight saving in Victoria on Sunday 5 October 2025 (the date is the reader's, not from a
+source held). Only complete days (all 24 hours) were used, and Friday 26 September 2025, a
+public holiday, was dropped. Each comparison uses the sensors complete on every weekday of
+both its windows. Windows: before, in term, 1–19 September (15 weekdays); before, in school
+holidays, 22 September–3 October (9); after, 6–24 October (15); after, later, 13–31 October
+(15). The school-holiday dates are the reader's.
+
+Controls are 12:00–16:59, light in both windows, and 21:00–23:59, dark in both. By the
+reader's reckoning of sunset (about 18:15–18:25 standard time in late September, 19:25–19:50
+daylight time in October; no source held), the 19:00 hour went from dark to light at the
+change and 18:00 from dusk to light. Ratios are after over before.
+
+| Comparison | Sensors | Light controls | Dark controls | 18:00 rel. light / dark | 19:00 rel. light / dark |
+|---|---:|---:|---:|---|---|
+| Term before, after | 39 | 1.069 | 1.196 | 1.050 / 0.939 | 1.086 / 0.971 |
+| Holidays before, after | 44 | 0.947 | 1.114 | 1.122 / 0.954 | 1.143 / 0.971 |
+| Term before, later after | 38 | 1.019 | 1.167 | 1.030 / 0.899 | 1.078 / 0.941 |
+
+Bootstrap over days, 2,000 draws, 95% ranges for 19:00: term before and after, 0.963–1.209
+relative to light and 0.849–1.124 relative to dark; holidays before, 1.008–1.293 and
+0.845–1.129; later after, 0.948–1.206 and 0.791–1.110. For 18:00, term before and after,
+0.988–1.118 and 0.785–1.130. Per sensor, 19:00 relative to light, term before and after:
+median 1.061, tenth to ninetieth percentile 0.985–1.193, above 1 at 34 of 39 sensors with
+at least 50 an hour before.
+
 ## Arrival and departure excess, largest
 
 | Location | 2025 arrival: GF / median / excess | 2025 departure excess | 2026 arrival: GF / median / excess | 2026 departure excess |
@@ -110,6 +138,10 @@ arrival excess over 1,000: 8 in 2025, 3 in 2026.
 - **Excess is not crowd.** A sensor's excess may count the same people as another's, on a
   walk past several sensors; and ordinary Saturday traffic varies, so small excesses may be
   noise. The summed excesses are not a count of distinct people.
+- **Clock-change controls drift.** Late-evening counts rose about a fifth into October in
+  every comparison, and the light controls moved by −5% to +7% depending on whether the
+  before window held school holidays. The two controls bracket the switch hour rather than
+  pin it.
 - **The median base is small.** 7 to 12 Saturdays per year, some with their own events.
 - **No coverage of the ground's other approaches.** The sensors are in the central city and
   Southbank; the dataset has none at Richmond, Jolimont or the stations, so walks from them
