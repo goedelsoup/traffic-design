@@ -391,7 +391,7 @@ Sorted by: kind, then alphabetically.
 | [crossing-away-from-crosswalk.yml](maneuver/crossing-away-from-crosswalk.yml) | maneuver | Crossing away from a crosswalk | 12 | 8v / 11i / 1o | 1v / 0i / 0o | 71 |
 | [crosswalk-crossing.yml](maneuver/crosswalk-crossing.yml) | maneuver | Crossing at a crosswalk | 5 | 0v / 3i / 0o | — | 22 |
 | [escalator-boarding.yml](maneuver/escalator-boarding.yml) | maneuver | Boarding an escalator | 3 | 8v / 7i / 3o | — | 45 |
-| [far-side-turn-across-oncoming.yml](maneuver/far-side-turn-across-oncoming.yml) | maneuver | Far-side turn across oncoming traffic | 6 | 11v / 13i / 1o | 1v / 1i / 0o | 76 |
+| [far-side-turn-across-oncoming.yml](maneuver/far-side-turn-across-oncoming.yml) | maneuver | Far-side turn across oncoming traffic | 6 | 12v / 14i / 2o | 1v / 1i / 0o | 89 |
 | [filtering-past-stationary-traffic.yml](maneuver/filtering-past-stationary-traffic.yml) | maneuver | Filtering past stationary traffic | 12 | 16v / 9i / 2o | 2v / 3i / 0o | 93 |
 | [freeway-lane-change.yml](maneuver/freeway-lane-change.yml) | maneuver | Freeway lane change | 9 | 11v / 6i / 2o | 2v / 1i / 0o | 70 |
 | [going-ahead-on-a-bend.yml](maneuver/going-ahead-on-a-bend.yml) | maneuver | Going ahead on a bend | 10 | 18v / 21i / 3o | 0v / 2i / 0o | 101 |
@@ -494,7 +494,7 @@ Sorted by: kind, then alphabetically.
 | [motorcycle-delivery-rider.yml](road-user-type/motorcycle-delivery-rider.yml) | road-user-type | Motorcycle delivery rider | 4 | 9v / 6i / 3o | 1v / 0i / 0o | 51 |
 | [motorcyclist.yml](road-user-type/motorcyclist.yml) | road-user-type | Motorcyclist (rider of a motorized two-wheeler) | 16 | 13v / 12i / 3o | 0v / 1i / 0o | 105 |
 | [older-cyclist.yml](road-user-type/older-cyclist.yml) | road-user-type | Older cyclist | 8 | 9v / 7i / 2o | 0v / 3i / 0o | 56 |
-| [older-driver.yml](road-user-type/older-driver.yml) | road-user-type | Older driver | 14 | 14v / 10i / 1o | 0v / 2i / 0o | 92 |
+| [older-driver.yml](road-user-type/older-driver.yml) | road-user-type | Older driver | 16 | 15v / 11i / 1o | 0v / 2i / 0o | 104 |
 | [older-pedestrian.yml](road-user-type/older-pedestrian.yml) | road-user-type | Older pedestrian | 11 | 14v / 9i / 2o | 0v / 1i / 0o | 81 |
 | [pedestrian-with-low-vision.yml](road-user-type/pedestrian-with-low-vision.yml) | road-user-type | Pedestrian with low vision | 4 | 12v / 4i / 3o | 1v / 1i / 0o | 48 |
 | [pedestrian-with-luggage.yml](road-user-type/pedestrian-with-luggage.yml) | road-user-type | Pedestrian with luggage | 6 | 8v / 5i / 1o | 1v / 3i / 0o | 52 |

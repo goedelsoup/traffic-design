@@ -29,7 +29,8 @@ junctions and to an opposing vehicle going straight on.
 **What was read:** every vehicle row's `vehicle_manoeuvre`, `vehicle_type`,
 `vehicle_direction_from` and `vehicle_direction_to`; every collision row's
 `number_of_vehicles`, `collision_severity`, `junction_detail`, `junction_control`,
-`speed_limit` and `collision_year`. Counts are by this catalog's own tally.
+`speed_limit` and `collision_year`; in a later reading, `age_band_of_driver` and
+`light_conditions`. Counts are by this catalog's own tally.
 
 Code labels, from the data guide, sheet 1: `vehicle_manoeuvre` 9 "Turning right", 19 "Going
 ahead". `vehicle_direction_from` and `vehicle_direction_to` 1 to 8 run "North", "North East",
@@ -84,6 +85,41 @@ Within the opposing set, by junction control, junction type and speed limit:
 | 40 mph | 1,370 | 19 | 406 | 945 |
 | 60 mph | 1,006 | 34 | 368 | 604 |
 
+## Driver age, turner against going-ahead
+
+A later reading compared the age band of the turning driver with that of the going-ahead
+driver, counting only vehicles of `vehicle_type` 8, 9 or 19 (taxi or private hire, car, van
+or goods vehicle of 3.5 tonnes or under) on each side. `age_band_of_driver` 4 "16 - 20", 5
+"21 - 25", 6 "26 - 35", 7 "36 - 45", 8 "46 - 55", 9 "56 - 65", 10 "66 - 75", 11 "Over 75".
+Of 18,912 such driver rows in the opposing set, 1,141 (6.0%) had no age.
+
+| Age band | Turning right | Going ahead | Ratio |
+|---|---:|---:|---:|
+| 16–20 | 981 | 383 | 2.56 |
+| 21–25 | 1,302 | 697 | 1.87 |
+| 26–35 | 2,489 | 1,505 | 1.65 |
+| 36–45 | 2,201 | 1,244 | 1.77 |
+| 46–55 | 1,803 | 979 | 1.84 |
+| 56–65 | 1,329 | 758 | 1.75 |
+| 66–75 | 775 | 406 | 1.91 |
+| Over 75 | 723 | 195 | 3.71 |
+
+The reader's odds ratios against 26–55, crude, then Mantel–Haenszel over junction control (2
+or 4) × speed limit (30 mph or less, 40 mph or more), Robins–Breslow–Greenland 95% intervals:
+
+| Band | Crude | Stratified | Signals | Give way |
+|---|---|---|---|---|
+| 16–20 | 1.47 (1.30–1.67) | 1.62 (1.43–1.84) | 2.38 (1.97–2.88) | 1.07 (0.90–1.27) |
+| 21–25 | 1.07 (0.97–1.19) | 1.09 (0.98–1.20) | 1.42 (1.22–1.66) | 0.89 (0.77–1.01) |
+| 56–65 | 1.01 (0.91–1.11) | 1.00 (0.90–1.11) | 0.87 (0.74–1.03) | 1.03 (0.91–1.17) |
+| 66–75 | 1.10 (0.97–1.24) | 1.11 (0.97–1.26) | 1.07 (0.85–1.34) | 1.02 (0.87–1.20) |
+| Over 75 | 2.13 (1.81–2.51) | 2.10 (1.77–2.48) | 1.55 (1.16–2.07) | 2.20 (1.79–2.70) |
+
+In the 5,876 collisions where both vehicles were of these types, over 75 against 26–55 was
+2.26 (1.87–2.74) and 66–75 was 1.02 (0.87–1.19). By light, over 75: daylight (`light_conditions`
+1) 1.99 (1.67–2.37), darkness (4–7) 2.98 (1.87–4.73), ratio of the two 1.50 (0.91–2.46);
+66–75: daylight 1.00 (0.87–1.16), darkness 1.46 (1.11–1.92), ratio 1.45 (1.06–1.98).
+
 ## Defects noticed
 
 - **No exposure.** No count of turns made or of opposing traffic, so these compare crash
@@ -100,4 +136,8 @@ Within the opposing set, by junction control, junction type and speed limit:
   used here.
 - **Signal phasing is not recorded.** Whether the right turn ran on a permissive or a
   protected phase at signals cannot be told from the data.
+- **Going-ahead drivers as exposure is the reader's assumption.** The age comparison treats
+  the going-ahead driver as a sample of the drivers passing those junctions, the
+  quasi-induced exposure method. The turner is not always at fault, and older drivers may
+  drive at different times and places from those who meet them; the data give neither.
 - **Driving side.** In Great Britain the turn across the opposing lanes is a right turn.
