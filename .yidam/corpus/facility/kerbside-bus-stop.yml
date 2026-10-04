@@ -26,9 +26,20 @@ description: |
   little room on the footway to turn onto the ramp and too little run-off at its foot.
   [verified] Source: §3.4. Two climbed the ramp facing backwards because of its slope.
   [verified] Source: §3.4. US rules allow a vehicle ramp of up to 9.5°, and a study the paper
-  cites found field slopes of −4° to 15.5°. [verified] Source: §4.3. How a higher boarding
-  kerb would shorten and flatten the ramp is [open]: no source read measures kerb height at
-  stops against ramp slope or boarding time. See [kerb height](../design-parameter/kerb-height.yml)
+  cites found field slopes of −4° to 15.5°. [verified] Source: §4.3. British guidance fixes
+  the geometry, if not the outcome. The regulations allow a ramp of 1 in 8 "from a vehicle
+  step height of 250mm down to a reference kerb height of 125mm", which "means a minimum ramp
+  length of 1000mm"; boarding kerbs are normally 125–140 mm, and specialised kerbs reach
+  220 mm. [verified] Source:
+  [Inclusive Mobility](../../catalog/dft-2021-inclusive-mobility.md) §9.2–§9.3, pp. 85–86.
+  With that ramp the slope falls from 7.1° at 125 mm to 6.3° at 140 mm, 4.0° at 180 mm and
+  1.7° at 220 mm. [inference] A bus that stops away from the kerb lands the ramp on the road,
+  at about 14°, close to the steepest field slope above. [inference] So a higher kerb
+  flattens the ramp rather than shortening it, and the bus's distance from the kerb matters
+  as much as the kerb. [inference] The guide sets the height as a compromise with damage to
+  buses and cites no study of it. [verified] Source: p. 85. How much boarding time a flatter
+  ramp saves is still [open]: no source read measures kerb height at stops against boarding
+  time. See [kerb height](../design-parameter/kerb-height.yml)
   and the [wheelchair user](../road-user-type/wheelchair-user.yml).
   Where a protected cycle track runs along the street, the stop must also decide where the
   track goes. One national guidance pauses new designs in which passengers board straight
@@ -76,6 +87,8 @@ links:
     claim_tag: verified
     source: rakha-2006-route-1-transit-signal-priority
   - target: ../../catalog/rakha-2006-route-1-transit-signal-priority.md
+    relationship: cites
+  - target: ../../catalog/dft-2021-inclusive-mobility.md
     relationship: cites
   - target: ../facility.ont.yml
     relationship: instance-of
