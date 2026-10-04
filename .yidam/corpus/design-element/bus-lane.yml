@@ -23,7 +23,18 @@ description: |
   [inference] Source: [pedestrian location](../../catalog/dft-stats19-2021-2025-pedestrian-location.md).
   A lane at the kerb puts large vehicles next to the footway, and stops put them there while
   people wait. [inference] The bus was slowing or stopping in 48 of the 141 and moving off in
-  38. [verified] Whether these are mostly people struck at stops is [open]: the data give no
+  38. [verified] Against buses on the main carriageway that struck people on the footway,
+  stopping and moving off are over-represented. They account for 86 of the 140 in the lane
+  and 200 of 535 out of it, an odds ratio of 2.67 (1.82–3.91); going ahead accounts for 33
+  against 270. [verified] Source:
+  [STATS19, bus-lane collisions](../../catalog/dft-stats19-2021-2025-bus-lane-collisions.md),
+  "Footway pedestrians struck by a bus". One in five of the 140 recorded no impact, against
+  one in nine out of the lane. [verified] That fits a bus pulling in to or out of a stop,
+  and people hurt beside it without a strike. [inference] Other signs do not point to stops.
+  The share away from junctions is no higher, 54% against 61%, and none of these collisions
+  hurt a passenger boarding or alighting. [verified] Stops near junctions, and lay-bys
+  outside the lane code, could hide the pattern. [inference] Whether these are mostly people
+  struck at stops is still [open]: the data give no
   link to stop locations. See [bus or coach passenger](../road-user-type/bus-or-coach-passenger.yml)
   and [moving off from rest](../maneuver/moving-off-from-rest.yml).
 
