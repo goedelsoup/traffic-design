@@ -40,8 +40,15 @@ description: |
   hour against the peak hour. So the cost of the wrong hour runs from a few percent to more
   than half, and is largest when a commuter-peak street is counted at midday or a shopping
   street in the morning commute. [inference] A 17:00 count came within about 10% of the peak
-  at both sites, but that rests on two sensors in one city. [inference] How far it carries to
-  British high streets is [open].
+  at both sites, but that rests on two sensors in one city. [inference]
+  Across 63 Melbourne sensors in spring 2025, a weekday 17:00 count was within 10% of the
+  peak hour at 40 and within 20% at 52. Where the peak was 15:00–18:00 it was within 10% at
+  32 of 33; where the peak was at midday, at only 6 of 22, with a median of 0.83 and a low of
+  0.60. [verified] Source:
+  [Melbourne counts, every sensor](../../catalog/melbourne-pedestrian-counting-system-grand-final-all-sensors.md),
+  "Hour against the peak hour, every sensor". So a 17:00 count is safe where the evening
+  commute sets the peak and can miss by a sixth to two-fifths on a midday street.
+  [inference] How far that carries to British high streets is [open].
   The Saturday walking peak meets a car peak. British motor traffic on Saturday peaked at
   12:00–13:00 in 2025, with cars and taxis at 198.1 on an index where Tuesday's evening peak
   was 213.7. [verified] Source:
@@ -82,6 +89,8 @@ links:
   - target: ../demand-profile/saturday-midday-peak.yml
     relationship: related-to
   - target: ../../catalog/dft-tra0307-tra0308-traffic-by-hour-and-day.md
+    relationship: cites
+  - target: ../../catalog/melbourne-pedestrian-counting-system-grand-final-all-sensors.md
     relationship: cites
   - target: ../demand-profile.ont.yml
     relationship: instance-of
