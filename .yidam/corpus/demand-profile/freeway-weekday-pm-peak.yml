@@ -39,9 +39,20 @@ description: |
   [DfT TRA0305d](../../catalog/dft-tra0305-traffic-by-month.md), "TRA0305d, cars and taxis by
   hour of day". If motorways share that shape, their busiest average August hour for cars is
   4–8% above September's and the highest of the year, because the 8% daily rise outweighs
-  the flatter day. [inference] That is an hour averaged over all days of the month. Whether
-  the holiday peak hour exceeds the weekday commuter peak hour on a motorway is still
-  [open]: no motorway or weekday hourly profile is held.
+  the flatter day. [inference] That is an hour averaged over all days of the month.
+  A weekday car profile sets the other side. On all British roads the busiest weekday car
+  hour, usually Thursday 17:00–18:00, averaged 217.2 against an average hour of 100 in
+  2022–2025, about 9.05% of an average day. [verified] Source:
+  [DfT TRA0308](../../catalog/dft-tra0307-tra0308-traffic-by-hour-and-day.md), "The busiest
+  weekday car hour, 2022–2025". On the same scale, August's busiest average hour is 202.8 on
+  all roads, 0.93 of the weekday peak, and 222.7 on motorways, 1.03 of it. [verified] Source:
+  same entry, "Against the busiest average hour of August". So on all roads the commuter
+  hour stays the heavier, and on motorways the holiday month's average hour reaches about
+  the commuter peak's level, a few percent over. [inference] Both motorway figures borrow
+  all-roads hourly and weekly shapes, and the two tables' bases differ. [verified] A 3%
+  margin is inside that error. [inference] Whether a motorway's holiday peak hour beats
+  its weekday commuter peak hour is still [open]: it is close, and no motorway hourly
+  profile is held.
   Arrivals are recorded as random because no upstream signals platoon them. Ramp metering or a
   nearby interchange could change this. [inference] No hourly volume is recorded, because
   none of the sources held reports one for a profiled freeway. [verified] Of the 249 counts
@@ -59,6 +70,8 @@ links:
   - target: ../../catalog/nchrp-599.md
     relationship: cites
   - target: ../../catalog/dft-tra0305-traffic-by-month.md
+    relationship: cites
+  - target: ../../catalog/dft-tra0307-tra0308-traffic-by-hour-and-day.md
     relationship: cites
   - target: ../demand-profile.ont.yml
     relationship: instance-of

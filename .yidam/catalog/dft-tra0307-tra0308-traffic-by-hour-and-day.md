@@ -54,6 +54,20 @@ sheets, converted from ODS by the reader.
   99.89 and 99.93. Day means of the 24 hours, cars and taxis 2025: Monday 99.5, Tuesday
   101.9, Wednesday 102.1, Thursday 104.1, Friday 109.2, Saturday 96.6, Sunday 86.7; heavy
   goods vehicles 2025: 116.5, 126.5, 124.7, 127.3, 118.5, 49.7 and 36.5.
+- **The busiest weekday car hour, 2022–2025.** TRA0308 "Cars and Taxis": the highest of the
+  120 Monday–Friday hourly values was 218.6 (Thursday 17:00–18:00) in 2022, 218.7 (Thursday
+  17:00–18:00) in 2023, 217.7 (Friday 16:00–17:00) in 2024 and 213.8 (Thursday
+  17:00–18:00) in 2025; mean 217.2. The 17:00–18:00 row, Monday to Friday, 2025: 200.4,
+  213.7, 212.4, 213.8, 205.9. Saturday's highest in 2025 was 198.1 and Sunday's 189.6, both
+  at 12:00–13:00. As shares of an average day (24 × 100), the reader's arithmetic: 217.2 is
+  9.05%, Saturday's 198.1 is 8.25%.
+- **Against the busiest average hour of August.** The reader multiplied a month's daily index
+  from [TRA0305](dft-tra0305-traffic-by-month.md) by 24 and by that month's busiest-hour
+  share from TRA0305d (August, 2022–2025 mean, 0.0807), putting it on the same "average hour
+  = 100" scale: all roads, cars and taxis, 104.7 × 24 × 0.0807 = 202.8; motorways, 115 × 24
+  × 0.0807 = 222.7. Against the weekday peak's 217.2, these are 0.93 and 1.03. The TRA0305
+  base is the 2021–2025 average day and the TRA0308 base each year's own average hour, so
+  the two scales match only roughly.
 - **Notes.** Note 1: "Indices show average daily flow on each weekday, relative to the average
   daily flow over the whole year for that combination of vehicle type and road type." Note 3
   flags years "affected by the coronavirus (COVID-19) pandemic".
