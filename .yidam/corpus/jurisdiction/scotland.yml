@@ -35,9 +35,9 @@ description: |
   before period, 1.00 (0.81–1.24). Counted per year, those casualties went from 87 to 80 in
   Scotland and from 1,765 to 1,782 in England, a relative change of 0.91 (about 0.75–1.11).
   [verified] Source: the same reading, "Scotland against England, before and after". So two
-  years of records rule out neither no effect nor a fall of about a quarter, and cannot show
-  a fall smaller than about a sixth in the share. [inference] Effects of that size need more
-  years, or exposure counts, which these records lack; the question stays [open].
+  years of records rule out a relative fall of more than about a sixth in the share, while
+  the counts allow no change or a fall of up to about a quarter. [inference] A smaller effect
+  needs more years, or exposure counts, which these records lack; the question stays [open].
 properties:
   level: subnational
   drives_on: left
