@@ -23,7 +23,18 @@ description: |
   little about which rider runs the light. [inference]
   The study has no comparison group of other motorcyclists at the same sites. [verified]
   Source: Methodology. So it cannot show that delivery riders run more red lights than other
-  riders, and what the role adds to the motorcyclist is [open]. Nor does it say how the
+  riders. [inference] British police records give a comparison group, though not delivery
+  riders as such. Of 49,803 motorcycles of 125 cc or less in injury collisions in 2021–2025,
+  10,786 were on a journey as part of work and 7,675 commuting; 72% of the work ones were
+  recorded by the Metropolitan Police. [verified] Source:
+  [STATS19 small motorcycles by purpose](../../catalog/dft-stats19-2021-2025-motorcyclists-by-month.md).
+  Within force, area and speed limit, the riders at work were no more often in a collision at
+  traffic signals than commuters, 1.06 (0.97–1.17), more often in the evening, 1.56
+  (1.45–1.69), and less often killed or seriously hurt, 0.70 (0.64–0.76). [verified] So on
+  these records the working small-motorcycle rider is an urban evening rider with less
+  severe injuries, not one over-represented at signals. [inference] More than half of the
+  machines have no purpose recorded, and "work" is not "delivery". [verified] What the role
+  adds to the motorcyclist at a red light is still [open]. Nor does it say how the
   observers told delivery riders from others, or whether one rider was counted on several
   passes. [verified] The 44.1% overrunning the stop line suggests a queue that spills past it,
   which an [advance stop line for two-wheelers](../control-device/advanced-stop-line-for-two-wheelers.yml)
@@ -46,6 +57,8 @@ links:
   - target: ../../catalog/malik-2023-delivery-riders.md
     relationship: cites
   - target: ../../catalog/santamarina-rubio-perez-2021-asl-methods.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-motorcyclists-by-month.md
     relationship: cites
   - target: ../road-user-type.ont.yml
     relationship: instance-of
