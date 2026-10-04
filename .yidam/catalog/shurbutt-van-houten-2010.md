@@ -41,6 +41,19 @@ because blank pages go unnumbered. No DOI was found on Crossref.
   raised yielding from 11 to 16 percent; two RRFBs gave 78 and four 88 percent. At 4th Street S,
   a side-mounted standard beacon gave 15 percent after 30 days from a zero baseline, and a
   two-beacon RRFB 87 percent.
+- **Standard beacon apparatus and tests** (pp. 13–15; read in a later pass). The standard
+  system "has two 12-inch-diameter yellow beacons facing both directions of traffic. The
+  beacons flash 55 times per minute, and the illumination period of the beacon is 50 percent
+  of the time." At 58th Street N, baseline against the overhead standard beacon was "not
+  significant at the 0.01 level (z = 1.06 with 85.5 percent confidence level)". At 4th Street
+  S, 46 baseline crossings, then 70 crossings each for the "side-mounted standard beacon
+  system" and a two-beacon RRFB, at 7 and 30 days, all staged; standard side-mounted against
+  RRFB "z = 11.58". The standard beacon came first and the RRFB after it at both sites.
+- **Direct aim** (pp. 25–26). The RRFB's two LEDs "flashed 190 times in the wig-wag sequence
+  during a 30-s cycle". With perpendicular lighting yielding averaged "about 80 percent";
+  Direct Aim®, angling the LEDs into the oncoming lanes, gave 89 percent, "higher yielding
+  than the parallel aim RRFB at the 0.05 level (z = 1.74 with 95.9 percent confidence level
+  one tail test)", over 100 crossings per condition.
 - **Experiment 3** (pp. 19, 21, 23, Tables 3 and 5). 22 sites: 19 in Florida, 2 in Illinois,
   1 in Washington, DC; 2 to 5 lanes; ADT about 4,800 to 30,000; posted 30–40 mi/h. "The average
   combined yielding percentage during the baseline of all 19 Florida sites was less than 1.7
@@ -56,6 +69,12 @@ because blank pages go unnumbered. No DOI was found on Crossref.
   this was not found." "If a device is not activated, it is not effective." "As more sites are
   installed, a crash study should be conducted to determine if RRFBs increase the safety of
   crossings at high ADT multilane sites."
+
+**Defect.** The 4th Street S results disagree between the text and the summary: p. 15 gives
+the side-mounted standard beacon 15 percent and the two-beacon RRFB 87 percent "after 30
+days"; p. 33 gives "from zero to 16 percent" and "72 percent". The summary's 72 matches the
+30-day RRFB figure from experiment 4, also on 4th Street (p. 26), so it may be a
+transposition, but the report does not say.
 
 Not read: nothing omitted. Figures 2–3 and 5–10 are graphs of values also given in text or
 tables. The report measures yielding only, not crashes, and its sites were chosen by the

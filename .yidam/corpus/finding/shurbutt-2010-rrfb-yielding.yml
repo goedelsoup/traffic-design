@@ -16,8 +16,19 @@ description: |
   So a yellow, non-red device reached yielding near what NCHRP 562 found only for red
   indications, on 35 mi/h multilane roads where its best non-red device managed about 63%.
   [inference] The RRFB differs from the standard beacons in its LED "stutter flash" pattern
-  and in sitting on the crossing sign itself. [verified] Source: p. 5. Which of these carries
-  the effect is [open].
+  and in sitting on the crossing sign itself. [verified] Source: p. 5. One comparison bears on
+  which carries the effect. A side-mounted standard beacon, two 12-inch incandescent lamps
+  flashing 55 times a minute, raised yielding at a 35 mi/h four-lane site from 0% to 15% at
+  30 days; a two-beacon RRFB there gave 87%. [verified] Source: pp. 13–15. The summary gives
+  16% and 72% for the same site, a discrepancy the report does not explain. [verified] Source:
+  p. 33. Either way, a beacon at the roadside rather than overhead did not of itself bring
+  yielding near the RRFB's. [inference] Aim also mattered a little: angling the RRFB's LEDs
+  into the oncoming lanes raised yielding at one site from about 80% to 89%, one-tailed
+  z = 1.74. [verified] Source: pp. 25–26. So the light, its flash pattern, brightness and aim,
+  carries most of the effect, not placement beside the sign. [inference] The report does not
+  separate flash pattern from LED brightness, and the RRFB always followed the standard
+  beacon, so time is confounded with device. [verified] Which property of the light matters
+  is [open].
 properties:
   method: before-after
   effect_value: 85
