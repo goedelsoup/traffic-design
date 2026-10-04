@@ -34,8 +34,18 @@ description: |
   wheels and a [blister surface](../control-device/blister-tactile-paving.yml) takes over the
   warning. [inference] Neither guide publishes the upstand study, so the heights tried and
   how far apart the two groups' needs were are [open].
-  What height a typical user can climb unaided, and how often a kerb without a ramp turns a
-  wheelchair user onto the carriageway, is not in any source read. [open]
+  How high a step a typical user can climb unaided has planning values, though not
+  measurements. A 1993 Swiss review gives 50 mm of level difference or gap as manageable
+  without help, after two German low-floor stop guides, and 30 mm after the Swiss accessible
+  building standard SN 521 500, which notes that 30 mm is also the least step a blind person
+  can detect. Up to 100 mm needs a helper, and the 80–100 mm that well-trained users climb
+  alone "must not set the standard, since it would exclude most wheelchair users". [verified]
+  Source: [Weidmann 1993](../../catalog/weidmann-1993-transporttechnik-der-fussganger.md)
+  §2.53.1, p. 41 (translated). So the conflict the tactile guidance resolves was already
+  visible in the Swiss standard: one height both had to be low enough to roll over and high
+  enough to feel. [inference] The sources behind those figures are guides, not tests, so the
+  share of users who manage a given height is [open], as is how often a kerb without a ramp
+  turns a wheelchair user onto the carriageway.
 properties:
   symbol: h_k
   unit: m
@@ -50,6 +60,8 @@ links:
   - target: ../../catalog/dft-2021-tactile-paving.md
     relationship: cites
   - target: ../../catalog/detr-1998-tactile-paving.md
+    relationship: cites
+  - target: ../../catalog/weidmann-1993-transporttechnik-der-fussganger.md
     relationship: cites
   - target: ../design-parameter.ont.yml
     relationship: instance-of

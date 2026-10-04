@@ -57,6 +57,23 @@ because the OCR garbles them.
 - **Counterflow.** Reported losses average about 8% in four sources and under 6% in one. Navin
   and Wheeler [122] found the loss smallest, 4%, with equal opposing streams and 14.5% at a
   90/10 split. (§4.31.2, p. 64.)
+- **Wheelchair users and walking-impaired people** (§2.53.1, pp. 40–41), read in a later
+  pass. "Die Fortbewegungsgeschwindigkeit von Personen im Rollstuhl beträgt in der Ebene etwa
+  0.5 m/s [152]" (on the level, about 0.5 m/s). Walking-impaired people manage up to 11% over
+  3 m; longer ramps at most 8% [129]. Wheelchair users manage about 5% unaided; shorter ramps
+  16% up to 0.5 m, 12% for 0.5–2.0 m, 8% for 2.0–6.0 m [152]; with helpers up to 12% over
+  longer distances [129], [166]. Obstacles: "Nach [31] und [197] können Rollstuhlfahrer eine
+  Höhendifferenz oder Spaltbreite von 50 mm ohne fremde Hilfe bewältigen" (a level difference
+  or gap of 50 mm without help). [166] sets 30 mm, noting "dass dies gleichzeitig das
+  Minimalmass darstellt, bei welchem Blinde einen Absatz zu erkennen vermögen" (that this is
+  also the minimum at which blind people can detect a step). Up to 100 mm with a helper [31].
+  That well-trained users climb 80–100 mm unaided "darf dagegen nicht massgebend sein, da dies
+  die meisten Rollstuhlfahrer ausschliessen würde" (must not set the standard, since it would
+  exclude most wheelchair users) [62]. Sources: [152] Schaufelberger, ITEP-EPFL 1992; [129]
+  Oswald, ETH 1986; [166] Schweizerischer Invalidenverband, Norm SN 521 500, 1989; [62] Girnau
+  and Müller-Hellmann 1989; [31] Bundesminister für Verkehr, low-floor stop design, 1992;
+  [197] anonymous, the same title, c. 1992, probably the same document. The 0.5 m/s is not
+  said to be measured.
 - **Its own caveat.** "Der mutmassliche Verlauf wird durch die hier verwendete Formel von
   Kladek noch nicht ganz befriedigend dargestellt, namentlich bei Treppen." (The formula does
   not yet represent the presumed shape fully satisfactorily, especially on stairs.) (§5.2,

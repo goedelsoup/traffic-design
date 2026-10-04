@@ -23,7 +23,13 @@ description: |
   speeds bracket the 1.07 m/s design walking speed of
   [walking speed](../human-factor/walking-speed.yml), and the slowest uphill speeds fall
   below it. [inference] They were measured over short laboratory runs, not across a street,
-  so how fast a wheelchair user crosses a road is still [open]. A raised kerb without a ramp
+  so how fast a wheelchair user crosses a road is still [open]. A 1993 Swiss planning
+  review used far less, "about 0.5 m/s" on the level, after a 1992 Lausanne guide, and does
+  not say it was measured. [verified] Source:
+  [Weidmann 1993](../../catalog/weidmann-1993-transporttechnik-der-fussganger.md) p. 40. That
+  is under half the laboratory speeds. [inference] Whether it was a conservative design value
+  or a speed for a different population cannot be told, so the crossing speed stays [open].
+  A raised kerb without a ramp
   is a separate barrier; see [kerb height](../design-parameter/kerb-height.yml). [inference]
 
   **In a crowd at a bottleneck.** In one laboratory experiment, a group of up to 25 people
@@ -58,6 +64,8 @@ links:
     relationship: related-to
     claim_tag: inference
   - target: ../../catalog/geoerg-2024-heterogeneous-crowd-bottleneck.md
+    relationship: cites
+  - target: ../../catalog/weidmann-1993-transporttechnik-der-fussganger.md
     relationship: cites
   - target: ../road-user-type.ont.yml
     relationship: instance-of
