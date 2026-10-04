@@ -27,8 +27,15 @@ description: |
   trips were to or from school. [verified] Source:
   [National Travel Survey](../../catalog/dft-nts-2025-school-trips.md) NTS0502a–b, 2025. So near
   schools the busiest pedestrian hour of the afternoon may be the
-  [school run](weekday-school-run.yml), not this one. [inference] Whether that holds for
-  intersection counts, which measure vehicles passing rather than trips starting, is [open].
+  [school run](weekday-school-run.yml), not this one. [inference]
+  British car and taxi flows on all roads do not show it. In 2022–2025 the 15:00 hour carried
+  0.91 of the 17:00 hour in September and 0.90 in August, when schools are shut, while the
+  08:00 hour fell from 0.80 of 17:00 in September to 0.67 in August. [verified] Source:
+  [DfT TRA0305d](../../catalog/dft-tra0305-traffic-by-month.md), "TRA0305d, cars and taxis by
+  hour of day". So school term lifts the morning car hour by about a fifth but the 15:00 car
+  hour, against 17:00, by under 2%: the school run's trip-start peak barely registers as
+  vehicles passing, at network level. [inference] The sheet pools all roads and all days of
+  the week, so an intersection next to a school may still peak at 15:00. [open]
 properties:
   volume: 1800
   period: peak-hour
@@ -46,6 +53,8 @@ links:
   - target: ../../catalog/nchrp-599.md
     relationship: cites
   - target: ../../catalog/dft-nts-2025-school-trips.md
+    relationship: cites
+  - target: ../../catalog/dft-tra0305-traffic-by-month.md
     relationship: cites
   - target: ../demand-profile.ont.yml
     relationship: instance-of
