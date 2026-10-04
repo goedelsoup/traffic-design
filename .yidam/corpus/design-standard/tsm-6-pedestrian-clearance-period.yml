@@ -29,7 +29,19 @@ description: |
   walker needs 3.8 s more than the 1.2 m/s timing, against 2.2 s more than the US 3.5 ft/s
   timing. [inference] Source: [the ped-crossing-time calculator](../../computed/ped-crossing-time.yml). The manual gives no
   derivation for 1.2 m/s and reports no evaluation of how many people are left on the
-  crossing at either speed. [verified] Whether UK walkers match the US figures is [open].
+  crossing at either speed. [verified] A European review gives the spread the manual does
+  not. Seventeen standard deviations from twelve sources average 0.26 m/s, 19.3% of a mean
+  free speed of 1.34 m/s, and the cumulative curve is read as "30% of pedestrians are slower
+  than 1.2 m/s"; 15.87% fall below 1.08 m/s. [verified] Source:
+  [Weidmann 1993](../../catalog/weidmann-1993-transporttechnik-der-fussganger.md) §3.3,
+  pp. 53–54 (translated). On that spread 1.2 m/s is about the 30th percentile and 1.0 m/s
+  about the 10th. [inference] Seventeen crossing values in the same review averaged
+  1.28 m/s rather than 1.34. [verified] Source: p. 43. With the same spread that would put
+  about 38% of crossers below 1.2 m/s. [inference] So European pooled data agree with the US
+  figures that the conventional 1.2 m/s leaves well over 15% of walkers slower than the
+  timing assumes. [inference] Neither source is British, the bands are a fitted normal
+  curve, and the review notes that some data bunch at the slow end with a few fast outliers, so whether
+  UK walkers match these figures is still [open].
 properties:
   document: Traffic Signs Manual, Chapter 6, Traffic Control (Department for Transport and the devolved administrations, 2019)
   clause: Tables 11-1 and 11-2, Sections 11.8–11.10 and 18.6
@@ -62,6 +74,8 @@ links:
     claim_tag: verified
     source: dft-2019-traffic-signs-manual-chapter-6
   - target: ../../catalog/dft-2019-traffic-signs-manual-chapter-6.md
+    relationship: cites
+  - target: ../../catalog/weidmann-1993-transporttechnik-der-fussganger.md
     relationship: cites
   - target: ../design-standard.ont.yml
     relationship: instance-of

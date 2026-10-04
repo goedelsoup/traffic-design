@@ -201,7 +201,7 @@ Sorted by: kind, then alphabetically.
 | [nchrp-1043-maximum-entering-design-speed.yml](design-standard/nchrp-1043-maximum-entering-design-speed.yml) | design-standard | NCHRP 1043 maximum entering design speed | 4 | 2v / 1i / 0o | 0v / 1i / 0o | 26 |
 | [sa-dpti-scramble-crossing.yml](design-standard/sa-dpti-scramble-crossing.yml) | design-standard | South Australia DPTI conditions for scramble pedestrian crossings | 5 | 11v / 2i / 1o | — | 47 |
 | [tsm-6-cycle-early-release.yml](design-standard/tsm-6-cycle-early-release.yml) | design-standard | Traffic Signs Manual cycle early release duration | 9 | 7v / 5i / 1o | 2v / 3i / 0o | 64 |
-| [tsm-6-pedestrian-clearance-period.yml](design-standard/tsm-6-pedestrian-clearance-period.yml) | design-standard | Traffic Signs Manual pedestrian clearance period | 9 | 7v / 4i / 1o | 5v / 2i / 0o | 67 |
+| [tsm-6-pedestrian-clearance-period.yml](design-standard/tsm-6-pedestrian-clearance-period.yml) | design-standard | Traffic Signs Manual pedestrian clearance period | 10 | 9v / 7i / 1o | 5v / 2i / 0o | 81 |
 | [wales-20mph-restricted-roads-default.yml](design-standard/wales-20mph-restricted-roads-default.yml) | design-standard | Wales 20 mph default limit on restricted roads | 7 | 11v / 5i / 1o | 1v / 1i / 0o | 63 |
 | [bicycle-street.yml](facility/bicycle-street.yml) | facility | Bicycle street with motor traffic admitted | 13 | 32v / 9i / 1o | 7v / 4i / 0o | 142 |
 | [bus-stop-bypass.yml](facility/bus-stop-bypass.yml) | facility | Bus stop bypass | 10 | 15v / 7i / 1o | — | 69 |

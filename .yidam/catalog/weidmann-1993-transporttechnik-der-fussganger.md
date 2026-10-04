@@ -159,6 +159,18 @@ because the OCR garbles them.
   Treppen mehr zu bewältigen vermögen [82]" (between 50 and 80 the share who can no longer
   manage stairs rises tenfold); Abb. 38 plots it by age band. Neither the sample size of
   [106] nor how "older" is defined is given.
+- **Spread of walking speeds** (§3.3, pp. 53–54), read in a later pass. "Insgesamt zeigen
+  die Geschwindigkeiten eine Normalverteilung um den Mittelwert. Die total 17
+  Streuungswerte aus zwölf Quellen … ergeben im Mittel eine Standardabweichung σ von
+  0.26 m/s oder 19.3 % des Mittelwertes." The listed bands: 0.13% below 0.56 m/s, 2.28%
+  below 0.82, 15.87% below 1.08, 50% below 1.34, 84.13% below 1.60, 97.72% below 1.86 and
+  99.87% below 2.12 m/s. Abb. 51, the cumulative curve, is captioned "Ablesebeispiel: 30 %
+  der Fussgänger sind langsamer als 1.2 m/s" (reading example: 30% of pedestrians are
+  slower than 1.2 m/s). Some sources show "eine positive Schiefe (Konzentration im tieferen
+  Geschwindigkeitsbereich)" with a few very high values, from measurements near public
+  transport or in commuter traffic; [155] saw mainly children running across a carriageway
+  crossing. The bands are the normal distribution applied to the pooled mean and σ, not
+  counted shares; the twelve sources are not said to be crossings.
 - **Its own caveat.** "Der mutmassliche Verlauf wird durch die hier verwendete Formel von
   Kladek noch nicht ganz befriedigend dargestellt, namentlich bei Treppen." (The formula does
   not yet represent the presumed shape fully satisfactorily, especially on stairs.) (§5.2,
