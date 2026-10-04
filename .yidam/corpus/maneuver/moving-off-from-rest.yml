@@ -40,8 +40,19 @@ description: |
   front of a crossing, the hazard is in the first metres after the green, not at speed.
   [inference] Speed management does not reach it; what might is a stop line set back from
   the crosswalk or a cab from which the driver can see the ground in front. [inference] The
-  data hold neither, so their effect is [open] in this corpus. Why the goods-vehicle deaths
-  are so high is not recorded either: whether the pedestrians were unseen, run over rather
+  data hold neither, so their effect is [open] in this corpus.
+
+  **Who dies.** Of the 167 struck by a goods vehicle moving off, 72 were 60 or older, and 20
+  of the 25 killed were. [verified] Among those struck by a car moving off, 21% were 60 or
+  older. [inference] Older pedestrians died far more often once struck: 28% against 5% under
+  60, odds ratio 6.9 (2.5–19.5). [verified] Source:
+  [STATS19 moving off](../../catalog/dft-stats19-2021-2025-moving-off-pedestrians.md). So
+  slow walkers still in front of a cab when it starts are much of the toll. [inference] Age
+  does not explain the gap with cars: within age bands a goods vehicle moving off is still
+  about 31 times as deadly, 30.7 (16.4–57.2). [verified] Fifteen of the 25 deaths were of
+  people crossing from the driver's nearside, against five from the offside, a difference in
+  fatality that is not significant, 1.80 (0.58–5.58). [verified] Why the goods-vehicle deaths
+  are so high is otherwise not recorded: whether the pedestrians were unseen, run over rather
   than thrown, or both, is [open].
 properties:
   maneuver_kind: through
