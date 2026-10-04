@@ -8,7 +8,7 @@ ttl_days: 1825
 location:
   - kind: url
     value: https://www.fhwa.dot.gov/publications/research/safety/pedbike/10041/10041.pdf
-    description: "Report PDF, December 2010, 87 pages; technical report page, chapter 1, the Cambridge and Chapel Hill spacing and sidewalk results (pp. 22-31, 45-52) and chapter 7 (pp. 73-75) read"
+    description: "Report PDF, December 2010, 87 pages; technical report page, chapters 1 and 2 (pp. 1-8), the Cambridge and Chapel Hill spacing and sidewalk results (pp. 22-31, 45-52) and chapter 7 (pp. 73-75) read"
 ---
 
 William W. Hunter, Libby Thomas, Raghavan Srinivasan and Carol A. Martell, *Evaluation of Shared
@@ -54,6 +54,34 @@ report's printed page numbers.
 - **Conclusion (p. 75).** "Results indicate that sharrows increased operating space for
   bicyclists. Sharrows have reduced sidewalk riding not only in the current study but also in
   Gainesville, FL".
+
+## Earlier evaluations, as the report summarises them
+
+Read in a later reading: chapter 1 (pp. 2–5) and chapter 2, the literature review (pp. 7–8).
+The primary studies, the San Francisco evaluation (the report's reference 3) and Pein, Hunter
+and Stewart (reference 4), were not read.
+
+- **Gainesville, FL, bike-in-house marking (p. 3).** "It was found that the markings increased
+  the safety margin for bicyclists riding near the curb. Additionally, sidewalk riding
+  decreased."
+- **Gainesville in detail (p. 8).** A four-lane arterial, 35,000 vehicles a day, 30 mi/h,
+  outside lanes 15 ft to the curb, no parking; the marking's centre 3.5 ft from the curb.
+  "There was a statistically significant increase in the proportion of bicyclists riding in the
+  street in the correct direction (with traffic) from the before period (39 percent) to the
+  after period (45 percent)." Riders in the street moved from 1.6 to 1.8 ft from the curb;
+  passing space rose from 6.0 to 6.1 ft, "not considered practically significant". No
+  separate sidewalk share is given on p. 8.
+- **San Francisco, CA, two designs (p. 7).** A before-after study on six segments beside
+  parallel parking, markings 11 ft from the curb, 2,000 to over 4,000 vehicles per lane per
+  day. "Both shared lane markings led to the following results: • 25 to 35 percent fewer
+  sidewalk riders." Also "3 to 4 inches more space between bicycles and parked vehicles" and
+  "More than 2 ft of additional space between bicycles and passing motor vehicles". "Some
+  potential confounding treatments were removed prior to the installation of the shared lane
+  markings at two of the sites, but it is unknown whether these would have had an effect on
+  before or after measurements and results."
+- **Why it matters, as the report puts it (p. 7).** "Sidewalk and wrong-way bicycle riding
+  have been overrepresented in collisions with motorists turning right on red, driving out at
+  a midblock location, and proceeding through a junction."
 
 ## Defects
 
