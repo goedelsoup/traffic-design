@@ -32,7 +32,15 @@ description: |
 
   **What remains unexplained.** Even with volumes and limits held, every other road type kept
   higher odds than residential roads. [verified] What in the street does that is [open]. Few
-  junctions, slower actual speeds and different riders are all candidates. [inference] The
+  junctions, slower actual speeds and different riders are all candidates. [inference]
+  Splitting the points by junction status thins the first. Away from junctions, with volumes
+  held, secondary roads had 2.07 (1.44–2.99) times residential odds, primary 1.79
+  (1.20–2.67) and tertiary 1.40 (1.03–1.90); at junctions the same gaps were 1.65, 1.41 and
+  1.22. [verified] Source: Appendix A, Tables A.1 and A.2, Model 3. So the residential
+  advantage holds along the link, where junction count plays no part, and is if anything
+  larger there. [inference] Junction status was coded by police, which the authors call
+  "somewhat subjective". [verified] Source: footnote 8. Speeds, riders and the street's
+  surroundings remain the candidates. [inference] The
   study had no speed, parking or cycle-infrastructure data and could not control for who
   rides there. [verified] Source: §2.3, §4.2.2.
 
