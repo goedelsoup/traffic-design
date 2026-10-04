@@ -47,7 +47,16 @@ description: |
   [Wood et al. 2014](../../catalog/wood-2014-seeing-pedestrians-at-night.md) Results and
   Table 2. Part of that gap is the time to press a response pad. [verified] See
   [night-time pedestrian recognition](../human-factor/night-pedestrian-recognition.yml).
-  How large either effect is at a given junction is [open]. The same person later walks as an
+  British crash records show the night gap on real roads. Holding speed limit and area,
+  car drivers aged 70 and over were over-represented in single-vehicle pedestrian
+  collisions by an odds ratio of 1.49 against drivers of 30–59 in daylight and 2.02 in
+  darkness on lit roads, about half as much again. [verified] Source:
+  [STATS19 crossing type and darkness](../../catalog/dft-stats19-2021-2025-crossing-type-darkness.md),
+  "Car drivers aged 70 and over, by lighting". On unlit roads it was 1.23 (0.99–1.53), but
+  few pedestrians walk there. [verified] So street lighting does not close the older
+  driver's night deficit; the gap shows most on lit urban streets, where most night walking
+  is. [inference] This is induced exposure without a check on fault or on when older people
+  drive. [inference] How large either effect is at a given junction is [open]. later walks as an
   [older pedestrian](older-pedestrian.yml), so one design serves both roles. [inference]
   At junctions, the shortfall can be in how far the head turns. In a simulator with stop- and
   yield-controlled T-intersections, older drivers with normal vision missed a pedestrian figure
@@ -100,5 +109,7 @@ links:
     relationship: cites
   - target: ../maneuver/far-side-turn-across-oncoming.yml
     relationship: related-to
+  - target: ../../catalog/dft-stats19-2021-2025-crossing-type-darkness.md
+    relationship: cites
   - target: ../road-user-type.ont.yml
     relationship: instance-of
