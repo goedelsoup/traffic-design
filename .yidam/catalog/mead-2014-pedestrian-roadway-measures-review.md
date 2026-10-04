@@ -19,7 +19,11 @@ footer, which matches the PDF page.
 ## What was read
 
 - **Zegeer et al., p. 63.** Of 1,297 intersections studied, 109 (8.4%) had exclusive timing, 658
-  concurrent, 508 no pedestrian signal. "Exclusive timing produced statistically significant
+  concurrent, 508 no pedestrian signal. The table defines exclusive timing as a phase "where
+  motor traffic is stopped in all directions", and adds: "A variation of this timing strategy
+  is the “scramble” or “Barnes Dance” phase, which allows pedestrians to cross diagonally
+  through the intersection as well as across the intersecting roadways". How many of the 109
+  were scrambles is not given. "Exclusive timing produced statistically significant
   fewer (about half) of the pedestrian crashes as concurrent timing or signals with no
   pedestrian signals. However, this was only true at locations with pedestrian volumes of more
   than 1,200 people per day". "Zegeer et al. controlled for the effects of pedestrian volume,
@@ -30,7 +34,13 @@ footer, which matches the PDF page.
   turning crashes, both significant at 0.001.
 - **Israel, pp. 63–64.** 320 signalised intersections in Tel Aviv, Jerusalem and Haifa, 1,310
   pedestrian crashes: signal timing "had only a slight effect on pedestrian crashes"; exclusive
-  phases had fewer crashes "where vehicle and pedestrian volumes were higher".
+  phases had fewer crashes "where vehicle and pedestrian volumes were higher". A later reading
+  added the rest of the passage: the study analysed "1,310 pedestrian accidents and 5,132
+  vehicle crashes", and "The type of signal timing provided for pedestrians had only a slight
+  effect on pedestrian crashes and no effect on vehicle injury crashes, especially where
+  vehicle volumes were low (less than 18,000 ADT)" (p. 64). The study is dated 1987 and
+  cited as (3); its comparison is concurrent and exclusive timing against no pedestrian
+  interval.
 - **Scramble evaluations, pp. 73–74.** The Oakland Chinatown scramble (Bechtel et al. 2004) saw
   a significant fall in pedestrian–vehicle conflicts and a rise in pedestrian violations, "at
   least 25 percent" of them "safe-side" crossings. The Calgary pilot (Kattan et al. 2009)
