@@ -137,6 +137,35 @@ and joined the collision's `road_type` (6 "Single carriageway", 3 "Dual carriage
 
 Odds ratios and Woolf 95% intervals by the reader.
 
+## Pedestrian casualties by age and speed limit
+
+A later reading (2026-10-03) took every pedestrian casualty, whatever the crossing code and
+light, by `age_of_casualty` in three groups, 0–14, 15–59 and 70 and over, and the collision's
+`speed_limit`. Of 94,398 pedestrian casualties, 10,034 had no age or were aged 60–69 and are
+left out. Killed over casualties, then the KSI share:
+
+| Speed limit | 0–14 | 15–59 | 70+ |
+|---|---|---|---|
+| 20 mph | 15 / 4,792 (0.31%); 24.1% | 82 / 14,103 (0.58%); 25.0% | 90 / 2,542 (3.54%); 45.9% |
+| 30 mph | 47 / 15,195 (0.31%); 27.0% | 378 / 34,543 (1.09%); 27.5% | 412 / 7,090 (5.81%); 48.7% |
+| 40 mph | 7 / 681 (1.03%); 34.8% | 120 / 2,323 (5.17%); 42.6% | 57 / 316 (18.04%); 66.5% |
+| 50–70 mph | 9 / 210 (4.3%) | 384 / 2,308 (16.6%) | 70 / 260 (26.9%) |
+
+The reader's odds ratios for death, higher limit against lower, Mantel–Haenszel over urban or
+rural area (`urban_or_rural_area` 1 or 2), Robins–Breslow–Greenland intervals; the ratio of
+odds ratios, children against 15–59, is crude with a Woolf interval:
+
+| Comparison | 0–14 | 15–59 | 70+ | Children / 15–59 |
+|---|---|---|---|---|
+| 30 against 20 mph | 0.96 (0.53–1.72) | 1.89 (1.49–2.41) | 1.69 (1.34–2.13) | 0.52 (0.28–0.98) |
+| 40 against 30 mph | 3.04 (1.34–6.91) | 4.81 (3.86–6.00) | 3.63 (2.67–4.93) | 0.68 (0.30–1.55) |
+| 40+ against 20–30 mph | 4.86 (2.64–8.95) | 11.24 (9.29–13.61) | 5.15 (4.04–6.56) | 0.46 (0.26–0.81) |
+
+For killed or seriously injured, 30 against 20 mph was 1.16 (1.08–1.25) for children, 1.15
+(1.09–1.20) for 15–59 and 1.13 (1.03–1.24) for 70+; 40 against 30 was 1.43, 2.00 and 2.14.
+At the same limit, a child casualty's crude odds of death against 15–59 were 0.54
+(0.31–0.93) at 20 mph, 0.28 (0.21–0.38) at 30 and 0.19 (0.09–0.41) at 40.
+
 ## Defects noticed
 
 - **No beacon field.** The files say a crossing was a Zebra, not whether its globes were lit,
@@ -148,5 +177,8 @@ Odds ratios and Woolf 95% intervals by the reader.
   darkness share is the make-up of casualties, not a rate.
 - **Few lit fast roads.** Lit darkness at 60 and 70 mph has 74 and 83 pedestrian casualties,
   so the lit rates that the unlit fast roads are set against are unstable.
+- **Speed limit is not impact speed.** The limit is the road's, not the vehicle's speed at
+  impact, and children may be hit by slower or reversing vehicles on the same road; the files
+  record neither impact speed nor manoeuvre in this reading.
 - **Severity is the police record.** The KSI split uses `casualty_severity`, not the adjusted
   severity columns.
