@@ -19,8 +19,14 @@ description: |
   **A reading against the design cycle.** LTN 1/20 designs for a cycle "2.8m long and 1.2m
   wide". [verified] Source: LTN 1/20 §5.4.1. A 4 m box holds one such cycle with 1.2 m to spare.
   A 7.5 m box holds two in line. [inference] So the minimum depth leaves little room for a
-  cargo bike or tricycle to wait behind another rider. [inference] No source here counts how
-  many cyclists use a box at once, or how depth changes where they wait. [open]
+  cargo bike or tricycle to wait behind another rider. [inference]
+  In Portland, a second cyclist arrived to find one already waiting in the box's bike-lane
+  position 73 times, against 555 stops with no other bike. Of those 73, 28 moved across into
+  the box in front of the motor traffic and 45 stopped behind the first rider, short of the box.
+  [verified] Source: [Dill et al. 2010](../../catalog/dill-2010-bike-boxes-portland-draft.md)
+  Table 7, p. 23. So in about one stop in nine the box held two riders, and most second riders
+  queued in line rather than using the width. [inference] The report gives no box depth, so how
+  depth changes where they wait is still [open].
 
   **Depth is not the main limit.** The box helps only cyclists who arrive on red. [verified]
   Source: LTN 1/20 §10.6.43. The guide limits ASLs to approaches with under 5,000 PCUs a day, at most two lanes, green for no
@@ -53,6 +59,8 @@ links:
     claim_tag: verified
     source: dft-2019-traffic-signs-manual-chapter-6
   - target: ../../catalog/dft-2019-traffic-signs-manual-chapter-6.md
+    relationship: cites
+  - target: ../../catalog/dill-2010-bike-boxes-portland-draft.md
     relationship: cites
   - target: ../../catalog/dft-2020-ltn-1-20-cycle-infrastructure-design.md
     relationship: cites
