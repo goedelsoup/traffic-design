@@ -25,8 +25,17 @@ description: |
   lanes, every NIST stair held one lane and only the widest, at 1232 mm, room for two; the
   62% at 729–813 mm held one with room to spare. [inference] If walkers keep to lanes,
   width differences within that range would not add a lane, which fits the drills finding
-  no width effect. [inference] Neither text tests lanes against a queued stair, so whether
-  width governs flow under a queue, smoothly or in steps, is still [open].
+  no width effect. [inference]
+  The same review's sizing rule for a stair fed by a train treats the two cases differently.
+  The usable width is the platoon divided by specific capacity and the allowed clearing time,
+  BN = F/(Ls·tA), a smooth function of width. With counterflow it adds "at least one lane
+  width", and a loss width for each boundary, usually two. [verified] Source: Weidmann
+  p. 82 (translated; OCR loses Eq. 33, see the catalog's defects). So 300 passengers leaving
+  up a stair within 120 s need about 2.94 m usable at 0.850 persons/m-s, and about 4.2 m in
+  all with a 0.60 m lane and 0.31 m for each handrail. [inference] The rule is smooth for
+  one-way flow and stepped only for the opposing lane. [inference] It is a design convention,
+  not a test. [inference] Neither text tests lanes against a queued stair, so whether width governs flow
+  under a queue, smoothly or in steps, is still [open].
 properties:
   symbol: W_e
   unit: m
