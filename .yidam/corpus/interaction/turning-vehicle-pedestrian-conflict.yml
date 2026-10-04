@@ -11,8 +11,21 @@ description: |
   near side, the [right-turning truck conflict](right-turning-truck-vulnerable-user-conflict.yml)
   is the heavier-vehicle case. At four Nanjing intersections, 149 of 171 coded conflicts with
   right-turning trucks were with e-bike riders and 11 with pedestrians. [verified] Source:
-  [Zhu 2025](../../catalog/zhu-2025-nanjing-right-turn-trucks.md) Table 2. How far that mix
-  holds where e-bikes are fewer is [open].
+  [Zhu 2025](../../catalog/zhu-2025-nanjing-right-turn-trucks.md) Table 2. Where e-bikes are
+  fewer the mix shifts towards pedestrians. In Great Britain, 2021–2025, a goods vehicle of
+  7.5 t or more turning left, the nearside turn there, was in 274 police-recorded injury
+  collisions with one other party: 78 with a cyclist, 54 with pedestrians, 91 with a car.
+  [verified] Source:
+  [STATS19 vehicles turning left](../../catalog/dft-stats19-2021-2025-moving-off-pedestrians.md).
+  Pedestrians are 41% of the vulnerable parties there, against 7% of Nanjing's coded
+  conflicts. [inference] That compares injury collisions with conflicts, so it bounds the
+  shift rather than measuring it. [inference] Against a left-turning car, the other party of
+  a heavy goods vehicle is more often a pedestrian, odds ratio 1.65 (1.21–2.25) after area
+  and speed limit, and not more often a cyclist, 1.06 (0.81–1.40). [verified] Eleven of 59
+  pedestrians struck by a left-turning heavy goods vehicle died, against 20 of 2,853 struck
+  by a left-turning car. [verified] So in Britain the heavy-vehicle turn is chiefly a
+  pedestrian severity problem. [inference] How often each party is exposed to such turns is
+  [open]: no counts of turns or crossings are held.
   Separating the turn in time is not proven to help pedestrians. Where 148 signals in three
   cities gave left turns a protected arrow, the pedestrian crash modification factor was 1.091
   (SE 0.066), not significant. [verified] Source:
@@ -36,6 +49,8 @@ links:
   - target: ../../catalog/fhwa-hrt-18-044.md
     relationship: cites
   - target: ../../catalog/zhu-2025-nanjing-right-turn-trucks.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-moving-off-pedestrians.md
     relationship: cites
   - target: ../interaction.ont.yml
     relationship: instance-of

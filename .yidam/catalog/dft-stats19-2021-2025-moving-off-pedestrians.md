@@ -101,6 +101,35 @@ front, 19 of them fatally.
 Of the 100 cyclists hurt by a goods vehicle over 3.5 t moving off, its first point of impact
 was the front for 51 and the nearside for 25.
 
+## Vehicles turning left, by the other party
+
+A later reading took collisions in which exactly one vehicle row had `vehicle_manoeuvre` 7
+"Turning left", the nearside turn in Great Britain, and that vehicle was a 21 "Goods 7.5
+tonnes mgw and over", 20 "Goods over 3.5t. and under 7.5t", 19 "Van / Goods 3.5 tonnes mgw
+or under" or 9 "Car". The other party is either the pedestrian casualties of a
+single-vehicle collision (`casualty_class` 3) or, in a two-vehicle collision with no
+pedestrian casualty, the other vehicle by `vehicle_type` (pedal cycle 1; motorcycle 2–5, 23,
+97; car or taxi 8, 9). Casualties counted are the other party's; fatal is
+`casualty_severity` 1.
+
+| Turning vehicle | Collisions | Car or taxi | Pedal cycle | Pedestrian | Motorcycle | Rest |
+|---|---:|---:|---:|---:|---:|---:|
+| Goods 7.5 t and over | 274 | 91 | 78 | 54 | 24 | 27 |
+| Goods 3.5–7.5 t | 95 | 23 | 37 | 18 | 10 | 7 |
+| Van | 2,022 | 428 | 805 | 323 | 284 | 182 |
+| Car | 18,206 | 6,342 | 5,502 | 2,753 | 1,994 | 1,615 |
+
+Fatal casualties of the other party, goods 7.5 t and over: pedestrians 11 of 59, cyclists 13
+of 78, motorcyclists 2 of 24, car occupants 0 of 98. Car turning left: pedestrians 20 of
+2,853, cyclists 2 of 5,504.
+
+Computed here (Woolf intervals; Mantel–Haenszel across urban or rural by speed limit 20–30
+against 40–70): odds that the other party of a left-turning goods vehicle of 7.5 t and over
+is a pedestrian, against a left-turning car, 1.38 (1.02–1.86), adjusted 1.65 (1.21–2.25);
+a cyclist 0.92 (0.71–1.20), adjusted 1.06 (0.81–1.40). Goods 3.5–7.5 t: pedestrian 1.33
+(0.79–2.25), cyclist 1.48 (0.97–2.26), adjusted. Van: pedestrian 1.04 (0.91–1.18), cyclist
+1.51 (1.37–1.66), adjusted.
+
 ## Defects noticed
 
 - **No exposure.** Nothing counts how often vehicles move off from rest, where, or with
