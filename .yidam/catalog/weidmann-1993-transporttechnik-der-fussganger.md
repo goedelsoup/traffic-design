@@ -171,6 +171,20 @@ because the OCR garbles them.
   transport or in commuter traffic; [155] saw mainly children running across a carriageway
   crossing. The bands are the normal distribution applied to the pooled mean and σ, not
   counted shares; the twelve sources are not said to be crossings.
+- **Sway, carried loads and the walking lane** (§4.21.2, pp. 57–59), read in a later pass.
+  The body's centre sways "innerhalb einer Bandbreite von rund 5 cm" even on an ideal line
+  [118]; "die Gesamtschwankung der Fussgänger für 85 % der Fussgänger in einer Bandbreite
+  von 28.2 cm liegt, es treten aber Werte bis über 60 cm auf", and the band widens with speed
+  [125] (p. 57). Abb. 55 (p. 58), from [158], gives what pedestrians carry: both hands empty
+  25.8%, one small item (handbag) 37.1%, one medium item (shopping bag) 20.8%, one large
+  (suitcase) 1.6%. Abb. 56 (p. 59) gives the 50% and 85% widths of an empty-handed walker as
+  64 and 73 cm. Combining sway and the frequency-weighted width, "Diese ist für die Hälfte
+  der Fussgänger schmaler als 0.82 m und für 85 % der Fussgänger schmaler als 1.01 m"
+  (the walking lane is narrower than 0.82 m for half of pedestrians and 1.01 m for 85%). 29
+  values in the literature average "lediglich 0.71 m", from 0.56 to 1.00 m, and about 0.60 m
+  on stairs and ramps; these "sind indessen für allgemeine Verhältnisse ungenügend und
+  gelten höchstens, wenn keine Gepäckbeförderung angenommen werden muss" (are inadequate for
+  general conditions and hold at most where no luggage need be assumed) (p. 59).
 - **Its own caveat.** "Der mutmassliche Verlauf wird durch die hier verwendete Formel von
   Kladek noch nicht ganz befriedigend dargestellt, namentlich bei Treppen." (The formula does
   not yet represent the presumed shape fully satisfactorily, especially on stairs.) (§5.2,
