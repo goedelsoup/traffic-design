@@ -82,6 +82,31 @@ Pedestrian casualties in collisions where a footway cycle was the only vehicle: 
 180; 56–65, 78; 66–75, 62; over 75, 45; missing, 12. For carriageway cycles alone with a
 pedestrian, 1,251 pedestrian casualties, 118 of them on the footway or verge.
 
+## Cyclist rider casualties by age, alone or not
+
+A later reading took every casualty with `casualty_type` 1 (cyclist) and `casualty_class` 1
+"Driver or rider", 77,343, of whom 2,439 had `age_of_casualty` missing. "Alone" means the
+collision had one vehicle row and no pedestrian casualty. Its own vehicle's
+`vehicle_manoeuvre` was joined by `vehicle_reference`.
+
+| Rider age | Rider casualties | Alone | Fatal, alone | Fatal, with another party | Killed or serious, alone |
+|---|---:|---:|---:|---:|---:|
+| 25–59 | 47,091 | 1,789 (3.8%) | 22 | 199 | 880 |
+| 60–69 | 5,350 | 350 (6.5%) | — | — | — |
+| 70 and over | 2,362 | 199 (8.4%) | 25 | 77 | 139 |
+
+Manoeuvre of the lone rider, 25–59 against 70 and over: 19 "Going ahead" 1,177 and 167; 99
+"unknown (self reported)" 388 and 5; turning right (9) 51 and 8; slowing or stopping (4) 43
+and 8; turning left (7) 40 and 4; moving off (5) 30 and 3. Across all lone riders of these
+ages, 426 of 2,338 had the manoeuvre 99 or missing.
+
+Computed here (Woolf intervals; Mantel–Haenszel across urban or rural by 20–30 mph or not):
+odds of a rider casualty being alone, 70 and over against 25–59, 2.33 (2.00–2.71), adjusted
+1.87 (1.60–2.19); 60–69, 1.77 (1.57–2.00), adjusted 1.49 (1.32–1.68). Among lone riders,
+odds of a low-speed manoeuvre (codes 3–10 except going ahead: waiting, slowing, moving off,
+turning) rather than going ahead, 70 and over against 25–59, 0.96 (0.61–1.52); 60–69, 0.94
+(0.65–1.35).
+
 ## Defects noticed
 
 - **No exposure.** Nothing records how much cycling happens on footways, so these are crash
@@ -94,5 +119,9 @@ pedestrian, 1,251 pedestrian casualties, 118 of them on the footway or verge.
 - **Severity reporting is mixed.** Raw `casualty_severity` was used; police forces moved to
   injury-based reporting at different times, which raises the recorded serious share. Both
   groups are affected, but not necessarily equally.
+- **Lone falls are mostly outside police data, and self-reports differ by age.** A cyclist
+  who falls alone is recorded only if police attend or are told. Code 99 "unknown (self
+  reported)" covers 22% of lone riders aged 25–59 but 3% of those 70 and over, so how riders
+  of different ages reach the record is not the same.
 - **Footway cycling unreported.** A footway rider who hits a pedestrian without injury, or who
   falls alone, is outside the data.
