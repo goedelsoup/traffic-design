@@ -161,6 +161,28 @@ Each sensor had 12 or 13 Mondays and Fridays and 33–39 midweek days, except lo
 School-term weeks only, the medians were 1.02, 0.72, 0.82, 0.87, 0.85 and 0.88, and the
 Friday 08:00 range 0.54–0.87.
 
+## Sunday against the other days, every sensor
+
+A later reading took August–October 2025, complete days only, both directions summed, with
+Friday 26 September (public holiday) and Saturday 27 September (Grand Final) removed. Sensors
+needed at least 8 complete days of each weekday and a mean of at least 2,000 a day: 59
+qualified. For each, the Sunday mean daily total is set against the mean of the Monday to
+Saturday means.
+
+Sunday against Monday–Saturday: median −11.7%, tenth to ninetieth percentile −52.3% to
++12.0%, range −86.7% to +31.4%. 17 sensors were 26% or more below, 20 within ±10%, 15 above
+zero. Saturday against Monday–Friday: median +17.7%, above zero at 43 of 59.
+
+Deepest Sunday dips: 9 "Southern Cross Station" −87%, 108 "William St - Little Lonsdale St
+(West)" −71%, 17 "Collins Place (South)" −66%, 42 "Grattan St-Swanston St (West)" −60%, 6
+"Flinders Underpass - Myki Barriers" −53%. Highest Sundays: 29 "St Kilda Rd-Alexandra
+Gardens" +31%, 31 "Lygon St (West)" +23%, 27 "QV Market-Peel St" +20%.
+
+A retail signature, by the reader's rule: weekday peak hour 11:00–14:00 and Saturday above
+the Monday–Friday mean. 16 sensors met it. Their Sunday change: median −7.7%, range −27.2% to
++19.8%; 2 at 26% or more below, 67 "Flinders Ln -Degraves St (South)" and 53 "Collins Street
+(North)", both −27%. Locations 1 and 2, Bourke Street Mall North and South, −8% each.
+
 ## Arrival and departure excess, largest
 
 | Location | 2025 arrival: GF / median / excess | 2025 departure excess | 2026 arrival: GF / median / excess | 2026 departure excess |
