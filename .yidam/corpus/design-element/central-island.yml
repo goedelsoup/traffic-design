@@ -9,12 +9,26 @@ description: |
   it rather than across opposing flow. [inference]
   Its raised edge is also a fixed object. In 85% of the US roundabout fatal crashes reviewed
   for 2005–2013, a vehicle struck a fixed object, and in 76% it struck the curb. [verified]
-  Which curb, central island or approach, the guide does not say. [open]
+  Which curb, central island or approach, the guide does not say. [verified] British police
+  records code the two apart. Of 158 fatal roundabout collisions in 2021–2025, a vehicle hit
+  the central island in 25 (15.8%) and a kerb in 12 (7.6%); any fixed object in 66 (41.8%).
+  [verified] Of the 818 vehicles that hit the island, 453 were entering the roundabout and
+  175 on it, and 54.2% struck in darkness, against 27.5% of all roundabout vehicles.
+  [verified] A single-vehicle collision with the island was more often fatal or serious
+  than other single-vehicle roundabout collisions, odds ratio 1.55 (1.29–1.87); one with a
+  kerb, 1.14 (0.94–1.39). [verified] Source:
+  [STATS19 roundabout island strikes](../../catalog/dft-stats19-2021-2025-roundabout-central-island.md).
+  So in Britain the island, not the kerb, is the more frequent and the more severe of the two
+  edges, and it is hit mostly on entry and in the dark, which fits a driver failing to see
+  or to turn for it at the entry. [inference] Whether the US 76% is mostly the island is
+  still [open]: the countries, the coding and the counts differ.
 properties:
   element_kind: horizontal-geometry
   primary_function: deflect circulating traffic around the centre of the intersection, so that no path crosses it
 links:
   - target: ../../catalog/nchrp-1043.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-roundabout-central-island.md
     relationship: cites
   - target: ../design-element.ont.yml
     relationship: instance-of

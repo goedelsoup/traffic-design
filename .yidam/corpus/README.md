@@ -139,7 +139,7 @@ Sorted by: kind, then alphabetically.
 | [advance-yield-line.yml](design-element/advance-yield-line.yml) | design-element | Advance yield or stop line | 3 | 5v / 1i / 0o | — | 29 |
 | [bicycle-box.yml](design-element/bicycle-box.yml) | design-element | Bicycle box (advanced stop line for cyclists) | 11 | 19v / 7i / 2o | 1v / 0i / 0o | 90 |
 | [bus-lane.yml](design-element/bus-lane.yml) | design-element | Bus lane | 15 | 24v / 12i / 3o | 3v / 1i / 0o | 124 |
-| [central-island.yml](design-element/central-island.yml) | design-element | Roundabout central island | 2 | 3v / 1i / 1o | — | 20 |
+| [central-island.yml](design-element/central-island.yml) | design-element | Roundabout central island | 3 | 7v / 2i / 1o | — | 34 |
 | [choker.yml](design-element/choker.yml) | design-element | Choker | 7 | 11v / 7i / 3o | 2v / 2i / 1o | 66 |
 | [circulatory-roadway.yml](design-element/circulatory-roadway.yml) | design-element | Roundabout circulatory roadway | 2 | 1v / 2i / 0o | — | 17 |
 | [corner-curb.yml](design-element/corner-curb.yml) | design-element | Corner kerb return | 3 | 0v / 2i / 0o | — | 16 |
