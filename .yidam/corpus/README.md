@@ -81,7 +81,7 @@ Sorted by: kind, then alphabetically.
 | [pedestrian-guardrail.yml](control-device/pedestrian-guardrail.yml) | control-device | Pedestrian guardrail | 7 | 19v / 9i / 2o | 0v / 2i / 0o | 75 |
 | [pedestrian-hybrid-beacon.yml](control-device/pedestrian-hybrid-beacon.yml) | control-device | Pedestrian hybrid beacon (HAWK) | 7 | 9v / 3i / 0o | — | 49 |
 | [pedestrian-signal-head.yml](control-device/pedestrian-signal-head.yml) | control-device | Pedestrian signal head | 6 | 5v / 1i / 0o | — | 34 |
-| [rectangular-rapid-flashing-beacon.yml](control-device/rectangular-rapid-flashing-beacon.yml) | control-device | Rectangular rapid flashing beacon (RRFB) | 7 | 9v / 5i / 1o | 0v / 1i / 0o | 60 |
+| [rectangular-rapid-flashing-beacon.yml](control-device/rectangular-rapid-flashing-beacon.yml) | control-device | Rectangular rapid flashing beacon (RRFB) | 8 | 10v / 7i / 1o | 0v / 1i / 0o | 70 |
 | [shared-lane-marking.yml](control-device/shared-lane-marking.yml) | control-device | Shared lane marking (sharrow) | 11 | 36v / 16i / 4o | — | 134 |
 | [speed-limit-sign.yml](control-device/speed-limit-sign.yml) | control-device | Speed limit sign | 9 | 3v / 8i / 1o | 0v / 1i / 0o | 54 |
 | [stop-sign.yml](control-device/stop-sign.yml) | control-device | STOP sign | 4 | 8v / 4i / 1o | — | 47 |
