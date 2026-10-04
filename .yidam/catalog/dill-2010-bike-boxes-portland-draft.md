@@ -19,7 +19,8 @@ of Transportation and the Oregon Transportation Research and Education Consortiu
 September 9, 2010. Details are from the title page.
 
 **What was read:** the executive summary, introduction, methods, the compliance and safety
-results (§1.9.3), and the conclusions and limitations. The survey appendices were skimmed.
+results (§1.9.3), and the conclusions and limitations. A later reading added §1.9.2.2 with
+Table 7 and the Figure 4 legend text. The survey appendices were skimmed.
 
 ## Set-up
 
@@ -52,6 +53,24 @@ results (§1.9.3), and the conclusions and limitations. The survey appendices we
   directly in front of where a motor vehicle would stop when other cyclists were already
   waiting in the box area." The 73% is of n=555 with no other bike present; the 38% of n=73
   (§1.9.2.2).
+- **Table 7** (p. 23), stopping location by whether a bike was already waiting in location B.
+  Figure 4 (p. 16) is an image; the text places B in the box where "the bike lane stripe
+  would extend all the way to the crosswalk line (the left edge of rectangle B)", A in the
+  box "in front of the motor vehicle area", C "prior to the box", and D "the motor vehicle
+  lane, the sidewalk, the crosswalk or other".
+
+  | | A | B | C | D | Did not stop |
+  |---|---:|---:|---:|---:|---:|
+  | Colour, no other bike | 20 | 343 | 2 | 107 | 1,711 |
+  | Colour, bike in B | 16 | — | 20 | 0 | |
+  | No colour, no other bike | 9 | 58 | 2 | 14 | 514 |
+  | No colour, bike in B | 12 | — | 25 | 0 | |
+
+  "When a cyclist was present in location B (n=73), 38% of the stopping cyclists chose to stop
+  in the box in front of the motor vehicle area (location A), while 62% chose to stop behind
+  the existing bike in location C. Use of the full area of the bike box (i.e. location A) was
+  more likely at higher bike volume locations and at the two locations where the bike lane
+  ends downstream". No box depth or width is given in the text read.
 - "Cyclist encroachment in the crosswalk decreased significantly after the installation of the
   bike boxes, dropping from 41% to 25% of cyclists arriving on a red signal."
 - Conflicts, Table 8 (Pre 44 hours, Post 45 hours), all treated sites:
