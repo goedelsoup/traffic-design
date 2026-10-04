@@ -35,8 +35,18 @@ description: |
   which way the pedestrian faced makes little difference to whether a struck pedestrian dies.
   [inference] The overall gap comes mostly from where the two groups were walking. [inference]
   The Taiwanese model adjusted for rural roads with a 51 km/h cut, which may leave speed within
-  "rural" uncontrolled. [inference] Whether facing traffic cuts how often people are struck,
-  rather than how badly, is [open] in this corpus.
+  "rural" uncontrolled. [inference]
+  How often cannot be counted without walkers, but the casualties give one indirect test. If
+  the share walking each way is the same by day and by night, a change in the casualty mix
+  with the light reflects a change in relative risk. [inference] Within urban or rural roads
+  and speed-limit bands, the odds that a struck walker had their back to traffic were 1.37
+  times as high on unlit roads at night as by day (95% CI 1.10–1.70), and 0.83 (0.72–0.95) on
+  lit roads at night. [verified] Source: the catalog entry's light table. So where the road is
+  dark, walking with traffic carries more of the risk than in daylight, which fits a walker
+  facing traffic seeing headlights and stepping aside. [inference] On lit roads at night it
+  carries less, which that reading does not explain. [inference] Whether walkers change sides
+  with the light is not recorded, so how much facing traffic cuts the chance of being struck
+  stays [open].
   The same advice is given to [runners](../road-user-type/runner.yml): "Runners should always
   use sidewalks, if available, and should run facing traffic." [verified] Source:
   [Shore et al. 2022](../../catalog/shore-2022-high-school-runners-pedestrian-crashes.md),
