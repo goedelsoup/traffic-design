@@ -52,9 +52,18 @@ description: |
   of sunset. [inference] Even at 1.21, walking would account for under a third of the
   logarithm of the British ×1.81, and light, if anything, drew walkers out, so darker
   evenings should have meant fewer walkers, not more. [inference] So exposure works against
-  the jump rather than explaining it. [inference] The exact share is still [open]: these are
-  Australian streets in spring, the controls drift by a tenth either way, and no British
-  count of walkers by hour is held.
+  the jump rather than explaining it. [inference] The autumn change, the British case's
+  direct mirror, shows it the other way round. When daylight saving ended in Victoria in
+  April 2025 and the weekday 18:00 hour turned dark, walkers at six central sensors changed
+  by 0.80–0.86 against hours that stayed light and by 0.94–1.01 against hours that stayed
+  dark, across three choices of window, one of them in school holidays. [verified] Source:
+  [the 2025 extract](../../catalog/melbourne-pedestrian-counting-system-2025.md), "Weekday
+  hours across the autumn clock change". So the hour that turns dark loses between none and
+  about a seventh of its walkers, and in no window gains any. [inference] A British ×1.81 in
+  casualties for that hour therefore comes with the same or fewer people on foot, and the
+  rate per walker rises at least as much as the count. [inference] The exact share is still
+  [open]: these are Australian streets, the controls drift by a tenth or more either way,
+  and no British count of walkers by hour is held.
   The [Ramadan fasting month](ramadan-fasting-month.yml) runs the experiment the other way:
   light keeps its solar time while trips move toward sunset, when the fast is broken.
   [inference] In Saudi Arabia in 2021, 24.47% of Ramadan road injuries attended by the
@@ -81,6 +90,8 @@ links:
   - target: ../../catalog/melbourne-pedestrian-counting-system-grand-final-all-sensors.md
     relationship: cites
   - target: ../../catalog/alsofayan-2022-ramadan-sunset-road-injuries.md
+    relationship: cites
+  - target: ../../catalog/melbourne-pedestrian-counting-system-2025.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
