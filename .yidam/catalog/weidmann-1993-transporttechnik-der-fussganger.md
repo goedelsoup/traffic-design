@@ -99,6 +99,23 @@ because the OCR garbles them.
   and Müller-Hellmann 1989; [31] Bundesminister für Verkehr, low-floor stop design, 1992;
   [197] anonymous, the same title, c. 1992, probably the same document. The 0.5 m/s is not
   said to be measured.
+- **Escalators, practical capacity** (§4.33.2–4.33.3, pp. 70–73), read in a later pass. At
+  the entrance of a two-person escalator "nicht mit mehr als 1.75 P/s gerechnet werden"
+  [144]. Capacity "wächst auch nicht an, wenn ein Teil der Benützer zusätzlich aktiv
+  vorwärtsschreitet [125], [189]" (does not rise when some users also walk), since each walker
+  takes at least two steps and a following distance [99]. [7] observed hold-ups on up
+  escalators above 0.68 m/s and on down escalators above 0.58 m/s. Step occupancy: [99] 1.06
+  P/step; at 3 P/m² static density 1.02 P/step gives 1.73 P/s at 0.65 m/s and about 2 P/s at
+  0.75 m/s. Reported capacities: Turner via [189] 2.97 P/s; [41] 1.4 and 2.8 P/s for one- and
+  two-person widths; [7] 1.38 and 2.22; [189] observed 1.77 P/s, 67% of theoretical, under
+  heavy load; [5], [67] 1.67; design values of 41–53%, about 1.08–1.39 P/s; utilisation 0.53
+  in Paris and 0.61 in London [65]. "Kaum ein Unterschied besteht schliesslich in der
+  Leistungsfähigkeit von aufwärts- beziehungsweise abwärtslaufenden Rolltreppen, wobei die
+  Abwärtsrichtung tendenziell leicht schlechtere Werte aufweist [99]" (p. 73). Surges [189]:
+  60 s +9% = 1.91 P/s, 30 s +16% = 2.03, 15 s +23% = 2.15. At high loads 30–45% of
+  people still take the escalator [189]; [65] 48% down and 65% up, with queues of 4–5 m
+  before up escalators against 2–3 m before down ones. About 7–8% always avoid the escalator,
+  among them walking-impaired and older unsure people [125]; [7] 12% at an unfamiliar one.
 - **Its own caveat.** "Der mutmassliche Verlauf wird durch die hier verwendete Formel von
   Kladek noch nicht ganz befriedigend dargestellt, namentlich bei Treppen." (The formula does
   not yet represent the presumed shape fully satisfactorily, especially on stairs.) (§5.2,
