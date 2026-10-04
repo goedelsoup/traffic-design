@@ -65,8 +65,8 @@ description: |
   injured, odds ratio 1.31 (1.14–1.50), and killed, 1.90 (1.06–3.39). [verified] Adding the
   kind of vehicle that struck them leaves 1.28 (1.10–1.50) and 2.22 (1.15–4.27). [verified]
   Source: the catalog entry, "Severity, stratified by site and striking vehicle". So road
-  class, limit and the bus share explain part of the gap, about a third of the excess odds of
-  serious injury, but not all of it. [inference] Traffic volume and approach speed are not
+  class, limit and the bus share explain part of the gap, but not all of it: the excess odds
+  of serious injury fall from 0.57 crude to 0.28, a little under half explained. [inference] Traffic volume and approach speed are not
   recorded, and they are what a heavier road would bring beyond its class. [verified] Whether
   replacing a Zebra with a signal on the same street makes pedestrians safer is still [open]
   in this corpus.
