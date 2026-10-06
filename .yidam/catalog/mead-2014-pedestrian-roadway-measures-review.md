@@ -8,7 +8,7 @@ ttl_days: 1825
 location:
   - kind: url
     value: https://www.pedbikeinfo.org/downloads/PedestrianLitReview_April2014.pdf
-    description: "Full report PDF, Pedestrian and Bicycle Information Center; pages 37–41, 45, 63–64, 79–80, 66–77, 93, 97–102 and 108–110 read"
+    description: "Full report PDF, Pedestrian and Bicycle Information Center; pages 37–41, 45, 56, 58, 63–64, 79–80, 66–77, 93, 97–102 and 108–110 read"
 ---
 
 J. Mead, C. Zegeer and M. Bushell, *Evaluation of Pedestrian-Related Roadway Measures: A Summary
@@ -223,9 +223,27 @@ footer, which matches the PDF page.
   compared to a decrease of 11.47 percent at comparison sites"; Table 24: 2,517 comparison
   intersections, adjusted −43%, significant (p. 80). The review does not say whether the New
   York phases were protected-only or protected/permissive.
+- **Comprehensive traffic calming and London 20 mph zones, pp. 56 and 58.** Section 6.0
+  opens with Elvik's 2001 meta-analysis "of 33 studies": area-wide traffic calming "reduced the
+  number of injury collisions for all road users by about 15 percent, with greater effects on
+  residential streets (a reduction of about 25 percent) than main roads (about 10 percent)"
+  (p. 56). On p. 58, Grundy et al. 2009 geocoded London police-reported collisions for
+  1986–2006 and coded each segment "within the planned 20 mi/h zones" as "pre-intervention,"
+  "under construction," or "post-implementation" for each year, then fitted "a conditional fixed
+  effects Poisson model". Pedestrian injuries "decreased by 32.4 percent on roadways that became
+  20 mi/h speed zones (95% C.I., 27.1% to 37.7%)", and those killed or seriously injured "by
+  34.8 percent (95% C.I., 22.2% to 47.5%)". For pedestrians aged 0–15 the falls were 46.2%
+  (36.8–55.5%) and 43.9% (26.6–61.3%). Adjacent roads showed that "injuries were not being
+  displaced to nearby roads". Mead does not say which physical measures, if any, the zones
+  carried; Figure 35, beside the text, shows only a zone entrance sign in Manchester. The
+  study is reference 6 on p. 60 (*BMJ* 339, doi:10.1136/bmj.b4469), not read.
 
 ## Defects
 
+- **Grundy wording.** P. 58 says the study "used 20 years" of collisions, but gives the
+  span as 1986–2006, which is 21 calendar years. It says "the percentage decrease in risk was
+  equal to 51 prevented pedestrian injury or fatality collisions", which equates a percentage
+  with a count; the period over which the 51 accrue is not given.
 - **Left-turn table.** P. 79 says "the first three treatments reduced pedestrian/vehicle
   conflict rates", but Table 23 does not star the leading-phase change (1.00 to 0.55) as
   significant. The text calls that treatment "leading protected-permissive"; the table calls it
