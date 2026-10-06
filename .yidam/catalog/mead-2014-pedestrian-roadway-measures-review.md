@@ -8,7 +8,7 @@ ttl_days: 1825
 location:
   - kind: url
     value: https://www.pedbikeinfo.org/downloads/PedestrianLitReview_April2014.pdf
-    description: "Full report PDF, Pedestrian and Bicycle Information Center; pages 37–41, 45, 63–64, 66–77, 93, 97–102 and 108–110 read"
+    description: "Full report PDF, Pedestrian and Bicycle Information Center; pages 37–41, 45, 63–64, 79–80, 66–77, 93, 97–102 and 108–110 read"
 ---
 
 J. Mead, C. Zegeer and M. Bushell, *Evaluation of Pedestrian-Related Roadway Measures: A Summary
@@ -209,8 +209,28 @@ footer, which matches the PDF page.
   (Measure 3): all, 34, 41, 32, 48 (p 0.0008); "when ped present at curb", 90, 94, 25, 92
   (p 0.0001); "when ped present in crosswalk", 34, 11, 6, 8 (p 0.0001). No crashes are reported.
 
+- **Left-turn phasing, pp. 79–80.** Pratt, Songchitruska and Bonneson 2012, "four Austin, Texas
+  intersections", before-and-after video. Table 23 (p. 80), conflict rate before and after,
+  pedestrian compliance % before and after (* significant at 0.05): "Leading protected left-turn
+  phase" 1.00 and 0.55, 86* and 62*; "Split phasing" 0.25* and 0.01*, 62* and 75*; "Pedestrian
+  recall" 2.13* and 0.17*, 75 and 75; "Increase Walk interval duration" 1.89 and 2.89, 51 and 52.
+  The researchers "concluded that split phasing and pedestrian recalls were viable treatments
+  for reducing pedestrian/left-turning vehicle conflict rates, and protective-permissive
+  left-turn phasing demonstrated preliminary benefits, although they called for further study"
+  (p. 79). Chen, Chen, Ewing, McKnight, Srinivasan and Roe 2012, New York City, two-group
+  pretest-posttest, five years before and two after, ANCOVA: "At the 95 intersection where a
+  left turn phase was implemented, there was a 44.85% decrease in the pedestrian crash rate,
+  compared to a decrease of 11.47 percent at comparison sites"; Table 24: 2,517 comparison
+  intersections, adjusted −43%, significant (p. 80). The review does not say whether the New
+  York phases were protected-only or protected/permissive.
+
 ## Defects
 
+- **Left-turn table.** P. 79 says "the first three treatments reduced pedestrian/vehicle
+  conflict rates", but Table 23 does not star the leading-phase change (1.00 to 0.55) as
+  significant. The text calls that treatment "leading protected-permissive"; the table calls it
+  "Leading protected left-turn phase". The caption's citation reads "(Error! Reference source not
+  found.)".
 - **Miami NTOR phases.** P. 110's caption says "three phases" but Table 31 has four columns.
   The text says the last phase reinstalled the baseline conditional sign; the table heads it
   "Static NTOR (Measure 3)". The text numbers the phases "next", "second" and "third" after the
