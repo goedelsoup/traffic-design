@@ -32,8 +32,21 @@ description: |
   set too low, or "exhausted" is stricter than its name. [inference] The model also leaves
   out "behavioural adaptation". [verified] Source: Discussion. Slowing down, resting or
   choosing the shady side are what people do instead. [inference] So its numbers rank
-  conditions and people; they do not predict who walks. [inference] Whether hot sun changes
-  how many people walk, how fast, or by which side of the street, is [open] here; see
+  conditions and people; they do not predict who walks. [inference]
+
+  **Speed and air temperature.** A 1993 review found only two studies of walking speed
+  against air temperature. [verified] Both found walkers slower as it got warmer. [verified]
+  They differ above 15 °C: one found no further slowing, the other found it steeper.
+  [verified] The review averaged the two and scaled them to its mean of 1.34 m/s at about
+  15 °C, a temperature it says it had to estimate. [verified] On that curve, speed is about 92%
+  of the mean at 25 °C and about 109% at 0 °C. [verified] Source:
+  [Weidmann 1993](../../catalog/weidmann-1993-transporttechnik-der-fussganger.md) §3.23.3,
+  pp. 48–49, and §5.12.3, p. 88 (translated). That is about 1.23 m/s at 25 °C against
+  1.46 m/s at 0 °C, a sixth slower. [inference] The curve stops at 25 °C, below the heat this
+  model is about, and it is air temperature, not sun. [verified] So people walk somewhat
+  slower in warm air, which fits slowing down as an adaptation, but the slowing in hot sun is
+  not measured. [inference] Whether hot sun changes how many people walk, how fast, or by
+  which side of the street, is still [open] here; see
   [extreme heat](../context/extreme-heat.yml), where crash data suggest but do not measure a
   fall in walking.
 properties:
@@ -60,6 +73,8 @@ links:
     relationship: related-to
     claim_tag: inference
   - target: ../../catalog/tomasi-2023-direct-sun-exposure-pedestrians.md
+    relationship: cites
+  - target: ../../catalog/weidmann-1993-transporttechnik-der-fussganger.md
     relationship: cites
   - target: ../human-factor.ont.yml
     relationship: instance-of
