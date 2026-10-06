@@ -105,7 +105,7 @@ Sorted by: kind, then alphabetically.
 | [max-pressure-signal-control.yml](control-scheme/max-pressure-signal-control.yml) | control-scheme | Max-pressure signal control | 9 | 14v / 6i / 2o | 1v / 3i / 0o | 81 |
 | [pedestrian-actuated-red-indication.yml](control-scheme/pedestrian-actuated-red-indication.yml) | control-scheme | Pedestrian-actuated red indication | 5 | 4v / 3i / 0o | — | 34 |
 | [pedestrian-priority-at-uncontrolled-crosswalk.yml](control-scheme/pedestrian-priority-at-uncontrolled-crosswalk.yml) | control-scheme | Pedestrian priority at an uncontrolled crosswalk | 3 | 2v / 2i / 0o | — | 22 |
-| [protected-left-turn-phasing.yml](control-scheme/protected-left-turn-phasing.yml) | control-scheme | Protected left-turn phasing | 13 | 15v / 10i / 2o | 1v / 0i / 0o | 99 |
+| [protected-left-turn-phasing.yml](control-scheme/protected-left-turn-phasing.yml) | control-scheme | Protected left-turn phasing | 14 | 22v / 13i / 2o | 1v / 0i / 0o | 116 |
 | [ramp-metering.yml](control-scheme/ramp-metering.yml) | control-scheme | Ramp metering | 3 | 15v / 9i / 1o | 0v / 1i / 0o | 61 |
 | [red-light-camera-enforcement.yml](control-scheme/red-light-camera-enforcement.yml) | control-scheme | Red light camera enforcement | 11 | 18v / 12i / 2o | 3v / 5i / 0o | 115 |
 | [right-turn-on-red.yml](control-scheme/right-turn-on-red.yml) | control-scheme | Right turn on red | 4 | 25v / 7i / 2o | — | 97 |
