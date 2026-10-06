@@ -44,7 +44,16 @@ description: |
   down values. [inference] So a held design value for a queued descending stair is about
   1.0 persons/m-s, not 1.2, unless the SFPE figure is per effective width and Weidmann's per
   clear width, which neither text read settles. [inference] Weidmann's values are for normal
-  one-directional use, not evacuation, so whether urgency raises them stays [open].
+  one-directional use, not evacuation. [verified] One study in NIST's review compared the two
+  on the same stairs. Khisty filmed 21 unannounced dormitory drills and normal use, and "80%
+  of occupants thought that the drills were real incidents". Maximum specific flow rose from
+  0.90 to 1.00 persons/m-s, and the highest speeds from 0.64 to 0.70 m/s. The modal density
+  rose from 1.66 to 1.96 persons/m², the median only from 1.38 to 1.40. [verified] Source:
+  NIST TN 1839 p.15. So in that one study urgency raised peak flow by about a tenth, by
+  packing the stair more often rather than by moving faster at the same density.
+  [inference] That is one study, known second hand, and a tenth is within the spread between
+  the other studies above. [inference] Whether urgency raises Weidmann's values in general
+  stays [open].
 properties:
   scale: macroscopic
   medium: pedestrian
