@@ -58,8 +58,21 @@ description: |
 
   **What is not known here.** The data hold no lane lengths and no counts of vehicles using
   the lanes, so no risk per kilometre or per trip. [verified] Bus lanes and busways share one
-  code. [verified] Source: the catalog entry's defects. Whether adding a bus lane changes
-  injury crashes on a street, and for whom, is [open] in this corpus.
+  code. [verified] Source: the catalog entry's defects.
+
+  **Adding a lane, for pedestrians.** A 2014 review reports one controlled before-and-after
+  study of kerbside bus lanes in New York City. [verified] It compared five years before with
+  two after, against comparison sites. [verified] Mead reports it, citing Chen et al. 2012
+  (not read). [verified] On 210 treated segments the pedestrian crash rate rose 20.56%, while it fell
+  19.34% on 1,652 comparison segments. [verified] The adjusted rise was 155% on segments and
+  33% at 186 treated intersections, both significant. [verified] Source:
+  [Mead, Zegeer and Bushell 2014](../../catalog/mead-2014-pedestrian-roadway-measures-review.md)
+  p. 45, Table 8. The authors found all crash types rose, injury and fatal ones included.
+  [verified] So in that city, adding a bus lane with nothing else went with more pedestrian
+  crashes, not fewer. [inference] The size is uncertain. The raw segment rates imply a rise of
+  about half, not 155%, and the review does not explain the gap. [verified] Source: the
+  catalog entry's defects. Whether this holds outside New York, with camera enforcement or for
+  cyclists, is [open] in this corpus.
 
   **Cyclists, per distance ridden.** One London case-control study did have exposure, from
   modelled cycle and motor-traffic flows, for weekday daytime injuries in 2013–2014. A bus
@@ -117,6 +130,8 @@ links:
   - target: ../../catalog/dft-stats19-2021-2025-pedestrian-location.md
     relationship: cites
   - target: ../../catalog/aldred-2018-london-cycling-injury-case-control.md
+    relationship: cites
+  - target: ../../catalog/mead-2014-pedestrian-roadway-measures-review.md
     relationship: cites
   - target: ../../catalog/dft-stats19-2021-2025-bus-cycle-in-bus-lane.md
     relationship: cites
