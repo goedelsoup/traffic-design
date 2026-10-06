@@ -54,8 +54,11 @@ description: |
 
   **For a design check.** A path sized from ordinary Saturday counts, a few hundred an hour,
   would meet 15 to 27 times that at an event, and the outflow would be tidal: nearly all of it
-  one way. [inference] Hourly bins hide the peak minutes, so the width needed is [open]
-  here. Like [New Year's Eve dispersal](new-years-eve-midnight-dispersal.yml), the design
+  one way. [inference] Hourly bins hide the peak minutes. A 1993 review puts the design
+  resolution for pulsed pedestrian loads at about one minute, since averages over more than
+  two minutes smooth the peaks almost away. [verified] Source:
+  [Weidmann 1993](../../catalog/weidmann-1993-transporttechnik-der-fussganger.md) §4.42.1, p. 80
+  (translated). So the width needed is [open] here. Like [New Year's Eve dispersal](new-years-eve-midnight-dispersal.yml), the design
   hour is one that ordinary days never show. [inference] Unlike an
   [evacuation surge](evacuation-surge.yml), the departure here is planned and expected, at a
   time the organisers set. [inference]
@@ -66,6 +69,8 @@ links:
   - target: ../road-user-type/pedestrian.yml
     relationship: composed-of
   - target: ../../catalog/melbourne-pedestrian-counting-system-birrarung-marr-grand-final.md
+    relationship: cites
+  - target: ../../catalog/weidmann-1993-transporttechnik-der-fussganger.md
     relationship: cites
   - target: ../../catalog/afl-2025-2026-grand-final-match-reports.md
     relationship: cites

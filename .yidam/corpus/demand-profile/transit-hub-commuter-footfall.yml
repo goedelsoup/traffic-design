@@ -54,7 +54,15 @@ description: |
   commute down and the day not, recurs across the city, which fits a commuting pattern
   rather than anything about one station. [inference] The arrivals are taken
   as pulsed, released by train arrivals, but hourly counts cannot show the pulses, so the
-  peak-15-minute or per-train surge is not known here. [open] The totals used above sum
+  peak-15-minute or per-train surge is not known here. [open] A 1993 review says how fine
+  the count must be. Citing an earlier study, it says peaks are "praktisch vollständig
+  ausgeglichen" (almost wholly smoothed out) when averaged over more than two minutes, so a
+  pulsed facility such as a station stair should be sized on about one-minute values, read
+  from a duration curve of its load. [verified] Source:
+  [Weidmann 1993](../../catalog/weidmann-1993-transporttechnik-der-fussganger.md) §4.42.1, p. 80
+  (translated). It adds that no standard duration curves for pedestrian facilities existed.
+  [verified] So an hourly count is about sixty times too coarse for the stair that serves
+  these arrivals, and no ratio from it to the design minute is held. [inference] The totals used above sum
   both directions, but the dataset also splits them. In autumn 2025, from Tuesday to Thursday,
   a mean of 3,410 walked west past the station sensor in the hour from 8:00 and 132 east.
   [inference] Source:
@@ -74,6 +82,8 @@ links:
   - target: ../flow-phenomenon/tidal-commuter-pedestrian-flow.yml
     relationship: related-to
   - target: ../../catalog/melbourne-pedestrian-counting-system-directional-commuter-flow-2025.md
+    relationship: cites
+  - target: ../../catalog/weidmann-1993-transporttechnik-der-fussganger.md
     relationship: cites
   - target: ../road-user-type/pedestrian.yml
     relationship: composed-of
