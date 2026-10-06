@@ -131,8 +131,38 @@ Mantel–Haenszel over strata of urban or rural × speed limit, with Robins–Br
 - Oil, with a two-wheeler: 2.59 (1.91–3.51); crude 2.96 (2.20–3.98).
 - Mud: 0.25 (0.14–0.45) without a two-wheeler and 0.43 (0.25–0.73) with one.
 
+## Wet surface in fine weather, by season
+
+A later reading kept collisions in `weather_conditions` 1 "Fine no high winds" with
+`road_surface_conditions` 1 "Dry" or 2 "Wet or damp", which leaves 356 of the 360 oil
+collisions. They were split by month and compared with mud (hazard 15) and with collisions
+carrying neither hazard. Summer is May–August, winter November–February, and the other four
+months are counted together.
+
+| Season | Oil: wet of all | Mud: wet of all | Neither: wet of all |
+|---|---:|---:|---:|
+| May–Aug | 31 of 128 (24.2%) | 38 of 126 (30.2%) | 6,829 of 155,156 (4.4%) |
+| Mar–Apr, Sep–Oct | 54 of 126 (42.9%) | — | 13,410 of 137,953 (9.7%) |
+| Nov–Feb | 68 of 102 (66.7%) | 285 of 390 (73.1%) | 31,439 of 112,223 (28.0%) |
+| All | 153 of 356 (43.0%) | — | 51,678 of 405,332 (12.7%) |
+
+In daylight (`light_conditions` 1), oil collisions were wet at 30 of 117 in summer and 51 of
+74 in winter, against 3.9% and 24.0% for neither. The excess over the background, taken as
+(p − p₀)/(1 − p₀), is 0.23 (about 0.14–0.31 from the oil proportion's normal interval alone)
+in summer and 0.59 (0.45–0.73) in winter. For mud it is 0.26 and 0.64. In the dark there were
+only 11 summer oil collisions.
+
+A Mantel–Haenszel odds ratio for a wet surface, oil against neither, stratified by the three
+month groups, daylight or not, urban or rural, speed limit and year, is 5.51 (4.34–7.00). By
+season it is 6.21 (4.11–9.38) in summer and 4.41 (2.92–6.64) in winter; by light 6.80
+(5.21–8.87) in daylight and 2.62 (1.51–4.56) otherwise. For mud the overall figure is 5.45
+(4.62–6.43).
+
 ## Defects noticed
 
+- **The seasonal split excludes other surface codes.** Four fine-weather oil collisions with
+  a surface other than dry or wet (frost, snow, flood or missing) are left out of it, so its
+  totals are 356 and 405,332 rather than 360 and 413,632, and "neither" excludes mud.
 - **The coding changed in 2024.** Records for 2021–2023 were converted from "Oil or diesel"
   under special conditions at site; from 2024 most were collected under the new field. Unlike
   the defective-surface code, the yearly count did not jump when the field changed.
