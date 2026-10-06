@@ -8,7 +8,7 @@ ttl_days: 1825
 location:
   - kind: url
     value: https://www.pedbikeinfo.org/downloads/PedestrianLitReview_April2014.pdf
-    description: "Full report PDF, Pedestrian and Bicycle Information Center; pages 37–41, 63–64, 66–77, 93 and 97–102 read"
+    description: "Full report PDF, Pedestrian and Bicycle Information Center; pages 37–41, 45, 63–64, 66–77, 93 and 97–102 read"
 ---
 
 J. Mead, C. Zegeer and M. Bushell, *Evaluation of Pedestrian-Related Roadway Measures: A Summary
@@ -178,8 +178,24 @@ footer, which matches the PDF page.
   complicated by damaged, moved, or missing signs" (p. 99). No study in pp. 97–102 reports
   crashes.
 
+- **Chen et al., bus lanes, p. 45.** Chen, Chen, Ewing, McKnight, Srinivasan and Roe 2012 studied
+  "curbside bus lanes" in New York City with a "two-group pretest-protest research design" at "396
+  total roadway segment and intersection bus lane installation sites", using five years before
+  and two years after, and ANCOVA "to account for potential regression-to-the-mean effects".
+  "Adding bus lanes in the absence of other countermeasures led to an increase in pedestrian
+  collisions at treatment sites." Table 8: roadway segments, 210 treatment sites +20.56% and
+  1,652 comparison sites −19.34% in pedestrian crash rate, ANCOVA-adjusted +155%; intersections,
+  186 treatment +4.62% and 1,038 comparison +0.85%, adjusted +33%; both significant at 0.05. The
+  authors "concluded that bus lanes had a negative impact on not just pedestrian collisions, but
+  all types of vehicle crashes, including multi-vehicle and injurious and fatal crashes". Camera
+  enforcement and coloured surfacing came later and were not evaluated.
+
 ## Defects
 
+- **Bus-lane table.** P. 45's text says intersection comparison sites "decreased by 0.85
+  percent"; Table 8 prints +0.85. Table 8 heads the site-count column "Number of Intersections"
+  for segment rows too. The raw segment rates imply a relative rise of about 49%
+  (1.2056 / 0.8066), not the adjusted 155%; the review does not explain the gap.
 - **Table 18 caption.** It is captioned as conflicts "at one study site" but lists four
   intersections; the text says five were studied (pp. 66–67).
 - **Bennett baselines.** Hochmuth et al. 2024 (p. 2) summarise a Bennett and Van Houten study
