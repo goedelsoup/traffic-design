@@ -25,7 +25,18 @@ description: |
   [verified] Source: the catalog entry, "Flood against wet, by daylight and darkness". The
   dark gap comes as much from wet roads, 33.0% serious in the dark against 28.1% by day, as
   from floods, 25.2% against 31.8%. [verified] So the data do not support slowing for visible
-  water, and what lowers the share in the dark, on wet roads or flooded ones, is still [open].
+  water. [inference]
+  Two explanations of the dark gap can be set aside. [inference] Floods carry few motorcycles,
+  2–3% of collisions against 6–10% on wet roads, and about half of wet motorcycle collisions
+  are serious. [verified] Holding motorcycles, one vehicle, rain, limit and light code equal,
+  the odds ratio was 1.50 (1.13–2.00) by day and 0.73 (0.55–0.98) in the dark. [verified] So
+  the mix of vehicles does not explain it, and by day a flood made a crash worse. [inference]
+  Nor does street lighting. On wet roads without a motorcycle, 25.6% were serious by day,
+  23.8% in the lit dark and 34.2% in the unlit dark. [verified] Flood collisions did not rise
+  that way: 30.3%, 16.7% (7 of 42) and 27.9%. [verified] Source: the catalog entry, "Flood
+  against wet on rural fast roads, by light code and motorcycles". So the gap sits on unlit
+  roads, where wet crashes grow worse and flood crashes do not. [inference] Why unlit floods
+  escape that rise is still [open]; the data hold no speeds.
   The surface code is all that is kept; depth, the length of the flooded stretch and how fast
   vehicles entered it are not in the data, nor is any count of how often floods occur. [verified]
   Whether a flood is more dangerous per kilometre driven than a wet road therefore cannot be
