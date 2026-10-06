@@ -1,6 +1,6 @@
 ---
 name: "Department for Transport — road safety open data (STATS19), collision, vehicle and casualty files 2021–2025, collisions with an animal in the carriageway"
-description: "Police-recorded personal injury collisions in Great Britain, 2021–2025, where any animal other than a ridden horse was recorded in the carriageway: year, severity, area, speed limit, road type, light, vehicles, month and day, whether a vehicle struck the animal, left the carriageway or skidded, and casualties by road user type, against all collisions."
+description: "Police-recorded personal injury collisions in Great Britain, 2021–2025, where any animal other than a ridden horse was recorded in the carriageway: year, severity, area, speed limit, road type, light, vehicles, month and day, whether a vehicle struck the animal, left the carriageway or skidded, the manoeuvre, bend and side of departure of single cars, and casualties by road user type, against all collisions."
 type: dataset
 obtained: true
 retrieved: 2026-10-01
@@ -140,6 +140,32 @@ carriageway had 20 pedestrian casualties.
 | Other | 112 | 1 | 20 | 63 | 44,673 | 448 | 7,931 | 10,500 |
 
 1,922 casualties in hazard-20 collisions, of 652,821 in all.
+
+## Manoeuvre, bends and side of departure, single-vehicle cars
+
+Read in a later pass. Single-vehicle collisions where the one vehicle was a car
+(`vehicle_type` 9): 533 with hazard 20 and the car not hitting an animal
+(`hit_object_in_carriageway` not 12), 190 with hazard 20 and the car hitting it, and 102,979
+with no hazard 20 and no animal hit.
+
+`vehicle_manoeuvre` of the 533 not-struck cars: 19 "Going ahead" 483, 9 "Turning
+right" 12, 4 "Slowing or stopping" 9, unknown 8, 7 "Turning left" 5, 5 "Moving off" 4.
+
+On a bend, from `vehicle_manoeuvre_historic` 16 "Going ahead left-hand bend" or 17 "Going
+ahead right-hand bend" against 18 "Going ahead other" (2021–2023 almost wholly; 2024–2025
+few). Mantel–Haenszel odds ratios over urban or rural × limit 50 mph and over or under ×
+daylight:
+
+| | On a bend | Going ahead otherwise | MH odds ratio for a bend |
+|---|---|---|---|
+| Not struck | 115 | 234 | — |
+| Struck | 18 | 123 | not struck against struck 3.69 (2.13–6.40) |
+| Other single cars | 8,961 | 38,657 | not struck against other 1.14 (0.90–1.43) |
+
+Side of departure, `vehicle_leaving_carriageway` 1–2 (nearside) against 4–8 (offside), same
+strata: not struck 225 nearside and 176 offside (56.1% nearside); other single cars 18,462
+and 11,280 (62.1%); odds ratio for nearside, not struck against other, 0.79 (0.65–0.97).
+Struck cars 37 and 32, against other 0.72 (0.45–1.15).
 
 ## Defects noticed
 
