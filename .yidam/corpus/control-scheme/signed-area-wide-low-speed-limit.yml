@@ -49,7 +49,21 @@ description: |
   30 mph roads were 0.78 of the before level in the first year and 0.76 in the second.
   [verified] Source: STATS19 Wales–England entry, "By speed limit, years from October". The two
   years' intervals overlap almost entirely. [inference] For Edinburgh the question is still
-  [open], as is the comparison with a physical zone on the same streets.
+  [open].
+  **Against a zone.** The nearest comparison held is London's 20 mph zones. [inference] Mead reports
+  Grundy et al. 2009 (not read), who modelled 1986–2006 police records street by street. [verified]
+  Pedestrian injuries fell 32.4% (95% CI 27.1–37.7%) on roads that became zones, and those
+  killed or seriously injured fell 34.8% (22.2–47.5%). [verified] For pedestrians aged 0–15
+  the falls were 46.2% and 43.9%, and nearby roads showed no displacement. [verified] Source:
+  [Mead et al. 2014](../../catalog/mead-2014-pedestrian-roadway-measures-review.md) p. 58.
+  Mead files the study under comprehensive traffic calming and says segments were coded
+  "under construction" during the change. [verified] That points to
+  built zones. [inference] It does not
+  say which measures they carried. [verified] So the London zones were probably the physical
+  form, and their pedestrian fall is larger than the Welsh signed limit's fifth.
+  [inference] The two differ in streets, decades and design. [inference] Grundy's comparison was
+  London's streets without zones, not signed-only streets. [verified] So which form does more
+  on the same streets is narrowed but still [open].
 properties:
   control_type: speed-limit
   right_of_way: |
@@ -59,6 +73,8 @@ links:
   - target: ../control-device/speed-limit-sign.yml
     relationship: communicated-by
   - target: ../../catalog/nightingale-2021-edinburgh-20mph.md
+    relationship: cites
+  - target: ../../catalog/mead-2014-pedestrian-roadway-measures-review.md
     relationship: cites
   - target: ../../catalog/wsi-2022-800-restricted-roads-20mph-wales.md
     relationship: cites
