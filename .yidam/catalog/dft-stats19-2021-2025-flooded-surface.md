@@ -116,6 +116,35 @@ collision severity 1 or 2. Odds ratios are the reader's, flood against wet or da
 - **Flood collisions by light.** Daylight 371, of which 211 (56.9%) involved one vehicle, and
   45.2% of vehicles skidded; darkness 416, 64.2% and 49.9%.
 
+## Flood against wet on rural fast roads, by light code and motorcycles
+
+A later reading (2026-10-06) split the rural 60/70 mph rows by each `light_conditions` code and
+by whether any vehicle was a motorcycle (`vehicle_type` 2, 3, 4, 5, 23 or 97). KSI is collision
+severity 1 or 2. Mantel–Haenszel odds ratios, flood against wet, always stratify by
+`collision_injury_based`.
+
+| Light code | Flood KSI | Flood with a motorcycle | Wet KSI | Wet with a motorcycle |
+|---|---:|---:|---:|---:|
+| 1 Daylight | 75 of 236 (31.8%) | 5 (2.1%) | 4,066 of 14,447 (28.1%) | 1,416 (9.8%) |
+| 4 Dark, lights lit | 7 of 43 (16.3%) | 1 | 550 of 2,158 (25.5%) | 175 (8.1%) |
+| 6 Dark, no lighting | 57 of 204 (27.9%) | 7 (3.4%) | 2,911 of 8,253 (35.3%) | 491 (5.9%) |
+
+Codes 5 and 7 hold 7 flood and 619 wet collisions.
+
+- **Without a motorcycle.** Wet: daylight 3,333 of 13,031 (25.6%), dark lit 471 of 1,983
+  (23.8%), dark unlit 2,651 of 7,762 (34.2%). Flood: daylight 70 of 231 (30.3%), dark lit 7 of
+  42 (16.7%), dark unlit 55 of 197 (27.9%). With a motorcycle, wet collisions were 51.8% KSI by
+  day and 51.7% in the dark.
+- **Dark with no lighting, flood against wet.** OR 0.71 (0.52–0.97), and the same with
+  motorcycles stratified.
+- **Flood against wet, MH.** Daylight: injury-based only 1.17 (0.88–1.54); plus motorcycle
+  1.30 (0.98–1.72); plus motorcycle, one vehicle, rain (weather 2 or 5), limit and light code
+  1.50 (1.13–2.00). Darkness: 0.67 (0.50–0.89), 0.69 (0.52–0.92) and 0.73 (0.55–0.98). The day
+  over dark ratio of odds ratios is 1.74 (1.17–2.60) on the first strata and 2.04 (1.36–3.08)
+  on the full set, the reader's, from the log standard errors.
+- **Fatal.** Flood 8 of 236 by day and 7 of 254 in the dark; wet 412 of 14,447 (2.9%) and 503
+  of 11,030 (4.6%).
+
 ## Defects noticed
 
 - **No exposure.** No count of vehicle-kilometres driven on flooded roads, so the table
