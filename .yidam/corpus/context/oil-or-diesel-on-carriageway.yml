@@ -30,8 +30,19 @@ description: |
   among oil collisions accounts for about 111 of the excess of about 247, some 45%. The other
   136 or so, about 55%, are wet surfaces with no rain recorded. [inference] Those are either
   wet from earlier rain or spray, or the spill recorded as wet. The files cannot say which.
-  So rain is the smaller part of the wet excess, and how much of the remainder is fuel is
-  [open].
+  So rain is the smaller part of the wet excess. [inference]
+  Season splits the two. In fine weather, oil collisions were wet at 24.2% of 128 from May to
+  August and 66.7% of 102 from November to February. Collisions with neither oil nor mud were
+  wet at 4.4% and 28.0%. [verified] In daylight the excess over that background is 0.23 of
+  the remaining collisions in summer and 0.59 in winter. [verified] Source: the catalog
+  entry's "by season" section. A spill read as wet should not depend on the month, but
+  lingering wet from rain does. [inference] So if the fuel-as-wet share is the same all year,
+  it is at most about a quarter of fine-weather oil collisions, the summer figure, and the
+  winter rise is weather. [inference] Mud shows the same rise, 0.26 to 0.64. [verified] So the
+  wet excess is not peculiar to fuel. [inference] Contaminants may simply be recorded more often on roads
+  that are wet. [inference] The summer bound rests on 117 daylight collisions, about 0.14 to
+  0.31. [verified] How much of that quarter is fuel and how much is wet left by earlier rain is
+  still [open].
 
   **Who is hurt.** The 615 collisions hurt 810 people, 251 of them motorcyclists and 35
   cyclists. [verified] Motorcyclists were 31% of these casualties, against 12% of all road
