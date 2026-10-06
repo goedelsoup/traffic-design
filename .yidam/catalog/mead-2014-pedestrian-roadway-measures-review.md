@@ -8,7 +8,7 @@ ttl_days: 1825
 location:
   - kind: url
     value: https://www.pedbikeinfo.org/downloads/PedestrianLitReview_April2014.pdf
-    description: "Full report PDF, Pedestrian and Bicycle Information Center; pages 63–64 and 71–75 read"
+    description: "Full report PDF, Pedestrian and Bicycle Information Center; pages 37–41, 63–64, 71–77, 93 and 97–102 read"
 ---
 
 J. Mead, C. Zegeer and M. Bushell, *Evaluation of Pedestrian-Related Roadway Measures: A Summary
@@ -115,8 +115,38 @@ footer, which matches the PDF page.
   yield bar and either white or fluorescent sign"; yielding rose from 69 to 85 percent; the
   authors recommend markings 7 m to 18 m back (p. 77).
 
+- **In-street signs: yielding, pp. 99–102** (read in a later pass). Ellis, Van Houten and
+  Kim 2007, three Miami Beach crosswalks, signs at the crosswalk, 20 ft or 40 ft ahead: "the
+  presence of the signs alone was highly effective at increasing the percentage of drivers
+  who yielded to pedestrians, the location and number of in-roadway signs placed in a
+  crosswalk approach was not a critical factor" (p. 99). PedSafe II, San Francisco 2009: at
+  four crosswalks with median signs, yielding rose "from 53percent pre-treatment to 68
+  percent post-treatment" (p. 100). Bennett, Manal and Van Houten, a 2014 TRB presentation,
+  East Lansing and Detroit, staged crossings, conditions alternated. Table 30 (p. 101),
+  percent yielding:
+
+  | Site | Baseline | One sign in median | Gateway (three signs) | PHB only | PHB and one sign |
+  |---|---|---|---|---|---|
+  | Trowbridge Road | 25 | 57 | 79 | N/a | N/a |
+  | Farmington Road | 25 | 57 | 82 | N/a | N/a |
+  | Livernois Avenue | 1 | 37 | 72 | 62 | 85 |
+  | Cass Road | 10 | N/a | N/a | 84 | 94.5 |
+
+  The authors "concluded that the gateway configuration of on-street signs is a promising
+  alternative to the more-expensive PHB, and that the use of on-street signs at PHB locations
+  can also enhance the pedestrian safety benefits" (p. 101). Gedafa et al. 2014, Grand Forks:
+  yielding "between 72 and 98 percent" with a sign against "between 62 and 86 percent"
+  without, and "greatest when the sign was placed directly at the crosswalk" (p. 102). No
+  durations of exposure are given for any of these, and no crash results.
+
 ## Defects
 
+- **Bennett baselines.** Hochmuth et al. 2024 (p. 2) summarise a Bennett and Van Houten study
+  with gateway yielding of 79% from a 7% baseline; Mead's Table 30 has 79% at Trowbridge Road
+  from a 25% baseline. Whether these are the same study, and which baseline is right, is not
+  known from either source.
+- **Banerjee and Ragland site count.** P. 99 says signs went in "at three intersections" and
+  then that the graph shows "each of the four sites"; reference 6 says "Four Intersections".
 - **Tokyo table arithmetic.** Table 4 (p. 38) prints the 100 m total index as 0.567, but
   2.03 / 3.46 = 0.587; the other five indices match their rows. The table does not state the
   unit of its before and after figures (per site, per year, or totals), and the Moore and

@@ -53,8 +53,20 @@ description: |
   quarter to a third. That is far below the 59–98% that new gateways reached in Michigan and
   close to the 36% the earlier study found with centreline and edge signs only. [inference]
   This is one site, not randomised, and the report does not say how many signs stood there or
-  where. [verified] Source: Table 3.2. Whether a single centreline sign gives anything once
-  drivers are used to it stays [open].
+  where. [verified] Source: Table 3.2.
+  A 2014 review reports the single sign tested against no sign and a gateway, with staged
+  crossings and the conditions alternated. [verified] that Mead reports it, citing Bennett,
+  Manal and Van Houten (not read). Source:
+  [Mead et al. 2014](../../catalog/mead-2014-pedestrian-roadway-measures-review.md) pp.
+  100–101. At two East Lansing sites one median sign took yielding from 25% to 57%, and three
+  signs in a gateway took it to 79% and 82%. At Livernois Avenue in Detroit the steps were 1%,
+  37% and 72%. [verified] Source: Table 30, p. 101. The review also reports that in Miami Beach
+  "the location and number of in-roadway signs placed in a crosswalk approach was not a
+  critical factor" (p. 99), and a rise from 53% to 68% at four San Francisco crosswalks
+  (p. 100). [verified] So when it is new, a single sign roughly doubles low yielding, and a
+  gateway adds as much again. [inference] None of these trials says how long drivers had
+  seen the sign. [verified] Source: pp. 99–101. Whether a single centreline sign gives
+  anything once drivers are used to it stays [open].
 
   **Over a season.** At 15 Michigan crosswalks, permanent gateways went in during August and
   September 2015 and were scored monthly into November 2016, with signs out over the winter.
@@ -106,14 +118,24 @@ description: |
   Source: Hochmuth et al. 2024 p. 8. The authors cite the gateway as giving "similar rates of
   yielding" to hybrid and rapid flashing beacons. [verified] Source: p. 2. That rests on one
   such site here, over a short trial. [inference] A season-long follow-up found the gain held
-  on straight approaches while signs stood, and that survival depended on the mount. [inference] Whether
-  it can stand in for a beacon on four-lane roads over years, and at what replacement cost,
-  is [open].
+  on straight approaches while signs stood, and that survival depended on the mount. [inference]
+  One site compares the gateway with a [pedestrian hybrid beacon](pedestrian-hybrid-beacon.yml)
+  directly. At Livernois Avenue the gateway gave 72% yielding and the activated beacon 62%;
+  the beacon with one in-street sign gave 85%. At Cass Road the beacon gave 84%, and 94.5% with
+  a sign added. [verified] that Mead reports it. Source: Mead et al. Table 30, p. 101. The
+  authors call the gateway "a promising alternative to the more-expensive PHB". [verified]
+  Source: p. 101. The review gives neither site's lanes nor speed, and these are two sites in
+  one presentation. [verified] Source: pp. 100–101. So the gateway matched one beacon
+  for yielding over a short trial, and a sign added to a beacon raised it at both sites.
+  [inference] Whether it can stand in for a beacon on four-lane roads over years, and at what
+  replacement cost, is [open].
 properties:
   device_kind: sign
   modality: visual
 links:
   - target: ../../catalog/hochmuth-2024-gateway-width-yielding.md
+    relationship: cites
+  - target: ../../catalog/mead-2014-pedestrian-roadway-measures-review.md
     relationship: cites
   - target: ../control-scheme/pedestrian-priority-at-uncontrolled-crosswalk.yml
     relationship: communicates
