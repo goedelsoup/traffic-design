@@ -163,6 +163,21 @@ footer, which matches the PDF page.
   are given. The text names no authors; reference 1 on p. 72 is Van Houten, Ellis and Kim,
   "Effects of Various Minimum Green Times on Percentage of Pedestrians…".
 
+- **In-street signs: early trials, speed and upkeep, pp. 97–99** (read in a later pass).
+  Huang, Zegeer, Nassi and Fairfax 2000, safety cones at 7 sites in New York State and
+  Portland: "motorist yielding increased from 69.8 percent pre-treatment to 81.2 percent
+  post-treatment" (p. 97). Madison, Wisconsin, 1999: a significant rise in yielding, and city
+  staff reported "citizen involvement in reporting damaged or missing signs" (pp. 97–98).
+  Cedar Rapids, Iowa, 2000: "speed reductions at one site and increased driver yielding at
+  another" (p. 98). Kamyab, Andrle, Kroeger and Heyer 2003, a removable island with signs on a
+  rural two-lane highway in Mahnomen County, Minnesota, Table 29 (p. 98), all vehicles: mean
+  speed 35, 29.5 and 30.6 mph and speed-limit compliance 30%, 58% and 51% before, at After-1
+  and at After-2 (n 1,237, 1,113 and 1,392); the text calls these "short and long term" but
+  gives no dates. PennDOT 2006, 21 sites in 4 cities: driver yielding up "by 30-34 percent at
+  intersections and by 17-24 percent at crosswalks"; "follow-up data collection was
+  complicated by damaged, moved, or missing signs" (p. 99). No study in pp. 97–102 reports
+  crashes.
+
 ## Defects
 
 - **Table 18 caption.** It is captioned as conflicts "at one study site" but lists four
