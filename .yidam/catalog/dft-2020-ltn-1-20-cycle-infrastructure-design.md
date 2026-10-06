@@ -167,6 +167,22 @@ Later read: §5.4.1 with Table 5-1, and §10.4.7.
   drainage gulleys." No source is given for either figure, and the text does not say whether
   "increase by up to 0.8m" is added to the 0.2 m balance allowance of §5.2.1 or replaces it.
 
+- **Speed restraint, curve radii and chicane barriers, §5.6.3 (p. 44), §5.9.3 (pp. 45–46) and
+  §8.3.4 (pp. 85–86)**, read in a later pass. "Deliberately restricting space, introducing
+  staggered barriers or blind bends to slow cyclists is likely to increase the potential for
+  user conflict and may prevent access for larger cycles and disabled people and so should not
+  be used." (p. 44.) "Table 5-7 provides minimum horizontal curve radii which should be used for
+  cycle traffic on cycle routes including shared use facilities alongside rural highways where
+  there are few pedestrians. These radii are based on being able to accommodate the turning
+  space required by the cycle design vehicle (i.e. the actual turning radius of the vehicle) and
+  to provide adequate stopping sight distance at typical cycling speeds" (pp. 45–46). Table 5-7
+  (p. 46), design speed and minimum horizontal radius: 40 kph 40 m, 30 kph 25 m, 20 kph 15 m,
+  10 kph 4 m. "Chicane barriers cannot be used by people on tandems, tricycles, cargo bikes and
+  people with child trailers. They may also be inaccessible to some types of wheelchair and
+  mobility scooter." Narrow barrier gaps "will require cyclists to stop and put a foot down to
+  pass through, which can be difficult when carrying children or heavy luggage" (pp. 85–86). No
+  measurement of larger cycles in curves or barriers is given.
+
 ## Defects noticed
 
 - **Widths are not derived in the document.** Table 5-2 gives no source or method beyond the
