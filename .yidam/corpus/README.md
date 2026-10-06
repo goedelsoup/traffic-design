@@ -347,7 +347,7 @@ Sorted by: kind, then alphabetically.
 | [bus-cyclist-leapfrogging-in-bus-lane.yml](interaction/bus-cyclist-leapfrogging-in-bus-lane.yml) | interaction | Bus and cyclist leapfrogging in a shared bus lane | 11 | 11v / 8i / 2o | 4v / 5i / 0o | 74 |
 | [cyclist-bus-passenger-conflict-at-floating-bus-stop.yml](interaction/cyclist-bus-passenger-conflict-at-floating-bus-stop.yml) | interaction | Cyclist–bus passenger conflict at a floating bus stop | 9 | 10v / 4i / 1o | — | 61 |
 | [cyclist-overtaking-pedestrian-in-shared-space.yml](interaction/cyclist-overtaking-pedestrian-in-shared-space.yml) | interaction | Cyclist coming up behind a pedestrian in a shared space | 7 | 13v / 8i / 2o | 2v / 3i / 0o | 70 |
-| [cyclist-pedestrian-zebra-conflict.yml](interaction/cyclist-pedestrian-zebra-conflict.yml) | interaction | Cyclist–pedestrian conflict at a zebra crossing | 7 | 7v / 9i / 2o | — | 59 |
+| [cyclist-pedestrian-zebra-conflict.yml](interaction/cyclist-pedestrian-zebra-conflict.yml) | interaction | Cyclist–pedestrian conflict at a zebra crossing | 8 | 14v / 11i / 3o | — | 72 |
 | [door-opening-into-cyclist.yml](interaction/door-opening-into-cyclist.yml) | interaction | Vehicle door opening into a cyclist's path | 12 | 21v / 11i / 2o | 1v / 2i / 0o | 101 |
 | [e-scooter-pedestrian-sidewalk-passing.yml](interaction/e-scooter-pedestrian-sidewalk-passing.yml) | interaction | E-scooter passing a pedestrian on a footway | 3 | 15v / 6i / 2o | — | 55 |
 | [emergency-vehicle-right-of-way-conflict.yml](interaction/emergency-vehicle-right-of-way-conflict.yml) | interaction | Emergency vehicle right-of-way conflict | 10 | 8v / 5i / 1o | 0v / 2i / 0o | 61 |
@@ -503,7 +503,7 @@ Sorted by: kind, then alphabetically.
 | [wheelchair-user.yml](road-user-type/wheelchair-user.yml) | road-user-type | Wheelchair user | 11 | 19v / 10i / 4o | 1v / 2i / 0o | 97 |
 | [younger-driver.yml](road-user-type/younger-driver.yml) | road-user-type | Younger driver | 5 | 10v / 10i / 1o | — | 52 |
 | [cyclist-riding-a-kerbside-bus-lane-past-stops.yml](scenario/cyclist-riding-a-kerbside-bus-lane-past-stops.yml) | scenario | Cyclist riding a kerbside bus lane past stops | 13 | 6v / 10i / 2o | 1v / 4i / 0o | 85 |
-| [cyclists-at-german-zebra-crossing.yml](scenario/cyclists-at-german-zebra-crossing.yml) | scenario | Cyclists meeting pedestrians at a zebra crossing on a two-lane German street | 5 | 4v / 6i / 5o | — | 46 |
+| [cyclists-at-german-zebra-crossing.yml](scenario/cyclists-at-german-zebra-crossing.yml) | scenario | Cyclists meeting pedestrians at a zebra crossing on a two-lane German street | 6 | 5v / 6i / 5o | — | 51 |
 | [festival-crowd-dispersing-over-a-footbridge.yml](scenario/festival-crowd-dispersing-over-a-footbridge.yml) | scenario | Festival crowd dispersing over a long footbridge | 9 | 4v / 11i / 2o | — | 65 |
 | [fixed-time-signal-added-at-a-mixed-traffic-t-junction.yml](scenario/fixed-time-signal-added-at-a-mixed-traffic-t-junction.yml) | scenario | Fixed-time signal added at a busy mixed-traffic T-junction with no pedestrian phase | 11 | 13v / 14i / 2o | 6v / 3i / 0o | 103 |
 | [freeway-lane-drop-in-rain.yml](scenario/freeway-lane-drop-in-rain.yml) | scenario | Freeway lane drop at the evening peak in rain | 11 | 5v / 11i / 1o | 0v / 1i / 0o | 70 |

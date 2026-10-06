@@ -28,6 +28,17 @@ description: |
   [inference]
   Whether the same rates hold at other sites, at other times of day or for following cyclists
   is [open]. The study had one site and no crash data, and its measures are surrogates.
+  [verified]
+  British police data give the crash end, though not a rate. In 2021–2025, 131 pedestrians
+  on Zebra crossings were struck by a pedal cycle. [verified] That is 2.7% of pedestrians
+  struck on Zebras, against 5.3% on light crossings. [verified] Of the 131, 25.2% were killed
+  or seriously injured and none died. [verified] Struck by a car on a Zebra, 21.8% were. [verified]
+  Held for age, the odds ratio was 1.31 (0.87–1.97). [verified] Source:
+  [STATS19, cycle strikes on Zebra crossings](../../catalog/dft-stats19-2021-2025-cycle-strikes-on-zebra-crossings.md).
+  So when a cyclist does hit someone on a Zebra, the injury is often serious, though rarely
+  fatal. [inference] Four in five of these were in London, and 2025 alone held 47.
+  [verified] So reporting may shape the count. [inference] With no count of meetings, how
+  often a meeting ends in a crash is still [open].
   Compare [driver yielding at uncontrolled crosswalks](../performance-measure/driver-yielding-rate.yml),
   which the same kind of marking does not by itself secure. [inference]
   If entry speed drives not yielding, slowing riders before the crossing is one lever.
@@ -52,6 +63,8 @@ links:
   - target: ../../catalog/nassereddine-2025.md
     relationship: cites
   - target: ../../catalog/zhu-2023-cycling-speed-calming-uwb.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-cycle-strikes-on-zebra-crossings.md
     relationship: cites
   - target: ../design-element/cycle-path-chicane.yml
     relationship: related-to
