@@ -364,7 +364,7 @@ Sorted by: kind, then alphabetically.
 | [trail-user-street-crossing.yml](interaction/trail-user-street-crossing.yml) | interaction | Trail user crossing a street at a trail junction | 5 | 6v / 4i / 1o | 1v / 2i / 0o | 43 |
 | [turning-vehicle-pedestrian-conflict.yml](interaction/turning-vehicle-pedestrian-conflict.yml) | interaction | Turning vehicle–pedestrian conflict | 9 | 5v / 9i / 1o | — | 56 |
 | [two-lane-overtaking.yml](interaction/two-lane-overtaking.yml) | interaction | Overtaking through the opposing lane on a two-lane road | 7 | 11v / 8i / 1o | 1v / 1i / 0o | 64 |
-| [two-way-cycle-track-meeting.yml](interaction/two-way-cycle-track-meeting.yml) | interaction | Meeting an oncoming rider on a two-way cycle track | 6 | 9v / 4i / 2o | 0v / 3i / 0o | 53 |
+| [two-way-cycle-track-meeting.yml](interaction/two-way-cycle-track-meeting.yml) | interaction | Meeting an oncoming rider on a two-way cycle track | 7 | 14v / 5i / 2o | 0v / 3i / 0o | 67 |
 | [vehicle-meets-pedestrian-crossing-elsewhere.yml](interaction/vehicle-meets-pedestrian-crossing-elsewhere.yml) | interaction | Vehicle meets a pedestrian crossing away from a crossing | 6 | 15v / 16i / 1o | — | 81 |
 | [australia.yml](jurisdiction/australia.yml) | jurisdiction | Australia | 4 | 3v / 1i / 1o | — | 27 |
 | [austria.yml](jurisdiction/austria.yml) | jurisdiction | Austria | 4 | 4v / 2i / 1o | 1v / 0i / 0o | 29 |
