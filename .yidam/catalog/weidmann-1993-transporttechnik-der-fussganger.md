@@ -271,6 +271,25 @@ because the OCR garbles them.
   not yet represent the presumed shape fully satisfactorily, especially on stairs.) (§5.2,
   p. 91.)
 
+- **Weather and temperature** (§3.23.3, pp. 48–49; §5.12.3, p. 88), read in a later pass.
+  "Der Witterungseinfluss auf die Geschwindigkeit ist aber bislang kaum untersucht worden. ln
+  der geprüften Literatur fanden sich nur zwei Autoren, welche die Fussgängergeschwindigkeit in
+  Funktion der Umgebungstemperatur darstellen ([79], [116]). Beide kommen zum Befund eines
+  Geschwindigkeitsabfalles mit steigender Temperatur. Ein Unterschied besteht lediglich im
+  Kurvenverlauf. Während [79] über 15 Grad keinen Geschwindigkeitsabfall mehr feststellt, nimmt
+  dieser bei [116) gerade hier stark zu." (Only two sources give walking speed against air
+  temperature; both find speed falls as it warms; [79] finds no further fall above 15 degrees,
+  while in [116] the fall steepens there.) (p. 48.) [79] is Hoel, "Pedestrian Travel Rates in
+  Central Business Districts", *Traffic Engineering*, January 1968; [116] is Monheim 1980,
+  *Fussgängerbereiche und Fussgängerverkehr in Stadtzentren*. "Die Angaben wurden gemittelt und
+  auf die Durchschnittsgeschwindigkeit von 1.34 m/s normiert"; for want of information the norm
+  temperature "muss ... geschätzt werden" and is taken as about 15 degrees (p. 49; Abb. 46 spans
+  about −10 to +25 °C). Summary: "Bei 25 Grad C beträgt letztere nur noch etwa 92 % des
+  Mittelwertes, während sie bei 0 Grad C auf etwa 109 % ansteigt." (At 25 °C speed is only
+  about 92% of the mean; at 0 °C it rises to about 109%.) (p. 88.) On p. 48: "Zur
+  jahreszeitlichen Abhängigkeit der Fussgängergeschwindigkeit fanden sich keine Angaben." (No
+  data were found on seasonal dependence.)
+
 **Defects noticed:**
 - **A unit slip on p. 15.** The rectangle space need is printed "0.11 P/m2"; it is an area
   per person, m²/P, and 1/0.11 gives 9.1, not the 9.3 printed beside it, so the area was
@@ -296,4 +315,6 @@ because the OCR garbles them.
 - On p. 82 the OCR drops Eq. 33 and the definition of Ls in Eq. 32. Ls is read here as
   specific capacity in P/(s·m), as in Eq. 18, and Eq. 33 as BN + Bs + n·BH from the text
   around it; neither was checked against a page image.
+- Abb. 45 (p. 48): the caption credits the right-hand panel to [116], Monheim 1980, but the
+  OCR of that panel reads "Quelle: Gehl (1988)". Not checked against the page image.
 - It is a 1993 review of sources mostly from the 1960s to 1980s.
