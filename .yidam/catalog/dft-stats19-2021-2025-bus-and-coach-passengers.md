@@ -1,6 +1,6 @@
 ---
 name: "Department for Transport — road safety open data (STATS19), casualty and vehicle files 2021–2025, bus and coach passenger casualties"
-description: "Police-recorded bus and coach passenger casualties in Great Britain, 2021–2025: severity by whether the passenger was boarding, alighting, standing or seated, age 65 and over, and whether the bus itself struck or was struck by anything, with the bus's manoeuvre where it was not; and severity by age band within each position and event."
+description: "Police-recorded bus and coach passenger casualties in Great Britain, 2021–2025: severity by whether the passenger was boarding, alighting, standing or seated, age 65 and over, and whether the bus itself struck or was struck by anything, with the bus's manoeuvre where it was not; severity by age band within each position and event; and injury type and severity with the bus in a bus lane against the main carriageway."
 type: dataset
 obtained: true
 retrieved: 2026-10-01
@@ -115,8 +115,35 @@ intervals:
 - Bus impacted, aged 65+ against under 65: by position, 1.63 (1.29–2.06); by position ×
   manoeuvre × sex, 1.64 (1.29–2.07). Aged 80+: 2.24 (1.49–3.37); 2.19 (1.44–3.33).
 
+## By the bus's location: bus lane against main carriageway
+
+Read in a later pass. Passenger casualties (`casualty_type` 11, `bus_or_coach_passenger` 1–4)
+joined to their own vehicle, `vehicle_type` 11, with that vehicle's
+`vehicle_location_restricted_lane` 2 "Bus lane or Busway" or 0 "On main carriageway (not in
+restricted lane)"; the historic field is not used. 1,366 were in a bus lane, 1,007 of them in
+London (`police_force` 1 or 48), and 7,471 on the main carriageway, 3,237 in London.
+
+Urban areas only. Mantel–Haenszel odds ratios, bus lane against main carriageway, over
+`collision_injury_based` × `speed_limit` × London:
+
+| Measure | Bus lane | Main carriageway | MH odds ratio |
+|---|---|---|---|
+| Bus did not impact (of known impact) | 972 of 1,323 (73.5%) | 4,036 of 6,201 (65.1%) | 1.07 (0.93–1.23) |
+| Standing (of standing or seated) | 505 of 1,127 (44.8%) | 1,889 of 5,693 (33.2%) | 1.26 (1.10–1.45) |
+| Boarding or alighting | 204 of 1,331 (15.3%) | 544 of 6,237 (8.7%) | 1.78 (1.49–2.13) |
+| Bus slowing, stopping or moving off (`vehicle_manoeuvre` 4, 5) | 637 of 1,328 (48.0%) | 2,271 of 6,211 (36.6%) | 1.37 (1.21–1.55) |
+| Killed or seriously injured | 182 of 1,331 (13.7%) | 838 of 6,237 (13.4%) | 1.06 (0.88–1.26) |
+| KSI, bus did not impact | 151 of 972 | 599 of 4,036 | 1.09 (0.89–1.33) |
+| KSI, standing and bus did not impact | 89 of 445 | 307 of 1,651 | 1.15 (0.87–1.50) |
+
+With the bus's stop-or-start manoeuvre added to the strata: no impact 1.00 (0.87–1.16), KSI
+1.03 (0.86–1.23). The crude no-impact odds ratio, over `collision_injury_based` alone and all
+areas, was 1.73 (1.52–1.97); London and the speed limit account for most of it.
+
 ## Defects noticed
 
+- **"Bus lane or Busway" is one code**, so on-street bus lanes and segregated busways are
+  not told apart, and the location says nothing of how much of a route is in a lane.
 - **No exposure.** No passenger-kilometres or boardings, and no split of standing from
   seated travel, so these compare casualty mixes, not risks.
 - **Bus and coach share one code.** Vehicles with 17 or more passenger seats are one type;
