@@ -46,9 +46,18 @@ description: |
   given to passengers, not to the street outside: whether the bus pulls away before a
   passenger is seated, and how hard it brakes. [inference] Bus-stop layout acts on boarding
   and alighting; see the [kerbside bus stop](../facility/kerbside-bus-stop.yml) and
-  [moving off from rest](../maneuver/moving-off-from-rest.yml). Whether bus lanes, or fewer
-  conflicts that force hard braking, cut these injuries is [open]: none of this is measured
-  here. The data carry no passenger-kilometres and no count of standing
+  [moving off from rest](../maneuver/moving-off-from-rest.yml). The records show what kind
+  of passenger injury happens with the bus in a bus lane, though not how often per journey.
+  [verified] Of urban passenger casualties, 73.5% of 1,323 in a bus lane were hurt with no
+  impact to the bus, against 65.1% of 6,201 elsewhere. Holding speed limit, London and the
+  reporting system equal, that is an odds ratio of 1.07 (0.93–1.23). The share killed or
+  seriously injured was 13.7% against 13.4%, 1.06 (0.88–1.26). [verified] More of the
+  bus-lane casualties were boarding or alighting, 1.78 (1.49–2.13), and more buses were
+  stopping or moving off, 1.37 (1.21–1.55). [verified] Source: the same catalog entry, by the
+  bus's location. That fits stops sitting in the lane. [inference] So a passenger hurt in a
+  bus lane has the same braking or pull-away injury, no less severe. [inference] Whether bus
+  lanes, or fewer conflicts that force hard braking, cut these injuries per journey is still
+  [open]: the records count no journeys in or out of a lane. The data carry no passenger-kilometres and no count of standing
   travel, so the risk per trip, seated against standing, is [open]. Bus and coach share one
   code. [verified] Source: the catalog entry's defects.
 properties:
