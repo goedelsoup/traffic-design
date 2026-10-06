@@ -8,7 +8,7 @@ ttl_days: 1825
 location:
   - kind: url
     value: https://www.pedbikeinfo.org/downloads/PedestrianLitReview_April2014.pdf
-    description: "Full report PDF, Pedestrian and Bicycle Information Center; pages 37–41, 63–64, 71–77, 93 and 97–102 read"
+    description: "Full report PDF, Pedestrian and Bicycle Information Center; pages 37–41, 63–64, 66–77, 93 and 97–102 read"
 ---
 
 J. Mead, C. Zegeer and M. Bushell, *Evaluation of Pedestrian-Related Roadway Measures: A Summary
@@ -139,8 +139,26 @@ footer, which matches the PDF page.
   without, and "greatest when the sign was placed directly at the crosswalk" (p. 102). No
   durations of exposure are given for any of these, and no crash results.
 
+- **Countdown signals, pp. 66–70** (read in a later pass). Eccles, Tao and Mangum 2004, 20
+  crosswalks at 5 Montgomery County intersections, before and after: entering on WALK fell
+  significantly at 2 crosswalks and rose at 6; "At 4 of the 5 intersections, there were
+  statistically significantly fewer pedestrian-motor vehicle conflicts"; "the countdown
+  signals had no effect on vehicle approach speeds during the countdown pedestrian clearance
+  interval" (pp. 66–67). Table 18 (p. 67) lists four intersections with conflicts before and
+  after of 10/222 and 1/342, 9/1723 and 3/1978, 9/398 and 2/455, 9/1090 and 1/1178
+  (conflicts/pedestrians). Markowitz et al. 2006, Table 19 (p. 67): injury events 27 before
+  and 13 after at the 9 countdown intersections; 764 and 740 at 629 planned sites; 469 and 423
+  at 628 with none planned. Schrock and Bundy 2008, Lawrence, Kansas, continuous approach
+  speeds: "drivers use CDTs to make safer decisions regarding speed when approaching
+  intersections" (p. 68). Huitema, Van Houten and Manal 2014, Detroit, monthly crashes
+  2001–2010 at 362 treatment and 87 control sites: "a 70% reduction in pedestrian crashes, from
+  about seven per month to about two per month" (p. 70). The review gives no model, interval
+  or control-site trend for Huitema.
+
 ## Defects
 
+- **Table 18 caption.** It is captioned as conflicts "at one study site" but lists four
+  intersections; the text says five were studied (pp. 66–67).
 - **Bennett baselines.** Hochmuth et al. 2024 (p. 2) summarise a Bennett and Van Houten study
   with gateway yielding of 79% from a 7% baseline; Mead's Table 30 has 79% at Trowbridge Road
   from a 25% baseline. Whether these are the same study, and which baseline is right, is not
