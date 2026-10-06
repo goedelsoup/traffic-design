@@ -44,8 +44,22 @@ description: |
   catalog entry's defects. The riders knew they were being tested and were set a speed to
   hold. No collisions or conflicts were counted. [verified] Whether chicanes cut
   cyclist–pedestrian collisions on real paths is [open]. The authors say capacity loss and
-  cost should be weighed first, but did not measure either. [verified] Source: §6. How cargo
-  bikes and trailers get through such a curve is [open].
+  cost should be weighed first, but did not measure either. [verified] Source: §6.
+
+  **Larger cycles.** English guidance says bends and restricted space used to slow cyclists
+  "may prevent access for larger cycles and disabled people and so should not be used".
+  [verified] Its smallest curve radius for cycle routes is 4 m, for a 10 kph design speed,
+  set by the turning space of its design cycle. [verified] It adds that chicane barriers
+  "cannot be used by people on tandems, tricycles, cargo bikes and people with child
+  trailers". [verified] Source:
+  [LTN 1/20](../../catalog/dft-2020-ltn-1-20-cycle-infrastructure-design.md) §5.6.3, p. 44;
+  §5.9.3 and Table 5-7, pp. 45–46; §8.3.4, p. 85. Its outer turning radii are 3.15 m for a
+  tandem and up to 3.4 m for its design cycle, against 2.65 m for a cycle with a trailer.
+  [verified] Source: Table 5-1, p. 42. So the tested 3 m curve is tighter than the guidance
+  minimum, and too tight for a tandem or the largest cycles to turn in one sweep. [inference]
+  Which line of the lane the 3 m was measured on is not stated, so that comparison is rough.
+  [inference] All of this is guidance, not measurement. [verified] How cargo bikes and trailers actually
+  get through such a curve is still [open].
 properties:
   element_kind: horizontal-geometry
   primary_function: slow cyclists and even out their speed just before a place where they meet pedestrians
@@ -61,6 +75,8 @@ links:
   - target: ../road-user-type/cyclist.yml
     relationship: related-to
   - target: ../../catalog/zhu-2023-cycling-speed-calming-uwb.md
+    relationship: cites
+  - target: ../../catalog/dft-2020-ltn-1-20-cycle-infrastructure-design.md
     relationship: cites
   - target: ../design-element.ont.yml
     relationship: instance-of
