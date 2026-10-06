@@ -110,7 +110,13 @@ for [59].
 - **Chapter 2, stair flows in earlier studies** (§§2.2.2–2.2.3, pp. 15–18, read 2026-10-03).
   These are NIST's summaries of other studies, not its own data. Khisty, 21 unannounced
   dormitory drills: "The maximum specific flow increased from 0.90 persons/m-s to 1.00
-  persons/m-s" from normal to emergency use (p. 15). Hostikka et al., a 7-storey office in
+  persons/m-s" from normal to emergency use (p. 15). The same paragraph: "Exit interviews with
+  a random sample of at least 10% of the occupants after each drill found that 80% of
+  occupants thought that the drills were real incidents"; stair widths 1220–2130 mm; "During
+  the emergency evacuation, the mode and median of density were 1.96 persons/m2 and 1.40
+  persons/m2, respectively. Comparatively, under normal conditions, the mode and median of
+  density were 1.66 persons/m2 and 1.38 persons/m2"; "The highest recorded speeds were 0.64
+  m/s and 0.70 m/s for normal and emergency conditions respectively" (p. 15). Hostikka et al., a 7-storey office in
   Finland: "Queues formed under two different scenarios", and "From video images, the flow
   rates on the lower floors ranged from 0.80 persons/m-s to 0.83 persons/m-s" (p. 16). Pauls,
   58 Canadian evacuations: "the optimum evacuation conditions (maximum flow) occurred when the
