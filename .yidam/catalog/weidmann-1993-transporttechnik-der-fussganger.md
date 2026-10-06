@@ -140,6 +140,21 @@ because the OCR garbles them.
   ihrer Weiterverwendung verifiziert werden" (p. 67). Upward capacity is 13% below downward;
   16 literature pairs give 17% (p. 68). The figures are for one-directional flow
   (Richtungsverkehr).
+- **Design load by frequency of occurrence** (§4.42.1, p. 80), read in a later pass. For
+  facilities with pulsed load, such as stairs in metro or S-Bahn stations, the design level
+  of service depends on how often a load is exceeded. "Die Belastungsspitzen entstehen durch
+  ein pulkartiges Auftreten der Fussgänger. Im Normalfall ist die Grösse dieser Pulks nicht
+  bekannt, weshalb man sich mit einer Dauerkurve der Anlagenbelastung behelfen muss" (the
+  peaks come from pedestrians arriving in platoons; the platoon size is normally unknown, so
+  a duration curve of the facility's load has to serve). "Nach Angaben von [47] werden die
+  Belastungsspitzen bei einer Mittelwertbildung über mehr als zwei Minuten praktisch
+  vollständig ausgeglichen, weshalb ein über diese Zeitspanne ausgemittelter Wert für die
+  Dimensionierung ungeeignet ist. Als Auflösungsschärfe bietet sich deshalb etwa eine Minute
+  an" (according to [47], averaging over more than two minutes smooths the peaks out almost
+  completely, so such a value is unsuitable for design; a resolution of about one minute is
+  therefore suitable). "Leider fehlen derzeit noch standardisierte Dauerkurven für
+  Fussgängeranlagen" (standardised duration curves for pedestrian facilities are still
+  lacking). Abb. 68 shows the principle only, with no numbers. The OCR reads "Z,eitspanne".
 - **Sizing for a defined platoon** (§4.42.2, p. 82), read in a later pass. For platoons from
   public transport, an inflow function is built from train and platform length, exit
   positions, alighting numbers, door capacity and walking speed; [121] found platform speeds
