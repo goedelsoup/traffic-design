@@ -126,10 +126,10 @@ Sorted by: kind, then alphabetically.
 | [saturday-midday-peak.yml](demand-profile/saturday-midday-peak.yml) | demand-profile | Saturday midday peak | 6 | 8v / 9i / 1o | 0v / 1i / 0o | 52 |
 | [shared-e-scooter-trip-demand.yml](demand-profile/shared-e-scooter-trip-demand.yml) | demand-profile | Shared e-scooter trips across the day and season | 7 | 13v / 6i / 1o | 3v / 1i / 0o | 62 |
 | [signalised-intersection-daily-pedestrians.yml](demand-profile/signalised-intersection-daily-pedestrians.yml) | demand-profile | Daily pedestrian demand at a signalised intersection | 5 | 11v / 4i / 0o | — | 50 |
-| [stadium-event-pulse.yml](demand-profile/stadium-event-pulse.yml) | demand-profile | Pedestrian arrival and departure pulses on a park path to a stadium | 8 | 4v / 25i / 2o | — | 81 |
+| [stadium-event-pulse.yml](demand-profile/stadium-event-pulse.yml) | demand-profile | Pedestrian arrival and departure pulses on a park path to a stadium | 9 | 5v / 25i / 2o | — | 86 |
 | [summer-holiday-month-traffic.yml](demand-profile/summer-holiday-month-traffic.yml) | demand-profile | Summer holiday month traffic (motorways up, towns down) | 10 | 17v / 16i / 2o | 2v / 4i / 0o | 102 |
 | [summer-weekday-commuter-trail-cycling.yml](demand-profile/summer-weekday-commuter-trail-cycling.yml) | demand-profile | Summer weekday cycling on a commuter trail, Monday to Friday | 4 | 14v / 14i / 2o | 1v / 0i / 0o | 74 |
-| [transit-hub-commuter-footfall.yml](demand-profile/transit-hub-commuter-footfall.yml) | demand-profile | Pedestrian footfall outside a city rail terminal on a weekday morning | 7 | 5v / 20i / 3o | 0v / 1i / 0o | 88 |
+| [transit-hub-commuter-footfall.yml](demand-profile/transit-hub-commuter-footfall.yml) | demand-profile | Pedestrian footfall outside a city rail terminal on a weekday morning | 8 | 7v / 21i / 3o | 0v / 1i / 0o | 98 |
 | [weekday-am-peak.yml](demand-profile/weekday-am-peak.yml) | demand-profile | Weekday morning peak hour | 3 | 4v / 3i / 0o | — | 28 |
 | [weekday-evening-zebra-crossing-cyclists.yml](demand-profile/weekday-evening-zebra-crossing-cyclists.yml) | demand-profile | Weekday late-afternoon cyclists and pedestrians at a German zebra crossing | 5 | 6v / 7i / 2o | — | 45 |
 | [weekday-pm-peak.yml](demand-profile/weekday-pm-peak.yml) | demand-profile | Weekday evening peak hour | 8 | 6v / 8i / 1o | 0v / 1i / 0o | 60 |
