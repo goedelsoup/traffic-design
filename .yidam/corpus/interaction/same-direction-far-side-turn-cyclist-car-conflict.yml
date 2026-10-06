@@ -20,7 +20,22 @@ description: |
   where 2.0 s is used internationally. [verified] Source: §4.1. The three example conflicts in
   Table 7 had cars at 1.3 to 2.9 m/s and riders at 3.8 to 5.0 m/s, 2.5 to 4 m apart.
   [verified] So these are slow, close encounters in which the rider is the faster party.
-  [inference] Which party would have struck which is not said. [open]
+  [inference] Which party would have struck which is not said. [verified]
+
+  **Who struck whom, in British crashes.** Britain drives on the left, so its turn across
+  oncoming traffic is the right turn. [verified] In 2021–2025, police recorded 250 injury
+  collisions between one cycle and one car or taxi both turning right from the same approach.
+  [verified] The car's front struck the cycle in 121 (48%), most often in the cycle's back, 90
+  times. [verified] The cycle's front struck the car in 17 (7%). [verified] The two sides met in 52
+  (21%). [verified] At signals the car struck the cycle in 28 of 50. [verified] 58 were
+  serious and none fatal. [verified] Source:
+  [STATS19, cycle and car turning the same way](../../catalog/dft-stats19-2021-2025-cycle-car-same-direction-turns.md).
+  So in the British crashes the car was mostly the striker, catching the cyclist from behind.
+  [inference] That differs from the Guangxi conflicts, where the rider was the faster party.
+  [inference] Turning left, the near-side turn, sides met more often, 32%, and the car's front
+  struck the cycle in 30%. [verified] These are crashes, not conflicts. [verified] The fields record
+  which part struck first, not speeds or fault. [verified] Whether the Guangxi conflicts
+  would end the same way is [open].
 
   **The fitted model.** Conflicts per cycle were fitted as 0.162 per left-turning rider, plus
   1.012 per rider abreast, plus 4.210 per unit of spread, minus 20.003. Adjusted R² was 0.932.
@@ -59,6 +74,8 @@ links:
   - target: ../facility/four-leg-signalized-intersection.yml
     relationship: related-to
   - target: ../../catalog/feng-2023-left-turn-non-motorized-expansion-conflicts.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-cycle-car-same-direction-turns.md
     relationship: cites
   - target: ../interaction.ont.yml
     relationship: instance-of
