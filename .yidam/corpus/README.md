@@ -481,7 +481,7 @@ Sorted by: kind, then alphabetically.
 | [velocity-standard-deviation.yml](performance-measure/velocity-standard-deviation.yml) | performance-measure | Velocity standard deviation across vehicles | 3 | 2v / 1i / 0o | — | 21 |
 | [volume-to-capacity-ratio.yml](performance-measure/volume-to-capacity-ratio.yml) | performance-measure | Volume-to-capacity ratio | 5 | 5v / 2i / 0o | 0v / 1i / 0o | 35 |
 | [alcohol-impaired-pedestrian.yml](road-user-type/alcohol-impaired-pedestrian.yml) | road-user-type | Alcohol-impaired pedestrian | 9 | 18v / 8i / 2o | 0v / 1i / 0o | 75 |
-| [bus-or-coach-passenger.yml](road-user-type/bus-or-coach-passenger.yml) | road-user-type | Bus or coach passenger | 7 | 9v / 14i / 3o | 0v / 1i / 0o | 71 |
+| [bus-or-coach-passenger.yml](road-user-type/bus-or-coach-passenger.yml) | road-user-type | Bus or coach passenger | 7 | 12v / 16i / 3o | 0v / 1i / 0o | 80 |
 | [child-cyclist.yml](road-user-type/child-cyclist.yml) | road-user-type | Child cyclist | 7 | 8v / 6i / 1o | 0v / 2i / 0o | 61 |
 | [child-pedestrian.yml](road-user-type/child-pedestrian.yml) | road-user-type | Child pedestrian | 15 | 18v / 9i / 2o | 0v / 1i / 0o | 108 |
 | [cyclist.yml](road-user-type/cyclist.yml) | road-user-type | Cyclist | 14 | 11v / 11i / 1o | — | 104 |
