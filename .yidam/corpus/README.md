@@ -143,7 +143,7 @@ Sorted by: kind, then alphabetically.
 | [choker.yml](design-element/choker.yml) | design-element | Choker | 7 | 11v / 7i / 3o | 2v / 2i / 1o | 66 |
 | [circulatory-roadway.yml](design-element/circulatory-roadway.yml) | design-element | Roundabout circulatory roadway | 2 | 1v / 2i / 0o | — | 17 |
 | [corner-curb.yml](design-element/corner-curb.yml) | design-element | Corner kerb return | 3 | 0v / 2i / 0o | — | 16 |
-| [cycle-path-chicane.yml](design-element/cycle-path-chicane.yml) | design-element | Cycle-path chicane (kerb extension and serpentine curve) | 7 | 12v / 6i / 3o | — | 66 |
+| [cycle-path-chicane.yml](design-element/cycle-path-chicane.yml) | design-element | Cycle-path chicane (kerb extension and serpentine curve) | 8 | 17v / 8i / 3o | — | 82 |
 | [cycle-track.yml](design-element/cycle-track.yml) | design-element | Cycle track | 11 | 13v / 7i / 2o | 2v / 0i / 0o | 82 |
 | [egress-stair.yml](design-element/egress-stair.yml) | design-element | Egress stair | 5 | 6v / 6i / 1o | — | 41 |
 | [footway.yml](design-element/footway.yml) | design-element | Footway (sidewalk) | 10 | 8v / 6i / 0o | — | 63 |
