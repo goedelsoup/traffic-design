@@ -44,8 +44,16 @@ description: |
   more often lost grip without striking anything in its path. That fits hard braking or a
   swerve. [inference] Braking cannot be told from steering here. Some not-struck collisions
   are something else, since 36 pedestrians were among their casualties. [verified] So
-  "not struck" means a loss of control consistent with avoiding the animal, and which
-  avoiding action was taken is [open]. Motorcyclists hurt in these collisions were killed
+  "not struck" means a loss of control consistent with avoiding the animal. [inference] The
+  manoeuvre field barely helps. Of 533 lone cars that did not strike the animal, 483 were
+  coded going ahead and 9 slowing or stopping. [verified] Source: the catalog entry, single
+  cars. Where a bend was coded, these cars were on one about as often as other lone cars
+  that crashed, Mantel–Haenszel odds ratio 1.14 (0.90–1.43), and far more often than cars
+  that struck the animal, 3.69 (2.13–6.40). [verified] They left the road to the nearside a
+  little less often than other lone cars, 56% against 62%, odds ratio 0.79 (0.65–0.97).
+  [verified] So these crashes look like ordinary lone-car losses of control, on bends as
+  often as other such crashes. Cars that strike the animal crash mostly on straight roads.
+  [inference] Which avoiding action was taken is still [open]. Motorcyclists hurt in these collisions were killed
   or seriously injured in 156 of 282 cases, against 27,712 of 81,166 motorcyclist casualties
   overall. [verified] That is 55.3% against 34.1%. [inference]
 
