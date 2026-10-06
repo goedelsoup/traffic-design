@@ -333,7 +333,7 @@ Sorted by: kind, then alphabetically.
 | [glaucomatous-visual-field-loss.yml](human-factor/glaucomatous-visual-field-loss.yml) | human-factor | Glaucomatous visual field loss in drivers | 6 | 13v / 8i / 2o | 1v / 3i / 0o | 69 |
 | [hazard-perception.yml](human-factor/hazard-perception.yml) | human-factor | Hazard perception | 9 | 9v / 6i / 1o | 1v / 2i / 0o | 68 |
 | [heat-load-tolerance-while-walking.yml](human-factor/heat-load-tolerance-while-walking.yml) | human-factor | Heat load tolerance while walking | 8 | 11v / 7i / 1o | 1v / 5i / 0o | 65 |
-| [low-speed-bicycle-balance.yml](human-factor/low-speed-bicycle-balance.yml) | human-factor | Low-speed bicycle balance control | 7 | 15v / 11i / 1o | 0v / 1i / 0o | 75 |
+| [low-speed-bicycle-balance.yml](human-factor/low-speed-bicycle-balance.yml) | human-factor | Low-speed bicycle balance control | 8 | 17v / 14i / 1o | 0v / 1i / 0o | 85 |
 | [night-pedestrian-recognition.yml](human-factor/night-pedestrian-recognition.yml) | human-factor | Night-time recognition of pedestrians by drivers | 14 | 19v / 10i / 1o | 3v / 0i / 0o | 100 |
 | [pedestrian-distraction.yml](human-factor/pedestrian-distraction.yml) | human-factor | Pedestrian distraction (mobile device, music, conversation) | 4 | 6v / 2i / 0o | — | 35 |
 | [pedestrian-impact-tolerance.yml](human-factor/pedestrian-impact-tolerance.yml) | human-factor | Pedestrian impact tolerance | 2 | 0v / 4i / 0o | — | 24 |
