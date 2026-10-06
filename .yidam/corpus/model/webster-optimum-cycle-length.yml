@@ -25,8 +25,14 @@ description: |
   [red-light crossing](../behavior/pedestrian-red-light-crossing.yml) and
   [crossing elsewhere](../behavior/crossing-location-choice.yml). [inference] The manual lists
   "Shorter cycle lengths to reduce wait times" as the first strategy for pedestrian-focused
-  settings. [verified] Source: Table 2-1, p.2-4. How waiting time maps to violation rates
-  is not quantified here. [open]
+  settings. [verified] Source: Table 2-1, p.2-4. A Miami-Dade trial that varied the vehicle
+  minimum green between 30, 60 and 120 s found pedestrian compliance "inversely related to
+  the amount of signal wait time", and noted that short pedestrian waits "often led to longer
+  vehicle wait times". [verified] that Mead reports it, citing Van Houten, Ellis and Kim 2007
+  (not read). Source:
+  [Mead et al. 2014](../../catalog/mead-2014-pedestrian-roadway-measures-review.md) p. 71. So
+  the manual's warning has support in direction, at midblock crossings. [inference] How
+  waiting time maps to violation rates is still not quantified here. [open]
 properties:
   model_family: analytical-procedure
   formulation: |
@@ -47,6 +53,8 @@ links:
   - target: ../behavior/crossing-location-choice.yml
     relationship: related-to
   - target: ../../catalog/fhwa-hop-08-024-signal-timing-manual.md
+    relationship: cites
+  - target: ../../catalog/mead-2014-pedestrian-roadway-measures-review.md
     relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of

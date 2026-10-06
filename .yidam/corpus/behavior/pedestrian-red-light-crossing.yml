@@ -26,8 +26,19 @@ description: |
   [DPTI Operational Instruction 14.1](../../catalog/dpti-2019-scramble.md) §4. The
   instruction gives no data for this. [verified]
   The sites were picked for their high crash counts and observed only in daylight on
-  weekdays, so the rates are for busy CBD crossings. [verified] Source: §§2.2, 4.5.1. How
-  the rate depends on waiting time, cycle length or a countdown display is [open] here. See
+  weekdays, so the rates are for busy CBD crossings. [verified] Source: §§2.2, 4.5.1.
+  On waiting time, a trial at two Miami-Dade midblock crossings set the vehicle minimum green
+  to 30, 60 or 120 s in random order, and "pedestrian compliance with the "Don't Walk" signal
+  was inversely related to the amount of signal wait time". [verified] that Mead reports it,
+  citing Van Houten, Ellis and Kim 2007 (not read). Source:
+  [Mead et al. 2014](../../catalog/mead-2014-pedestrian-roadway-measures-review.md) p. 71. On
+  a countdown, a Maryland before-and-after study found significantly fewer pedestrians
+  entering on WALK at 2 of 20 crosswalks and significantly more at 6. [verified] that Mead
+  reports it, citing Eccles, Tao and Mangum 2004 (not read). Source: p. 66. So the direction
+  for waiting is known, longer waits meaning more crossing on red, and a countdown's effect
+  varies by crosswalk. [inference] The review gives no rates, so how much the rate rises
+  per second of wait, and what cycle length does to it at a junction rather than a midblock
+  crossing, is [open] here. See
   [the pedestrian countdown signal](../control-device/countdown-pedestrian-signal.yml) and
   [the exclusive pedestrian phase](../control-scheme/exclusive-pedestrian-phase.yml).
 properties:
@@ -42,6 +53,8 @@ links:
     claim_tag: verified
     source: king-2009
   - target: ../../catalog/king-2009.md
+    relationship: cites
+  - target: ../../catalog/mead-2014-pedestrian-roadway-measures-review.md
     relationship: cites
   - target: ../../catalog/dpti-2019-scramble.md
     relationship: cites

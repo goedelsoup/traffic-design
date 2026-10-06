@@ -155,6 +155,14 @@ footer, which matches the PDF page.
   about seven per month to about two per month" (p. 70). The review gives no model, interval
   or control-site trend for Huitema.
 
+- **Minimum green and compliance, p. 71** (read in a later pass). A 2007 study at two
+  midblock crosswalks in Miami-Dade County set the vehicle minimum green to 30, 60 or 120 s
+  for several days each, in random order: "pedestrian compliance with the "Don't Walk" signal
+  was inversely related to the amount of signal wait time at the crossing; however, short
+  pedestrian wait times often led to longer vehicle wait times". No compliance percentages
+  are given. The text names no authors; reference 1 on p. 72 is Van Houten, Ellis and Kim,
+  "Effects of Various Minimum Green Times on Percentage of Pedestrians…".
+
 ## Defects
 
 - **Table 18 caption.** It is captioned as conflicts "at one study site" but lists four
