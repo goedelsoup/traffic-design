@@ -58,9 +58,24 @@ description: |
   **For a design.** The evidence favours protection for turning-vehicle crashes and leaves its
   effect on pedestrians unsettled. [inference] Compare the
   [leading pedestrian interval](leading-pedestrian-interval.yml), which the same report found
-  cut pedestrian crashes by about 13%. [verified] Source: catalog entry. Whether
+  cut pedestrian crashes by about 13%. [verified] Source: catalog entry.
+
+  **New York, on more sites.** A 2014 review reports a controlled before-and-after study of
+  adding a left-turn phase at 95 New York City intersections. [verified] The pedestrian crash
+  rate fell 44.85% there, against 11.47% at 2,517 comparison intersections. The adjusted fall
+  was 43%, significant at 0.05. [verified] Mead reports it, citing Chen et al. 2012 (not
+  read). [verified] Source:
+  [Mead, Zegeer and Bushell 2014](../../catalog/mead-2014-pedestrian-roadway-measures-review.md)
+  p. 80, Table 24. That points the same way as New York's 0.718 above, on far more sites.
+  [inference] The review does not say which form of phase was added. [verified] The sites may
+  overlap with the federal study's seven. [inference] In four Austin intersections, split
+  phasing cut pedestrian–left-turn conflicts from 0.25 to 0.01, significant. [verified] A
+  leading protected phase cut them from 1.00 to 0.55, not marked significant, and pedestrian
+  compliance fell from 86% to 62%. [verified] Mead reports both, citing Pratt, Songchitruska
+  and Bonneson 2012 (not read). [verified] Source: pp. 79–80, Table 23. So, in New York at
+  least, adding a left-turn phase went with fewer pedestrian crashes. [inference] Whether
   protected-only phasing, kept apart from protected/permissive, reduces pedestrian crashes is
-  [open] here.
+  still [open] here.
 properties:
   control_type: signal-phasing
   right_of_way: |
@@ -88,6 +103,8 @@ links:
     claim_tag: verified
     source: mutcd-11th-2023
   - target: ../../catalog/fhwa-hrt-18-044.md
+    relationship: cites
+  - target: ../../catalog/mead-2014-pedestrian-roadway-measures-review.md
     relationship: cites
   - target: ../../catalog/mutcd-11th-2023.md
     relationship: cites
