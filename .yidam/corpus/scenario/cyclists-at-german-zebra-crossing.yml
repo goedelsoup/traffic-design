@@ -31,7 +31,10 @@ properties:
     yielding. [inference] No source read tests that for cyclists. [open]
     Whether the 59% holds at other sites, at other hours or for following cyclists is
     [open]. The study had one site, two days and no crash data. [verified] Source: Data
-    collection; Limitations. How often these meetings end in a collision, and how badly, is [open].
+    collection; Limitations. In British data, a quarter of pedestrians struck by a cycle on a
+    Zebra were killed or seriously injured, none fatally. [verified] Source:
+    [STATS19, cycle strikes on Zebra crossings](../../catalog/dft-stats19-2021-2025-cycle-strikes-on-zebra-crossings.md).
+    How often these meetings end in a collision is still [open].
   basis: real-site
 links:
   - target: ../facility/uncontrolled-pedestrian-crossing.yml
@@ -41,6 +44,8 @@ links:
   - target: ../demand-profile/weekday-evening-zebra-crossing-cyclists.yml
     relationship: loaded-by
   - target: ../../catalog/nassereddine-2025.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-cycle-strikes-on-zebra-crossings.md
     relationship: cites
   - target: ../scenario.ont.yml
     relationship: instance-of
