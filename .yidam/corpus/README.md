@@ -73,7 +73,7 @@ Sorted by: kind, then alphabetically.
 | [belisha-beacon.yml](control-device/belisha-beacon.yml) | control-device | Belisha beacon (flashing yellow globe at a Zebra crossing) | 7 | 8v / 8i / 1o | 0v / 1i / 0o | 58 |
 | [blister-tactile-paving.yml](control-device/blister-tactile-paving.yml) | control-device | Blister tactile paving | 4 | 9v / 5i / 2o | 0v / 1i / 0o | 55 |
 | [chevron-alignment-sign.yml](control-device/chevron-alignment-sign.yml) | control-device | Chevron alignment sign | 10 | 15v / 7i / 2o | 1v / 0i / 0o | 83 |
-| [countdown-pedestrian-signal.yml](control-device/countdown-pedestrian-signal.yml) | control-device | Countdown pedestrian signal | 8 | 13v / 13i / 2o | — | 91 |
+| [countdown-pedestrian-signal.yml](control-device/countdown-pedestrian-signal.yml) | control-device | Countdown pedestrian signal | 9 | 18v / 17i / 2o | — | 113 |
 | [dynamic-speed-feedback-sign.yml](control-device/dynamic-speed-feedback-sign.yml) | control-device | Dynamic speed feedback sign | 6 | 7v / 5i / 1o | 0v / 2i / 0o | 55 |
 | [flashing-yellow-arrow.yml](control-device/flashing-yellow-arrow.yml) | control-device | Flashing yellow arrow (permissive left-turn display) | 10 | 20v / 7i / 1o | 5v / 1i / 0o | 105 |
 | [in-street-pedestrian-crossing-sign.yml](control-device/in-street-pedestrian-crossing-sign.yml) | control-device | In-street pedestrian crossing sign (R1-6) | 13 | 42v / 22i / 3o | 4v / 3i / 0o | 172 |
