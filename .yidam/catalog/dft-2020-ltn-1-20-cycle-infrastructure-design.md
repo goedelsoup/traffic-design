@@ -158,6 +158,15 @@ Later read: §5.4.1 with Table 5-1, and §10.4.7.
   tool in the 2014 London Cycling Design Standards" (Appendix B §1, p. 178). No basis is given
   for 5 m or 7.5 m in Appendix B or §10.6.
 
+- **Slow riding and riding abreast, §5.2.2–5.2.3 (p. 40)**, read in a later pass. "At speeds
+  less than 7mph the deviation to maintain balance on two wheels can increase by up to 0.8m.
+  It is not uncommon for cyclists to travel this slowly on steeper uphill gradients and
+  therefore they will require more space and separation from faster vehicles." "Cyclists
+  travelling side by side (on a level surface) require a minimum space of 1.0m each plus 0.5m
+  separation between them. Additional width is required to negotiate uneven surfaces and
+  drainage gulleys." No source is given for either figure, and the text does not say whether
+  "increase by up to 0.8m" is added to the 0.2 m balance allowance of §5.2.1 or replaces it.
+
 ## Defects noticed
 
 - **Widths are not derived in the document.** Table 5-2 gives no source or method beyond the

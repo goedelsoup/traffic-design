@@ -37,8 +37,16 @@ description: |
   same spot adds the third load. [inference] Narrow paths, slow uphill sections and the
   approach to a stop line are where riders spend time below the self-stable speed.
   [inference] The study measured rates, not sideways distance, so it gives no width a slow
-  rider needs. [verified] How much lateral room a slow or looking-back rider sweeps is [open]
-  in this corpus. So is whether a mirror, a wider path or a layout that removes the look back
+  rider needs. [verified] British guidance gives a figure without a measurement behind it.
+  Below 7 mph "the deviation to maintain balance on two wheels can increase by up to 0.8m",
+  as on steep climbs, against 0.2 m for balance above 7 mph on top of a 0.8 m body. [verified]
+  Source: [LTN 1/20](../../catalog/dft-2020-ltn-1-20-cycle-infrastructure-design.md)
+  §5.2.1–5.2.2, p. 40. No source is named for it. [verified] 7 mph is about 3.1 m/s, below
+  the 4.3 m/s at which the bicycle above stops steadying itself, so the two agree on where
+  wobble grows. [inference] Read as an addition, a slow rider sweeps up to about 1.8 m; read
+  as replacing the 0.2 m, up to about 1.6 m. The text does not say which. [inference] So
+  the guidance allows a slow rider about 1.6–1.8 m, against 1.0 m at speed. [inference] How
+  much a looking-back rider sweeps is still [open] in this corpus. So is whether a mirror, a wider path or a layout that removes the look back
   cuts single-bicycle falls. A [cycle-path chicane](../design-element/cycle-path-chicane.yml)
   that slows riders on purpose pulls them into this unstable range. [inference]
 
@@ -70,6 +78,8 @@ links:
   - target: ../design-element/cycle-path-chicane.yml
     relationship: related-to
   - target: ../../catalog/alizadehsaravi-2023-bicycle-balance-assist.md
+    relationship: cites
+  - target: ../../catalog/dft-2020-ltn-1-20-cycle-infrastructure-design.md
     relationship: cites
   - target: ../human-factor.ont.yml
     relationship: instance-of
