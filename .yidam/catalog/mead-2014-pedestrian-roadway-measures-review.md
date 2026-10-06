@@ -8,7 +8,7 @@ ttl_days: 1825
 location:
   - kind: url
     value: https://www.pedbikeinfo.org/downloads/PedestrianLitReview_April2014.pdf
-    description: "Full report PDF, Pedestrian and Bicycle Information Center; pages 37–41, 45, 63–64, 66–77, 93 and 97–102 read"
+    description: "Full report PDF, Pedestrian and Bicycle Information Center; pages 37–41, 45, 63–64, 66–77, 93, 97–102 and 108–110 read"
 ---
 
 J. Mead, C. Zegeer and M. Bushell, *Evaluation of Pedestrian-Related Roadway Measures: A Summary
@@ -190,8 +190,31 @@ footer, which matches the PDF page.
   all types of vehicle crashes, including multi-vehicle and injurious and fatal crashes". Camera
   enforcement and coloured surfacing came later and were not evaluated.
 
+- **Part-time and active No Turn on Red signs, pp. 108–110.** Zegeer and Cynecki 1986 tested
+  seven countermeasures "at 34 intersections in six cities"; among the results, "The more costly
+  electronic NTOR/black-out sign used only during school crossing periods or other critical times
+  was slightly more effective than the regular NTOR sign" and "Drivers were more likely to comply
+  with the RTOR restriction if it was limited to peak pedestrian periods rather than imposed
+  full-time" (p. 108). Retting, Nitzburg, Farmer and Knoblauch 2002, Arlington County, 15
+  intersections (5 control): "No Turn on Red, 7 am – 7 pm, Mon – Fri" signs gave "a large
+  decrease" in turning on red, against "a small decline" for "No Turn on Red – When Pedestrians
+  are Present"; before treatment "80percent of all observed vehicles turned right on red"
+  (p. 109). Pecheux, Bauer and McLeod 2009, "one site in Miami, Florida": the electric sign "was
+  dark during the protected right turn phase, displayed the message “Yield to Pedestrians” during
+  the green phase, and displayed a “No Turn on Red” message during phases when right turn was
+  prohibited and pedestrians had pushed the call button"; "violations were lowest when the active
+  sign was used"; among violators, full stops rose "from 29 percent during the baseline phase to
+  78 percent with the electronic sign" (p. 110). Table 31, percent of drivers violating, for
+  baseline conditional sign, static NTOR (Measure 1), active NTOR (Measure 2) and static NTOR
+  (Measure 3): all, 34, 41, 32, 48 (p 0.0008); "when ped present at curb", 90, 94, 25, 92
+  (p 0.0001); "when ped present in crosswalk", 34, 11, 6, 8 (p 0.0001). No crashes are reported.
+
 ## Defects
 
+- **Miami NTOR phases.** P. 110's caption says "three phases" but Table 31 has four columns.
+  The text says the last phase reinstalled the baseline conditional sign; the table heads it
+  "Static NTOR (Measure 3)". The text numbers the phases "next", "second" and "third" after the
+  baseline. The table's footer calls it "Table 14 from the report".
 - **Bus-lane table.** P. 45's text says intersection comparison sites "decreased by 0.85
   percent"; Table 8 prints +0.85. Table 8 heads the site-count column "Number of Intersections"
   for segment rows too. The raw segment rates imply a relative rise of about 49%

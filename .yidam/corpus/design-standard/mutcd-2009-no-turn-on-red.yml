@@ -36,7 +36,22 @@ description: |
   The sign may apply only at set times, by a plaque or a blank-out sign, including "during one
   or more portion(s) of a particular cycle". [verified] Source: §2B.54 ¶04–05. A blank-out
   sign lit only while pedestrians have WALK would ban the turn when it conflicts with them
-  and allow it otherwise. [inference] No source read measures that. [open]
+  and allow it otherwise. [inference] No source read measures that form exactly. [verified]
+  The nearest is one site in Miami, reported second hand. [verified] There an electric sign
+  showed NO TURN ON RED only during the red and only once a pedestrian had pushed the button.
+  [verified] With a pedestrian waiting at the kerb, 25% of drivers turned anyway. Under fixed
+  signs it was 90–94%. [verified] Among drivers who did turn, the share stopping first rose
+  from 29% to 78%. [verified] Mead reports it, citing Pecheux, Bauer and McLeod 2009 (not
+  read). [verified] Source:
+  [Mead, Zegeer and Bushell 2014](../../catalog/mead-2014-pedestrian-roadway-measures-review.md)
+  p. 110, Table 31. An older six-city test found a blank-out sign used only at critical
+  times "slightly more effective than the regular NTOR sign". [verified] It also found drivers
+  obeyed a ban better when it applied only at peak pedestrian times than full time.
+  [verified] Mead reports both, citing Zegeer and Cynecki 1986 (not read). [verified] Source:
+  p. 108. So a ban shown only when pedestrians are there seems to be obeyed better than a
+  fixed one. [inference] Both are compliance counts, not crashes, and the Miami result is one
+  site with the review's table and text disagreeing on the phases. [verified] Source: the
+  catalog entry's defects. Whether such a sign reduces pedestrian crashes is [open].
   The current 11th edition keeps both provisions. [verified] Source:
   [MUTCD 11th edition, Revision 1](../../catalog/mutcd-11th-r1-2025.md) §4A.03 ¶01 C.1 and
   §2B.60, pages dated December 2023. The default turn is word for word the 2009 Standard.
@@ -48,8 +63,9 @@ description: |
   §2B.60 ¶03. One option is new: "White LEDs may be used in the border and activated during
   periods of turn prohibition to enhance the sign conspicuity." [verified] Source: §2B.60
   ¶06; the 2009 §2B.54 has no such paragraph. That makes a part-time ban, such as one lit
-  only during WALK, easier for a driver to see. [inference] Whether drivers obey it more is
-  [open].
+  only during WALK, easier for a driver to see. [inference] A lit, part-time sign was obeyed
+  better than a fixed one in the tests above. [verified] Whether the white border adds to that
+  is [open].
 properties:
   document: Manual on Uniform Traffic Control Devices, 2009 edition
   clause: Section 4D.04 ¶03 (meaning of steady red indications) and Section 2B.54 (No Turn on Red signs)
@@ -60,6 +76,8 @@ links:
   - target: ../jurisdiction/united-states.yml
     relationship: applies-in
   - target: ../../catalog/mutcd-2009.md
+    relationship: cites
+  - target: ../../catalog/mead-2014-pedestrian-roadway-measures-review.md
     relationship: cites
   - target: ../../catalog/mutcd-11th-r1-2025.md
     relationship: cites
