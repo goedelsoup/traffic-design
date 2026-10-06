@@ -36,7 +36,19 @@ description: |
   hurrying to beat the change. [inference] The authors offer driver or pedestrian "hurrying"
   but measured neither speed nor behaviour. [verified] Source: Discussion. The display is
   meant for pedestrians, yet it gives drivers the time to the end of the green. [inference]
-  Whether a countdown visible only to pedestrians would avoid the harm is [open].
+  Two US studies measured driver speed and did not find hurrying. In Montgomery County,
+  Maryland, the countdowns "had no effect on vehicle approach speeds during the countdown
+  pedestrian clearance interval", and conflicts fell significantly at 4 of 5 intersections.
+  [verified] that Mead reports it, citing Eccles, Tao and Mangum 2004 (not read). Source:
+  [Mead et al. 2014](../../catalog/mead-2014-pedestrian-roadway-measures-review.md) pp. 66–67.
+  At those four the conflicts went from 37 among 3,433 pedestrians to 7 among 3,953.
+  [verified] Source: Table 18, p. 67; the sums are computed here. In Lawrence, Kansas, speed
+  traces showed "drivers use CDTs to make safer decisions regarding speed". [verified] that
+  Mead reports it, citing Schrock and Bundy 2008 (not read). Source: p. 68. So where speed was
+  measured, drivers did not speed up to beat the countdown. [inference] That weakens the
+  hurrying account of Toronto but does not rule it out, since Toronto's drivers were not
+  measured. [inference] Whether a countdown visible only to pedestrians would avoid the harm
+  is [open].
 
   **A US study points the other way.** An Empirical Bayes before–after study of countdowns at
   115 intersections in Charlotte and 218 in Philadelphia, against 733 reference intersections,
@@ -50,7 +62,15 @@ description: |
   pedestrian crashes in two US cities, about 26% more in Toronto. [inference] The fall in rear-end crashes fits drivers using the countdown to anticipate the
   yellow and stop rather than brake late. [inference] For design, the 2009 MUTCD made the
   device a Standard wherever the flashing interval exceeds 7 s; the collision evidence is
-  split and does not settle it either way. [inference] Why the cities differ is [open].
+  split and does not settle it either way. [inference] A third city-wide study, in Detroit,
+  compared 362 treated with 87 control sites over 2001–2010 and reports "a 70% reduction in
+  pedestrian crashes, from about seven per month to about two per month". [verified] that
+  Mead reports it, citing Huitema, Van Houten and Manal 2014 (not read). Source: Mead et al.
+  p. 70. The review gives no interval and no trend at the control sites. [verified] So of the three
+  large studies, two point to fewer pedestrian crashes, and Toronto stands alone in
+  finding more. [inference] A 70% fall is far larger than any other estimate here, which
+  suggests a confounder or a trend not removed. [inference] Why the cities differ is still
+  [open].
 
   **When pedestrians start.** In San Francisco's pilot, "The proportion of pedestrians
   starting crossing on the flashing or solid red hand (DON'T WALK) increased by 1 percentage
@@ -86,6 +106,8 @@ links:
   - target: ../../catalog/fhwa-hrt-19-045.md
     relationship: cites
   - target: ../../catalog/markowitz-2006-sf-countdown-pilot.md
+    relationship: cites
+  - target: ../../catalog/mead-2014-pedestrian-roadway-measures-review.md
     relationship: cites
   - target: ../control-device.ont.yml
     relationship: instance-of
