@@ -17,13 +17,25 @@ description: |
   [inference]
   Riders rated the protected track, which gave the smallest clearances, as low-risk. [verified]
   Source: §4. So perceived risk here followed separation from motor traffic more than room
-  between riders. [inference] Whether a smaller meeting clearance raises the rate of
-  rider-to-rider crashes is [open]: the study recorded no crashes. Edge type was confounded with
-  surface, demand and street, with one or two segments per type, and one rider did all the
+  between riders. [inference] The study recorded no crashes. [verified] Edge type was
+  confounded with surface, demand and street, with one or two segments per type, and one rider did all the
   measuring. [verified] Source: Table 1; §2.2. How clearance changes with track width is
   [open] from this study, which held width at 2 m. Not every track studied fits the
   [cycle track](../design-element/cycle-track.yml) definition: two types are sidepaths with no
   edge element at all. [verified] Source: §2.1.
+  British police records show what rider-to-rider injury crashes off the road look like. In
+  2021–2025, 87 injury collisions involved two pedal cycles both on a cycleway or shared-use
+  path. The first impact was front to front in 54 of the 86 with a known impact point, against
+  102 of 360 where both were on the main carriageway. [verified] Source:
+  [STATS19 collisions between two pedal cycles](../../catalog/dft-stats19-2021-2025-cyclist-cyclist-collisions.md).
+  That is 63% against 28%, an odds ratio of 4.27 (2.61–6.99). The direction fields put the
+  riders on opposite headings in 43% against 17%. [verified] So off the carriageway these
+  crashes are mostly meetings, not one rider running into another from behind. [inference]
+  Fatal or serious shares were about the same as on the carriageway, Mantel–Haenszel odds
+  ratio 0.93 (0.58–1.50). [verified] The records lump cycle tracks with shared-use footways,
+  and give neither width, nor whether a path is two-way, nor how many riders met. [verified]
+  So whether a smaller meeting clearance raises the rate of rider-to-rider crashes is still
+  [open].
   Where riders meet on the same line rather than in their own halves, both swerve. In a Delft
   experiment that put pairs of riders on a collision course along a path's centre line, both
   riders moved off their line, starting about 30 m apart, by up to about 1 m each, and to the
@@ -46,6 +58,8 @@ links:
     relationship: related-to
     claim_tag: inference
   - target: ../../catalog/fonseca-cabrera-2021-micromobility-meeting.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-cyclist-cyclist-collisions.md
     relationship: cites
   - target: ../../catalog/yuan-2018-cyclist-interaction-experiment.md
     relationship: cites
