@@ -35,9 +35,23 @@ description: |
   faced, which the Taiwan rule could not. [inference] So a solar-geometry rule gives an excess
   of about the Taiwan size, and only when the sun is low. [inference] The shares killed or
   seriously injured barely differ, 32.2% against 31.0%. [verified] So the excess is in
-  deaths, not in injury overall. [inference] Neither study records whether the driver was
-  dazzled, and the British interval below 15° includes no effect, so the size of a true glare
-  effect is still [open].
+  deaths, not in injury overall. [inference]
+  **Replicated on earlier years.** The same method on 2005–2020, which do not overlap, with
+  the 0–15° comparison fixed before the data were read, gave 1.57% killed into the sun and
+  1.21% behind, 252 of 16,024 against 159 of 13,102: odds of death 1.30 (1.07–1.59). Above
+  30° it was 0.92 (0.78–1.10). [verified] Source:
+  [STATS19 1999–2025 by sun and heading](../../catalog/dft-stats19-1999-2025-pedestrians-low-sun.md).
+  Holding year and urban or rural equal gave 1.29 (1.05–1.57). [verified] Pooled 2005–2025
+  it is 1.33 (1.11–1.59), with the killed-or-serious shares again close, 30.5% against 29.1%.
+  [verified] So a low sun ahead of the driver raises a struck pedestrian's odds of death by
+  about a third, an excess that no longer rests on one interval crossing no effect.
+  [inference] That is close to Taiwan's crude 1.35 and below its adjusted 1.7. [inference] It is not stable
+  over time: by five-year block it was 1.08 (0.79–1.48) in 2005–2009 and about 1.45 after,
+  and 1.04 (0.82–1.32) in 1999–2004. [verified] Those splits were made after the primary
+  test. [verified] Why the early years show none, whether coding, position precision or a
+  change in vehicles or drivers, is [open]. Neither study records whether the driver was
+  dazzled, so how much of the excess is glare rather than something else tied to driving
+  towards a low sun is still [open].
 properties:
   context_kind: lighting
 links:
@@ -50,6 +64,8 @@ links:
   - target: ../../catalog/ma-2019.md
     relationship: cites
   - target: ../../catalog/dft-stats19-2021-2025-pedestrians-low-sun.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-1999-2025-pedestrians-low-sun.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
