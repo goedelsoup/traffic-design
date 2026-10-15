@@ -1,0 +1,9 @@
+format_version: 1
+phase: low-sun-pedestrians-2005-2020-stats19
+type: Investigation
+input:
+  commit: d0c47caa4b58ee5021cce63d0d866e023ee9bc4e
+  manifest_sha256: fd83b96d530baf4f7d35b51705f10645db69e969ebf9448f72a7da1ab800be67
+  config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
+  kuten: inquiry
+  kuten_revision: 2
