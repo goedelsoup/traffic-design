@@ -64,6 +64,31 @@ description: |
   error-in-volume bias applies here too. [inference] Inner London looked safer until the
   volumes entered the model, and then did not. [verified] Source: §3.3. The authors read
   that as more cycling, not a safer road environment, making Inner London safer. [verified]
+  **Change within districts, England and Wales.** A cross-section cannot separate places that
+  have more cycling from places that are safer for some other lasting reason. Following the
+  same districts over time removes any difference that stays fixed. [inference] Between the
+  2001 and 2011 censuses, across 339 districts, cyclist casualties changed with about the 0.43
+  power of the change in residents cycling to work (0.34–0.52), holding the change in
+  car-driver commuters. [verified] The same data taken as a 2011 cross-section give 0.82
+  (0.76–0.88). [verified] Source:
+  [STATS19 with Census 2001 and 2011](../../catalog/dft-stats19-census-2001-2011-safety-in-numbers.md),
+  whose primary model was set before running. Checks run afterwards gave 0.43 to 0.57: no
+  car term, London alone, outside London, and the districts where cycling changed most.
+  [verified] So for cyclists in Britain the effect appears within districts over a decade, at
+  about the pooled 0.4. [inference] A lasting confounder, such as safer districts drawing more
+  cyclists, would make the cross-section look stronger than the change (a lower exponent), and here the change is the stronger of the two. So fixed
+  differences between districts do not seem to manufacture it. [inference] Two readings
+  remain. A district that made cycling safer may have drawn more cyclists, which is the
+  reverse path working over time. And commuting stands in for all cycling, and noise in it
+  pulls the exponent towards 0. [inference] The districts with the largest changes, where
+  noise matters least, gave 0.45 (0.35–0.55). That argues against noise as the whole story.
+  [verified] [inference] The car-commuting term came out negative, −0.47, which no exposure
+  reading explains, so the model also carries other change within districts. [verified]
+  [inference] For pedestrians the test is weak. Walking to work rose by a tenth while
+  pedestrian casualties fell by a third, and the exponent was 0.28 (0.10–0.46) unweighted and
+  0.04 (−0.20 to 0.28) weighted. [verified] Commuting is a poor stand-in for walking. [inference]
+  Whether the within-district fall in risk per cyclist is caused by the numbers themselves is
+  still [open].
   Teschke et al. invoke the effect to argue that preferred, safer routes may set up "a
   positive feedback cycle because increased ridership has been associated with increased
   safety". [verified] Source: [Teschke et al. 2012](../../catalog/teschke-2012.md).
@@ -92,6 +117,8 @@ links:
   - target: ../../catalog/sobreira-hellinga-2025.md
     relationship: cites
   - target: ../../catalog/tin-tin-2014.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-census-2001-2011-safety-in-numbers.md
     relationship: cites
   - target: ../mechanism.ont.yml
     relationship: instance-of
