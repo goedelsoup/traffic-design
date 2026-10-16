@@ -12,6 +12,19 @@ description: |
   The 1.9 recorded here is the slope of the line labelled "1.9 b" in the paper's Figure 9.
   The text does not call it a fit. [verified] The study's own points in that figure equal the
   N = 60 specific flows times width. [inference]
+  **Recomputed from the trajectories.** The Jülich archive publishes 15 of the runs, each width
+  with 20, 40 and 60 people. [verified] Counting walkers across the bottleneck's mid-line, the
+  N = 60 specific flows come out at 1.607, 1.859, 1.897, 1.923 and 1.970 from 0.8 to 1.2 m.
+  [verified] Source:
+  [the archive's Rotunde trajectories](../../catalog/juelich-2005-rotunde-bottleneck-trajectories.md),
+  through [the ped-dynamics-archive connector](../../computed/ped-dynamics-archive.yml). Four
+  match the stated values within rounding. At 1.1 m the result is 0.007 low, inside the 1.914–1.931
+  the line's position gives. [verified] The stated values match the participants over the
+  time from first to last crossing, not the gaps between walkers, which give 1.58–1.94.
+  [inference] The five N = 60 flows give a slope through the origin of 1.88. [verified] The
+  20- and 40-person runs scatter more, 1.78–2.32 at N = 20, with no steady rise with width.
+  [verified] So the figures quoted here are reproduced from the published data. That the
+  larger runs are the steadier measure is [inference].
   Two further results bear on design:
   - Initial density mattered more than geometry. In Nagai's data, flow at 1.2 m rose from 1.04
     to 3.31 s⁻¹ as starting density rose from 0.4 to 5 m⁻². [verified]
@@ -42,6 +55,8 @@ links:
   - target: ../performance-measure/pedestrian-density.yml
     relationship: quantifies
   - target: ../../catalog/seyfried-2009.md
+    relationship: cites
+  - target: ../../catalog/juelich-2005-rotunde-bottleneck-trajectories.md
     relationship: cites
   - target: ../jurisdiction/germany.yml
     relationship: observed-in

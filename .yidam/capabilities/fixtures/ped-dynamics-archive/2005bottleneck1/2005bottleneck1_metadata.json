@@ -1,0 +1,423 @@
+{
+    "title": "Pedestrian Dynamics Experiments Metadata",
+    "version": "1.0.0",
+    "experiment": {
+        "experiment_name": "Rotunde_Bottleneck",
+        "title": "Bottleneck, Rotunde",
+        "date_actualization": "2023-10-25",
+        "date_data_collection": "2005-12-07",
+        "date_submission": "2023-11-02",
+        "publisher": "Forschungszentrum Jülich",
+        "project_name": null,
+        "funding_agency": null,
+        "funding_number": null,
+        "description": "Unidirectional stream through bottleneck with different width.",
+        "type_participant": "students",
+        "max_participant": 60,
+        "archive_doi": "10.34735/ped.2005.2",
+        "sketch_setup": "smb://smb.its.kfa-juelich.de/ias-7_ped/experiments/2005.12.07_Juelich_Rotunde_Bottleneck/docu/seyfried-skizze-bckexp-eps-converted-to.pdf",
+        "documentation": "smb://smb.its.kfa-juelich.de/ias-7_ped/experiments/2005.12.07_Juelich_Rotunde_Bottleneck/result/Seyfried2007d.pdf",
+        "overview_image": "smb://smb.its.kfa-juelich.de/ias-7_ped/experiments/2005.12.07_Juelich_Rotunde_Bottleneck/docu/infront.jpg",
+        "internal_storage": "smb://smb.its.kfa-juelich.de/ias-7_ped/experiments/2005.12.07_Juelich_Rotunde_Bottleneck/",
+        "sensors": [
+            {
+                "sensor_type": "camera",
+                "sensor_name": "DV",
+                "model_name": "Sony",
+                "brand": "Sony"
+            },
+            {
+                "sensor_type": "camera",
+                "sensor_name": "DV",
+                "model_name": "Sony",
+                "brand": "Sony"
+            },
+            {
+                "sensor_type": "stereo camera",
+                "sensor_name": "bumblebee",
+                "model_name": "Bumblebee 2 FireWire",
+                "brand": "Bumblebee"
+            }
+        ],
+        "persons": [
+            {
+                "firstname": "Armin",
+                "lastname": "Seyfried",
+                "orcid": "0000-0001-8888-0978",
+                "affiliations": [
+                    {
+                        "affiliation_name": "Forschungszentrum Jülich",
+                        "affiliation_ror": "02nv7yv05"
+                    },
+                    {
+                        "affiliation_name": "University of Wuppertal",
+                        "affiliation_ror": "00613ak93"
+                    }
+                ]
+            },
+            {
+                "firstname": "Maik",
+                "lastname": "Boltes",
+                "orcid": "0000-0001-7240-896X",
+                "affiliations": [
+                    {
+                        "affiliation_name": "Forschungszentrum Jülich",
+                        "affiliation_ror": "02nv7yv05"
+                    }
+                ]
+            },
+            {
+                "firstname": "Bernhard",
+                "lastname": "Steffen",
+                "orcid": "0000-0001-9022-833X",
+                "affiliations": [
+                    {
+                        "affiliation_name": "Forschungszentrum Jülich",
+                        "affiliation_ror": "02nv7yv05"
+                    }
+                ]
+            },
+            {
+                "firstname": "Tobias ",
+                "lastname": "Rupprecht",
+                "orcid": null,
+                "affiliations": [
+                    {
+                        "affiliation_name": "University of Wuppertal",
+                        "affiliation_ror": "00613ak93"
+                    }
+                ]
+            }
+        ],
+        "location": {
+            "institution_name": "Forschungszentrum Jülich",
+            "institution_ror": "02nv7yv05",
+            "street_name": "Wilhelm Johnen Str.",
+            "street_number": null,
+            "zip_code": "52428",
+            "city": "Jülich",
+            "state": null,
+            "country": "Germany",
+            "building_name": "16.4, Rotunde"
+        },
+        "parameters": [
+            {
+                "run_name": "100_20a",
+                "date": "2005-12-07",
+                "start_time": "08:58:00",
+                "number_participants": 20,
+                "wkt_geometry": "POLYGON ((-3 -1.9, -3 9.5, 4.2 9.5, 4.2 -1.9, -3 -1.9), (0.1 -1.1, -0.7 -1.1, -0.7 0.9, -2.1 0.9, -2.1 8.7, -1.3 8.7, -1.3 1.7, 0.1 1.7, 0.1 -1.1), (1.1 -1.1, 1.9 -1.1, 1.9 0.9, 3.3 0.9, 3.3 8.7, 2.5 8.7, 2.5 1.7, 1.1 1.7, 1.1 -1.1))",
+                "notes": "Bumblebee recording overwritten. Run repeated.",
+                "parameters": {
+                    "bottleneck_width": "1",
+                    "number_participants": "20"
+                },
+                "status": "performed"
+            },
+            {
+                "run_name": "100_40",
+                "date": "2005-12-07",
+                "start_time": "08:59:00",
+                "number_participants": 40,
+                "wkt_geometry": "POLYGON ((-3 -1.9, -3 9.5, 4.2 9.5, 4.2 -1.9, -3 -1.9), (0.1 -1.1, -0.7 -1.1, -0.7 0.9, -2.1 0.9, -2.1 8.7, -1.3 8.7, -1.3 1.7, 0.1 1.7, 0.1 -1.1), (1.1 -1.1, 1.9 -1.1, 1.9 0.9, 3.3 0.9, 3.3 8.7, 2.5 8.7, 2.5 1.7, 1.1 1.7, 1.1 -1.1))",
+                "notes": null,
+                "parameters": {
+                    "bottleneck_width": "1",
+                    "number_participants": "40"
+                },
+                "status": "published"
+            },
+            {
+                "run_name": "100_60",
+                "date": "2005-12-07",
+                "start_time": "08:59:00",
+                "number_participants": 60,
+                "wkt_geometry": "POLYGON ((-3 -1.9, -3 9.5, 4.2 9.5, 4.2 -1.9, -3 -1.9), (0.1 -1.1, -0.7 -1.1, -0.7 0.9, -2.1 0.9, -2.1 8.7, -1.3 8.7, -1.3 1.7, 0.1 1.7, 0.1 -1.1), (1.1 -1.1, 1.9 -1.1, 1.9 0.9, 3.3 0.9, 3.3 8.7, 2.5 8.7, 2.5 1.7, 1.1 1.7, 1.1 -1.1))",
+                "notes": null,
+                "parameters": {
+                    "bottleneck_width": "1",
+                    "number_participants": "60"
+                },
+                "status": "published"
+            },
+            {
+                "run_name": "090_20a",
+                "date": "2005-12-07",
+                "start_time": "09:00:00",
+                "number_participants": 20,
+                "wkt_geometry": "POLYGON ((-3 -1.9, -3 9.5, 4.2 9.5, 4.2 -1.9, -3 -1.9), (0.15 -1.1, -0.65 -1.1, -0.65 0.9, -2.05 0.9, -2.05 8.7, -1.25 8.7, -1.25 1.7, 0.15 1.7, 0.15 -1.1), (1.05 -1.1, 1.85 -1.1, 1.85 0.9, 3.25 0.9, 3.25 8.7, 2.45 8.7, 2.45 1.7, 1.05 1.7, 1.05 -1.1))",
+                "notes": "Participants were pushing. Run repeated.",
+                "parameters": {
+                    "bottleneck_width": "0.9",
+                    "number_participants": "20"
+                },
+                "status": "performed"
+            },
+            {
+                "run_name": "090_20",
+                "date": "2005-12-07",
+                "start_time": "09:01:00",
+                "number_participants": 20,
+                "wkt_geometry": "POLYGON ((-3 -1.9, -3 9.5, 4.2 9.5, 4.2 -1.9, -3 -1.9), (0.15 -1.1, -0.65 -1.1, -0.65 0.9, -2.05 0.9, -2.05 8.7, -1.25 8.7, -1.25 1.7, 0.15 1.7, 0.15 -1.1), (1.05 -1.1, 1.85 -1.1, 1.85 0.9, 3.25 0.9, 3.25 8.7, 2.45 8.7, 2.45 1.7, 1.05 1.7, 1.05 -1.1))",
+                "notes": "Repetition #4.",
+                "parameters": {
+                    "bottleneck_width": "0.9",
+                    "number_participants": "20"
+                },
+                "status": "published"
+            },
+            {
+                "run_name": "090_40",
+                "date": "2005-12-07",
+                "start_time": "09:01:00",
+                "number_participants": 40,
+                "wkt_geometry": "POLYGON ((-3 -1.9, -3 9.5, 4.2 9.5, 4.2 -1.9, -3 -1.9), (0.15 -1.1, -0.65 -1.1, -0.65 0.9, -2.05 0.9, -2.05 8.7, -1.25 8.7, -1.25 1.7, 0.15 1.7, 0.15 -1.1), (1.05 -1.1, 1.85 -1.1, 1.85 0.9, 3.25 0.9, 3.25 8.7, 2.45 8.7, 2.45 1.7, 1.05 1.7, 1.05 -1.1))",
+                "notes": null,
+                "parameters": {
+                    "bottleneck_width": "0.9",
+                    "number_participants": "40"
+                },
+                "status": "published"
+            },
+            {
+                "run_name": "090_60",
+                "date": "2005-12-07",
+                "start_time": "09:01:00",
+                "number_participants": 60,
+                "wkt_geometry": "POLYGON ((-3 -1.9, -3 9.5, 4.2 9.5, 4.2 -1.9, -3 -1.9), (0.15 -1.1, -0.65 -1.1, -0.65 0.9, -2.05 0.9, -2.05 8.7, -1.25 8.7, -1.25 1.7, 0.15 1.7, 0.15 -1.1), (1.05 -1.1, 1.85 -1.1, 1.85 0.9, 3.25 0.9, 3.25 8.7, 2.45 8.7, 2.45 1.7, 1.05 1.7, 1.05 -1.1))",
+                "notes": null,
+                "parameters": {
+                    "bottleneck_width": "0.9",
+                    "number_participants": "60"
+                },
+                "status": "published"
+            },
+            {
+                "run_name": "080_20a",
+                "date": "2005-12-07",
+                "start_time": "09:02:00",
+                "number_participants": 20,
+                "wkt_geometry": "POLYGON ((-3 -1.9, -3 9.5, 4.2 9.5, 4.2 -1.9, -3 -1.9), (0.2 -1.1, -0.6 -1.1, -0.6 0.9, -2 0.9, -2 8.7, -1.2 8.7, -1.2 1.7, 0.2 1.7, 0.2 -1.1), (1 -1.1, 1.8 -1.1, 1.8 0.9, 3.2 0.9, 3.2 8.7, 2.4 8.7, 2.4 1.7, 1 1.7, 1 -1.1))",
+                "notes": null,
+                "parameters": {
+                    "bottleneck_width": "0.8",
+                    "number_participants": "20"
+                },
+                "status": "performed"
+            },
+            {
+                "run_name": "080_40a",
+                "date": "2005-12-07",
+                "start_time": "09:02:00",
+                "number_participants": 40,
+                "wkt_geometry": "POLYGON ((-3 -1.9, -3 9.5, 4.2 9.5, 4.2 -1.9, -3 -1.9), (0.2 -1.1, -0.6 -1.1, -0.6 0.9, -2 0.9, -2 8.7, -1.2 8.7, -1.2 1.7, 0.2 1.7, 0.2 -1.1), (1 -1.1, 1.8 -1.1, 1.8 0.9, 3.2 0.9, 3.2 8.7, 2.4 8.7, 2.4 1.7, 1 1.7, 1 -1.1))",
+                "notes": null,
+                "parameters": {
+                    "bottleneck_width": "0.8",
+                    "number_participants": "40"
+                },
+                "status": "performed"
+            },
+            {
+                "run_name": "080_60a",
+                "date": "2005-12-07",
+                "start_time": "09:03:00",
+                "number_participants": 60,
+                "wkt_geometry": "POLYGON ((-3 -1.9, -3 9.5, 4.2 9.5, 4.2 -1.9, -3 -1.9), (0.2 -1.1, -0.6 -1.1, -0.6 0.9, -2 0.9, -2 8.7, -1.2 8.7, -1.2 1.7, 0.2 1.7, 0.2 -1.1), (1 -1.1, 1.8 -1.1, 1.8 0.9, 3.2 0.9, 3.2 8.7, 2.4 8.7, 2.4 1.7, 1 1.7, 1 -1.1))",
+                "notes": null,
+                "parameters": {
+                    "bottleneck_width": "0.8",
+                    "number_participants": "60"
+                },
+                "status": "performed"
+            },
+            {
+                "run_name": "080_20",
+                "date": "2005-12-07",
+                "start_time": "09:04:00",
+                "number_participants": 20,
+                "wkt_geometry": "POLYGON ((-3 -1.9, -3 9.5, 4.2 9.5, 4.2 -1.9, -3 -1.9), (0.2 -1.1, -0.6 -1.1, -0.6 0.9, -2 0.9, -2 8.7, -1.2 8.7, -1.2 1.7, 0.2 1.7, 0.2 -1.1), (1 -1.1, 1.8 -1.1, 1.8 0.9, 3.2 0.9, 3.2 8.7, 2.4 8.7, 2.4 1.7, 1 1.7, 1 -1.1))",
+                "notes": null,
+                "parameters": {
+                    "bottleneck_width": "0.8",
+                    "number_participants": "20"
+                },
+                "status": "published"
+            },
+            {
+                "run_name": "080_40",
+                "date": "2005-12-07",
+                "start_time": "09:04:00",
+                "number_participants": 40,
+                "wkt_geometry": "POLYGON ((-3 -1.9, -3 9.5, 4.2 9.5, 4.2 -1.9, -3 -1.9), (0.2 -1.1, -0.6 -1.1, -0.6 0.9, -2 0.9, -2 8.7, -1.2 8.7, -1.2 1.7, 0.2 1.7, 0.2 -1.1), (1 -1.1, 1.8 -1.1, 1.8 0.9, 3.2 0.9, 3.2 8.7, 2.4 8.7, 2.4 1.7, 1 1.7, 1 -1.1))",
+                "notes": null,
+                "parameters": {
+                    "bottleneck_width": "0.8",
+                    "number_participants": "40"
+                },
+                "status": "published"
+            },
+            {
+                "run_name": "080_60",
+                "date": "2005-12-07",
+                "start_time": "09:05:00",
+                "number_participants": 60,
+                "wkt_geometry": "POLYGON ((-3 -1.9, -3 9.5, 4.2 9.5, 4.2 -1.9, -3 -1.9), (0.2 -1.1, -0.6 -1.1, -0.6 0.9, -2 0.9, -2 8.7, -1.2 8.7, -1.2 1.7, 0.2 1.7, 0.2 -1.1), (1 -1.1, 1.8 -1.1, 1.8 0.9, 3.2 0.9, 3.2 8.7, 2.4 8.7, 2.4 1.7, 1 1.7, 1 -1.1))",
+                "notes": null,
+                "parameters": {
+                    "bottleneck_width": "0.8",
+                    "number_participants": "60"
+                },
+                "status": "published"
+            },
+            {
+                "run_name": "110_20",
+                "date": "2005-12-07",
+                "start_time": "09:07:00",
+                "number_participants": 20,
+                "wkt_geometry": "POLYGON ((-3 -1.9, -3 9.5, 4.2 9.5, 4.2 -1.9, -3 -1.9), (0.05 -1.1, -0.75 -1.1, -0.75 0.9, -2.15 0.9, -2.15 8.7, -1.35 8.7, -1.35 1.7, 0.05 1.7, 0.05 -1.1), (1.15 -1.1, 1.95 -1.1, 1.95 0.9, 3.35 0.9, 3.35 8.7, 2.55 8.7, 2.55 1.7, 1.15 1.7, 1.15 -1.1))",
+                "notes": null,
+                "parameters": {
+                    "bottleneck_width": "1.1",
+                    "number_participants": "20"
+                },
+                "status": "published"
+            },
+            {
+                "run_name": "110_40",
+                "date": "2005-12-07",
+                "start_time": "09:07:00",
+                "number_participants": 40,
+                "wkt_geometry": "POLYGON ((-3 -1.9, -3 9.5, 4.2 9.5, 4.2 -1.9, -3 -1.9), (0.05 -1.1, -0.75 -1.1, -0.75 0.9, -2.15 0.9, -2.15 8.7, -1.35 8.7, -1.35 1.7, 0.05 1.7, 0.05 -1.1), (1.15 -1.1, 1.95 -1.1, 1.95 0.9, 3.35 0.9, 3.35 8.7, 2.55 8.7, 2.55 1.7, 1.15 1.7, 1.15 -1.1))",
+                "notes": null,
+                "parameters": {
+                    "bottleneck_width": "1.1",
+                    "number_participants": "40"
+                },
+                "status": "published"
+            },
+            {
+                "run_name": "110_60",
+                "date": "2005-12-07",
+                "start_time": "09:07:00",
+                "number_participants": 60,
+                "wkt_geometry": "POLYGON ((-3 -1.9, -3 9.5, 4.2 9.5, 4.2 -1.9, -3 -1.9), (0.05 -1.1, -0.75 -1.1, -0.75 0.9, -2.15 0.9, -2.15 8.7, -1.35 8.7, -1.35 1.7, 0.05 1.7, 0.05 -1.1), (1.15 -1.1, 1.95 -1.1, 1.95 0.9, 3.35 0.9, 3.35 8.7, 2.55 8.7, 2.55 1.7, 1.15 1.7, 1.15 -1.1))",
+                "notes": null,
+                "parameters": {
+                    "bottleneck_width": "1.1",
+                    "number_participants": "60"
+                },
+                "status": "published"
+            },
+            {
+                "run_name": "120_20",
+                "date": "2005-12-07",
+                "start_time": "09:09:00",
+                "number_participants": 20,
+                "wkt_geometry": "POLYGON ((-3 -1.9, -3 9.5, 4.2 9.5, 4.2 -1.9, -3 -1.9), (0 -1.1, -0.8 -1.1, -0.8 0.9, -2.2 0.9, -2.2 8.7, -1.4 8.7, -1.4 1.7, 0 1.7, 0 -1.1), (1.2 -1.1, 2 -1.1, 2 0.9, 3.4 0.9, 3.4 8.7, 2.6 8.7, 2.6 1.7, 1.2 1.7, 1.2 -1.1))",
+                "notes": null,
+                "parameters": {
+                    "bottleneck_width": "1.2",
+                    "number_participants": "20"
+                },
+                "status": "published"
+            },
+            {
+                "run_name": "120_40",
+                "date": "2005-12-07",
+                "start_time": "09:09:00",
+                "number_participants": 40,
+                "wkt_geometry": "POLYGON ((-3 -1.9, -3 9.5, 4.2 9.5, 4.2 -1.9, -3 -1.9), (0 -1.1, -0.8 -1.1, -0.8 0.9, -2.2 0.9, -2.2 8.7, -1.4 8.7, -1.4 1.7, 0 1.7, 0 -1.1), (1.2 -1.1, 2 -1.1, 2 0.9, 3.4 0.9, 3.4 8.7, 2.6 8.7, 2.6 1.7, 1.2 1.7, 1.2 -1.1))",
+                "notes": null,
+                "parameters": {
+                    "bottleneck_width": "1.2",
+                    "number_participants": "40"
+                },
+                "status": "published"
+            },
+            {
+                "run_name": "120_60",
+                "date": "2005-12-07",
+                "start_time": "09:09:00",
+                "number_participants": 60,
+                "wkt_geometry": "POLYGON ((-3 -1.9, -3 9.5, 4.2 9.5, 4.2 -1.9, -3 -1.9), (0 -1.1, -0.8 -1.1, -0.8 0.9, -2.2 0.9, -2.2 8.7, -1.4 8.7, -1.4 1.7, 0 1.7, 0 -1.1), (1.2 -1.1, 2 -1.1, 2 0.9, 3.4 0.9, 3.4 8.7, 2.6 8.7, 2.6 1.7, 1.2 1.7, 1.2 -1.1))",
+                "notes": null,
+                "parameters": {
+                    "bottleneck_width": "1.2",
+                    "number_participants": "60"
+                },
+                "status": "published"
+            },
+            {
+                "run_name": "100_20",
+                "date": "2005-12-07",
+                "start_time": "09:11:00",
+                "number_participants": 20,
+                "wkt_geometry": "POLYGON ((-3 -1.9, -3 9.5, 4.2 9.5, 4.2 -1.9, -3 -1.9), (0.1 -1.1, -0.7 -1.1, -0.7 0.9, -2.1 0.9, -2.1 8.7, -1.3 8.7, -1.3 1.7, 0.1 1.7, 0.1 -1.1), (1.1 -1.1, 1.9 -1.1, 1.9 0.9, 3.3 0.9, 3.3 8.7, 2.5 8.7, 2.5 1.7, 1.1 1.7, 1.1 -1.1))",
+                "notes": "Repetition #2.",
+                "parameters": {
+                    "bottleneck_width": "1",
+                    "number_participants": "20"
+                },
+                "status": "published"
+            },
+            {
+                "run_name": "100_1c",
+                "date": "2005-12-07",
+                "start_time": "09:12:00",
+                "number_participants": 1,
+                "wkt_geometry": "POLYGON ((-3 -1.9, -3 9.5, 4.2 9.5, 4.2 -1.9, -3 -1.9), (0.1 -1.1, -0.7 -1.1, -0.7 0.9, -2.1 0.9, -2.1 8.7, -1.3 8.7, -1.3 1.7, 0.1 1.7, 0.1 -1.1), (1.1 -1.1, 1.9 -1.1, 1.9 0.9, 3.3 0.9, 3.3 8.7, 2.5 8.7, 2.5 1.7, 1.1 1.7, 1.1 -1.1))",
+                "notes": null,
+                "parameters": {
+                    "bottleneck_width": "1",
+                    "number_participants": "1"
+                },
+                "status": "data revised"
+            },
+            {
+                "run_name": "100_1d",
+                "date": "2005-12-07",
+                "start_time": "09:13:00",
+                "number_participants": 1,
+                "wkt_geometry": "POLYGON ((-3 -1.9, -3 9.5, 4.2 9.5, 4.2 -1.9, -3 -1.9), (0.1 -1.1, -0.7 -1.1, -0.7 0.9, -2.1 0.9, -2.1 8.7, -1.3 8.7, -1.3 1.7, 0.1 1.7, 0.1 -1.1), (1.1 -1.1, 1.9 -1.1, 1.9 0.9, 3.3 0.9, 3.3 8.7, 2.5 8.7, 2.5 1.7, 1.1 1.7, 1.1 -1.1))",
+                "notes": null,
+                "parameters": {
+                    "bottleneck_width": "1",
+                    "number_participants": "1"
+                },
+                "status": "data revised"
+            },
+            {
+                "run_name": "100_1a",
+                "date": "2005-12-07",
+                "start_time": "08:55:00",
+                "number_participants": 1,
+                "wkt_geometry": "POLYGON ((-3 -1.9, -3 9.5, 4.2 9.5, 4.2 -1.9, -3 -1.9), (0.1 -1.1, -0.7 -1.1, -0.7 0.9, -2.1 0.9, -2.1 8.7, -1.3 8.7, -1.3 1.7, 0.1 1.7, 0.1 -1.1), (1.1 -1.1, 1.9 -1.1, 1.9 0.9, 3.3 0.9, 3.3 8.7, 2.5 8.7, 2.5 1.7, 1.1 1.7, 1.1 -1.1))",
+                "notes": "unnatural walking behavior due to recording",
+                "parameters": {
+                    "bottleneck_width": "1",
+                    "number_participants": "1"
+                },
+                "status": "performed"
+            },
+            {
+                "run_name": "100_1b",
+                "date": "2005-12-07",
+                "start_time": "08:56:00",
+                "number_participants": 1,
+                "wkt_geometry": "POLYGON ((-3 -1.9, -3 9.5, 4.2 9.5, 4.2 -1.9, -3 -1.9), (0.1 -1.1, -0.7 -1.1, -0.7 0.9, -2.1 0.9, -2.1 8.7, -1.3 8.7, -1.3 1.7, 0.1 1.7, 0.1 -1.1), (1.1 -1.1, 1.9 -1.1, 1.9 0.9, 3.3 0.9, 3.3 8.7, 2.5 8.7, 2.5 1.7, 1.1 1.7, 1.1 -1.1))",
+                "notes": "unnatural walking behavior due to recording",
+                "parameters": {
+                    "bottleneck_width": "1",
+                    "number_participants": "1"
+                },
+                "status": "performed"
+            }
+        ],
+        "keywords": [
+            "bottleneck",
+            "bottleneck width",
+            "unidirectional"
+        ]
+    }
+}

@@ -36,7 +36,6 @@ something can invoke it, and this column is what tells the two apart.
 | Crate | Capability | Description |
 |---|---|---|
 | [cmf-clearinghouse](cmf-clearinghouse/) | — | Connector stub: FHWA Crash Modification Factors Clearinghouse (cmfclearinghouse.fhwa.dot.gov) |
-| [ped-dynamics-archive](ped-dynamics-archive/) | — | Connector stub: The Jülich Pedestrian Dynamics Data Archive (ped.fz-juelich.de/da) |
 <!-- /REGEN -->
 
 ## Index status

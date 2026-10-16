@@ -1,0 +1,260 @@
+format_version: 1
+method:
+  connector: .yidam/capabilities/ped-dynamics-archive.py
+  source:
+    doi: "10.34735/ped.2005.2"
+    url: "http://ped.fz-juelich.de/experiments/2005.12.07_Juelich_Rotunde_Bottleneck/data"
+    files:
+      - name: "trajectories_txt.zip"
+        sha256: "59b11bda136d4660e61a623900e7f0f3028254f3d07c8da2997f2f44537bce46"
+      - name: "2005bottleneck1_metadata.json"
+        sha256: "03d95ccf4d5e1716fca9c0107a0f14fd8b83881d70c4737b41fa85a879f9eef7"
+  rule: |
+    Each run's trajectories are read from the archive's zip, offline, from the committed
+    fixture. A walker's crossing time is when their track first passes y = 0.3 m, the
+    middle of the 2.8 m bottleneck, moving toward its exit, interpolated between frames.
+    Flow is N / Δt, the participants over the time from the first crossing to the last,
+    and specific flow divides it by the bottleneck width. (N − 1) / Δt, the gap-based
+    reading, is given beside it. line_min and line_max are the specific flow with the
+    line at y = 0.0, 0.3 and 0.6 m. A check agrees when the computed figure is within
+    the tolerance on its row, set by the rounding of the stated figure.
+signals:
+  - node: finding/bottleneck-specific-flow-experiments
+    pda_runs_listed: 24
+    pda_runs_published: 15
+    pda_runs_single_walker: 4
+    pda_n60_specific_flow_min: 1.607
+    pda_n60_specific_flow_max: 1.97
+    pda_n60_slope_through_origin: 1.881
+    pda_max_line_spread: 0.037
+checks:
+  - node: "finding/bottleneck-specific-flow-experiments"
+    claim: "N = 60 at 0.8 m: specific flow 1.61"
+    stated: 1.61
+    computed: 1.607
+    unit: "persons/m/s"
+    difference: -0.003
+    tolerance: 0.005
+    agrees: true
+    line_min: 1.604
+    line_max: 1.61
+    note: "J = N / Δt between the first and last crossing of the mid-line; the line range is the same with the line at y = 0.0 to 0.6 m"
+  - node: "finding/bottleneck-specific-flow-experiments"
+    claim: "N = 60 at 0.9 m: specific flow 1.86"
+    stated: 1.86
+    computed: 1.859
+    unit: "persons/m/s"
+    difference: -0.001
+    tolerance: 0.005
+    agrees: true
+    line_min: 1.854
+    line_max: 1.864
+    note: "J = N / Δt between the first and last crossing of the mid-line; the line range is the same with the line at y = 0.0 to 0.6 m"
+  - node: "finding/bottleneck-specific-flow-experiments"
+    claim: "N = 60 at 1.0 m: specific flow 1.9"
+    stated: 1.9
+    computed: 1.897
+    unit: "persons/m/s"
+    difference: -0.003
+    tolerance: 0.005
+    agrees: true
+    line_min: 1.891
+    line_max: 1.905
+    note: "J = N / Δt between the first and last crossing of the mid-line; the line range is the same with the line at y = 0.0 to 0.6 m"
+  - node: "finding/bottleneck-specific-flow-experiments"
+    claim: "N = 60 at 1.1 m: specific flow 1.93"
+    stated: 1.93
+    computed: 1.923
+    unit: "persons/m/s"
+    difference: -0.007
+    tolerance: 0.005
+    agrees: false
+    line_min: 1.914
+    line_max: 1.931
+    note: "J = N / Δt between the first and last crossing of the mid-line; the line range is the same with the line at y = 0.0 to 0.6 m"
+  - node: "finding/bottleneck-specific-flow-experiments"
+    claim: "N = 60 at 1.2 m: specific flow 1.97"
+    stated: 1.97
+    computed: 1.97
+    unit: "persons/m/s"
+    difference: 0.0
+    tolerance: 0.005
+    agrees: true
+    line_min: 1.962
+    line_max: 1.977
+    note: "J = N / Δt between the first and last crossing of the mid-line; the line range is the same with the line at y = 0.0 to 0.6 m"
+  - node: "finding/bottleneck-specific-flow-experiments"
+    claim: "flow consistent with the line J = 1.9 b"
+    stated: 1.9
+    computed: 1.881
+    unit: "persons/m/s"
+    difference: -0.019
+    tolerance: 0.05
+    agrees: true
+    note: "least squares through the origin on the five N = 60 runs only; the paper's line also spans four other laboratory data sets"
+runs:
+  - run: "080_20"
+    width_m: 0.8
+    participants: 20
+    tracks: 20
+    crossed: 20
+    span_s: 13.39
+    flow_n_over_dt: 1.494
+    specific_flow_n_over_dt: 1.868
+    specific_flow_n_minus_1_over_dt: 1.774
+    specific_flow_line_min: 1.861
+    specific_flow_line_max: 1.87
+  - run: "080_40"
+    width_m: 0.8
+    participants: 40
+    tracks: 40
+    crossed: 40
+    span_s: 28.31
+    flow_n_over_dt: 1.413
+    specific_flow_n_over_dt: 1.766
+    specific_flow_n_minus_1_over_dt: 1.722
+    specific_flow_line_min: 1.754
+    specific_flow_line_max: 1.773
+  - run: "080_60"
+    width_m: 0.8
+    participants: 60
+    tracks: 60
+    crossed: 60
+    span_s: 46.68
+    flow_n_over_dt: 1.285
+    specific_flow_n_over_dt: 1.607
+    specific_flow_n_minus_1_over_dt: 1.58
+    specific_flow_line_min: 1.604
+    specific_flow_line_max: 1.61
+  - run: "090_20"
+    width_m: 0.9
+    participants: 20
+    tracks: 20
+    crossed: 20
+    span_s: 10.79
+    flow_n_over_dt: 1.853
+    specific_flow_n_over_dt: 2.059
+    specific_flow_n_minus_1_over_dt: 1.956
+    specific_flow_line_min: 2.045
+    specific_flow_line_max: 2.077
+  - run: "090_40"
+    width_m: 0.9
+    participants: 40
+    tracks: 40
+    crossed: 40
+    span_s: 23.3
+    flow_n_over_dt: 1.717
+    specific_flow_n_over_dt: 1.907
+    specific_flow_n_minus_1_over_dt: 1.86
+    specific_flow_line_min: 1.903
+    specific_flow_line_max: 1.911
+  - run: "090_60"
+    width_m: 0.9
+    participants: 60
+    tracks: 60
+    crossed: 60
+    span_s: 35.85
+    flow_n_over_dt: 1.674
+    specific_flow_n_over_dt: 1.859
+    specific_flow_n_minus_1_over_dt: 1.828
+    specific_flow_line_min: 1.854
+    specific_flow_line_max: 1.864
+  - run: "100_20"
+    width_m: 1.0
+    participants: 20
+    tracks: 20
+    crossed: 20
+    span_s: 9.14
+    flow_n_over_dt: 2.188
+    specific_flow_n_over_dt: 2.188
+    specific_flow_n_minus_1_over_dt: 2.079
+    specific_flow_line_min: 2.171
+    specific_flow_line_max: 2.208
+  - run: "100_40"
+    width_m: 1.0
+    participants: 40
+    tracks: 40
+    crossed: 40
+    span_s: 19.21
+    flow_n_over_dt: 2.083
+    specific_flow_n_over_dt: 2.083
+    specific_flow_n_minus_1_over_dt: 2.031
+    specific_flow_line_min: 2.076
+    specific_flow_line_max: 2.089
+  - run: "100_60"
+    width_m: 1.0
+    participants: 60
+    tracks: 60
+    crossed: 60
+    span_s: 31.63
+    flow_n_over_dt: 1.897
+    specific_flow_n_over_dt: 1.897
+    specific_flow_n_minus_1_over_dt: 1.865
+    specific_flow_line_min: 1.891
+    specific_flow_line_max: 1.905
+  - run: "110_20"
+    width_m: 1.1
+    participants: 20
+    tracks: 20
+    crossed: 20
+    span_s: 10.21
+    flow_n_over_dt: 1.959
+    specific_flow_n_over_dt: 1.78
+    specific_flow_n_minus_1_over_dt: 1.691
+    specific_flow_line_min: 1.769
+    specific_flow_line_max: 1.795
+  - run: "110_40"
+    width_m: 1.1
+    participants: 40
+    tracks: 40
+    crossed: 40
+    span_s: 18.89
+    flow_n_over_dt: 2.118
+    specific_flow_n_over_dt: 1.925
+    specific_flow_n_minus_1_over_dt: 1.877
+    specific_flow_line_min: 1.91
+    specific_flow_line_max: 1.937
+  - run: "110_60"
+    width_m: 1.1
+    participants: 60
+    tracks: 60
+    crossed: 60
+    span_s: 28.37
+    flow_n_over_dt: 2.115
+    specific_flow_n_over_dt: 1.923
+    specific_flow_n_minus_1_over_dt: 1.891
+    specific_flow_line_min: 1.914
+    specific_flow_line_max: 1.931
+  - run: "120_20"
+    width_m: 1.2
+    participants: 20
+    tracks: 20
+    crossed: 20
+    span_s: 7.2
+    flow_n_over_dt: 2.778
+    specific_flow_n_over_dt: 2.315
+    specific_flow_n_minus_1_over_dt: 2.199
+    specific_flow_line_min: 2.298
+    specific_flow_line_max: 2.332
+  - run: "120_40"
+    width_m: 1.2
+    participants: 40
+    tracks: 40
+    crossed: 40
+    span_s: 18.44
+    flow_n_over_dt: 2.169
+    specific_flow_n_over_dt: 1.807
+    specific_flow_n_minus_1_over_dt: 1.762
+    specific_flow_line_min: 1.793
+    specific_flow_line_max: 1.822
+  - run: "120_60"
+    width_m: 1.2
+    participants: 60
+    tracks: 60
+    crossed: 60
+    span_s: 25.38
+    flow_n_over_dt: 2.364
+    specific_flow_n_over_dt: 1.97
+    specific_flow_n_minus_1_over_dt: 1.937
+    specific_flow_line_min: 1.962
+    specific_flow_line_max: 1.977

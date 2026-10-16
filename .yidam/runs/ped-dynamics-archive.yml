@@ -1,0 +1,31 @@
+format_version: 2
+step: ped-dynamics-archive
+kind: calculator
+verb: extract
+run:
+- python3
+- .yidam/capabilities/ped-dynamics-archive.py
+input_state: 9328204c2678da96c8fe2492e30179f380971fa5627942b5a1ee423f2d5803ea
+input:
+  commit: 05300719b7b73ead2704aa4c381ad65ebb047f60
+  manifest_sha256: 08eafab622504b2614abaa0385e160dbca888049bb58b5bfac64aa472d176772
+  config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
+  reads:
+  - .yidam/capabilities/ped-dynamics-archive.py
+  - .yidam/capabilities/fixtures/ped-dynamics-archive/**
+  - .yidam/corpus/finding/bottleneck-specific-flow-experiments.yml
+  files:
+  - path: .yidam/capabilities/fixtures/ped-dynamics-archive/2005bottleneck1/2005bottleneck1_metadata.json
+    sha256: 03d95ccf4d5e1716fca9c0107a0f14fd8b83881d70c4737b41fa85a879f9eef7
+  - path: .yidam/capabilities/fixtures/ped-dynamics-archive/2005bottleneck1/trajectories_txt.zip
+    sha256: 59b11bda136d4660e61a623900e7f0f3028254f3d07c8da2997f2f44537bce46
+  - path: .yidam/capabilities/ped-dynamics-archive.py
+    sha256: 284f78b70646857c046190ff0cb8cc123058164710f8bcd24e9a57634ccb20f7
+  - path: .yidam/corpus/finding/bottleneck-specific-flow-experiments.yml
+    sha256: 72cac547bc330e04d3dd3d256347cd1a2320501a62ec7cfde0e16dea242a482b
+  resolved_graph_sha256: 7eb2052b95058c4961b381c1644ca0b7589e4c4e51f3eab16315d36c0144edbd
+writes:
+- .yidam/computed/ped-dynamics-archive.yml
+outputs:
+- path: .yidam/computed/ped-dynamics-archive.yml
+  sha256: dd5e8fd5d8a1516bb0cf219cf4baa7dd61e11258b915831f04afc377abe2f688
