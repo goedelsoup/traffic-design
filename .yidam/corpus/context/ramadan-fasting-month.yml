@@ -30,6 +30,25 @@ description: |
   [sleep loss](../human-factor/driver-sleep-loss.yml) the Guilan authors cite, was not
   measured in either study. [open] Neither study reports pedestrians separately from vehicle
   occupants. [verified] Source: the Methods of both.
+  **Pedestrians in England and Wales.** British crash records do not record religion, but
+  districts differ. Sixteen districts had 20% or more Muslim residents at the 2021 census, and
+  193 had under 2%. [verified] In the 16, pedestrian casualties in the 90 minutes before sunset,
+  relative to those earlier in the day, ran 1.10 times as high in Ramadan as in the four weeks
+  either side. In the 193 the shift was 0.96. [verified] The high-share districts over the
+  low-share ones give 1.14 (1.02–1.27), on 900 pedestrians before sunset in Ramadan, 1999–2025.
+  [verified] Source:
+  [STATS19 Ramadan before sunset](../../catalog/dft-stats19-1999-2025-ramadan-before-sunset.md),
+  whose primary test was set before running. For all casualties it was 1.10 (1.05–1.15).
+  [verified] Moving every Ramadan by 60 to 180 days gave 0.94 to 1.06, none excluding 1.
+  [verified] Source: same, "Placebo months". The comparison is with the same sunset times a few
+  weeks away, so the season does not explain it as it may in the Saudi figure. [inference] In
+  the three hours after sunset there was no shift: 1.05 (0.96–1.15) for pedestrians and 1.00
+  for all. [verified] So the excess sits in the rush before the fast is broken, not after.
+  [inference] That fits trips crowding into the hour before the meal more than fasting
+  itself, which would act all afternoon. [inference] But no count of walking or traffic by
+  hour is held, and a district at 20–40% Muslim is mostly not Muslim. If the effect falls on
+  people who fast, it is larger for them than 1.14 by an unknown amount, and it is not known whether it lies in
+  more trips or more risk per trip. [inference] Which of the two it is stays [open].
 properties:
   context_kind: temporal
 links:
@@ -44,6 +63,8 @@ links:
   - target: ../../catalog/zohrevandi-2025-ramadan-traffic-crashes-guilan.md
     relationship: cites
   - target: ../../catalog/alsofayan-2022-ramadan-sunset-road-injuries.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-1999-2025-ramadan-before-sunset.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
