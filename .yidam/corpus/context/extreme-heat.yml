@@ -25,6 +25,25 @@ description: |
   [verified] If walking falls on hot days, as the authors suggest without measuring it, each
   remaining walker's risk rises more than the per-day figures show. [inference] How much
   walking and cycling change in extreme heat is [open].
+  **Severity in Britain.** If heat made each struck pedestrian worse hurt, the share killed
+  or seriously injured would rise, and that share does not depend on how many people walk.
+  [inference] On days at or above each area's 99th percentile of daily maximum temperature in
+  2005–2025, struck pedestrians' odds of being killed or seriously injured were 1.02
+  (0.94–1.11) against days below the 90th percentile of the same month and place. [verified]
+  Source:
+  [STATS19 with MERRA-2 temperature](../../catalog/dft-stats19-2005-2025-extreme-heat-merra2.md),
+  whose primary test was set before running. The figure was 1.09 (1.00–1.19) for cyclists and
+  1.10 (0.82–1.46) for pedestrians aged 70 and over. [verified] Counts rose instead.
+  Per area-day there were 1.07 (1.03–1.11) times the pedestrian casualties, 1.10 (1.03–1.18)
+  the pedestrians killed or seriously injured, and 1.30 (1.26–1.35) the cyclist casualties.
+  [verified] Checks run afterwards on daily mean temperature, and on ERA5 for a third of the
+  areas, gave the same picture. [verified] So in Britain a hot day brings more struck walkers
+  and many more struck cyclists, but no clear shift in how badly they are hurt. [inference]
+  The rise in cyclist casualties most likely reflects more cycling in warm, dry weather.
+  [inference] A British 99th-percentile day reaches 19–28 °C at its peak, far milder than a
+  Californian one, and the comparison is within the month rather than against the safest
+  temperature. [verified] So this does not contradict the severity rise at Californian heat.
+  It shows that a local extreme of British size does not produce one. [inference]
   Heat also costs some walkers more than others. In one physiological model, the reserve an
   older walker with impaired mobility has against heat is 0.5 met, against 2.1 for a young
   adult. [verified] Source:
@@ -50,6 +69,8 @@ links:
     relationship: related-to
     claim_tag: inference
   - target: ../../catalog/tomasi-2023-direct-sun-exposure-pedestrians.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2005-2025-extreme-heat-merra2.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
