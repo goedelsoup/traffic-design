@@ -1,0 +1,31 @@
+id: ped-dynamics-archive
+summary: The ped-dynamics-archive connector is built in Python against the 2005 Rotunde bottleneck experiment, declared as a calculator over a committed fixture, and writes a computed table, not finding nodes; its Rust stub is removed
+context: |
+  `yidam doctor` reported cmf-clearinghouse and ped-dynamics-archive as declared and unbuilt.
+  capabilities-review.yml had kept ped-dynamics-archive as "the one connector with open data and
+  a consumer, egress-time". Asked, the user chose to build it. cmf-clearinghouse stays declared
+  and unbuilt.
+  The Jülich archive publishes the 2005 Rotunde bottleneck experiment (DOI 10.34735/ped.2005.2),
+  the one behind finding/bottleneck-specific-flow-experiments, as a 93 KB zip of trajectories
+  and a run metadata file. The stub declared Rust under crates/, reading crates/**, writing
+  .yidam/corpus/finding/**.
+decision: |
+  Built as .yidam/capabilities/ped-dynamics-archive.py, standard library only, beside the six
+  calculators. It reads the archive's files byte for byte from a committed fixture under
+  .yidam/capabilities/fixtures/ped-dynamics-archive/, so `yidam run` is offline and hermetic,
+  and `--fetch` downloads them again for a person to commit as a `refresh:`.
+  It writes .yidam/computed/ped-dynamics-archive.yml: each published run's flow and specific
+  flow from the times walkers cross the bottleneck's mid-line, with the gap-based reading and
+  the range as the line moves, and checks against the specific flows the finding states. The
+  verb stays `extract`.
+  crates/ped-dynamics-archive is removed.
+  Only the 2005 Rotunde experiment is fixed. Further experiments are added to the fixture and
+  the script when a node asks for them.
+rationale: |
+  Every capability that runs here is a Python script under .yidam/capabilities/. There is no
+  crates/Cargo.toml workspace, so a Rust connector would be the only compiled step and would
+  need a toolchain CI does not have. The stub's interface carried no logic to keep.
+  Writing finding nodes directly would author claims with no one reviewing their tags. A
+  computed table that a node cites keeps the claim with its author, as egress-time's does.
+  One experiment is fixed because it is the one the corpus quotes. A connector that fetched the
+  whole archive would be a cache of material nothing reads.
