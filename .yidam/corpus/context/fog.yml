@@ -23,6 +23,25 @@ description: |
   targets of 40, 60 and 90 km/h. [verified] Those average 63.3 km/h. [inference] So the direction of the fog effect is supported, but
   not its size on a real road. [inference] Whether a lead vehicle's tail lights in fog undo the
   slowing, and whether lighter fog gives a smaller effect, the study does not test. [open]
+  **In British crash records.** If fog hid people walking and drivers kept their speed, a
+  pedestrian struck in fog would die more often. [inference] Of pedestrians struck in fog or
+  mist in 1999–2025, 4.68% died, against 1.76% in fine weather, crude odds 2.74. [verified]
+  Fog crashes sit on rural, dark and faster roads. Holding light, speed limit, urban or rural
+  area and year equal, the odds ratio is 0.90 (0.71–1.14). [verified] For killed or seriously
+  injured it is 0.95 (0.86–1.05). [verified] Source:
+  [STATS19 fog or mist](../../catalog/dft-stats19-1999-2025-fog.md), whose primary test was
+  set before running. So the whole crude excess comes from where and when fog falls, and on
+  the same kind of road a pedestrian struck in fog is no more likely to die. [inference] That
+  fits drivers slowing enough to cancel any later detection, as the simulator predicts, but it
+  does not show it. [inference] Only 87 deaths are in fog, and "fog or mist" pools light mist
+  with dense fog. [verified]
+  The same records give one sign of fog in vehicle crashes. Among two-vehicle collisions, the
+  share that were rear-end was 1.08 (1.04–1.13) times as high in fog. [verified] By speed
+  limit it was close to 1 from 30 to 60 mph and 1.49 (1.33–1.68) at 70 mph, 64.5% against
+  55.4%. [verified] Source: same. So the excess is on motorways and fast dual carriageways,
+  where following gaps are shortest against stopping distance. [inference] Chain collisions of
+  three or more vehicles were left out. [verified] These are shares of crashes, not crash
+  rates, so whether fog makes crashes more frequent per mile is still [open].
 properties:
   context_kind: weather
 links:
@@ -32,8 +51,10 @@ links:
     source: pretto-2012-fog-speed-perception
   - target: ../behavior/car-following.yml
     relationship: conditions
-    claim_tag: open
+    claim_tag: inference
   - target: ../../catalog/pretto-2012-fog-speed-perception.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-1999-2025-fog.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
