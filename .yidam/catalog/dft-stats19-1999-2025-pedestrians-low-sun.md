@@ -84,6 +84,34 @@ By five-year block, 0–15°, over year × area: 2005–2009 1.08 (0.79–1.48),
 1.04 (0.82–1.32); over 30°, 0.79 (0.63–0.98). These splits were looked at after the primary
 result.
 
+## Is the early null real?
+
+A later reading asked whether the low ratio before 2010 is a change or noise. The test set
+before running was the ratio of the 0–15° odds ratios between periods. The other checks
+followed.
+
+- **Between periods.** 1999–2009 against 2010–2025: 1.05 (240 / 15,796 against 194 / 13,447)
+  and 1.46 (234 / 13,329 against 127 / 10,479), ratio 1.38 (1.03–1.85), p = 0.03; but that
+  split was chosen after seeing the five-year blocks. Split at 2005, the boundary set before
+  the first reading: 1.04 and 1.33, ratio 1.28 (0.95–1.72), p = 0.11. Over 30°, 1999–2009
+  against 2010–2025: 0.86 and 0.91, ratio 1.06 (0.82–1.37).
+- **By three-year block.** The 0–15° odds ratio, centred years 2000 to 2024: 0.90, 1.18,
+  1.07, 1.57, 1.60, 1.09, 1.51, 1.03, 1.69. Cochran's Q is 8.5 on 8 degrees of freedom. An
+  inverse-variance trend over the blocks is ×1.17 per decade (0.97–1.41), p = 0.09. Over 30°:
+  Q 5.3 on 8, trend ×1.04 (0.89–1.22).
+- **Whole period.** 1999–2025, 0–15°: 474 / 29,125 into against 321 / 23,926 behind, crude
+  1.22; Mantel–Haenszel over year × urban or rural, 1.20 (1.04–1.39). Over 30°: 0.88 crude,
+  0.87 (0.77–0.99).
+- **Clock convention.** Reading the clock time as GMT all year, rather than civil time,
+  moves 1999–2004 at 0–15° from 1.04 to 1.11 (0.87–1.41) and 2010–2025 from 1.46 to 1.55.
+  Pedestrian casualties by clock hour in the four weeks either side of the spring change
+  shift the same way in 1999–2009 and 2010–2025; the 08:00 hour, for example, goes from 12.2%
+  to 6.4% and from 13.5% to 6.9%.
+- **Recording.** Of pedestrians struck in daylight and fine weather, the collision had a
+  position for 99.4% or more in every year from 1999. The share struck by a vehicle coded as
+  travelling straight fell from 86.9% in 1999 to 81.0% in 2009, 72.4% in 2020 and 65.2% in
+  2025; the share with an unknown direction rose from about 3% to 13%, mostly from 2017.
+
 ## Defects noticed
 
 - **The full-history file does not exactly reproduce the five-year file.** On the same
@@ -97,5 +125,10 @@ result.
   ("dazzling sun") are not in the open files.
 - **Heading in eight points; clock time assumed civil time; no exposure.** As in the
   2021–2025 entry.
-- **The weaker early years were not planned.** The split by period is post hoc, and the
-  early null may reflect coding, position precision or a real change; it was not examined.
+- **The weaker early years were not planned.** The split by period is post hoc; the later
+  reading above examines it.
+- **The clock-hour check is confounded.** The four weeks after the spring change often take in
+  the Easter school holidays, which alone would thin the 08:00 and 15:00 hours; the check
+  shows only that both periods behave alike, not which clock either used.
+- **The selection into "straight" changed.** As the straight share fell, which pedestrians
+  enter the comparison may have changed too; that was not examined.
