@@ -44,9 +44,22 @@ description: |
   lit roads at night. [verified] Source: the catalog entry's light table. So where the road is
   dark, walking with traffic carries more of the risk than in daylight, which fits a walker
   facing traffic seeing headlights and stepping aside. [inference] On lit roads at night it
-  carries less, which that reading does not explain. [inference] Whether walkers change sides
-  with the light is not recorded, so how much facing traffic cuts the chance of being struck
-  stays [open].
+  carries less, which that reading does not explain. [inference]
+  Both shifts hold on earlier years. On 1999–2020, which do not overlap, with the unlit
+  comparison fixed before running, the odds were 1.43 (1.31–1.57) on unlit roads and 0.81
+  (0.75–0.86) on lit ones, from 3,897 and 4,664 night casualties against 16,076 by day.
+  [verified] Source:
+  [STATS19 walking along, 1999–2025](../../catalog/dft-stats19-1999-2025-pedestrians-walking-along.md).
+  Each half of that period gives about the same, and so does keeping only casualties placed in
+  the carriageway, 1.59 and 0.84. [verified] So neither shift is noise, and the lit-road one
+  needs an explanation as much as the unlit one. [inference] If walkers cross to face traffic
+  more on dark roads, as advised, the casualty mix would move towards facing. The observed
+  shift runs the other way, so on that reading the true relative risk on unlit roads is larger
+  still. [inference] The mix itself changed. Back-to-traffic casualties outnumbered facing ones
+  every year to 2020, 1,191 against 704 in 1999, and not after, 581 against 739 in 2025.
+  [verified] Why is not known. [inference] Whether walkers change sides with the light is not
+  recorded, so how much facing traffic cuts the chance of being struck, and why lit roads
+  reverse the shift, stay [open].
   The same advice is given to [runners](../road-user-type/runner.yml): "Runners should always
   use sidewalks, if available, and should run facing traffic." [verified] Source:
   [Shore et al. 2022](../../catalog/shore-2022-high-school-runners-pedestrian-crashes.md),
@@ -94,6 +107,8 @@ links:
   - target: ../../catalog/shore-2022-high-school-runners-pedestrian-crashes.md
     relationship: cites
   - target: ../../catalog/dft-stats19-2021-2025-pedestrians-walking-along.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-1999-2025-pedestrians-walking-along.md
     relationship: cites
   - target: ../behavior.ont.yml
     relationship: instance-of
