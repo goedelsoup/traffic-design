@@ -430,7 +430,7 @@ Sorted by: kind, then alphabetically.
 | [refuge-island-two-stage-crossing.yml](mechanism/refuge-island-two-stage-crossing.yml) | mechanism | A refuge island halves the gap a pedestrian needs | 8 | 3v / 6i / 0o | 0v / 1i / 0o | 45 |
 | [roundabout-conflict-point-reduction.yml](mechanism/roundabout-conflict-point-reduction.yml) | mechanism | The central island removes high-speed-difference conflicts | 4 | 5v / 3i / 0o | — | 33 |
 | [roundabout-geometric-speed-control.yml](mechanism/roundabout-geometric-speed-control.yml) | mechanism | Entry geometry holds roundabout speeds down | 5 | 6v / 4i / 0o | — | 46 |
-| [safety-in-numbers.yml](mechanism/safety-in-numbers.yml) | mechanism | Safety in numbers — more walking and cycling, lower risk per walker or cyclist | 10 | 17v / 8i / 4o | 0v / 0i / 1o | 97 |
+| [safety-in-numbers.yml](mechanism/safety-in-numbers.yml) | mechanism | Safety in numbers — more walking and cycling, lower risk per walker or cyclist | 11 | 23v / 15i / 5o | 0v / 0i / 1o | 124 |
 | [separated-network-draws-micromobility-routes.yml](mechanism/separated-network-draws-micromobility-routes.yml) | mechanism | Separated bicycle infrastructure draws micromobility riders onto longer routes | 5 | 4v / 5i / 0o | — | 39 |
 | [single-vehicle-wave-damping.yml](mechanism/single-vehicle-wave-damping.yml) | mechanism | One vehicle holding a steady speed damps stop-and-go waves behind it | 7 | 8v / 2i / 1o | — | 51 |
 | [speed-recovery-between-devices.yml](mechanism/speed-recovery-between-devices.yml) | mechanism | Speed recovery between calming devices | 9 | 5v / 5i / 0o | — | 58 |
