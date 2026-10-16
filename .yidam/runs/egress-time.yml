@@ -5,10 +5,10 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/egress-time.py
-input_state: 5614e1c3bdccab9b4c938372569563fb63c88aae9e19a26d9f8dcd36480dd208
+input_state: 600a8f41eca3326924d7cb15959b771c8a7ab2cc3870eb29df67c419ba139699
 input:
-  commit: ef5016e25eee08e5161799891b80997ab146bcd4
-  manifest_sha256: fd83b96d530baf4f7d35b51705f10645db69e969ebf9448f72a7da1ab800be67
+  commit: 96c4c1f4bd568862e85d6ae8f6d763339d88cc6e
+  manifest_sha256: 08eafab622504b2614abaa0385e160dbca888049bb58b5bfac64aa472d176772
   config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
   reads:
   - .yidam/capabilities/egress-time.py
@@ -32,7 +32,7 @@ input:
   - path: .yidam/corpus/design-standard/adb-volume-2-escape-route-and-exit-width.yml
     sha256: 5c8c797a69c0d72bda01e5138181655baa032706173d667971e85b8124aa34c3
   - path: .yidam/corpus/finding/bottleneck-specific-flow-experiments.yml
-    sha256: 72cac547bc330e04d3dd3d256347cd1a2320501a62ec7cfde0e16dea242a482b
+    sha256: 29a25d020730c401be383f45e7492cee8a41a15d4ae6ba133f5aeca8dc9f2062
   - path: .yidam/corpus/finding/helbing-2000-exit-clogging-simulation.yml
     sha256: de6ae03bbc145b3b6427d8f3ce31d72d4ce31265218374a914db894d8de8acae
   - path: .yidam/corpus/flow-phenomenon/stair-bottleneck-flow.yml
@@ -45,7 +45,7 @@ input:
     sha256: a05bce3ac68575eb1c60d0db1e8e29828bcae79fa9bb1030a060b28425b19604
   - path: .yidam/corpus/scenario/station-platform-evacuation.yml
     sha256: 99b8c52821c8ba79b0ae86124a4020e3486a3d9a421e03365ef8322014907395
-  resolved_graph_sha256: 4832cf55197adaf529eda7ab42c834d252e7b052d6cfab34f9263167d9a4ba23
+  resolved_graph_sha256: c1dba0baeab2cfaf67c891609a4b9431f4e45203813c4ef52673d3c9bea3a4fe
 writes:
 - .yidam/computed/egress-time.yml
 outputs:
