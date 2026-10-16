@@ -134,7 +134,7 @@ Sorted by: kind, then alphabetically.
 | [weekday-evening-zebra-crossing-cyclists.yml](demand-profile/weekday-evening-zebra-crossing-cyclists.yml) | demand-profile | Weekday late-afternoon cyclists and pedestrians at a German zebra crossing | 5 | 6v / 7i / 2o | — | 45 |
 | [weekday-pm-peak.yml](demand-profile/weekday-pm-peak.yml) | demand-profile | Weekday evening peak hour | 8 | 6v / 8i / 1o | 0v / 1i / 0o | 60 |
 | [weekday-school-run.yml](demand-profile/weekday-school-run.yml) | demand-profile | Weekday school run | 8 | 14v / 9i / 4o | — | 77 |
-| [weekend-late-night-footfall.yml](demand-profile/weekend-late-night-footfall.yml) | demand-profile | Weekend late-night footfall | 7 | 1v / 12i / 2o | 0v / 1i / 0o | 44 |
+| [weekend-late-night-footfall.yml](demand-profile/weekend-late-night-footfall.yml) | demand-profile | Weekend late-night footfall | 8 | 8v / 15i / 3o | 0v / 1i / 0o | 67 |
 | [weekend-small-hours-traffic.yml](demand-profile/weekend-small-hours-traffic.yml) | demand-profile | Weekend small-hours motor traffic | 8 | 12v / 16i / 1o | 0v / 5i / 0o | 83 |
 | [advance-yield-line.yml](design-element/advance-yield-line.yml) | design-element | Advance yield or stop line | 3 | 5v / 1i / 0o | — | 29 |
 | [bicycle-box.yml](design-element/bicycle-box.yml) | design-element | Bicycle box (advanced stop line for cyclists) | 11 | 19v / 7i / 2o | 1v / 0i / 0o | 90 |
