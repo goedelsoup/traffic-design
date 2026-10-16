@@ -51,8 +51,25 @@ description: |
   more than doubles the fatal share against daylight. Lighting a road would not be expected
   to bring a night crash down to daytime severity. [inference] The fast-road excess rests on
   few lit cases, 74 and 83 at 60 and 70 mph. [verified] These are deaths per casualty, not
-  crashes per walk, and no lighting was assigned. [inference] Whether lighting changes
-  pedestrian crash numbers in Britain is still [open].
+  crashes per walk, and no lighting was assigned. [inference]
+  **Switching lights off after midnight.** From about 2010 some British councils turned
+  street lights off for part of the night. Where that began, police started coding late
+  collisions "darkness - lights unlit": in Essex, from 0–4 a year out of 133–223 to 35 of 157
+  in 2014. [verified] Taking that jump as the switch-off date, a rule set before counting
+  picked four authorities. Their collisions from 00:00 to 05:59, against those from 18:00 to
+  23:59, changed by 1.04 (0.95–1.14) over five years before and after, relative to 73
+  authorities that showed no such jump. [verified] For collisions involving a pedestrian it
+  was 1.07 (0.83–1.38), and for fatal or serious ones 1.07 (0.90–1.28). [verified] A looser
+  rule taking 25 authorities gave 1.01 (0.96–1.05) and 1.02 (0.90–1.16) for pedestrians.
+  [verified] Source:
+  [STATS19 part-night lighting](../../catalog/dft-stats19-1999-2025-part-night-lighting.md).
+  So part-night lighting did not change late-night collisions across an authority by a
+  detectable amount. [inference] That is weak evidence about a dark road. Only about a sixth
+  of late collisions in those authorities were coded unlit afterwards, so most stayed on
+  roads that remained lit. [verified] Spread over that share, the upper limit of 1.14 allows
+  collisions on the switched-off roads themselves to nearly double. [inference] The
+  switch-off dates are inferred from a code, not from council records. [verified] Whether
+  lighting changes pedestrian crash numbers on a given British road is still [open].
   The authors recommend that lighting "on roads with speed limits ≥ 70 km/h should be
   prioritised, or speed limits reduced where lighting upgrades are not feasible". [verified]
   Source: Abstract. The fatal ratio for the speed limit was 1.03 per km/h (1.01–1.05).
@@ -72,6 +89,8 @@ links:
   - target: ../../catalog/beyer-2009-cochrane-street-lighting.md
     relationship: cites
   - target: ../../catalog/dft-stats19-2021-2025-crossing-type-darkness.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-1999-2025-part-night-lighting.md
     relationship: cites
   - target: ../design-element.ont.yml
     relationship: instance-of
