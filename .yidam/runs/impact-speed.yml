@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/impact-speed.py
-input_state: dee923a16dd6246262e4f4138fb7e0fb31f6142e702be34ca8fd68a45cd90d41
+input_state: a57f90efcbf2df4b646877ea162ddd73e6e33e3feffb2235ff136ce060f67b53
 input:
-  commit: b9e6b5f238fd55011366286cd84527d975d38c8e
+  commit: 5213428b5e2ccbc9eb7b457c60570351130e0154
   manifest_sha256: fd83b96d530baf4f7d35b51705f10645db69e969ebf9448f72a7da1ab800be67
   config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
   reads:
@@ -38,8 +38,8 @@ input:
   - path: .yidam/corpus/scenario/greenway-trail-crossing-of-a-35-mph-street.yml
     sha256: 49a148a46df47322853e388b7514153ee259ca23b1072670eb46ff7159ba78e8
   - path: .yidam/corpus/scenario/school-zone-camera-crossing.yml
-    sha256: afe6cea379b1dddaf3b63138e1971d3ef8e6290c751480cfacdf3a0c4f129f36
-  resolved_graph_sha256: b88ead1a47fa4146a80498ff7d14110fbed13bd4a10e7c96cf1227309663587f
+    sha256: 4bb903ce75d6cb5ad760c8a5c35b477fd5326ff06ba69c063c0c70dae7478409
+  resolved_graph_sha256: 61f82e5d57de2a1a23af00316c0675e18b09cb76389a5aa428ac8e8d2990b8e3
 writes:
 - .yidam/computed/impact-speed.yml
 outputs:
