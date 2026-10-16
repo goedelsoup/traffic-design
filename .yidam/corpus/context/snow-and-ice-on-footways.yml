@@ -16,8 +16,22 @@ description: |
   Among Finnish commuters walking to work, slip injuries were over three times as many on days
   with at least 1 cm of snow cover. The ratio ran from 3.2 in Helsinki to 5.5 in Kouvola.
   [verified] Source: [Hippi & Kangas 2022](../../catalog/hippi-2022.md) §3.4. That compares
-  counts without exposure. [verified] How much less people walk on snowy days is [open], and
-  the ratio per km walked would be higher if they walk less. [inference]
+  counts without exposure. [verified]
+  **How much less people walk.** At the City of Zürich's automatic counters in 2015–2025,
+  pedestrian counts on winter days with at least 1 cm of snow lying were 0.940 (0.918–0.965)
+  times those on comparable days with none. The comparison is the same counter, the same
+  month and the same day type, across 64 counters and 244 snow dates. [verified] Cyclists at
+  the same counters fell to 0.752. On dry days the pedestrian ratio was 0.926, at 5 cm or more
+  0.914, and against no-snow days of 2 °C or colder 0.957. [verified] Source:
+  [Zürich counts against lying snow](../../catalog/zurich-pedestrian-counts-2015-2025-snow-days.md),
+  whose primary test was set before running. So snow cuts walking by about a twentieth, far
+  less than cycling. The surface does not keep people at home, and nearly everyone who would
+  have walked still walks over it. [inference] On weekdays the ratio was 0.945. [verified]
+  If commuting on foot in Finland falls by a similar share, the slip ratios above are 3.4–5.9
+  per walker rather than 3.2–5.5. So nearly all of the Finnish excess is risk, not a change in
+  exposure. [inference] That carries a Swiss walking ratio to Finnish cities with more snow.
+  Distance walked per trip and Finnish counts are not held, so the ratio per km is still
+  [open].
   The worst days are near freezing, not in deep cold. Peak injury days averaged −3.3 °C in
   Helsinki and −0.7 °C in Joensuu. On 38.0–65.3% of them the temperature crossed zero during
   the day, and on 50.7–72.3% of them at least 0.3 mm of precipitation fell. [verified] Source:
@@ -47,6 +61,8 @@ links:
   - target: ../../catalog/hippi-2022.md
     relationship: cites
   - target: ../../catalog/ruuhela-2025.md
+    relationship: cites
+  - target: ../../catalog/zurich-pedestrian-counts-2015-2025-snow-days.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
