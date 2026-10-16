@@ -59,10 +59,20 @@ description: |
   1.20 (1.04–1.39). [verified] That is the steadier estimate of the size: about a fifth to a
   third, depending on the years taken. [inference] Above 30° the same comparison gives 0.87
   (0.77–0.99). [verified] So into against behind is not neutral when the sun is high.
-  [inference] What lowers it there is [open]; at a high sun "into" means heading south, so
-  the heading itself may differ in road or traffic. [inference] Neither study records whether the driver was
-  dazzled, so how much of the excess is glare rather than something else tied to driving
-  towards a low sun is still [open].
+  [inference] What lowers it there is [open].
+  **Rain as a control.** Rain keeps the sun's geometry but hides the sun more often. If the
+  excess came from the direction of travel at that hour rather than from the sun, it should
+  survive in rain. [inference] With the sun 0–15° high, the odds ratio into against behind
+  was 1.20 in fine weather and 0.69 (0.43–1.11) in daylight rain, a ratio of 1.74
+  (1.06–2.84). [verified] Source: the catalog entry's "Fine against rain at the same sun
+  geometry", whose 0–15° comparison was set before running. So the excess goes with a sun
+  that can be seen, which is what glare predicts. [inference] The support is thin. Rain holds
+  only 76 deaths at that height. [verified] At 15–30° fine and rain barely differ, 1.19
+  against 1.10. [verified] Above 30° rain runs the other way, 1.62 (0.94–2.80). [verified] And
+  by heading alone, southbound against northbound under a high sun was 0.93 in fine weather
+  and 1.44 in rain. [verified] So the high-sun deficit is not shown to be a heading effect,
+  and the rain cells are too small to place it. [inference] Neither study records whether the
+  driver was dazzled, so the share of the excess that is glare is still [open].
 properties:
   context_kind: lighting
 links:

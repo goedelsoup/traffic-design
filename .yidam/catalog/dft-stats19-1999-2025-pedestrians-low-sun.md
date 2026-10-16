@@ -1,6 +1,6 @@
 ---
 name: "Department for Transport — road safety open data (STATS19), 1979 to latest year files, daylight pedestrian casualties by the sun's height and the striking driver's heading, 1999–2025"
-description: "Police-recorded pedestrian casualties in Great Britain, 1999–2025, in daylight and fine weather, struck by a vehicle travelling straight; the sun's elevation and azimuth computed by the reader from each collision's position, date and time and compared with the vehicle's compass heading; an out-of-sample replication on 2005–2020 of the 2021–2025 reading, with the primary comparison set before the data were read."
+description: "Police-recorded pedestrian casualties in Great Britain, 1999–2025, in daylight and fine weather, struck by a vehicle travelling straight; the sun's elevation and azimuth computed by the reader from each collision's position, date and time and compared with the vehicle's compass heading; an out-of-sample replication on 2005–2020 of the 2021–2025 reading, with the primary comparison set before the data were read; and the same comparison in daylight rain, where the sun is less often visible."
 type: dataset
 obtained: true
 retrieved: 2026-10-15
@@ -112,7 +112,32 @@ followed.
   travelling straight fell from 86.9% in 1999 to 81.0% in 2009, 72.4% in 2020 and 65.2% in
   2025; the share with an unknown direction rose from about 3% to 13%, mostly from 2017.
 
+## Fine against rain at the same sun geometry
+
+A third reading kept daylight collisions in rain as well: `weather_conditions` 2 "Raining no
+high winds" or 5 "Raining + high winds", beside 1 and 4 for fine. The sun's position and
+"into" or "behind" were computed the same way whether or not the sun could be seen. Set
+before running: the primary test is the ratio of the 0–15° odds ratios, fine over rain,
+1999–2025, each Mantel–Haenszel over year × urban or rural; the other bands and the heading
+comparison are secondary.
+
+| Sun elevation | Fine: into against behind | Rain: into against behind | Fine over rain |
+|---|---|---|---|
+| 0–15° | 1.20 (1.04–1.39); 474 / 29,125 against 321 / 23,926 | 0.69 (0.43–1.11); 32 / 2,886 against 44 / 2,808 | 1.74 (1.06–2.84), p = 0.03 |
+| 15–30° | 1.19 (1.03–1.38); 445 / 28,561 against 335 / 25,539 | 1.10 (0.68–1.78); 37 / 2,731 against 33 / 2,563 | 1.08 (0.66–1.78) |
+| Over 30° | 0.87 (0.77–0.99); 473 / 35,843 against 505 / 33,676 | 1.62 (0.94–2.80); 36 / 2,653 against 21 / 2,521 | 0.54 (0.31–0.94) |
+
+By heading alone, with the sun over 30°: vehicles heading S, SE or SW against N, NE or NW,
+fine 0.93 (0.83–1.03), 655 / 49,827 against 680 / 48,015; rain 1.44 (0.96–2.17), 59 / 3,696
+against 40 / 3,631.
+
 ## Defects noticed
+
+- **Rain is not overcast.** A daylight collision coded as raining may still have had the sun
+  visible at times, and a dry, overcast day is coded fine; rain marks a sun less often seen,
+  not an unseen one. Rain also wets the road, though that applies to both directions alike.
+- **The rain cells are small.** 76 deaths at 0–15°; the rain odds ratios move widely between
+  bands.
 
 - **The full-history file does not exactly reproduce the five-year file.** On the same
   years and code, a few casualties differ (3,262 against 3,255 into the sun at 0–15°). DfT
