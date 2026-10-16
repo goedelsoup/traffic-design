@@ -30,9 +30,32 @@ description: |
   hide a dust crash. [verified] Source:
   [Bhattachan et al. 2019](../../catalog/bhattachan-2019-california-wind-dust-accidents.md);
   see [dust storm](dust-storm.yml).
-  None of this gives a crash rate, because the files record no miles driven in wind.
-  [inference] Whether wind raises the number of crashes per mile, and at
-  what wind speed exposed sections such as bridges and embankments start to matter, is [open].
+  None of the above gives a crash rate, because the files record no miles driven in wind.
+  [inference]
+  **Gust speed and crash counts.** Measured wind can stand in for the officer's judgement.
+  Setting each day's collisions in 45 one-degree squares of Britain against that square's
+  daily maximum gust from ERA5 reanalysis, 2005–2025, gave a rate per square-day, compared
+  within square, year, month and weekend. [verified] Source:
+  [STATS19 with ERA5 gusts](../../catalog/dft-stats19-2005-2025-wind-gusts-era5.md), whose
+  primary contrast was set before running. The share of collisions the police coded as high
+  winds rose from 0.6% under 50 km/h to 36% at 90 km/h and over. [verified] So the gust series
+  tracks what officers saw. [inference] Collisions in which a goods vehicle over 3.5 t
+  overturned were no more frequent up to 80 km/h: 0.99 to 1.10 against calm days. At 80 km/h
+  and over they ran at 2.62 times (2.25–3.04), on 336 overturns. [verified] Splits made after
+  that result gave 1.70 at 80–90 km/h, 1.88 at 90–100, and 9.48 (7.10–12.66) at 100 km/h and
+  over. [verified] A quarter of the overturns at 100 km/h and over came on one day, Storm Kyrill
+  on 18 January 2007. Without it the figure is 7.90 (5.78–10.80). [verified] So at the scale
+  of a region's daily peak gust, overturning starts at about 80 km/h and climbs steeply past
+  100. [inference] Total injury collisions did not rise. They were 0.98 (0.97–0.99) at 80 km/h
+  and over, 0.97 with rain held equal. [verified] Goods-vehicle collisions without an overturn
+  were unchanged, 1.02 (0.98–1.06). [verified] So wind does not raise the count of crashes
+  overall. It turns a small set of them into overturns. [inference] Either a lower total
+  reflects fewer trips, or drivers slow, and this data cannot tell which. [inference] Since goods-vehicle
+  collisions without an overturn did not fall, a large cut in goods traffic seems unlikely.
+  [inference]
+  A day's peak gust over a 30 km grid square is not the gust on a bridge. [verified] Source:
+  same, "Defects noticed". At what local wind speed exposed sections such as bridges and
+  embankments start to matter is still [open].
 properties:
   context_kind: weather
 links:
@@ -53,6 +76,8 @@ links:
   - target: ../../catalog/bhattachan-2019-california-wind-dust-accidents.md
     relationship: cites
   - target: ../../catalog/dft-stats19-2021-2025-high-winds.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2005-2025-wind-gusts-era5.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
