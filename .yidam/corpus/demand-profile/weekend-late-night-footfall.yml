@@ -24,6 +24,27 @@ description: |
   or signal plan tuned to the weekday evening would end too early here. [inference] Whether
   the drop between 00:00 and 02:00 is a steady thinning or a pulse at closing times cannot
   be told from hourly counts. [open]
+  **Closing-time pulses in Britain.** British police records give a stand-in: the hour in
+  which pedestrians were hurt on Friday and Saturday nights. In England and Wales in 2002–2005,
+  12.4% of those hurt between 20:00 and 05:59 were hurt in the 02:00 hour, against 10.6% at
+  01:00 and 4.4% at 03:00. [verified] Source:
+  [STATS19, weekend-night pedestrians](../../catalog/dft-stats19-1999-2025-weekend-night-pedestrians-licensing.md).
+  So there was a pulse, most likely at the 02:00 closing of clubs and late bars. [inference]
+  The Licensing Act 2003 let premises' new hours take effect from 24 November 2005, and
+  Scotland's reform waited until September 2009. [verified] Source: same, The reform dates.
+  The test set before running was the share hurt in the 23:00 hour, the last hour before the
+  old pub closing. It fell from 16.4% to 14.9% in England and Wales and rose from 11.4% to
+  15.1% in Scotland, a ratio of 0.64 (0.49–0.84). [verified] But it fell no more than on
+  weekday nights (1.04, 0.91–1.19), and year by year it had been falling smoothly since 1999.
+  [verified] So the test shows no clear effect of the reform at 23:00. [inference] Checks
+  chosen after seeing the profile tell a different story. The 02:00 share dropped in one step,
+  from 11.6–13.2% in each of the three years before November 2005 to 9.2–9.6% in each of the
+  three after, while the 03:00–05:59 share rose from about 6% to 8–11%. [verified] Against
+  Scotland that later share rose 1.67 times (1.23–2.26). [verified] So staggered hours
+  appear to have spread the 02:00 pulse into the small hours rather than removed late
+  walking. [inference] In 2015–2025 the weekend profile thins steadily from 18.2% at 20:00
+  to 6.8% at 02:00 and 2.5% at 05:00, with no pulse. [verified] These are injuries, not
+  counts, and officers round the time, so whether footfall itself pulses is still [open].
 properties:
   period: daily
 links:
@@ -39,6 +60,8 @@ links:
   - target: ../human-factor/alcohol-impairment.yml
     relationship: related-to
   - target: ../../catalog/melbourne-pedestrian-counting-system-chinatown-night-2025.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-1999-2025-weekend-night-pedestrians-licensing.md
     relationship: cites
   - target: ../demand-profile.ont.yml
     relationship: instance-of
