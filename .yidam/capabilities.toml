@@ -4,9 +4,10 @@
 # cmf-composition and finding-dispersion withdrawn, impact-energy replaced by impact-speed, and
 # the three signal-timing and sight-distance calculators built, in
 # .yidam/decisions/capabilities-review.yml; trajectory-datasets and surrogate-safety withdrawn
-# in .yidam/decisions/trajectory-withdrawal.yml.
+# in .yidam/decisions/trajectory-withdrawal.yml; ped-dynamics-archive built in Python, its crate
+# stub removed, in .yidam/decisions/ped-dynamics-archive.yml.
 
-# ── connectors (stubs in crates/) ─────────────────────────────────────────────
+# ── connectors ────────────────────────────────────────────────────────────────
 
 # CMF records from the FHWA Clearinghouse → candidate finding nodes, jurisdiction-tagged.
 [capability.cmf-clearinghouse]
@@ -15,11 +16,17 @@ reads  = ["crates/cmf-clearinghouse/**"]
 writes = [".yidam/corpus/finding/**"]
 verb   = "extract"
 
-# Jülich pedestrian dynamics experiments → flow, density and specific-flow findings.
+# Jülich Pedestrian Dynamics Data Archive → specific flow per run, recomputed from the 2005
+# Rotunde bottleneck trajectories (DOI 10.34735/ped.2005.2) and checked against the flows the
+# Seyfried 2009 finding states. Offline against the committed fixture, the archive's files
+# byte for byte; `--fetch` re-downloads them, by hand. Declared a calculator because `yidam run`
+# invokes no connector and this step, as run, reads only committed files. Built in
+# .yidam/decisions/ped-dynamics-archive.yml.
 [capability.ped-dynamics-archive]
-kind   = "connector"
-reads  = ["crates/ped-dynamics-archive/**"]
-writes = [".yidam/corpus/finding/**"]
+kind   = "calculator"
+run    = ["python3", ".yidam/capabilities/ped-dynamics-archive.py"]
+reads  = [".yidam/capabilities/ped-dynamics-archive.py", ".yidam/capabilities/fixtures/ped-dynamics-archive/**", ".yidam/corpus/finding/bottleneck-specific-flow-experiments.yml"]
+writes = [".yidam/computed/ped-dynamics-archive.yml"]
 verb   = "extract"
 
 # ── calculators ───────────────────────────────────────────────────────────────
