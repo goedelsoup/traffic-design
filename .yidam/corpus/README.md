@@ -54,7 +54,7 @@ Sorted by: kind, then alphabetically.
 | [defective-road-surface.yml](context/defective-road-surface.yml) | context | Poor or defective carriageway surface | 10 | 8v / 12i / 1o | 0v / 1i / 1o | 58 |
 | [dust-storm.yml](context/dust-storm.yml) | context | Dust storm | 8 | 7v / 4i / 1o | 1v / 2i / 2o | 55 |
 | [emergency-evacuation.yml](context/emergency-evacuation.yml) | context | Emergency evacuation | 3 | 0v / 2i / 1o | — | 17 |
-| [extreme-heat.yml](context/extreme-heat.yml) | context | Extreme heat | 7 | 11v / 5i / 1o | 0v / 4i / 0o | 55 |
+| [extreme-heat.yml](context/extreme-heat.yml) | context | Extreme heat | 8 | 16v / 9i / 1o | 0v / 4i / 0o | 76 |
 | [flooded-carriageway.yml](context/flooded-carriageway.yml) | context | Flooded carriageway | 6 | 15v / 10i / 2o | 0v / 4i / 0o | 62 |
 | [fog.yml](context/fog.yml) | context | Fog | 5 | 13v / 10i / 2o | 1v / 1i / 0o | 60 |
 | [high-winds.yml](context/high-winds.yml) | context | High winds | 9 | 17v / 12i / 1o | 1v / 2i / 0o | 83 |
