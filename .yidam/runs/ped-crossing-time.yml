@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/ped-crossing-time.py
-input_state: 90f418c62c3605b484205e10d3795c1986d8500999f68e9c9c8c06193787b562
+input_state: 7399606e7730e1546fd1029397ff5acfd0f0f1b058b4f4af0c6f8c7d68992b72
 input:
-  commit: 97b1cb8472b7c130e47d72a26a2a5ce2ccc4e058
+  commit: fd60e75d1dad7254c1bdb146663ae770cf384654
   manifest_sha256: fd83b96d530baf4f7d35b51705f10645db69e969ebf9448f72a7da1ab800be67
   config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
   reads:
@@ -31,12 +31,12 @@ input:
   - path: .yidam/corpus/design-standard/mutcd-pedestrian-walking-speed.yml
     sha256: cfc962c05bc495bcd27a4d5085765ec1cbf212c4a83b719b9ec1e8a980df17a4
   - path: .yidam/corpus/design-standard/tsm-6-pedestrian-clearance-period.yml
-    sha256: bfdaa9055f128c29da316385a9cd90ef0af12748f60be63278b3d10e4b108335
+    sha256: 4659dc63ef77c9c63e0407e13b0dc31c7b4f2117b53d75d9e32a044885cb05fd
   - path: .yidam/corpus/human-factor/walking-speed.yml
-    sha256: b1bef201e38599e89404ccadc4f2fb1231f5e9cc1813e55df2a1a3887491673d
+    sha256: 46ddee59d5431dbeb400a026b8e65a5ac80236d3eb7350cca8e34c75561ed92a
   - path: .yidam/corpus/scenario/fixed-time-signal-added-at-a-mixed-traffic-t-junction.yml
     sha256: 8aaae669ab5afe921d3d9ee555062c883723bddc9b05ebfce893aec25a51eb4b
-  resolved_graph_sha256: abb45548d0d3da9128a3c8ed21ee6ff172380525d120ff8337d1afcc4fc81577
+  resolved_graph_sha256: bee1f33d670bf9990a78f3ed495e733a674f20f1a800d67aed1f38504d986b91
 writes:
 - .yidam/computed/ped-crossing-time.yml
 outputs:
