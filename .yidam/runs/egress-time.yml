@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/egress-time.py
-input_state: f06608a504674c518327e10a4bf4f80644af7a32cce9c4160de04396f7503e81
+input_state: 5614e1c3bdccab9b4c938372569563fb63c88aae9e19a26d9f8dcd36480dd208
 input:
-  commit: e423540c2d9f771322153a9e44be087e5bd76e6c
+  commit: ef5016e25eee08e5161799891b80997ab146bcd4
   manifest_sha256: fd83b96d530baf4f7d35b51705f10645db69e969ebf9448f72a7da1ab800be67
   config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
   reads:
@@ -28,7 +28,7 @@ input:
   - path: .yidam/corpus/demand-profile/evacuation-surge.yml
     sha256: 796249d70e5a310405b94250c4925cd426fa532adc6a40e839ec6370dee5ce54
   - path: .yidam/corpus/design-parameter/stair-effective-width.yml
-    sha256: 21b46a4af6f7506df2e6e759f6d84c940f51ad713d9aae0ce24ffdfc369cf351
+    sha256: 584804e5549573ea40c93df297e071dcc87db4cf355bd74907f2a7577a96a541
   - path: .yidam/corpus/design-standard/adb-volume-2-escape-route-and-exit-width.yml
     sha256: 5c8c797a69c0d72bda01e5138181655baa032706173d667971e85b8124aa34c3
   - path: .yidam/corpus/finding/bottleneck-specific-flow-experiments.yml
@@ -36,16 +36,16 @@ input:
   - path: .yidam/corpus/finding/helbing-2000-exit-clogging-simulation.yml
     sha256: de6ae03bbc145b3b6427d8f3ce31d72d4ce31265218374a914db894d8de8acae
   - path: .yidam/corpus/flow-phenomenon/stair-bottleneck-flow.yml
-    sha256: cb5baa604427dbfa2a000a8b8598c465fb2d6dde9d573cd4b7e0d0c0bd7dad91
+    sha256: 5dbc5078e3a6de80f4ed0ccbb9dda56b70fb7a285580bec46e7ae99c42eb082e
   - path: .yidam/corpus/mechanism/egress-width-bottleneck.yml
     sha256: 1673cf108c49b7857b7e467216487241862b5114f13e3e167cf74c49aa9bdf1d
   - path: .yidam/corpus/model/nist-tn-1839-stair-exit-flow-correlation.yml
     sha256: 91199d80f406e3cfef36af949509f53a9e01273137836f0f2d1290844e520da2
   - path: .yidam/corpus/scenario/older-day-centre-group-leaving-by-one-door.yml
-    sha256: 8546e6901ea38e02cf490177aa15efcfee212d4bd7bd75c5872df88fa9451973
+    sha256: a05bce3ac68575eb1c60d0db1e8e29828bcae79fa9bb1030a060b28425b19604
   - path: .yidam/corpus/scenario/station-platform-evacuation.yml
     sha256: 99b8c52821c8ba79b0ae86124a4020e3486a3d9a421e03365ef8322014907395
-  resolved_graph_sha256: fa786b830cd3dca3e972007a06135f5e58770fe5f555360589a9ec78970b7b1d
+  resolved_graph_sha256: 4832cf55197adaf529eda7ab42c834d252e7b052d6cfab34f9263167d9a4ba23
 writes:
 - .yidam/computed/egress-time.yml
 outputs:
