@@ -32,7 +32,27 @@ description: |
   road, "the absence of traffic signs" saying it is not restricted is "evidence that the road
   is a restricted road" (s.85(5)). [verified] So 20 mph needs no repeater, and 30 mph does.
   [inference] How many lit roads each Welsh authority has returned to 30 mph was not counted.
-  [open] The guidance cites no study for its 100 m and 20-properties thresholds. [verified]
+  [open] The police records give a stand-in: the share of casualties on 20 and 30 mph roads
+  whose road was coded 30 mph after the change. Across Wales it was 30.9% from October 2023 to
+  March 2024 and 23.7% from October to December 2025, falling rather than rising. [verified]
+  By authority over the two years after, it ran from 8.8% in Denbighshire to 42.7% in Swansea
+  and 40.6% in Carmarthenshire. [verified] Source:
+  [STATS19, Welsh roads kept at 30](../../catalog/dft-stats19-2021-2025-wales-roads-kept-at-30.md).
+  So by the end of 2025 the roads returned to 30 mph carried no growing share of casualties.
+  [inference] Part of the early share may be officers still coding the old limit. [inference]
+  It is a count of where people were hurt, not of road length, so the kilometres returned are
+  still [open].
+  **Fewer roads at 20, smaller fall.** Across the 22 authorities, casualties on 20 and 30 mph
+  roads fell less where more of them were on roads kept at 30. Each 10 points of that share
+  went with a 0.117 smaller fall in log terms (0.025–0.210), about 12%, in a weighted
+  regression set before running. [verified] Source: same. Holding the change on the
+  authority's 40 mph-and-over roads, it was 0.069 (0.003–0.134). [verified] The fitted fall at
+  no roads kept at 30 is to 0.57 of the before level. [verified] Taking the share from the
+  second year and the casualties from the first gave 0.083 (0.027–0.140). The reverse split
+  gave 0.038 (−0.084 to 0.160), on a first-year share likely muddied by coding lag. [verified]
+  [inference] That is a dose–response on 22 authorities. It fits the fall being caused by the
+  lower limit, though authorities that kept more roads at 30 may differ in other ways.
+  [inference] The guidance cites no study for its 100 m and 20-properties thresholds. [verified]
   Source: guidance entry, Defects.
   The rule took hold in the police records. Casualties in Wales on 30 mph roads fell from
   2,102 in 2022 to 484 in 2024, and those on 20 mph roads rose from 239 to 1,305. [verified]
@@ -56,6 +76,8 @@ links:
   - target: ../../catalog/dft-stats19-2021-2025-wales-england-casualties.md
     relationship: cites
   - target: ../../catalog/rtra-1984-ss81-85-restricted-roads.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2021-2025-wales-roads-kept-at-30.md
     relationship: cites
   - target: ../../catalog/welsh-government-30mph-restricted-roads-guidance-2024.md
     relationship: cites
