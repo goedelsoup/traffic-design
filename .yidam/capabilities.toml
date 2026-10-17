@@ -9,11 +9,25 @@
 
 # ── connectors ────────────────────────────────────────────────────────────────
 
-# CMF records from the FHWA Clearinghouse → candidate finding nodes, jurisdiction-tagged.
+# FHWA CMF Clearinghouse → the CMFs and standard errors the corpus's findings state, checked
+# against the records their studies gave the Clearinghouse, with each record's star rating and
+# method coding, and the database counted by jurisdiction. Offline against the committed
+# fixture, every record of the Clearinghouse's CSV download projected to the columns read, with
+# the full file's sha256 in source.json; `--fetch` downloads it again, by hand. A calculator for
+# the reason ped-dynamics-archive is. Built in .yidam/decisions/cmf-clearinghouse.yml.
 [capability.cmf-clearinghouse]
-kind   = "connector"
-reads  = ["crates/cmf-clearinghouse/**"]
-writes = [".yidam/corpus/finding/**"]
+kind   = "calculator"
+run    = ["python3", ".yidam/capabilities/cmf-clearinghouse.py"]
+reads  = [
+  ".yidam/capabilities/cmf-clearinghouse.py",
+  ".yidam/capabilities/fixtures/cmf-clearinghouse/**",
+  ".yidam/corpus/finding/fayish-gross-2010-lpi-crash-reduction.yml",
+  ".yidam/corpus/finding/hrt-18-044-lpi-crash-reduction.yml",
+  ".yidam/corpus/finding/nchrp-841-*.yml",
+  ".yidam/corpus/finding/nchrp-1043-*.yml",
+  ".yidam/corpus/jurisdiction/united-states.yml",
+]
+writes = [".yidam/computed/cmf-clearinghouse.yml"]
 verb   = "extract"
 
 # Jülich Pedestrian Dynamics Data Archive → specific flow per run, recomputed from the 2005
