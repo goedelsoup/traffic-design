@@ -5,10 +5,10 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/impact-speed.py
-input_state: 2d8422f7d89c49c3328d0e619ba78cf67bf031cff4f6959af59cec887ceeb023
+input_state: 20418de6caf3cbdcdebb9a5c58e2139a6167c03b77f4dc617cb15751482c70df
 input:
-  commit: fd54906a3cf8ae094dc318394be421da87ae8965
-  manifest_sha256: 08eafab622504b2614abaa0385e160dbca888049bb58b5bfac64aa472d176772
+  commit: ba737924cd6af19e04697cf4bd3f0c0fc118dfa0
+  manifest_sha256: 7afd7d599338cac2ec0b92b45e10448113a5e0905d944962f76161642db22070
   config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
   reads:
   - .yidam/capabilities/impact-speed.py
