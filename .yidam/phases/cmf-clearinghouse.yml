@@ -1,0 +1,9 @@
+format_version: 1
+phase: cmf-clearinghouse
+type: Investigation
+input:
+  commit: 3ae8341b7cc8f36454d364645986057b161f785e
+  manifest_sha256: 08eafab622504b2614abaa0385e160dbca888049bb58b5bfac64aa472d176772
+  config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
+  kuten: inquiry
+  kuten_revision: 2
