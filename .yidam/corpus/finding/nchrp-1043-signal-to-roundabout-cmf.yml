@@ -16,18 +16,27 @@ description: |
   [verified]
   Every injury CMF is between 0.22 and 0.45. All-crash CMFs reach 1 or more in urban and
   three-leg conversions. In those settings the roundabout trades severity for frequency: about
-  as many crashes, or more, but far fewer injuries. [inference] The CMFs are reported second
-  hand. The underlying studies, and the standard errors the guide says every CMF carries, were
-  not read. [verified]
+  as many crashes, or more, but far fewer injuries. [inference]
+  Each value matches its record in the FHWA CMF Clearinghouse, which gives the standard errors
+  the guide leaves out. [verified] Source: [the CMF Clearinghouse records](../../catalog/fhwa-cmf-clearinghouse-2026-09.md), checked in [the cmf-clearinghouse table](../../computed/cmf-clearinghouse.yml).
+  - The HSM rows are study 53, NCHRP Report 572 (2007): 0.52 (SE 0.05), 0.22 (0.06), urban 0.99
+    (0.12) and 0.40 (0.12), two-lane suburban 0.33 (0.04). They carry 2 or 3 stars.
+  - The Gross et al. rows are study 286 (2012), from ten US states. Urban all crashes is 1.15
+    (0.09), three-approach 1.07 (0.16). They carry 3 or 4 stars.
+  - Both are coded before–after with Empirical Bayes.
+  [verified] Every injury CMF is at least three standard errors below 1. The urban and
+  three-approach all-crash CMFs are within two of it. [inference] So the fall in injuries is
+  established, and the frequency side of the trade is no change rather than a measured rise.
+  [inference]
 properties:
   method: before-after
   effect_value: 0.22
   effect_unit: crash modification factor, injury crashes, all settings (HSM row)
   conditions: |
     US conversions of signalized intersections to single- or two-lane roundabouts, as reported
-    from the HSM, Part D, and Gross, Persaud and Lyon (FHWA-SA-10-032). [verified] The method
-    is set to before-after because a CMF for a conversion is normally estimated that way; the
-    guide does not describe the study designs. [inference]
+    from the HSM, Part D, and Gross, Persaud and Lyon (FHWA-SA-10-032). [verified] The guide
+    does not describe the study designs. The Clearinghouse codes every one of these records as
+    a before–after study with Empirical Bayes. [verified]
   standing: verified
 links:
   - target: ../mechanism/roundabout-geometric-speed-control.yml
@@ -42,6 +51,8 @@ links:
     relationship: observed-in
     claim_tag: inference
   - target: ../../catalog/nchrp-1043.md
+    relationship: cites
+  - target: ../../catalog/fhwa-cmf-clearinghouse-2026-09.md
     relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of

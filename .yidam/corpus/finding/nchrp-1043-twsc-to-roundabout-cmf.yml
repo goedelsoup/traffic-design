@@ -16,15 +16,26 @@ description: |
   also says rural sites, all single-lane, gained more than urban and suburban ones. [verified]
   The larger single-lane benefit is consistent with entry speed. Multilane entries are
   designed for 30 mph rather than 25, and a two-lane entry adds lane-change conflicts. [inference]
+  The Clearinghouse records, all from NCHRP Report 572 and coded before–after with Empirical
+  Bayes, give the standard errors. [verified] Source: [the CMF Clearinghouse records](../../catalog/fhwa-cmf-clearinghouse-2026-09.md), checked in [the cmf-clearinghouse table](../../computed/cmf-clearinghouse.yml).
+  - All settings: 0.56 (SE 0.04) and 0.18 (0.03).
+  - Suburban: single-lane 0.22 (0.06), two-lane 0.81 (0.09).
+  - Urban: single-lane 0.61 (0.10), two-lane 0.88 (0.17), which carries 2 stars and is in
+    italics in the HSM.
+  The other rows carry 3 stars. [verified] In suburban settings, the single-lane advantage is
+  more than five combined standard errors. In urban settings it is under 1.5, so it is not
+  established there. [inference] The HSM also has urban and suburban rows for single- or
+  two-lane roundabouts, which the guide omits: urban 0.71 (0.09) and 0.19 (0.08), suburban
+  0.68 (0.07) and 0.29 (0.08). [verified]
 properties:
   method: before-after
   effect_value: 0.18
   effect_unit: crash modification factor, injury crashes, all settings (HSM row)
   conditions: |
     US conversions of two-way stop-controlled intersections to single- or two-lane
-    roundabouts, as reported from the HSM, Part D. [verified] The method is set to
-    before-after because a conversion CMF is normally estimated that way; the guide does not
-    describe the study designs. [inference]
+    roundabouts, as reported from the HSM, Part D. [verified] The guide does not describe the
+    study designs. The Clearinghouse codes them as before–after with Empirical Bayes.
+    [verified]
   standing: verified
 links:
   - target: ../mechanism/roundabout-geometric-speed-control.yml
@@ -42,6 +53,8 @@ links:
     relationship: observed-in
     claim_tag: inference
   - target: ../../catalog/nchrp-1043.md
+    relationship: cites
+  - target: ../../catalog/fhwa-cmf-clearinghouse-2026-09.md
     relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of

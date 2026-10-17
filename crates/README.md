@@ -33,9 +33,7 @@ The capability column is read from `.yidam/capabilities.toml` and is an em dash 
 nothing declares the crate — a directory holding a Cargo manifest is a scaffold until
 something can invoke it, and this column is what tells the two apart.
 -->
-| Crate | Capability | Description |
-|---|---|---|
-| [cmf-clearinghouse](cmf-clearinghouse/) | — | Connector stub: FHWA Crash Modification Factors Clearinghouse (cmfclearinghouse.fhwa.dot.gov) |
+_No crates yet._
 <!-- /REGEN -->
 
 ## Index status

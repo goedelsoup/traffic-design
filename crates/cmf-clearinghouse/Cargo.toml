@@ -1,8 +1,0 @@
-[package]
-name = "cmf-clearinghouse"
-version = "0.0.0"
-edition = "2021"
-publish = false
-description = "Connector stub: FHWA Crash Modification Factors Clearinghouse (cmfclearinghouse.fhwa.dot.gov)"
-
-[dependencies]

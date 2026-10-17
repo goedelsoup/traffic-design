@@ -15,8 +15,10 @@ description: |
   all-way stops there were 17 injury crashes after conversion, against 12.6 expected without
   it: an index of 1.282 (standard error 0.406), against 1.033 (0.146) for all crashes.
   [verified] Source: [NCHRP Report 572](../../catalog/nchrp-572.md) Table 28, p. 33. Its
-  all-crash index rounds to the HSM's 1.03, which suggests this is the HSM's source.
-  [inference] The injury estimate spans roughly 0.5 to 2.1, so neither a fall nor a rise of
+  all-crash index rounds to the HSM's 1.03. The Clearinghouse record of the HSM value (crfid
+  242) names NCHRP Report 572 as its study, with standard error 0.15, or 0.18 as the HSM adjusts
+  it. It carries 2 stars, and the HSM prints it in italics. [verified] Source: [the CMF Clearinghouse records](../../catalog/fhwa-cmf-clearinghouse-2026-09.md), checked
+  in [the cmf-clearinghouse table](../../computed/cmf-clearinghouse.yml). The injury estimate spans roughly 0.5 to 2.1, so neither a fall nor a rise of
   a quarter is ruled out. [inference] The expected counts rest on rural Minnesota models
   "due to lack of urban data". [verified] Source: Table 27, p. 32. So there is no sign that
   conversion cuts injuries, as it does from signals or two-way stops, and a rise is possible
@@ -27,9 +29,8 @@ properties:
   effect_unit: crash modification factor, all crashes, all settings (HSM row)
   conditions: |
     US conversions of all-way stop-controlled intersections to single- or two-lane
-    roundabouts, as reported from the HSM, Part D. [verified] The method is set to
-    before-after because a conversion CMF is normally estimated that way; the guide does not
-    describe the study design. [inference]
+    roundabouts, as reported from the HSM, Part D. [verified] The study is NCHRP Report 572's
+    Empirical Bayes before–after study. [verified]
   standing: verified
 links:
   - target: ../mechanism/roundabout-conflict-point-reduction.yml
@@ -46,6 +47,8 @@ links:
   - target: ../../catalog/nchrp-1043.md
     relationship: cites
   - target: ../../catalog/nchrp-572.md
+    relationship: cites
+  - target: ../../catalog/fhwa-cmf-clearinghouse-2026-09.md
     relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of

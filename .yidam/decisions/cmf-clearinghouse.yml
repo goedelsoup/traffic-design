@@ -1,0 +1,44 @@
+id: cmf-clearinghouse
+summary: The cmf-clearinghouse connector is built in Python over a committed projection of the Clearinghouse's full CSV download, declared as a calculator, and writes a computed table that checks the corpus's stated CMFs against the records; its Rust stub is removed
+context: |
+  After ped-dynamics-archive was built, `yidam doctor` still reported cmf-clearinghouse as
+  declared and unbuilt. Asked to build or withdraw it, the user chose to build it.
+  capabilities-review.yml had found only 2 findings expressed as CMFs. The corpus now holds 9:
+  four from NCHRP Research Report 841, two on leading pedestrian intervals, and three on
+  roundabout conversions from NCHRP Research Report 1043, whose values come from NCHRP Report
+  572 and Gross et al.
+  The FHWA CMF Clearinghouse publishes its whole database as one CSV, about 29 MB and 10,178
+  records, with a data dictionary (cmf_data.php, "Last Update: September 15, 2026"). Every CMF
+  the nine findings state has a record there. The stub declared Rust under crates/, reading
+  crates/**, writing .yidam/corpus/finding/**.
+decision: |
+  Built as .yidam/capabilities/cmf-clearinghouse.py, standard library only, beside the other
+  capabilities. The fixture under .yidam/capabilities/fixtures/cmf-clearinghouse/ is
+  a projection of the download: every record, with the 26 columns the checks and counts use,
+  gzipped without a timestamp, so the same download always gives the same bytes. Beside it,
+  source.json records the full file's URL, size, sha256, record count and the page's update
+  date. `--fetch` downloads the CSV again and rewrites both, for a person to commit as a
+  `refresh:`.
+  The step writes .yidam/computed/cmf-clearinghouse.yml with three parts:
+  - for each CMF and standard error a finding states, the matching record, and whether they
+    agree within the rounding of the stated figure;
+  - where the corpus records how a study was done, whether the record's method coding agrees;
+  - counts over the whole database: records by star rating, and by jurisdiction where the
+    record names one.
+  The checks live in a table in the script. Each row names a node, a Clearinghouse crfid and
+  the stated figure. Matching a finding to a record is an author's judgement, made once and
+  committed, not a fuzzy search at run time.
+  crates/cmf-clearinghouse is removed.
+rationale: |
+  The same reasons as ped-dynamics-archive.yml. Every step here is Python, there is no Rust
+  workspace, and `yidam run` invokes no connector, so the step reads only committed files.
+  Writing finding nodes would author claims nobody reviewed. A table a node can cite keeps the
+  claim with its author.
+  The full 29 MB CSV is not committed. Most of its bytes are free text and the rating inputs,
+  which no check reads. The projection keeps every record, so counts over the whole database
+  still come from committed data, and the full file's hash says which download it was taken
+  from.
+  The stub's purpose was jurisdiction tagging: "The registry is US-weighted, so the
+  jurisdiction tag is not optional." The country field is free text: USA, U.S.A., United States,
+  blank, \N, or a state list alone. So the counts normalise it, and keep records that name no
+  jurisdiction as a separate count rather than assigning them.

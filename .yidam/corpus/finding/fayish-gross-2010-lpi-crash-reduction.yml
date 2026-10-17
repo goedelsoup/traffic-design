@@ -11,6 +11,13 @@ description: |
   comparison group's rise, at sites under different control. [inference] The authors note
   that the design cannot account for regression to the mean, and that countdown signals were
   added at two treatment sites at the same time. [verified]
+  The FHWA CMF Clearinghouse holds this study as crfid 1993. It codes the design "Before/after
+  using empirical Bayes or full Bayes", says regression to the mean was addressed, and rates it
+  4 stars. Its title reads "…Using the Empirical Bayes Method", dated 2009. [verified] Source:
+  [the CMF Clearinghouse records](../../catalog/fhwa-cmf-clearinghouse-2026-09.md), checked in [the cmf-clearinghouse table](../../computed/cmf-clearinghouse.yml). The record contradicts the published paper on both counts, and so
+  appears to describe a draft whose Empirical Bayes analysis was later abandoned. [inference]
+  A reader choosing LPI CMFs from the Clearinghouse by design or rating would take this one as
+  stronger than it is. [inference] The CMF and its standard error match the paper. [verified]
 properties:
   method: before-after
   effect_value: 0.41
@@ -32,6 +39,8 @@ links:
     relationship: observed-at
     claim_tag: inference
   - target: ../../catalog/fayish-gross-2010.md
+    relationship: cites
+  - target: ../../catalog/fhwa-cmf-clearinghouse-2026-09.md
     relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of
