@@ -5,9 +5,9 @@ verb: extract
 run:
 - python3
 - .yidam/capabilities/cmf-clearinghouse.py
-input_state: 5a3b4867aa22b76accb6777cbf8df24cca51f4892bfa2f1d15318b5299cbfe80
+input_state: 211d8db7180572f5b0592deb01e22bb68de88acec5b14c83c74ded840e017d7f
 input:
-  commit: b7028e895adea880da427317614627ca60caa6b9
+  commit: 01ef92ac5594606e538c9b588e85f625a4938ecc
   manifest_sha256: 7afd7d599338cac2ec0b92b45e10448113a5e0905d944962f76161642db22070
   config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
   reads:
@@ -26,15 +26,15 @@ input:
   - path: .yidam/capabilities/fixtures/cmf-clearinghouse/source.json
     sha256: c28284609b6793d223c56448641ad933cc2f181301b2ad893df6e062113a7646
   - path: .yidam/corpus/finding/fayish-gross-2010-lpi-crash-reduction.yml
-    sha256: dce7dd098b0a62a2fa10866592eae05e600930097657908f02364bf0f5db065d
+    sha256: f65084f322b800354f1f0bb564325be3b20e5f509624b0763f88a14e2f521c34
   - path: .yidam/corpus/finding/hrt-18-044-lpi-crash-reduction.yml
     sha256: 51b76d21710164ff6266202cf48910b22945033c6a3cd4caec94eeaa40a9ebd2
   - path: .yidam/corpus/finding/nchrp-1043-awsc-to-roundabout-cmf.yml
-    sha256: 6024af54fd31245c759aa35f337c8f84cf9c2b4d9ab6ff90d5496a934b75a3ab
+    sha256: de5a762c6c7148bd3b63b52e8e25dce38d93b7c7a3f757f114d8391795ec632a
   - path: .yidam/corpus/finding/nchrp-1043-signal-to-roundabout-cmf.yml
-    sha256: 8f8c6d5c8cd914d632217c040e7b4d2b2b257c61cb6fde2e9b5ddaed6421c177
+    sha256: e88879a944fea93127bcb2d11b3a95ac529167b174d84bb29d6e10994560605b
   - path: .yidam/corpus/finding/nchrp-1043-twsc-to-roundabout-cmf.yml
-    sha256: c0fea66e4df9cd1f7641949ebb3dd30d87fa93ba17b467ad0eb82478cec97d1f
+    sha256: 90aca6c5d77ea5cb1b6320af411be4563f6424ac1a94a10d941b3d9bfaa17776
   - path: .yidam/corpus/finding/nchrp-841-advance-yield-line-crashes.yml
     sha256: 2e9b69e1face5412b031e3277d7830300ce4373f1d22b5aab52ef06e9b82b3cb
   - path: .yidam/corpus/finding/nchrp-841-phb-pedestrian-crashes.yml
@@ -45,7 +45,7 @@ input:
     sha256: 030bf756dd8bab55a73af2905864e5f4e683763a1f48eea3becdf3c1985f4683
   - path: .yidam/corpus/jurisdiction/united-states.yml
     sha256: d7152ed9b97717c52f5e7a6725f5c594885cc66d4efd8b297134f100f171e146
-  resolved_graph_sha256: ca826428487a45b1975361adf1f1d1752aa4026340374f0a6cdb495b9168e1e6
+  resolved_graph_sha256: 262d9dc04e336c9022d3f0fd456aa65b603bd02f4244203090a4f6302c5f463e
 writes:
 - .yidam/computed/cmf-clearinghouse.yml
 outputs:
