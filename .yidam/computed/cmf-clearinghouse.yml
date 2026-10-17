@@ -1,0 +1,993 @@
+format_version: 1
+method:
+  connector: .yidam/capabilities/cmf-clearinghouse.py
+  source:
+    url: "https://cmfclearinghouse.fhwa.dot.gov/cmf_datacsv.php?file=cmfclearinghouse.csv"
+    dictionary: "https://cmfclearinghouse.fhwa.dot.gov/cmf_datapdf.php?file=cmfdictionary.pdf"
+    page_last_update: "September 15, 2026"
+    retrieved: "2026-10-17"
+    full_file_sha256: "e9229433bbcb06340ea4cc3693a1d3474be24a7054a5139f334c3dab644a8cd7"
+    full_file_bytes: 28850207
+    projection_sha256: "4baf01e751c4cca01738a1cd75ea4f36f995dbc5b8991e7506e85b24fa717a61"
+  rule: |
+    Each check names a corpus node, the Clearinghouse record (crfid) its study gave, and
+    the CMF the node states. The record's CMF is accModFactor; its standard error is
+    unAdjStanErrorCrf, given in percent and divided by 100 here, with the HSM-adjusted one
+    beside it where the record has one. A CMF agrees when it is within half a unit of the
+    stated figure's last decimal; a standard error agrees within the coarser of the two
+    roundings. A method check agrees unless the record's method coding names a method
+    the node records the study as not using. Jurisdiction normalises the free-text
+    country field; a record with no country but a list of two-letter state codes counts as
+    United States, and one with neither as not stated.
+signals:
+  - node: finding/fayish-gross-2010-lpi-crash-reduction
+    cmf_checks: 1
+    cmf_checks_agreeing: 1
+    cmf_se_checks: 1
+    cmf_se_checks_agreeing: 1
+    cmf_method_coding_agrees: false
+    cmf_star_rating_min: 4
+    cmf_star_rating_max: 4
+  - node: finding/hrt-18-044-lpi-crash-reduction
+    cmf_checks: 4
+    cmf_checks_agreeing: 4
+    cmf_se_checks: 4
+    cmf_se_checks_agreeing: 4
+    cmf_star_rating_min: 3
+    cmf_star_rating_max: 5
+  - node: finding/nchrp-1043-awsc-to-roundabout-cmf
+    cmf_checks: 1
+    cmf_checks_agreeing: 1
+    cmf_se_checks: 1
+    cmf_se_checks_agreeing: 1
+    cmf_star_rating_min: 2
+    cmf_star_rating_max: 2
+  - node: finding/nchrp-1043-signal-to-roundabout-cmf
+    cmf_checks: 17
+    cmf_checks_agreeing: 17
+    cmf_star_rating_min: 2
+    cmf_star_rating_max: 4
+  - node: finding/nchrp-1043-twsc-to-roundabout-cmf
+    cmf_checks: 11
+    cmf_checks_agreeing: 11
+    cmf_star_rating_min: 2
+    cmf_star_rating_max: 3
+  - node: finding/nchrp-841-advance-yield-line-crashes
+    cmf_checks: 1
+    cmf_checks_agreeing: 1
+    cmf_se_checks: 1
+    cmf_se_checks_agreeing: 1
+    cmf_star_rating_min: 3
+    cmf_star_rating_max: 3
+  - node: finding/nchrp-841-phb-pedestrian-crashes
+    cmf_checks: 3
+    cmf_checks_agreeing: 3
+    cmf_star_rating_min: 3
+    cmf_star_rating_max: 4
+  - node: finding/nchrp-841-refuge-island-crashes
+    cmf_checks: 1
+    cmf_checks_agreeing: 1
+    cmf_se_checks: 1
+    cmf_se_checks_agreeing: 1
+    cmf_star_rating_min: 4
+    cmf_star_rating_max: 4
+  - node: finding/nchrp-841-rrfb-pedestrian-crashes
+    cmf_checks: 1
+    cmf_checks_agreeing: 1
+    cmf_se_checks: 1
+    cmf_se_checks_agreeing: 1
+    cmf_star_rating_min: 3
+    cmf_star_rating_max: 3
+  - node: jurisdiction/united-states
+    cmf_records_jurisdiction_named: 8182
+    cmf_records_united_states: 7121
+    cmf_us_share_of_named: 0.87
+database:
+  records: 10178
+  by_star_rating:
+    "-4": 112
+    "-3": 148
+    "-2": 983
+    "1": 746
+    "2": 1739
+    "3": 3299
+    "4": 2539
+    "5": 612
+  by_jurisdiction:
+    "United States (country field)": 4242
+    "United States (state field only)": 2879
+    "not stated": 1996
+    "Canada": 261
+    "Denmark": 199
+    "Australia": 121
+    "Belgium": 75
+    "Italy": 73
+    "Netherlands": 46
+    "South Korea": 44
+    "Norway": 41
+    "United Kingdom": 34
+    "Israel": 32
+    "China": 27
+    "India": 24
+    "United States with another country": 19
+    "New Zealand": 14
+    "Singapore": 14
+    "Uganda": 10
+    "United Arab Emirates": 10
+    "other, under 10 records each": 17
+checks:
+  - node: "finding/fayish-gross-2010-lpi-crash-reduction"
+    crfid: 1993
+    claim: "LPI, pedestrian–vehicle crashes"
+    stated: 0.41
+    record_cmf: 0.413
+    tolerance: 0.005
+    agrees: true
+    record_se: 0.064
+    stated_se: 0.064
+    se_agrees: true
+    star_rating: 4
+    method: "Before/after using empirical Bayes or full Bayes"
+    record: "Modify signal phasing (implement a leading pedestrian interval) | Vehicle/pedestrian | All | Urban"
+  - node: "finding/hrt-18-044-lpi-crash-reduction"
+    crfid: 9918
+    claim: "LPI, vehicle–pedestrian crashes, all three cities"
+    stated: 0.87
+    record_cmf: 0.87
+    tolerance: 0.005
+    agrees: true
+    record_se: 0.05
+    stated_se: 0.05
+    se_agrees: true
+    star_rating: 5
+    method: "Before/after using empirical Bayes or full Bayes"
+    record: "Modify signal phasing (implement a leading pedestrian interval) | Vehicle/pedestrian | All | Urban and suburban"
+  - node: "finding/hrt-18-044-lpi-crash-reduction"
+    crfid: 9903
+    claim: "LPI, Chicago"
+    stated: 0.81
+    record_cmf: 0.81
+    tolerance: 0.005
+    agrees: true
+    record_se: 0.07
+    stated_se: 0.07
+    se_agrees: true
+    star_rating: 5
+    method: "Before/after using empirical Bayes or full Bayes"
+    record: "Modify signal phasing (implement a leading pedestrian interval) | Vehicle/pedestrian | All | Urban and suburban"
+  - node: "finding/hrt-18-044-lpi-crash-reduction"
+    crfid: 9912
+    claim: "LPI, New York City"
+    stated: 0.91
+    record_cmf: 0.91
+    tolerance: 0.005
+    agrees: true
+    record_se: 0.062
+    stated_se: 0.062
+    se_agrees: true
+    star_rating: 4
+    method: "Before/after using empirical Bayes or full Bayes"
+    record: "Modify signal phasing (implement a leading pedestrian interval) | Vehicle/pedestrian | All | Urban and suburban"
+  - node: "finding/hrt-18-044-lpi-crash-reduction"
+    crfid: 9915
+    claim: "LPI, Charlotte"
+    stated: 0.54
+    record_cmf: 0.54
+    tolerance: 0.005
+    agrees: true
+    record_se: 0.38
+    stated_se: 0.38
+    se_agrees: true
+    star_rating: 3
+    method: "Before/after using empirical Bayes or full Bayes"
+    record: "Modify signal phasing (implement a leading pedestrian interval) | Vehicle/pedestrian | All | Urban and suburban"
+  - node: "finding/nchrp-841-advance-yield-line-crashes"
+    crfid: 9017
+    claim: "advance YIELD or STOP markings, pedestrian crashes, recommended"
+    stated: 0.75
+    record_cmf: 0.75
+    tolerance: 0.0005
+    agrees: true
+    record_se: 0.23
+    stated_se: 0.23
+    se_agrees: true
+    star_rating: 3
+    method: "Meta-analysis"
+    record: "Install advanced yield or stop markings and signs | Vehicle/pedestrian | All | Urban and suburban"
+  - node: "finding/nchrp-841-phb-pedestrian-crashes"
+    crfid: 9020
+    claim: "PHB alone, pedestrian crashes, recommended"
+    stated: 0.453
+    record_cmf: 0.453
+    tolerance: 0.0005
+    agrees: true
+    record_se: 0.167
+    star_rating: 3
+    method: "Regression cross-section"
+    record: "Install a pedestrian hybrid beacon (PHB or HAWK) | Vehicle/pedestrian | All | Urban and suburban"
+  - node: "finding/nchrp-841-phb-pedestrian-crashes"
+    crfid: 9022
+    claim: "PHB with advance markings, total crashes"
+    stated: 0.82
+    record_cmf: 0.82
+    tolerance: 0.0005
+    agrees: true
+    record_se: 0.078
+    star_rating: 4
+    method: "Before/after using empirical Bayes or full Bayes"
+    record: "Install pedestrian hybrid beacon (PHB or HAWK) with advanced yield or stop markings and signs | All | All | Urban and suburban"
+  - node: "finding/nchrp-841-phb-pedestrian-crashes"
+    crfid: 9023
+    claim: "PHB with advance markings, rear-end and sideswipe"
+    stated: 0.876
+    record_cmf: 0.876
+    tolerance: 0.0005
+    agrees: true
+    record_se: 0.111
+    star_rating: 3
+    method: "Before/after using empirical Bayes or full Bayes"
+    record: "Install pedestrian hybrid beacon (PHB or HAWK) with advanced yield or stop markings and signs | Rear end,Sideswipe | All | Urban and suburban"
+  - node: "finding/nchrp-841-refuge-island-crashes"
+    crfid: 8799
+    claim: "refuge island, pedestrian crashes, recommended"
+    stated: 0.685
+    record_cmf: 0.685
+    tolerance: 0.0005
+    agrees: true
+    record_se: 0.183
+    stated_se: 0.183
+    se_agrees: true
+    star_rating: 4
+    method: "Meta-analysis"
+    record: "Install raised median with or without marked crosswalk (uncontrolled) | Vehicle/pedestrian | All | Urban and suburban"
+  - node: "finding/nchrp-841-rrfb-pedestrian-crashes"
+    crfid: 9024
+    claim: "RRFB, pedestrian crashes"
+    stated: 0.526
+    record_cmf: 0.526
+    tolerance: 0.0005
+    agrees: true
+    record_se: 0.377
+    stated_se: 0.377
+    se_agrees: true
+    star_rating: 3
+    method: "Regression cross-section"
+    record: "Install rectangular rapid flashing beacon (RRFB) | Vehicle/pedestrian | All | Urban and suburban"
+  - node: "finding/nchrp-1043-signal-to-roundabout-cmf"
+    crfid: 225
+    claim: "all settings, HSM, all crashes"
+    stated: 0.52
+    record_cmf: 0.52
+    tolerance: 0.005
+    agrees: true
+    record_se: 0.05
+    record_se_hsm_adjusted: 0.06
+    star_rating: 3
+    method: "Before/after using empirical Bayes or full Bayes"
+    record: "Convert signalized intersection to modern roundabout | All | All | All"
+  - node: "finding/nchrp-1043-signal-to-roundabout-cmf"
+    crfid: 226
+    claim: "all settings, HSM, injury"
+    stated: 0.22
+    record_cmf: 0.22
+    tolerance: 0.005
+    agrees: true
+    record_se: 0.06
+    record_se_hsm_adjusted: 0.07
+    star_rating: 3
+    method: "Before/after using empirical Bayes or full Bayes"
+    record: "Convert signalized intersection to modern roundabout | All | A (serious injury),B (minor injury),C (possible injury) | All"
+  - node: "finding/nchrp-1043-signal-to-roundabout-cmf"
+    crfid: 222
+    claim: "urban, HSM, all crashes"
+    stated: 0.99
+    record_cmf: 0.99
+    tolerance: 0.005
+    agrees: true
+    record_se: 0.12
+    record_se_hsm_adjusted: 0.14
+    star_rating: 2
+    method: "Before/after using empirical Bayes or full Bayes"
+    record: "Convert signalized intersection to modern roundabout | All | All | Urban"
+  - node: "finding/nchrp-1043-signal-to-roundabout-cmf"
+    crfid: 223
+    claim: "urban, HSM, injury"
+    stated: 0.4
+    record_cmf: 0.4
+    tolerance: 0.005
+    agrees: true
+    record_se: 0.12
+    record_se_hsm_adjusted: 0.14
+    star_rating: 3
+    method: "Before/after using empirical Bayes or full Bayes"
+    record: "Convert signalized intersection to modern roundabout | All | A (serious injury),B (minor injury),C (possible injury) | Urban"
+  - node: "finding/nchrp-1043-signal-to-roundabout-cmf"
+    crfid: 224
+    claim: "two-lane, suburban, HSM, all crashes"
+    stated: 0.33
+    record_cmf: 0.33
+    tolerance: 0.005
+    agrees: true
+    record_se: 0.04
+    record_se_hsm_adjusted: 0.05
+    star_rating: 3
+    method: "Before/after using empirical Bayes or full Bayes"
+    record: "Convert signalized intersection to modern roundabout | All | All | Suburban"
+  - node: "finding/nchrp-1043-signal-to-roundabout-cmf"
+    crfid: 4184
+    claim: "all settings, Gross et al., all crashes"
+    stated: 0.79
+    record_cmf: 0.79
+    tolerance: 0.005
+    agrees: true
+    record_se: 0.05
+    star_rating: 4
+    method: "Before/after using empirical Bayes or full Bayes"
+    record: "Convert signalized intersection to modern roundabout | All | All | Urban and suburban"
+  - node: "finding/nchrp-1043-signal-to-roundabout-cmf"
+    crfid: 4185
+    claim: "all settings, Gross et al., injury"
+    stated: 0.34
+    record_cmf: 0.34
+    tolerance: 0.005
+    agrees: true
+    record_se: 0.06
+    star_rating: 4
+    method: "Before/after using empirical Bayes or full Bayes"
+    record: "Convert signalized intersection to modern roundabout | All | A (serious injury),B (minor injury),C (possible injury) | Urban and suburban"
+  - node: "finding/nchrp-1043-signal-to-roundabout-cmf"
+    crfid: 4188
+    claim: "urban, Gross et al., all crashes"
+    stated: 1.15
+    record_cmf: 1.15
+    tolerance: 0.005
+    agrees: true
+    record_se: 0.09
+    star_rating: 3
+    method: "Before/after using empirical Bayes or full Bayes"
+    record: "Convert signalized intersection to modern roundabout | All | All | Urban"
+  - node: "finding/nchrp-1043-signal-to-roundabout-cmf"
+    crfid: 4189
+    claim: "urban, Gross et al., injury"
+    stated: 0.45
+    record_cmf: 0.45
+    tolerance: 0.005
+    agrees: true
+    record_se: 0.1
+    star_rating: 3
+    method: "Before/after using empirical Bayes or full Bayes"
+    record: "Convert signalized intersection to modern roundabout | All | A (serious injury),B (minor injury),C (possible injury) | Urban"
+  - node: "finding/nchrp-1043-signal-to-roundabout-cmf"
+    crfid: 4186
+    claim: "suburban, Gross et al., all crashes"
+    stated: 0.58
+    record_cmf: 0.58
+    tolerance: 0.005
+    agrees: true
+    record_se: 0.05
+    star_rating: 4
+    method: "Before/after using empirical Bayes or full Bayes"
+    record: "Convert signalized intersection to modern roundabout | All | All | Suburban"
+  - node: "finding/nchrp-1043-signal-to-roundabout-cmf"
+    crfid: 4187
+    claim: "suburban, Gross et al., injury"
+    stated: 0.26
+    record_cmf: 0.26
+    tolerance: 0.005
+    agrees: true
+    record_se: 0.07
+    star_rating: 3
+    method: "Before/after using empirical Bayes or full Bayes"
+    record: "Convert signalized intersection to modern roundabout | All | A (serious injury),B (minor injury),C (possible injury) | Suburban"
+  - node: "finding/nchrp-1043-signal-to-roundabout-cmf"
+    crfid: 4192
+    claim: "4-approach, Gross et al., all crashes"
+    stated: 0.76
+    record_cmf: 0.76
+    tolerance: 0.005
+    agrees: true
+    record_se: 0.05
+    star_rating: 4
+    method: "Before/after using empirical Bayes or full Bayes"
+    record: "Convert signalized intersection to modern roundabout | All | All | Urban and suburban"
+  - node: "finding/nchrp-1043-signal-to-roundabout-cmf"
+    crfid: 4193
+    claim: "4-approach, Gross et al., injury"
+    stated: 0.34
+    record_cmf: 0.34
+    tolerance: 0.005
+    agrees: true
+    record_se: 0.06
+    star_rating: 3
+    method: "Before/after using empirical Bayes or full Bayes"
+    record: "Convert signalized intersection to modern roundabout | All | A (serious injury),B (minor injury),C (possible injury) | Urban and suburban"
+  - node: "finding/nchrp-1043-signal-to-roundabout-cmf"
+    crfid: 4190
+    claim: "3-approach, Gross et al., all crashes"
+    stated: 1.07
+    record_cmf: 1.07
+    tolerance: 0.005
+    agrees: true
+    record_se: 0.16
+    star_rating: 3
+    method: "Before/after using empirical Bayes or full Bayes"
+    record: "Convert signalized intersection to modern roundabout | All | All | Urban and suburban"
+  - node: "finding/nchrp-1043-signal-to-roundabout-cmf"
+    crfid: 4191
+    claim: "3-approach, Gross et al., injury"
+    stated: 0.37
+    record_cmf: 0.37
+    tolerance: 0.005
+    agrees: true
+    record_se: 0.17
+    star_rating: 3
+    method: "Before/after using empirical Bayes or full Bayes"
+    record: "Convert signalized intersection to modern roundabout | All | A (serious injury),B (minor injury),C (possible injury) | Urban and suburban"
+  - node: "finding/nchrp-1043-signal-to-roundabout-cmf"
+    crfid: 4196
+    claim: "single-lane only, Gross et al., all crashes"
+    stated: 0.74
+    record_cmf: 0.74
+    tolerance: 0.005
+    agrees: true
+    record_se: 0.09
+    star_rating: 3
+    method: "Before/after using empirical Bayes or full Bayes"
+    record: "Conversion of signalized intersection into single- or multi-lane roundabout | All | All | Urban and suburban"
+  - node: "finding/nchrp-1043-signal-to-roundabout-cmf"
+    crfid: 4197
+    claim: "single-lane only, Gross et al., injury"
+    stated: 0.45
+    record_cmf: 0.45
+    tolerance: 0.005
+    agrees: true
+    record_se: 0.12
+    star_rating: 3
+    method: "Before/after using empirical Bayes or full Bayes"
+    record: "Conversion of signalized intersection into single- or multi-lane roundabout | All | A (serious injury),B (minor injury),C (possible injury) | Urban and suburban"
+  - node: "finding/nchrp-1043-twsc-to-roundabout-cmf"
+    crfid: 227
+    claim: "single- or two-lane, all settings, all crashes"
+    stated: 0.56
+    record_cmf: 0.56
+    tolerance: 0.005
+    agrees: true
+    record_se: 0.04
+    record_se_hsm_adjusted: 0.05
+    star_rating: 3
+    method: "Before/after using empirical Bayes or full Bayes"
+    record: "Convert intersection with minor-road stop control to modern roundabout | All | All | All"
+  - node: "finding/nchrp-1043-twsc-to-roundabout-cmf"
+    crfid: 228
+    claim: "single- or two-lane, all settings, injury"
+    stated: 0.18
+    record_cmf: 0.18
+    tolerance: 0.005
+    agrees: true
+    record_se: 0.03
+    record_se_hsm_adjusted: 0.04
+    star_rating: 3
+    method: "Before/after using empirical Bayes or full Bayes"
+    record: "Convert intersection with minor-road stop control to modern roundabout | All | A (serious injury),B (minor injury),C (possible injury) | All"
+  - node: "finding/nchrp-1043-twsc-to-roundabout-cmf"
+    crfid: 229
+    claim: "single-lane, rural, all crashes"
+    stated: 0.29
+    record_cmf: 0.29
+    tolerance: 0.005
+    agrees: true
+    record_se: 0.04
+    record_se_hsm_adjusted: 0.05
+    star_rating: 3
+    method: "Before/after using empirical Bayes or full Bayes"
+    record: "Convert intersection with minor-road stop control to modern roundabout | All | All | Rural"
+  - node: "finding/nchrp-1043-twsc-to-roundabout-cmf"
+    crfid: 230
+    claim: "single-lane, rural, injury"
+    stated: 0.13
+    record_cmf: 0.13
+    tolerance: 0.005
+    agrees: true
+    record_se: 0.03
+    record_se_hsm_adjusted: 0.04
+    star_rating: 3
+    method: "Before/after using empirical Bayes or full Bayes"
+    record: "Convert intersection with minor-road stop control to modern roundabout | All | A (serious injury),B (minor injury),C (possible injury) | Rural"
+  - node: "finding/nchrp-1043-twsc-to-roundabout-cmf"
+    crfid: 238
+    claim: "single-lane, suburban, all crashes"
+    stated: 0.22
+    record_cmf: 0.22
+    tolerance: 0.005
+    agrees: true
+    record_se: 0.06
+    record_se_hsm_adjusted: 0.07
+    star_rating: 3
+    method: "Before/after using empirical Bayes or full Bayes"
+    record: "Convert intersection with minor-road stop control to modern roundabout | All | All | Suburban"
+  - node: "finding/nchrp-1043-twsc-to-roundabout-cmf"
+    crfid: 239
+    claim: "single-lane, suburban, injury"
+    stated: 0.22
+    record_cmf: 0.22
+    tolerance: 0.005
+    agrees: true
+    record_se: 0.1
+    record_se_hsm_adjusted: 0.12
+    star_rating: 3
+    method: "Before/after using empirical Bayes or full Bayes"
+    record: "Convert intersection with minor-road stop control to modern roundabout | All | A (serious injury),B (minor injury),C (possible injury) | Suburban"
+  - node: "finding/nchrp-1043-twsc-to-roundabout-cmf"
+    crfid: 233
+    claim: "single-lane, urban, all crashes"
+    stated: 0.61
+    record_cmf: 0.61
+    tolerance: 0.005
+    agrees: true
+    record_se: 0.1
+    record_se_hsm_adjusted: 0.12
+    star_rating: 3
+    method: "Before/after using empirical Bayes or full Bayes"
+    record: "Convert intersection with minor-road stop control to modern roundabout | All | All | Urban"
+  - node: "finding/nchrp-1043-twsc-to-roundabout-cmf"
+    crfid: 234
+    claim: "single-lane, urban, injury"
+    stated: 0.22
+    record_cmf: 0.22
+    tolerance: 0.005
+    agrees: true
+    record_se: 0.1
+    record_se_hsm_adjusted: 0.12
+    star_rating: 3
+    method: "Before/after using empirical Bayes or full Bayes"
+    record: "Convert intersection with minor-road stop control to modern roundabout | All | A (serious injury),B (minor injury),C (possible injury) | Urban"
+  - node: "finding/nchrp-1043-twsc-to-roundabout-cmf"
+    crfid: 240
+    claim: "two-lane, suburban, all crashes"
+    stated: 0.81
+    record_cmf: 0.81
+    tolerance: 0.005
+    agrees: true
+    record_se: 0.09
+    record_se_hsm_adjusted: 0.11
+    star_rating: 3
+    method: "Before/after using empirical Bayes or full Bayes"
+    record: "Convert intersection with minor-road stop control to modern roundabout | All | All | Suburban"
+  - node: "finding/nchrp-1043-twsc-to-roundabout-cmf"
+    crfid: 241
+    claim: "two-lane, suburban, injury"
+    stated: 0.32
+    record_cmf: 0.32
+    tolerance: 0.005
+    agrees: true
+    record_se: 0.12
+    record_se_hsm_adjusted: 0.14
+    star_rating: 3
+    method: "Before/after using empirical Bayes or full Bayes"
+    record: "Convert intersection with minor-road stop control to modern roundabout | All | A (serious injury),B (minor injury),C (possible injury) | Suburban"
+  - node: "finding/nchrp-1043-twsc-to-roundabout-cmf"
+    crfid: 235
+    claim: "two-lane, urban, all crashes"
+    stated: 0.88
+    record_cmf: 0.88
+    tolerance: 0.005
+    agrees: true
+    record_se: 0.17
+    record_se_hsm_adjusted: 0.21
+    star_rating: 2
+    method: "Before/after using empirical Bayes or full Bayes"
+    record: "Convert intersection with minor-road stop control to modern roundabout | All | All | Urban"
+  - node: "finding/nchrp-1043-awsc-to-roundabout-cmf"
+    crfid: 242
+    claim: "all settings, all crashes (NCHRP 572 index and SE)"
+    stated: 1.03
+    record_cmf: 1.03
+    tolerance: 0.005
+    agrees: true
+    record_se: 0.15
+    record_se_hsm_adjusted: 0.18
+    stated_se: 0.146
+    se_agrees: true
+    star_rating: 2
+    method: "Before/after using empirical Bayes or full Bayes"
+    record: "Convert all-way, stop-controlled intersection to roundabout | All | All | All"
+method_checks:
+  - node: "finding/fayish-gross-2010-lpi-crash-reduction"
+    crfid: 1993
+    stated_method: "before–after with comparison groups; EB attempted but no SPF calibrated, and the comparison group cannot account for regression to the mean"
+    record_method: "Before/after using empirical Bayes or full Bayes"
+    record_rtm_addressed: "yes"
+    record_title: "Safety Effectiveness of Leading Pedestrian Intervals Using the Empirical Bayes Method"
+    star_rating: 4
+    agrees: false
+unchecked_records_from_cited_studies:
+  - crfid: 4194
+    studyid: 286
+    countermeasure: "Conversion of signalized intersection into single- or multi-lane roundabout"
+    cmf: 0.81
+    se: 0.06
+    star_rating: 4
+    crash_type: "All"
+    severity: "All"
+    area: "Urban and suburban"
+    where: "CO,FL,IN,MD,MI,NY,NC,SC,VT,WA"
+  - crfid: 4195
+    studyid: 286
+    countermeasure: "Conversion of signalized intersection into single- or multi-lane roundabout"
+    cmf: 0.29
+    se: 0.07
+    star_rating: 3
+    crash_type: "All"
+    severity: "A (serious injury),B (minor injury),C (possible injury)"
+    area: "Urban and suburban"
+    where: "CO,FL,IN,MD,MI,NY,NC,SC,VT,WA"
+  - crfid: 8800
+    studyid: 487
+    countermeasure: "Install raised median with or without marked crosswalk (uncontrolled)"
+    cmf: 0.742
+    se: 0.071
+    star_rating: 4
+    crash_type: "All"
+    severity: "All"
+    area: "Urban and suburban"
+    where: "AZ,FL,IL,MA,NY,NC,OR,VA,WI"
+  - crfid: 9014
+    studyid: 487
+    countermeasure: "Install raised median with or without marked crosswalk (uncontrolled)"
+    cmf: 0.714
+    se: 0.082
+    star_rating: 4
+    crash_type: "All"
+    severity: "A (serious injury),B (minor injury),C (possible injury)"
+    area: "Urban and suburban"
+    where: "AZ,FL,IL,MA,NY,NC,OR,VA,WI"
+  - crfid: 9015
+    studyid: 487
+    countermeasure: "Install raised median with or without marked crosswalk (uncontrolled)"
+    cmf: 0.741
+    se: 0.093
+    star_rating: 4
+    crash_type: "Rear end,Sideswipe"
+    severity: "All"
+    area: "Urban and suburban"
+    where: "AZ,FL,IL,MA,NY,NC,OR,VA,WI"
+  - crfid: 9016
+    studyid: 487
+    countermeasure: "Install raised median with or without marked crosswalk (uncontrolled)"
+    cmf: 0.722
+    se: 0.106
+    star_rating: 4
+    crash_type: "Rear end,Sideswipe"
+    severity: "A (serious injury),B (minor injury),C (possible injury)"
+    area: "Urban and suburban"
+    where: "AZ,FL,IL,MA,NY,NC,OR,VA,WI"
+  - crfid: 9018
+    studyid: 487
+    countermeasure: "Install advanced yield or stop markings and signs"
+    cmf: 0.886
+    se: 0.065
+    star_rating: 3
+    crash_type: "All"
+    severity: "All"
+    area: "Urban and suburban"
+    where: "AZ,FL,IL,MA,NY,NC,OR,VA,WI"
+  - crfid: 9019
+    studyid: 487
+    countermeasure: "Install advanced yield or stop markings and signs"
+    cmf: 0.8
+    se: 0.076
+    star_rating: 4
+    crash_type: "Rear end,Sideswipe"
+    severity: "All"
+    area: "Urban and suburban"
+    where: "AZ,FL,IL,MA,NY,NC,OR,VA,WI"
+  - crfid: 9021
+    studyid: 487
+    countermeasure: "Install pedestrian hybrid beacon (PHB or HAWK) with advanced yield or stop markings and signs"
+    cmf: 0.432
+    se: 0.134
+    star_rating: 4
+    crash_type: "Vehicle/pedestrian"
+    severity: "All"
+    area: "Urban and suburban"
+    where: "AZ,FL,IL,MA,NY,NC,OR,VA,WI"
+  - crfid: 231
+    studyid: 53
+    countermeasure: "Convert intersection with minor-road stop control to modern roundabout"
+    cmf: 0.71
+    se: 0.09
+    star_rating: 3
+    crash_type: "All"
+    severity: "All"
+    area: "Urban"
+    where: ""
+  - crfid: 232
+    studyid: 53
+    countermeasure: "Convert intersection with minor-road stop control to modern roundabout"
+    cmf: 0.19
+    se: 0.08
+    star_rating: 3
+    crash_type: "All"
+    severity: "A (serious injury),B (minor injury),C (possible injury)"
+    area: "Urban"
+    where: ""
+  - crfid: 236
+    studyid: 53
+    countermeasure: "Convert intersection with minor-road stop control to modern roundabout"
+    cmf: 0.68
+    se: 0.07
+    star_rating: 3
+    crash_type: "All"
+    severity: "All"
+    area: "Suburban"
+    where: ""
+  - crfid: 237
+    studyid: 53
+    countermeasure: "Convert intersection with minor-road stop control to modern roundabout"
+    cmf: 0.29
+    se: 0.08
+    star_rating: 3
+    crash_type: "All"
+    severity: "A (serious injury),B (minor injury),C (possible injury)"
+    area: "Suburban"
+    where: ""
+  - crfid: 9888
+    studyid: 559
+    countermeasure: "Change permissive left-turn phasing to protected only or protected/permissive"
+    cmf: 1.136
+    se: 0.146
+    star_rating: 4
+    crash_type: "Vehicle/pedestrian"
+    severity: "All"
+    area: ""
+    where: "Chicago, IL"
+  - crfid: 9889
+    studyid: 559
+    countermeasure: "Change permissive left-turn phasing to protected only or protected/permissive"
+    cmf: 1.031
+    se: 0.04
+    star_rating: 4
+    crash_type: "Other"
+    severity: "All"
+    area: ""
+    where: "Chicago, IL"
+  - crfid: 9890
+    studyid: 559
+    countermeasure: "Change permissive left-turn phasing to protected only or protected/permissive"
+    cmf: 0.89
+    se: 0.079
+    star_rating: 4
+    crash_type: "Other"
+    severity: "K (fatal),A (serious injury),B (minor injury),C (possible injury)"
+    area: ""
+    where: "Chicago, IL"
+  - crfid: 9891
+    studyid: 559
+    countermeasure: "Change permissive left-turn phasing to protected only or protected/permissive"
+    cmf: 0.718
+    se: 0.196
+    star_rating: 4
+    crash_type: "Vehicle/pedestrian"
+    severity: "All"
+    area: ""
+    where: "New York City, NY"
+  - crfid: 9892
+    studyid: 559
+    countermeasure: "Change permissive left-turn phasing to protected only or protected/permissive"
+    cmf: 0.672
+    se: 0.11
+    star_rating: 5
+    crash_type: "Other"
+    severity: "All"
+    area: ""
+    where: "New York City, NY"
+  - crfid: 9893
+    studyid: 559
+    countermeasure: "Change permissive left-turn phasing to protected only or protected/permissive"
+    cmf: 0.788
+    se: 0.153
+    star_rating: 4
+    crash_type: "Other"
+    severity: "K (fatal),A (serious injury),B (minor injury),C (possible injury)"
+    area: ""
+    where: "New York City, NY"
+  - crfid: 9894
+    studyid: 559
+    countermeasure: "Change permissive left-turn phasing to protected only or protected/permissive"
+    cmf: 1.106
+    se: 0.061
+    star_rating: 5
+    crash_type: "Vehicle/pedestrian"
+    severity: "All"
+    area: ""
+    where: "Toronto, notusa"
+  - crfid: 9895
+    studyid: 559
+    countermeasure: "Change permissive left-turn phasing to protected only or protected/permissive"
+    cmf: 1.025
+    se: 0.011
+    star_rating: 5
+    crash_type: "Other"
+    severity: "All"
+    area: ""
+    where: "Toronto, notusa"
+  - crfid: 9896
+    studyid: 559
+    countermeasure: "Change permissive left-turn phasing to protected only or protected/permissive"
+    cmf: 0.951
+    se: 0.02
+    star_rating: 5
+    crash_type: "Other"
+    severity: "K (fatal),A (serious injury),B (minor injury),C (possible injury)"
+    area: ""
+    where: "Toronto, notusa"
+  - crfid: 9897
+    studyid: 559
+    countermeasure: "Change permissive left-turn phasing to protected only or protected/permissive"
+    cmf: 1.091
+    se: 0.066
+    star_rating: 4
+    crash_type: "Vehicle/pedestrian"
+    severity: "All"
+    area: ""
+    where: "Chicago, New York City, Toronto, notusa,IL,NY"
+  - crfid: 9898
+    studyid: 559
+    countermeasure: "Change permissive left-turn phasing to protected only or protected/permissive"
+    cmf: 1.023
+    se: 0.016
+    star_rating: 4
+    crash_type: "Other"
+    severity: "All"
+    area: ""
+    where: "Chicago, New York City, Toronto, notusa,IL,NY"
+  - crfid: 9899
+    studyid: 559
+    countermeasure: "Change permissive left-turn phasing to protected only or protected/permissive"
+    cmf: 0.942
+    se: 0.028
+    star_rating: 5
+    crash_type: "Other"
+    severity: "K (fatal),A (serious injury),B (minor injury),C (possible injury)"
+    area: ""
+    where: "Chicago, New York City, Toronto, notusa,IL,NY"
+  - crfid: 9901
+    studyid: 559
+    countermeasure: "Modify signal phasing (implement a leading pedestrian interval)"
+    cmf: 0.9
+    se: 0.027
+    star_rating: 5
+    crash_type: "All"
+    severity: "All"
+    area: "Urban and suburban"
+    where: "Chicago, IL"
+  - crfid: 9902
+    studyid: 559
+    countermeasure: "Modify signal phasing (implement a leading pedestrian interval)"
+    cmf: 0.83
+    se: 0.046
+    star_rating: 5
+    crash_type: "All"
+    severity: "K (fatal),A (serious injury),B (minor injury),C (possible injury)"
+    area: "Urban and suburban"
+    where: "Chicago, IL"
+  - crfid: 9904
+    studyid: 559
+    countermeasure: "Modify signal phasing (implement a leading pedestrian interval)"
+    cmf: 0.9
+    se: 0.03
+    star_rating: 5
+    crash_type: "All"
+    severity: "All"
+    area: "Urban and suburban"
+    where: "Chicago, IL"
+  - crfid: 9905
+    studyid: 559
+    countermeasure: "Modify signal phasing (implement a leading pedestrian interval)"
+    cmf: 0.85
+    se: 0.06
+    star_rating: 5
+    crash_type: "All"
+    severity: "K (fatal),A (serious injury),B (minor injury),C (possible injury)"
+    area: "Urban and suburban"
+    where: "Chicago, IL"
+  - crfid: 9906
+    studyid: 559
+    countermeasure: "Modify signal phasing (implement a leading pedestrian interval)"
+    cmf: 0.81
+    se: 0.08
+    star_rating: 5
+    crash_type: "Vehicle/pedestrian"
+    severity: "All"
+    area: "Urban and suburban"
+    where: "Chicago, IL"
+  - crfid: 9907
+    studyid: 559
+    countermeasure: "Modify signal phasing (implement a leading pedestrian interval)"
+    cmf: 0.83
+    se: 0.06
+    star_rating: 5
+    crash_type: "All"
+    severity: "All"
+    area: "Urban and suburban"
+    where: "Chicago, IL"
+  - crfid: 9908
+    studyid: 559
+    countermeasure: "Modify signal phasing (implement a leading pedestrian interval)"
+    cmf: 0.72
+    se: 0.1
+    star_rating: 4
+    crash_type: "All"
+    severity: "K (fatal),A (serious injury),B (minor injury),C (possible injury)"
+    area: "Urban and suburban"
+    where: "Chicago, IL"
+  - crfid: 9909
+    studyid: 559
+    countermeasure: "Modify signal phasing (implement a leading pedestrian interval)"
+    cmf: 0.9
+    se: 0.19
+    star_rating: 4
+    crash_type: "Vehicle/pedestrian"
+    severity: "All"
+    area: "Urban and suburban"
+    where: "Chicago, IL"
+  - crfid: 9910
+    studyid: 559
+    countermeasure: "Modify signal phasing (implement a leading pedestrian interval)"
+    cmf: 0.84
+    se: 0.031
+    star_rating: 5
+    crash_type: "All"
+    severity: "All"
+    area: "Urban and suburban"
+    where: "New York City, NY"
+  - crfid: 9911
+    studyid: 559
+    countermeasure: "Modify signal phasing (implement a leading pedestrian interval)"
+    cmf: 0.86
+    se: 0.037
+    star_rating: 5
+    crash_type: "All"
+    severity: "K (fatal),A (serious injury),B (minor injury),C (possible injury)"
+    area: "Urban and suburban"
+    where: "New York City, NY"
+  - crfid: 9913
+    studyid: 559
+    countermeasure: "Modify signal phasing (implement a leading pedestrian interval)"
+    cmf: 0.9
+    se: 0.09
+    star_rating: 4
+    crash_type: "All"
+    severity: "All"
+    area: "Urban and suburban"
+    where: "Charlotte, NC"
+  - crfid: 9914
+    studyid: 559
+    countermeasure: "Modify signal phasing (implement a leading pedestrian interval)"
+    cmf: 1.09
+    se: 0.18
+    star_rating: 4
+    crash_type: "All"
+    severity: "K (fatal),A (serious injury),B (minor injury),C (possible injury)"
+    area: "Urban and suburban"
+    where: "Charlotte, NC"
+  - crfid: 9916
+    studyid: 559
+    countermeasure: "Modify signal phasing (implement a leading pedestrian interval)"
+    cmf: 0.87
+    se: 0.02
+    star_rating: 5
+    crash_type: "All"
+    severity: "All"
+    area: "Urban and suburban"
+    where: "Chicago, New York City, Charlotte, IL,NY,NC"
+  - crfid: 9917
+    studyid: 559
+    countermeasure: "Modify signal phasing (implement a leading pedestrian interval)"
+    cmf: 0.86
+    se: 0.03
+    star_rating: 5
+    crash_type: "All"
+    severity: "K (fatal),A (serious injury),B (minor injury),C (possible injury)"
+    area: "Urban and suburban"
+    where: "Chicago, New York City, Charlotte, IL,NY,NC"
