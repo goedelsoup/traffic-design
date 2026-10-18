@@ -1,0 +1,2371 @@
+{
+  "pack_format": 1,
+  "corpus": "traffic-design",
+  "corpus_commit": "c7bacb1d3068e54bd346eaeaa71d94059425d567",
+  "produced_by": {
+    "kind": "capability",
+    "name": "traffic-design/.yidam/capabilities/engine-pack.py",
+    "note": "Models and parameter sets are generated from the parameter class; scenarios, fixtures, effects and the IDM ring-refit set are curated in the capability. Every span is checked against the corpus at corpus_commit before the pack is written. Omissions are listed in .yidam/computed/engine-pack-omissions.yml."
+  },
+  "models": [
+    {
+      "node": "model/bpr-volume-delay-function.yml",
+      "label": "BPR volume delay function",
+      "fidelity": [
+        "macro",
+        "meso"
+      ],
+      "formulation": {
+        "node": "model/bpr-volume-delay-function.yml",
+        "span": "u = u₀ / (1 + a·xᵇ), where u is the travel speed on the road section, u₀ the free-flow",
+        "tier_span": "speed, x the volume to capacity ratio, and a and b parameters to be fitted. [verified]"
+      },
+      "parameter_sets": [
+        {
+          "id": "barka-2021",
+          "label": "barka-2021-thessaloniki-volume-delay-functions",
+          "parameters": [
+            {
+              "name": "a",
+              "symbol": "a",
+              "value": 0.15,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/bpr-volume-delay-function-a.yml",
+                "span": "value: 0.15",
+                "tier_span": "function](../model/bpr-volume-delay-function.yml): 0.15. [verified]"
+              }
+            },
+            {
+              "name": "b",
+              "symbol": "b",
+              "value": 4,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/bpr-volume-delay-function-b.yml",
+                "span": "value: 4",
+                "tier_span": "function](../model/bpr-volume-delay-function.yml): 4. [verified]"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "model/brake-light-cellular-automaton.yml",
+      "label": "Brake-light cellular automaton for highway traffic",
+      "fidelity": [
+        "micro"
+      ],
+      "formulation": {
+        "node": "model/brake-light-cellular-automaton.yml",
+        "span": "Cells of 1.5 m, steps of 1 s, cars 5 cells long. [verified] Each step, for each car:",
+        "tier_span": "Cells of 1.5 m, steps of 1 s, cars 5 cells long. [verified]"
+      },
+      "parameter_sets": [
+        {
+          "id": "knospe-2000",
+          "label": "knospe-2000-brake-light-ca",
+          "parameters": [
+            {
+              "name": "cell_length",
+              "symbol": "Δx",
+              "value": 1.5,
+              "unit": "m",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/brake-light-cellular-automaton-cell-length.yml",
+                "span": "value: 1.5",
+                "tier_span": "traffic](../model/brake-light-cellular-automaton.yml): 1.5 m. [verified]"
+              }
+            },
+            {
+              "name": "h",
+              "symbol": "h",
+              "value": 6,
+              "unit": "s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/brake-light-cellular-automaton-h.yml",
+                "span": "value: 6",
+                "tier_span": "traffic](../model/brake-light-cellular-automaton.yml): 6 s. [verified]"
+              }
+            },
+            {
+              "name": "p0",
+              "symbol": "p0",
+              "value": 0.5,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/brake-light-cellular-automaton-p0.yml",
+                "span": "value: 0.5",
+                "tier_span": "traffic](../model/brake-light-cellular-automaton.yml): 0.5. [verified]"
+              }
+            },
+            {
+              "name": "pb",
+              "symbol": "pb",
+              "value": 0.94,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/brake-light-cellular-automaton-pb.yml",
+                "span": "value: 0.94",
+                "tier_span": "for highway traffic](../model/brake-light-cellular-automaton.yml): 0.94. [verified]"
+              }
+            },
+            {
+              "name": "pd",
+              "symbol": "pd",
+              "value": 0.1,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/brake-light-cellular-automaton-pd.yml",
+                "span": "value: 0.1",
+                "tier_span": "traffic](../model/brake-light-cellular-automaton.yml): 0.1. [verified]"
+              }
+            },
+            {
+              "name": "time_step",
+              "symbol": "Δt",
+              "value": 1,
+              "unit": "s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/brake-light-cellular-automaton-time-step.yml",
+                "span": "value: 1",
+                "tier_span": "traffic](../model/brake-light-cellular-automaton.yml): 1 s. [verified]"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "model/collision-free-speed-model.yml",
+      "label": "Collision-free speed model",
+      "fidelity": [
+        "micro"
+      ],
+      "formulation": {
+        "node": "model/collision-free-speed-model.yml",
+        "span": "ẋᵢ = V(sᵢ) · eᵢ, where [verified]:",
+        "tier_span": "ẋᵢ = V(sᵢ) · eᵢ, where [verified]"
+      },
+      "parameter_sets": [
+        {
+          "id": "2015",
+          "label": "2015 (tordeux-2015-collision-free-speed-model)",
+          "parameters": [
+            {
+              "name": "a",
+              "symbol": "a",
+              "value": 5,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/collision-free-speed-model-a.yml",
+                "span": "value: 5",
+                "tier_span": "model](../model/collision-free-speed-model.yml), in the 2015 set: 5. [verified]"
+              }
+            },
+            {
+              "name": "d",
+              "symbol": "D",
+              "value": 0.1,
+              "unit": "m",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/collision-free-speed-model-d.yml",
+                "span": "value: 0.1",
+                "tier_span": "model](../model/collision-free-speed-model.yml), in the 2015 set: 0.1 m. [verified]"
+              }
+            },
+            {
+              "name": "ell",
+              "symbol": "ℓ",
+              "value": 0.3,
+              "unit": "m",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/collision-free-speed-model-ell.yml",
+                "span": "value: 0.3",
+                "tier_span": "model](../model/collision-free-speed-model.yml), in the 2015 set: 0.3 m. [verified]"
+              }
+            },
+            {
+              "name": "t",
+              "symbol": "T",
+              "value": 1,
+              "unit": "s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/collision-free-speed-model-t.yml",
+                "span": "value: 1",
+                "tier_span": "in the 2015 set: 1 s. [verified]"
+              }
+            },
+            {
+              "name": "v0",
+              "symbol": "v₀",
+              "value": 1.2,
+              "unit": "m/s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/collision-free-speed-model-v0.yml",
+                "span": "value: 1.2",
+                "tier_span": "model](../model/collision-free-speed-model.yml), in the 2015 set: 1.2 m/s. [verified]"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "model/fastest-path-speed-radius.yml",
+      "label": "Fastest-path speed–radius relation",
+      "fidelity": [
+        "macro"
+      ],
+      "formulation": {
+        "node": "model/fastest-path-speed-radius.yml",
+        "span": "V = 3.4415 R^0.3861 for cross slope e = +0.02, and V = 3.4614 R^0.3673 for e = −0.02, with",
+        "tier_span": "side-friction factor (Eq. D-1). [verified]"
+      },
+      "parameter_sets": [
+        {
+          "id": "cross-slope-e-minus-0-02",
+          "label": "cross slope e = −0.02 (nchrp-672)",
+          "parameters": [
+            {
+              "name": "exponent_minus",
+              "symbol": "B",
+              "value": 0.3673,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/fastest-path-speed-radius-exponent-minus.yml",
+                "span": "value: 0.3673",
+                "tier_span": "[verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "cross-slope-e-plus-0-02",
+          "label": "cross slope e = +0.02 (nchrp-672)",
+          "parameters": [
+            {
+              "name": "exponent_plus",
+              "symbol": "B",
+              "value": 0.3861,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/fastest-path-speed-radius-exponent-plus.yml",
+                "span": "value: 0.3861",
+                "tier_span": "[verified]"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "model/floor-field-cellular-automaton.yml",
+      "label": "Floor-field cellular automaton",
+      "fidelity": [
+        "micro"
+      ],
+      "formulation": {
+        "node": "model/floor-field-cellular-automaton.yml",
+        "span": "Square grid; each cell empty or holding one pedestrian; parallel update. [verified]"
+      },
+      "parameter_sets": [
+        {
+          "id": "kirchner-and-schadschneider-2002",
+          "label": "Kirchner and Schadschneider 2002 (kirchner-schadschneider-2002)",
+          "parameters": [
+            {
+              "name": "delta",
+              "symbol": "δ",
+              "value": 0.3,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/floor-field-cellular-automaton-delta.yml",
+                "span": "value: 0.3",
+                "tier_span": "2002 set: varied from 0.2 to 0.4. [verified]"
+              },
+              "valid_range": {
+                "min": 0.2,
+                "max": 0.4,
+                "tier": "verified",
+                "source": {
+                  "node": "parameter/floor-field-cellular-automaton-delta.yml",
+                  "span": "lower: 0.2\n  upper: 0.4",
+                  "tier_span": "2002 set: varied from 0.2 to 0.4. [verified]",
+                  "note": "The range the authors swept in simulation, not a calibration."
+                }
+              }
+            },
+            {
+              "name": "cell_size",
+              "symbol": "Δx",
+              "value": 0.4,
+              "unit": "m",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/floor-field-cellular-automaton-cell-size.yml",
+                "span": "value: 0.4",
+                "tier_span": "automaton](../model/floor-field-cellular-automaton.yml): 0.4 m. [verified]"
+              }
+            },
+            {
+              "name": "time_step",
+              "symbol": "Δt",
+              "value": 0.3,
+              "unit": "s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/floor-field-cellular-automaton-time-step.yml",
+                "span": "value: 0.3",
+                "tier_span": "automaton](../model/floor-field-cellular-automaton.yml): 0.3 s. [verified]"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "model/hcm-pedestrian-critical-gap.yml",
+      "label": "HCM pedestrian critical gap at an unsignalized crossing",
+      "fidelity": [
+        "macro"
+      ],
+      "formulation": {
+        "node": "model/hcm-pedestrian-critical-gap.yml",
+        "span": "tc = L/Sp + ts, where L is the crossing length (ft), Sp the walking speed (ft/s) and ts",
+        "tier_span": "the start-up and end clearance time (s). [inference]"
+      },
+      "parameter_sets": [
+        {
+          "id": "nchrp-562",
+          "label": "nchrp-562",
+          "parameters": [
+            {
+              "name": "start_up_time",
+              "symbol": "ts",
+              "value": 3,
+              "unit": "s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-pedestrian-critical-gap-start-up-time.yml",
+                "span": "value: 3",
+                "tier_span": "crossing](../model/hcm-pedestrian-critical-gap.yml): 3 s. [verified]"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "model/intelligent-driver-model.yml",
+      "label": "Intelligent Driver Model (IDM)",
+      "fidelity": [
+        "micro"
+      ],
+      "formulation": {
+        "node": "model/intelligent-driver-model.yml",
+        "span": "The acceleration of vehicle α is",
+        "tier_span": "Here s is the bumper-to-bumper gap and Δv the approach rate to the leader. [verified]"
+      },
+      "parameter_sets": [
+        {
+          "id": "table-i",
+          "label": "Table I (treiber-hennecke-helbing-2000)",
+          "parameters": [
+            {
+              "name": "max_acceleration",
+              "symbol": "a",
+              "value": 0.73,
+              "unit": "m/s^2",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/intelligent-driver-model-a.yml",
+                "span": "value: 0.73",
+                "tier_span": "(IDM)](../model/intelligent-driver-model.yml), in the Table I set: 0.73 m/s². [verified]"
+              }
+            },
+            {
+              "name": "comfortable_deceleration",
+              "symbol": "b",
+              "value": 1.67,
+              "unit": "m/s^2",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/intelligent-driver-model-b.yml",
+                "span": "value: 1.67",
+                "tier_span": "(IDM)](../model/intelligent-driver-model.yml), in the Table I set: 1.67 m/s². [verified]"
+              }
+            },
+            {
+              "name": "acceleration_exponent",
+              "symbol": "δ",
+              "value": 4,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/intelligent-driver-model-delta.yml",
+                "span": "value: 4",
+                "tier_span": "(IDM)](../model/intelligent-driver-model.yml), in the Table I set: 4. [verified]"
+              }
+            },
+            {
+              "name": "jam_distance",
+              "symbol": "s0",
+              "value": 2,
+              "unit": "m",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/intelligent-driver-model-s0.yml",
+                "span": "value: 2",
+                "tier_span": "(IDM)](../model/intelligent-driver-model.yml), in the Table I set: 2 m. [verified]"
+              }
+            },
+            {
+              "name": "jam_distance_sqrt_term",
+              "symbol": "s1",
+              "value": 0,
+              "unit": "m",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/intelligent-driver-model-s1.yml",
+                "span": "value: 0",
+                "tier_span": "(IDM)](../model/intelligent-driver-model.yml), in the Table I set: 0 m. [verified]"
+              }
+            },
+            {
+              "name": "time_headway",
+              "symbol": "T",
+              "value": 1.6,
+              "unit": "s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/intelligent-driver-model-t.yml",
+                "span": "value: 1.6",
+                "tier_span": "(IDM)](../model/intelligent-driver-model.yml), in the Table I set: 1.6 s. [verified]"
+              }
+            },
+            {
+              "name": "v0",
+              "symbol": "v0",
+              "value": 120,
+              "unit": "km/h",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/intelligent-driver-model-v0.yml",
+                "span": "value: 120",
+                "tier_span": "(IDM)](../model/intelligent-driver-model.yml), in the Table I set: 120 km/h. [verified]"
+              }
+            },
+            {
+              "name": "vehicle_length",
+              "symbol": "l",
+              "value": 5,
+              "unit": "m",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/intelligent-driver-model-vehicle-length.yml",
+                "span": "value: 5",
+                "tier_span": "(IDM)](../model/intelligent-driver-model.yml), in the Table I set: 5 m. [verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "sugiyama-ring-refit",
+          "label": "One of the seven sets traffic-design's idm-ring refit found to reproduce Sugiyama's ring",
+          "context": "Refitted to Sugiyama et al.'s 230 m ring; the ring fixes T and s0 and leaves v0, a and b unpinned.",
+          "parameters": [
+            {
+              "name": "v0",
+              "symbol": "v0",
+              "value": 50,
+              "unit": "km/h",
+              "tier": "inference",
+              "source": {
+                "node": "model/intelligent-driver-model.yml",
+                "span": "For example, v0 50 km/h, T 0.6 s, a 1.5 m/s², b 3.0 m/s² and s0 1 m gave a uniform speed of",
+                "tier_span": "So, refitted, the model reproduces all three quantities. Doing so needs a time headway\n  about a third of the freeway value and half the jam distance, as the shorter-T guess\n  supposed. [inference]"
+              },
+              "valid_range": {
+                "min": 50,
+                "max": 120,
+                "tier": "inference",
+                "source": {
+                  "node": "model/intelligent-driver-model.yml",
+                  "span": "passing sets range from 50 to 120 km/h",
+                  "tier_span": "fixes only T\n  and s0. [inference]"
+                }
+              }
+            },
+            {
+              "name": "time_headway",
+              "symbol": "T",
+              "value": 0.6,
+              "unit": "s",
+              "tier": "inference",
+              "source": {
+                "node": "model/intelligent-driver-model.yml",
+                "span": "For example, v0 50 km/h, T 0.6 s, a 1.5 m/s², b 3.0 m/s² and s0 1 m gave a uniform speed of",
+                "tier_span": "So, refitted, the model reproduces all three quantities. Doing so needs a time headway\n  about a third of the freeway value and half the jam distance, as the shorter-T guess\n  supposed. [inference]"
+              },
+              "valid_range": {
+                "min": 0.5,
+                "max": 0.6,
+                "tier": "verified",
+                "source": {
+                  "node": "model/intelligent-driver-model.yml",
+                  "span": "Seven sets passed all four, every one with T of 0.5 or 0.6 s and s0 of 1 m. [verified]"
+                }
+              }
+            },
+            {
+              "name": "max_acceleration",
+              "symbol": "a",
+              "value": 1.5,
+              "unit": "m/s^2",
+              "tier": "inference",
+              "source": {
+                "node": "model/intelligent-driver-model.yml",
+                "span": "For example, v0 50 km/h, T 0.6 s, a 1.5 m/s², b 3.0 m/s² and s0 1 m gave a uniform speed of",
+                "tier_span": "So, refitted, the model reproduces all three quantities. Doing so needs a time headway\n  about a third of the freeway value and half the jam distance, as the shorter-T guess\n  supposed. [inference]"
+              },
+              "valid_range": {
+                "min": 1.0,
+                "max": 1.5,
+                "tier": "inference",
+                "source": {
+                  "node": "model/intelligent-driver-model.yml",
+                  "span": "and over both values of a and of b.",
+                  "tier_span": "fixes only T\n  and s0. [inference]",
+                  "note": "Passing sets take both of the grid's values (1.0 and 1.5 for a; 2.0 and 3.0 for b)."
+                }
+              }
+            },
+            {
+              "name": "comfortable_deceleration",
+              "symbol": "b",
+              "value": 3.0,
+              "unit": "m/s^2",
+              "tier": "inference",
+              "source": {
+                "node": "model/intelligent-driver-model.yml",
+                "span": "For example, v0 50 km/h, T 0.6 s, a 1.5 m/s², b 3.0 m/s² and s0 1 m gave a uniform speed of",
+                "tier_span": "So, refitted, the model reproduces all three quantities. Doing so needs a time headway\n  about a third of the freeway value and half the jam distance, as the shorter-T guess\n  supposed. [inference]"
+              },
+              "valid_range": {
+                "min": 2.0,
+                "max": 3.0,
+                "tier": "inference",
+                "source": {
+                  "node": "model/intelligent-driver-model.yml",
+                  "span": "and over both values of a and of b.",
+                  "tier_span": "fixes only T\n  and s0. [inference]",
+                  "note": "Passing sets take both of the grid's values (1.0 and 1.5 for a; 2.0 and 3.0 for b)."
+                }
+              }
+            },
+            {
+              "name": "acceleration_exponent",
+              "symbol": "δ",
+              "value": 4,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "model/intelligent-driver-model.yml",
+                "span": "- δ = 4; s0 = 2 m; s1 = 0; vehicle length 5 m.",
+                "tier_span": "Table I values [verified]:",
+                "note": "Carried unchanged from Table I; the refit grid varies only v0, T, a, b and s0."
+              }
+            },
+            {
+              "name": "jam_distance",
+              "symbol": "s0",
+              "value": 1.0,
+              "unit": "m",
+              "tier": "inference",
+              "source": {
+                "node": "model/intelligent-driver-model.yml",
+                "span": "For example, v0 50 km/h, T 0.6 s, a 1.5 m/s², b 3.0 m/s² and s0 1 m gave a uniform speed of",
+                "tier_span": "So, refitted, the model reproduces all three quantities. Doing so needs a time headway\n  about a third of the freeway value and half the jam distance, as the shorter-T guess\n  supposed. [inference]"
+              }
+            },
+            {
+              "name": "jam_distance_sqrt_term",
+              "symbol": "s1",
+              "value": 0,
+              "unit": "m",
+              "tier": "verified",
+              "source": {
+                "node": "model/intelligent-driver-model.yml",
+                "span": "- δ = 4; s0 = 2 m; s1 = 0; vehicle length 5 m.",
+                "tier_span": "Table I values [verified]:",
+                "note": "Carried unchanged from Table I."
+              }
+            },
+            {
+              "name": "vehicle_length",
+              "symbol": "l",
+              "value": 5.0,
+              "unit": "m",
+              "tier": "verified",
+              "source": {
+                "node": "model/intelligent-driver-model.yml",
+                "span": "- δ = 4; s0 = 2 m; s1 = 0; vehicle length 5 m.",
+                "tier_span": "Table I values [verified]:",
+                "note": "Carried unchanged from Table I."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "model/intend-wait-cross-pedestrian-model.yml",
+      "label": "Intend-Wait-Cross pedestrian crossing model",
+      "fidelity": [
+        "micro"
+      ],
+      "formulation": {
+        "node": "model/intend-wait-cross-pedestrian-model.yml",
+        "span": "Accepted gap = max(gap_min, ped_gap − wt_const × waiting time), with ped_gap drawn from",
+        "tier_span": "3–8 s, gap_min 2 s and wt_const 1 s by default. [verified]"
+      },
+      "parameter_sets": [
+        {
+          "id": "rasouli-kotseruba-2022",
+          "label": "rasouli-kotseruba-2022-intend-wait-cross",
+          "parameters": [
+            {
+              "name": "gap_min",
+              "symbol": "gap_min",
+              "value": 2,
+              "unit": "s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/intend-wait-cross-pedestrian-model-gap-min.yml",
+                "span": "value: 2",
+                "tier_span": "model](../model/intend-wait-cross-pedestrian-model.yml): 2 s. [verified]"
+              }
+            },
+            {
+              "name": "ped_gap",
+              "symbol": "ped_gap",
+              "distribution": {
+                "kind": "uniform",
+                "min": 3,
+                "max": 8
+              },
+              "unit": "s",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/intend-wait-cross-pedestrian-model-ped-gap.yml",
+                "span": "lower: 3\n  upper: 8",
+                "tier_span": "[inference]"
+              }
+            },
+            {
+              "name": "perceived_ttc_mean_intercept",
+              "symbol": "0.7",
+              "value": 0.7,
+              "unit": "s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/intend-wait-cross-pedestrian-model-perceived-ttc-mean-intercept.yml",
+                "span": "value: 0.7",
+                "tier_span": "model](../model/intend-wait-cross-pedestrian-model.yml): 0.7 s. [verified]"
+              }
+            },
+            {
+              "name": "perceived_ttc_mean_slope",
+              "symbol": "0.56",
+              "value": 0.56,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/intend-wait-cross-pedestrian-model-perceived-ttc-mean-slope.yml",
+                "span": "value: 0.56",
+                "tier_span": "model](../model/intend-wait-cross-pedestrian-model.yml): 0.56. [verified]"
+              }
+            },
+            {
+              "name": "perceived_ttc_sd_intercept",
+              "symbol": "0.49",
+              "value": 0.49,
+              "unit": "s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/intend-wait-cross-pedestrian-model-perceived-ttc-sd-intercept.yml",
+                "span": "value: 0.49",
+                "tier_span": "model](../model/intend-wait-cross-pedestrian-model.yml): 0.49 s. [verified]"
+              }
+            },
+            {
+              "name": "perceived_ttc_sd_slope",
+              "symbol": "0.17",
+              "value": 0.17,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/intend-wait-cross-pedestrian-model-perceived-ttc-sd-slope.yml",
+                "span": "value: 0.17",
+                "tier_span": "model](../model/intend-wait-cross-pedestrian-model.yml): 0.17. [verified]"
+              }
+            },
+            {
+              "name": "wt_const",
+              "symbol": "wt_const",
+              "value": 1,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/intend-wait-cross-pedestrian-model-wt-const.yml",
+                "span": "value: 1",
+                "tier_span": "model](../model/intend-wait-cross-pedestrian-model.yml): 1 s/s. [verified]"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "model/optimal-velocity-model.yml",
+      "label": "Optimal Velocity Model (OVM)",
+      "fidelity": [
+        "micro"
+      ],
+      "formulation": {
+        "node": "model/optimal-velocity-model.yml",
+        "span": "The acceleration of vehicle n is",
+        "tier_span": "with ∆xn the headway to the vehicle ahead and a the sensitivity. [verified]"
+      },
+      "parameter_sets": [
+        {
+          "id": "bando-2000",
+          "label": "bando-2000-delay-of-vehicle-motion-ovm",
+          "parameters": [
+            {
+              "name": "inflection_headway",
+              "symbol": "x_c",
+              "value": 25,
+              "unit": "m",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/optimal-velocity-model-inflection-headway.yml",
+                "span": "value: 25",
+                "tier_span": "(OVM)](../model/optimal-velocity-model.yml): 25 m. [verified]"
+              }
+            },
+            {
+              "name": "minimum_headway",
+              "symbol": "∆x_min",
+              "value": 7.0,
+              "unit": "m",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/optimal-velocity-model-minimum-headway.yml",
+                "span": "value: 7.0",
+                "tier_span": "(OVM)](../model/optimal-velocity-model.yml): 7.0 m. [verified]"
+              }
+            },
+            {
+              "name": "tanh_offset",
+              "symbol": "B",
+              "value": 0.913,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/optimal-velocity-model-tanh-offset.yml",
+                "span": "value: 0.913",
+                "tier_span": "(OVM)](../model/optimal-velocity-model.yml): 0.913. [verified]"
+              }
+            },
+            {
+              "name": "v_scale",
+              "symbol": "A",
+              "value": 16.8,
+              "unit": "m/s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/optimal-velocity-model-v-scale.yml",
+                "span": "value: 16.8",
+                "tier_span": "(OVM)](../model/optimal-velocity-model.yml): 16.8 m/s. [verified]"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "model/pedestrian-behavioral-heuristics-model.yml",
+      "label": "Pedestrian behavioural heuristics model",
+      "fidelity": [
+        "micro"
+      ],
+      "formulation": {
+        "node": "model/pedestrian-behavioral-heuristics-model.yml",
+        "span": "For each direction α in [−φ, φ] about the line of sight, f(α) is the distance to the first",
+        "tier_span": "collision at speed v⁰, given others' speeds and sizes; dmax where none. [verified]"
+      },
+      "parameter_sets": [
+        {
+          "id": "crowd-runs",
+          "label": "crowd runs (moussaid-2011-pedestrian-behavioral-heuristics)",
+          "parameters": [
+            {
+              "name": "dmax_crowd",
+              "symbol": "dmax",
+              "value": 8,
+              "unit": "m",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/pedestrian-behavioral-heuristics-model-dmax-crowd.yml",
+                "span": "value: 8",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "v0_crowd",
+              "symbol": "v⁰",
+              "distribution": {
+                "kind": "normal",
+                "mean": 1.3,
+                "sd": 0.2
+              },
+              "unit": "m/s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/pedestrian-behavioral-heuristics-model-v0-crowd.yml",
+                "span": "value: 1.3\n  spread: 0.2",
+                "tier_span": "walker from a normal distribution with mean 1.3 and standard deviation 0.2 m/s. [verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "two-person-runs",
+          "label": "two-person runs (moussaid-2011-pedestrian-behavioral-heuristics)",
+          "parameters": [
+            {
+              "name": "dmax_two_person",
+              "symbol": "dmax",
+              "value": 10,
+              "unit": "m",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/pedestrian-behavioral-heuristics-model-dmax-two-person.yml",
+                "span": "value: 10",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "v0_two_person",
+              "symbol": "v⁰",
+              "value": 1.3,
+              "unit": "m/s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/pedestrian-behavioral-heuristics-model-v0-two-person.yml",
+                "span": "value: 1.3",
+                "tier_span": "m/s. [verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "2011",
+          "label": "2011 (moussaid-2011-pedestrian-behavioral-heuristics)",
+          "parameters": [
+            {
+              "name": "tau",
+              "symbol": "τ",
+              "value": 0.5,
+              "unit": "s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/pedestrian-behavioral-heuristics-model-tau.yml",
+                "span": "value: 0.5",
+                "tier_span": "[verified]"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "model/pouw-2024-stair-speed-mixture.yml",
+      "label": "Pouw et al. two-Gaussian stair speed distribution",
+      "fidelity": [
+        "macro"
+      ],
+      "formulation": {
+        "node": "model/pouw-2024-stair-speed-mixture.yml",
+        "span": "P(v) ~ ½ N(μs, σs) + ½ N(μf, σf). Descending: μf = 0.33ρ² − 1.02ρ + 1.39, σf = −0.11ρ + 0.29,",
+        "tier_span": "[verified]"
+      },
+      "parameter_sets": [
+        {
+          "id": "ascending",
+          "label": "ascending (pouw-2024-stairways)",
+          "parameters": [
+            {
+              "name": "asc_mu_f_constant",
+              "symbol": "μf[1]",
+              "value": 1.02,
+              "unit": "m/s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/pouw-2024-stair-speed-mixture-asc-mu-f-constant.yml",
+                "span": "value: 1.02",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "asc_mu_s_constant",
+              "symbol": "μs[1]",
+              "value": 0.48,
+              "unit": "m/s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/pouw-2024-stair-speed-mixture-asc-mu-s-constant.yml",
+                "span": "value: 0.48",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "asc_sigma_f_constant",
+              "symbol": "σf[1]",
+              "value": 0.35,
+              "unit": "m/s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/pouw-2024-stair-speed-mixture-asc-sigma-f-constant.yml",
+                "span": "value: 0.35",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "asc_sigma_s_constant",
+              "symbol": "σs[1]",
+              "value": 0.1,
+              "unit": "m/s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/pouw-2024-stair-speed-mixture-asc-sigma-s-constant.yml",
+                "span": "value: 0.10",
+                "tier_span": "[verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "descending",
+          "label": "descending (pouw-2024-stairways)",
+          "parameters": [
+            {
+              "name": "desc_mu_f_constant",
+              "symbol": "μf[1]",
+              "value": 1.39,
+              "unit": "m/s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/pouw-2024-stair-speed-mixture-desc-mu-f-constant.yml",
+                "span": "value: 1.39",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "desc_mu_s_constant",
+              "symbol": "μs[1]",
+              "value": 0.67,
+              "unit": "m/s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/pouw-2024-stair-speed-mixture-desc-mu-s-constant.yml",
+                "span": "value: 0.67",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "desc_sigma_f_constant",
+              "symbol": "σf[1]",
+              "value": 0.29,
+              "unit": "m/s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/pouw-2024-stair-speed-mixture-desc-sigma-f-constant.yml",
+                "span": "value: 0.29",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "desc_sigma_s_constant",
+              "symbol": "σs[1]",
+              "value": 0.14,
+              "unit": "m/s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/pouw-2024-stair-speed-mixture-desc-sigma-s-constant.yml",
+                "span": "value: 0.14",
+                "tier_span": "[verified]"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "model/single-file-required-length.yml",
+      "label": "Single-file required-length relation",
+      "fidelity": [
+        "macro"
+      ],
+      "formulation": {
+        "node": "model/single-file-required-length.yml",
+        "span": "d = 1/ρ = 0.36 + 1.06 v, with d in m, ρ in persons per metre of line and v in m/s, valid",
+        "tier_span": "for 0.1 < v < 1.0 m/s. [verified]"
+      },
+      "parameter_sets": [
+        {
+          "id": "seyfried-2005",
+          "label": "seyfried-2005",
+          "parameters": [
+            {
+              "name": "intercept",
+              "symbol": "0.36",
+              "value": 0.36,
+              "unit": "m",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/single-file-required-length-intercept.yml",
+                "span": "value: 0.36",
+                "tier_span": "relation](../model/single-file-required-length.yml): 0.36 m. [verified]"
+              }
+            },
+            {
+              "name": "slope",
+              "symbol": "1.06",
+              "value": 1.06,
+              "unit": "s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/single-file-required-length-slope.yml",
+                "span": "value: 1.06",
+                "tier_span": "relation](../model/single-file-required-length.yml): 1.06 s. [verified]"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "model/social-force-model.yml",
+      "label": "Social force model",
+      "fidelity": [
+        "micro"
+      ],
+      "formulation": {
+        "node": "model/social-force-model.yml",
+        "span": "dw_α/dt = F_α⁰ + Σ_β F_αβ + Σ_B F_αB + Σ_i F_αi + fluctuations, where:",
+        "tier_span": "The realized velocity is v_α = w_α, capped at v_α^max. There is no mass term. [verified]"
+      },
+      "parameter_sets": [
+        {
+          "id": "2000-body-force",
+          "label": "2000 body-force (helbing-farkas-vicsek-2000)",
+          "parameters": [
+            {
+              "name": "b",
+              "symbol": "B",
+              "value": 0.08,
+              "unit": "m",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/social-force-model-b-2000.yml",
+                "span": "value: 0.08",
+                "tier_span": "2000 body-force set: 0.08 m. [verified]"
+              }
+            },
+            {
+              "name": "diameter",
+              "symbol": "2r",
+              "distribution": {
+                "kind": "uniform",
+                "min": 0.5,
+                "max": 0.7
+              },
+              "unit": "m",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/social-force-model-diameter-2000.yml",
+                "span": "lower: 0.5\n  upper: 0.7",
+                "tier_span": "body-force set: drawn per agent between 0.5 and 0.7 m. [verified]"
+              }
+            },
+            {
+              "name": "tau",
+              "symbol": "τ",
+              "value": 0.5,
+              "unit": "s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/social-force-model-tau-2000.yml",
+                "span": "value: 0.5",
+                "tier_span": "2000 body-force set: 0.5 s. [verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "1995-simulation",
+          "label": "1995 simulation (helbing-molnar-1995)",
+          "parameters": [
+            {
+              "name": "c",
+              "symbol": "c",
+              "value": 0.5,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/social-force-model-c-1995.yml",
+                "span": "value: 0.5",
+                "tier_span": "model](../model/social-force-model.yml), in the 1995 simulation set: 0.5. [verified]"
+              }
+            },
+            {
+              "name": "r",
+              "symbol": "R",
+              "value": 0.2,
+              "unit": "m",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/social-force-model-r-1995.yml",
+                "span": "value: 0.2",
+                "tier_span": "the 1995 simulation set: 0.2 m. [verified]"
+              }
+            },
+            {
+              "name": "sigma",
+              "symbol": "σ",
+              "value": 0.3,
+              "unit": "m",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/social-force-model-sigma-1995.yml",
+                "span": "value: 0.3",
+                "tier_span": "in the 1995 simulation set: 0.3 m. [verified]"
+              }
+            },
+            {
+              "name": "tau",
+              "symbol": "τ",
+              "value": 0.5,
+              "unit": "s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/social-force-model-tau-1995.yml",
+                "span": "value: 0.5",
+                "tier_span": "1995 simulation set: 0.5 s. [verified]"
+              }
+            },
+            {
+              "name": "v0",
+              "symbol": "v⁰",
+              "distribution": {
+                "kind": "normal",
+                "mean": 1.34,
+                "sd": 0.26
+              },
+              "unit": "m/s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/social-force-model-v0-1995.yml",
+                "span": "value: 1.34\n  spread: 0.26",
+                "tier_span": "deviation 0.26 m/s. [verified]"
+              }
+            },
+            {
+              "name": "vmax_ratio",
+              "symbol": "v^max/v⁰",
+              "value": 1.3,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/social-force-model-vmax-ratio-1995.yml",
+                "span": "value: 1.3",
+                "tier_span": "model](../model/social-force-model.yml), in the 1995 simulation set: 1.3. [verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "2007-trajectory-fit",
+          "label": "2007 trajectory fit (johansson-helbing-shukla-2007)",
+          "parameters": [
+            {
+              "name": "lambda",
+              "symbol": "λ",
+              "value": 0.06,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/social-force-model-lambda-2007.yml",
+                "span": "value: 0.06",
+                "tier_span": "model](../model/social-force-model.yml), in the 2007 trajectory fit set: 0.06. [verified]"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "model/time-to-collision-power-law.yml",
+      "label": "Anticipatory time-to-collision power law for pedestrian interaction",
+      "fidelity": [
+        "micro"
+      ],
+      "formulation": {
+        "node": "model/time-to-collision-power-law.yml",
+        "span": "Time to collision τ: the time until two discs of radius R_i and R_j, extrapolated at their",
+        "tier_span": "current velocities, first touch; undefined if they never do. [verified]"
+      },
+      "parameter_sets": [
+        {
+          "id": "data-analysis",
+          "label": "data analysis (karamouzas-2014-pedestrian-time-to-collision-power-law)",
+          "parameters": [
+            {
+              "name": "disc_radius",
+              "symbol": "R",
+              "value": 0.1,
+              "unit": "m",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/time-to-collision-power-law-disc-radius.yml",
+                "span": "value: 0.1",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "preferred_speed",
+              "symbol": "v_pref",
+              "distribution": {
+                "kind": "normal",
+                "mean": 1.3,
+                "sd": 0.3
+              },
+              "unit": "m/s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/time-to-collision-power-law-preferred-speed.yml",
+                "span": "value: 1.3\n  spread: 0.3",
+                "tier_span": "distribution with mean 1.3 and standard deviation 0.3 m/s. [verified]"
+              }
+            },
+            {
+              "name": "tau0",
+              "symbol": "τ0",
+              "value": 3,
+              "unit": "s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/time-to-collision-power-law-tau0.yml",
+                "span": "value: 3",
+                "tier_span": "interaction](../model/time-to-collision-power-law.yml): 3 s. [verified]"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "model/webster-optimum-cycle-length.yml",
+      "label": "Webster optimum cycle length",
+      "fidelity": [
+        "macro"
+      ],
+      "formulation": {
+        "node": "model/webster-optimum-cycle-length.yml",
+        "span": "C = (1.5 L + 5) / (1.0 − Y), where C is the optimum cycle length (s), L the lost time per",
+        "tier_span": "[verified]"
+      },
+      "parameter_sets": [
+        {
+          "id": "fhwa-hop-08-024-signal-timing-manual",
+          "label": "fhwa-hop-08-024-signal-timing-manual",
+          "parameters": [
+            {
+              "name": "constant",
+              "symbol": "5",
+              "value": 5,
+              "unit": "s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/webster-optimum-cycle-length-constant.yml",
+                "span": "value: 5",
+                "tier_span": "length](../model/webster-optimum-cycle-length.yml): 5 s. [verified]"
+              }
+            },
+            {
+              "name": "lost_time_coefficient",
+              "symbol": "1.5",
+              "value": 1.5,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/webster-optimum-cycle-length-lost-time-coefficient.yml",
+                "span": "value: 1.5",
+                "tier_span": "length](../model/webster-optimum-cycle-length.yml): 1.5. [verified]"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "model/weidmann-speed-density-function.yml",
+      "label": "Weidmann's speed–density function",
+      "fidelity": [
+        "macro",
+        "meso"
+      ],
+      "formulation": {
+        "node": "model/weidmann-speed-density-function.yml",
+        "span": "v(D) = v_f·[1 − exp(−γ·(1/D − 1/D_max))], with v_f = 1.34 m/s, γ = 1.913 P/m² and",
+        "tier_span": "D_max = 5.4 P/m² (Weidmann Eqs. 15–16). [verified]"
+      },
+      "parameter_sets": [
+        {
+          "id": "weidmann-1993",
+          "label": "weidmann-1993-transporttechnik-der-fussganger",
+          "parameters": [
+            {
+              "name": "jam_density",
+              "symbol": "D_max",
+              "value": 5.4,
+              "unit": "1/m^2",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/weidmann-speed-density-function-d-max.yml",
+                "span": "value: 5.4",
+                "tier_span": "function](../model/weidmann-speed-density-function.yml): 5.4 P/m². [verified]"
+              }
+            },
+            {
+              "name": "shape_constant",
+              "symbol": "γ",
+              "value": 1.913,
+              "unit": "1/m^2",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/weidmann-speed-density-function-gamma.yml",
+                "span": "value: 1.913",
+                "tier_span": "function](../model/weidmann-speed-density-function.yml): 1.913 P/m². [verified]"
+              }
+            },
+            {
+              "name": "free_speed",
+              "symbol": "v_f",
+              "value": 1.34,
+              "unit": "m/s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/weidmann-speed-density-function-v-f.yml",
+                "span": "value: 1.34",
+                "tier_span": "function](../model/weidmann-speed-density-function.yml): 1.34 m/s. [verified]"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "crowding-slows-walking",
+      "cause": "performance-measure/pedestrian-density.yml",
+      "mechanism": "mechanism/density-limits-walking-speed.yml",
+      "measure": "human-factor/walking-speed.yml",
+      "sign": "decrease",
+      "magnitude": {
+        "value": -0.4,
+        "unit": "1",
+        "relative": true,
+        "basis": "Weidmann's formula at 1.5 P/m², against free speed"
+      },
+      "tier": "inference",
+      "source": {
+        "node": "model/weidmann-speed-density-function.yml",
+        "span": "0.81 m/s, 60% of free speed. [inference]"
+      }
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "sugiyama-ring-22",
+      "kind": "idm-ring",
+      "parameters": [
+        {
+          "name": "ring_length",
+          "value": 230,
+          "unit": "m",
+          "tier": "verified",
+          "source": {
+            "node": "finding/sugiyama-2008-jam-without-bottleneck.yml",
+            "span": "ring of 230 m.",
+            "tier_span": "20 km h−1\" and kept its size and speed. [verified]"
+          }
+        },
+        {
+          "name": "cars",
+          "value": 22,
+          "unit": "veh",
+          "tier": "verified",
+          "source": {
+            "node": "finding/sugiyama-2008-jam-without-bottleneck.yml",
+            "span": "Twenty-two cars began cruising at about 30 km/h, almost evenly spaced, on a flat single-lane",
+            "tier_span": "20 km h−1\" and kept its size and speed. [verified]"
+          }
+        },
+        {
+          "name": "perturbation",
+          "value": 0.1,
+          "unit": "m",
+          "tier": "verified",
+          "source": {
+            "node": "finding/idm-ring-table-i-simulation.yml",
+            "span": "starting at the model's uniform equilibrium, each displaced by up to ±0.1 m (seed 1; seeds",
+            "tier_span": "Table I draws; figures are taken over the last 300 s. [verified]"
+          }
+        },
+        {
+          "name": "seed",
+          "value": 1,
+          "unit": "1",
+          "tier": "verified",
+          "source": {
+            "node": "finding/idm-ring-table-i-simulation.yml",
+            "span": "starting at the model's uniform equilibrium, each displaced by up to ±0.1 m (seed 1; seeds",
+            "tier_span": "Table I draws; figures are taken over the last 300 s. [verified]",
+            "note": "The draw is Python's random.Random(1). Over seeds 1–50 the 22-car ring settles into one jam with eight cars stopped (26 draws) or two jams with none (24); seed 1 gives two jams. The engine's generator is not Python's, so the same seed draws a different start."
+          }
+        },
+        {
+          "name": "time_step",
+          "value": 0.05,
+          "unit": "s",
+          "tier": "verified",
+          "source": {
+            "node": "finding/idm-ring-table-i-simulation.yml",
+            "span": "Ballistic update with a 0.05 s step, for 1200 s, or 7200 s for the",
+            "tier_span": "Table I draws; figures are taken over the last 300 s. [verified]"
+          }
+        },
+        {
+          "name": "duration",
+          "value": 1200,
+          "unit": "s",
+          "tier": "verified",
+          "source": {
+            "node": "finding/idm-ring-table-i-simulation.yml",
+            "span": "Ballistic update with a 0.05 s step, for 1200 s, or 7200 s for the",
+            "tier_span": "Table I draws; figures are taken over the last 300 s. [verified]",
+            "note": "1200 s for the seed-1 runs the reference fixtures are taken from; 7200 s for the draws."
+          }
+        },
+        {
+          "name": "window",
+          "value": 300,
+          "unit": "s",
+          "tier": "verified",
+          "source": {
+            "node": "finding/idm-ring-table-i-simulation.yml",
+            "span": "figures are taken over the last 300 s. [verified]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sugiyama-ring-23",
+      "kind": "idm-ring",
+      "parameters": [
+        {
+          "name": "ring_length",
+          "value": 230,
+          "unit": "m",
+          "tier": "verified",
+          "source": {
+            "node": "finding/sugiyama-2008-jam-without-bottleneck.yml",
+            "span": "ring of 230 m.",
+            "tier_span": "20 km h−1\" and kept its size and speed. [verified]"
+          }
+        },
+        {
+          "name": "cars",
+          "value": 23,
+          "unit": "veh",
+          "tier": "verified",
+          "source": {
+            "node": "finding/sugiyama-2008-jam-without-bottleneck.yml",
+            "span": "With 23 cars, a jam formed again at the",
+            "tier_span": "same speed. [verified]"
+          }
+        },
+        {
+          "name": "perturbation",
+          "value": 0.1,
+          "unit": "m",
+          "tier": "verified",
+          "source": {
+            "node": "finding/idm-ring-table-i-simulation.yml",
+            "span": "starting at the model's uniform equilibrium, each displaced by up to ±0.1 m (seed 1; seeds",
+            "tier_span": "Table I draws; figures are taken over the last 300 s. [verified]"
+          }
+        },
+        {
+          "name": "seed",
+          "value": 1,
+          "unit": "1",
+          "tier": "verified",
+          "source": {
+            "node": "finding/idm-ring-table-i-simulation.yml",
+            "span": "starting at the model's uniform equilibrium, each displaced by up to ±0.1 m (seed 1; seeds",
+            "tier_span": "Table I draws; figures are taken over the last 300 s. [verified]",
+            "note": "The draw is Python's random.Random(1). Over seeds 1–50 the 22-car ring settles into one jam with eight cars stopped (26 draws) or two jams with none (24); seed 1 gives two jams. The engine's generator is not Python's, so the same seed draws a different start."
+          }
+        },
+        {
+          "name": "time_step",
+          "value": 0.05,
+          "unit": "s",
+          "tier": "verified",
+          "source": {
+            "node": "finding/idm-ring-table-i-simulation.yml",
+            "span": "Ballistic update with a 0.05 s step, for 1200 s, or 7200 s for the",
+            "tier_span": "Table I draws; figures are taken over the last 300 s. [verified]"
+          }
+        },
+        {
+          "name": "duration",
+          "value": 1200,
+          "unit": "s",
+          "tier": "verified",
+          "source": {
+            "node": "finding/idm-ring-table-i-simulation.yml",
+            "span": "Ballistic update with a 0.05 s step, for 1200 s, or 7200 s for the",
+            "tier_span": "Table I draws; figures are taken over the last 300 s. [verified]",
+            "note": "1200 s for the seed-1 runs the reference fixtures are taken from; 7200 s for the draws."
+          }
+        },
+        {
+          "name": "window",
+          "value": 300,
+          "unit": "s",
+          "tier": "verified",
+          "source": {
+            "node": "finding/idm-ring-table-i-simulation.yml",
+            "span": "figures are taken over the last 300 s. [verified]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "weidmann-curve",
+      "kind": "speed-density-curve",
+      "parameters": []
+    },
+    {
+      "id": "weidmann-at-1-5",
+      "kind": "speed-density-point",
+      "parameters": [
+        {
+          "name": "density",
+          "value": 1.5,
+          "unit": "1/m^2",
+          "tier": "inference",
+          "source": {
+            "node": "model/weidmann-speed-density-function.yml",
+            "span": "At 1.5 P/m², the formula gives about",
+            "tier_span": "0.81 m/s, 60% of free speed. [inference]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "seyfried-bottleneck-0-8",
+      "kind": "level-bottleneck",
+      "parameters": [
+        {
+          "name": "width",
+          "value": 0.8,
+          "unit": "m",
+          "tier": "verified",
+          "source": {
+            "node": "finding/bottleneck-specific-flow-experiments.yml",
+            "span": "metre per second at 0.8 to 1.2 m",
+            "tier_span": "metre per second at 0.8 to 1.2 m, \"a small but systematic increase\". [verified]",
+            "note": "Five widths in 0.1 m steps, one per stated flow."
+          }
+        },
+        {
+          "name": "people",
+          "value": 60,
+          "unit": "persons",
+          "tier": "verified",
+          "source": {
+            "node": "finding/bottleneck-specific-flow-experiments.yml",
+            "span": "With 60 people, specific flow was 1.61, 1.86, 1.90, 1.93 and 1.97 persons per",
+            "tier_span": "metre per second at 0.8 to 1.2 m, \"a small but systematic increase\". [verified]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "seyfried-bottleneck-0-9",
+      "kind": "level-bottleneck",
+      "parameters": [
+        {
+          "name": "width",
+          "value": 0.9,
+          "unit": "m",
+          "tier": "verified",
+          "source": {
+            "node": "finding/bottleneck-specific-flow-experiments.yml",
+            "span": "metre per second at 0.8 to 1.2 m",
+            "tier_span": "metre per second at 0.8 to 1.2 m, \"a small but systematic increase\". [verified]",
+            "note": "Five widths in 0.1 m steps, one per stated flow."
+          }
+        },
+        {
+          "name": "people",
+          "value": 60,
+          "unit": "persons",
+          "tier": "verified",
+          "source": {
+            "node": "finding/bottleneck-specific-flow-experiments.yml",
+            "span": "With 60 people, specific flow was 1.61, 1.86, 1.90, 1.93 and 1.97 persons per",
+            "tier_span": "metre per second at 0.8 to 1.2 m, \"a small but systematic increase\". [verified]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "seyfried-bottleneck-1-0",
+      "kind": "level-bottleneck",
+      "parameters": [
+        {
+          "name": "width",
+          "value": 1.0,
+          "unit": "m",
+          "tier": "verified",
+          "source": {
+            "node": "finding/bottleneck-specific-flow-experiments.yml",
+            "span": "metre per second at 0.8 to 1.2 m",
+            "tier_span": "metre per second at 0.8 to 1.2 m, \"a small but systematic increase\". [verified]",
+            "note": "Five widths in 0.1 m steps, one per stated flow."
+          }
+        },
+        {
+          "name": "people",
+          "value": 60,
+          "unit": "persons",
+          "tier": "verified",
+          "source": {
+            "node": "finding/bottleneck-specific-flow-experiments.yml",
+            "span": "With 60 people, specific flow was 1.61, 1.86, 1.90, 1.93 and 1.97 persons per",
+            "tier_span": "metre per second at 0.8 to 1.2 m, \"a small but systematic increase\". [verified]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "seyfried-bottleneck-1-1",
+      "kind": "level-bottleneck",
+      "parameters": [
+        {
+          "name": "width",
+          "value": 1.1,
+          "unit": "m",
+          "tier": "verified",
+          "source": {
+            "node": "finding/bottleneck-specific-flow-experiments.yml",
+            "span": "metre per second at 0.8 to 1.2 m",
+            "tier_span": "metre per second at 0.8 to 1.2 m, \"a small but systematic increase\". [verified]",
+            "note": "Five widths in 0.1 m steps, one per stated flow."
+          }
+        },
+        {
+          "name": "people",
+          "value": 60,
+          "unit": "persons",
+          "tier": "verified",
+          "source": {
+            "node": "finding/bottleneck-specific-flow-experiments.yml",
+            "span": "With 60 people, specific flow was 1.61, 1.86, 1.90, 1.93 and 1.97 persons per",
+            "tier_span": "metre per second at 0.8 to 1.2 m, \"a small but systematic increase\". [verified]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "seyfried-bottleneck-1-2",
+      "kind": "level-bottleneck",
+      "parameters": [
+        {
+          "name": "width",
+          "value": 1.2,
+          "unit": "m",
+          "tier": "verified",
+          "source": {
+            "node": "finding/bottleneck-specific-flow-experiments.yml",
+            "span": "metre per second at 0.8 to 1.2 m",
+            "tier_span": "metre per second at 0.8 to 1.2 m, \"a small but systematic increase\". [verified]",
+            "note": "Five widths in 0.1 m steps, one per stated flow."
+          }
+        },
+        {
+          "name": "people",
+          "value": 60,
+          "unit": "persons",
+          "tier": "verified",
+          "source": {
+            "node": "finding/bottleneck-specific-flow-experiments.yml",
+            "span": "With 60 people, specific flow was 1.61, 1.86, 1.90, 1.93 and 1.97 persons per",
+            "tier_span": "metre per second at 0.8 to 1.2 m, \"a small but systematic increase\". [verified]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "seyfried-bottleneck-widths",
+      "kind": "level-bottleneck-widths",
+      "parameters": [
+        {
+          "name": "width_min",
+          "value": 0.8,
+          "unit": "m",
+          "tier": "verified",
+          "source": {
+            "node": "finding/bottleneck-specific-flow-experiments.yml",
+            "span": "Widths ran from 0.8 to 1.2 m, with 20, 40 or 60 people starting at 3.3 persons/m².",
+            "tier_span": "[verified] With 60 people, specific flow was"
+          }
+        },
+        {
+          "name": "width_max",
+          "value": 1.2,
+          "unit": "m",
+          "tier": "verified",
+          "source": {
+            "node": "finding/bottleneck-specific-flow-experiments.yml",
+            "span": "Widths ran from 0.8 to 1.2 m, with 20, 40 or 60 people starting at 3.3 persons/m².",
+            "tier_span": "[verified] With 60 people, specific flow was"
+          }
+        }
+      ]
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "sugiyama-22-wave-speed",
+      "finding": "finding/sugiyama-2008-jam-without-bottleneck.yml",
+      "kind": "empirical",
+      "model": "model/intelligent-driver-model.yml",
+      "parameter_sets": [
+        "table-i",
+        "sugiyama-ring-refit"
+      ],
+      "scenario": "sugiyama-ring-22",
+      "measure": "wave_speed",
+      "target": {
+        "value": -20,
+        "stated": "20",
+        "band": [
+          -23,
+          -17
+        ],
+        "unit": "km/h",
+        "tier": "verified",
+        "source": {
+          "node": "finding/sugiyama-2008-jam-without-bottleneck.yml",
+          "span": "It moved backward \"with a velocity of roughly",
+          "tier_span": "20 km h−1\" and kept its size and speed. [verified]",
+          "note": "Upstream, so negative in the engine's convention (ground frame, direction of travel positive)."
+        },
+        "band_source": {
+          "node": "model/intelligent-driver-model.yml",
+          "span": "- a wave moving upstream at 17–23 km/h.",
+          "tier_span": "Seven sets passed all four, every one with T of 0.5 or 0.6 s and s0 of 1 m. [verified]",
+          "note": "One of four bands traffic-design's idm-ring calculator set around Sugiyama's figures; the band is the calculator's choice, stated in the model node."
+        }
+      }
+    },
+    {
+      "id": "sugiyama-23-wave-speed",
+      "finding": "finding/sugiyama-2008-jam-without-bottleneck.yml",
+      "kind": "empirical",
+      "model": "model/intelligent-driver-model.yml",
+      "parameter_sets": [
+        "table-i",
+        "sugiyama-ring-refit"
+      ],
+      "scenario": "sugiyama-ring-23",
+      "measure": "wave_speed",
+      "target": {
+        "value": -20,
+        "stated": "20",
+        "band": [
+          -23,
+          -17
+        ],
+        "unit": "km/h",
+        "tier": "verified",
+        "source": {
+          "node": "finding/sugiyama-2008-jam-without-bottleneck.yml",
+          "span": "With 23 cars, a jam formed again at the",
+          "tier_span": "same speed. [verified]",
+          "note": "Same speed as with 22 cars."
+        },
+        "band_source": {
+          "node": "model/intelligent-driver-model.yml",
+          "span": "- a wave moving upstream at 17–23 km/h.",
+          "tier_span": "Seven sets passed all four, every one with T of 0.5 or 0.6 s and s0 of 1 m. [verified]",
+          "note": "One of four bands traffic-design's idm-ring calculator set around Sugiyama's figures; the band is the calculator's choice, stated in the model node."
+        }
+      }
+    },
+    {
+      "id": "sugiyama-22-cruise-speed",
+      "finding": "finding/sugiyama-2008-jam-without-bottleneck.yml",
+      "kind": "empirical",
+      "model": "model/intelligent-driver-model.yml",
+      "parameter_sets": [
+        "table-i",
+        "sugiyama-ring-refit"
+      ],
+      "scenario": "sugiyama-ring-22",
+      "measure": "equilibrium_speed",
+      "target": {
+        "value": 30,
+        "stated": "30",
+        "band": [
+          25,
+          35
+        ],
+        "unit": "km/h",
+        "tier": "verified",
+        "source": {
+          "node": "finding/sugiyama-2008-jam-without-bottleneck.yml",
+          "span": "Twenty-two cars began cruising at about 30 km/h, almost evenly spaced, on a flat single-lane",
+          "tier_span": "20 km h−1\" and kept its size and speed. [verified]",
+          "note": "Compared, as the idm-ring calculator does, with the model's uniform equilibrium speed at the ring's spacing."
+        },
+        "band_source": {
+          "node": "model/intelligent-driver-model.yml",
+          "span": "- uniform speed 25–35 km/h;",
+          "tier_span": "Seven sets passed all four, every one with T of 0.5 or 0.6 s and s0 of 1 m. [verified]",
+          "note": "One of four bands traffic-design's idm-ring calculator set around Sugiyama's figures; the band is the calculator's choice, stated in the model node."
+        }
+      }
+    },
+    {
+      "id": "sugiyama-22-stopped-cars",
+      "finding": "finding/sugiyama-2008-jam-without-bottleneck.yml",
+      "kind": "empirical",
+      "model": "model/intelligent-driver-model.yml",
+      "parameter_sets": [
+        "table-i",
+        "sugiyama-ring-refit"
+      ],
+      "scenario": "sugiyama-ring-22",
+      "measure": "stopped_max",
+      "target": {
+        "value": 5,
+        "stated": "five",
+        "band": [
+          3,
+          8
+        ],
+        "unit": "veh",
+        "tier": "verified",
+        "source": {
+          "node": "finding/sugiyama-2008-jam-without-bottleneck.yml",
+          "span": "ring of 230 m. Small headway fluctuations grew, and after about 3 minutes a jam of five",
+          "tier_span": "20 km h−1\" and kept its size and speed. [verified]",
+          "note": "With Table I parameters this depends on the draw: about half of all 22-car draws stop eight cars and the rest none, so either outcome is inside or outside the band by chance (finding/idm-ring-table-i-simulation.yml)."
+        },
+        "band_source": {
+          "node": "model/intelligent-driver-model.yml",
+          "span": "- three to eight cars stopped;",
+          "tier_span": "Seven sets passed all four, every one with T of 0.5 or 0.6 s and s0 of 1 m. [verified]",
+          "note": "One of four bands traffic-design's idm-ring calculator set around Sugiyama's figures; the band is the calculator's choice, stated in the model node."
+        }
+      }
+    },
+    {
+      "id": "sugiyama-22-fastest-car",
+      "finding": "finding/sugiyama-2008-jam-without-bottleneck.yml",
+      "kind": "empirical",
+      "model": "model/intelligent-driver-model.yml",
+      "parameter_sets": [
+        "table-i",
+        "sugiyama-ring-refit"
+      ],
+      "scenario": "sugiyama-ring-22",
+      "measure": "max_speed",
+      "target": {
+        "band": [
+          35,
+          45
+        ],
+        "unit": "km/h",
+        "tier": "verified",
+        "source": {
+          "node": "model/intelligent-driver-model.yml",
+          "span": "- fastest car 35–45 km/h;",
+          "tier_span": "Seven sets passed all four, every one with T of 0.5 or 0.6 s and s0 of 1 m. [verified]",
+          "note": "The 40 km/h the band surrounds is stated in catalog/sugiyama-2008.md, not in a node, so only the band is exported."
+        },
+        "band_source": {
+          "node": "model/intelligent-driver-model.yml",
+          "span": "- fastest car 35–45 km/h;",
+          "tier_span": "Seven sets passed all four, every one with T of 0.5 or 0.6 s and s0 of 1 m. [verified]",
+          "note": "One of four bands traffic-design's idm-ring calculator set around Sugiyama's figures; the band is the calculator's choice, stated in the model node."
+        }
+      }
+    },
+    {
+      "id": "idm-ring-22-wave-speed",
+      "finding": "finding/idm-ring-table-i-simulation.yml",
+      "kind": "reference-implementation",
+      "model": "model/intelligent-driver-model.yml",
+      "parameter_sets": [
+        "table-i"
+      ],
+      "scenario": "sugiyama-ring-22",
+      "measure": "wave_speed",
+      "target": {
+        "value": -12.3,
+        "stated": "12.3",
+        "unit": "km/h",
+        "tier": "verified",
+        "source": {
+          "node": "finding/idm-ring-table-i-simulation.yml",
+          "span": "- the jams moved upstream at 12.3 km/h.",
+          "tier_span": "perturbation, they moved at 9.6–12.8 km/h, always as two jams. [verified]",
+          "note": "Seed 1, which settles into two jams. In the 26 of 50 draws that settle into one jam the wave moves at 13.6 km/h and the spread is 6.7 km/h; the mean is 7.0–7.1 km/h in both states."
+        }
+      },
+      "tolerance": {
+        "kind": "absolute",
+        "value": 0.1,
+        "source": {
+          "node": "finding/idm-ring-table-i-simulation.yml",
+          "span": "figure but onset moved by more than 0.1 km/h. [verified]",
+          "note": "The corpus's own step-size sensitivity: at a 0.02 s step no figure but onset moved by more than this."
+        }
+      }
+    },
+    {
+      "id": "idm-ring-23-wave-speed",
+      "finding": "finding/idm-ring-table-i-simulation.yml",
+      "kind": "reference-implementation",
+      "model": "model/intelligent-driver-model.yml",
+      "parameter_sets": [
+        "table-i"
+      ],
+      "scenario": "sugiyama-ring-23",
+      "measure": "wave_speed",
+      "target": {
+        "value": -12.8,
+        "stated": "12.8",
+        "unit": "km/h",
+        "tier": "verified",
+        "source": {
+          "node": "finding/idm-ring-table-i-simulation.yml",
+          "span": "With 23 cars they moved at 12.8 km/h.",
+          "tier_span": "perturbation, they moved at 9.6–12.8 km/h, always as two jams. [verified]",
+          "note": "Seed 1. With 23 cars, 49 of 50 draws settle into two jams."
+        }
+      },
+      "tolerance": {
+        "kind": "absolute",
+        "value": 0.1,
+        "source": {
+          "node": "finding/idm-ring-table-i-simulation.yml",
+          "span": "figure but onset moved by more than 0.1 km/h. [verified]",
+          "note": "The corpus's own step-size sensitivity: at a 0.02 s step no figure but onset moved by more than this."
+        }
+      }
+    },
+    {
+      "id": "idm-ring-22-equilibrium-speed",
+      "finding": "finding/idm-ring-table-i-simulation.yml",
+      "kind": "reference-implementation",
+      "model": "model/intelligent-driver-model.yml",
+      "parameter_sets": [
+        "table-i"
+      ],
+      "scenario": "sugiyama-ring-22",
+      "measure": "equilibrium_speed",
+      "target": {
+        "value": 7.8,
+        "stated": "7.8",
+        "unit": "km/h",
+        "tier": "inference",
+        "source": {
+          "node": "finding/idm-ring-table-i-simulation.yml",
+          "span": "- The model's uniform speed at the ring's spacing is 7.8 km/h, and its cars average about",
+          "tier_span": "[inference] Source: [Sugiyama et al. 2008]",
+          "note": "The uniform equilibrium does not depend on the draw."
+        }
+      },
+      "tolerance": {
+        "kind": "stated-precision"
+      }
+    },
+    {
+      "id": "idm-ring-22-min-speed",
+      "finding": "finding/idm-ring-table-i-simulation.yml",
+      "kind": "reference-implementation",
+      "model": "model/intelligent-driver-model.yml",
+      "parameter_sets": [
+        "table-i"
+      ],
+      "scenario": "sugiyama-ring-22",
+      "measure": "min_speed",
+      "target": {
+        "value": 2.1,
+        "stated": "2.1",
+        "unit": "km/h",
+        "tier": "verified",
+        "source": {
+          "node": "finding/idm-ring-table-i-simulation.yml",
+          "span": "- over the last 300 s, the slowest car fell to 2.1 km/h, around a mean of 7.1 km/h, with a",
+          "tier_span": "perturbation, they moved at 9.6–12.8 km/h, always as two jams. [verified]",
+          "note": "Seed 1, which settles into two jams. In the 26 of 50 draws that settle into one jam the wave moves at 13.6 km/h and the spread is 6.7 km/h; the mean is 7.0–7.1 km/h in both states."
+        }
+      },
+      "tolerance": {
+        "kind": "absolute",
+        "value": 0.1,
+        "source": {
+          "node": "finding/idm-ring-table-i-simulation.yml",
+          "span": "figure but onset moved by more than 0.1 km/h. [verified]",
+          "note": "The corpus's own step-size sensitivity: at a 0.02 s step no figure but onset moved by more than this."
+        }
+      }
+    },
+    {
+      "id": "idm-ring-22-mean-speed",
+      "finding": "finding/idm-ring-table-i-simulation.yml",
+      "kind": "reference-implementation",
+      "model": "model/intelligent-driver-model.yml",
+      "parameter_sets": [
+        "table-i"
+      ],
+      "scenario": "sugiyama-ring-22",
+      "measure": "mean_speed",
+      "target": {
+        "value": 7.1,
+        "stated": "7.1",
+        "unit": "km/h",
+        "tier": "verified",
+        "source": {
+          "node": "finding/idm-ring-table-i-simulation.yml",
+          "span": "- over the last 300 s, the slowest car fell to 2.1 km/h, around a mean of 7.1 km/h, with a",
+          "tier_span": "perturbation, they moved at 9.6–12.8 km/h, always as two jams. [verified]",
+          "note": "Seed 1, which settles into two jams. In the 26 of 50 draws that settle into one jam the wave moves at 13.6 km/h and the spread is 6.7 km/h; the mean is 7.0–7.1 km/h in both states."
+        }
+      },
+      "tolerance": {
+        "kind": "absolute",
+        "value": 0.1,
+        "source": {
+          "node": "finding/idm-ring-table-i-simulation.yml",
+          "span": "figure but onset moved by more than 0.1 km/h. [verified]",
+          "note": "The corpus's own step-size sensitivity: at a 0.02 s step no figure but onset moved by more than this."
+        }
+      }
+    },
+    {
+      "id": "idm-ring-22-speed-sd",
+      "finding": "finding/idm-ring-table-i-simulation.yml",
+      "kind": "reference-implementation",
+      "model": "model/intelligent-driver-model.yml",
+      "parameter_sets": [
+        "table-i"
+      ],
+      "scenario": "sugiyama-ring-22",
+      "measure": "speed_sd",
+      "target": {
+        "value": 3.7,
+        "stated": "3.7",
+        "unit": "km/h",
+        "tier": "verified",
+        "source": {
+          "node": "finding/idm-ring-table-i-simulation.yml",
+          "span": "spread across cars of 3.7 km/h;",
+          "tier_span": "perturbation, they moved at 9.6–12.8 km/h, always as two jams. [verified]",
+          "note": "Seed 1, which settles into two jams. In the 26 of 50 draws that settle into one jam the wave moves at 13.6 km/h and the spread is 6.7 km/h; the mean is 7.0–7.1 km/h in both states."
+        }
+      },
+      "tolerance": {
+        "kind": "absolute",
+        "value": 0.1,
+        "source": {
+          "node": "finding/idm-ring-table-i-simulation.yml",
+          "span": "figure but onset moved by more than 0.1 km/h. [verified]",
+          "note": "The corpus's own step-size sensitivity: at a 0.02 s step no figure but onset moved by more than this."
+        }
+      }
+    },
+    {
+      "id": "weidmann-peak-specific-flow",
+      "finding": "model/weidmann-speed-density-function.yml",
+      "kind": "derivation",
+      "model": "model/weidmann-speed-density-function.yml",
+      "parameter_sets": [
+        "weidmann-1993"
+      ],
+      "scenario": "weidmann-curve",
+      "measure": "peak_specific_flow",
+      "target": {
+        "value": 1.225,
+        "stated": "1.225",
+        "unit": "1/(m*s)",
+        "tier": "inference",
+        "source": {
+          "node": "model/weidmann-speed-density-function.yml",
+          "span": "(Eq. 18). [verified] Its maximum, 1.225 P/(m·s) at D = 1.75 P/m² and v = 0.70 m/s,",
+          "tier_span": "is reproduced numerically from Eq. 18. [inference]"
+        }
+      },
+      "tolerance": {
+        "kind": "stated-precision"
+      }
+    },
+    {
+      "id": "weidmann-density-at-peak",
+      "finding": "model/weidmann-speed-density-function.yml",
+      "kind": "derivation",
+      "model": "model/weidmann-speed-density-function.yml",
+      "parameter_sets": [
+        "weidmann-1993"
+      ],
+      "scenario": "weidmann-curve",
+      "measure": "density_at_peak",
+      "target": {
+        "value": 1.75,
+        "stated": "1.75",
+        "unit": "1/m^2",
+        "tier": "inference",
+        "source": {
+          "node": "model/weidmann-speed-density-function.yml",
+          "span": "(Eq. 18). [verified] Its maximum, 1.225 P/(m·s) at D = 1.75 P/m² and v = 0.70 m/s,",
+          "tier_span": "is reproduced numerically from Eq. 18. [inference]"
+        }
+      },
+      "tolerance": {
+        "kind": "stated-precision"
+      }
+    },
+    {
+      "id": "weidmann-speed-at-peak",
+      "finding": "model/weidmann-speed-density-function.yml",
+      "kind": "derivation",
+      "model": "model/weidmann-speed-density-function.yml",
+      "parameter_sets": [
+        "weidmann-1993"
+      ],
+      "scenario": "weidmann-curve",
+      "measure": "speed_at_peak",
+      "target": {
+        "value": 0.7,
+        "stated": "0.70",
+        "unit": "m/s",
+        "tier": "inference",
+        "source": {
+          "node": "model/weidmann-speed-density-function.yml",
+          "span": "(Eq. 18). [verified] Its maximum, 1.225 P/(m·s) at D = 1.75 P/m² and v = 0.70 m/s,",
+          "tier_span": "is reproduced numerically from Eq. 18. [inference]"
+        }
+      },
+      "tolerance": {
+        "kind": "stated-precision"
+      }
+    },
+    {
+      "id": "weidmann-speed-at-1-5",
+      "finding": "model/weidmann-speed-density-function.yml",
+      "kind": "derivation",
+      "model": "model/weidmann-speed-density-function.yml",
+      "parameter_sets": [
+        "weidmann-1993"
+      ],
+      "scenario": "weidmann-at-1-5",
+      "measure": "speed",
+      "target": {
+        "value": 0.81,
+        "stated": "0.81",
+        "unit": "m/s",
+        "tier": "inference",
+        "source": {
+          "node": "model/weidmann-speed-density-function.yml",
+          "span": "0.81 m/s, 60% of free speed. [inference]"
+        }
+      },
+      "tolerance": {
+        "kind": "stated-precision"
+      }
+    },
+    {
+      "id": "seyfried-n60-specific-flow-0-8",
+      "finding": "finding/bottleneck-specific-flow-experiments.yml",
+      "kind": "empirical",
+      "model": "model/weidmann-speed-density-function.yml",
+      "parameter_sets": [
+        "weidmann-1993"
+      ],
+      "scenario": "seyfried-bottleneck-0-8",
+      "measure": "bottleneck_specific_flow",
+      "target": {
+        "value": 1.61,
+        "stated": "1.61",
+        "unit": "1/(m*s)",
+        "tier": "verified",
+        "source": {
+          "node": "finding/bottleneck-specific-flow-experiments.yml",
+          "span": "With 60 people, specific flow was 1.61, 1.86, 1.90, 1.93 and 1.97 persons per",
+          "tier_span": "metre per second at 0.8 to 1.2 m, \"a small but systematic increase\". [verified]"
+        }
+      }
+    },
+    {
+      "id": "seyfried-n60-specific-flow-0-9",
+      "finding": "finding/bottleneck-specific-flow-experiments.yml",
+      "kind": "empirical",
+      "model": "model/weidmann-speed-density-function.yml",
+      "parameter_sets": [
+        "weidmann-1993"
+      ],
+      "scenario": "seyfried-bottleneck-0-9",
+      "measure": "bottleneck_specific_flow",
+      "target": {
+        "value": 1.86,
+        "stated": "1.86",
+        "unit": "1/(m*s)",
+        "tier": "verified",
+        "source": {
+          "node": "finding/bottleneck-specific-flow-experiments.yml",
+          "span": "With 60 people, specific flow was 1.61, 1.86, 1.90, 1.93 and 1.97 persons per",
+          "tier_span": "metre per second at 0.8 to 1.2 m, \"a small but systematic increase\". [verified]"
+        }
+      }
+    },
+    {
+      "id": "seyfried-n60-specific-flow-1-0",
+      "finding": "finding/bottleneck-specific-flow-experiments.yml",
+      "kind": "empirical",
+      "model": "model/weidmann-speed-density-function.yml",
+      "parameter_sets": [
+        "weidmann-1993"
+      ],
+      "scenario": "seyfried-bottleneck-1-0",
+      "measure": "bottleneck_specific_flow",
+      "target": {
+        "value": 1.9,
+        "stated": "1.90",
+        "unit": "1/(m*s)",
+        "tier": "verified",
+        "source": {
+          "node": "finding/bottleneck-specific-flow-experiments.yml",
+          "span": "With 60 people, specific flow was 1.61, 1.86, 1.90, 1.93 and 1.97 persons per",
+          "tier_span": "metre per second at 0.8 to 1.2 m, \"a small but systematic increase\". [verified]"
+        }
+      }
+    },
+    {
+      "id": "seyfried-n60-specific-flow-1-1",
+      "finding": "finding/bottleneck-specific-flow-experiments.yml",
+      "kind": "empirical",
+      "model": "model/weidmann-speed-density-function.yml",
+      "parameter_sets": [
+        "weidmann-1993"
+      ],
+      "scenario": "seyfried-bottleneck-1-1",
+      "measure": "bottleneck_specific_flow",
+      "target": {
+        "value": 1.93,
+        "stated": "1.93",
+        "unit": "1/(m*s)",
+        "tier": "verified",
+        "source": {
+          "node": "finding/bottleneck-specific-flow-experiments.yml",
+          "span": "With 60 people, specific flow was 1.61, 1.86, 1.90, 1.93 and 1.97 persons per",
+          "tier_span": "metre per second at 0.8 to 1.2 m, \"a small but systematic increase\". [verified]"
+        }
+      }
+    },
+    {
+      "id": "seyfried-n60-specific-flow-1-2",
+      "finding": "finding/bottleneck-specific-flow-experiments.yml",
+      "kind": "empirical",
+      "model": "model/weidmann-speed-density-function.yml",
+      "parameter_sets": [
+        "weidmann-1993"
+      ],
+      "scenario": "seyfried-bottleneck-1-2",
+      "measure": "bottleneck_specific_flow",
+      "target": {
+        "value": 1.97,
+        "stated": "1.97",
+        "unit": "1/(m*s)",
+        "tier": "verified",
+        "source": {
+          "node": "finding/bottleneck-specific-flow-experiments.yml",
+          "span": "With 60 people, specific flow was 1.61, 1.86, 1.90, 1.93 and 1.97 persons per",
+          "tier_span": "metre per second at 0.8 to 1.2 m, \"a small but systematic increase\". [verified]"
+        }
+      }
+    },
+    {
+      "id": "seyfried-flow-width-slope",
+      "finding": "finding/bottleneck-specific-flow-experiments.yml",
+      "kind": "empirical",
+      "model": "model/weidmann-speed-density-function.yml",
+      "parameter_sets": [
+        "weidmann-1993"
+      ],
+      "scenario": "seyfried-bottleneck-widths",
+      "measure": "bottleneck_flow_per_width",
+      "target": {
+        "value": 1.9,
+        "stated": "1.9",
+        "unit": "1/(m*s)",
+        "tier": "verified",
+        "source": {
+          "node": "finding/bottleneck-specific-flow-experiments.yml",
+          "span": "The 1.9 recorded here is the slope of the line labelled \"1.9 b\" in the paper's Figure 9.",
+          "tier_span": "The text does not call it a fit. [verified]"
+        }
+      }
+    }
+  ]
+}

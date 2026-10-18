@@ -5,10 +5,10 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/idm-ring.py
-input_state: 7d013b9ad68d5705653c719afa5ad33ee19016d66ef0e0cd36386c00cb14730a
+input_state: 9ba70a2e68983fd6bb7bf542ebb7f8e6fa9f25aca3c9fb6f078f94ac78a3f0f0
 input:
-  commit: 5b0fe35389ae34bf3058b113e0a86127f8e42fdc
-  manifest_sha256: 7afd7d599338cac2ec0b92b45e10448113a5e0905d944962f76161642db22070
+  commit: 3186b07711fd4d016e134a93da7ecabc27bc7973
+  manifest_sha256: 975621d9188edb7fae4467502dcb2f12b20dabedb9eac68a69adff47766cdc82
   config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
   reads:
   - .yidam/capabilities/idm-ring.py

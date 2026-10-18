@@ -5,7 +5,8 @@
 # the three signal-timing and sight-distance calculators built, in
 # .yidam/decisions/capabilities-review.yml; trajectory-datasets and surrogate-safety withdrawn
 # in .yidam/decisions/trajectory-withdrawal.yml; ped-dynamics-archive built in Python, its crate
-# stub removed, in .yidam/decisions/ped-dynamics-archive.yml.
+# stub removed, in .yidam/decisions/ped-dynamics-archive.yml; engine-pack in
+# .yidam/decisions/engine-pack.yml.
 
 # ── connectors ────────────────────────────────────────────────────────────────
 
@@ -103,4 +104,26 @@ kind   = "calculator"
 run    = ["python3", ".yidam/capabilities/idm-ring.py"]
 reads  = [".yidam/capabilities/idm-ring.py", ".yidam/corpus/model/intelligent-driver-model.yml", ".yidam/corpus/finding/sugiyama-2008-jam-without-bottleneck.yml"]
 writes = [".yidam/computed/idm-ring.yml"]
+verb   = "compute"
+
+# The corpus's models and parameter sets, generated from the parameter class, with the
+# scenarios, conformance fixtures and effects city-engine runs them against, as the engine's
+# pack format (city-engine schema/engine-pack.schema.json). Every quoted span is checked against
+# the node it names before the pack is written; what is left out is listed with its reason.
+# Decided in .yidam/decisions/engine-pack.yml.
+[capability.engine-pack]
+kind   = "calculator"
+run    = ["python3", ".yidam/capabilities/engine-pack.py"]
+reads  = [
+  ".yidam/capabilities/engine-pack.py",
+  ".yidam/corpus/parameter/**",
+  ".yidam/corpus/model/**",
+  ".yidam/corpus/finding/sugiyama-2008-jam-without-bottleneck.yml",
+  ".yidam/corpus/finding/idm-ring-table-i-simulation.yml",
+  ".yidam/corpus/finding/bottleneck-specific-flow-experiments.yml",
+  ".yidam/corpus/performance-measure/pedestrian-density.yml",
+  ".yidam/corpus/mechanism/density-limits-walking-speed.yml",
+  ".yidam/corpus/human-factor/walking-speed.yml",
+]
+writes = [".yidam/computed/engine-pack.json", ".yidam/computed/engine-pack-omissions.yml"]
 verb   = "compute"

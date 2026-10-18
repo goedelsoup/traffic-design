@@ -1,0 +1,139 @@
+# What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
+# .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
+input_commit: c7bacb1d3068e54bd346eaeaa71d94059425d567
+exported:
+  models: 16
+  parameter_sets: 23
+  parameters: 79
+  scenarios: 10
+  fixtures: 21
+  effects: 1
+models:
+  - model: model/bpr-volume-delay-function.yml
+    sets: [barka-2021]
+  - model: model/brake-light-cellular-automaton.yml
+    sets: [knospe-2000]
+  - model: model/collision-free-speed-model.yml
+    sets: [2015]
+  - model: model/fastest-path-speed-radius.yml
+    sets: [cross-slope-e-minus-0-02, cross-slope-e-plus-0-02]
+  - model: model/floor-field-cellular-automaton.yml
+    sets: [kirchner-and-schadschneider-2002]
+  - model: model/hcm-pedestrian-critical-gap.yml
+    sets: [nchrp-562]
+  - model: model/intelligent-driver-model.yml
+    sets: [table-i, sugiyama-ring-refit]
+  - model: model/intend-wait-cross-pedestrian-model.yml
+    sets: [rasouli-kotseruba-2022]
+  - model: model/optimal-velocity-model.yml
+    sets: [bando-2000]
+  - model: model/pedestrian-behavioral-heuristics-model.yml
+    sets: [crowd-runs, two-person-runs, 2011]
+  - model: model/pouw-2024-stair-speed-mixture.yml
+    sets: [ascending, descending]
+  - model: model/single-file-required-length.yml
+    sets: [seyfried-2005]
+  - model: model/social-force-model.yml
+    sets: [2000-body-force, 1995-simulation, 2007-trajectory-fit]
+  - model: model/time-to-collision-power-law.yml
+    sets: [data-analysis]
+  - model: model/webster-optimum-cycle-length.yml
+    sets: [fhwa-hop-08-024-signal-timing-manual]
+  - model: model/weidmann-speed-density-function.yml
+    sets: [weidmann-1993]
+omitted_models:
+  - node: model/bicycle-free-riding-power-model.yml
+    reason: "no formulation line carries [verified] or [inference]"
+  - node: model/generalized-centrifugal-force-model.yml
+    reason: "no formulation line carries [verified] or [inference]"
+  - node: model/mobil-lane-changing.yml
+    reason: "no formulation line carries [verified] or [inference]"
+omitted_parameters:
+  - node: parameter/bpr-volume-delay-function-b-thessaloniki.yml
+    reason: "distribution observed-range without the values the schema needs for it"
+  - node: parameter/brake-light-cellular-automaton-car-length.yml
+    reason: "unit 'cells' has no engine unit"
+  - node: parameter/brake-light-cellular-automaton-gapsecurity.yml
+    reason: "unit 'cells' has no engine unit"
+  - node: parameter/brake-light-cellular-automaton-vmax.yml
+    reason: "unit 'cells/s' has no engine unit"
+  - node: parameter/fastest-path-speed-radius-coefficient-minus.yml
+    reason: "unit 'mph, with R in ft' has no engine unit"
+  - node: parameter/fastest-path-speed-radius-coefficient-plus.yml
+    reason: "unit 'mph, with R in ft' has no engine unit"
+  - node: parameter/floor-field-cellular-automaton-alpha.yml
+    reason: "distribution swept without the values the schema needs for it"
+  - node: parameter/floor-field-cellular-automaton-kd.yml
+    reason: "distribution swept without the values the schema needs for it"
+  - node: parameter/hcm-2010-roundabout-entry-capacity-b-one-lane.yml
+    reason: "unit 'h/pc' has no engine unit"
+  - node: parameter/hcm-2010-roundabout-entry-capacity-b-two-lane-left.yml
+    reason: "unit 'h/pc' has no engine unit"
+  - node: parameter/hcm-2010-roundabout-entry-capacity-b-two-lane-right.yml
+    reason: "unit 'h/pc' has no engine unit"
+  - node: parameter/hcm-2010-roundabout-entry-capacity-capacity-intercept.yml
+    reason: "unit 'pc/h' has no engine unit"
+  - node: parameter/hcm-2010-roundabout-entry-capacity-pce-bicycle.yml
+    reason: "unit 'pc/bicycle' has no engine unit"
+  - node: parameter/hcm-2010-roundabout-entry-capacity-pce-heavy-vehicle.yml
+    reason: "unit 'pc/veh' has no engine unit"
+  - node: parameter/hcm-pedestrian-critical-gap-walking-speed.yml
+    reason: "unit 'ft/s' has no engine unit"
+  - node: parameter/mobil-lane-changing-p.yml
+    reason: "distribution swept without the values the schema needs for it"
+  - node: parameter/nist-tn-1839-stair-exit-flow-correlation-exit-time-coefficient.yml
+    reason: "unit 's, with Pf in persons and Df in m' has no engine unit"
+  - node: parameter/nist-tn-1839-stair-exit-flow-correlation-flow-coefficient.yml
+    reason: "unit 'persons/s, with P in persons and D in m' has no engine unit"
+  - node: parameter/optimal-velocity-model-sensitivity.yml
+    reason: "distribution swept without the values the schema needs for it"
+  - node: parameter/optimal-velocity-model-tanh-slope.yml
+    reason: "unit 'm⁻¹' has no engine unit"
+  - node: parameter/pedestrian-behavioral-heuristics-model-k.yml
+    reason: "unit 'unstated' has no engine unit"
+  - node: parameter/pedestrian-behavioral-heuristics-model-mass.yml
+    reason: "unit 'kg' has no engine unit"
+  - node: parameter/pedestrian-behavioral-heuristics-model-phi-crowd.yml
+    reason: "unit '°' has no engine unit"
+  - node: parameter/pedestrian-behavioral-heuristics-model-phi-two-person.yml
+    reason: "unit '°' has no engine unit"
+  - node: parameter/pouw-2024-stair-speed-mixture-asc-mu-f-linear.yml
+    reason: "unit 'm/s per ped/m²' has no engine unit"
+  - node: parameter/pouw-2024-stair-speed-mixture-asc-mu-f-quadratic.yml
+    reason: "unit 'm/s per (ped/m²)²' has no engine unit"
+  - node: parameter/pouw-2024-stair-speed-mixture-asc-mu-s-slope.yml
+    reason: "unit 'm/s per ped/m²' has no engine unit"
+  - node: parameter/pouw-2024-stair-speed-mixture-asc-sigma-f-slope.yml
+    reason: "unit 'm/s per ped/m²' has no engine unit"
+  - node: parameter/pouw-2024-stair-speed-mixture-asc-sigma-s-slope.yml
+    reason: "unit 'm/s per ped/m²' has no engine unit"
+  - node: parameter/pouw-2024-stair-speed-mixture-desc-mu-f-linear.yml
+    reason: "unit 'm/s per ped/m²' has no engine unit"
+  - node: parameter/pouw-2024-stair-speed-mixture-desc-mu-f-quadratic.yml
+    reason: "unit 'm/s per (ped/m²)²' has no engine unit"
+  - node: parameter/pouw-2024-stair-speed-mixture-desc-mu-s-slope.yml
+    reason: "unit 'm/s per ped/m²' has no engine unit"
+  - node: parameter/pouw-2024-stair-speed-mixture-desc-sigma-f-slope.yml
+    reason: "unit 'm/s per ped/m²' has no engine unit"
+  - node: parameter/pouw-2024-stair-speed-mixture-desc-sigma-s-slope.yml
+    reason: "unit 'm/s per ped/m²' has no engine unit"
+  - node: parameter/social-force-model-a-2000.yml
+    reason: "unit 'N' has no engine unit"
+  - node: parameter/social-force-model-a-2007.yml
+    reason: "unit 'unstated' has no engine unit"
+  - node: parameter/social-force-model-b-2007.yml
+    reason: "unit 'unstated' has no engine unit"
+  - node: parameter/social-force-model-k-2000.yml
+    reason: "unit 'kg/s²' has no engine unit"
+  - node: parameter/social-force-model-kappa-2000.yml
+    reason: "unit 'kg/(m·s)' has no engine unit"
+  - node: parameter/social-force-model-mass-2000.yml
+    reason: "unit 'kg' has no engine unit"
+  - node: parameter/social-force-model-sight-angle-1995.yml
+    reason: "unit '°' has no engine unit"
+  - node: parameter/social-force-model-u0-1995.yml
+    reason: "unit 'm²/s²' has no engine unit"
+  - node: parameter/social-force-model-v0-repulsion-1995.yml
+    reason: "unit 'm²/s²' has no engine unit"
+  - node: parameter/time-to-collision-power-law-k.yml
+    reason: "unit 'arbitrary' has no engine unit"

@@ -1,0 +1,73 @@
+id: engine-pack
+summary: An engine-pack calculator publishes the corpus's models, parameter sets and conformance fixtures as city-engine's pack format, generating the parameters from the parameter class and holding every quoted span to the corpus before it writes
+context: |
+  city-engine runs models this corpus describes and checks them against what the corpus
+  reports. Until now it read a pack written by hand on its side,
+  `packs/traffic-design.interim.json`, pinned to ee06a8d. It covered the IDM ring, Weidmann's
+  speed–density relation and level bottleneck flow. The engine checks every span in a pack
+  against the corpus, and since the ring-draws phase 23 of the interim pack's spans no longer
+  hold: the ring finding's figures, run settings and step-size sentence were rewritten, and the
+  ring-refit tags moved out of reach.
+
+  The parameter class now holds 127 values as typed properties, so most of the pack can be read
+  from the graph rather than written by hand. Scenarios, fixtures and effects cannot. The corpus
+  states them as prose in findings and model nodes.
+decision: |
+  Build `engine-pack`, a calculator, writing `.yidam/computed/engine-pack.json` (pack_format 1,
+  `produced_by.kind` capability, `corpus_commit` the run's input commit) and
+  `.yidam/computed/engine-pack-omissions.yml`.
+  - **Generated: models and parameter sets.** A parameter node is exported when all of these hold:
+    - its standing is verified or inference;
+    - its unit maps onto the schema's units: m, s, m/s, km/h, m/s², dimensionless and s/s
+      (as 1), P/m² (as 1/m²) and s⁻¹;
+    - its distribution has what the schema needs. Point gives a value, normal a mean and sd, and
+      uniform a min and max. Swept with a value gives that value with the swept range as its
+      valid range. Swept with no value, and observed-range, are omitted.
+    Its source span is its own `value:` line (or the lines from the first value property to the
+    last), governed by the first line of its description carrying its tag within 600 bytes. Its
+    set is its `parameter_set`, slugged. With none, the set is the cited catalog entry's stem cut
+    after its year, so `weidmann-1993-…` gives `weidmann-1993`. A parameter with no set, in a
+    model with named sets, joins each of them. A model is exported with its first formulation
+    line as span when one of its parameters is exported and a formulation line carries a tag.
+    Fidelity follows `model_family`:
+    - micro for microscopic simulation, cellular automata and agent-based;
+    - macro and meso for macroscopic flow;
+    - macro for analytical procedures and statistical models.
+    Names come from the file stem after the model's stem. The eleven IDM and Weidmann
+    parameters keep the names the engine already binds (`time_headway`, `free_speed`, …).
+  - **Curated: scenarios, fixtures, effects, and the IDM ring-refit set.** These are carried
+    over from the interim pack, with their spans moved to the text as it now stands:
+    - the ring fixtures take the seed-1 figures of the rewritten finding (12.3 and 12.8 km/h),
+      with the 0.1 km/h step-size sensitivity as tolerance for every one, and a note on the draw
+      that state belongs to;
+    - the Sugiyama stopped-cars fixture notes that under Table I it passes or fails by draw.
+    The refit set stays curated because no parameter node holds it. The model node gives it as
+    one example among seven passing sets.
+  - **Checked as the engine checks it.** Before writing, the step holds every source to
+    city-engine's span rule:
+    - the span is verbatim in the node file;
+    - a text carrying the recorded tier's tag lies within 600 bytes of it;
+    - no span carries [open];
+    - every named node is in the input tree, and every fixture's model, sets and scenario
+      exist in the pack.
+    A curated source that fails stops the run. A generated parameter that fails is omitted and
+    listed with its reason.
+rationale: |
+  - **The corpus publishes its own pack.** A hand-written pack on the engine side goes stale
+    whenever a node is revised, and nothing here notices. As a step, the pack is recomputed
+    when what it reads changes. A revision that breaks a quoted span fails this repository's
+    run rather than the engine's check.
+  - **Generated where the corpus is typed, curated where it is prose.** The parameter class
+    exists so a simulator can read values without parsing prose. Fixtures pair a finding's
+    figure with a scenario and a measure the engine names. No property holds that pairing, and
+    inventing one for this step would be a schema change made for one reader.
+  - **Omit rather than convert.** A unit the engine cannot convert is left out by name. Examples
+    are ft/s, kg, h/pc, cells and the coefficient units. Converting it here would put a figure
+    no node states into a file that claims every figure is quoted.
+  - **Names the engine already binds.** The interim pack fixed the IDM and Weidmann names, and
+    city-engine's binding code reads them. Renaming them from stems (`t`, `v_f`) would break a
+    working reader for no gain in meaning.
+  - **Seed-1 targets, with the draw noted.** The finding's figures are for one draw of Python's
+    generator, which the engine does not share. The note says which state that draw is in and
+    what the other state gives, so a mismatch can be read as the draw before it is read as the
+    model.
