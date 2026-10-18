@@ -23,8 +23,23 @@ description: |
   [verified] So heat marks a shift in who is blamed as well as in what happens. [inference]
   The design controls for weekday and month, not for how many people walk or cycle that day.
   [verified] If walking falls on hot days, as the authors suggest without measuring it, each
-  remaining walker's risk rises more than the per-day figures show. [inference] How much
-  walking and cycling change in extreme heat is [open].
+  remaining walker's risk rises more than the per-day figures show. [inference]
+  **How much walking changes, in Zürich.** At Zürich's automatic counters in 2015–2025, days
+  at or above the 99th percentile of daily maximum, 32.7 °C at Fluntern, carried 0.952
+  (0.908–0.998) of the walkers of ordinary days of the same month, counter and day type.
+  [verified] Source:
+  [Zürich counts on hot days](../../catalog/zurich-pedestrian-counts-2015-2025-hot-days.md),
+  whose test was set before running. Against dry ordinary days only, it was 0.905
+  (0.867–0.946). With strata by week, which hold school holidays, it was 0.970 (0.923–1.017).
+  [verified] The curve is not a steady fall. Days of 25–31 °C carried about 10% more walkers
+  than days below 25 °C, and days of 31 °C and above 1.041 (0.999–1.074). [verified] On hot
+  days walkers moved out of 11:00–16:59, whose share of the day fell to 0.905 (0.890–0.928),
+  into the morning and late evening. [verified] So in a temperate city extreme heat thins
+  walking by about a twentieth to a tenth over the day. [inference] At midday it falls
+  further, to about 0.86 of an ordinary midday, so daily totals understate how much heat
+  moves walking within the day. [inference] Zürich's extreme is far milder than California's, so how
+  much walking falls at Californian heat, and therefore each walker's risk there, is still
+  [open].
   **Severity in Britain.** If heat made each struck pedestrian worse hurt, the share killed
   or seriously injured would rise, and that share does not depend on how many people walk.
   [inference] On days at or above each area's 99th percentile of daily maximum temperature in
@@ -40,7 +55,10 @@ description: |
   areas, gave the same picture. [verified] So in Britain a hot day brings more struck walkers
   and many more struck cyclists, but no clear shift in how badly they are hurt. [inference]
   The rise in cyclist casualties most likely reflects more cycling in warm, dry weather.
-  [inference] A British 99th-percentile day reaches 19–28 °C at its peak, far milder than a
+  [inference] In Zürich cycling rose 1.153 (1.090–1.224) on hot days but 1.010
+  (0.965–1.059) against dry days only, so its rise there came from hot days being dry, not
+  from heat. [verified] Source: Zürich counts on hot days. That supports reading the British
+  rise as exposure rather than danger. [inference] A British 99th-percentile day reaches 19–28 °C at its peak, far milder than a
   Californian one, and the comparison is within the month rather than against the safest
   temperature. [verified] So this does not contradict the severity rise at Californian heat.
   It shows that a local extreme of British size does not produce one. [inference]
@@ -71,6 +89,8 @@ links:
   - target: ../../catalog/tomasi-2023-direct-sun-exposure-pedestrians.md
     relationship: cites
   - target: ../../catalog/dft-stats19-2005-2025-extreme-heat-merra2.md
+    relationship: cites
+  - target: ../../catalog/zurich-pedestrian-counts-2015-2025-hot-days.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
