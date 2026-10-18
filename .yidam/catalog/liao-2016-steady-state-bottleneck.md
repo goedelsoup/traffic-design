@@ -45,8 +45,11 @@ The whole arXiv version.
   linear function varies in different experiments. This reconfirms the result that the flow
   per unit width is constant as bottleneck width changes". The per-run flows are given only
   in a figure.
-- **Steady state.** A run reaches one only when the number of people per metre of width is
-  above "approximately 115 persons/m".
+- **Steady state.** The gap between a run's flow over all states and its steady-state flow
+  depends mainly on N/b, the participants per metre of width. Its critical value "is
+  approximately 115 persons/m". Above it, "the steady state is quickly reached and the duration
+  of steady state is long". The authors leave "the composition of participants and the
+  motivation of the experiments" outside the work.
 
 ## Defects noticed
 
@@ -55,3 +58,7 @@ The whole arXiv version.
   [ped-dynamics-archive connector](../computed/ped-dynamics-archive.yml) instead.
 - **Several runs fall below the paper's own steady-state criterion.** By Table 2's N/b
   column, AO at 3.6 m and wider and EG at 1.6 m and wider are under 115 persons/m.
+- **The text contradicts Table 2.** §3.2 says l, w, d, N and ρini "are same in the experiments
+  EG and AO", but Table 2 gives them as different. EG has l 4.0 m, w 7.0 m, d 4.0 m, N 180 and
+  ρini 2.6, while AO has 1.0 m, 18.0 m, 0, 350 and 3.0. Why the slope differs between
+  experiments is not analysed.
