@@ -8,8 +8,9 @@ method:
     Each car starts at the model's uniform equilibrium speed for the ring's spacing, displaced
     by up to ±0.1 m (seed 1). Ballistic update, step 0.05 s, for 1200 s.
     Over the final 300 s: mean speed, the mean across samples of the speed standard
-    deviation across cars, the lowest speed of any car, and the ground-frame speed of the
-    first Fourier mode of speed around the ring (negative is upstream). Onset is the first
+    deviation across cars, the lowest speed of any car, and the ground-frame speed of the jam
+    pattern (negative is upstream): the Fourier mode of speed around the ring, of modes [1, 2, 3],
+    with the largest mean amplitude, whose number is reported as jams. Onset is the first
     sample in which any car is below half the equilibrium speed; it depends on the
     perturbation, which the source does not give.
 signals:
@@ -19,8 +20,11 @@ signals:
     idm_ring_mean_speed_kmh: 7.1
     idm_ring_speed_sd_kmh: 3.7
     idm_ring_min_speed_kmh: 2.1
-    idm_ring_wave_speed_kmh: -12.7
+    idm_ring_wave_speed_kmh: -12.3
     idm_ring_refit_sets_fitting: 7
+    idm_ring_draws: 50
+    idm_ring_draws_with_stopped_cars: 26
+    idm_ring_draws_with_one_jam: 26
 table_i_runs:
   - cars: 22
     vehicle_length_m: 5.0
@@ -30,7 +34,8 @@ table_i_runs:
     mean_speed_kmh: 7.1
     speed_sd_kmh: 3.7
     min_speed_kmh: 2.1
-    wave_speed_kmh: -12.7
+    wave_speed_kmh: -12.3
+    jams: 2
     max_speed_kmh: 12.9
     stopped_max: 0
   - cars: 23
@@ -41,7 +46,8 @@ table_i_runs:
     mean_speed_kmh: 6.1
     speed_sd_kmh: 3.6
     min_speed_kmh: 1.2
-    wave_speed_kmh: -13.0
+    wave_speed_kmh: -12.8
+    jams: 2
     max_speed_kmh: 11.9
     stopped_max: 0
 sensitivity_runs:
@@ -53,7 +59,8 @@ sensitivity_runs:
     mean_speed_kmh: 7.1
     speed_sd_kmh: 3.7
     min_speed_kmh: 2.0
-    wave_speed_kmh: -13.7
+    wave_speed_kmh: -12.3
+    jams: 2
     max_speed_kmh: 13.5
     stopped_max: 0
   - cars: 23
@@ -64,7 +71,8 @@ sensitivity_runs:
     mean_speed_kmh: 6.1
     speed_sd_kmh: 3.6
     min_speed_kmh: 1.2
-    wave_speed_kmh: -13.1
+    wave_speed_kmh: -12.8
+    jams: 2
     max_speed_kmh: 11.8
     stopped_max: 0
   - cars: 22
@@ -75,7 +83,8 @@ sensitivity_runs:
     mean_speed_kmh: 8.1
     speed_sd_kmh: 3.9
     min_speed_kmh: 2.7
-    wave_speed_kmh: -12.4
+    wave_speed_kmh: -10.9
+    jams: 2
     max_speed_kmh: 14.6
     stopped_max: 0
   - cars: 23
@@ -86,7 +95,8 @@ sensitivity_runs:
     mean_speed_kmh: 7.1
     speed_sd_kmh: 4.0
     min_speed_kmh: 1.7
-    wave_speed_kmh: -11.8
+    wave_speed_kmh: -11.5
+    jams: 2
     max_speed_kmh: 13.8
     stopped_max: 0
   - cars: 22
@@ -97,7 +107,8 @@ sensitivity_runs:
     mean_speed_kmh: 9.1
     speed_sd_kmh: 4.1
     min_speed_kmh: 3.2
-    wave_speed_kmh: -11.2
+    wave_speed_kmh: -9.6
+    jams: 2
     max_speed_kmh: 17.2
     stopped_max: 0
   - cars: 23
@@ -108,7 +119,8 @@ sensitivity_runs:
     mean_speed_kmh: 8.1
     speed_sd_kmh: 4.3
     min_speed_kmh: 2.1
-    wave_speed_kmh: -11.6
+    wave_speed_kmh: -10.2
+    jams: 2
     max_speed_kmh: 16.4
     stopped_max: 0
 refit:
@@ -142,6 +154,7 @@ refit:
       max_speed_kmh: 37.2
       stopped_max: 7
       wave_speed_kmh: -17.5
+      jams: 1
       wave_speed_kmh_23_cars: -17.5
       stopped_max_23_cars: 9
     - params: {v0_kmh: 50, t_s: 0.6, a_ms2: 1.5, b_ms2: 3.0, s0_m: 1.0}
@@ -151,6 +164,7 @@ refit:
       max_speed_kmh: 39.0
       stopped_max: 5
       wave_speed_kmh: -22.4
+      jams: 1
       wave_speed_kmh_23_cars: -22.4
       stopped_max_23_cars: 7
     - params: {v0_kmh: 60, t_s: 0.5, a_ms2: 1.0, b_ms2: 2.0, s0_m: 1.0}
@@ -160,6 +174,7 @@ refit:
       max_speed_kmh: 40.2
       stopped_max: 8
       wave_speed_kmh: -17.0
+      jams: 1
       wave_speed_kmh_23_cars: -17.0
       stopped_max_23_cars: 10
     - params: {v0_kmh: 60, t_s: 0.6, a_ms2: 1.0, b_ms2: 2.0, s0_m: 1.0}
@@ -169,6 +184,7 @@ refit:
       max_speed_kmh: 38.8
       stopped_max: 8
       wave_speed_kmh: -17.5
+      jams: 1
       wave_speed_kmh_23_cars: -17.5
       stopped_max_23_cars: 9
     - params: {v0_kmh: 60, t_s: 0.6, a_ms2: 1.5, b_ms2: 3.0, s0_m: 1.0}
@@ -178,6 +194,7 @@ refit:
       max_speed_kmh: 42.2
       stopped_max: 6
       wave_speed_kmh: -22.4
+      jams: 1
       wave_speed_kmh_23_cars: -22.4
       stopped_max_23_cars: 7
     - params: {v0_kmh: 120, t_s: 0.5, a_ms2: 1.0, b_ms2: 2.0, s0_m: 1.0}
@@ -187,6 +204,7 @@ refit:
       max_speed_kmh: 41.9
       stopped_max: 8
       wave_speed_kmh: -17.0
+      jams: 1
       wave_speed_kmh_23_cars: -17.0
       stopped_max_23_cars: 10
     - params: {v0_kmh: 120, t_s: 0.6, a_ms2: 1.0, b_ms2: 2.0, s0_m: 1.0}
@@ -196,5 +214,72 @@ refit:
       max_speed_kmh: 40.4
       stopped_max: 8
       wave_speed_kmh: -17.5
+      jams: 1
       wave_speed_kmh_23_cars: -17.5
       stopped_max_23_cars: 9
+draws:
+  rule: |
+    Each run repeated over seeds 1–50 of the ±0.1 m initial displacement,
+    all else as above. The Table I runs last 7200 s so that each draw settles; the
+    refit set lasts 1200 s, as in the refit. Draws are grouped by jams and stopped_max, and each figure
+    is the range over the draws in the group, each draw's figure taken over its own final
+    window as above.
+  runs:
+  - run: table-i
+    cars: 22
+    duration_s: 7200
+    states:
+      - jams: 1
+        stopped_max: 8
+        draws: 26
+        mean_speed_kmh: [7.0, 7.0]
+        speed_sd_kmh: [6.7, 6.7]
+        min_speed_kmh: [0.0, 0.0]
+        max_speed_kmh: [18.8, 18.8]
+        wave_speed_kmh: [-13.6, -13.6]
+        onset_s: [470.5, 633.5]
+      - jams: 2
+        stopped_max: 0
+        draws: 24
+        mean_speed_kmh: [7.1, 7.1]
+        speed_sd_kmh: [3.7, 3.7]
+        min_speed_kmh: [2.1, 2.2]
+        max_speed_kmh: [12.7, 13.1]
+        wave_speed_kmh: [-12.3, -12.3]
+        onset_s: [461.0, 618.0]
+  - run: table-i
+    cars: 23
+    duration_s: 7200
+    states:
+      - jams: 1
+        stopped_max: 9
+        draws: 1
+        mean_speed_kmh: [6.1, 6.1]
+        speed_sd_kmh: [6.3, 6.3]
+        min_speed_kmh: [0.0, 0.0]
+        max_speed_kmh: [17.7, 17.7]
+        wave_speed_kmh: [-13.6, -13.6]
+        onset_s: [586.0, 586.0]
+      - jams: 2
+        stopped_max: 0
+        draws: 49
+        mean_speed_kmh: [6.1, 6.1]
+        speed_sd_kmh: [3.6, 3.6]
+        min_speed_kmh: [1.2, 1.2]
+        max_speed_kmh: [11.7, 11.7]
+        wave_speed_kmh: [-12.8, -12.8]
+        onset_s: [427.0, 594.0]
+  - run: refit-first-fitting
+    cars: 22
+    duration_s: 1200
+    params: {v0_kmh: 50, t_s: 0.6, a_ms2: 1.0, b_ms2: 2.0, s0_m: 1.0}
+    states:
+      - jams: 1
+        stopped_max: 7
+        draws: 50
+        mean_speed_kmh: [14.0, 14.0]
+        speed_sd_kmh: [13.5, 13.5]
+        min_speed_kmh: [0.0, 0.0]
+        max_speed_kmh: [37.2, 37.2]
+        wave_speed_kmh: [-17.5, -17.5]
+        onset_s: [334.0, 517.5]
