@@ -1,0 +1,727 @@
+"""engine-pack: the corpus's models, parameters and conformance fixtures, as city-engine reads them.
+
+Writes $YIDAM_OUT/.yidam/computed/engine-pack.json against city-engine's
+schema/engine-pack.schema.json (pack_format 1), and
+$YIDAM_OUT/.yidam/computed/engine-pack-omissions.yml naming every parameter node and model left
+out, with the reason. Standard library only; deterministic for a given input tree.
+
+Two parts, held to one rule:
+- Models and parameter sets are generated from the `parameter` class: every parameter node at
+  `verified` or `inference` whose unit and distribution the schema can carry, grouped by the
+  model it is a parameter-of and by its `parameter_set`.
+- Scenarios, fixtures, effects and the IDM's ring-refit set are curated below. The corpus holds
+  them as prose, not as typed properties, so each entry quotes the text it rests on.
+Every source the pack records, generated or curated, is checked as city-engine's check-spans
+checks it: the span appears verbatim in the node file, a text carrying the tier's tag lies
+within 600 bytes of it, and no span carries [open]. A curated entry that fails stops the run; a
+generated parameter that fails is omitted and listed.
+
+The method is in .yidam/decisions/engine-pack.yml.
+"""
+
+import json
+import os
+import re
+
+CORPUS = ".yidam/corpus/"
+REACH = 600  # city-engine crates/pack/src/spans.rs TIER_SPAN_REACH, bytes
+
+# Corpus unit → schema unit. A unit not here has no SI conversion in the engine, and its
+# parameter is omitted rather than passed through.
+UNITS = {
+    "m": "m",
+    "s": "s",
+    "m/s": "m/s",
+    "km/h": "km/h",
+    "m/s²": "m/s^2",
+    "dimensionless": "1",
+    "s/s": "1",
+    "P/m²": "1/m^2",
+    "s⁻¹": "1/s",
+}
+
+# model_family → the levels the model serves.
+FIDELITY = {
+    "microscopic-simulation": ["micro"],
+    "cellular-automaton": ["micro"],
+    "agent-based": ["micro"],
+    "macroscopic-flow": ["macro", "meso"],
+    "analytical-procedure": ["macro"],
+    "statistical": ["macro"],
+}
+
+# Parameter names the engine already binds by (city-engine crates/conformance/src/binding.rs),
+# fixed by the interim pack. Every other parameter is named from its file stem.
+NAMES = {
+    "parameter/intelligent-driver-model-v0.yml": "v0",
+    "parameter/intelligent-driver-model-t.yml": "time_headway",
+    "parameter/intelligent-driver-model-a.yml": "max_acceleration",
+    "parameter/intelligent-driver-model-b.yml": "comfortable_deceleration",
+    "parameter/intelligent-driver-model-delta.yml": "acceleration_exponent",
+    "parameter/intelligent-driver-model-s0.yml": "jam_distance",
+    "parameter/intelligent-driver-model-s1.yml": "jam_distance_sqrt_term",
+    "parameter/intelligent-driver-model-vehicle-length.yml": "vehicle_length",
+    "parameter/weidmann-speed-density-function-v-f.yml": "free_speed",
+    "parameter/weidmann-speed-density-function-gamma.yml": "shape_constant",
+    "parameter/weidmann-speed-density-function-d-max.yml": "jam_density",
+}
+
+# ── curated ───────────────────────────────────────────────────────────────────
+
+IDM = "model/intelligent-driver-model.yml"
+WEIDMANN = "model/weidmann-speed-density-function.yml"
+SUGIYAMA = "finding/sugiyama-2008-jam-without-bottleneck.yml"
+RING = "finding/idm-ring-table-i-simulation.yml"
+SEYFRIED = "finding/bottleneck-specific-flow-experiments.yml"
+
+
+def src(node, span, tier_span=None, note=None):
+    s = {"node": node, "span": span}
+    if tier_span is not None:
+        s["tier_span"] = tier_span
+    if note is not None:
+        s["note"] = note
+    return s
+
+
+def par(name, value, unit, tier, source, symbol=None, valid_range=None):
+    p = {"name": name}
+    if symbol is not None:
+        p["symbol"] = symbol
+    p.update({"value": value, "unit": unit, "tier": tier, "source": source})
+    if valid_range is not None:
+        p["valid_range"] = valid_range
+    return p
+
+
+TABLE_I_CARRIED = src(IDM, "- δ = 4; s0 = 2 m; s1 = 0; vehicle length 5 m.", "Table I values [verified]:")
+REFIT_EXAMPLE = src(
+    IDM,
+    "For example, v0 50 km/h, T 0.6 s, a 1.5 m/s², b 3.0 m/s² and s0 1 m gave a uniform speed of",
+    "So, refitted, the model reproduces all three quantities. Doing so needs a time headway\n"
+    "  about a third of the freeway value and half the jam distance, as the shorter-T guess\n"
+    "  supposed. [inference]",
+)
+UNPINNED = "fixes only T\n  and s0. [inference]"
+BOTH_GRID_VALUES = "Passing sets take both of the grid's values (1.0 and 1.5 for a; 2.0 and 3.0 for b)."
+
+# Sets the parameter class does not hold, by model. The ring refit is stated in the IDM node's
+# prose, from the refit block of .yidam/computed/idm-ring.yml.
+CURATED_SETS = {
+    IDM: [
+        {
+            "id": "sugiyama-ring-refit",
+            "label": "One of the seven sets traffic-design's idm-ring refit found to reproduce Sugiyama's ring",
+            "context": "Refitted to Sugiyama et al.'s 230 m ring; the ring fixes T and s0 and leaves v0, a and b unpinned.",
+            "parameters": [
+                par("v0", 50, "km/h", "inference", REFIT_EXAMPLE, "v0", {
+                    "min": 50, "max": 120, "tier": "inference",
+                    "source": src(IDM, "passing sets range from 50 to 120 km/h", UNPINNED)}),
+                par("time_headway", 0.6, "s", "inference", REFIT_EXAMPLE, "T", {
+                    "min": 0.5, "max": 0.6, "tier": "verified",
+                    "source": src(IDM, "Seven sets passed all four, every one with T of 0.5 or 0.6 s and s0 of 1 m. [verified]")}),
+                par("max_acceleration", 1.5, "m/s^2", "inference", REFIT_EXAMPLE, "a", {
+                    "min": 1.0, "max": 1.5, "tier": "inference",
+                    "source": src(IDM, "and over both values of a and of b.", UNPINNED, BOTH_GRID_VALUES)}),
+                par("comfortable_deceleration", 3.0, "m/s^2", "inference", REFIT_EXAMPLE, "b", {
+                    "min": 2.0, "max": 3.0, "tier": "inference",
+                    "source": src(IDM, "and over both values of a and of b.", UNPINNED, BOTH_GRID_VALUES)}),
+                par("acceleration_exponent", 4, "1", "verified",
+                    dict(TABLE_I_CARRIED, note="Carried unchanged from Table I; the refit grid varies only v0, T, a, b and s0."), "δ"),
+                par("jam_distance", 1.0, "m", "inference", REFIT_EXAMPLE, "s0"),
+                par("jam_distance_sqrt_term", 0, "m", "verified",
+                    dict(TABLE_I_CARRIED, note="Carried unchanged from Table I."), "s1"),
+                par("vehicle_length", 5.0, "m", "verified",
+                    dict(TABLE_I_CARRIED, note="Carried unchanged from Table I."), "l"),
+            ],
+        },
+    ],
+}
+
+SUGIYAMA_TAG = "20 km h−1\" and kept its size and speed. [verified]"
+RING_RUN = "Table I draws; figures are taken over the last 300 s. [verified]"
+RING_SEED_NOTE = (
+    "The draw is Python's random.Random(1). Over seeds 1–50 the 22-car ring settles into one jam "
+    "with eight cars stopped (26 draws) or two jams with none (24); seed 1 gives two jams. The "
+    "engine's generator is not Python's, so the same seed draws a different start."
+)
+
+
+def ring_scenario(cars, cars_source):
+    return {
+        "id": f"sugiyama-ring-{cars}",
+        "kind": "idm-ring",
+        "parameters": [
+            par("ring_length", 230, "m", "verified", src(SUGIYAMA, "ring of 230 m.", SUGIYAMA_TAG)),
+            par("cars", cars, "veh", "verified", cars_source),
+            par("perturbation", 0.1, "m", "verified", src(
+                RING, "starting at the model's uniform equilibrium, each displaced by up to ±0.1 m (seed 1; seeds", RING_RUN)),
+            par("seed", 1, "1", "verified", src(
+                RING, "starting at the model's uniform equilibrium, each displaced by up to ±0.1 m (seed 1; seeds", RING_RUN,
+                RING_SEED_NOTE)),
+            par("time_step", 0.05, "s", "verified", src(
+                RING, "Ballistic update with a 0.05 s step, for 1200 s, or 7200 s for the", RING_RUN)),
+            par("duration", 1200, "s", "verified", src(
+                RING, "Ballistic update with a 0.05 s step, for 1200 s, or 7200 s for the", RING_RUN,
+                "1200 s for the seed-1 runs the reference fixtures are taken from; 7200 s for the draws.")),
+            par("window", 300, "s", "verified", src(RING, "figures are taken over the last 300 s. [verified]")),
+        ],
+    }
+
+
+SEYFRIED_TAG = "metre per second at 0.8 to 1.2 m, \"a small but systematic increase\". [verified]"
+SEYFRIED_N60 = "With 60 people, specific flow was 1.61, 1.86, 1.90, 1.93 and 1.97 persons per"
+SEYFRIED_WIDTHS = "Widths ran from 0.8 to 1.2 m, with 20, 40 or 60 people starting at 3.3 persons/m²."
+SEYFRIED_FLOWS = {"0-8": (0.8, 1.61, "1.61"), "0-9": (0.9, 1.86, "1.86"), "1-0": (1.0, 1.9, "1.90"),
+                  "1-1": (1.1, 1.93, "1.93"), "1-2": (1.2, 1.97, "1.97")}
+WEIDMANN_AT_1_5 = "0.81 m/s, 60% of free speed. [inference]"
+
+SCENARIOS = [
+    ring_scenario(22, src(
+        SUGIYAMA, "Twenty-two cars began cruising at about 30 km/h, almost evenly spaced, on a flat single-lane",
+        SUGIYAMA_TAG)),
+    ring_scenario(23, src(SUGIYAMA, "With 23 cars, a jam formed again at the", "same speed. [verified]")),
+    {"id": "weidmann-curve", "kind": "speed-density-curve", "parameters": []},
+    {"id": "weidmann-at-1-5", "kind": "speed-density-point", "parameters": [
+        par("density", 1.5, "1/m^2", "inference", src(WEIDMANN, "At 1.5 P/m², the formula gives about", WEIDMANN_AT_1_5)),
+    ]},
+] + [
+    {"id": f"seyfried-bottleneck-{key}", "kind": "level-bottleneck", "parameters": [
+        par("width", width, "m", "verified", src(
+            SEYFRIED, "metre per second at 0.8 to 1.2 m", SEYFRIED_TAG, "Five widths in 0.1 m steps, one per stated flow.")),
+        par("people", 60, "persons", "verified", src(SEYFRIED, SEYFRIED_N60, SEYFRIED_TAG)),
+    ]}
+    for key, (width, _, _) in SEYFRIED_FLOWS.items()
+] + [
+    {"id": "seyfried-bottleneck-widths", "kind": "level-bottleneck-widths", "parameters": [
+        par("width_min", 0.8, "m", "verified", src(SEYFRIED, SEYFRIED_WIDTHS, "[verified] With 60 people, specific flow was")),
+        par("width_max", 1.2, "m", "verified", src(SEYFRIED, SEYFRIED_WIDTHS, "[verified] With 60 people, specific flow was")),
+    ]},
+]
+
+REFIT_BANDS_TAG = "Seven sets passed all four, every one with T of 0.5 or 0.6 s and s0 of 1 m. [verified]"
+REFIT_BAND_NOTE = (
+    "One of four bands traffic-design's idm-ring calculator set around Sugiyama's figures; the band "
+    "is the calculator's choice, stated in the model node."
+)
+
+
+def sugiyama_fixture(id_, scenario, measure, target):
+    return {"id": id_, "finding": SUGIYAMA, "kind": "empirical", "model": IDM,
+            "parameter_sets": ["table-i", "sugiyama-ring-refit"], "scenario": scenario, "measure": measure,
+            "target": target}
+
+
+def band_source(span):
+    return src(IDM, span, REFIT_BANDS_TAG, REFIT_BAND_NOTE)
+
+
+RING_FIGURES = "perturbation, they moved at 9.6–12.8 km/h, always as two jams. [verified]"
+STEP_TOLERANCE = {"kind": "absolute", "value": 0.1, "source": src(
+    RING, "figure but onset moved by more than 0.1 km/h. [verified]",
+    note="The corpus's own step-size sensitivity: at a 0.02 s step no figure but onset moved by more than this.")}
+SEED_ONE = (
+    "Seed 1, which settles into two jams. In the 26 of 50 draws that settle into one jam the wave "
+    "moves at 13.6 km/h and the spread is 6.7 km/h; the mean is 7.0–7.1 km/h in both states."
+)
+
+
+def ring_fixture(id_, scenario, measure, value, stated, tier, source, tolerance):
+    return {"id": id_, "finding": RING, "kind": "reference-implementation", "model": IDM,
+            "parameter_sets": ["table-i"], "scenario": scenario, "measure": measure,
+            "target": {"value": value, "stated": stated, "unit": "km/h", "tier": tier, "source": source},
+            "tolerance": tolerance}
+
+
+WEIDMANN_PEAK = src(
+    WEIDMANN, "(Eq. 18). [verified] Its maximum, 1.225 P/(m·s) at D = 1.75 P/m² and v = 0.70 m/s,",
+    "is reproduced numerically from Eq. 18. [inference]")
+
+
+def weidmann_fixture(id_, scenario, measure, value, stated, unit, source):
+    return {"id": id_, "finding": WEIDMANN, "kind": "derivation", "model": WEIDMANN,
+            "parameter_sets": ["weidmann-1993"], "scenario": scenario, "measure": measure,
+            "target": {"value": value, "stated": stated, "unit": unit, "tier": "inference", "source": source},
+            "tolerance": {"kind": "stated-precision"}}
+
+
+FIXTURES = [
+    sugiyama_fixture("sugiyama-22-wave-speed", "sugiyama-ring-22", "wave_speed", {
+        "value": -20, "stated": "20", "band": [-23, -17], "unit": "km/h", "tier": "verified",
+        "source": src(SUGIYAMA, "It moved backward \"with a velocity of roughly", SUGIYAMA_TAG,
+                      "Upstream, so negative in the engine's convention (ground frame, direction of travel positive)."),
+        "band_source": band_source("- a wave moving upstream at 17–23 km/h.")}),
+    sugiyama_fixture("sugiyama-23-wave-speed", "sugiyama-ring-23", "wave_speed", {
+        "value": -20, "stated": "20", "band": [-23, -17], "unit": "km/h", "tier": "verified",
+        "source": src(SUGIYAMA, "With 23 cars, a jam formed again at the", "same speed. [verified]",
+                      "Same speed as with 22 cars."),
+        "band_source": band_source("- a wave moving upstream at 17–23 km/h.")}),
+    sugiyama_fixture("sugiyama-22-cruise-speed", "sugiyama-ring-22", "equilibrium_speed", {
+        "value": 30, "stated": "30", "band": [25, 35], "unit": "km/h", "tier": "verified",
+        "source": src(SUGIYAMA, "Twenty-two cars began cruising at about 30 km/h, almost evenly spaced, on a flat single-lane",
+                      SUGIYAMA_TAG,
+                      "Compared, as the idm-ring calculator does, with the model's uniform equilibrium speed at the ring's spacing."),
+        "band_source": band_source("- uniform speed 25–35 km/h;")}),
+    sugiyama_fixture("sugiyama-22-stopped-cars", "sugiyama-ring-22", "stopped_max", {
+        "value": 5, "stated": "five", "band": [3, 8], "unit": "veh", "tier": "verified",
+        "source": src(SUGIYAMA, "ring of 230 m. Small headway fluctuations grew, and after about 3 minutes a jam of five",
+                      SUGIYAMA_TAG,
+                      "With Table I parameters this depends on the draw: about half of all 22-car draws stop eight "
+                      "cars and the rest none, so either outcome is inside or outside the band by chance "
+                      "(finding/idm-ring-table-i-simulation.yml)."),
+        "band_source": band_source("- three to eight cars stopped;")}),
+    sugiyama_fixture("sugiyama-22-fastest-car", "sugiyama-ring-22", "max_speed", {
+        "band": [35, 45], "unit": "km/h", "tier": "verified",
+        "source": src(IDM, "- fastest car 35–45 km/h;", REFIT_BANDS_TAG,
+                      "The 40 km/h the band surrounds is stated in catalog/sugiyama-2008.md, not in a node, so only the band is exported."),
+        "band_source": band_source("- fastest car 35–45 km/h;")}),
+    ring_fixture("idm-ring-22-wave-speed", "sugiyama-ring-22", "wave_speed", -12.3, "12.3", "verified",
+                 src(RING, "- the jams moved upstream at 12.3 km/h.", RING_FIGURES, SEED_ONE), STEP_TOLERANCE),
+    ring_fixture("idm-ring-23-wave-speed", "sugiyama-ring-23", "wave_speed", -12.8, "12.8", "verified",
+                 src(RING, "With 23 cars they moved at 12.8 km/h.", RING_FIGURES,
+                     "Seed 1. With 23 cars, 49 of 50 draws settle into two jams."), STEP_TOLERANCE),
+    ring_fixture("idm-ring-22-equilibrium-speed", "sugiyama-ring-22", "equilibrium_speed", 7.8, "7.8", "inference",
+                 src(RING, "- The model's uniform speed at the ring's spacing is 7.8 km/h, and its cars average about",
+                     "[inference] Source: [Sugiyama et al. 2008]",
+                     "The uniform equilibrium does not depend on the draw."),
+                 {"kind": "stated-precision"}),
+    ring_fixture("idm-ring-22-min-speed", "sugiyama-ring-22", "min_speed", 2.1, "2.1", "verified",
+                 src(RING, "- over the last 300 s, the slowest car fell to 2.1 km/h, around a mean of 7.1 km/h, with a",
+                     RING_FIGURES, SEED_ONE), STEP_TOLERANCE),
+    ring_fixture("idm-ring-22-mean-speed", "sugiyama-ring-22", "mean_speed", 7.1, "7.1", "verified",
+                 src(RING, "- over the last 300 s, the slowest car fell to 2.1 km/h, around a mean of 7.1 km/h, with a",
+                     RING_FIGURES, SEED_ONE), STEP_TOLERANCE),
+    ring_fixture("idm-ring-22-speed-sd", "sugiyama-ring-22", "speed_sd", 3.7, "3.7", "verified",
+                 src(RING, "spread across cars of 3.7 km/h;", RING_FIGURES, SEED_ONE), STEP_TOLERANCE),
+    weidmann_fixture("weidmann-peak-specific-flow", "weidmann-curve", "peak_specific_flow", 1.225, "1.225", "1/(m*s)", WEIDMANN_PEAK),
+    weidmann_fixture("weidmann-density-at-peak", "weidmann-curve", "density_at_peak", 1.75, "1.75", "1/m^2", WEIDMANN_PEAK),
+    weidmann_fixture("weidmann-speed-at-peak", "weidmann-curve", "speed_at_peak", 0.7, "0.70", "m/s", WEIDMANN_PEAK),
+    weidmann_fixture("weidmann-speed-at-1-5", "weidmann-at-1-5", "speed", 0.81, "0.81", "m/s", src(WEIDMANN, WEIDMANN_AT_1_5)),
+] + [
+    {"id": f"seyfried-n60-specific-flow-{key}", "finding": SEYFRIED, "kind": "empirical", "model": WEIDMANN,
+     "parameter_sets": ["weidmann-1993"], "scenario": f"seyfried-bottleneck-{key}", "measure": "bottleneck_specific_flow",
+     "target": {"value": flow, "stated": stated, "unit": "1/(m*s)", "tier": "verified",
+                "source": src(SEYFRIED, SEYFRIED_N60, SEYFRIED_TAG)}}
+    for key, (_, flow, stated) in SEYFRIED_FLOWS.items()
+] + [
+    {"id": "seyfried-flow-width-slope", "finding": SEYFRIED, "kind": "empirical", "model": WEIDMANN,
+     "parameter_sets": ["weidmann-1993"], "scenario": "seyfried-bottleneck-widths", "measure": "bottleneck_flow_per_width",
+     "target": {"value": 1.9, "stated": "1.9", "unit": "1/(m*s)", "tier": "verified",
+                "source": src(SEYFRIED, "The 1.9 recorded here is the slope of the line labelled \"1.9 b\" in the paper's Figure 9.",
+                              "The text does not call it a fit. [verified]")}},
+]
+
+EFFECTS = [
+    {"id": "crowding-slows-walking", "cause": "performance-measure/pedestrian-density.yml",
+     "mechanism": "mechanism/density-limits-walking-speed.yml", "measure": "human-factor/walking-speed.yml",
+     "sign": "decrease",
+     "magnitude": {"value": -0.4, "unit": "1", "relative": True,
+                   "basis": "Weidmann's formula at 1.5 P/m², against free speed"},
+     "tier": "inference", "source": src(WEIDMANN, WEIDMANN_AT_1_5)},
+]
+
+# ── the graph ─────────────────────────────────────────────────────────────────
+
+
+def unescape(s):
+    return re.sub(r"\\(.)", lambda m: {"t": "\t", "n": "\n", "r": "\r"}.get(m.group(1), m.group(1)), s)
+
+
+def read_graph():
+    path = os.environ.get("YIDAM_GRAPH")
+    if not path:
+        raise SystemExit("engine-pack: $YIDAM_GRAPH not set; the step's reads must admit the corpus nodes")
+    nodes = {}
+    with open(path, encoding="utf-8") as fh:
+        for line in fh:
+            if line.startswith("#"):
+                continue
+            f = [unescape(x) for x in line.rstrip("\n").split("\t")]
+            if f[0] == "node":
+                nodes[short(f[1])] = {"class": f[2], "label": f[3], "props": {}, "links": []}
+            elif f[0] == "prop":
+                kind, raw = f[3], f[4]
+                value = int(raw) if kind == "int" else float(raw) if kind == "float" else raw
+                nodes[short(f[1])]["props"][f[2]] = value
+            elif f[0] == "link":
+                nodes[short(f[1])]["links"].append((f[3], f[4], f[5], f[6] == "true"))
+    return nodes
+
+
+def short(path):
+    return path[len(CORPUS):] if path.startswith(CORPUS) else path
+
+
+_bodies = {}
+
+
+def body(node):
+    if node not in _bodies:
+        with open(CORPUS + node, "rb") as fh:
+            _bodies[node] = fh.read()
+    return _bodies[node]
+
+
+# ── span checking, as city-engine's check-spans does it ───────────────────────
+
+
+def positions(haystack, needle):
+    out, i = [], haystack.find(needle)
+    while i >= 0:
+        out.append(i)
+        i = haystack.find(needle, i + 1)
+    return out
+
+
+def span_problem(source, tier):
+    """None if the source holds; else what is wrong. `tier` None means either tag will do."""
+    try:
+        text = body(source["node"])
+    except FileNotFoundError:
+        return f"{source['node']} is not in the input tree"
+    span = source["span"]
+    governing = source.get("tier_span", span)
+    if "[open]" in span or "[open]" in governing:
+        return "a span carries [open]"
+    at = positions(text, span.encode())
+    if not at:
+        return f"span not verbatim: {span!r}"
+    gov = positions(text, governing.encode())
+    if not gov:
+        return f"tier_span not verbatim: {governing!r}"
+    if not any(abs(s - g) <= REACH for s in at for g in gov):
+        return f"tier_span more than {REACH} bytes from its span: {governing!r}"
+    tags = [f"[{tier}]"] if tier else ["[verified]", "[inference]"]
+    if not any(t in governing for t in tags):
+        return f"governing text carries no {' or '.join(tags)}: {governing!r}"
+    return None
+
+
+def cited(pack):
+    for m in pack["models"]:
+        yield f"{m['node']} formulation", m["formulation"], None
+        for s in m["parameter_sets"]:
+            for p in s["parameters"]:
+                yield from cited_param(f"{m['node']}#{s['id']}/{p['name']}", p)
+    for s in pack["scenarios"]:
+        for p in s["parameters"]:
+            yield from cited_param(f"scenario/{s['id']}/{p['name']}", p)
+    for e in pack["effects"]:
+        yield f"effect/{e['id']}", e["source"], e["tier"]
+    for f in pack["fixtures"]:
+        t = f["target"]
+        yield f"fixture/{f['id']}/target", t["source"], t["tier"]
+        if "band_source" in t:
+            yield f"fixture/{f['id']}/band", t["band_source"], t["tier"]
+        if "source" in f.get("tolerance", {}):
+            yield f"fixture/{f['id']}/tolerance", f["tolerance"]["source"], None
+
+
+def cited_param(location, p):
+    yield location, p["source"], p["tier"]
+    if "valid_range" in p:
+        yield location + "/valid_range", p["valid_range"]["source"], p["valid_range"]["tier"]
+
+
+# ── generated: models and parameter sets ──────────────────────────────────────
+
+
+def raw_line(text, prop):
+    """The `prop: value` line of a node's properties block, as the file writes it."""
+    m = re.search(rb"^  " + prop.encode() + rb": .*$", text, re.M)
+    return m
+
+
+def value_span(text, props):
+    """The verbatim properties text from the first to the last of `props`."""
+    found = [raw_line(text, p) for p in props]
+    if not all(found):
+        return None
+    start = min(m.start() for m in found)
+    end = max(m.end() for m in found)
+    return text[start:end].decode().strip()
+
+
+def tag_span(text, tier, span):
+    """The first line carrying [tier] within reach of the span, cut through the tag. The first,
+    because a parameter node's description opens with the sentence that states the value."""
+    tag = f"[{tier}]".encode()
+    anchor = text.find(span.encode())
+    for i in positions(text, tag):
+        line_start = text.rfind(b"\n", 0, i) + 1
+        cut = text[line_start:i + len(tag)].decode().strip()
+        if len(cut) >= 3 and abs(text.find(cut.encode()) - anchor) <= REACH:
+            return cut
+    return None
+
+
+def catalog_stem(links):
+    for rel, raw, _, _ in links:
+        if rel == "cites" and "/catalog/" in raw:
+            return os.path.splitext(os.path.basename(raw))[0]
+    return None
+
+
+def set_id_from_catalog(stem):
+    """A catalog stem through its year — `weidmann-1993-transporttechnik-…` → `weidmann-1993`."""
+    m = re.match(r"^(.*?-(?:19|20)\d\d[a-z]?)(?:-|$)", stem)
+    return m.group(1) if m else stem
+
+
+def slug(text):
+    """`Table I` → `table-i`; the signs kept, so `e = +0.02` and `e = −0.02` stay apart."""
+    text = text.replace("+", " plus ").replace("−", " minus ")
+    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+
+
+def parameter(path, node):
+    """(model, set key, set label, entry) or (None, reason)."""
+    props, links = node["props"], node["links"]
+    models = [short(resolved) for rel, _, resolved, ok in links if rel == "parameter-of" and ok]
+    if len(models) != 1:
+        return None, f"parameter-of resolves to {len(models)} models"
+    model = models[0]
+    tier = props.get("standing")
+    if tier not in ("verified", "inference"):
+        return None, f"standing is {tier or 'unstated'}"
+    unit = UNITS.get(props.get("unit"))
+    if unit is None:
+        return None, f"unit {props.get('unit')!r} has no engine unit"
+    stem = os.path.splitext(os.path.basename(path))[0]
+    model_stem = os.path.splitext(os.path.basename(model))[0]
+    name = stem[len(model_stem) + 1:] if stem.startswith(model_stem + "-") else stem
+    year = re.search(r"-((?:19|20)\d\d)$", name)
+    if year and year.group(1) in str(props.get("parameter_set", "")):
+        name = name[:year.start()]  # `tau-2000` in the `2000 body-force` set is its `tau`
+    name = NAMES.get(path) or name.replace("-", "_")
+    if not re.fullmatch(r"[a-z][a-z0-9_]*", name):
+        return None, f"name {name!r} does not fit the schema's pattern"
+
+    dist = props.get("distribution")
+    entry = {"name": name, "symbol": props["symbol"]} if "symbol" in props else {"name": name}
+    text = body(path)
+    if dist == "point" and "value" in props:
+        entry["value"] = props["value"]
+        span = value_span(text, ["value"])
+    elif dist == "normal" and "value" in props and "spread" in props:
+        entry["distribution"] = {"kind": "normal", "mean": props["value"], "sd": props["spread"]}
+        span = value_span(text, ["value", "spread"])
+    elif dist == "uniform" and "lower" in props and "upper" in props:
+        entry["distribution"] = {"kind": "uniform", "min": props["lower"], "max": props["upper"]}
+        span = value_span(text, ["lower", "upper"])
+    elif dist == "swept" and "value" in props and "lower" in props and "upper" in props:
+        entry["value"] = props["value"]
+        span = value_span(text, ["value"])
+    else:
+        return None, f"distribution {dist} without the values the schema needs for it"
+    if span is None:
+        return None, "its values are not on lines of their own"
+    governing = tag_span(text, tier, span)
+    if governing is None:
+        return None, f"no [{tier}] within {REACH} bytes of its value"
+    entry.update({"unit": unit, "tier": tier, "source": src(path, span, governing)})
+    if dist == "swept":
+        range_span = value_span(text, ["lower", "upper"])
+        entry["valid_range"] = {"min": props["lower"], "max": props["upper"], "tier": tier,
+                                "source": src(path, range_span, tag_span(text, tier, range_span),
+                                              "The range the authors swept in simulation, not a calibration.")}
+    problem = span_problem(entry["source"], tier)
+    if problem is None and "valid_range" in entry:
+        problem = span_problem(entry["valid_range"]["source"], tier)
+    if problem:
+        return None, problem
+
+    named = props.get("parameter_set")
+    stem_c = catalog_stem(links)
+    if named:
+        key, label = slug(named), f"{named} ({stem_c})" if stem_c else named
+    elif stem_c:
+        key, label = set_id_from_catalog(stem_c), stem_c
+    else:
+        return None, "no parameter_set and no cited catalog entry to name its set"
+    return (model, key, label, named is not None, entry), None
+
+
+def formulation(model, node):
+    text = body(model)
+    lines = [l.strip() for l in node["props"].get("formulation", "").splitlines() if l.strip()]
+    if not lines:
+        return None, "no formulation"
+    # The first line, governed by the first tag near it; failing that, the first tagged line,
+    # which carries its own tag.
+    first = lines[0].split("[open]")[0].strip()
+    tagged = []
+    for l in lines:
+        hits = [l.index(t) + len(t) for t in ("[verified]", "[inference]") if t in l]
+        if hits and "[open]" not in l[:min(hits)]:
+            tagged.append(l[:min(hits)])
+    for cut in tagged:
+        s = src(model, first, None if cut == first else cut)
+        if span_problem(s, None) is None:
+            return s, None
+    if tagged and span_problem(src(model, tagged[0]), None) is None:
+        return src(model, tagged[0]), None
+    return None, "no formulation line carries [verified] or [inference]"
+
+
+def models(graph, omitted):
+    sets = {}  # model → key → {"label", "named", "params": {name: (path, entry)}}
+    loose = {}  # model → [(path, entry)] from parameters with no parameter_set
+    for path in sorted(p for p, n in graph.items() if n["class"] == "parameter"):
+        result, reason = parameter(path, graph[path])
+        if result is None:
+            omitted["parameters"].append({"node": path, "reason": reason})
+            continue
+        model, key, label, named, entry = result
+        s = sets.setdefault(model, {}).setdefault(key, {"label": label, "named": named, "params": {}})
+        if entry["name"] in s["params"]:
+            omitted["parameters"].append({"node": path, "reason": f"set {key} already has {entry['name']}"})
+            continue
+        s["params"][entry["name"]] = (path, entry)
+        if not named:
+            loose.setdefault(model, []).append((key, path, entry))
+
+    # A parameter with no parameter_set, in a model that has named sets, is common to them.
+    for model, items in loose.items():
+        named_keys = [k for k, s in sets[model].items() if s["named"]]
+        if not named_keys:
+            continue
+        for key, path, entry in items:
+            del sets[model][key]["params"][entry["name"]]
+            for k in named_keys:
+                if entry["name"] in sets[model][k]["params"]:
+                    omitted["parameters"].append({"node": path, "reason": f"set {k} already has {entry['name']}"})
+                else:
+                    sets[model][k]["params"][entry["name"]] = (path, entry)
+        for key in [k for k, s in sets[model].items() if not s["params"]]:
+            del sets[model][key]
+
+    out = []
+    for model in sorted(set(sets) | set(CURATED_SETS)):
+        node = graph.get(model)
+        if node is None:
+            omitted["models"].append({"node": model, "reason": "not in the input tree"})
+            continue
+        fidelity = FIDELITY.get(node["props"].get("model_family"))
+        if fidelity is None:
+            omitted["models"].append({"node": model, "reason": f"model_family {node['props'].get('model_family')!r} has no fidelity"})
+            continue
+        form, reason = formulation(model, node)
+        if form is None:
+            omitted["models"].append({"node": model, "reason": reason})
+            continue
+        parameter_sets = [
+            {"id": key, "label": s["label"], "parameters": [e for _, e in s["params"].values()]}
+            for key, s in sets.get(model, {}).items()
+        ] + CURATED_SETS.get(model, [])
+        out.append({"node": model, "label": node["label"], "fidelity": fidelity, "formulation": form,
+                    "parameter_sets": parameter_sets})
+    return out
+
+
+# ── assembling and checking ───────────────────────────────────────────────────
+
+
+def check(pack, graph):
+    problems = []
+    for location, source, tier in cited(pack):
+        problem = span_problem(source, tier)
+        if problem:
+            problems.append(f"{location} ({source['node']}): {problem}")
+    named = {m["node"] for m in pack["models"]}
+    for e in pack["effects"]:
+        named |= {e["cause"], e["mechanism"], e["measure"], e["source"]["node"]}
+    for f in pack["fixtures"]:
+        named |= {f["finding"], f["model"]}
+    problems += [f"{n}: not a node in the input tree" for n in sorted(named) if n not in graph]
+    sets = {m["node"]: {s["id"] for s in m["parameter_sets"]} for m in pack["models"]}
+    scenarios = {s["id"] for s in pack["scenarios"]}
+    for f in pack["fixtures"]:
+        if f["model"] not in sets:
+            problems.append(f"fixture {f['id']}: model {f['model']} is not in the pack")
+        for s in f["parameter_sets"]:
+            if s not in sets.get(f["model"], set()):
+                problems.append(f"fixture {f['id']}: {f['model']} has no parameter set {s}")
+        if f["scenario"] not in scenarios:
+            problems.append(f"fixture {f['id']}: scenario {f['scenario']} is not in the pack")
+    ids = [f["id"] for f in pack["fixtures"]]
+    problems += [f"fixture id {i} appears twice" for i in sorted(set(ids)) if ids.count(i) > 1]
+    for m in pack["models"]:
+        for s in m["parameter_sets"]:
+            if not re.fullmatch(r"[a-z0-9][a-z0-9-]*", s["id"]):
+                problems.append(f"{m['node']}: set id {s['id']!r} does not fit the schema's pattern")
+            names = [p["name"] for p in s["parameters"]]
+            problems += [f"{m['node']}#{s['id']}: {n} appears twice" for n in sorted(set(names)) if names.count(n) > 1]
+            for p in s["parameters"]:
+                r = p.get("valid_range")
+                if r and "value" in p and not r["min"] <= p["value"] <= r["max"]:
+                    problems.append(f"{m['node']}#{s['id']}/{p['name']}: value outside its valid range")
+        ids = [s["id"] for s in m["parameter_sets"]]
+        problems += [f"{m['node']}: set {i} appears twice" for i in sorted(set(ids)) if ids.count(i) > 1]
+    return problems
+
+
+def yaml_str(s):
+    return '"' + s.replace("\\", "\\\\").replace('"', '\\"') + '"'
+
+
+def main():
+    graph = read_graph()
+    commit = os.environ.get("YIDAM_INPUT_COMMIT", "")
+    if not re.fullmatch(r"[0-9a-f]{40}", commit):
+        raise SystemExit("engine-pack: $YIDAM_INPUT_COMMIT is not a commit; run this step with `yidam run`")
+    omitted = {"parameters": [], "models": []}
+    pack = {
+        "pack_format": 1,
+        "corpus": "traffic-design",
+        "corpus_commit": commit,
+        "produced_by": {
+            "kind": "capability",
+            "name": "traffic-design/.yidam/capabilities/engine-pack.py",
+            "note": (
+                "Models and parameter sets are generated from the parameter class; scenarios, fixtures, "
+                "effects and the IDM ring-refit set are curated in the capability. Every span is checked "
+                "against the corpus at corpus_commit before the pack is written. Omissions are listed in "
+                ".yidam/computed/engine-pack-omissions.yml."
+            ),
+        },
+        "models": models(graph, omitted),
+        "effects": EFFECTS,
+        "scenarios": SCENARIOS,
+        "fixtures": FIXTURES,
+    }
+    problems = check(pack, graph)
+    if problems:
+        raise SystemExit("engine-pack: refusing to write a pack whose sources do not hold:\n  " + "\n  ".join(problems))
+
+    out = os.path.join(os.environ["YIDAM_OUT"], ".yidam", "computed")
+    os.makedirs(out, exist_ok=True)
+    with open(os.path.join(out, "engine-pack.json"), "w", encoding="utf-8") as fh:
+        json.dump(pack, fh, ensure_ascii=False, indent=2)
+        fh.write("\n")
+
+    n_params = sum(len(s["parameters"]) for m in pack["models"] for s in m["parameter_sets"])
+    lines = [
+        "# What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by",
+        "# .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.",
+        f"input_commit: {commit}",
+        "exported:",
+        f"  models: {len(pack['models'])}",
+        f"  parameter_sets: {sum(len(m['parameter_sets']) for m in pack['models'])}",
+        f"  parameters: {n_params}",
+        f"  scenarios: {len(pack['scenarios'])}",
+        f"  fixtures: {len(pack['fixtures'])}",
+        f"  effects: {len(pack['effects'])}",
+        "models:",
+    ]
+    lines += [f"  - model: {m['node']}\n    sets: [{', '.join(s['id'] for s in m['parameter_sets'])}]"
+              for m in pack["models"]]
+    for kind in ("models", "parameters"):
+        lines.append(f"omitted_{kind}:" + ("" if omitted[kind] else " []"))
+        lines += [f"  - node: {o['node']}\n    reason: {yaml_str(o['reason'])}" for o in omitted[kind]]
+    with open(os.path.join(out, "engine-pack-omissions.yml"), "w", encoding="utf-8") as fh:
+        fh.write("\n".join(lines) + "\n")
+
+
+if __name__ == "__main__":
+    main()
