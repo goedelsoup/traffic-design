@@ -1,0 +1,9 @@
+format_version: 1
+phase: zurich-clock-change-walkers
+type: Investigation
+input:
+  commit: 63ebf75780c246651ed04e8a4061845d8090dc90
+  manifest_sha256: 7afd7d599338cac2ec0b92b45e10448113a5e0905d944962f76161642db22070
+  config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
+  kuten: inquiry
+  kuten_revision: 2

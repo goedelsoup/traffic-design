@@ -61,9 +61,21 @@ description: |
   hours across the autumn clock change". So the hour that turns dark loses between none and
   a fifth of its walkers, and in no window gains any. [inference] A British ×1.81 in
   casualties for that hour therefore comes with the same or fewer people on foot, and the
-  rate per walker rises at least as much as the count. [inference] The exact share is still
-  [open]: these are Australian streets, the controls drift by a tenth or more either way,
-  and no British count of walkers by hour is held.
+  rate per walker rises at least as much as the count. [inference]
+  European counts narrow the share. Zürich changes clocks on the same weekends as Britain. Its
+  automatic counters were read over the 11 autumn changes of 2015–2025, comparing the weekday
+  hour that turns dark with hours that stay light and with hours that stay dark. That hour is
+  18:00 there, because Zürich's sunset falls later by the clock. It changed by 0.894
+  (0.854–0.940) against the light hours and 0.935 (0.903–0.972) against the dark ones, over
+  45 counters and 130 counter-years. [verified] Source:
+  [Zürich counts across the clock change](../../catalog/zurich-pedestrian-counts-2015-2025-clock-change.md),
+  whose primary test was set before running. The 17:00 hour, where the sun sets but twilight
+  remains, changed by at most 4%. In spring, the hour that turns light gained 15% against the
+  light hours. [verified] So darkness, not sunset, costs an evening hour about a tenth of its
+  walkers, at the smaller end of the Melbourne range. [inference] Applied to Britain, the ×1.81
+  in casualties would be about ×1.9–2.0 per walker. [inference] That carries a Swiss hour to
+  British streets. No British count of walkers by hour is held, so the British share itself is
+  still [open].
   The [Ramadan fasting month](ramadan-fasting-month.yml) runs the experiment the other way:
   light keeps its solar time while trips move toward sunset, when the fast is broken.
   [inference] In Saudi Arabia in 2021, 24.47% of Ramadan road injuries attended by the
@@ -92,6 +104,8 @@ links:
   - target: ../../catalog/alsofayan-2022-ramadan-sunset-road-injuries.md
     relationship: cites
   - target: ../../catalog/melbourne-pedestrian-counting-system-2025.md
+    relationship: cites
+  - target: ../../catalog/zurich-pedestrian-counts-2015-2025-clock-change.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
