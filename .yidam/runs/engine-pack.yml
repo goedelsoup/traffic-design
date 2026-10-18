@@ -5,10 +5,10 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: d2871d3ef99d88b5728230d9d7ca7e8721c355a684e442446dbf4d14bfca3304
+input_state: 23e6c80d80e50a4af2bd47603577ff34586075a09ef68cb21fbc02e2629f38fa
 input:
-  commit: c7bacb1d3068e54bd346eaeaa71d94059425d567
-  manifest_sha256: 975621d9188edb7fae4467502dcb2f12b20dabedb9eac68a69adff47766cdc82
+  commit: 1ab71522d273e053ac7a8f5c0ffafeaf2414e67c
+  manifest_sha256: 956b1698e4bb22d6a902f1e511a4dd4ce5dc933d00229fb28c7dc7707b749e52
   config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
   reads:
   - .yidam/capabilities/engine-pack.py
@@ -347,6 +347,6 @@ writes:
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 284afad35f9746707805d489b65e2a3f1ca2618d7f68430570bc03ff552cae03
+  sha256: 2f99da5cce69e771b6768a867950dbf9f0b733f778c371a8debe0118bd6ac08d
 - path: .yidam/computed/engine-pack.json
-  sha256: 96fcb5ff57d5016e69df27afc5a5843f8bc709ec39262389a694da649fab7c1b
+  sha256: 0b426ae783092c1626a4016915b1c8e7b08e194fc5f9a46a120bf8756bcd16be

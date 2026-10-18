@@ -50,8 +50,20 @@ description: |
   [the bottleneck experiments](../finding/bottleneck-specific-flow-experiments.yml). Approved
   Document B's §2.23 rate of 80 people a minute per metre is about 1.33. [inference] The
   highest is about 60% above the lowest, and the width a door needs for a given outflow
-  scales inversely with the value chosen. [inference] Which value a design should take for a
-  level doorway, and how far it depends on how densely people arrive, is [open].
+  scales inversely with the value chosen. [inference]
+  Width does not choose between them. Within one experiment, specific flow holds roughly
+  constant from about 0.7 m to 5 m, and rises below 0.7 m as people turn sideways. [verified]
+  Source: [the wide-exit experiments](../finding/bottleneck-flow-wide-exits.yml). How the
+  crowd arrives does choose. At one 72 cm door it runs from about 1.4 for a placid, polite
+  crowd to about 3.3 for a pressing, densely packed one. In another experiment, high
+  motivation gave 1.7–1.9 times the low-motivation flow at the same width. [inference]
+  Source: [motivation and density at the door](../finding/bottleneck-flow-motivation.yml).
+  Set-ups differ too: two series of purposeful young adults gave about 1.8 and 2.3. [inference]
+  So a design value chooses an arrival condition more than a door. The handbook figures of
+  1.23–1.33 match a placid crowd, and laboratory crowds told to walk purposefully give
+  1.6–1.9. [inference] Which condition a design should assume for a given use is [open].
+  So is why the handbook values sit below the laboratory ones: the crowd's behaviour, its
+  make-up, or conditions a laboratory lacks.
 
   **Who is in the crowd.** Geoerg et al. say estimated capacities "usually rely on data from
   homogeneous crowds, i.e., data from young adults without disabilities." [verified] Source:

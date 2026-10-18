@@ -18,6 +18,9 @@ method:
     reading, is given beside it. line_min and line_max are the specific flow with the
     line at y = 0.0, 0.3 and 0.6 m. A check agrees when the computed figure is within
     the tolerance on its row, set by the rounding of the stated figure.
+    The later experiments are read from crossing times kept at fetch, in the same way,
+    at each opening's middle (later_sources gives the line). specific_flow_middle_80 is
+    (n − 1) / Δt over the middle 80% of crossings, the run's quasi-steady part.
 signals:
   - node: finding/bottleneck-specific-flow-experiments
     pda_runs_listed: 24
@@ -27,6 +30,60 @@ signals:
     pda_n60_specific_flow_max: 1.97
     pda_n60_slope_through_origin: 1.881
     pda_max_line_spread: 0.037
+  - node: finding/bottleneck-flow-wide-exits
+    pda_eg_runs: 10
+    pda_eg_specific_flow_min: 1.694
+    pda_eg_specific_flow_max: 1.937
+    pda_eg_slope_through_origin: 1.818
+    pda_ao_runs: 5
+    pda_ao_specific_flow_min: 2.173
+    pda_ao_specific_flow_max: 2.42
+    pda_ao_middle_80_min: 2.386
+    pda_ao_middle_80_max: 2.747
+    pda_ao_slope_through_origin: 2.284
+    pda_pooled_slope_through_origin: 2.143
+  - node: finding/bottleneck-flow-motivation
+    pda_rotation_n25_runs: 16
+    pda_rotation_n25_high_min: 2.584
+    pda_rotation_n25_high_max: 3.254
+    pda_rotation_n25_low_min: 1.626
+    pda_rotation_n25_low_max: 1.754
+    pda_rotation_n25_ratio_min: 1.668
+    pda_rotation_n25_ratio_max: 1.86
+later_sources:
+  - dataset: eg2006
+    doi: "10.34735/ped.2006.2"
+    line: 2.0
+    fixture_sha256: "39830b51db76336e216f6a74e8d5f69869956d1cd681dde4440c4ce3297b2b02"
+    files:
+      - url: "http://ped.fz-juelich.de/experiments/2006.11.27_Duesseldorf_Casern/data/eg/2006bottleneck2_trajectories_txt.zip"
+        bytes: 11485217
+        sha256: "a66ed94acd83a96b69d16e1d27e9fadfd98a864787f7eaa5af6da44d9d4caef7"
+      - url: "http://ped.fz-juelich.de/experiments/2006.11.27_Duesseldorf_Casern/data/eg/2006bottleneck2_metadata.json"
+        bytes: 25537
+        sha256: "517a9813d4c420464c2608ed6bd1c2b7648e13f9a018671c784a5f8c8118634f"
+  - dataset: ao2009
+    doi: "10.34735/ped.2009.6"
+    line: 0.0
+    fixture_sha256: "78f3bba3f8698e246b0a442639c25f6623bb2ecee254352214017ff8facdf090"
+    files:
+      - url: "http://ped.fz-juelich.de/experiments/2009.05.12_Duesseldorf_Messe_Hermes/data/zip/2009bottleneck_trajectories_txt.zip"
+        bytes: 5734950
+        sha256: "b77d92badc9a1de6d7981786c2580b8ce0bbaf38092f6f6273c385027def1a36"
+      - url: "http://ped.fz-juelich.de/experiments/2009.05.12_Duesseldorf_Messe_Hermes/data/zip/2009bottleneck_metadata.json"
+        bytes: 8278
+        sha256: "2e3caed61be085ddd79cb194acd7d16652bf35b63970494fecd806d98c5dee74"
+  - dataset: rotation2018
+    doi: "10.34735/ped.2018.4"
+    line: -0.065
+    fixture_sha256: "d18bd0078dbbcc8fd38e167c9d63ebf3b2ef57077d403fb2ebe55e1cfac2e510"
+    files:
+      - url: "http://ped.fz-juelich.de/data/experiments/2018.12.17_Juelich_Rotunde_Rotation/data/trajectories_txt.zip"
+        bytes: 3761610
+        sha256: "2279c2520a7fa2978de374b76b5fe0fc63da51373fe91d31f5a560bde065b9a8"
+      - url: "http://ped.fz-juelich.de/data/experiments/2018.12.17_Juelich_Rotunde_Rotation/data/2018rotation_metadata.json"
+        bytes: 28036
+        sha256: "18dbee5e9c6bfb52141774be26c8a1463858f741adbe7f82e671c2fda1b8347e"
 checks:
   - node: "finding/bottleneck-specific-flow-experiments"
     claim: "N = 60 at 0.8 m: specific flow 1.61"
@@ -92,6 +149,15 @@ checks:
     tolerance: 0.05
     agrees: true
     note: "least squares through the origin on the five N = 60 runs only; the paper's line also spans four other laboratory data sets"
+  - node: "finding/bottleneck-flow-wide-exits"
+    claim: "flow per unit width approximately 1.9 from 0.7 m to 5.0 m"
+    stated: 1.9
+    computed: 2.143
+    unit: "persons/m/s"
+    difference: 0.243
+    tolerance: 0.1
+    agrees: false
+    note: "least squares through the origin on the EG 2006 and AO 2009 runs and the Rotunde N = 60 runs, J = N / Δt at each opening's middle; Liao et al. read Voronoi flows in the steady state at the entrance, and include a series the archive does not hold"
 runs:
   - run: "080_20"
     width_m: 0.8
@@ -258,3 +324,600 @@ runs:
     specific_flow_n_minus_1_over_dt: 1.937
     specific_flow_line_min: 1.962
     specific_flow_line_max: 1.977
+later_runs:
+  - dataset: "eg2006"
+    run: "b090"
+    width_m: 0.9
+    tracks: 170
+    crossed: 170
+    participants_per_metre: 189
+    span_s: 109.27
+    flow_n_over_dt: 1.556
+    specific_flow_n_over_dt: 1.729
+    specific_flow_middle_80: 1.731
+    specific_flow_line_min: 1.71
+    specific_flow_line_max: 1.758
+  - dataset: "eg2006"
+    run: "b100"
+    width_m: 1.0
+    tracks: 178
+    crossed: 178
+    participants_per_metre: 178
+    span_s: 98.71
+    flow_n_over_dt: 1.803
+    specific_flow_n_over_dt: 1.803
+    specific_flow_middle_80: 1.83
+    specific_flow_line_min: 1.792
+    specific_flow_line_max: 1.824
+  - dataset: "eg2006"
+    run: "b110"
+    width_m: 1.1
+    tracks: 179
+    crossed: 179
+    participants_per_metre: 163
+    span_s: 91.06
+    flow_n_over_dt: 1.966
+    specific_flow_n_over_dt: 1.787
+    specific_flow_middle_80: 1.789
+    specific_flow_line_min: 1.769
+    specific_flow_line_max: 1.804
+  - dataset: "eg2006"
+    run: "b120"
+    width_m: 1.2
+    tracks: 178
+    crossed: 178
+    participants_per_metre: 148
+    span_s: 78.29
+    flow_n_over_dt: 2.274
+    specific_flow_n_over_dt: 1.895
+    specific_flow_middle_80: 1.87
+    specific_flow_line_min: 1.863
+    specific_flow_line_max: 1.914
+  - dataset: "eg2006"
+    run: "b140"
+    width_m: 1.4
+    tracks: 176
+    crossed: 176
+    participants_per_metre: 126
+    span_s: 66.1
+    flow_n_over_dt: 2.663
+    specific_flow_n_over_dt: 1.902
+    specific_flow_middle_80: 1.92
+    specific_flow_line_min: 1.882
+    specific_flow_line_max: 1.924
+  - dataset: "eg2006"
+    run: "b160"
+    width_m: 1.6
+    tracks: 178
+    crossed: 178
+    participants_per_metre: 111
+    span_s: 65.68
+    flow_n_over_dt: 2.71
+    specific_flow_n_over_dt: 1.694
+    specific_flow_middle_80: 1.74
+    specific_flow_line_min: 1.662
+    specific_flow_line_max: 1.748
+  - dataset: "eg2006"
+    run: "b180"
+    width_m: 1.8
+    tracks: 176
+    crossed: 176
+    participants_per_metre: 98
+    span_s: 51.38
+    flow_n_over_dt: 3.426
+    specific_flow_n_over_dt: 1.903
+    specific_flow_middle_80: 1.913
+    specific_flow_line_min: 1.865
+    specific_flow_line_max: 1.955
+  - dataset: "eg2006"
+    run: "b200"
+    width_m: 2.0
+    tracks: 178
+    crossed: 178
+    participants_per_metre: 89
+    span_s: 52.25
+    flow_n_over_dt: 3.407
+    specific_flow_n_over_dt: 1.703
+    specific_flow_middle_80: 1.712
+    specific_flow_line_min: 1.635
+    specific_flow_line_max: 1.754
+  - dataset: "eg2006"
+    run: "b220"
+    width_m: 2.2
+    tracks: 177
+    crossed: 177
+    participants_per_metre: 80
+    span_s: 46.29
+    flow_n_over_dt: 3.824
+    specific_flow_n_over_dt: 1.738
+    specific_flow_middle_80: 1.833
+    specific_flow_line_min: 1.68
+    specific_flow_line_max: 1.81
+  - dataset: "eg2006"
+    run: "b250"
+    width_m: 2.5
+    tracks: 176
+    crossed: 176
+    participants_per_metre: 70
+    span_s: 36.35
+    flow_n_over_dt: 4.842
+    specific_flow_n_over_dt: 1.937
+    specific_flow_middle_80: 1.98
+    specific_flow_line_min: 1.891
+    specific_flow_line_max: 2.006
+  - dataset: "ao2009"
+    run: "ao-240-400"
+    width_m: 2.4
+    tracks: 352
+    crossed: 350
+    participants_per_metre: 146
+    span_s: 60.27
+    flow_n_over_dt: 5.807
+    specific_flow_n_over_dt: 2.42
+    specific_flow_middle_80: 2.523
+    specific_flow_line_min: 2.395
+    specific_flow_line_max: 2.427
+  - dataset: "ao2009"
+    run: "ao-300-400"
+    width_m: 3.0
+    tracks: 348
+    crossed: 348
+    participants_per_metre: 116
+    span_s: 51.83
+    flow_n_over_dt: 6.714
+    specific_flow_n_over_dt: 2.238
+    specific_flow_middle_80: 2.386
+    specific_flow_line_min: 2.227
+    specific_flow_line_max: 2.25
+  - dataset: "ao2009"
+    run: "ao-360-400"
+    width_m: 3.6
+    tracks: 350
+    crossed: 349
+    participants_per_metre: 97
+    span_s: 41.34
+    flow_n_over_dt: 8.442
+    specific_flow_n_over_dt: 2.345
+    specific_flow_middle_80: 2.487
+    specific_flow_line_min: 2.315
+    specific_flow_line_max: 2.369
+  - dataset: "ao2009"
+    run: "ao-440-400"
+    width_m: 4.4
+    tracks: 350
+    crossed: 348
+    participants_per_metre: 79
+    span_s: 36.4
+    flow_n_over_dt: 9.561
+    specific_flow_n_over_dt: 2.173
+    specific_flow_middle_80: 2.474
+    specific_flow_line_min: 2.166
+    specific_flow_line_max: 2.179
+  - dataset: "ao2009"
+    run: "ao-500-400"
+    width_m: 5.0
+    tracks: 348
+    crossed: 348
+    participants_per_metre: 70
+    span_s: 29.95
+    flow_n_over_dt: 11.62
+    specific_flow_n_over_dt: 2.324
+    specific_flow_middle_80: 2.747
+    specific_flow_line_min: 2.299
+    specific_flow_line_max: 2.347
+  - dataset: "rotation2018"
+    run: "040_N08_h-_R1"
+    width_m: 0.4
+    motivation: "low"
+    tracks: 8
+    crossed: 8
+    participants_per_metre: 20
+    span_s: 8.66
+    flow_n_over_dt: 0.924
+    specific_flow_n_over_dt: 2.31
+    specific_flow_middle_80: 2.175
+    specific_flow_line_min: 2.295
+    specific_flow_line_max: 2.318
+  - dataset: "rotation2018"
+    run: "040_N08_h-_R2"
+    width_m: 0.4
+    motivation: "low"
+    tracks: 8
+    crossed: 8
+    participants_per_metre: 20
+    span_s: 8.49
+    flow_n_over_dt: 0.942
+    specific_flow_n_over_dt: 2.355
+    specific_flow_middle_80: 1.982
+    specific_flow_line_min: 2.347
+    specific_flow_line_max: 2.358
+  - dataset: "rotation2018"
+    run: "040_N08_h0_R1"
+    width_m: 0.4
+    motivation: "high"
+    tracks: 8
+    crossed: 8
+    participants_per_metre: 20
+    span_s: 6.41
+    flow_n_over_dt: 1.248
+    specific_flow_n_over_dt: 3.12
+    specific_flow_middle_80: 2.78
+    specific_flow_line_min: 3.098
+    specific_flow_line_max: 3.153
+  - dataset: "rotation2018"
+    run: "040_N08_h0_R2"
+    width_m: 0.4
+    motivation: "high"
+    tracks: 8
+    crossed: 8
+    participants_per_metre: 20
+    span_s: 6.35
+    flow_n_over_dt: 1.259
+    specific_flow_n_over_dt: 3.149
+    specific_flow_middle_80: 2.758
+    specific_flow_line_min: 3.149
+    specific_flow_line_max: 3.152
+  - dataset: "rotation2018"
+    run: "050_N08_h-_R1"
+    width_m: 0.5
+    motivation: "low"
+    tracks: 8
+    crossed: 8
+    participants_per_metre: 16
+    span_s: 7.5
+    flow_n_over_dt: 1.066
+    specific_flow_n_over_dt: 2.132
+    specific_flow_middle_80: 1.944
+    specific_flow_line_min: 2.124
+    specific_flow_line_max: 2.143
+  - dataset: "rotation2018"
+    run: "050_N08_h-_R2"
+    width_m: 0.5
+    motivation: "low"
+    tracks: 8
+    crossed: 8
+    participants_per_metre: 16
+    span_s: 7.05
+    flow_n_over_dt: 1.135
+    specific_flow_n_over_dt: 2.269
+    specific_flow_middle_80: 2.076
+    specific_flow_line_min: 2.262
+    specific_flow_line_max: 2.277
+  - dataset: "rotation2018"
+    run: "050_N08_h0_R1"
+    width_m: 0.5
+    motivation: "high"
+    tracks: 8
+    crossed: 8
+    participants_per_metre: 16
+    span_s: 5.42
+    flow_n_over_dt: 1.475
+    specific_flow_n_over_dt: 2.95
+    specific_flow_middle_80: 2.705
+    specific_flow_line_min: 2.923
+    specific_flow_line_max: 3.005
+  - dataset: "rotation2018"
+    run: "050_N08_h0_R2"
+    width_m: 0.5
+    motivation: "high"
+    tracks: 8
+    crossed: 8
+    participants_per_metre: 16
+    span_s: 5.46
+    flow_n_over_dt: 1.464
+    specific_flow_n_over_dt: 2.928
+    specific_flow_middle_80: 2.642
+    specific_flow_line_min: 2.915
+    specific_flow_line_max: 2.943
+  - dataset: "rotation2018"
+    run: "060_N08_h-_R1"
+    width_m: 0.6
+    motivation: "low"
+    tracks: 8
+    crossed: 8
+    participants_per_metre: 13
+    span_s: 8.19
+    flow_n_over_dt: 0.977
+    specific_flow_n_over_dt: 1.628
+    specific_flow_middle_80: 1.514
+    specific_flow_line_min: 1.627
+    specific_flow_line_max: 1.628
+  - dataset: "rotation2018"
+    run: "060_N08_h-_R2"
+    width_m: 0.6
+    motivation: "low"
+    tracks: 8
+    crossed: 8
+    participants_per_metre: 13
+    span_s: 7.53
+    flow_n_over_dt: 1.062
+    specific_flow_n_over_dt: 1.77
+    specific_flow_middle_80: 1.695
+    specific_flow_line_min: 1.765
+    specific_flow_line_max: 1.77
+  - dataset: "rotation2018"
+    run: "060_N08_h0_R1"
+    width_m: 0.6
+    motivation: "high"
+    tracks: 8
+    crossed: 8
+    participants_per_metre: 13
+    span_s: 5.79
+    flow_n_over_dt: 1.382
+    specific_flow_n_over_dt: 2.303
+    specific_flow_middle_80: 1.881
+    specific_flow_line_min: 2.301
+    specific_flow_line_max: 2.304
+  - dataset: "rotation2018"
+    run: "060_N08_h0_R2"
+    width_m: 0.6
+    motivation: "high"
+    tracks: 8
+    crossed: 8
+    participants_per_metre: 13
+    span_s: 4.8
+    flow_n_over_dt: 1.666
+    specific_flow_n_over_dt: 2.776
+    specific_flow_middle_80: 2.56
+    specific_flow_line_min: 2.77
+    specific_flow_line_max: 2.791
+  - dataset: "rotation2018"
+    run: "070_N08_h-_R1"
+    width_m: 0.7
+    motivation: "low"
+    tracks: 8
+    crossed: 8
+    participants_per_metre: 11
+    span_s: 7.19
+    flow_n_over_dt: 1.113
+    specific_flow_n_over_dt: 1.59
+    specific_flow_middle_80: 1.556
+    specific_flow_line_min: 1.584
+    specific_flow_line_max: 1.597
+  - dataset: "rotation2018"
+    run: "070_N08_h-_R2"
+    width_m: 0.7
+    motivation: "low"
+    tracks: 8
+    crossed: 8
+    participants_per_metre: 11
+    span_s: 6.77
+    flow_n_over_dt: 1.181
+    specific_flow_n_over_dt: 1.687
+    specific_flow_middle_80: 1.528
+    specific_flow_line_min: 1.679
+    specific_flow_line_max: 1.695
+  - dataset: "rotation2018"
+    run: "070_N08_h0_R1"
+    width_m: 0.7
+    motivation: "high"
+    tracks: 8
+    crossed: 8
+    participants_per_metre: 11
+    span_s: 4.17
+    flow_n_over_dt: 1.919
+    specific_flow_n_over_dt: 2.741
+    specific_flow_middle_80: 2.526
+    specific_flow_line_min: 2.736
+    specific_flow_line_max: 2.753
+  - dataset: "rotation2018"
+    run: "070_N08_h0_R2"
+    width_m: 0.7
+    motivation: "high"
+    tracks: 8
+    crossed: 8
+    participants_per_metre: 11
+    span_s: 4.03
+    flow_n_over_dt: 1.986
+    specific_flow_n_over_dt: 2.837
+    specific_flow_middle_80: 2.417
+    specific_flow_line_min: 2.818
+    specific_flow_line_max: 2.87
+  - dataset: "rotation2018"
+    run: "070_N25_h-_R1"
+    width_m: 0.7
+    motivation: "low"
+    tracks: 25
+    crossed: 25
+    participants_per_metre: 36
+    span_s: 20.36
+    flow_n_over_dt: 1.228
+    specific_flow_n_over_dt: 1.754
+    specific_flow_middle_80: 1.707
+    specific_flow_line_min: 1.752
+    specific_flow_line_max: 1.756
+  - dataset: "rotation2018"
+    run: "070_N25_h-_R2"
+    width_m: 0.7
+    motivation: "low"
+    tracks: 25
+    crossed: 25
+    participants_per_metre: 36
+    span_s: 21.31
+    flow_n_over_dt: 1.173
+    specific_flow_n_over_dt: 1.676
+    specific_flow_middle_80: 1.662
+    specific_flow_line_min: 1.675
+    specific_flow_line_max: 1.677
+  - dataset: "rotation2018"
+    run: "070_N25_h0_R1"
+    width_m: 0.7
+    motivation: "high"
+    tracks: 25
+    crossed: 25
+    participants_per_metre: 36
+    span_s: 10.97
+    flow_n_over_dt: 2.278
+    specific_flow_n_over_dt: 3.254
+    specific_flow_middle_80: 3.121
+    specific_flow_line_min: 3.243
+    specific_flow_line_max: 3.268
+  - dataset: "rotation2018"
+    run: "070_N25_h0_R2"
+    width_m: 0.7
+    motivation: "high"
+    tracks: 25
+    crossed: 25
+    participants_per_metre: 36
+    span_s: 11.43
+    flow_n_over_dt: 2.188
+    specific_flow_n_over_dt: 3.125
+    specific_flow_middle_80: 3.156
+    specific_flow_line_min: 3.122
+    specific_flow_line_max: 3.129
+  - dataset: "rotation2018"
+    run: "080_N25_h-_R1"
+    width_m: 0.8
+    motivation: "low"
+    tracks: 25
+    crossed: 25
+    participants_per_metre: 31
+    span_s: 18.62
+    flow_n_over_dt: 1.343
+    specific_flow_n_over_dt: 1.679
+    specific_flow_middle_80: 1.657
+    specific_flow_line_min: 1.676
+    specific_flow_line_max: 1.683
+  - dataset: "rotation2018"
+    run: "080_N25_h-_R2"
+    width_m: 0.8
+    motivation: "low"
+    tracks: 25
+    crossed: 25
+    participants_per_metre: 31
+    span_s: 18.44
+    flow_n_over_dt: 1.356
+    specific_flow_n_over_dt: 1.695
+    specific_flow_middle_80: 1.645
+    specific_flow_line_min: 1.694
+    specific_flow_line_max: 1.695
+  - dataset: "rotation2018"
+    run: "080_N25_h0_R1"
+    width_m: 0.8
+    motivation: "high"
+    tracks: 25
+    crossed: 25
+    participants_per_metre: 31
+    span_s: 10.9
+    flow_n_over_dt: 2.293
+    specific_flow_n_over_dt: 2.866
+    specific_flow_middle_80: 2.92
+    specific_flow_line_min: 2.862
+    specific_flow_line_max: 2.882
+  - dataset: "rotation2018"
+    run: "080_N25_h0_R2"
+    width_m: 0.8
+    motivation: "high"
+    tracks: 25
+    crossed: 25
+    participants_per_metre: 31
+    span_s: 11.26
+    flow_n_over_dt: 2.22
+    specific_flow_n_over_dt: 2.775
+    specific_flow_middle_80: 2.775
+    specific_flow_line_min: 2.755
+    specific_flow_line_max: 2.787
+  - dataset: "rotation2018"
+    run: "090_N25_h-_R1"
+    width_m: 0.9
+    motivation: "low"
+    tracks: 25
+    crossed: 25
+    participants_per_metre: 28
+    span_s: 17.08
+    flow_n_over_dt: 1.463
+    specific_flow_n_over_dt: 1.626
+    specific_flow_middle_80: 1.73
+    specific_flow_line_min: 1.625
+    specific_flow_line_max: 1.627
+  - dataset: "rotation2018"
+    run: "090_N25_h-_R2"
+    width_m: 0.9
+    motivation: "low"
+    tracks: 25
+    crossed: 25
+    participants_per_metre: 28
+    span_s: 16.54
+    flow_n_over_dt: 1.512
+    specific_flow_n_over_dt: 1.68
+    specific_flow_middle_80: 1.654
+    specific_flow_line_min: 1.676
+    specific_flow_line_max: 1.686
+  - dataset: "rotation2018"
+    run: "090_N25_h0_R1"
+    width_m: 0.9
+    motivation: "high"
+    tracks: 25
+    crossed: 25
+    participants_per_metre: 28
+    span_s: 10.75
+    flow_n_over_dt: 2.325
+    specific_flow_n_over_dt: 2.584
+    specific_flow_middle_80: 2.605
+    specific_flow_line_min: 2.584
+    specific_flow_line_max: 2.585
+  - dataset: "rotation2018"
+    run: "090_N25_h0_R2"
+    width_m: 0.9
+    motivation: "high"
+    tracks: 25
+    crossed: 25
+    participants_per_metre: 28
+    span_s: 9.48
+    flow_n_over_dt: 2.637
+    specific_flow_n_over_dt: 2.93
+    specific_flow_middle_80: 3.343
+    specific_flow_line_min: 2.925
+    specific_flow_line_max: 2.933
+  - dataset: "rotation2018"
+    run: "100_N25_h-_R1"
+    width_m: 1.0
+    motivation: "low"
+    tracks: 25
+    crossed: 25
+    participants_per_metre: 25
+    span_s: 15.14
+    flow_n_over_dt: 1.651
+    specific_flow_n_over_dt: 1.651
+    specific_flow_middle_80: 1.661
+    specific_flow_line_min: 1.649
+    specific_flow_line_max: 1.655
+  - dataset: "rotation2018"
+    run: "100_N25_h-_R2"
+    width_m: 1.0
+    motivation: "low"
+    tracks: 25
+    crossed: 25
+    participants_per_metre: 25
+    span_s: 15.26
+    flow_n_over_dt: 1.638
+    specific_flow_n_over_dt: 1.638
+    specific_flow_middle_80: 1.753
+    specific_flow_line_min: 1.634
+    specific_flow_line_max: 1.644
+  - dataset: "rotation2018"
+    run: "100_N25_h0_R1"
+    width_m: 1.0
+    motivation: "high"
+    tracks: 25
+    crossed: 25
+    participants_per_metre: 25
+    span_s: 8.42
+    flow_n_over_dt: 2.969
+    specific_flow_n_over_dt: 2.969
+    specific_flow_middle_80: 3.122
+    specific_flow_line_min: 2.965
+    specific_flow_line_max: 2.969
+  - dataset: "rotation2018"
+    run: "100_N25_h0_R2"
+    width_m: 1.0
+    motivation: "high"
+    tracks: 25
+    crossed: 25
+    participants_per_metre: 25
+    span_s: 8.36
+    flow_n_over_dt: 2.989
+    specific_flow_n_over_dt: 2.989
+    specific_flow_middle_80: 3.194
+    specific_flow_line_min: 2.973
+    specific_flow_line_max: 3.0

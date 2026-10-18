@@ -36,11 +36,13 @@ verb   = "extract"
 # Seyfried 2009 finding states. Offline against the committed fixture, the archive's files
 # byte for byte; `--fetch` re-downloads them, by hand. Declared a calculator because `yidam run`
 # invokes no connector and this step, as run, reads only committed files. Built in
-# .yidam/decisions/ped-dynamics-archive.yml.
+# .yidam/decisions/ped-dynamics-archive.yml. The 2006 Caserne, 2009 HERMES and 2018 Rotation
+# experiments are read from compact crossing-time fixtures kept at fetch, for the wide-exit and
+# motivation findings; decided in .yidam/decisions/ped-dynamics-archive-later-experiments.yml.
 [capability.ped-dynamics-archive]
 kind   = "calculator"
 run    = ["python3", ".yidam/capabilities/ped-dynamics-archive.py"]
-reads  = [".yidam/capabilities/ped-dynamics-archive.py", ".yidam/capabilities/fixtures/ped-dynamics-archive/**", ".yidam/corpus/finding/bottleneck-specific-flow-experiments.yml"]
+reads  = [".yidam/capabilities/ped-dynamics-archive.py", ".yidam/capabilities/fixtures/ped-dynamics-archive/**", ".yidam/corpus/finding/bottleneck-specific-flow-experiments.yml", ".yidam/corpus/finding/bottleneck-flow-wide-exits.yml", ".yidam/corpus/finding/bottleneck-flow-motivation.yml"]
 writes = [".yidam/computed/ped-dynamics-archive.yml"]
 verb   = "extract"
 

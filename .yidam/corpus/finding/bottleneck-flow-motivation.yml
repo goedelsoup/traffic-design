@@ -1,0 +1,74 @@
+class: finding
+label: A doorway's specific flow rises with how pressed and how densely packed the crowd arrives
+description: |
+  **Recomputed from the trajectories.** In a 2018 Jülich experiment, 25 people at a time
+  passed a door 0.13 m deep and 0.7–1.0 m wide. They imagined entering a concert. For low
+  motivation they were told "they own tickets with a seat reservation", and for high
+  motivation "tickets without a fixed seat reservations". Each width and condition was run
+  twice. [verified] Source:
+  [the Rotation trajectories](../../catalog/juelich-2018-rotation-bottleneck-trajectories.md).
+  Counting walkers through the door's middle, J = N / Δt divided by width, the low-motivation
+  runs give 1.626–1.754 persons per metre per second and the high-motivation runs 2.584–3.254.
+  At each width, the high runs' mean is 1.67–1.86 times the low runs'. [verified] Source:
+  [the ped-dynamics-archive connector](../../computed/ped-dynamics-archive.yml). The values do
+  not change steadily with width. [verified] The low runs sit with the Seyfried and Caserne laboratory
+  runs, at 1.6–1.9. The high runs sit above every one of those, and
+  above the HERMES wide exits too. [inference] Each run lasts
+  8–21 s, too short for a steady state. [verified]
+  **One door, behaviour varied.** Nicolas et al. sent more than 80 people through a 72 cm door,
+  varying how many were told to elbow through and how hurried all were. Flow rose from 1.01 to
+  2.41 persons per second, and density at the door from 2.69 to 8.98 per m². [verified] That is
+  1.40 to 3.35 per metre per second. [inference] Asking the crowd to hurry, at the same share of
+  selfish people, made flow surge "by almost 30%". [verified] The authors liken the placid
+  polite crowd's 1.4 to "the rather conservative specification of the SFPE handbook", 1.30.
+  The hurried polite crowd, about 1.75, sits with Kretz et al.'s 1.74. [verified] They find that
+  "the behavioural aspects could be subsumed under the density", and no faster-is-slower
+  effect. [verified] Source:
+  [Nicolas et al. 2017](../../catalog/nicolas-2017-doorway-behaviours.md) Table 1.
+  **The same direction elsewhere.** Kretz et al. judge that specific flux "seems to increase
+  both with the motivation as well as the initial density". [verified] Source:
+  [Kretz et al. 2006](../../catalog/kretz-2006-bottleneck-flow.md) §5. At a 0.5 m entrance
+  gate, highly motivated runs packed 3–4 per m² denser and passed with shorter gaps. Corridor
+  width made no difference, and there was no faster-is-slower effect at corridors 1.2–3.4 m
+  wide. [verified] Source:
+  [Adrian et al. 2020](../../catalog/adrian-2020-entrance-crowds.md).
+  So at a level doorway of 0.7–1.0 m, specific flow is not a property of the door alone. It
+  runs from about 1.4 to about 3.3 as the crowd arrives more pressed and more densely packed,
+  roughly a factor of two between a placid crowd and a pressing one. [inference] The handbook
+  values of 1.23–1.33 lie at the placid end of that range. [inference] That none of these
+  experiments found pushing lowering flow holds for doors 0.5–0.72 m and corridors up to
+  3.4 m. It does not settle the narrower, rougher cases in
+  [faster-is-slower at an exit](../flow-phenomenon/faster-is-slower-at-exit.yml). [inference]
+properties:
+  method: controlled-experiment
+  effect_value: 1.668
+  effect_unit: ratio of mean specific flow, high to low motivation, at the same width (Rotation 2018, N = 25, 0.7–1.0 m; 1.668–1.86 across widths)
+  conditions: |
+    Jülich Rotunde, December 2018: 25 participants, a level door 0.13 m deep and 0.7–1.0 m
+    wide, gathered in front of it before passing. Motivation was set by instruction, and each
+    condition was run twice. [verified] Runs of 8–21 s are not steady states. [verified]
+    Nicolas et al. 2017: more than 80 students and researchers aged 20 to 55, in the gymnasium of
+    Centro Atómico Bariloche, Argentina, at one 72 cm door. Re-entry kept each run at about 250 passages. [verified] Kretz et al. 2006:
+    94 students in Duisburg. Adrian et al. 2020: students recruited in lectures, at an entrance gate
+    0.5 m wide in Wuppertal. [verified] Where the participants are described, they are students
+    or working-age adults. The Rotation archive page does not describe them. [verified]
+  standing: verified
+links:
+  - target: ../mechanism/egress-width-bottleneck.yml
+    relationship: supports
+  - target: ../performance-measure/specific-flow.yml
+    relationship: quantifies
+  - target: ../performance-measure/pedestrian-density.yml
+    relationship: quantifies
+  - target: ../../catalog/juelich-2018-rotation-bottleneck-trajectories.md
+    relationship: cites
+  - target: ../../catalog/nicolas-2017-doorway-behaviours.md
+    relationship: cites
+  - target: ../../catalog/kretz-2006-bottleneck-flow.md
+    relationship: cites
+  - target: ../../catalog/adrian-2020-entrance-crowds.md
+    relationship: cites
+  - target: ../jurisdiction/germany.yml
+    relationship: observed-in
+  - target: ../finding.ont.yml
+    relationship: instance-of

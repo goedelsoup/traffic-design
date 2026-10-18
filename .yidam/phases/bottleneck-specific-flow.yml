@@ -1,0 +1,9 @@
+format_version: 1
+phase: bottleneck-specific-flow
+type: Investigation
+input:
+  commit: 91986ef78bd23b7b04395eaa51da80f5ea5d0c9f
+  manifest_sha256: 975621d9188edb7fae4467502dcb2f12b20dabedb9eac68a69adff47766cdc82
+  config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
+  kuten: inquiry
+  kuten_revision: 2
