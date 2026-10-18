@@ -1,0 +1,21 @@
+class: parameter
+label: GCFM width semi-axis at free speed b_min
+description: |
+  The width semi-axis at free speed b_min of the [Generalized centrifugal force
+  model](../model/generalized-centrifugal-force-model.yml): 0.2 m. [verified] Source: [Chraibi
+  et al. 2010](../../catalog/chraibi-2010-generalized-centrifugal-force-model.md) §VI C, §VII.
+  It was set on the same kind of data the model is checked against. [verified]
+properties:
+  symbol: b_min
+  value: 0.2
+  unit: m
+  distribution: point
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/generalized-centrifugal-force-model.yml
+    relationship: parameter-of
+  - target: ../../catalog/chraibi-2010-generalized-centrifugal-force-model.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

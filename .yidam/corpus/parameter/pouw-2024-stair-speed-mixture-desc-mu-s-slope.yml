@@ -1,0 +1,22 @@
+class: parameter
+label: "Pouw stair speed slow-mode mean, ρ coefficient μs[ρ] (descending)"
+description: |
+  The slow-mode mean, ρ coefficient μs[ρ] of the [Pouw et al. two-Gaussian stair speed
+  distribution](../model/pouw-2024-stair-speed-mixture.yml), in the descending set: -0.08 m/s
+  per ped/m². [verified] Source: [Pouw et al. 2024](../../catalog/pouw-2024-stairways.md) Eqs.
+  (22)–(24).
+properties:
+  symbol: "μs[ρ]"
+  parameter_set: descending
+  value: -0.08
+  unit: m/s per ped/m²
+  distribution: point
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/pouw-2024-stair-speed-mixture.yml
+    relationship: parameter-of
+  - target: ../../catalog/pouw-2024-stairways.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

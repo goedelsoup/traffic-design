@@ -1,0 +1,21 @@
+class: parameter
+label: Floor-field CA time step Δt
+description: |
+  The time step Δt of the [Floor-field cellular
+  automaton](../model/floor-field-cellular-automaton.yml): 0.3 s. [verified] Source: [Burstedde
+  et al. 2001](../../catalog/burstedde-2001.md) §2. About 0.3 s, so one cell per step is about
+  1.3 m/s. [verified]
+properties:
+  symbol: Δt
+  value: 0.3
+  unit: s
+  distribution: point
+  basis: chosen
+  standing: verified
+links:
+  - target: ../model/floor-field-cellular-automaton.yml
+    relationship: parameter-of
+  - target: ../../catalog/burstedde-2001.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

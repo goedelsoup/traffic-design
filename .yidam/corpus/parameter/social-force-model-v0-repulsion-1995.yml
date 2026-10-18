@@ -1,0 +1,21 @@
+class: parameter
+label: Social force model pedestrian repulsion strength V⁰ (1995 simulation)
+description: |
+  The pedestrian repulsion strength V⁰ of the [Social force
+  model](../model/social-force-model.yml), in the 1995 simulation set: 2.1 m²/s². [verified]
+  Source: [Helbing & Molnár 1995](../../catalog/helbing-molnar-1995.md).
+properties:
+  symbol: V⁰
+  parameter_set: 1995 simulation
+  value: 2.1
+  unit: m²/s²
+  distribution: point
+  basis: chosen
+  standing: verified
+links:
+  - target: ../model/social-force-model.yml
+    relationship: parameter-of
+  - target: ../../catalog/helbing-molnar-1995.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

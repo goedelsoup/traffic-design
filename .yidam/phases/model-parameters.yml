@@ -1,0 +1,9 @@
+format_version: 1
+phase: model-parameters
+type: Extraction
+input:
+  commit: ee06a8d377bb11ce44e1f439df4dc2138ab98c39
+  manifest_sha256: 7afd7d599338cac2ec0b92b45e10448113a5e0905d944962f76161642db22070
+  config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
+  kuten: inquiry
+  kuten_revision: 2

@@ -1,0 +1,22 @@
+class: parameter
+label: "HCM 2010 roundabout conflicting-flow coefficient B (one entry lane, one circulating lane)"
+description: |
+  The conflicting-flow coefficient B of the [HCM 2010 roundabout entry capacity, delay and
+  queue](../model/hcm-2010-roundabout-entry-capacity.yml), in the one entry lane, one
+  circulating lane set: 0.001 h/pc. [verified] Source: [NCHRP Report
+  672](../../catalog/nchrp-672.md) Eq. 4-3.
+properties:
+  symbol: B
+  parameter_set: "one entry lane, one circulating lane"
+  value: 0.001
+  unit: h/pc
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../model/hcm-2010-roundabout-entry-capacity.yml
+    relationship: parameter-of
+  - target: ../../catalog/nchrp-672.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

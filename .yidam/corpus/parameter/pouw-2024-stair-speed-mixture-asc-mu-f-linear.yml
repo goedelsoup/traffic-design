@@ -1,0 +1,22 @@
+class: parameter
+label: "Pouw stair speed fast-mode mean, ρ coefficient μf[ρ] (ascending)"
+description: |
+  The fast-mode mean, ρ coefficient μf[ρ] of the [Pouw et al. two-Gaussian stair speed
+  distribution](../model/pouw-2024-stair-speed-mixture.yml), in the ascending set: -0.55 m/s per
+  ped/m². [verified] Source: [Pouw et al. 2024](../../catalog/pouw-2024-stairways.md) Eqs.
+  (22)–(24).
+properties:
+  symbol: "μf[ρ]"
+  parameter_set: ascending
+  value: -0.55
+  unit: m/s per ped/m²
+  distribution: point
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/pouw-2024-stair-speed-mixture.yml
+    relationship: parameter-of
+  - target: ../../catalog/pouw-2024-stairways.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

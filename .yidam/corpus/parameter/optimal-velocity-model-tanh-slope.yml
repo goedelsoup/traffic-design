@@ -1,0 +1,22 @@
+class: parameter
+label: OVM optimal-velocity steepness C
+description: |
+  The optimal-velocity steepness C of the [Optimal Velocity Model
+  (OVM)](../model/optimal-velocity-model.yml): 0.0860 m⁻¹. [verified] Source: [Bando et al.
+  2000](../../catalog/bando-2000-delay-of-vehicle-motion-ovm.md) §1. The symbol is this
+  corpus's, in V(∆x) = A[tanh C(∆x − x_c) + B], fitted to a Chuo Motorway car-following
+  experiment. [verified]
+properties:
+  symbol: C
+  value: 0.0860
+  unit: m⁻¹
+  distribution: point
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/optimal-velocity-model.yml
+    relationship: parameter-of
+  - target: ../../catalog/bando-2000-delay-of-vehicle-motion-ovm.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

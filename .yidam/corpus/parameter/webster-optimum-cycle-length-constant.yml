@@ -1,0 +1,21 @@
+class: parameter
+label: Webster added constant 5
+description: |
+  The added constant 5 of the [Webster optimum cycle
+  length](../model/webster-optimum-cycle-length.yml): 5 s. [verified] Source: [FHWA Signal
+  Timing Manual](../../catalog/fhwa-hop-08-024-signal-timing-manual.md) Equation 6-1, p. 6-32.
+  It is the 5 in C = (1.5 L + 5) / (1.0 − Y). [verified]
+properties:
+  symbol: "5"
+  value: 5
+  unit: s
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../model/webster-optimum-cycle-length.yml
+    relationship: parameter-of
+  - target: ../../catalog/fhwa-hop-08-024-signal-timing-manual.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

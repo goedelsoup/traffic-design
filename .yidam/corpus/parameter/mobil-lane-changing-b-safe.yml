@@ -1,0 +1,20 @@
+class: parameter
+label: MOBIL maximum safe deceleration b_safe
+description: |
+  The maximum safe deceleration b_safe of the [MOBIL lane-changing
+  model](../model/mobil-lane-changing.yml): 4 m/s². [verified] Source: [Kesting, Treiber &
+  Helbing 2007](../../catalog/kesting-treiber-helbing-2007-mobil.md) Table 1, p. 10.
+properties:
+  symbol: b_safe
+  value: 4
+  unit: m/s²
+  distribution: point
+  basis: chosen
+  standing: verified
+links:
+  - target: ../model/mobil-lane-changing.yml
+    relationship: parameter-of
+  - target: ../../catalog/kesting-treiber-helbing-2007-mobil.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

@@ -1,0 +1,23 @@
+class: parameter
+label: IDM jam distance s0 (Table I)
+description: |
+  The jam distance s0 of the [Intelligent Driver Model
+  (IDM)](../model/intelligent-driver-model.yml), in the Table I set: 2 m. [verified] Source:
+  [Treiber, Hennecke and Helbing 2000](../../catalog/treiber-hennecke-helbing-2000.md) Table I.
+properties:
+  symbol: s0
+  parameter_set: Table I
+  value: 2
+  unit: m
+  distribution: point
+  basis: chosen
+  standing: verified
+links:
+  - target: ../model/intelligent-driver-model.yml
+    relationship: parameter-of
+  - target: ../finding/idm-ring-table-i-simulation.yml
+    relationship: estimated-by
+  - target: ../../catalog/treiber-hennecke-helbing-2000.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

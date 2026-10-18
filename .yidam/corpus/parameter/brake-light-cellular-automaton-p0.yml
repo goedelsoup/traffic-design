@@ -1,0 +1,22 @@
+class: parameter
+label: "Brake-light CA random-braking probability, stopped p0"
+description: |
+  The random-braking probability, stopped p0 of the [Brake-light cellular automaton for highway
+  traffic](../model/brake-light-cellular-automaton.yml): 0.5. [verified] Source: [Knospe et al.
+  2000](../../catalog/knospe-2000-brake-light-ca.md) Fig. 1 caption. It was chosen for the
+  upstream speed of a compact jam, so jam speed agreeing with data is calibration, not
+  prediction. [verified]
+properties:
+  symbol: p0
+  value: 0.5
+  unit: dimensionless
+  distribution: point
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/brake-light-cellular-automaton.yml
+    relationship: parameter-of
+  - target: ../../catalog/knospe-2000-brake-light-ca.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

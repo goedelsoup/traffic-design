@@ -1,0 +1,22 @@
+class: parameter
+label: NIST TN 1839 exit-flow coefficient 0.42
+description: |
+  The exit-flow coefficient 0.42 of the [NIST TN 1839 stair exit-flow
+  correlation](../model/nist-tn-1839-stair-exit-flow-correlation.yml): 0.42 persons/s, with P in
+  persons and D in m. [verified] Source: [NIST TN 1839](../../catalog/nist-tn-1839.md) p. 86. It
+  is the 0.42 in Fave = 0.42 (Ptotal / Dexit)^(1/3), R² 0.88, and Fave is the flow of the middle
+  90 % only. [verified]
+properties:
+  symbol: "0.42"
+  value: 0.42
+  unit: "persons/s, with P in persons and D in m"
+  distribution: point
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/nist-tn-1839-stair-exit-flow-correlation.yml
+    relationship: parameter-of
+  - target: ../../catalog/nist-tn-1839.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

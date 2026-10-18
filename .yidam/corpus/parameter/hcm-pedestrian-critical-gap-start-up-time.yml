@@ -1,0 +1,20 @@
+class: parameter
+label: HCM pedestrian critical gap start-up and end clearance time ts
+description: |
+  The start-up and end clearance time ts of the [HCM pedestrian critical gap at an unsignalized
+  crossing](../model/hcm-pedestrian-critical-gap.yml): 3 s. [verified] Source: [NCHRP Report
+  562](../../catalog/nchrp-562.md) Table 11.
+properties:
+  symbol: ts
+  value: 3
+  unit: s
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../model/hcm-pedestrian-critical-gap.yml
+    relationship: parameter-of
+  - target: ../../catalog/nchrp-562.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

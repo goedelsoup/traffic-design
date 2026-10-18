@@ -1,0 +1,23 @@
+class: parameter
+label: Social force model repulsion strength A (2007 trajectory fit)
+description: |
+  The repulsion strength A of the [Social force model](../model/social-force-model.yml), in the
+  2007 trajectory fit set: 0.04, unit not stated. [verified] Source: [Johansson, Helbing &
+  Shukla 2007](../../catalog/johansson-helbing-shukla-2007.md) p. 5. The fit has no contact
+  forces, and A is an acceleration, so it cannot be compared with the 2000 value in newtons.
+  [inference]
+properties:
+  symbol: A
+  parameter_set: 2007 trajectory fit
+  value: 0.04
+  unit: unstated
+  distribution: point
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/social-force-model.yml
+    relationship: parameter-of
+  - target: ../../catalog/johansson-helbing-shukla-2007.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

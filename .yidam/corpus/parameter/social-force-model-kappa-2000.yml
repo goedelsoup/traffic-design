@@ -1,0 +1,22 @@
+class: parameter
+label: Social force model sliding friction coefficient κ (2000 body-force)
+description: |
+  The sliding friction coefficient κ of the [Social force
+  model](../model/social-force-model.yml), in the 2000 body-force set: 240000 kg/(m·s).
+  [verified] Source: [Helbing, Farkas & Vicsek
+  2000](../../catalog/helbing-farkas-vicsek-2000.md).
+properties:
+  symbol: κ
+  parameter_set: 2000 body-force
+  value: 240000
+  unit: kg/(m·s)
+  distribution: point
+  basis: chosen
+  standing: verified
+links:
+  - target: ../model/social-force-model.yml
+    relationship: parameter-of
+  - target: ../../catalog/helbing-farkas-vicsek-2000.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

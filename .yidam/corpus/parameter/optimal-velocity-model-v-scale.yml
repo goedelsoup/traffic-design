@@ -1,0 +1,22 @@
+class: parameter
+label: OVM optimal-velocity scale A
+description: |
+  The optimal-velocity scale A of the [Optimal Velocity Model
+  (OVM)](../model/optimal-velocity-model.yml): 16.8 m/s. [verified] Source: [Bando et al.
+  2000](../../catalog/bando-2000-delay-of-vehicle-motion-ovm.md) §1. The symbol is this
+  corpus's, in V(∆x) = A[tanh C(∆x − x_c) + B], fitted to a Chuo Motorway car-following
+  experiment; the source prints the number. [verified]
+properties:
+  symbol: A
+  value: 16.8
+  unit: m/s
+  distribution: point
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/optimal-velocity-model.yml
+    relationship: parameter-of
+  - target: ../../catalog/bando-2000-delay-of-vehicle-motion-ovm.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

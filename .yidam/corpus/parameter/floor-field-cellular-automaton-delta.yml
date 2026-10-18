@@ -1,0 +1,25 @@
+class: parameter
+label: Floor-field CA dynamic-field decay δ (Kirchner and Schadschneider 2002)
+description: |
+  The dynamic-field decay δ of the [Floor-field cellular
+  automaton](../model/floor-field-cellular-automaton.yml), in the Kirchner and Schadschneider
+  2002 set: varied from 0.2 to 0.4. [verified] Source: [Kirchner and Schadschneider
+  2002](../../catalog/kirchner-schadschneider-2002.md). The value is the main room runs' (Fig.
+  5); other runs varied it over the range. [verified]
+properties:
+  symbol: δ
+  parameter_set: Kirchner and Schadschneider 2002
+  value: 0.3
+  lower: 0.2
+  upper: 0.4
+  unit: dimensionless
+  distribution: swept
+  basis: chosen
+  standing: verified
+links:
+  - target: ../model/floor-field-cellular-automaton.yml
+    relationship: parameter-of
+  - target: ../../catalog/kirchner-schadschneider-2002.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

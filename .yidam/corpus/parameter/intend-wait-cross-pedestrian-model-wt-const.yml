@@ -1,0 +1,20 @@
+class: parameter
+label: Intend-Wait-Cross gap reduction per second waited wt_const
+description: |
+  The gap reduction per second waited wt_const of the [Intend-Wait-Cross pedestrian crossing
+  model](../model/intend-wait-cross-pedestrian-model.yml): 1 s/s. [verified] Source: [Rasouli &
+  Kotseruba 2022](../../catalog/rasouli-kotseruba-2022-intend-wait-cross.md) §V-B, Table I.
+properties:
+  symbol: wt_const
+  value: 1
+  unit: s/s
+  distribution: point
+  basis: chosen
+  standing: verified
+links:
+  - target: ../model/intend-wait-cross-pedestrian-model.yml
+    relationship: parameter-of
+  - target: ../../catalog/rasouli-kotseruba-2022-intend-wait-cross.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

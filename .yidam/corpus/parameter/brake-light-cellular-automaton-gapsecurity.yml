@@ -1,0 +1,20 @@
+class: parameter
+label: Brake-light CA gap security gapsecurity
+description: |
+  The gap security gapsecurity of the [Brake-light cellular automaton for highway
+  traffic](../model/brake-light-cellular-automaton.yml): 7 cells. [verified] Source: [Knospe et
+  al. 2000](../../catalog/knospe-2000-brake-light-ca.md) Fig. 1 caption.
+properties:
+  symbol: gapsecurity
+  value: 7
+  unit: cells
+  distribution: point
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/brake-light-cellular-automaton.yml
+    relationship: parameter-of
+  - target: ../../catalog/knospe-2000-brake-light-ca.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

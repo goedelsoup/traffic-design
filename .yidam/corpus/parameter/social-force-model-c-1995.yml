@@ -1,0 +1,21 @@
+class: parameter
+label: Social force model weight outside the angle of sight c (1995 simulation)
+description: |
+  The weight outside the angle of sight c of the [Social force
+  model](../model/social-force-model.yml), in the 1995 simulation set: 0.5. [verified] Source:
+  [Helbing & Molnár 1995](../../catalog/helbing-molnar-1995.md).
+properties:
+  symbol: c
+  parameter_set: 1995 simulation
+  value: 0.5
+  unit: dimensionless
+  distribution: point
+  basis: chosen
+  standing: verified
+links:
+  - target: ../model/social-force-model.yml
+    relationship: parameter-of
+  - target: ../../catalog/helbing-molnar-1995.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

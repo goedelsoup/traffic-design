@@ -1,0 +1,20 @@
+class: parameter
+label: HCM 2010 roundabout bicycle passenger car equivalent E_bike
+description: |
+  The bicycle passenger car equivalent E_bike of the [HCM 2010 roundabout entry capacity, delay
+  and queue](../model/hcm-2010-roundabout-entry-capacity.yml): 0.5 pc/bicycle. [verified]
+  Source: [NCHRP Report 672](../../catalog/nchrp-672.md) §4.5.
+properties:
+  symbol: E_bike
+  value: 0.5
+  unit: pc/bicycle
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../model/hcm-2010-roundabout-entry-capacity.yml
+    relationship: parameter-of
+  - target: ../../catalog/nchrp-672.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

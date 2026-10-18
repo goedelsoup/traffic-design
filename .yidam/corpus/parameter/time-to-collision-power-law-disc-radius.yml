@@ -1,0 +1,22 @@
+class: parameter
+label: TTC power law disc radius R (data analysis)
+description: |
+  The disc radius R of the [Anticipatory time-to-collision power law for pedestrian
+  interaction](../model/time-to-collision-power-law.yml), in the data analysis set: 0.1 m.
+  [verified] Source: [Karamouzas et al.
+  2014](../../catalog/karamouzas-2014-pedestrian-time-to-collision-power-law.md) Eq. (S1)–(S2).
+properties:
+  symbol: R
+  parameter_set: data analysis
+  value: 0.1
+  unit: m
+  distribution: point
+  basis: chosen
+  standing: verified
+links:
+  - target: ../model/time-to-collision-power-law.yml
+    relationship: parameter-of
+  - target: ../../catalog/karamouzas-2014-pedestrian-time-to-collision-power-law.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

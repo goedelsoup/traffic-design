@@ -1,0 +1,76 @@
+class: parameter
+label: Parameter
+foundational_type:
+  ontology: bfo
+  type: generically dependent continuant
+  iri: http://purl.obolibrary.org/obo/BFO_0000031
+description: |
+  One numeric value a model is run with, as one source states it — a desired speed, a
+  relaxation time, a fitted coefficient — with its unit, how it is spread across a population
+  or a study, and the standing of the value. The model's `formulation` says what the symbol
+  does; this class says what it was set to, so a simulator can read it without parsing prose.
+properties:
+  - name: symbol
+    type: string
+    required: true
+    retrievable: true
+    description: The symbol as the model's formulation writes it — `T`, `v0`, `kD`.
+  - name: parameter_set
+    type: string
+    retrievable: true
+    description: |
+      Which of the model's published value sets this belongs to, when there is more than one —
+      `Table I`, `1995 simulation`, `crowd runs`. Values from one set are meant to be used
+      together; mixing sets is a new calibration.
+  - name: value
+    type: number
+    description: The point value, or the mean when `distribution` is normal or uniform.
+  - name: lower
+    type: number
+    description: The low end of a uniform draw, a swept range, or a range observed across sites.
+  - name: upper
+    type: number
+    description: The high end of the same range.
+  - name: spread
+    type: number
+    description: The standard deviation, when `distribution` is normal.
+  - name: unit
+    type: string
+    required: true
+    retrievable: true
+    description: |
+      The unit of `value`, `lower`, `upper` and `spread`, as the source states it —
+      `s`, `m/s²`, `dimensionless`, or `unstated` when the source gives none.
+  - name: distribution
+    type: string
+    required: true
+    values: [point, normal, uniform, swept, observed-range]
+    description: |
+      How the value is spread. `point` is one value; `normal` and `uniform` are drawn per
+      agent; `swept` is a range the authors varied in simulation, not a calibration;
+      `observed-range` is the spread of values fitted at different sites.
+  - name: basis
+    type: string
+    required: true
+    values: [fitted, chosen, standard, derived]
+    description: |
+      Where the value comes from. `fitted` to data; `chosen` by the authors for their runs;
+      `standard` as a manual's default; `derived` from other stated values, here or by the
+      source.
+  - name: standing
+    type: claim
+    description: The standing of the value as read from its source.
+edge_policy: characteristic
+edges:
+  - relationship: parameter-of
+    target: model
+    direction: out
+    description: The model this value is an input to.
+  - relationship: estimated-by
+    target: finding
+    direction: out
+    description: A result in this corpus that fitted or tested this value.
+  - relationship: expresses
+    target: human-factor
+    direction: out
+    description: The human capacity the value stands for, such as a desired walking speed.

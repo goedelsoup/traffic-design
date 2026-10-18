@@ -1,0 +1,22 @@
+class: parameter
+label: Collision-free speed model repulsion range D (2015)
+description: |
+  The repulsion range D of the [Collision-free speed
+  model](../model/collision-free-speed-model.yml), in the 2015 set: 0.1 m. [verified] Source:
+  [Tordeux, Chraibi and Seyfried
+  2015](../../catalog/tordeux-2015-collision-free-speed-model.md).
+properties:
+  symbol: D
+  parameter_set: "2015"
+  value: 0.1
+  unit: m
+  distribution: point
+  basis: chosen
+  standing: verified
+links:
+  - target: ../model/collision-free-speed-model.yml
+    relationship: parameter-of
+  - target: ../../catalog/tordeux-2015-collision-free-speed-model.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

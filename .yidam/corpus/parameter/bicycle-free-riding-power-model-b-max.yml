@@ -1,0 +1,20 @@
+class: parameter
+label: Bicycle power model deceleration limit bmax
+description: |
+  The deceleration limit bmax of the [Power-based bicycle free-riding speed
+  model](../model/bicycle-free-riding-power-model.yml): 3 m/s². [verified] Source: [Pérez Castro
+  et al. 2026](../../catalog/perez-castro-2026-bicycle-free-riding-speed-simulation.md) §4.
+properties:
+  symbol: bmax
+  value: 3
+  unit: m/s²
+  distribution: point
+  basis: chosen
+  standing: verified
+links:
+  - target: ../model/bicycle-free-riding-power-model.yml
+    relationship: parameter-of
+  - target: ../../catalog/perez-castro-2026-bicycle-free-riding-speed-simulation.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

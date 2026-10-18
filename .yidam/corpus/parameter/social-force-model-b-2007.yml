@@ -1,0 +1,21 @@
+class: parameter
+label: Social force model repulsion range B (2007 trajectory fit)
+description: |
+  The repulsion range B of the [Social force model](../model/social-force-model.yml), in the
+  2007 trajectory fit set: 3.22, unit not stated. [verified] Source: [Johansson, Helbing &
+  Shukla 2007](../../catalog/johansson-helbing-shukla-2007.md) p. 5.
+properties:
+  symbol: B
+  parameter_set: 2007 trajectory fit
+  value: 3.22
+  unit: unstated
+  distribution: point
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/social-force-model.yml
+    relationship: parameter-of
+  - target: ../../catalog/johansson-helbing-shukla-2007.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

@@ -1,0 +1,20 @@
+class: parameter
+label: HCM 2010 roundabout heavy-vehicle passenger car equivalent E_HV
+description: |
+  The heavy-vehicle passenger car equivalent E_HV of the [HCM 2010 roundabout entry capacity,
+  delay and queue](../model/hcm-2010-roundabout-entry-capacity.yml): 2.0 pc/veh. [verified]
+  Source: [NCHRP Report 672](../../catalog/nchrp-672.md) §4.5.
+properties:
+  symbol: E_HV
+  value: 2.0
+  unit: pc/veh
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../model/hcm-2010-roundabout-entry-capacity.yml
+    relationship: parameter-of
+  - target: ../../catalog/nchrp-672.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

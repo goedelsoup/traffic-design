@@ -1,0 +1,22 @@
+class: parameter
+label: Behavioural heuristics model relaxation time τ (2011)
+description: |
+  The relaxation time τ of the [Pedestrian behavioural heuristics
+  model](../model/pedestrian-behavioral-heuristics-model.yml), in the 2011 set: 0.5 s.
+  [verified] Source: [Moussaïd, Helbing & Theraulaz
+  2011](../../catalog/moussaid-2011-pedestrian-behavioral-heuristics.md).
+properties:
+  symbol: τ
+  parameter_set: "2011"
+  value: 0.5
+  unit: s
+  distribution: point
+  basis: chosen
+  standing: verified
+links:
+  - target: ../model/pedestrian-behavioral-heuristics-model.yml
+    relationship: parameter-of
+  - target: ../../catalog/moussaid-2011-pedestrian-behavioral-heuristics.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

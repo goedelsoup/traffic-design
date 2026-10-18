@@ -1,0 +1,27 @@
+class: parameter
+label: Behavioural heuristics model desired speed v⁰ (crowd runs)
+description: |
+  The desired speed v⁰ of the [Pedestrian behavioural heuristics
+  model](../model/pedestrian-behavioral-heuristics-model.yml), in the crowd runs set: drawn per
+  walker from a normal distribution with mean 1.3 and standard deviation 0.2 m/s. [verified]
+  Source: [Moussaïd, Helbing & Theraulaz
+  2011](../../catalog/moussaid-2011-pedestrian-behavioral-heuristics.md).
+properties:
+  symbol: v⁰
+  parameter_set: crowd runs
+  value: 1.3
+  spread: 0.2
+  unit: m/s
+  distribution: normal
+  basis: chosen
+  standing: verified
+links:
+  - target: ../model/pedestrian-behavioral-heuristics-model.yml
+    relationship: parameter-of
+  - target: ../human-factor/walking-speed.yml
+    relationship: expresses
+    claim_tag: inference
+  - target: ../../catalog/moussaid-2011-pedestrian-behavioral-heuristics.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

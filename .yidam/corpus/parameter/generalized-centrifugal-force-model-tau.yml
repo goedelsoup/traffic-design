@@ -1,0 +1,20 @@
+class: parameter
+label: GCFM relaxation time τ
+description: |
+  The relaxation time τ of the [Generalized centrifugal force
+  model](../model/generalized-centrifugal-force-model.yml): 0.5 s. [verified] Source: [Chraibi
+  et al. 2010](../../catalog/chraibi-2010-generalized-centrifugal-force-model.md) §VI C, §VII.
+properties:
+  symbol: τ
+  value: 0.5
+  unit: s
+  distribution: point
+  basis: chosen
+  standing: verified
+links:
+  - target: ../model/generalized-centrifugal-force-model.yml
+    relationship: parameter-of
+  - target: ../../catalog/chraibi-2010-generalized-centrifugal-force-model.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

@@ -1,0 +1,24 @@
+class: parameter
+label: IDM maximum acceleration a (Table I)
+description: |
+  The maximum acceleration a of the [Intelligent Driver Model
+  (IDM)](../model/intelligent-driver-model.yml), in the Table I set: 0.73 m/s². [verified]
+  Source: [Treiber, Hennecke and Helbing 2000](../../catalog/treiber-hennecke-helbing-2000.md)
+  Table I.
+properties:
+  symbol: a
+  parameter_set: Table I
+  value: 0.73
+  unit: m/s²
+  distribution: point
+  basis: chosen
+  standing: verified
+links:
+  - target: ../model/intelligent-driver-model.yml
+    relationship: parameter-of
+  - target: ../finding/idm-ring-table-i-simulation.yml
+    relationship: estimated-by
+  - target: ../../catalog/treiber-hennecke-helbing-2000.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

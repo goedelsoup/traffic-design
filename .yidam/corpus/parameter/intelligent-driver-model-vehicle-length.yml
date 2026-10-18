@@ -1,0 +1,23 @@
+class: parameter
+label: IDM vehicle length l (Table I)
+description: |
+  The vehicle length l of the [Intelligent Driver Model
+  (IDM)](../model/intelligent-driver-model.yml), in the Table I set: 5 m. [verified] Source:
+  [Treiber, Hennecke and Helbing 2000](../../catalog/treiber-hennecke-helbing-2000.md) Table I.
+properties:
+  symbol: l
+  parameter_set: Table I
+  value: 5
+  unit: m
+  distribution: point
+  basis: chosen
+  standing: verified
+links:
+  - target: ../model/intelligent-driver-model.yml
+    relationship: parameter-of
+  - target: ../finding/idm-ring-table-i-simulation.yml
+    relationship: estimated-by
+  - target: ../../catalog/treiber-hennecke-helbing-2000.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

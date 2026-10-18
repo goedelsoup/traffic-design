@@ -1,0 +1,20 @@
+class: parameter
+label: MOBIL changing threshold Δa_th
+description: |
+  The changing threshold Δa_th of the [MOBIL lane-changing
+  model](../model/mobil-lane-changing.yml): 0.1 m/s². [verified] Source: [Kesting, Treiber &
+  Helbing 2007](../../catalog/kesting-treiber-helbing-2007-mobil.md) Table 1, p. 10.
+properties:
+  symbol: Δa_th
+  value: 0.1
+  unit: m/s²
+  distribution: point
+  basis: chosen
+  standing: verified
+links:
+  - target: ../model/mobil-lane-changing.yml
+    relationship: parameter-of
+  - target: ../../catalog/kesting-treiber-helbing-2007-mobil.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
