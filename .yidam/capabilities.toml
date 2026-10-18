@@ -46,6 +46,18 @@ reads  = [".yidam/capabilities/ped-dynamics-archive.py", ".yidam/capabilities/fi
 writes = [".yidam/computed/ped-dynamics-archive.yml"]
 verb   = "extract"
 
+# IDM parameters fitted to car following on the NGSIM Lankershim Boulevard arterial (Los Angeles,
+# 2005), pooled and per segment, with Table I and the ring refit scored on the same segments.
+# Offline against a compact segment fixture kept at fetch, CC BY-SA 3.0 as its source is;
+# `--fetch` rebuilds it, by hand. Declared a calculator because `yidam run` invokes no connector
+# and this step, as run, reads only committed files. Built in .yidam/decisions/ngsim-arterial.yml.
+[capability.ngsim-arterial]
+kind   = "calculator"
+run    = ["python3", ".yidam/capabilities/ngsim-arterial.py"]
+reads  = [".yidam/capabilities/ngsim-arterial.py", ".yidam/capabilities/fixtures/ngsim-arterial/**", ".yidam/corpus/model/intelligent-driver-model.yml", ".yidam/corpus/finding/idm-urban-arterial-fit.yml"]
+writes = [".yidam/computed/ngsim-arterial.yml"]
+verb   = "extract"
+
 # ── calculators ───────────────────────────────────────────────────────────────
 
 # Stopping sight distance d = v·t + v²/(2a) under the reaction time and deceleration each

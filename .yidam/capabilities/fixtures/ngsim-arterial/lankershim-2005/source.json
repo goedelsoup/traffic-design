@@ -1,0 +1,9 @@
+{
+ "bytes": 217489773,
+ "doi": "10.21949/1504477",
+ "note": "The portal's CSV output is not byte-stable across portal updates; the row count is the stable check.",
+ "rows": 1607319,
+ "sha256": "059ae763b2840afcf00cb7adb13815f0a38dc7cee7ebbf3510723a367e429486",
+ "source": "read from a copy of the query on disk",
+ "url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Cv_vel%2Cv_acc%2Clane_id%2Co_zone%2Cd_zone%2Cint_id%2Csection_id%2Cdirection%2Cmovement%2Cpreceding%2Cfollowing%2Cspace_headway%2Ctime_headway&%24where=location%3D%27lankershim%27&%24order=vehicle_id%2Cframe_id&%24limit=2000000"
+}
