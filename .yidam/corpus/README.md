@@ -457,6 +457,133 @@ Sorted by: kind, then alphabetically.
 | [time-to-collision-power-law.yml](model/time-to-collision-power-law.yml) | model | Anticipatory time-to-collision power law for pedestrian interaction | 12 | 17v / 5i / 1o | 0v / 2i / 0o | 80 |
 | [webster-optimum-cycle-length.yml](model/webster-optimum-cycle-length.yml) | model | Webster optimum cycle length | 8 | 10v / 8i / 1o | 0v / 1i / 0o | 60 |
 | [weidmann-speed-density-function.yml](model/weidmann-speed-density-function.yml) | model | Weidmann's speed–density function | 8 | 12v / 5i / 0o | — | 57 |
+| [bicycle-free-riding-power-model-a-max.yml](parameter/bicycle-free-riding-power-model-a-max.yml) | parameter | Bicycle power model acceleration limit amax | 3 | 1v / 0i / 0o | — | 21 |
+| [bicycle-free-riding-power-model-b-max.yml](parameter/bicycle-free-riding-power-model-b-max.yml) | parameter | Bicycle power model deceleration limit bmax | 3 | 1v / 0i / 0o | — | 20 |
+| [bpr-volume-delay-function-a.yml](parameter/bpr-volume-delay-function-a.yml) | parameter | BPR default scale a | 3 | 1v / 0i / 0o | — | 20 |
+| [bpr-volume-delay-function-b-thessaloniki.yml](parameter/bpr-volume-delay-function-b-thessaloniki.yml) | parameter | BPR exponent fitted in Thessaloniki b (Thessaloniki 2021 fits) | 3 | 2v / 0i / 0o | — | 24 |
+| [bpr-volume-delay-function-b.yml](parameter/bpr-volume-delay-function-b.yml) | parameter | BPR default exponent b | 3 | 1v / 0i / 0o | — | 20 |
+| [brake-light-cellular-automaton-car-length.yml](parameter/brake-light-cellular-automaton-car-length.yml) | parameter | Brake-light CA car length l | 3 | 1v / 0i / 0o | — | 20 |
+| [brake-light-cellular-automaton-cell-length.yml](parameter/brake-light-cellular-automaton-cell-length.yml) | parameter | Brake-light CA cell length Δx | 3 | 1v / 0i / 0o | — | 20 |
+| [brake-light-cellular-automaton-gapsecurity.yml](parameter/brake-light-cellular-automaton-gapsecurity.yml) | parameter | Brake-light CA gap security gapsecurity | 3 | 1v / 0i / 0o | — | 20 |
+| [brake-light-cellular-automaton-h.yml](parameter/brake-light-cellular-automaton-h.yml) | parameter | Brake-light CA brake-light horizon h | 3 | 1v / 0i / 0o | — | 20 |
+| [brake-light-cellular-automaton-p0.yml](parameter/brake-light-cellular-automaton-p0.yml) | parameter | Brake-light CA random-braking probability, stopped p0 | 3 | 2v / 0i / 0o | — | 22 |
+| [brake-light-cellular-automaton-pb.yml](parameter/brake-light-cellular-automaton-pb.yml) | parameter | Brake-light CA random-braking probability, brake light ahead pb | 3 | 1v / 0i / 0o | — | 20 |
+| [brake-light-cellular-automaton-pd.yml](parameter/brake-light-cellular-automaton-pd.yml) | parameter | Brake-light CA random-braking probability, moving pd | 3 | 2v / 0i / 0o | — | 21 |
+| [brake-light-cellular-automaton-time-step.yml](parameter/brake-light-cellular-automaton-time-step.yml) | parameter | Brake-light CA time step Δt | 3 | 1v / 0i / 0o | — | 20 |
+| [brake-light-cellular-automaton-vmax.yml](parameter/brake-light-cellular-automaton-vmax.yml) | parameter | Brake-light CA maximum speed vmax | 3 | 2v / 0i / 0o | — | 21 |
+| [collision-free-speed-model-a.yml](parameter/collision-free-speed-model-a.yml) | parameter | Collision-free speed model repulsion strength a (2015) | 3 | 1v / 0i / 0o | — | 22 |
+| [collision-free-speed-model-d.yml](parameter/collision-free-speed-model-d.yml) | parameter | Collision-free speed model repulsion range D (2015) | 3 | 1v / 0i / 0o | — | 22 |
+| [collision-free-speed-model-ell.yml](parameter/collision-free-speed-model-ell.yml) | parameter | Collision-free speed model body length ℓ (2015) | 3 | 1v / 0i / 0o | — | 22 |
+| [collision-free-speed-model-t.yml](parameter/collision-free-speed-model-t.yml) | parameter | Collision-free speed model time gap T (2015) | 3 | 1v / 0i / 0o | — | 21 |
+| [collision-free-speed-model-v0.yml](parameter/collision-free-speed-model-v0.yml) | parameter | Collision-free speed model desired speed v₀ (2015) | 4 | 1v / 0i / 0o | 0v / 1i / 0o | 25 |
+| [fastest-path-speed-radius-coefficient-minus.yml](parameter/fastest-path-speed-radius-coefficient-minus.yml) | parameter | Fastest-path speed–radius coefficient A (cross slope e = −0.02) | 3 | 1v / 0i / 0o | — | 21 |
+| [fastest-path-speed-radius-coefficient-plus.yml](parameter/fastest-path-speed-radius-coefficient-plus.yml) | parameter | Fastest-path speed–radius coefficient A (cross slope e = +0.02) | 3 | 2v / 0i / 0o | — | 22 |
+| [fastest-path-speed-radius-exponent-minus.yml](parameter/fastest-path-speed-radius-exponent-minus.yml) | parameter | Fastest-path speed–radius exponent B (cross slope e = −0.02) | 3 | 1v / 0i / 0o | — | 21 |
+| [fastest-path-speed-radius-exponent-plus.yml](parameter/fastest-path-speed-radius-exponent-plus.yml) | parameter | Fastest-path speed–radius exponent B (cross slope e = +0.02) | 3 | 1v / 0i / 0o | — | 21 |
+| [floor-field-cellular-automaton-alpha.yml](parameter/floor-field-cellular-automaton-alpha.yml) | parameter | Floor-field CA dynamic-field diffusion α (Kirchner and Schadschneider 2002) | 3 | 2v / 0i / 0o | — | 24 |
+| [floor-field-cellular-automaton-cell-size.yml](parameter/floor-field-cellular-automaton-cell-size.yml) | parameter | Floor-field CA cell size Δx | 3 | 1v / 0i / 0o | — | 20 |
+| [floor-field-cellular-automaton-delta.yml](parameter/floor-field-cellular-automaton-delta.yml) | parameter | Floor-field CA dynamic-field decay δ (Kirchner and Schadschneider 2002) | 3 | 2v / 0i / 0o | — | 25 |
+| [floor-field-cellular-automaton-kd.yml](parameter/floor-field-cellular-automaton-kd.yml) | parameter | Floor-field CA coupling to the dynamic field kD (Kirchner and Schadschneider 2002) | 3 | 1v / 0i / 0o | — | 23 |
+| [floor-field-cellular-automaton-time-step.yml](parameter/floor-field-cellular-automaton-time-step.yml) | parameter | Floor-field CA time step Δt | 3 | 2v / 0i / 0o | — | 21 |
+| [generalized-centrifugal-force-model-a-min.yml](parameter/generalized-centrifugal-force-model-a-min.yml) | parameter | GCFM length semi-axis at rest a_min | 3 | 1v / 1i / 0o | — | 22 |
+| [generalized-centrifugal-force-model-b-max.yml](parameter/generalized-centrifugal-force-model-b-max.yml) | parameter | GCFM width semi-axis at rest b_max | 3 | 2v / 0i / 0o | — | 21 |
+| [generalized-centrifugal-force-model-b-min.yml](parameter/generalized-centrifugal-force-model-b-min.yml) | parameter | GCFM width semi-axis at free speed b_min | 3 | 2v / 0i / 0o | — | 21 |
+| [generalized-centrifugal-force-model-cut-off.yml](parameter/generalized-centrifugal-force-model-cut-off.yml) | parameter | GCFM cut-off radius r_c | 3 | 1v / 0i / 0o | — | 20 |
+| [generalized-centrifugal-force-model-tau-a.yml](parameter/generalized-centrifugal-force-model-tau-a.yml) | parameter | GCFM length semi-axis growth with speed τ_a | 3 | 1v / 0i / 0o | — | 20 |
+| [generalized-centrifugal-force-model-tau.yml](parameter/generalized-centrifugal-force-model-tau.yml) | parameter | GCFM relaxation time τ | 3 | 1v / 0i / 0o | — | 20 |
+| [generalized-centrifugal-force-model-v0.yml](parameter/generalized-centrifugal-force-model-v0.yml) | parameter | GCFM desired speed v_i0 | 4 | 1v / 0i / 0o | 0v / 1i / 0o | 25 |
+| [hcm-2010-roundabout-entry-capacity-b-one-lane.yml](parameter/hcm-2010-roundabout-entry-capacity-b-one-lane.yml) | parameter | HCM 2010 roundabout conflicting-flow coefficient B (one entry lane, one circulating lane) | 3 | 1v / 0i / 0o | — | 22 |
+| [hcm-2010-roundabout-entry-capacity-b-two-lane-left.yml](parameter/hcm-2010-roundabout-entry-capacity-b-two-lane-left.yml) | parameter | HCM 2010 roundabout conflicting-flow coefficient B (left lane of a two-lane entry, two circulating lanes) | 3 | 1v / 0i / 0o | — | 22 |
+| [hcm-2010-roundabout-entry-capacity-b-two-lane-right.yml](parameter/hcm-2010-roundabout-entry-capacity-b-two-lane-right.yml) | parameter | HCM 2010 roundabout conflicting-flow coefficient B (one-lane entry or right lane of a two-lane entry, two circulating lanes) | 3 | 1v / 0i / 0o | — | 22 |
+| [hcm-2010-roundabout-entry-capacity-capacity-intercept.yml](parameter/hcm-2010-roundabout-entry-capacity-capacity-intercept.yml) | parameter | HCM 2010 roundabout capacity at zero conflicting flow A | 3 | 2v / 0i / 0o | — | 21 |
+| [hcm-2010-roundabout-entry-capacity-pce-bicycle.yml](parameter/hcm-2010-roundabout-entry-capacity-pce-bicycle.yml) | parameter | HCM 2010 roundabout bicycle passenger car equivalent E_bike | 3 | 1v / 0i / 0o | — | 20 |
+| [hcm-2010-roundabout-entry-capacity-pce-heavy-vehicle.yml](parameter/hcm-2010-roundabout-entry-capacity-pce-heavy-vehicle.yml) | parameter | HCM 2010 roundabout heavy-vehicle passenger car equivalent E_HV | 3 | 1v / 0i / 0o | — | 20 |
+| [hcm-pedestrian-critical-gap-start-up-time.yml](parameter/hcm-pedestrian-critical-gap-start-up-time.yml) | parameter | HCM pedestrian critical gap start-up and end clearance time ts | 3 | 1v / 0i / 0o | — | 20 |
+| [hcm-pedestrian-critical-gap-walking-speed.yml](parameter/hcm-pedestrian-critical-gap-walking-speed.yml) | parameter | HCM pedestrian critical gap walking speed Sp | 4 | 1v / 0i / 0o | 0v / 1i / 0o | 23 |
+| [intelligent-driver-model-a.yml](parameter/intelligent-driver-model-a.yml) | parameter | IDM maximum acceleration a (Table I) | 4 | 1v / 0i / 0o | — | 24 |
+| [intelligent-driver-model-b.yml](parameter/intelligent-driver-model-b.yml) | parameter | IDM comfortable deceleration b (Table I) | 4 | 1v / 0i / 0o | — | 24 |
+| [intelligent-driver-model-delta.yml](parameter/intelligent-driver-model-delta.yml) | parameter | IDM acceleration exponent δ (Table I) | 4 | 1v / 0i / 0o | — | 23 |
+| [intelligent-driver-model-s0.yml](parameter/intelligent-driver-model-s0.yml) | parameter | IDM jam distance s0 (Table I) | 4 | 1v / 0i / 0o | — | 23 |
+| [intelligent-driver-model-s1.yml](parameter/intelligent-driver-model-s1.yml) | parameter | IDM square-root jam distance s1 (Table I) | 4 | 1v / 0i / 0o | — | 23 |
+| [intelligent-driver-model-t.yml](parameter/intelligent-driver-model-t.yml) | parameter | IDM safe time headway T (Table I) | 4 | 2v / 0i / 0o | — | 24 |
+| [intelligent-driver-model-v0.yml](parameter/intelligent-driver-model-v0.yml) | parameter | IDM desired speed v0 (Table I) | 4 | 1v / 0i / 0o | — | 24 |
+| [intelligent-driver-model-vehicle-length.yml](parameter/intelligent-driver-model-vehicle-length.yml) | parameter | IDM vehicle length l (Table I) | 4 | 1v / 0i / 0o | — | 23 |
+| [intend-wait-cross-pedestrian-model-gap-min.yml](parameter/intend-wait-cross-pedestrian-model-gap-min.yml) | parameter | Intend-Wait-Cross minimum accepted gap gap_min | 3 | 1v / 0i / 0o | — | 20 |
+| [intend-wait-cross-pedestrian-model-ped-gap.yml](parameter/intend-wait-cross-pedestrian-model-ped-gap.yml) | parameter | Intend-Wait-Cross initial accepted gap ped_gap | 3 | 1v / 1i / 0o | — | 23 |
+| [intend-wait-cross-pedestrian-model-perceived-ttc-mean-intercept.yml](parameter/intend-wait-cross-pedestrian-model-perceived-ttc-mean-intercept.yml) | parameter | Intend-Wait-Cross perceived TTC mean, intercept 0.7 | 4 | 2v / 0i / 0o | 0v / 1i / 0o | 25 |
+| [intend-wait-cross-pedestrian-model-perceived-ttc-mean-slope.yml](parameter/intend-wait-cross-pedestrian-model-perceived-ttc-mean-slope.yml) | parameter | Intend-Wait-Cross perceived TTC mean, slope 0.56 | 4 | 2v / 0i / 0o | 0v / 1i / 0o | 25 |
+| [intend-wait-cross-pedestrian-model-perceived-ttc-sd-intercept.yml](parameter/intend-wait-cross-pedestrian-model-perceived-ttc-sd-intercept.yml) | parameter | Intend-Wait-Cross perceived TTC spread, intercept 0.49 | 4 | 2v / 0i / 0o | 0v / 1i / 0o | 25 |
+| [intend-wait-cross-pedestrian-model-perceived-ttc-sd-slope.yml](parameter/intend-wait-cross-pedestrian-model-perceived-ttc-sd-slope.yml) | parameter | Intend-Wait-Cross perceived TTC spread, slope 0.17 | 4 | 2v / 0i / 0o | 0v / 1i / 0o | 25 |
+| [intend-wait-cross-pedestrian-model-wt-const.yml](parameter/intend-wait-cross-pedestrian-model-wt-const.yml) | parameter | Intend-Wait-Cross gap reduction per second waited wt_const | 3 | 1v / 0i / 0o | — | 20 |
+| [mobil-lane-changing-b-safe.yml](parameter/mobil-lane-changing-b-safe.yml) | parameter | MOBIL maximum safe deceleration b_safe | 3 | 1v / 0i / 0o | — | 20 |
+| [mobil-lane-changing-delta-a-bias.yml](parameter/mobil-lane-changing-delta-a-bias.yml) | parameter | MOBIL keep-right bias Δa_bias | 3 | 2v / 0i / 0o | — | 21 |
+| [mobil-lane-changing-delta-a-th.yml](parameter/mobil-lane-changing-delta-a-th.yml) | parameter | MOBIL changing threshold Δa_th | 3 | 1v / 0i / 0o | — | 20 |
+| [mobil-lane-changing-p.yml](parameter/mobil-lane-changing-p.yml) | parameter | MOBIL politeness factor p | 3 | 2v / 0i / 0o | — | 22 |
+| [nist-tn-1839-stair-exit-flow-correlation-exit-time-coefficient.yml](parameter/nist-tn-1839-stair-exit-flow-correlation-exit-time-coefficient.yml) | parameter | NIST TN 1839 exit-time coefficient 2.4 | 3 | 1v / 1i / 0o | — | 22 |
+| [nist-tn-1839-stair-exit-flow-correlation-flow-coefficient.yml](parameter/nist-tn-1839-stair-exit-flow-correlation-flow-coefficient.yml) | parameter | NIST TN 1839 exit-flow coefficient 0.42 | 3 | 2v / 0i / 0o | — | 22 |
+| [optimal-velocity-model-inflection-headway.yml](parameter/optimal-velocity-model-inflection-headway.yml) | parameter | OVM inflection headway x_c | 3 | 2v / 0i / 0o | — | 21 |
+| [optimal-velocity-model-minimum-headway.yml](parameter/optimal-velocity-model-minimum-headway.yml) | parameter | OVM minimum headway ∆x_min | 3 | 2v / 0i / 0o | — | 21 |
+| [optimal-velocity-model-sensitivity.yml](parameter/optimal-velocity-model-sensitivity.yml) | parameter | OVM sensitivity a | 3 | 2v / 0i / 0o | — | 22 |
+| [optimal-velocity-model-tanh-offset.yml](parameter/optimal-velocity-model-tanh-offset.yml) | parameter | OVM optimal-velocity offset B | 3 | 2v / 0i / 0o | — | 22 |
+| [optimal-velocity-model-tanh-slope.yml](parameter/optimal-velocity-model-tanh-slope.yml) | parameter | OVM optimal-velocity steepness C | 3 | 2v / 0i / 0o | — | 22 |
+| [optimal-velocity-model-v-scale.yml](parameter/optimal-velocity-model-v-scale.yml) | parameter | OVM optimal-velocity scale A | 3 | 2v / 0i / 0o | — | 22 |
+| [pedestrian-behavioral-heuristics-model-dmax-crowd.yml](parameter/pedestrian-behavioral-heuristics-model-dmax-crowd.yml) | parameter | Behavioural heuristics model horizon distance dmax (crowd runs) | 3 | 1v / 0i / 0o | — | 22 |
+| [pedestrian-behavioral-heuristics-model-dmax-two-person.yml](parameter/pedestrian-behavioral-heuristics-model-dmax-two-person.yml) | parameter | Behavioural heuristics model horizon distance dmax (two-person runs) | 3 | 1v / 0i / 0o | — | 22 |
+| [pedestrian-behavioral-heuristics-model-k.yml](parameter/pedestrian-behavioral-heuristics-model-k.yml) | parameter | Behavioural heuristics model body compression coefficient k (2011) | 3 | 0v / 2i / 0o | — | 23 |
+| [pedestrian-behavioral-heuristics-model-mass.yml](parameter/pedestrian-behavioral-heuristics-model-mass.yml) | parameter | Behavioural heuristics model mass m (2011) | 3 | 2v / 0i / 0o | — | 24 |
+| [pedestrian-behavioral-heuristics-model-phi-crowd.yml](parameter/pedestrian-behavioral-heuristics-model-phi-crowd.yml) | parameter | Behavioural heuristics model half-angle of vision φ (crowd runs) | 3 | 1v / 0i / 0o | — | 22 |
+| [pedestrian-behavioral-heuristics-model-phi-two-person.yml](parameter/pedestrian-behavioral-heuristics-model-phi-two-person.yml) | parameter | Behavioural heuristics model half-angle of vision φ (two-person runs) | 3 | 1v / 0i / 0o | — | 22 |
+| [pedestrian-behavioral-heuristics-model-tau.yml](parameter/pedestrian-behavioral-heuristics-model-tau.yml) | parameter | Behavioural heuristics model relaxation time τ (2011) | 3 | 1v / 0i / 0o | — | 22 |
+| [pedestrian-behavioral-heuristics-model-v0-crowd.yml](parameter/pedestrian-behavioral-heuristics-model-v0-crowd.yml) | parameter | Behavioural heuristics model desired speed v⁰ (crowd runs) | 4 | 1v / 0i / 0o | 0v / 1i / 0o | 27 |
+| [pedestrian-behavioral-heuristics-model-v0-two-person.yml](parameter/pedestrian-behavioral-heuristics-model-v0-two-person.yml) | parameter | Behavioural heuristics model desired speed v⁰ (two-person runs) | 4 | 1v / 0i / 0o | 0v / 1i / 0o | 25 |
+| [pouw-2024-stair-speed-mixture-asc-mu-f-constant.yml](parameter/pouw-2024-stair-speed-mixture-asc-mu-f-constant.yml) | parameter | Pouw stair speed fast-mode mean, constant μf[1] (ascending) | 3 | 1v / 0i / 0o | — | 21 |
+| [pouw-2024-stair-speed-mixture-asc-mu-f-linear.yml](parameter/pouw-2024-stair-speed-mixture-asc-mu-f-linear.yml) | parameter | Pouw stair speed fast-mode mean, ρ coefficient μf[ρ] (ascending) | 3 | 1v / 0i / 0o | — | 22 |
+| [pouw-2024-stair-speed-mixture-asc-mu-f-quadratic.yml](parameter/pouw-2024-stair-speed-mixture-asc-mu-f-quadratic.yml) | parameter | Pouw stair speed fast-mode mean, ρ² coefficient μf[ρ²] (ascending) | 3 | 1v / 0i / 0o | — | 22 |
+| [pouw-2024-stair-speed-mixture-asc-mu-s-constant.yml](parameter/pouw-2024-stair-speed-mixture-asc-mu-s-constant.yml) | parameter | Pouw stair speed slow-mode mean, constant μs[1] (ascending) | 3 | 1v / 0i / 0o | — | 21 |
+| [pouw-2024-stair-speed-mixture-asc-mu-s-slope.yml](parameter/pouw-2024-stair-speed-mixture-asc-mu-s-slope.yml) | parameter | Pouw stair speed slow-mode mean, ρ coefficient μs[ρ] (ascending) | 3 | 1v / 0i / 0o | — | 22 |
+| [pouw-2024-stair-speed-mixture-asc-sigma-f-constant.yml](parameter/pouw-2024-stair-speed-mixture-asc-sigma-f-constant.yml) | parameter | Pouw stair speed fast-mode spread, constant σf[1] (ascending) | 3 | 1v / 0i / 0o | — | 21 |
+| [pouw-2024-stair-speed-mixture-asc-sigma-f-slope.yml](parameter/pouw-2024-stair-speed-mixture-asc-sigma-f-slope.yml) | parameter | Pouw stair speed fast-mode spread, ρ coefficient σf[ρ] (ascending) | 3 | 1v / 0i / 0o | — | 22 |
+| [pouw-2024-stair-speed-mixture-asc-sigma-s-constant.yml](parameter/pouw-2024-stair-speed-mixture-asc-sigma-s-constant.yml) | parameter | Pouw stair speed slow-mode spread, constant σs[1] (ascending) | 3 | 1v / 0i / 0o | — | 21 |
+| [pouw-2024-stair-speed-mixture-asc-sigma-s-slope.yml](parameter/pouw-2024-stair-speed-mixture-asc-sigma-s-slope.yml) | parameter | Pouw stair speed slow-mode spread, ρ coefficient σs[ρ] (ascending) | 3 | 1v / 0i / 0o | — | 22 |
+| [pouw-2024-stair-speed-mixture-desc-mu-f-constant.yml](parameter/pouw-2024-stair-speed-mixture-desc-mu-f-constant.yml) | parameter | Pouw stair speed fast-mode mean, constant μf[1] (descending) | 3 | 1v / 0i / 0o | — | 21 |
+| [pouw-2024-stair-speed-mixture-desc-mu-f-linear.yml](parameter/pouw-2024-stair-speed-mixture-desc-mu-f-linear.yml) | parameter | Pouw stair speed fast-mode mean, ρ coefficient μf[ρ] (descending) | 3 | 1v / 0i / 0o | — | 22 |
+| [pouw-2024-stair-speed-mixture-desc-mu-f-quadratic.yml](parameter/pouw-2024-stair-speed-mixture-desc-mu-f-quadratic.yml) | parameter | Pouw stair speed fast-mode mean, ρ² coefficient μf[ρ²] (descending) | 3 | 1v / 0i / 0o | — | 22 |
+| [pouw-2024-stair-speed-mixture-desc-mu-s-constant.yml](parameter/pouw-2024-stair-speed-mixture-desc-mu-s-constant.yml) | parameter | Pouw stair speed slow-mode mean, constant μs[1] (descending) | 3 | 1v / 0i / 0o | — | 21 |
+| [pouw-2024-stair-speed-mixture-desc-mu-s-slope.yml](parameter/pouw-2024-stair-speed-mixture-desc-mu-s-slope.yml) | parameter | Pouw stair speed slow-mode mean, ρ coefficient μs[ρ] (descending) | 3 | 1v / 0i / 0o | — | 22 |
+| [pouw-2024-stair-speed-mixture-desc-sigma-f-constant.yml](parameter/pouw-2024-stair-speed-mixture-desc-sigma-f-constant.yml) | parameter | Pouw stair speed fast-mode spread, constant σf[1] (descending) | 3 | 1v / 0i / 0o | — | 21 |
+| [pouw-2024-stair-speed-mixture-desc-sigma-f-slope.yml](parameter/pouw-2024-stair-speed-mixture-desc-sigma-f-slope.yml) | parameter | Pouw stair speed fast-mode spread, ρ coefficient σf[ρ] (descending) | 3 | 1v / 0i / 0o | — | 22 |
+| [pouw-2024-stair-speed-mixture-desc-sigma-s-constant.yml](parameter/pouw-2024-stair-speed-mixture-desc-sigma-s-constant.yml) | parameter | Pouw stair speed slow-mode spread, constant σs[1] (descending) | 3 | 1v / 0i / 0o | — | 21 |
+| [pouw-2024-stair-speed-mixture-desc-sigma-s-slope.yml](parameter/pouw-2024-stair-speed-mixture-desc-sigma-s-slope.yml) | parameter | Pouw stair speed slow-mode spread, ρ coefficient σs[ρ] (descending) | 3 | 1v / 0i / 0o | — | 22 |
+| [single-file-required-length-intercept.yml](parameter/single-file-required-length-intercept.yml) | parameter | Single-file required length required length at rest 0.36 | 3 | 2v / 0i / 0o | — | 21 |
+| [single-file-required-length-slope.yml](parameter/single-file-required-length-slope.yml) | parameter | Single-file required length required length per unit speed 1.06 | 3 | 2v / 0i / 0o | — | 21 |
+| [social-force-model-a-2000.yml](parameter/social-force-model-a-2000.yml) | parameter | Social force model repulsion strength A (2000 body-force) | 3 | 1v / 0i / 0o | — | 21 |
+| [social-force-model-a-2007.yml](parameter/social-force-model-a-2007.yml) | parameter | Social force model repulsion strength A (2007 trajectory fit) | 3 | 1v / 1i / 0o | — | 23 |
+| [social-force-model-b-2000.yml](parameter/social-force-model-b-2000.yml) | parameter | Social force model repulsion range B (2000 body-force) | 3 | 1v / 0i / 0o | — | 21 |
+| [social-force-model-b-2007.yml](parameter/social-force-model-b-2007.yml) | parameter | Social force model repulsion range B (2007 trajectory fit) | 3 | 1v / 0i / 0o | — | 21 |
+| [social-force-model-c-1995.yml](parameter/social-force-model-c-1995.yml) | parameter | Social force model weight outside the angle of sight c (1995 simulation) | 3 | 1v / 0i / 0o | — | 21 |
+| [social-force-model-diameter-2000.yml](parameter/social-force-model-diameter-2000.yml) | parameter | Social force model body diameter 2r (2000 body-force) | 3 | 1v / 0i / 0o | — | 22 |
+| [social-force-model-k-2000.yml](parameter/social-force-model-k-2000.yml) | parameter | Social force model body compression coefficient k (2000 body-force) | 3 | 1v / 0i / 0o | — | 21 |
+| [social-force-model-kappa-2000.yml](parameter/social-force-model-kappa-2000.yml) | parameter | Social force model sliding friction coefficient κ (2000 body-force) | 3 | 1v / 0i / 0o | — | 22 |
+| [social-force-model-lambda-2007.yml](parameter/social-force-model-lambda-2007.yml) | parameter | Social force model weight of interactions behind λ (2007 trajectory fit) | 3 | 1v / 0i / 0o | — | 22 |
+| [social-force-model-mass-2000.yml](parameter/social-force-model-mass-2000.yml) | parameter | Social force model mass m (2000 body-force) | 3 | 1v / 0i / 0o | — | 21 |
+| [social-force-model-r-1995.yml](parameter/social-force-model-r-1995.yml) | parameter | Social force model border repulsion range R (1995 simulation) | 3 | 1v / 0i / 0o | — | 21 |
+| [social-force-model-sight-angle-1995.yml](parameter/social-force-model-sight-angle-1995.yml) | parameter | Social force model angle of sight 2φ (1995 simulation) | 3 | 1v / 0i / 0o | — | 21 |
+| [social-force-model-sigma-1995.yml](parameter/social-force-model-sigma-1995.yml) | parameter | Social force model pedestrian repulsion range σ (1995 simulation) | 3 | 1v / 0i / 0o | — | 21 |
+| [social-force-model-tau-1995.yml](parameter/social-force-model-tau-1995.yml) | parameter | Social force model relaxation time τ (1995 simulation) | 3 | 1v / 0i / 0o | — | 21 |
+| [social-force-model-tau-2000.yml](parameter/social-force-model-tau-2000.yml) | parameter | Social force model relaxation time τ (2000 body-force) | 3 | 1v / 0i / 0o | — | 21 |
+| [social-force-model-u0-1995.yml](parameter/social-force-model-u0-1995.yml) | parameter | Social force model border repulsion strength U⁰ (1995 simulation) | 3 | 1v / 0i / 0o | — | 21 |
+| [social-force-model-v0-1995.yml](parameter/social-force-model-v0-1995.yml) | parameter | Social force model desired speed v⁰ (1995 simulation) | 4 | 1v / 0i / 0o | 0v / 1i / 0o | 26 |
+| [social-force-model-v0-repulsion-1995.yml](parameter/social-force-model-v0-repulsion-1995.yml) | parameter | Social force model pedestrian repulsion strength V⁰ (1995 simulation) | 3 | 1v / 0i / 0o | — | 21 |
+| [social-force-model-vmax-ratio-1995.yml](parameter/social-force-model-vmax-ratio-1995.yml) | parameter | Social force model maximum to desired speed ratio v^max/v⁰ (1995 simulation) | 3 | 1v / 0i / 0o | — | 21 |
+| [time-to-collision-power-law-disc-radius.yml](parameter/time-to-collision-power-law-disc-radius.yml) | parameter | TTC power law disc radius R (data analysis) | 3 | 1v / 0i / 0o | — | 22 |
+| [time-to-collision-power-law-k.yml](parameter/time-to-collision-power-law-k.yml) | parameter | TTC power law interaction strength k | 3 | 2v / 0i / 0o | — | 22 |
+| [time-to-collision-power-law-preferred-speed.yml](parameter/time-to-collision-power-law-preferred-speed.yml) | parameter | TTC power law preferred speed v_pref | 4 | 1v / 0i / 0o | 0v / 1i / 0o | 26 |
+| [time-to-collision-power-law-tau0.yml](parameter/time-to-collision-power-law-tau0.yml) | parameter | TTC power law interaction horizon τ0 | 3 | 2v / 0i / 0o | — | 22 |
+| [webster-optimum-cycle-length-constant.yml](parameter/webster-optimum-cycle-length-constant.yml) | parameter | Webster added constant 5 | 3 | 2v / 0i / 0o | — | 21 |
+| [webster-optimum-cycle-length-lost-time-coefficient.yml](parameter/webster-optimum-cycle-length-lost-time-coefficient.yml) | parameter | Webster lost-time multiplier 1.5 | 3 | 2v / 0i / 0o | — | 21 |
+| [weidmann-speed-density-function-d-max.yml](parameter/weidmann-speed-density-function-d-max.yml) | parameter | Weidmann jam density D_max | 3 | 1v / 0i / 0o | — | 20 |
+| [weidmann-speed-density-function-gamma.yml](parameter/weidmann-speed-density-function-gamma.yml) | parameter | Weidmann shape constant γ | 3 | 1v / 0i / 0o | — | 20 |
+| [weidmann-speed-density-function-v-f.yml](parameter/weidmann-speed-density-function-v-f.yml) | parameter | Weidmann free walking speed v_f | 4 | 1v / 0i / 0o | 0v / 1i / 0o | 23 |
 | [control-delay.yml](performance-measure/control-delay.yml) | performance-measure | Control delay | 5 | 5v / 2i / 1o | — | 37 |
 | [cyclist-injury-risk.yml](performance-measure/cyclist-injury-risk.yml) | performance-measure | Cyclist injury risk by route type | 2 | 2v / 1i / 0o | — | 22 |
 | [driver-yielding-rate.yml](performance-measure/driver-yielding-rate.yml) | performance-measure | Driver yielding rate | 3 | 2v / 1i / 0o | 0v / 1i / 0o | 23 |
