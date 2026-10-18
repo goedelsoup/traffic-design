@@ -1,0 +1,77 @@
+class: finding
+label: Specific flow holds across widths up to 5 m within an experiment, at a level that differs between experiments
+description: |
+  Liao et al. state the received result: flow through a bottleneck grows linearly with width,
+  with a slope of "approximately 1.9 (m·s)−1 with bottleneck width ranging from 0.7 m to 5.0
+  m". [verified] On three Jülich series, 0.7–5.0 m wide, they find flow linear in width "but
+  the slope of the linear function varies in different experiments", and so the flow per unit
+  width is constant within each. [verified] Source:
+  [Liao et al. 2016](../../catalog/liao-2016-steady-state-bottleneck.md) §1, §3.2. Their
+  slopes are shown only in a figure. [verified]
+  **Recomputed from the trajectories.** The archive holds two of those series. Counting
+  walkers across the middle of each opening, J = N / Δt divided by width:
+  - **Caserne 2006 (EG).** A 4 m bottleneck, ten runs of 170–179 people, 0.9–2.5 m. Specific
+    flow runs 1.694–1.937, with no order by width: the two lowest are at 1.6 and 2.0 m. The
+    slope through the origin is 1.818. [verified] Source:
+    [the Caserne trajectories](../../catalog/juelich-2006-caserne-bottleneck-trajectories.md).
+  - **HERMES 2009 (AO).** A 1 m exit from a semicircular holding area, five runs of about
+    350, 2.4–5.0 m. Specific flow runs 2.173–2.420, again with no order by width. The slope is
+    2.284. [verified] Over the middle 80% of each run it runs 2.386–2.747, higher at the wider
+    exits, where fewer people per metre of width arrive. [verified] Source:
+    [the HERMES trajectories](../../catalog/juelich-2009-hermes-bottleneck-trajectories.md).
+
+  Both go through [the ped-dynamics-archive connector](../../computed/ped-dynamics-archive.yml).
+  Counted at either end of the opening instead, no run moves more than 0.08 from its
+  middle-line figure. [verified] So within each series specific flow holds roughly constant from 0.9 to 5.0 m,
+  scattering within about ±7% of its mean. [inference]
+  Between the series it does not. HERMES runs about a quarter above the Caserne. [inference]
+  Pooled with the 2005 Rotunde runs at N = 60, the slope through the origin is 2.143. That is
+  0.243 above Liao's 1.9, outside the 0.1 the check allows. [verified] Liao et al. read
+  steady-state Voronoi flow at the bottleneck's entrance, and also pool a series the archive
+  does not hold. The gap may be method as much as data. [inference]
+  The two set-ups differ in several ways at once. The HERMES exit was a quarter as long, the
+  approach was more than twice as wide, the crowd was twice as large and started denser (3.0
+  against 2.6 per m²), and it waited at the door rather than 4 m back. [verified] Source:
+  Liao et al. 2016 Table 2. Which of these sets the level is [open].
+  **Below 0.7 m.** Kretz et al. ran 94 students through a door-like bottleneck 0.4–1.6 m wide.
+  Specific flux falls "until a width of 70 cm. It follows a plateau". Below that it rises as
+  "the participants actively increase their width usage efficiency by rotating their body".
+  [verified] From 120 cm the bottleneck "stopped being a bottleneck", limited behind it.
+  [verified] Their mean gaps give 1.74–1.79 on the plateau at 70–120 cm. [inference] Source:
+  [Kretz et al. 2006](../../catalog/kretz-2006-bottleneck-flow.md) §3.4, Table 3. They found
+  "all specific fluxes ... larger than 1.33 persons/(m s)". [verified] The lowest run in either
+  recomputed series, 1.694, is about 27% above 1.33. [inference]
+  So width enters a level doorway's capacity linearly from about 0.7 m to at least 5 m, and
+  the constant is set by something other than width. [inference]
+properties:
+  method: controlled-experiment
+  effect_value: 1.818
+  effect_unit: persons per metre per second (slope through the origin, Caserne 2006, 0.9–2.5 m; HERMES 2009 2.4–5.0 m gives 2.284)
+  conditions: |
+    Laboratory and hall experiments in Germany with young adults, mostly students. The
+    Caserne 2006 runs had a level bottleneck 4 m long, 0.9–2.5 m wide, with 170–179 people
+    starting 4 m back at 2.6 m⁻². The HERMES 2009 runs had an exit 1 m long, 2.4–5.0 m wide,
+    with about 350 people waiting in a semicircle of radius 8.6 m at 3.0 m⁻². [verified]
+    Flows here are N / Δt over whole runs, not steady-state Voronoi flows. Fewer than 115
+    people per metre of width arrive at Caserne widths of 1.6 m and more and HERMES widths of
+    3.6 m and more, Liao et al.'s threshold for a long steady state. [verified] Kretz et al.
+    2006 ran 94 students in Duisburg through a door-like bottleneck 0.4–1.6 m wide, told to be
+    "vigilant and not to dawdle". [verified]
+  standing: verified
+links:
+  - target: ../mechanism/egress-width-bottleneck.yml
+    relationship: supports
+  - target: ../performance-measure/specific-flow.yml
+    relationship: quantifies
+  - target: ../../catalog/liao-2016-steady-state-bottleneck.md
+    relationship: cites
+  - target: ../../catalog/kretz-2006-bottleneck-flow.md
+    relationship: cites
+  - target: ../../catalog/juelich-2006-caserne-bottleneck-trajectories.md
+    relationship: cites
+  - target: ../../catalog/juelich-2009-hermes-bottleneck-trajectories.md
+    relationship: cites
+  - target: ../jurisdiction/germany.yml
+    relationship: observed-in
+  - target: ../finding.ont.yml
+    relationship: instance-of
