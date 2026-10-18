@@ -21,9 +21,26 @@ description: |
   [darkness](../context/darkness.yml), so lighting and conspicuity carry the weekend peak.
   [inference] How much of it is
   [alcohol-impaired](../human-factor/alcohol-impairment.yml) is not in the counts. [open] And a time-limited closure
-  or signal plan tuned to the weekday evening would end too early here. [inference] Whether
-  the drop between 00:00 and 02:00 is a steady thinning or a pulse at closing times cannot
-  be told from hourly counts. [open]
+  or signal plan tuned to the weekday evening would end too early here. [inference] Hourly
+  counts cannot tell whether the drop between 00:00 and 02:00 is a steady thinning or a
+  pulse at closing times. Quarter-hour counts can.
+  **In quarter-hours, in Zürich.** At 82 of Zürich's automatic counters in 2015–2025, weekend
+  nights thinned from 6.3% of the 22:00–05:59 walkers in the first quarter-hour to 0.9% in
+  the last. They fell in every quarter-hour but one. [verified] Source:
+  [Zürich counts through the night](../../catalog/zurich-pedestrian-counts-2015-2025-night-quarter-hours.md),
+  whose test was set before running. It compared the half-hour after each full hour with a
+  steady thinning across its neighbours. At midnight, the expected closing hour, the ratio was
+  0.998 (0.990–1.006). After 02:00 it was 1.034 (1.025–1.045), above weekday nights by 1.048
+  (1.022–1.075). It held at 1.02–1.05 in 2015–2019, in 2021–2025 and at the most late-night
+  counters. [verified] The pre-set rule also called 04:00, but that contrast comes from weekday
+  nights turning up toward the morning. A placebo half-hour, 00:30, was called as well.
+  [verified] So walking on the street thins steadily through the night, with at most a few
+  percent of extra walkers after 02:00. [inference] A closing-time burst at the door, if there
+  is one, has spread out before it reaches a counter on the street. [inference] That suits
+  designs sized for a smooth decline rather than a surge. [inference] The 2015–2025 injury
+  profile in Britain shows no pulse either. [inference] Whether a counter at a club exit
+  would see one is [open]. These counters stand where the city counts cycling, and which
+  premises close when was not read.
   **Closing-time pulses in Britain.** British police records give a stand-in: the hour in
   which pedestrians were hurt on Friday and Saturday nights. In England and Wales in 2002–2005,
   12.4% of those hurt between 20:00 and 05:59 were hurt in the 02:00 hour, against 10.6% at
@@ -44,7 +61,8 @@ description: |
   appear to have spread the 02:00 pulse into the small hours rather than removed late
   walking. [inference] In 2015–2025 the weekend profile thins steadily from 18.2% at 20:00
   to 6.8% at 02:00 and 2.5% at 05:00, with no pulse. [verified] These are injuries, not
-  counts, and officers round the time, so whether footfall itself pulses is still [open].
+  counts, and officers round the time. On the street, footfall itself does not pulse in Zürich,
+  as above. [inference]
 properties:
   period: daily
 links:
@@ -62,6 +80,8 @@ links:
   - target: ../../catalog/melbourne-pedestrian-counting-system-chinatown-night-2025.md
     relationship: cites
   - target: ../../catalog/dft-stats19-1999-2025-weekend-night-pedestrians-licensing.md
+    relationship: cites
+  - target: ../../catalog/zurich-pedestrian-counts-2015-2025-night-quarter-hours.md
     relationship: cites
   - target: ../demand-profile.ont.yml
     relationship: instance-of
