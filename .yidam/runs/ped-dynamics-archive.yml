@@ -5,27 +5,39 @@ verb: extract
 run:
 - python3
 - .yidam/capabilities/ped-dynamics-archive.py
-input_state: f298b64f353f293dec5c85460fc2617f1d223fe0753f302f8a006584533ec921
+input_state: 4993248f4afe6cb7fe9cccb258af128c46fb282e82616a388ae03c0d63db2ddd
 input:
-  commit: d728b8c27e9e048afa754f63a509f35ba0d8f60d
-  manifest_sha256: 975621d9188edb7fae4467502dcb2f12b20dabedb9eac68a69adff47766cdc82
+  commit: e0a338d2fbc838d7538809e0c027acca3a3fc6bf
+  manifest_sha256: 956b1698e4bb22d6a902f1e511a4dd4ce5dc933d00229fb28c7dc7707b749e52
   config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
   reads:
   - .yidam/capabilities/ped-dynamics-archive.py
   - .yidam/capabilities/fixtures/ped-dynamics-archive/**
   - .yidam/corpus/finding/bottleneck-specific-flow-experiments.yml
+  - .yidam/corpus/finding/bottleneck-flow-wide-exits.yml
+  - .yidam/corpus/finding/bottleneck-flow-motivation.yml
   files:
   - path: .yidam/capabilities/fixtures/ped-dynamics-archive/2005bottleneck1/2005bottleneck1_metadata.json
     sha256: 03d95ccf4d5e1716fca9c0107a0f14fd8b83881d70c4737b41fa85a879f9eef7
   - path: .yidam/capabilities/fixtures/ped-dynamics-archive/2005bottleneck1/trajectories_txt.zip
     sha256: 59b11bda136d4660e61a623900e7f0f3028254f3d07c8da2997f2f44537bce46
+  - path: .yidam/capabilities/fixtures/ped-dynamics-archive/ao2009/crossings.json
+    sha256: 78f3bba3f8698e246b0a442639c25f6623bb2ecee254352214017ff8facdf090
+  - path: .yidam/capabilities/fixtures/ped-dynamics-archive/eg2006/crossings.json
+    sha256: 39830b51db76336e216f6a74e8d5f69869956d1cd681dde4440c4ce3297b2b02
+  - path: .yidam/capabilities/fixtures/ped-dynamics-archive/rotation2018/crossings.json
+    sha256: d18bd0078dbbcc8fd38e167c9d63ebf3b2ef57077d403fb2ebe55e1cfac2e510
   - path: .yidam/capabilities/ped-dynamics-archive.py
-    sha256: 284f78b70646857c046190ff0cb8cc123058164710f8bcd24e9a57634ccb20f7
+    sha256: 1754e20185f20ac549ebdf7415c3afb40220facf82cf42775e79a499509d58dc
+  - path: .yidam/corpus/finding/bottleneck-flow-motivation.yml
+    sha256: c62edfa9f7f9b87bbf2119f9d35332c71508a49b48eefa0092a4dc90801d30ab
+  - path: .yidam/corpus/finding/bottleneck-flow-wide-exits.yml
+    sha256: 4e08183d15a4433ae491d98d83b8ff710d61194aa4a5867cae27bf04255395ff
   - path: .yidam/corpus/finding/bottleneck-specific-flow-experiments.yml
     sha256: 29a25d020730c401be383f45e7492cee8a41a15d4ae6ba133f5aeca8dc9f2062
-  resolved_graph_sha256: 45409a07425463ca4f8de83a39d2e223f74a963be867d5a9641d7989da1dd43e
+  resolved_graph_sha256: f464c71b8f53f1b725792ca290baac948914e97a02870c7f33b20983dd146996
 writes:
 - .yidam/computed/ped-dynamics-archive.yml
 outputs:
 - path: .yidam/computed/ped-dynamics-archive.yml
-  sha256: dd5e8fd5d8a1516bb0cf219cf4baa7dd61e11258b915831f04afc377abe2f688
+  sha256: c22d407fa99561b24fa0b28bf35829b49f9b254dca85747b2b32f59bf0c2e6b3
