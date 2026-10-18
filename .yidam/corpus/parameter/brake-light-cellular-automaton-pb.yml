@@ -1,0 +1,20 @@
+class: parameter
+label: "Brake-light CA random-braking probability, brake light ahead pb"
+description: |
+  The random-braking probability, brake light ahead pb of the [Brake-light cellular automaton
+  for highway traffic](../model/brake-light-cellular-automaton.yml): 0.94. [verified] Source:
+  [Knospe et al. 2000](../../catalog/knospe-2000-brake-light-ca.md) Fig. 1 caption.
+properties:
+  symbol: pb
+  value: 0.94
+  unit: dimensionless
+  distribution: point
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/brake-light-cellular-automaton.yml
+    relationship: parameter-of
+  - target: ../../catalog/knospe-2000-brake-light-ca.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

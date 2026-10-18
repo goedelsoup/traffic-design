@@ -1,0 +1,24 @@
+class: parameter
+label: IDM desired speed v0 (Table I)
+description: |
+  The desired speed v0 of the [Intelligent Driver Model
+  (IDM)](../model/intelligent-driver-model.yml), in the Table I set: 120 km/h. [verified]
+  Source: [Treiber, Hennecke and Helbing 2000](../../catalog/treiber-hennecke-helbing-2000.md)
+  Table I.
+properties:
+  symbol: v0
+  parameter_set: Table I
+  value: 120
+  unit: km/h
+  distribution: point
+  basis: chosen
+  standing: verified
+links:
+  - target: ../model/intelligent-driver-model.yml
+    relationship: parameter-of
+  - target: ../finding/idm-ring-table-i-simulation.yml
+    relationship: estimated-by
+  - target: ../../catalog/treiber-hennecke-helbing-2000.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

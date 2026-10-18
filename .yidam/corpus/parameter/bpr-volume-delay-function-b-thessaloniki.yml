@@ -1,0 +1,24 @@
+class: parameter
+label: BPR exponent fitted in Thessaloniki b (Thessaloniki 2021 fits)
+description: |
+  The exponent fitted in Thessaloniki b of the [BPR volume delay
+  function](../model/bpr-volume-delay-function.yml), in the Thessaloniki 2021 fits set: between
+  0.765 and 2.795 across sites. [verified] Source: [Barka and Politis
+  2021](../../catalog/barka-2021-thessaloniki-volume-delay-functions.md) Tables 5–11. Fitted
+  mostly below congestion, it never came near the default 4. [verified]
+properties:
+  symbol: b
+  parameter_set: Thessaloniki 2021 fits
+  lower: 0.765
+  upper: 2.795
+  unit: dimensionless
+  distribution: observed-range
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/bpr-volume-delay-function.yml
+    relationship: parameter-of
+  - target: ../../catalog/barka-2021-thessaloniki-volume-delay-functions.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

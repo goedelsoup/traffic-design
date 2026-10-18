@@ -1,0 +1,21 @@
+class: parameter
+label: OVM minimum headway ∆x_min
+description: |
+  The minimum headway ∆x_min of the [Optimal Velocity Model
+  (OVM)](../model/optimal-velocity-model.yml): 7.0 m. [verified] Source: [Bando et al.
+  2000](../../catalog/bando-2000-delay-of-vehicle-motion-ovm.md) §1. Below it the optimal
+  velocity is 0. It includes a 5 m vehicle. [verified]
+properties:
+  symbol: ∆x_min
+  value: 7.0
+  unit: m
+  distribution: point
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/optimal-velocity-model.yml
+    relationship: parameter-of
+  - target: ../../catalog/bando-2000-delay-of-vehicle-motion-ovm.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

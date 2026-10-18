@@ -1,0 +1,22 @@
+class: parameter
+label: MOBIL politeness factor p
+description: |
+  The politeness factor p of the [MOBIL lane-changing model](../model/mobil-lane-changing.yml):
+  varied from 0 to 1. [verified] Source: [Kesting, Treiber & Helbing
+  2007](../../catalog/kesting-treiber-helbing-2007-mobil.md) Table 1, p. 10. The authors report
+  runs across the range and leave real drivers' value open. [verified]
+properties:
+  symbol: p
+  lower: 0
+  upper: 1
+  unit: dimensionless
+  distribution: swept
+  basis: chosen
+  standing: verified
+links:
+  - target: ../model/mobil-lane-changing.yml
+    relationship: parameter-of
+  - target: ../../catalog/kesting-treiber-helbing-2007-mobil.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

@@ -1,0 +1,20 @@
+class: parameter
+label: Brake-light CA car length l
+description: |
+  The car length l of the [Brake-light cellular automaton for highway
+  traffic](../model/brake-light-cellular-automaton.yml): 5 cells. [verified] Source: [Knospe et
+  al. 2000](../../catalog/knospe-2000-brake-light-ca.md) Equation 1.
+properties:
+  symbol: l
+  value: 5
+  unit: cells
+  distribution: point
+  basis: chosen
+  standing: verified
+links:
+  - target: ../model/brake-light-cellular-automaton.yml
+    relationship: parameter-of
+  - target: ../../catalog/knospe-2000-brake-light-ca.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

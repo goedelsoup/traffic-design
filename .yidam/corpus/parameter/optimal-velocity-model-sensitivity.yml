@@ -1,0 +1,22 @@
+class: parameter
+label: OVM sensitivity a
+description: |
+  The sensitivity a of the [Optimal Velocity Model (OVM)](../model/optimal-velocity-model.yml):
+  varied from 2.0 to 2.8 s⁻¹. [verified] Source: [Bando et al.
+  2000](../../catalog/bando-2000-delay-of-vehicle-motion-ovm.md) §1. Two values were used, 2.0
+  and 2.8 s⁻¹, not a continuous sweep. Uniform flow is unstable where V′(b) > a/2. [verified]
+properties:
+  symbol: a
+  lower: 2.0
+  upper: 2.8
+  unit: s⁻¹
+  distribution: swept
+  basis: chosen
+  standing: verified
+links:
+  - target: ../model/optimal-velocity-model.yml
+    relationship: parameter-of
+  - target: ../../catalog/bando-2000-delay-of-vehicle-motion-ovm.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

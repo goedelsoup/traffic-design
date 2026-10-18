@@ -1,0 +1,21 @@
+class: parameter
+label: OVM inflection headway x_c
+description: |
+  The inflection headway x_c of the [Optimal Velocity Model
+  (OVM)](../model/optimal-velocity-model.yml): 25 m. [verified] Source: [Bando et al.
+  2000](../../catalog/bando-2000-delay-of-vehicle-motion-ovm.md) §1. The inflection is at 25 m
+  and 55 km/h. [verified]
+properties:
+  symbol: x_c
+  value: 25
+  unit: m
+  distribution: point
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/optimal-velocity-model.yml
+    relationship: parameter-of
+  - target: ../../catalog/bando-2000-delay-of-vehicle-motion-ovm.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

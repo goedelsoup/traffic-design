@@ -1,0 +1,20 @@
+class: parameter
+label: BPR default exponent b
+description: |
+  The default exponent b of the [BPR volume delay
+  function](../model/bpr-volume-delay-function.yml): 4. [verified] Source: [Barka and Politis
+  2021](../../catalog/barka-2021-thessaloniki-volume-delay-functions.md) §2.1.
+properties:
+  symbol: b
+  value: 4
+  unit: dimensionless
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../model/bpr-volume-delay-function.yml
+    relationship: parameter-of
+  - target: ../../catalog/barka-2021-thessaloniki-volume-delay-functions.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

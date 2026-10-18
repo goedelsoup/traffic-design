@@ -1,0 +1,21 @@
+class: parameter
+label: MOBIL keep-right bias Δa_bias
+description: |
+  The keep-right bias Δa_bias of the [MOBIL lane-changing
+  model](../model/mobil-lane-changing.yml): 0.3 m/s². [verified] Source: [Kesting, Treiber &
+  Helbing 2007](../../catalog/kesting-treiber-helbing-2007-mobil.md) Table 1, p. 10. It applies
+  only under asymmetric, keep-right rules. [verified]
+properties:
+  symbol: Δa_bias
+  value: 0.3
+  unit: m/s²
+  distribution: point
+  basis: chosen
+  standing: verified
+links:
+  - target: ../model/mobil-lane-changing.yml
+    relationship: parameter-of
+  - target: ../../catalog/kesting-treiber-helbing-2007-mobil.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
