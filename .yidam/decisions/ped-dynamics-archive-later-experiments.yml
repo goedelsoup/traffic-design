@@ -47,8 +47,9 @@ rationale: |
   - **The middle line.** It is the 2005 choice, and it keeps the count away from the run-up
     and the exit. The outer lines show how much the choice matters, and in these data it
     matters little.
-  - **Width runs only.** The length runs answer a different question. One of them is shorter
-    than the middle line's position, so it would enter the width series as a miscount.
+  - **Width runs only.** The length runs answer a different question. At l0 only 146 of 178
+    walkers cross the middle line within the bounds, so it would enter the width series as a
+    miscount.
   - **N / Δt with the steady part beside it.** It keeps the later series comparable with the
     2005 recompute and with the stated values that recompute matched. Liao et al. measure
     the steady state. The middle-80% figure shows how far a run's start and end move the
