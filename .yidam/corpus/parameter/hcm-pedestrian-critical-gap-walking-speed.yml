@@ -1,0 +1,23 @@
+class: parameter
+label: HCM pedestrian critical gap walking speed Sp
+description: |
+  The walking speed Sp of the [HCM pedestrian critical gap at an unsignalized
+  crossing](../model/hcm-pedestrian-critical-gap.yml): 4 ft/s. [verified] Source: [NCHRP Report
+  562](../../catalog/nchrp-562.md) Table 11.
+properties:
+  symbol: Sp
+  value: 4
+  unit: ft/s
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../model/hcm-pedestrian-critical-gap.yml
+    relationship: parameter-of
+  - target: ../human-factor/walking-speed.yml
+    relationship: expresses
+    claim_tag: inference
+  - target: ../../catalog/nchrp-562.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

@@ -1,0 +1,21 @@
+class: parameter
+label: Single-file required length required length per unit speed 1.06
+description: |
+  The required length per unit speed 1.06 of the [Single-file required-length
+  relation](../model/single-file-required-length.yml): 1.06 s. [verified] Source: [Seyfried et
+  al. 2005](../../catalog/seyfried-2005.md). It is the 1.06 in d = 0.36 + 1.06 v, valid for 0.1
+  < v < 1.0 m/s. [verified]
+properties:
+  symbol: "1.06"
+  value: 1.06
+  unit: s
+  distribution: point
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/single-file-required-length.yml
+    relationship: parameter-of
+  - target: ../../catalog/seyfried-2005.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

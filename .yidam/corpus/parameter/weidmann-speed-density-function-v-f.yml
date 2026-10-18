@@ -1,0 +1,23 @@
+class: parameter
+label: Weidmann free walking speed v_f
+description: |
+  The free walking speed v_f of the [Weidmann's speed–density
+  function](../model/weidmann-speed-density-function.yml): 1.34 m/s. [verified] Source:
+  [Weidmann 1993](../../catalog/weidmann-1993-transporttechnik-der-fussganger.md) Eqs. 15–16.
+properties:
+  symbol: v_f
+  value: 1.34
+  unit: m/s
+  distribution: point
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/weidmann-speed-density-function.yml
+    relationship: parameter-of
+  - target: ../human-factor/walking-speed.yml
+    relationship: expresses
+    claim_tag: inference
+  - target: ../../catalog/weidmann-1993-transporttechnik-der-fussganger.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

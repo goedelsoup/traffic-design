@@ -1,0 +1,23 @@
+class: parameter
+label: Intend-Wait-Cross initial accepted gap ped_gap
+description: |
+  The initial accepted gap ped_gap of the [Intend-Wait-Cross pedestrian crossing
+  model](../model/intend-wait-cross-pedestrian-model.yml): drawn per agent between 3 and 8 s.
+  Source: [Rasouli & Kotseruba 2022](../../catalog/rasouli-kotseruba-2022-intend-wait-cross.md)
+  §V-B, Table I. The source gives the range 3–8 s [verified]; that the draw is uniform is
+  [inference].
+properties:
+  symbol: ped_gap
+  lower: 3
+  upper: 8
+  unit: s
+  distribution: uniform
+  basis: chosen
+  standing: inference
+links:
+  - target: ../model/intend-wait-cross-pedestrian-model.yml
+    relationship: parameter-of
+  - target: ../../catalog/rasouli-kotseruba-2022-intend-wait-cross.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

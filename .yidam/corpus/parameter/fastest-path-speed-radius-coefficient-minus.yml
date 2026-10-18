@@ -1,0 +1,21 @@
+class: parameter
+label: Fastest-path speed–radius coefficient A (cross slope e = −0.02)
+description: |
+  The coefficient A of the [Fastest-path speed–radius
+  relation](../model/fastest-path-speed-radius.yml), in the cross slope e = −0.02 set: 3.4614
+  mph, with R in ft. [verified] Source: [NCHRP Report 672](../../catalog/nchrp-672.md) Eq. 6-2.
+properties:
+  symbol: A
+  parameter_set: cross slope e = −0.02
+  value: 3.4614
+  unit: "mph, with R in ft"
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../model/fastest-path-speed-radius.yml
+    relationship: parameter-of
+  - target: ../../catalog/nchrp-672.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

@@ -1,0 +1,20 @@
+class: parameter
+label: Weidmann jam density D_max
+description: |
+  The jam density D_max of the [Weidmann's speed–density
+  function](../model/weidmann-speed-density-function.yml): 5.4 P/m². [verified] Source:
+  [Weidmann 1993](../../catalog/weidmann-1993-transporttechnik-der-fussganger.md) Eqs. 15–16.
+properties:
+  symbol: D_max
+  value: 5.4
+  unit: P/m²
+  distribution: point
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/weidmann-speed-density-function.yml
+    relationship: parameter-of
+  - target: ../../catalog/weidmann-1993-transporttechnik-der-fussganger.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

@@ -1,0 +1,21 @@
+class: parameter
+label: HCM 2010 roundabout capacity at zero conflicting flow A
+description: |
+  The capacity at zero conflicting flow A of the [HCM 2010 roundabout entry capacity, delay and
+  queue](../model/hcm-2010-roundabout-entry-capacity.yml): 1130 pc/h. [verified] Source: [NCHRP
+  Report 672](../../catalog/nchrp-672.md) §4.5. The symbol is this corpus's, in c =
+  A·exp(−B·vc); every lane configuration shares it. [verified]
+properties:
+  symbol: A
+  value: 1130
+  unit: pc/h
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../model/hcm-2010-roundabout-entry-capacity.yml
+    relationship: parameter-of
+  - target: ../../catalog/nchrp-672.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

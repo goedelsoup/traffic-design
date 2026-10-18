@@ -1,0 +1,25 @@
+class: parameter
+label: "Intend-Wait-Cross perceived TTC mean, intercept 0.7"
+description: |
+  The perceived TTC mean, intercept 0.7 of the [Intend-Wait-Cross pedestrian crossing
+  model](../model/intend-wait-cross-pedestrian-model.yml): 0.7 s. [verified] Source: [Rasouli &
+  Kotseruba 2022](../../catalog/rasouli-kotseruba-2022-intend-wait-cross.md) §V-B, Table I. It
+  is the 0.7 in mean = 0.7 + 0.56 × TTC. Rasouli and Kotseruba adopt it from Caird and Hancock
+  1994, which was not read. [verified]
+properties:
+  symbol: "0.7"
+  value: 0.7
+  unit: s
+  distribution: point
+  basis: chosen
+  standing: verified
+links:
+  - target: ../model/intend-wait-cross-pedestrian-model.yml
+    relationship: parameter-of
+  - target: ../human-factor/time-to-arrival-judgement.yml
+    relationship: expresses
+    claim_tag: inference
+  - target: ../../catalog/rasouli-kotseruba-2022-intend-wait-cross.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

@@ -1,0 +1,21 @@
+class: parameter
+label: Single-file required length required length at rest 0.36
+description: |
+  The required length at rest 0.36 of the [Single-file required-length
+  relation](../model/single-file-required-length.yml): 0.36 m. [verified] Source: [Seyfried et
+  al. 2005](../../catalog/seyfried-2005.md). It is the 0.36 in d = 0.36 + 1.06 v, valid for 0.1
+  < v < 1.0 m/s. [verified]
+properties:
+  symbol: "0.36"
+  value: 0.36
+  unit: m
+  distribution: point
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/single-file-required-length.yml
+    relationship: parameter-of
+  - target: ../../catalog/seyfried-2005.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
