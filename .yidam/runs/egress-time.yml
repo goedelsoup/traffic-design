@@ -5,10 +5,10 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/egress-time.py
-input_state: b5159b93931e68efe7ee22e3440566c122c09129823893c826c37c7a53016574
+input_state: cba1c83f904be8a71b72c52bb6946c00f5b6cb75e328c23c67c32fef3c3f5bfb
 input:
-  commit: 54346b24b0329c7d94383752e8e3c3468a699607
-  manifest_sha256: 975621d9188edb7fae4467502dcb2f12b20dabedb9eac68a69adff47766cdc82
+  commit: 8e3f525ab2ca58320f4fb44ab12fbf2eb36bfc52
+  manifest_sha256: 956b1698e4bb22d6a902f1e511a4dd4ce5dc933d00229fb28c7dc7707b749e52
   config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
   reads:
   - .yidam/capabilities/egress-time.py
@@ -38,7 +38,7 @@ input:
   - path: .yidam/corpus/flow-phenomenon/stair-bottleneck-flow.yml
     sha256: 5dbc5078e3a6de80f4ed0ccbb9dda56b70fb7a285580bec46e7ae99c42eb082e
   - path: .yidam/corpus/mechanism/egress-width-bottleneck.yml
-    sha256: d08a26415edea5b31aea5339379b5729b544d7cd1e0b9ed44643414f32c2a6ae
+    sha256: 61a174cc60aea1bb19271df275946972af500cb0fe89cf747710ef316ed03fd6
   - path: .yidam/corpus/model/nist-tn-1839-stair-exit-flow-correlation.yml
     sha256: 91199d80f406e3cfef36af949509f53a9e01273137836f0f2d1290844e520da2
   - path: .yidam/corpus/scenario/older-day-centre-group-leaving-by-one-door.yml
