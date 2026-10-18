@@ -1,0 +1,57 @@
+id: ngsim-arterial
+summary: The ngsim-arterial connector fits the IDM to car following on the NGSIM Lankershim Boulevard arterial, from a compact segment fixture kept at fetch under the source's CC BY-SA 3.0 licence, fitting the gap pooled over all segments and per segment, and scoring the corpus's Table I and ring-refit sets on the same segments
+context: |
+  The IDM model node leaves open which values of T, s0, a and b describe drivers on urban
+  streets at 30–50 km/h. Its two parameter sets were fitted to a motorway (Table I) and to a
+  ring of 22 cars (the refit). Published city fits exist, but each rests on a few drivers, a
+  sensor with known length errors, or data that cannot be redistributed. A refit on open data
+  lets the corpus check those values rather than only quote them.
+
+  The open urban trajectory data were surveyed. NGSIM Lankershim Boulevard is the one set that
+  is open without login, licensed for redistribution, a signalized city arterial, and long
+  enough per track to hold following episodes of 15 s and more. TGSIM Foggy Bottom's tracks are
+  too short; Waymo-derived pairs, inD, SinD and CitySim are licence-restricted or gated; pNEUMA
+  is 15.8 GB without lanes; OpenACC's followers are adaptive cruise control. The full Lankershim
+  query is 217 MB. The NGSIM licence is CC BY-SA 3.0 Unported, so anything derived from it and
+  committed must carry the same licence and the attribution.
+decision: |
+  - **Compact fixture.** `--fetch` downloads the Lankershim rows through the SODA API and keeps
+    only the car-following segments, in `fixtures/ngsim-arterial/lankershim-2005/segments.json.gz`
+    (about 0.6 MB), with the query's size and sha256 in `source.json`. A NOTICE beside them gives
+    the attribution and the CC BY-SA 3.0 licence, which covers those two files.
+  - **A segment.** The two 15-minute periods share one clock, so the period is
+    `global_time − 100·frame_id`. A follower is a car (class 2) behind any leader other than a
+    motorcycle, in the same lane and direction, whose recorded headway agrees with the two
+    positions within 1 m. Positions are smoothed over ±5 frames. A segment is a run behind one
+    leader with the gap at most 60 m, lasting at least 15 s, in which the follower reaches 5 m/s.
+    Stops at signals are kept. Samples are kept every 0.5 s.
+  - **The fit.** The IDM with δ = 4 and s1 = 0 is simulated behind the recorded leader at 0.1 s,
+    the leader interpolated between samples, from the follower's recorded start. The error is
+    the RMS gap error. v0, T, s0, a and b are fitted by Nelder–Mead within v0 5–40 m/s, T 0.1–4 s,
+    s0 0.1–8 m, a 0.1–6 and b 0.1–8 m/s²:
+    - pooled over all segments, from Table I and from a city start (15, 1.2, 2, 1.5, 2), keeping
+      the better, and reporting the spread between the two as a measure of identification;
+    - per segment, from the pooled best, reporting quantiles of the values not within 1% of a
+      bound, and how many are.
+  - **Scoring.** Table I and the ring refit are scored on the same segments, with the same
+    error.
+  - **Standstill gaps.** Runs of at least four samples in which neither car moves 5 cm give
+    standing gaps, as a direct reading of s0.
+  - **Reads.** The IDM model node and a new finding, finding/idm-urban-arterial-fit, carry its
+    signals.
+rationale: |
+  - **The gap, globally.** Treiber & Kesting 2013 find a global calibration on gaps more
+    reliable than local or speed-based ones, and a 1 s sampling interval enough; 0.5 s keeps the
+    fixture under 1 MB.
+  - **Pooled and per segment.** The pooled fit gives one set for a design to use. The per-segment
+    fits show how much drivers and episodes differ, and the share at a bound shows which
+    parameters the data cannot pin. Treiber & Kesting say parameters a situation never shows
+    "must not be calibrated"; reporting both starts and the bound counts lets a reader see that
+    rather than trust one number.
+  - **Compact rather than the query.** 217 MB of rows would dwarf the repository to keep columns
+    the fit never reads. As with the ped-dynamics-archive fixtures, the upstream sha256 and size
+    are recorded and a refetch is a `refresh:`.
+  - **δ held at 4.** It is held in both corpus sets. Fitting it trades against a and b and would
+    make the comparison with them harder to read.
+  - **A calculator.** `yidam run` invokes no connector, and as run this step reads only committed
+    files, so it is declared a calculator as ped-dynamics-archive is.
