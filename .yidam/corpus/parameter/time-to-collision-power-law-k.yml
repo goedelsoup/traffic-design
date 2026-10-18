@@ -1,0 +1,22 @@
+class: parameter
+label: TTC power law interaction strength k
+description: |
+  The interaction strength k of the [Anticipatory time-to-collision power law for pedestrian
+  interaction](../model/time-to-collision-power-law.yml): 1.5, in arbitrary units. [verified]
+  Source: [Karamouzas et al.
+  2014](../../catalog/karamouzas-2014-pedestrian-time-to-collision-power-law.md) Simulation
+  Results. The interaction energy is in arbitrary units. [verified]
+properties:
+  symbol: k
+  value: 1.5
+  unit: arbitrary
+  distribution: point
+  basis: chosen
+  standing: verified
+links:
+  - target: ../model/time-to-collision-power-law.yml
+    relationship: parameter-of
+  - target: ../../catalog/karamouzas-2014-pedestrian-time-to-collision-power-law.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

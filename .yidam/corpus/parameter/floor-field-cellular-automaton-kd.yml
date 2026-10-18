@@ -1,0 +1,23 @@
+class: parameter
+label: Floor-field CA coupling to the dynamic field kD (Kirchner and Schadschneider 2002)
+description: |
+  The coupling to the dynamic field kD of the [Floor-field cellular
+  automaton](../model/floor-field-cellular-automaton.yml), in the Kirchner and Schadschneider
+  2002 set: varied from -10 to 10. [verified] Source: [Kirchner and Schadschneider
+  2002](../../catalog/kirchner-schadschneider-2002.md).
+properties:
+  symbol: kD
+  parameter_set: Kirchner and Schadschneider 2002
+  lower: -10
+  upper: 10
+  unit: dimensionless
+  distribution: swept
+  basis: chosen
+  standing: verified
+links:
+  - target: ../model/floor-field-cellular-automaton.yml
+    relationship: parameter-of
+  - target: ../../catalog/kirchner-schadschneider-2002.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

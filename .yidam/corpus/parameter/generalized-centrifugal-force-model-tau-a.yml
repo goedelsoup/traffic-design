@@ -1,0 +1,20 @@
+class: parameter
+label: GCFM length semi-axis growth with speed τ_a
+description: |
+  The length semi-axis growth with speed τ_a of the [Generalized centrifugal force
+  model](../model/generalized-centrifugal-force-model.yml): 0.53 s. [verified] Source: [Chraibi
+  et al. 2010](../../catalog/chraibi-2010-generalized-centrifugal-force-model.md) §VI C, §VII.
+properties:
+  symbol: τ_a
+  value: 0.53
+  unit: s
+  distribution: point
+  basis: chosen
+  standing: verified
+links:
+  - target: ../model/generalized-centrifugal-force-model.yml
+    relationship: parameter-of
+  - target: ../../catalog/chraibi-2010-generalized-centrifugal-force-model.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

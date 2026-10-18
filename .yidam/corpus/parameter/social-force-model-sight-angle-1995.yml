@@ -1,0 +1,21 @@
+class: parameter
+label: Social force model angle of sight 2φ (1995 simulation)
+description: |
+  The angle of sight 2φ of the [Social force model](../model/social-force-model.yml), in the
+  1995 simulation set: 200 °. [verified] Source: [Helbing & Molnár
+  1995](../../catalog/helbing-molnar-1995.md).
+properties:
+  symbol: 2φ
+  parameter_set: 1995 simulation
+  value: 200
+  unit: °
+  distribution: point
+  basis: chosen
+  standing: verified
+links:
+  - target: ../model/social-force-model.yml
+    relationship: parameter-of
+  - target: ../../catalog/helbing-molnar-1995.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

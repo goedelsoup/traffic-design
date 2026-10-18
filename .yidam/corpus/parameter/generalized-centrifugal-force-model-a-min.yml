@@ -1,0 +1,22 @@
+class: parameter
+label: GCFM length semi-axis at rest a_min
+description: |
+  The length semi-axis at rest a_min of the [Generalized centrifugal force
+  model](../model/generalized-centrifugal-force-model.yml): 0.18 m. [verified] Source: [Chraibi
+  et al. 2010](../../catalog/chraibi-2010-generalized-centrifugal-force-model.md) §VI C, §VII.
+  Doubled with τ_a, it gives a body length of 0.36 + 1.06v, Seyfried's single-file required
+  length. [inference]
+properties:
+  symbol: a_min
+  value: 0.18
+  unit: m
+  distribution: point
+  basis: chosen
+  standing: verified
+links:
+  - target: ../model/generalized-centrifugal-force-model.yml
+    relationship: parameter-of
+  - target: ../../catalog/chraibi-2010-generalized-centrifugal-force-model.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

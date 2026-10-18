@@ -1,0 +1,22 @@
+class: parameter
+label: Social force model weight of interactions behind λ (2007 trajectory fit)
+description: |
+  The weight of interactions behind λ of the [Social force
+  model](../model/social-force-model.yml), in the 2007 trajectory fit set: 0.06. [verified]
+  Source: [Johansson, Helbing & Shukla 2007](../../catalog/johansson-helbing-shukla-2007.md) p.
+  5.
+properties:
+  symbol: λ
+  parameter_set: 2007 trajectory fit
+  value: 0.06
+  unit: dimensionless
+  distribution: point
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/social-force-model.yml
+    relationship: parameter-of
+  - target: ../../catalog/johansson-helbing-shukla-2007.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

@@ -1,0 +1,20 @@
+class: parameter
+label: GCFM cut-off radius r_c
+description: |
+  The cut-off radius r_c of the [Generalized centrifugal force
+  model](../model/generalized-centrifugal-force-model.yml): 2 m. [verified] Source: [Chraibi et
+  al. 2010](../../catalog/chraibi-2010-generalized-centrifugal-force-model.md) §VI C, §VII.
+properties:
+  symbol: r_c
+  value: 2
+  unit: m
+  distribution: point
+  basis: chosen
+  standing: verified
+links:
+  - target: ../model/generalized-centrifugal-force-model.yml
+    relationship: parameter-of
+  - target: ../../catalog/chraibi-2010-generalized-centrifugal-force-model.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

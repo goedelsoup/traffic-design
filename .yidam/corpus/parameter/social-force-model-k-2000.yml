@@ -1,0 +1,21 @@
+class: parameter
+label: Social force model body compression coefficient k (2000 body-force)
+description: |
+  The body compression coefficient k of the [Social force
+  model](../model/social-force-model.yml), in the 2000 body-force set: 120000 kg/s². [verified]
+  Source: [Helbing, Farkas & Vicsek 2000](../../catalog/helbing-farkas-vicsek-2000.md).
+properties:
+  symbol: k
+  parameter_set: 2000 body-force
+  value: 120000
+  unit: kg/s²
+  distribution: point
+  basis: chosen
+  standing: verified
+links:
+  - target: ../model/social-force-model.yml
+    relationship: parameter-of
+  - target: ../../catalog/helbing-farkas-vicsek-2000.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

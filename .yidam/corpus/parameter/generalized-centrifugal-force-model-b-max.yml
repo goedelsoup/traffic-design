@@ -1,0 +1,21 @@
+class: parameter
+label: GCFM width semi-axis at rest b_max
+description: |
+  The width semi-axis at rest b_max of the [Generalized centrifugal force
+  model](../model/generalized-centrifugal-force-model.yml): 0.25 m. [verified] Source: [Chraibi
+  et al. 2010](../../catalog/chraibi-2010-generalized-centrifugal-force-model.md) §VI C, §VII.
+  It was set on the same kind of data the model is checked against. [verified]
+properties:
+  symbol: b_max
+  value: 0.25
+  unit: m
+  distribution: point
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/generalized-centrifugal-force-model.yml
+    relationship: parameter-of
+  - target: ../../catalog/chraibi-2010-generalized-centrifugal-force-model.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

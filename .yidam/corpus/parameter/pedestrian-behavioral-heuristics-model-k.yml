@@ -1,0 +1,23 @@
+class: parameter
+label: Behavioural heuristics model body compression coefficient k (2011)
+description: |
+  The body compression coefficient k of the [Pedestrian behavioural heuristics
+  model](../model/pedestrian-behavioral-heuristics-model.yml), in the 2011 set: 5000, unit not
+  stated. [inference] Source: [Moussaïd, Helbing & Theraulaz
+  2011](../../catalog/moussaid-2011-pedestrian-behavioral-heuristics.md). It is printed as
+  "5.103", read here as 5 × 10³. [inference]
+properties:
+  symbol: k
+  parameter_set: "2011"
+  value: 5000
+  unit: unstated
+  distribution: point
+  basis: chosen
+  standing: inference
+links:
+  - target: ../model/pedestrian-behavioral-heuristics-model.yml
+    relationship: parameter-of
+  - target: ../../catalog/moussaid-2011-pedestrian-behavioral-heuristics.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

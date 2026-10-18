@@ -1,0 +1,24 @@
+class: parameter
+label: Floor-field CA dynamic-field diffusion α (Kirchner and Schadschneider 2002)
+description: |
+  The dynamic-field diffusion α of the [Floor-field cellular
+  automaton](../model/floor-field-cellular-automaton.yml), in the Kirchner and Schadschneider
+  2002 set: varied from 0 to 1. [verified] Source: [Kirchner and Schadschneider
+  2002](../../catalog/kirchner-schadschneider-2002.md). The main room runs used 0.1 or 0.3.
+  [verified]
+properties:
+  symbol: α
+  parameter_set: Kirchner and Schadschneider 2002
+  lower: 0
+  upper: 1
+  unit: dimensionless
+  distribution: swept
+  basis: chosen
+  standing: verified
+links:
+  - target: ../model/floor-field-cellular-automaton.yml
+    relationship: parameter-of
+  - target: ../../catalog/kirchner-schadschneider-2002.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

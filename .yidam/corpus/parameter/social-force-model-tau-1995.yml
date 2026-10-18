@@ -1,0 +1,21 @@
+class: parameter
+label: Social force model relaxation time τ (1995 simulation)
+description: |
+  The relaxation time τ of the [Social force model](../model/social-force-model.yml), in the
+  1995 simulation set: 0.5 s. [verified] Source: [Helbing & Molnár
+  1995](../../catalog/helbing-molnar-1995.md).
+properties:
+  symbol: τ
+  parameter_set: 1995 simulation
+  value: 0.5
+  unit: s
+  distribution: point
+  basis: chosen
+  standing: verified
+links:
+  - target: ../model/social-force-model.yml
+    relationship: parameter-of
+  - target: ../../catalog/helbing-molnar-1995.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
