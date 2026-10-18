@@ -49,7 +49,7 @@ Sorted by: kind, then alphabetically.
 | [active-work-zone.yml](context/active-work-zone.yml) | context | Active road work zone | 9 | 17v / 11i / 2o | 2v / 0i / 0o | 97 |
 | [animal-in-carriageway.yml](context/animal-in-carriageway.yml) | context | Animal in the carriageway | 11 | 21v / 19i / 3o | 3v / 2i / 0o | 109 |
 | [child-protection-zone.yml](context/child-protection-zone.yml) | context | Child protection zone (school zone) | 7 | 7v / 9i / 1o | 0v / 3i / 0o | 63 |
-| [clock-change-transition.yml](context/clock-change-transition.yml) | context | Clock change between standard and daylight saving time | 9 | 15v / 12i / 1o | 0v / 2i / 0o | 97 |
+| [clock-change-transition.yml](context/clock-change-transition.yml) | context | Clock change between standard and daylight saving time | 10 | 17v / 14i / 1o | 0v / 2i / 0o | 111 |
 | [darkness.yml](context/darkness.yml) | context | Darkness | 19 | 14v / 18i / 1o | — | 136 |
 | [defective-road-surface.yml](context/defective-road-surface.yml) | context | Poor or defective carriageway surface | 10 | 8v / 12i / 1o | 0v / 1i / 1o | 58 |
 | [dust-storm.yml](context/dust-storm.yml) | context | Dust storm | 8 | 7v / 4i / 1o | 1v / 2i / 2o | 55 |
