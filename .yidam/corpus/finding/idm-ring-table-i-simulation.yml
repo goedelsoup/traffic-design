@@ -27,6 +27,8 @@ description: |
   calibration assumes. [inference]
   The onset time, 545–630 s at ±0.1 m and 290–310 s at ±1 m, depends on a perturbation no
   source gives. It cannot be set against Sugiyama's "about 3 minutes". [inference]
+  Every figure above comes from one draw of the perturbation, seed 1. [verified] Whether other
+  draws of the same ±0.1 m perturbation settle into the same state is [open].
 properties:
   method: simulation
   effect_value: -12.7

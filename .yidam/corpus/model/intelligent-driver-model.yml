@@ -32,6 +32,9 @@ description: |
   supposed. [inference] v0, a and b were not pinned: passing sets range from 50 to 120 km/h
   and over both values of a and of b. So the ring supports the model's form but fixes only T
   and s0. [inference]
+  Neither parameter set was fitted to city streets. Table I comes from a freeway, and the
+  refit from a 230 m test track with no signals, parked cars or people crossing. [verified]
+  Which values of T, s0, a and b describe drivers on urban streets at 30–50 km/h is [open].
   It is a model of following only. Lane changes, which Stern et al. name as the further
   trigger on multi-lane roads, are outside it. [verified]
   Its authors' group supplied the missing decision as a separate rule, the
