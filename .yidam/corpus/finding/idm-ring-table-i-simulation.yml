@@ -1,45 +1,59 @@
 class: finding
-label: The IDM with Table I freeway parameters on Sugiyama's 230 m ring forms a backward wave at 11–14 km/h, but at about 8 km/h and without stopping cars
+label: The IDM with Table I freeway parameters on Sugiyama's 230 m ring forms jams moving upstream at 10–14 km/h, but at about 7 km/h, and whether cars stop depends on the starting draw
 description: |
   This repository's idm-ring calculator ran the Intelligent Driver Model on Sugiyama et al.'s
   ring: 22 and 23 cars on a single-lane 230 m ring. It used Treiber, Hennecke and Helbing's
   Table I parameters unchanged, including a 5 m car length. The results are in
   `.yidam/computed/idm-ring.yml`, with the receipt in `.yidam/runs/idm-ring.yml`; the method
-  is in [the decision record](../../decisions/idm-ring.yml). [verified]
-  In the 22-car run, uniform flow was unstable:
-  - a wave grew from a perturbation of ±0.1 m;
+  is in [the decision record](../../decisions/idm-ring.yml), as amended by
+  [the draws decision](../../decisions/idm-ring-draws.yml). [verified]
+  In the 22-car run with seed 1, uniform flow was unstable:
+  - a wave grew from a perturbation of ±0.1 m and settled into two jams;
   - over the last 300 s, the slowest car fell to 2.1 km/h, around a mean of 7.1 km/h, with a
     spread across cars of 3.7 km/h;
-  - the wave moved upstream at 12.7 km/h.
-  With 23 cars the wave moved at 13.0 km/h. Across 4.0–5.0 m car lengths and a tenfold larger
-  perturbation, it moved at 11.2–13.7 km/h. [verified]
-  So the model reproduces the experiment's qualitative result: a jam wave forms with no
-  bottleneck and travels backward. [inference]
-  It does not reproduce three quantities:
-  - The model's uniform speed at the ring's spacing is 7.8 km/h. Sugiyama's cars cruised at
-    about 30 km/h.
-  - No car stops. Sugiyama's jam held five stopped or nearly stopped cars.
-  - The wave is slower: 11–14 km/h against about 20 km/h.
+  - the jams moved upstream at 12.3 km/h.
+  With 23 cars they moved at 12.8 km/h. Across 4.0–5.0 m car lengths and a tenfold larger
+  perturbation, they moved at 9.6–12.8 km/h, always as two jams. [verified]
+
+  **The draw decides the state.** Seed 1 is one draw of the ±0.1 m displacement. Over 50 draws
+  run for 7200 s, the 22-car ring settled into one of two states and nothing between:
+  - in 26 draws, one jam with eight cars stopped, a spread of 6.7 km/h, a fastest car at
+    18.8 km/h and a wave at 13.6 km/h upstream;
+  - in 24 draws, two jams with no car stopped, a spread of 3.7 km/h, a fastest car at about
+    13 km/h and a wave at 12.3 km/h upstream.
+  The mean speed was 7.0–7.1 km/h in both. With 23 cars, 49 of 50 draws gave two jams and one
+  gave a single jam with nine cars stopped. [verified] At 1200 s some draws had not yet
+  settled, so the shares are for the longer run. [verified]
+  So the model reproduces the experiment's qualitative result: a jam forms with no bottleneck
+  and travels backward. [inference] Whether cars stop is a property of the draw, not of the
+  parameters. About half of all 22-car draws stop eight cars, more than Sugiyama's five, so
+  stopping does not separate Table I from the experiment. [inference] Sugiyama's ring held
+  one jam, and the two-jam state has no counterpart in it. [inference]
+  Two quantities stay off in every draw:
+  - The model's uniform speed at the ring's spacing is 7.8 km/h, and its cars average about
+    7 km/h. Sugiyama's cars cruised at about 30 km/h.
+  - The jams are slower: 12–14 km/h against about 20 km/h.
   [inference] Source: [Sugiyama et al. 2008](../../catalog/sugiyama-2008.md).
   The likely reason is the time headway. Table I's T of 1.6 s, with a 2 m jam distance, allows
   only about 8 km/h in the 5.5 m gaps of the ring. At 30 km/h those gaps are a time gap of
   well under 1 s. Ring drivers therefore accepted much shorter headways than the freeway
-  calibration assumes. [inference]
-  The onset time, 545–630 s at ±0.1 m and 290–310 s at ±1 m, depends on a perturbation no
-  source gives. It cannot be set against Sugiyama's "about 3 minutes". [inference]
-  Every figure above comes from one draw of the perturbation, seed 1. [verified] Whether other
-  draws of the same ±0.1 m perturbation settle into the same state is [open].
+  calibration assumes. [inference] The refitted set the draws were repeated for gave one jam
+  with seven cars stopped and a wave at 17.5 km/h in all 50 draws. [verified] So the refit
+  does not depend on the draw as Table I does. [inference]
+  The onset time, 430–630 s across draws at ±0.1 m and 290–310 s at ±1 m, depends on a
+  perturbation no source gives. It cannot be set against Sugiyama's "about 3 minutes".
+  [inference]
 properties:
   method: simulation
-  effect_value: -12.7
-  effect_unit: km/h ground-frame speed of the wave (first Fourier mode of speed around the ring); negative is upstream; 22 cars, Table I parameters
+  effect_value: -12.3
+  effect_unit: km/h ground-frame speed of the jams (dominant Fourier mode of speed around the ring); negative is upstream; 22 cars, Table I parameters, seed 1
   conditions: |
     The Intelligent Driver Model, with v0 120 km/h, T 1.6 s, a 0.73 m/s², b 1.67 m/s², δ 4,
     s0 2 m, s1 0 and a car length of 5 m. A single-lane ring of 230 m, with 22 or 23 cars
-    starting at the model's uniform equilibrium, each displaced by up to ±0.1 m (seed 1).
-    Ballistic update with a 0.05 s step, for 1200 s; figures are taken over the last 300 s.
-    [verified] At a 0.02 s step the wave speed was 13.4 km/h, and no other figure but onset
-    moved by more than 0.1 km/h. [verified] Identical drivers, no lane changes and no
+    starting at the model's uniform equilibrium, each displaced by up to ±0.1 m (seed 1; seeds
+    1–50 for the draws). Ballistic update with a 0.05 s step, for 1200 s, or 7200 s for the
+    Table I draws; figures are taken over the last 300 s. [verified] At a 0.02 s step no
+    figure but onset moved by more than 0.1 km/h. [verified] Identical drivers, no lane changes and no
     reaction delay beyond what the model encodes. [verified]
   standing: inference
 links:

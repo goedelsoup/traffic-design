@@ -17,9 +17,11 @@ description: |
     [verified] Source:
     [Treiber, Hennecke and Helbing](../../catalog/treiber-hennecke-helbing-2000.md).
   The IDM's 15 km/h is not a constant of the model. With the same Table I parameters on
-  Sugiyama's ring, its wave moved at 11–14 km/h. [verified] Source:
+  Sugiyama's ring, its jams moved at 10–14 km/h: 13.6 km/h as one jam and 12.3 km/h as two.
+  [verified] Source:
   [the idm-ring simulation](../finding/idm-ring-table-i-simulation.yml). In the model, the
-  speed depends on density and on the vehicle length. [inference] A cellular automaton
+  speed depends on density, on the vehicle length and on how many jams the ring holds.
+  [inference] A cellular automaton
   gave a third value, about 12.75 km/h, but only because its stopped-car braking
   probability was chosen to give it. [verified] Source:
   [Knospe et al. 2000](../../catalog/knospe-2000-brake-light-ca.md) p. 4; see the

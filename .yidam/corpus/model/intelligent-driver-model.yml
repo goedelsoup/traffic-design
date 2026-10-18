@@ -10,9 +10,11 @@ description: |
   [Treiber, Hennecke and Helbing](../../catalog/treiber-hennecke-helbing-2000.md).
   On a ring it reproduces the instability Sugiyama et al. observed: homogeneous traffic is
   "unstable for intermediate densities", and jams travel upstream at about 15 km/h.
-  [verified] Run on Sugiyama's 230 m ring with the Table I parameters unchanged, it forms a
-  wave that moves upstream at 11–14 km/h. But the cars average about 8 km/h, not 30, none
-  stops, and the wave is slower than the ring's roughly 20 km/h. [verified] Source:
+  [verified] Run on Sugiyama's 230 m ring with the Table I parameters unchanged, it forms
+  jams that move upstream at 10–14 km/h. But the cars average about 7 km/h, not 30, and the
+  jams are slower than the ring's roughly 20 km/h. [verified] Whether any car stops depends
+  on the random draw of the start. Over 50 draws with 22 cars, 26 settled into one jam with
+  eight cars stopped and 24 into two jams with none stopped. [verified] Source:
   [the idm-ring simulation](../finding/idm-ring-table-i-simulation.yml). So the freeway
   calibration reproduces the ring qualitatively and not quantitatively. [inference]
   The same calculator then ran 180 parameter sets on the ring, with v0 of 50, 60 or 120 km/h,
@@ -26,6 +28,8 @@ description: |
   For example, v0 50 km/h, T 0.6 s, a 1.5 m/s², b 3.0 m/s² and s0 1 m gave a uniform speed of
   25.6 km/h, a fastest car at 39.0 km/h, up to five cars stopped and a wave at 22.4 km/h.
   With 23 cars the wave moved at the same speed in every passing set, as on the real ring.
+  The first passing set in grid order, with a of 1.0 m/s² and b of 2.0 m/s², gave one jam
+  with seven cars stopped in all 50 draws of the start.
   [verified] Source: the refit block of `.yidam/computed/idm-ring.yml`.
   So, refitted, the model reproduces all three quantities. Doing so needs a time headway
   about a third of the freeway value and half the jam distance, as the shorter-T guess
