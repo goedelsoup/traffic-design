@@ -1,0 +1,55 @@
+id: parameter-class
+summary: Model parameters become a 22nd class, parameter — one node per published value, linked parameter-of to its model and cited to the source that states it
+context: |
+  traffic-design is one of six sibling corpora meant to drive a city-builder engine. An engine
+  runs a model with numbers. Every one of the 24 model nodes holds those numbers as prose in
+  `formulation`. The idm-ring decision already met this: its script carries the Table I values
+  as constants because parsing the prose would be a second parser. It named the move to
+  structured parameters as a schema change for the elector, and did not make it. The siblings
+  were each advised to give `model` structured parameters at genesis, and this corpus still
+  owed the same.
+
+  The class contract has no list or object type. Two probes were run in a throwaway worktree:
+  - A coined property type, holding a list of parameter records, passes lint. But nothing
+    inside it is checked, and a claim tag nested in it is reported as
+    `claim-property-undeclared` and counted by nothing.
+  - One flat property per symbol (`v0`, `T`, ...) would make `model` declare the union of
+    every model's symbols, and the same letter means different things in different models.
+decision: |
+  Add a class `parameter`, a generically dependent continuant like `model`.
+  - Properties: `symbol` (required), `parameter_set`, `value`, `lower`, `upper`, `spread`,
+    `unit` (required), `distribution` (required: point, normal, uniform, swept,
+    observed-range), `basis` (required: fitted, chosen, standard, derived) and `standing`
+    (claim).
+  - Edges, all out: parameter-of → model, estimated-by → finding, expresses → human-factor.
+    Each node also cites the catalog entry that states its value.
+
+  The unit is a property, not a class-level `unit:`, because one class holds seconds, metres
+  and dimensionless coefficients. `finding` already pairs `effect_value` with `effect_unit`
+  for the same reason.
+
+  Backfill in this phase: one node per numeric value stated in each model's formulation, or in
+  a calibration paragraph of its description, with each value tagged as its source sentence
+  is tagged. The node is named <model>-<symbol>, plus the set when a model has several.
+  Not extracted:
+  - integration steps and solver settings, except a cellular automaton's cell and step,
+    which define its units;
+  - models whose formulation states no value (Gazis, Herman and Maradudin) or only bounds
+    (the bicycle power model's acceleration limits are extracted, its regression is not);
+  - the IDM ring refit. It passed seven sets, not one, and the result sits in
+    `.yidam/computed/`, which is not a value any source states.
+
+  `model.ont.yml` is unchanged. Its parameterized-by → human-factor edge keeps its meaning,
+  and a parameter's expresses → human-factor edge is the finer statement of the same thing.
+rationale: |
+  A class, rather than a coined type, is the only form the gate reads. Each value is
+  lint-checked as a number, each standing is counted, and a query reaches a value as
+  `model <-parameter-of- parameter`. `yidam export sqlite` then yields one row per value,
+  which is the engine pack's input. The cost is about 120 small nodes. They are a
+  transcription: the model's `formulation` stays the prose of record, and a parameter node
+  that disagrees with it is a defect in the node.
+
+  `distribution` and `basis` are closed sets because the engine needs to branch on them.
+  Drawing per agent from a normal distribution, using a fixed value, and treating a swept
+  range as unconstrained are different code paths. A manual's default and a fit to one city
+  carry different weight. Five and four values cover every case the 24 models present.
