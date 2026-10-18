@@ -1,0 +1,41 @@
+id: idm-ring-draws
+summary: The idm-ring calculator repeats its runs over 50 draws of the initial perturbation, run for 7200 s, and fits the wave to whichever Fourier mode carries the jams
+context: |
+  The finding on the Table I ring run rested on one draw of the ±0.1 m initial displacement,
+  seed 1, over 1200 s. city-engine reimplemented the model and, replaying the same draws,
+  matched the calculator. Over other seeds it found the outcome split into two states, one with
+  no car stopped and one with eight. Engine output is not evidence here, so the question was
+  opened on the finding and put to this repository's own calculator.
+
+  A scratch sweep of the calculator over seeds 1–50 showed the split too, and showed two
+  further things:
+  - At 1200 s some draws had not settled. They sat between the two states, with one to seven
+    cars stopped, and by 7200 s every 22-car draw had reached one state or the other.
+  - In the state with no car stopped, the ring holds two evenly spaced jams. Their pattern lives
+    in the second Fourier mode of speed, and the first mode decays to a residue. The wave
+    estimator fitted the first mode's phase. Once the residue was gone the phase jumped by about
+    1.5 rad a sample, and every 23-car draw at 7200 s reported +422.8 km/h. That is the same
+    +423 km/h that the idm-ring decision put down to tracking the slowest car.
+decision: |
+  Extend the idm-ring calculator, and keep its Table I and refit runs as they were:
+  - The wave speed is fitted to the phase of the Fourier mode, of modes 1 to 3, with the
+    largest mean amplitude over the final window, divided by the mode number. Every run
+    reports that number as `jams`. This replaces the first-mode rule in the idm-ring decision.
+  - A draws block repeats the Table I run with 22 and with 23 cars over seeds 1–50 for 7200 s.
+    It also repeats the first fitting refit set with 22 cars over the same seeds for the
+    refit's 1200 s. Draws are grouped by jams and by the most cars stopped, with the range of
+    each figure in each group.
+  - Three signals join the model's: the number of 22-car draws, how many end with a car
+    stopped, and how many end with one jam.
+  The seed-1, 1200 s figures stay as the Table I run. They are one draw, and the finding says
+  which state that draw is in.
+rationale: |
+  - **The dominant mode, not the first.** k evenly spaced jams put their weight in mode k.
+    Fitting a fixed mode measures a pattern the ring may no longer hold. Modes above 3 were not
+    needed: no draw in the sweep put most of its weight there.
+  - **7200 s.** It is long enough for every 22-car draw to settle, which 1200 s was not. The
+    refit set does not need it, because all 50 of its draws gave the same figures at 1200 s.
+  - **50 seeds.** That resolves a share near one half to within about ±0.14 at two standard
+    errors, enough to say whether the state with stopped cars is rare or common. A finer share
+    would describe the perturbation's random generator more than the model.
+  - **Cost.** The step's run time rises from about one minute to about four.

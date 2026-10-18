@@ -63,6 +63,14 @@ REFIT_BANDS = {
     "wave_speed_kmh": (-23.0, -17.0),
 }
 STOPPED = 1 / 3.6    # a car below 1 km/h counts as stopped, m/s
+MODES = (1, 2, 3)    # Fourier modes of speed around the ring tracked for the wave; k jams give mode k
+
+# Draws, outside the Table I run: the same runs repeated over many draws of the ±PERTURBATION m
+# displacement, run longer so that each settles. The Table I set is run with 22 and 23 cars; the
+# first fitting refit set (in grid order) with 22 cars, for DURATION. The seeds and the
+# long duration are choices of this calculator.
+DRAW_SEEDS = range(1, 51)
+DRAW_DURATION = 7200.0
 
 
 def equilibrium_speed(gap, v0, t, s0, delta):
@@ -76,17 +84,17 @@ def equilibrium_speed(gap, v0, t, s0, delta):
     return lo
 
 
-def simulate(cars, length, perturbation, params=None):
+def simulate(cars, length, perturbation, params=None, seed=SEED, duration=DURATION):
     V0, T, A, B, S0 = params or (globals()["V0"], globals()["T"], globals()["A"], globals()["B"], globals()["S0"])
     spacing = RING / cars
     v_eq = equilibrium_speed(spacing - length, V0, T, S0, DELTA)
-    rng = random.Random(SEED)
+    rng = random.Random(seed)
     x = [i * spacing + rng.uniform(-perturbation, perturbation) for i in range(cars)]
     v = [v_eq] * cars
     root_ab = 2 * math.sqrt(A * B)
     every = round(SAMPLE / DT)
-    samples = []  # (t, mean, sd, min, first-mode phase, max, cars stopped)
-    for k in range(1, round(DURATION / DT) + 1):
+    samples = []  # (t, mean, sd, min, Fourier modes of speed, max, cars stopped)
+    for k in range(1, round(duration / DT) + 1):
         acc = []
         for i in range(cars):
             j = (i + 1) % cars
@@ -104,34 +112,41 @@ def simulate(cars, length, perturbation, params=None):
         if k % every == 0:
             mean = sum(v) / cars
             sd = math.sqrt(sum((u - mean) ** 2 for u in v) / cars)
-            mode = sum(v[i] * cmath.exp(-2j * math.pi * x[i] / RING) for i in range(cars))
-            samples.append((k * DT, mean, sd, min(v), cmath.phase(mode), max(v),
+            modes = [sum(v[i] * cmath.exp(-2j * math.pi * m * x[i] / RING) for i in range(cars))
+                     for m in MODES]
+            samples.append((k * DT, mean, sd, min(v), modes, max(v),
                             sum(u < STOPPED for u in v)))
     return v_eq, samples
 
 
-def wave_speed(samples):
-    """Ground-frame speed of the first Fourier mode of speed around the ring, m/s.
+def wave_speed(samples, duration=DURATION):
+    """Ground-frame speed of the jam pattern, m/s, and the number of jams.
 
-    Negative is upstream, against the direction of travel. Tracking the slowest car instead
-    jumps between cars that tie for slowest; the mode's phase does not.
+    The pattern is the Fourier mode of speed around the ring with the largest mean amplitude
+    over the final window: k jams spaced evenly put their weight in mode k, and once they do,
+    the phase of mode 1 tracks only a decaying residue. Negative is upstream, against the
+    direction of travel. Tracking the slowest car instead jumps between cars that tie for
+    slowest; the mode's phase does not.
     """
-    tail = [s for s in samples if s[0] > DURATION - FIT_WINDOW]
-    phase = [tail[0][4]]
+    tail = [s for s in samples if s[0] > duration - FIT_WINDOW]
+    n = max(range(len(MODES)), key=lambda i: sum(abs(s[4][i]) for s in tail))
+    k = MODES[n]
+    phase = [cmath.phase(tail[0][4][n])]
     for prev, cur in zip(tail, tail[1:]):
-        step = (cur[4] - prev[4] + math.pi) % (2 * math.pi) - math.pi
+        step = (cmath.phase(cur[4][n]) - cmath.phase(prev[4][n]) + math.pi) % (2 * math.pi) - math.pi
         phase.append(phase[-1] + step)
     ts = [s[0] for s in tail]
     mt, mp = sum(ts) / len(ts), sum(phase) / len(phase)
     slope = sum((t - mt) * (p - mp) for t, p in zip(ts, phase)) / sum((t - mt) ** 2 for t in ts)
-    return -slope * RING / (2 * math.pi)
+    return -slope * RING / (2 * math.pi * k), k
 
 
-def run(cars, length, perturbation, params=None):
-    v_eq, samples = simulate(cars, length, perturbation, params)
-    tail = [s for s in samples if s[0] > DURATION - FIT_WINDOW]
+def run(cars, length, perturbation, params=None, seed=SEED, duration=DURATION):
+    v_eq, samples = simulate(cars, length, perturbation, params, seed, duration)
+    tail = [s for s in samples if s[0] > duration - FIT_WINDOW]
     onset = next((s[0] for s in samples if s[3] < 0.5 * v_eq), None)
     kmh = lambda ms: round(ms * 3.6, 1)
+    wave, jams = wave_speed(samples, duration)
     return {
         "cars": cars,
         "vehicle_length_m": length,
@@ -141,7 +156,8 @@ def run(cars, length, perturbation, params=None):
         "mean_speed_kmh": kmh(sum(s[1] for s in tail) / len(tail)),
         "speed_sd_kmh": kmh(sum(s[2] for s in tail) / len(tail)),
         "min_speed_kmh": kmh(min(s[3] for s in tail)),
-        "wave_speed_kmh": kmh(wave_speed(samples)),
+        "wave_speed_kmh": kmh(wave),
+        "jams": jams,
         "max_speed_kmh": kmh(max(s[5] for s in tail)),
         "stopped_max": max(s[6] for s in tail),
     }
@@ -159,6 +175,31 @@ def refit():
                                                       p["b_ms2"], p["s0_m"])))
                for p, r, fits in rows if fits]
     return rows, fitting
+
+
+def draws(cars, params=None, duration=DRAW_DURATION):
+    """One run per seed; the runs grouped by jams and by the most cars stopped in the final window."""
+    rows = [run(cars, LENGTH, PERTURBATION, params, seed, duration) for seed in DRAW_SEEDS]
+    groups = {}
+    for row in rows:
+        groups.setdefault((row["jams"], row["stopped_max"]), []).append(row)
+    return rows, dict(sorted(groups.items()))
+
+
+def draw_lines(label, cars, params, duration, groups):
+    lines = [f"  - run: {label}", f"    cars: {cars}", f"    duration_s: {duration:g}"]
+    if params:
+        lines.append("    params: " + ", ".join(f"{k}: {fmt(v)}" for k, v in params.items()).join("{}"))
+    lines.append("    states:")
+    for (jams, stopped), rows in groups.items():
+        lines.append(f"      - jams: {jams}")
+        lines.append(f"        stopped_max: {stopped}")
+        lines.append(f"        draws: {len(rows)}")
+        for key in ("mean_speed_kmh", "speed_sd_kmh", "min_speed_kmh", "max_speed_kmh",
+                    "wave_speed_kmh", "onset_s"):
+            values = [r[key] for r in rows if r[key] is not None]
+            lines.append(f"        {key}: [{min(values)}, {max(values)}]" if values else f"        {key}: null")
+    return lines
 
 
 def require_nodes():
@@ -184,6 +225,16 @@ def main():
     primary = table_i[0]
     refit_rows, fitting = refit()
     unstable = [r for _, r, _ in refit_rows if r["speed_sd_kmh"] > 1.0]
+    draw_runs = [("table-i", n, None, DRAW_DURATION) for n in CARS]
+    if fitting:
+        draw_runs.append(("refit-first-fitting", 22, fitting[0][0], DURATION))
+    draw_results = []
+    for label, n, p, duration in draw_runs:
+        params = p and (p["v0_kmh"] / 3.6, p["t_s"], p["a_ms2"], p["b_ms2"], p["s0_m"])
+        draw_results.append((label, n, p, duration, draws(n, params, duration)))
+    table_i_22 = draw_results[0][4][0]
+    stopping_22 = sum(r["stopped_max"] > 0 for r in table_i_22)
+    one_jam_22 = sum(r["jams"] == 1 for r in table_i_22)
 
     lines = [
         "format_version: 1",
@@ -196,8 +247,9 @@ def main():
         "    Each car starts at the model's uniform equilibrium speed for the ring's spacing, displaced",
         f"    by up to ±{PERTURBATION} m (seed {SEED}). Ballistic update, step {DT} s, for {DURATION:g} s.",
         f"    Over the final {FIT_WINDOW:g} s: mean speed, the mean across samples of the speed standard",
-        "    deviation across cars, the lowest speed of any car, and the ground-frame speed of the",
-        "    first Fourier mode of speed around the ring (negative is upstream). Onset is the first",
+        "    deviation across cars, the lowest speed of any car, and the ground-frame speed of the jam",
+        f"    pattern (negative is upstream): the Fourier mode of speed around the ring, of modes {list(MODES)},",
+        "    with the largest mean amplitude, whose number is reported as jams. Onset is the first",
         "    sample in which any car is below half the equilibrium speed; it depends on the",
         "    perturbation, which the source does not give.",
         "signals:",
@@ -207,6 +259,9 @@ def main():
                 "min_speed_kmh", "wave_speed_kmh"):
         lines.append(f"    idm_ring_{key}: {fmt(primary[key])}")
     lines.append(f"    idm_ring_refit_sets_fitting: {len(fitting)}")
+    lines.append(f"    idm_ring_draws: {len(table_i_22)}")
+    lines.append(f"    idm_ring_draws_with_stopped_cars: {stopping_22}")
+    lines.append(f"    idm_ring_draws_with_one_jam: {one_jam_22}")
     for label, rows in (("table_i_runs", table_i), ("sensitivity_runs", sensitivity)):
         lines.append(f"{label}:")
         for row in rows:
@@ -239,9 +294,22 @@ def main():
         lines.append("    - params: " + ", ".join(f"{k}: {fmt(v)}" for k, v in params.items()).join("{}"))
         lines.extend(f"      {k}: {fmt(row[k])}" for k in (
             "equilibrium_speed_kmh", "mean_speed_kmh", "speed_sd_kmh", "max_speed_kmh",
-            "stopped_max", "wave_speed_kmh"))
+            "stopped_max", "wave_speed_kmh", "jams"))
         lines.append(f"      wave_speed_kmh_23_cars: {fmt(row23['wave_speed_kmh'])}")
         lines.append(f"      stopped_max_23_cars: {fmt(row23['stopped_max'])}")
+
+    lines += [
+        "draws:",
+        "  rule: |",
+        f"    Each run repeated over seeds {DRAW_SEEDS.start}–{DRAW_SEEDS.stop - 1} of the ±{PERTURBATION} m initial displacement,",
+        f"    all else as above. The Table I runs last {DRAW_DURATION:g} s so that each draw settles; the",
+        f"    refit set lasts {DURATION:g} s, as in the refit. Draws are grouped by jams and stopped_max, and each figure",
+        "    is the range over the draws in the group, each draw's figure taken over its own final",
+        "    window as above.",
+        "  runs:",
+    ]
+    for label, n, p, duration, (_, groups) in draw_results:
+        lines += draw_lines(label, n, p, duration, groups)
 
     out = os.path.join(os.environ["YIDAM_OUT"], ".yidam", "computed")
     os.makedirs(out, exist_ok=True)
