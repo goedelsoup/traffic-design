@@ -1,0 +1,28 @@
+id: ngsim-arterial-wave-spread
+summary: The ngsim-arterial step splits the spread of the Lankershim start-wave speeds into the part each queue's own fit leaves uncertain and the part that differs between queues, and asks how much of the latter trucks, turns and approach account for
+context: |
+  The [start wave](ngsim-arterial-start-wave.yml) read from 115 Lankershim queues runs at
+  18.7–32.6 km/h from the 10th to the 90th percentile. The stop-and-go wave node leaves open
+  whether that spread is the drivers or the queues' trucks, turns and signal timing. Each speed
+  is a slope fitted to four or more points, so part of the spread is the fit's own error, and
+  queues of four vehicles spread more than queues of seven.
+decision: |
+  - **Fit error.** Each queue's wave speed carries the standard error of its least-squares
+    slope. The spread between queues is the variance of the speeds less the mean squared
+    standard error, reported as a standard deviation with a 95% bootstrap interval over
+    queues (2,000 resamples, fixed seed), with the share of the observed variance it is.
+  - **Composition.** The same split for the queues whose every vehicle is a car going
+    through, and the wave-speed quantiles of the queues holding a truck or bus and of those
+    holding a turning vehicle.
+  - **Approach.** The share of the variance of wave speed between the six approaches' means
+    (η², one-way).
+  - **Not read.** Signal timing: the data hold no phases.
+  - **Reads.** The signals go to finding/lankershim-queue-start-wave.
+rationale: |
+  - **A spread that is partly noise.** A slope through four points that each carry the
+    position smoothing and the 0.5 m/s threshold will vary even if every queue's true wave were
+    the same. Subtracting the mean squared standard error is the standard method-of-moments
+    split, and it leaves what differs between queues.
+  - **Composition and place first.** Trucks start slower and turners may wait on a gap, and
+    approaches differ in grade and geometry. If the spread survives in through-car queues and
+    within approaches, what is left is nearer the drivers.
