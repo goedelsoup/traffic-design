@@ -1,0 +1,33 @@
+id: ngsim-arterial-reaction-time
+summary: The ngsim-arterial step profiles the pooled IDM fit over an explicit reaction delay, with and without temporal anticipation, and over a negative reaction time that reads the leader ahead, refitting the other parameters at each point and also holding them as Kesting and Treiber did
+context: |
+  The car-following node now asks how large a delay real drivers keep after anticipation. The
+  reaction-delay ring finding shows that the IDM fitted to Lankershim jams Sugiyama's ring from
+  a delay of 0.35 s, but that fit had no delay in the model. Kesting and Treiber (2008) added an
+  explicit delay to IDM fits of three Stuttgart radar records and found it never lowered the
+  error; they held the other parameters at their delay-free optimum, and suggested testing a
+  negative reaction time. The Lankershim segments hold 2,015 followers with their recorded
+  leaders, so the same test can be run with the other parameters refitted.
+decision: |
+  - **Delay.** As in the idm-ring step: the follower's gap, own speed and approach rate are read
+    τ late, interpolated linearly between 0.1 s steps (Treiber, Kesting and Helbing 2006, Eq. 2),
+    with the recorded state standing in before the segment starts.
+  - **Temporal anticipation.** As their Eqs. 9–11: the delayed gap is extrapolated at the delayed
+    approach rate, s − τΔv, and the own speed at the delayed acceleration, v + τv̇.
+  - **Leader read ahead.** A negative reaction time θ: the leader's position and speed are read
+    θ later than now, from the record (linear between samples, at its last speed past the end),
+    with the follower's own state current.
+  - **Grid.** Delay alone and with anticipation at τ of 0.4, 0.8 and 1.2 s; leader ahead at θ of
+    0.2, 0.4, 0.6 and 0.8 s. At each point v0, T, s0, a and b are refitted over all segments
+    (Nelder–Mead, 100 iterations from the pooled best), and the error with them held at the
+    pooled best is reported beside it, as in Kesting and Treiber's Figure 4.
+  - **Reads.** A new finding, finding/idm-reaction-time-arterial-fit, carries the signals.
+rationale: |
+  - **Refitted, not only held.** A delay can be absorbed by shorter T or larger a and b; holding
+    them, as Kesting and Treiber did, cannot tell an unidentified delay from an absent one. Both
+    are reported so the two protocols can be compared.
+  - **Both signs.** Their suggestion of a negative time is the direct test of whether the
+    followers act on where the leader is going rather than where it was.
+  - **Three delays.** A scratch profile at 0.2 s steps rose without a dip from 0 to 1.2 s, so
+    three points carry its shape at a quarter of the run time; each refit costs about two
+    minutes.
