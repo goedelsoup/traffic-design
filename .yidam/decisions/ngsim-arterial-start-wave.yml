@@ -1,0 +1,37 @@
+id: ngsim-arterial-start-wave
+summary: The ngsim-arterial step reads the start wave that runs back through each Lankershim queue as it moves off, relates its speed queue by queue to the queue's discharge headway, and releases a standing queue in the IDM under the corpus's three parameter sets to compare
+context: |
+  The stop-and-go wave node holds that the IDM's upstream wave speed varies with the driver
+  parameters, 11.7–26.4 km/h across the ring refits, and leaves open whether real drivers'
+  wave speed varies the same way. When a queue at a signal moves off, the start of motion
+  runs back through it as a wave against the traffic, and the queue discharge already read
+  from the crossing fixture holds, for each queued car, where it stood and when it moved off.
+  The same queues give each its own discharge headway, so speed and driving can be compared
+  queue by queue without a second source.
+decision: |
+  - **The wave.** For each queue of at least four vehicles, of any class, read under
+    [the queue discharge rules](ngsim-arterial-queue-discharge.yml), the start wave's speed is
+    the least-squares slope of each vehicle's standing distance before the line on the time
+    it moved off. Its quantiles are reported, with the medians of the spacing between
+    consecutive standing fronts and of the delay between their moving off.
+  - **Across queues.** For queues whose leading run of through cars reaches the fourth
+    position, the Pearson correlation between wave speed and the queue's mean headway from
+    the fourth position on, and between wave speed and its mean start delay, each with a 95%
+    bootstrap interval over queues (2,000 resamples, fixed seed).
+  - **The model.** Fifteen cars of the queued cars' median length stand s0 apart behind a
+    line and are released together with no obstacle ahead, under the Lankershim pooled fit,
+    Table I and the ring refit (δ = 4, 0.01 s steps). Moving off is reaching 0.5 m/s, as in
+    the data. Reported: the wave speed as spacing over the mean start delay from the third car
+    on, the start delays of the first cars, and the mean rear-crossing headway from the
+    fourth car on.
+  - **Reads.** A new finding, finding/lankershim-queue-start-wave, carries the signals.
+rationale: |
+  - **The front of a standing queue.** A queue at a red is a jam whose upstream end grows,
+    and on the green its downstream front runs back through it. Its speed is what the corpus's
+    15 and 20 km/h describe for moving jams on freeways, measured on a city street instead.
+  - **Queue by queue.** The ring refits vary the drivers and get different waves. Real queues
+    differ in who is in them, so if the speed follows how a queue's drivers drive, it should
+    follow the same queue's discharge headway.
+  - **A released queue in the model.** It is the same event as in the data, and with the
+    pooled fit it asks whether parameters fitted to following carry over to starting from a
+    queue.
