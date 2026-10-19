@@ -1,0 +1,44 @@
+id: ngsim-arterial-free-events
+summary: The ngsim-arterial fixture adds every car's whole trip with a per-sample flag for a clear road ahead, and the step compares starts and stops with no car within 60 m ahead against those behind one, and fits the IDM's free-road start and its red light as a standing obstacle
+context: |
+  The IDM model node leaves open how a red light with no car ahead changes a and b. The
+  regime profiles answered a and b for followers only: the segment fixture holds a car only
+  while it has a leader, so the first car at a stop line, stopping for the red or pulling away
+  on the green, is not in it. The Lankershim query has every car's whole trip, its `preceding`
+  vehicle and its space headway, so the first car in a lane can be read from it. Treiber &
+  Kesting's model meets a red light as a standing virtual vehicle at the stop line, and a
+  start with no one ahead is the model's free-road term alone.
+decision: |
+  - **A trip fixture.** `--fetch` also keeps, for each passenger car whose frames run unbroken,
+    its smoothed position every 0.5 s in centimetres from the trip's start, and at each kept
+    sample whether the road ahead is clear: no `preceding` vehicle, or a space headway over
+    60 m. It goes in `fixtures/ngsim-arterial/lankershim-2005/trips.json.gz`, under the same
+    NOTICE and licence. The segment fixture is unchanged.
+  - **Events.** A start runs from below 0.5 m/s to 8 m/s, as in the regime profiles. It is
+    free when the road ahead is clear from the last standing sample to 5 s after it reaches
+    8 m/s, and led otherwise. A stop runs from 8 m/s to below 0.5 m/s. It is free when the road
+    is clear from up to 10 s before the stop to 2 s after it, and led otherwise. Each event
+    reports its mean (as in the regime profiles) and its largest 0.5 s change, and the
+    difference of the free and led medians with a 95% bootstrap interval (2,000 resamples,
+    fixed seed).
+  - **Fits.** Each free start is fitted alone with the free-road IDM, v̇ = a[1 − (v/v0)^4],
+    from rest, a and v0 free, on position. The free stops are fitted together with a standing
+    obstacle s0 ahead of each car's stopping point, T and s0 at the pooled fit's 1.114 s and
+    2.983 m, from 10 s before the stop: b on the regime grid with v0 and a refitted, and again
+    with a held at 3.
+  - **Reads.** A new finding, finding/idm-red-light-start-stop, carries the signals.
+rationale: |
+  - **The first car from the same data.** Followers and first cars on the same street, the
+    same morning and the same smoothing differ only in whether someone is ahead, so their
+    difference reads what the red light, or the empty road on the green, changes.
+  - **Whole trips, not events.** Keeping the trips leaves the event rule in the step, where a
+    change to it is an `implement:` and a re-run, not a refetch. Thinned to 0.5 s they stay
+    near a megabyte.
+  - **60 m.** It is the gap beyond which the segment rule already treats a car as driving
+    freely.
+  - **Per event for starts, pooled for stops.** A free start's only parameters are a and v0,
+    and one event pins them. A stop pins only how a and b combine in √(ab), so a pooled profile
+    with a both refitted and held shows how far b alone is identified.
+  - **The obstacle at the stopping point.** The data hold no stop-line positions. Placing the
+    obstacle s0 beyond where the car came to rest makes the model stop where the driver did,
+    and leaves the fit to say how it got there.
