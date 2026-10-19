@@ -53,7 +53,8 @@ NODES = ("model/intelligent-driver-model",
          "finding/idm-red-light-start-stop",
          "finding/idm-reaction-time-arterial-fit",
          "finding/lankershim-queue-discharge",
-         "finding/lankershim-queue-start-wave")
+         "finding/lankershim-queue-start-wave",
+         "finding/lankershim-signal-cycle")
 
 # ── segmentation, applied at fetch ──────────────────────────────────────────────────────────
 # None of these comes from a source; each is a choice of this connector.
@@ -118,6 +119,10 @@ SAT_FROM = 4               # saturation headway from this queue position on, as 
 WAVE_MIN = 4               # vehicles a queue needs for its start wave to be read
 RELEASED = 15              # cars in the model's released queue
 RELEASE_DT = 0.01          # s, the released queue's integration step
+# Signal cycle: one length for all lines, read from the queue heads' move-offs.
+CYCLE_GRID = tuple(90 + 0.05 * i for i in range(401))   # s, 90-110
+CYCLE_CHECK = tuple(range(60, 151, 10))                 # s, the same statistic at other lengths
+ONSET_BAND = (0.1, 0.9)    # a line's band: these quantiles of its heads' deviation from onset
 
 
 # ── fetch ───────────────────────────────────────────────────────────────────────────────────
@@ -740,6 +745,73 @@ def released_queue(p, length):
             "headway_2": heads[0]}
 
 
+def resultant(times, c):
+    """Mean resultant length of times taken as phases of a cycle of c seconds, times its count."""
+    return math.hypot(sum(math.cos(2 * math.pi * t / c) for t in times),
+                      sum(math.sin(2 * math.pi * t / c) for t in times))
+
+
+def circular_mean(times, c):
+    """Mean phase of times in a cycle of c seconds, s."""
+    angle = math.atan2(sum(math.sin(2 * math.pi * t / c) for t in times),
+                       sum(math.cos(2 * math.pi * t / c) for t in times))
+    return (angle / (2 * math.pi) * c) % c
+
+
+def deviation(t, onset, c):
+    """Time from onset to t, wrapped to within half a cycle, s."""
+    return (t - onset + c / 2) % c - c / 2
+
+
+def signal_cycle(qs):
+    """One cycle length for all lines, the one at which the queue heads' move-off times line up
+    best on the periods' shared clock, with each line's onset phase and band, and the same fit
+    at other lengths and in each period alone. Heads are keyed by period and vehicle."""
+    origin = min(q["cars"][0]["period"] for q in qs)
+    heads = {}
+    for q in qs:
+        h = q["cars"][0]
+        heads.setdefault(q["approach"], []).append(
+            ((h["period"] - origin) / 1000 + h["stand"][1] / 100, (h["period"], h["vehicle"])))
+
+    def strength(by_line, c):
+        return sum(resultant([t for t, _ in v], c) for v in by_line.values()) / sum(map(len, by_line.values()))
+
+    def fit(by_line):
+        return max((strength(by_line, c), c) for c in CYCLE_GRID)
+    best, length = fit(heads)
+    periods = []
+    for period in sorted({k[0] for v in heads.values() for _, k in v}):
+        part = {line: [h for h in v if h[1][0] == period] for line, v in heads.items()}
+        part = {line: v for line, v in part.items() if v}
+        s, c = fit(part)
+        periods.append((period, sum(map(len, part.values())), c, s))
+    lines = {}
+    for line, v in sorted(heads.items()):
+        onset = circular_mean([t for t, _ in v], length)
+        devs = [deviation(t, onset, length) for t, _ in v]
+        lines[line] = {"onset": onset, "heads": len(v),
+                       "band": (quantile(devs, ONSET_BAND[0]), quantile(devs, ONSET_BAND[1]))}
+    return {"origin": origin, "length": length, "strength": best, "heads": heads, "lines": lines,
+            "check": [(c, strength(heads, c)) for c in CYCLE_CHECK], "periods": periods}
+
+
+def onset_reading(stop, cycle):
+    """A free stop at a line going through, against its line's onset with its own move-off left
+    out: its lane group, how long it stood, its move-off's deviation, and whether it lies in the
+    line's band."""
+    c = stop["crossing"]
+    line = (c["direction"], c["intersection"])
+    stood = (c["stand"][1] - c["stand"][0]) / 100
+    if c["lane"] not in THROUGH_LANES or line not in cycle["lines"]:
+        return {"group": "other_lane", "stood": stood, "deviation": None}
+    key = (c["period"], c["vehicle"])
+    onset = circular_mean([t for t, k in cycle["heads"][line] if k != key], cycle["length"])
+    dev = deviation((c["period"] - cycle["origin"]) / 1000 + c["stand"][1] / 100, onset, cycle["length"])
+    lo, hi = cycle["lines"][line]["band"]
+    return {"group": "on_onset" if lo <= dev <= hi else "off_onset", "stood": stood, "deviation": dev}
+
+
 def trip_events(trip):
     """A trip's starts and stops, each with its window of positions and whether the road ahead
     was clear throughout it."""
@@ -814,7 +886,7 @@ def stop_places(trips, crossings):
                     past = t["x"][ev["at"]] - t["x"][k]
                 else:
                     place = "elsewhere"
-            places[id(ev)] = {"place": place, "past": past,
+            places[id(ev)] = {"place": place, "past": past, "crossing": match,
                               "trip_end": len(t["x"]) - 1 - ev["at"] <= TRIP_END}
     return places
 
@@ -1053,6 +1125,16 @@ def main():
     queued_length = quantile([c["length_cm"] / 100 for q in qs for c in q["cars"] if c["class"] == 2], 0.5)
     released = [(name, p, released_queue(p, queued_length))
                 for name, p in (("lankershim_pooled", best), ("table_i", TABLE_I), ("ring_refit", RING_REFIT))]
+    cycle = signal_cycle(qs)
+    onsets = {id(e): onset_reading(places[id(e)], cycle) for e in at_line}
+    on_onset = [e for e in at_line if onsets[id(e)]["group"] == "on_onset"]
+    on_onset_profile = []
+    for g in GRID_B:
+        q, e = simplex(lambda q: pooled_rmse(lambda ev: red_stop(bounded(q[0], 0), bounded(q[1], 3), g,
+                                                                 best[1], best[2], ev), on_onset),
+                       [20.0, 3.0], [3.0, 0.5], ITERATIONS_STOP)
+        on_onset_profile.append((g, e, bounded(q[0], 0), bounded(q[1], 3)))
+    on_onset_best = min(on_onset_profile, key=lambda row: row[1])
 
     lines = [
         "format_version: 1",
@@ -1128,6 +1210,13 @@ def main():
         "    through or turning by the movement, before a line when further; unmatched stops after",
         "    the car's last crossing are past that line, by its movement. The red-stop profile is",
         "    refitted over the stops at a line going through, and over the rest.",
+        "    Signal cycle: one length for all six lines, the one in 90-110 s (steps of 0.05 s) at",
+        "    which the queue heads' move-off times, on the two periods' shared clock, have the",
+        "    greatest mean resultant length; each line's onset is its heads' circular mean phase,",
+        "    and its band their 10th to 90th percentile deviation from it. A free stop at a line",
+        "    going through, in lanes 1-5, is on the onset when its move-off, against its line's",
+        "    onset with its own move-off left out, lies in the band; the red-stop profile is",
+        "    refitted over those.",
         "signals:",
         f"  - node: {NODES[0]}",
         f"    ngsim_arterial_segments: {len(segs)}",
@@ -1171,6 +1260,9 @@ def main():
         f"    ngsim_arterial_red_stop_b_best_a_held: {held_best[0]}",
         f"    ngsim_arterial_free_stops_at_line_through: {len(at_line)}",
         f"    ngsim_arterial_red_stop_at_line_b_best: {min(place_profiles['at_line_through'][1], key=lambda row: row[1])[0]}",
+        f"    ngsim_arterial_free_stops_on_green_onset: {len(on_onset)}",
+        f"    ngsim_arterial_free_stops_off_green_onset: {sum(onsets[id(e)]['group'] == 'off_onset' for e in at_line)}",
+        f"    ngsim_arterial_red_stop_on_onset_b_best: {on_onset_best[0]}",
         f"  - node: {NODES[4]}",
         f"    ngsim_arterial_delay_rmse_0_4_m: {r(by[('delay', 0.4)][3], 2)}",
         f"    ngsim_arterial_delay_rmse_0_8_m: {r(by[('delay', 0.8)][3], 2)}",
@@ -1206,6 +1298,11 @@ def main():
         f"    ngsim_arterial_wave_between_queue_share: {r(spread['share'], 2)}",
         f"    ngsim_arterial_wave_through_car_between_sd_kmh: {r(spread_through['between_sd'] * 3.6, 1)}",
         f"    ngsim_arterial_wave_approach_eta2: {r(approach_share, 3)}",
+        f"  - node: {NODES[7]}",
+        f"    ngsim_arterial_cycle_heads: {sum(v['heads'] for v in cycle['lines'].values())}",
+        f"    ngsim_arterial_cycle_s: {r(cycle['length'], 2)}",
+        f"    ngsim_arterial_cycle_strength: {r(cycle['strength'], 3)}",
+        f"    ngsim_arterial_cycle_other_lengths_max_strength: {r(max(s_ for _, s_ in cycle['check'] if abs(_ - cycle['length']) > 5), 3)}",
         "pooled:",
     ]
     for (p, e), start in zip(pooled, STARTS):
@@ -1300,6 +1397,36 @@ def main():
         lines.append("    profile:")
         for g, e, v0, a in rows:
             lines.append(f"      - {{b: {g}, rmse_m: {r(e)}, v0: {r(v0)}, a: {r(a)}, sqrt_ab: {r(math.sqrt(a * g))}}}")
+
+    lines.append("signal_cycle:")
+    lines.append(f"  heads: {sum(v['heads'] for v in cycle['lines'].values())}")
+    lines.append(f"  length_s: {r(cycle['length'], 2)}")
+    lines.append(f"  strength: {r(cycle['strength'])}")
+    lines.append("  other_lengths:")
+    for c, s_ in cycle["check"]:
+        lines.append(f"    - {{length_s: {c}, strength: {r(s_)}}}")
+    lines.append("  periods:")
+    for period, n, c, s_ in cycle["periods"]:
+        lines.append(f"    - {{period: {period}, heads: {n}, length_s: {r(c, 2)}, strength: {r(s_)}}}")
+    lines.append("  lines:")
+    for (d, ii), v in cycle["lines"].items():
+        lines.append(f"    - {{direction: {d}, intersection: {ii}, heads: {v['heads']}, onset_s: {r(v['onset'], 1)}, "
+                     f"band_s: [{r(v['band'][0], 1)}, {r(v['band'][1], 1)}]}}")
+    lines.append("  free_stops_at_line_through:")
+    for name in ("on_onset", "off_onset", "other_lane"):
+        group = [onsets[id(e)] for e in at_line if onsets[id(e)]["group"] == name]
+        lines.append(f"    - group: {name}")
+        lines.append(f"      stops: {len(group)}")
+        if group:
+            lines.append(f"      stood_s_p50: {r(quantile([g['stood'] for g in group], 0.5), 1)}")
+            lines.append(f"      stood_s: [{', '.join(str(r(g['stood'], 1)) for g in sorted(group, key=lambda g: g['stood']))}]")
+        if name == "off_onset":
+            lines.append(f"      under_4s: {sum(g['stood'] < 4 for g in group)}")
+    lines.append("  red_stop_profile_on_onset:")
+    lines.append(f"    stops: {len(on_onset)}")
+    lines.append("    profile:")
+    for g, e, v0, a in on_onset_profile:
+        lines.append(f"      - {{b: {g}, rmse_m: {r(e)}, v0: {r(v0)}, a: {r(a)}, sqrt_ab: {r(math.sqrt(a * g))}}}")
 
     lines.append("queue_discharge:")
     lines.append("  lines_m:")
