@@ -22,8 +22,19 @@ description: |
   no delay in the equation at all. [verified] Source:
   [Bando et al. 2000](../../catalog/bando-2000-delay-of-vehicle-motion-ovm.md) §2. A follower
   there still lags the leader by about a second. [verified] So a lag seen between real
-  vehicles does not show that reaction time drives the instability. [inference] Reaction time
-  may still add to it, but how much it does is [open].
+  vehicles does not show that reaction time drives the instability. [inference] Delay does add
+  to it. With every stimulus read late and no anticipation, the IDM fitted to Los Angeles
+  followers holds uniform flow on Sugiyama's ring up to a delay of 0.3 s and jams from 0.35 s,
+  while no desired deceleration b from 0.5 to 8 m/s² jams it without delay. With the lower a
+  of the freeway and ring sets, b alone jams it, and delay and b trade off. [verified] Source:
+  [reaction delay on the ring](../finding/idm-reaction-delay-ring.yml), which reproduces
+  Treiber, Kesting and Helbing's 0.8 s platoon threshold. So how much each contributes depends
+  on a, and with a fitted to city drivers it is delay. [inference] Anticipating several cars
+  ahead offsets much of a reaction time, leaving stability close to the delay-free IDM's.
+  [verified] Source:
+  [Treiber, Kesting & Helbing 2006](../../catalog/treiber-kesting-helbing-2006-delays-anticipation.md).
+  That is why a delay-free model can still fit real following. [inference]
+  How much net delay real drivers keep after anticipation is [open].
   Which real driver traits set the critical density is [open]. Sugiyama's freeway critical
   density of about 25 veh/km cannot be compared with the ring densities, of 96 veh/km (22
   cars on 230 m) and 81–85 veh/km (21–22 cars on 260 m), because the rings ran at 30 km/h

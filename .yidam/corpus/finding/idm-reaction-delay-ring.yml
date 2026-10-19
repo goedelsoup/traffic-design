@@ -1,0 +1,76 @@
+class: finding
+label: In the IDM on Sugiyama's ring, over-braking alone jams the ring when a is low, but with a fitted to Los Angeles followers no b up to 8 m/s² does, while a reaction delay of 0.35 s does
+description: |
+  **The method.** This repository's idm-ring calculator reads every car's gap, speed and
+  approach rate a reaction time τ late, interpolated between steps as in
+  [Treiber, Kesting and Helbing 2006](../../catalog/treiber-kesting-helbing-2006-delays-anticipation.md)
+  Eq. 2, with none of their anticipation. The results are in the delay block of
+  `.yidam/computed/idm-ring.yml`; the method is in
+  [the decision record](../../decisions/idm-ring-reaction-delay.yml). [verified]
+  **The check.** On their 100-car platoon with their parameters, the platoon is stable for τ up
+  to 0.75 s, oscillates from 0.8 s and crashes from 1.35 s. [verified] Their stated threshold
+  is 0.8 s, so the delay reproduces it. [inference]
+  **Three parameter sets on the ring.** With 22 cars on 230 m and the Table I perturbation, a
+  run jams when its speed spread exceeds 1 km/h or a gap closes. [verified]
+  - **Table I** (a 0.73, b 1.67 m/s²) jams with no delay. With b set to 0.5 it holds until
+    τ = 0.7 s, and with b of 1.0 until 0.4 s; any b from 1.5 up jams at τ = 0. Cars first stop
+    at τ = 0.55 s. [verified]
+  - **The first refit set** (v0 50 km/h, T 0.6 s, a 1.0, b 2.0, s0 1 m) jams with no delay.
+    With b of 0.5 it holds until τ = 0.3 s, with 1.0 until 0.35 s and with 1.5 until 0.1 s;
+    any b from 2 up jams at τ = 0. From τ = 0.6 s, its own time headway, cars collide.
+    [verified]
+  - **The Lankershim fit** (v0 72 km/h, T 1.11 s, a 3.81, b 1.09, s0 2.98 m, from
+    [the arterial fit](idm-urban-arterial-fit.yml)) holds uniform flow at 8.0 km/h with no
+    spread for τ up to 0.3 s, and still does over 7,200 s with a ±1 m perturbation. It jams
+    from τ = 0.35 s, with one car stopped, and six from 0.4 s; it collides from 1.1 s. With b
+    anywhere from 0.5 to 8 m/s² and no delay it never jams; with delay it jams from 0.35 s
+    for b up to 1.09 and from 0.4 s for b of 1.5–8. [verified] On the platoon it is stable up to
+    τ = 0.45 s and collides from 1.15 s. [verified]
+  **Reading them together.** Delay and over-braking trade off when a is low: a little of
+  either jams the ring, and a lower b buys a longer tolerable delay. [inference] With the high
+  a that real urban followers fit, a larger b does not destabilise the ring at all, and slightly
+  steadies it, while about a third of a second of delay jams it. [inference] So in the model the
+  split is set by a, and with a fitted to city drivers the instability on this ring comes from
+  delay, not from over-braking. [inference]
+  That delay is well below what drivers take to react. Drivers braking at yellow onset reacted
+  after 0.92 s at the median; see
+  [the NCHRP 731 field study](nchrp-731-brake-response-deceleration.yml). [verified] With a delay
+  near 1 s the Lankershim set collides on both ring and platoon, and real drivers do not.
+  [inference] Treiber, Kesting and Helbing find that "the destabilizing effects of finite
+  reaction times can be compensated to a large extent by spatial and temporal anticipation".
+  [verified] So what destabilises is the delay left after anticipation, not the reaction time
+  itself. [inference]
+  The Lankershim fit had no delay in the model, so its parameters already absorb whatever net
+  delay those drivers had, and adding τ to them counts some of it twice. [inference] Fitting τ
+  with anticipation to the same trajectories would give the net delay directly. It has not been
+  done here. [verified]
+properties:
+  method: simulation
+  effect_value: 0.35
+  effect_unit: s, smallest reaction delay that jams 22 cars on Sugiyama's 230 m ring with the IDM parameters fitted to Lankershim followers (none jams with b from 0.5 to 8 m/s² and no delay)
+  conditions: |
+    The Intelligent Driver Model with δ 4, s1 0 and a 5 m car length; every stimulus read τ
+    late with linear interpolation and no anticipation. [verified] Ring: 22 cars on a 230 m
+    single-lane ring from the model's uniform equilibrium, each displaced by up to ±0.1 m
+    (seed 1), ballistic update with a 0.05 s step for 1200 s, τ from 0 to 1.5 s in 0.05 s steps,
+    judged over the last 300 s; b replaced by each of 0.5, 1, 1.5, 2, 3, 4, 6 and 8 m/s².
+    [verified] Platoon: 100 cars behind a lead slowing at 0.7 m/s² from 15.34 to 14.0 m/s at
+    1000 s, 0.1 s step, to 2500 s, τ from 0 to 2 s. [verified] Identical drivers, one
+    perturbation draw on the ring, and one street's fitted parameters. [verified]
+  standing: inference
+links:
+  - target: ../mechanism/car-following-instability.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../performance-measure/velocity-standard-deviation.yml
+    relationship: quantifies
+  - target: ../../catalog/treiber-kesting-helbing-2006-delays-anticipation.md
+    relationship: cites
+  - target: ../../catalog/treiber-hennecke-helbing-2000.md
+    relationship: cites
+  - target: ../../catalog/sugiyama-2008.md
+    relationship: cites
+  - target: ../../catalog/ngsim-lankershim-2005-trajectories.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
