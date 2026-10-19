@@ -38,6 +38,24 @@ UNITS = {
     "s/s": "1",
     "P/m²": "1/m^2",
     "s⁻¹": "1/s",
+    # Added with city-engine's schema at 097b804; see .yidam/decisions/engine-pack-widened-units.yml.
+    # Bare g/km is not here: it does not say per vehicle.
+    "%": "%",
+    "percent": "%",
+    "ft": "ft",
+    "mi": "mi",
+    "mile": "mi",
+    "d": "d",
+    "days": "d",
+    "yr": "yr",
+    "years": "yr",
+    "°C": "degC",
+    "µg/m3": "ug/m^3",
+    "µg/m³": "ug/m^3",
+    "dB": "dB",
+    "dB/°C": "dB/degC",
+    "g km-1 vehicle-1": "g/(veh*km)",
+    "minutes/week": "min/week",
 }
 
 # model_family → the levels the model serves.
