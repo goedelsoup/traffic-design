@@ -72,6 +72,22 @@ MODES = (1, 2, 3)    # Fourier modes of speed around the ring tracked for the wa
 DRAW_SEEDS = range(1, 51)
 DRAW_DURATION = 7200.0
 
+# Reaction delay, outside the Table I run: Treiber, Kesting and Helbing 2006
+# (catalog/treiber-kesting-helbing-2006-delays-anticipation.md) evaluate every stimulus at t − τ,
+# interpolated between steps. Their §3.1 platoon is the check: 100 cars behind a lead that holds
+# 15.34 m/s for 1000 s, then slows at 0.7 m/s² to 14.0 m/s, to 2500 s, with v0 32 m/s, T 1.5 s,
+# a 1, b 1.5, s0 2 m and a 0.1 s step; stable means |acceleration| below 2 m/s² throughout and
+# below 0.01 m/s² at the end, crashed means a gap below zero. The grids are this calculator's.
+DELAYS = tuple(round(0.05 * i, 2) for i in range(31))           # ring, 0–1.5 s
+PLATOON_DELAYS = tuple(round(0.05 * i, 2) for i in range(41))   # platoon, 0–2 s
+DELAY_B = (0.5, 1.0, 1.5, 2.0, 3.0, 4.0, 6.0, 8.0)
+PLATOON_PARAMS = (32.0, 1.5, 1.0, 1.5, 2.0)                     # v0, T, a, b, s0
+PLATOON = {"cars": 100, "v_lead": 15.34, "v_end": 14.0, "decel": 0.7, "brake_at": 1000.0,
+           "duration": 2500.0, "dt": 0.1, "end_window": 10.0}
+# The pooled IDM fit to Lankershim followers, as its rounded signals state it
+# (finding/idm-urban-arterial-fit.yml; .yidam/computed/ngsim-arterial.yml), in params order.
+LANKERSHIM = (72 / 3.6, 1.11, 3.81, 1.09, 2.98)
+
 
 def equilibrium_speed(gap, v0, t, s0, delta):
     lo, hi = 0.0, v0
@@ -84,7 +100,8 @@ def equilibrium_speed(gap, v0, t, s0, delta):
     return lo
 
 
-def simulate(cars, length, perturbation, params=None, seed=SEED, duration=DURATION):
+def simulate(cars, length, perturbation, params=None, seed=SEED, duration=DURATION, tau=0.0):
+    """With tau > 0 every car's stimuli are read tau earlier; a gap at or below zero ends the run."""
     V0, T, A, B, S0 = params or (globals()["V0"], globals()["T"], globals()["A"], globals()["B"], globals()["S0"])
     spacing = RING / cars
     v_eq = equilibrium_speed(spacing - length, V0, T, S0, DELTA)
@@ -94,13 +111,30 @@ def simulate(cars, length, perturbation, params=None, seed=SEED, duration=DURATI
     root_ab = 2 * math.sqrt(A * B)
     every = round(SAMPLE / DT)
     samples = []  # (t, mean, sd, min, Fourier modes of speed, max, cars stopped)
+    lag = int(tau / DT + 1e-9)
+    beta = tau / DT - lag
+    history = []  # (gaps, speeds, approach rates) per step, newest last
     for k in range(1, round(duration / DT) + 1):
         acc = []
-        for i in range(cars):
-            j = (i + 1) % cars
-            gap = max((x[j] - x[i]) % RING - length, 1e-3)
-            desired = S0 + max(0.0, v[i] * T + v[i] * (v[i] - v[j]) / root_ab)
-            acc.append(A * (1 - (v[i] / V0) ** DELTA - (desired / gap) ** 2))
+        if tau > 0:
+            gaps = [(x[(i + 1) % cars] - x[i]) % RING - length for i in range(cars)]
+            if min(gaps) <= 0:
+                return v_eq, samples, (k - 1) * DT
+            history.append((gaps, v[:], [v[i] - v[(i + 1) % cars] for i in range(cars)]))
+            if len(history) > lag + 2:
+                history.pop(0)
+            now = history[max(len(history) - 1 - lag, 0)]
+            before = history[max(len(history) - 2 - lag, 0)]
+            for i in range(cars):
+                gap, vi, dv = ((1 - beta) * now[q][i] + beta * before[q][i] for q in range(3))
+                desired = S0 + max(0.0, vi * T + vi * dv / root_ab)
+                acc.append(A * (1 - (vi / V0) ** DELTA - (desired / max(gap, 1e-3)) ** 2))
+        else:
+            for i in range(cars):
+                j = (i + 1) % cars
+                gap = max((x[j] - x[i]) % RING - length, 1e-3)
+                desired = S0 + max(0.0, v[i] * T + v[i] * (v[i] - v[j]) / root_ab)
+                acc.append(A * (1 - (v[i] / V0) ** DELTA - (desired / gap) ** 2))
         for i in range(cars):
             nv = v[i] + acc[i] * DT
             if nv < 0:  # stop within the step rather than reverse
@@ -116,7 +150,7 @@ def simulate(cars, length, perturbation, params=None, seed=SEED, duration=DURATI
                      for m in MODES]
             samples.append((k * DT, mean, sd, min(v), modes, max(v),
                             sum(u < STOPPED for u in v)))
-    return v_eq, samples
+    return v_eq, samples, None
 
 
 def wave_speed(samples, duration=DURATION):
@@ -142,7 +176,7 @@ def wave_speed(samples, duration=DURATION):
 
 
 def run(cars, length, perturbation, params=None, seed=SEED, duration=DURATION):
-    v_eq, samples = simulate(cars, length, perturbation, params, seed, duration)
+    v_eq, samples, _ = simulate(cars, length, perturbation, params, seed, duration)
     tail = [s for s in samples if s[0] > duration - FIT_WINDOW]
     onset = next((s[0] for s in samples if s[3] < 0.5 * v_eq), None)
     kmh = lambda ms: round(ms * 3.6, 1)
@@ -202,13 +236,83 @@ def draw_lines(label, cars, params, duration, groups):
     return lines
 
 
+def delayed(params, tau, perturbation=PERTURBATION, duration=DURATION):
+    """One 22-car ring run with delay tau; jams when it crashes or its speed spread exceeds 1 km/h."""
+    v_eq, samples, crash = simulate(22, LENGTH, perturbation, params, SEED, duration, tau)
+    if crash is not None:
+        return {"tau_s": tau, "crash_s": round(crash, 2), "jams": True}
+    tail = [s for s in samples if s[0] > duration - FIT_WINDOW]
+    sd = sum(s[2] for s in tail) / len(tail) * 3.6
+    return {"tau_s": tau, "speed_sd_kmh": round(sd, 1),
+            "min_speed_kmh": round(min(s[3] for s in tail) * 3.6, 1),
+            "max_speed_kmh": round(max(s[5] for s in tail) * 3.6, 1),
+            "stopped_max": max(s[6] for s in tail), "jams": sd > 1.0}
+
+
+def delay_threshold(params):
+    """The smallest delay on the grid at which the ring jams, or None."""
+    return next((tau for tau in DELAYS if delayed(params, tau)["jams"]), None)
+
+
+def platoon(params, tau):
+    """Treiber, Kesting and Helbing's §3.1 platoon: stable, oscillatory or crashed."""
+    v0, t, a, b, s0 = params
+    n, dt, v_lead = PLATOON["cars"], PLATOON["dt"], PLATOON["v_lead"]
+    gap_eq = (s0 + v_lead * t) / math.sqrt(1 - (v_lead / v0) ** DELTA)
+    x = [-i * (gap_eq + LENGTH) for i in range(n + 1)]
+    v = [v_lead] * (n + 1)
+    lag = int(tau / dt + 1e-9)
+    beta = tau / dt - lag
+    root_ab = 2 * math.sqrt(a * b)
+    history, peak, end = [], 0.0, 0.0
+    steps = round(PLATOON["duration"] / dt)
+    for k in range(steps):
+        now_t = k * dt
+        gaps = [x[i - 1] - x[i] - LENGTH for i in range(1, n + 1)]
+        if min(gaps) < 0:
+            return {"tau_s": tau, "regime": "crash", "crash_s": round(now_t, 1)}
+        history.append((gaps, v[1:], [v[i] - v[i - 1] for i in range(1, n + 1)]))
+        if len(history) > lag + 2:
+            history.pop(0)
+        now = history[max(len(history) - 1 - lag, 0)]
+        before = history[max(len(history) - 2 - lag, 0)]
+        acc = []
+        for i in range(n):
+            gap, vi, dv = ((1 - beta) * now[q][i] + beta * before[q][i] for q in range(3))
+            desired = s0 + max(0.0, vi * t + vi * dv / root_ab)
+            acc.append(a * (1 - (vi / v0) ** DELTA - (desired / max(gap, 1e-3)) ** 2))
+        if now_t >= PLATOON["brake_at"]:
+            v[0] = max(PLATOON["v_end"], v[0] - PLATOON["decel"] * dt)
+        x[0] += v[0] * dt
+        for i in range(n):
+            nv = max(0.0, v[i + 1] + acc[i] * dt)
+            x[i + 1] += (v[i + 1] + nv) / 2 * dt
+            v[i + 1] = nv
+        largest = max(abs(q) for q in acc)
+        peak = max(peak, largest)
+        if now_t > PLATOON["duration"] - PLATOON["end_window"]:
+            end = max(end, largest)
+    regime = "stable" if peak < 2.0 and end < 0.01 else "oscillatory"
+    return {"tau_s": tau, "regime": regime, "peak_acc": round(peak, 2)}
+
+
+def platoon_thresholds(params):
+    rows = [platoon(params, tau) for tau in PLATOON_DELAYS]
+    stable = [r["tau_s"] for r in rows if r["regime"] == "stable"]
+    first_unstable = next((r["tau_s"] for r in rows if r["regime"] != "stable"), None)
+    first_crash = next((r["tau_s"] for r in rows if r["regime"] == "crash"), None)
+    return {"stable_max_s": max(stable) if stable else None,
+            "unstable_min_s": first_unstable, "crash_min_s": first_crash}
+
+
 def require_nodes():
     graph = os.environ.get("YIDAM_GRAPH")
     if not graph:
         raise SystemExit("idm-ring: $YIDAM_GRAPH not set; the step's reads must admit the corpus nodes")
     with open(graph, encoding="utf-8") as fh:
         text = fh.read()
-    for node in ("model/intelligent-driver-model", "finding/sugiyama-2008-jam-without-bottleneck"):
+    for node in ("model/intelligent-driver-model", "finding/sugiyama-2008-jam-without-bottleneck",
+                 "finding/idm-urban-arterial-fit", "finding/idm-reaction-delay-ring"):
         if node not in text:
             raise SystemExit(f"idm-ring: {node} is not in the resolved corpus")
 
@@ -233,6 +337,23 @@ def main():
         params = p and (p["v0_kmh"] / 3.6, p["t_s"], p["a_ms2"], p["b_ms2"], p["s0_m"])
         draw_results.append((label, n, p, duration, draws(n, params, duration)))
     table_i_22 = draw_results[0][4][0]
+
+    platoon_sets = [("tkh-2006", PLATOON_PARAMS), ("lankershim-pooled", LANKERSHIM)]
+    platoon_results = [(label, platoon_thresholds(p)) for label, p in platoon_sets]
+    ring_sets = [("table-i", (V0, T, A, B, S0)), ("lankershim-pooled", LANKERSHIM)]
+    if fitting:
+        f = fitting[0][0]
+        ring_sets.insert(1, ("refit-first-fitting",
+                             (f["v0_kmh"] / 3.6, f["t_s"], f["a_ms2"], f["b_ms2"], f["s0_m"])))
+    ring_results = []
+    for label, p in ring_sets:
+        rows = [delayed(p, tau) for tau in DELAYS]
+        first = next((r["tau_s"] for r in rows if r["jams"]), None)
+        below = [r["tau_s"] for r in rows if not r["jams"] and (first is None or r["tau_s"] < first)]
+        long_check = delayed(p, max(below), SENSITIVITY_PERTURBATION, DRAW_DURATION) if below else None
+        by_b = [(b, delay_threshold(p[:3] + (b,) + p[4:])) for b in DELAY_B]
+        ring_results.append((label, p, rows, first, long_check, by_b))
+    ring_by_label = {r[0]: r for r in ring_results}
     stopping_22 = sum(r["stopped_max"] > 0 for r in table_i_22)
     one_jam_22 = sum(r["jams"] == 1 for r in table_i_22)
 
@@ -262,6 +383,19 @@ def main():
     lines.append(f"    idm_ring_draws: {len(table_i_22)}")
     lines.append(f"    idm_ring_draws_with_stopped_cars: {stopping_22}")
     lines.append(f"    idm_ring_draws_with_one_jam: {one_jam_22}")
+    tkh, lank = platoon_results[0][1], platoon_results[1][1]
+    lines.append("  - node: finding/idm-reaction-delay-ring")
+    lines.append(f"    idm_ring_delay_platoon_stable_max_s: {fmt(tkh['stable_max_s'])}")
+    lines.append(f"    idm_ring_delay_platoon_crash_min_s: {fmt(tkh['crash_min_s'])}")
+    lines.append(f"    idm_ring_delay_lankershim_platoon_stable_max_s: {fmt(lank['stable_max_s'])}")
+    for label, key in (("table-i", "table_i"), ("refit-first-fitting", "refit"),
+                       ("lankershim-pooled", "lankershim")):
+        if label in ring_by_label:
+            r = ring_by_label[label]
+            lines.append(f"    idm_ring_delay_{key}_jam_min_tau_s: {fmt(r[3])}")
+            jam_b = [b for b, t in r[5] if t == 0.0]
+            if jam_b:
+                lines.append(f"    idm_ring_delay_{key}_jam_min_b_at_zero: {fmt(min(jam_b))}")
     for label, rows in (("table_i_runs", table_i), ("sensitivity_runs", sensitivity)):
         lines.append(f"{label}:")
         for row in rows:
@@ -310,6 +444,43 @@ def main():
     ]
     for label, n, p, duration, (_, groups) in draw_results:
         lines += draw_lines(label, n, p, duration, groups)
+
+    lines += [
+        "delay:",
+        "  rule: |",
+        "    Every car's gap, speed and approach rate are read τ earlier, interpolated linearly",
+        "    between steps (Treiber, Kesting and Helbing 2006, Eq. 2); no anticipation. Platoon:",
+        f"    their §3.1 protocol, {PLATOON['cars']} cars, lead at {PLATOON['v_lead']} m/s slowing at {PLATOON['decel']} m/s² to",
+        f"    {PLATOON['v_end']} m/s from {PLATOON['brake_at']:g} s, to {PLATOON['duration']:g} s, step {PLATOON['dt']} s, cars starting at",
+        "    equilibrium; stable means |acceleration| below 2 m/s² throughout and below 0.01 m/s²",
+        f"    over the final {PLATOON['end_window']:g} s, crash a gap below zero, oscillatory anything else.",
+        f"    τ from {PLATOON_DELAYS[0]} to {PLATOON_DELAYS[-1]} s in 0.05 s steps. Ring: 22 cars, length and",
+        f"    perturbation as in the Table I run, {DURATION:g} s, τ from {DELAYS[0]} to {DELAYS[-1]} s in 0.05 s steps;",
+        "    a run jams when a gap reaches zero or its mean speed standard deviation over the final",
+        "    window exceeds 1 km/h. The τ just below the first jam is rerun for",
+        f"    {DRAW_DURATION:g} s with a ±{SENSITIVITY_PERTURBATION} m perturbation. by_b replaces b and reports the first",
+        "    jamming τ (null when none on the grid). The Lankershim set is the pooled fit's rounded",
+        "    signals.",
+        "  platoon:",
+    ]
+    for (label, result), (_, p) in zip(platoon_results, platoon_sets):
+        lines.append(f"    - set: {label}")
+        lines.append("      params: " + ", ".join(f"{k}: {fmt(v)}" for k, v in zip(
+            ("v0_kmh", "t_s", "a_ms2", "b_ms2", "s0_m"), (round(p[0] * 3.6, 1),) + p[1:])).join("{}"))
+        lines.extend(f"      {k}: {fmt(v)}" for k, v in result.items())
+    lines.append("  ring:")
+    for label, p, rows, first, long_check, by_b in ring_results:
+        lines.append(f"    - set: {label}")
+        lines.append("      params: " + ", ".join(f"{k}: {fmt(v)}" for k, v in zip(
+            ("v0_kmh", "t_s", "a_ms2", "b_ms2", "s0_m"), (round(p[0] * 3.6, 1),) + p[1:])).join("{}"))
+        lines.append(f"      equilibrium_speed_kmh: {round(equilibrium_speed(RING / 22 - LENGTH, p[0], p[1], p[4], DELTA) * 3.6, 1)}")
+        lines.append(f"      jam_min_tau_s: {fmt(first)}")
+        if long_check:
+            lines.append("      long_check: " + ", ".join(f"{k}: {fmt(v)}" for k, v in long_check.items()).join("{}"))
+        lines.append("      by_b: " + ", ".join(f"{fmt(b)}: {fmt(t)}" for b, t in by_b).join("{}"))
+        lines.append("      runs:")
+        for r in rows:
+            lines.append("        - " + ", ".join(f"{k}: {fmt(v)}" for k, v in r.items()).join("{}"))
 
     out = os.path.join(os.environ["YIDAM_OUT"], ".yidam", "computed")
     os.makedirs(out, exist_ok=True)
