@@ -25,6 +25,15 @@ signals:
     idm_ring_draws: 50
     idm_ring_draws_with_stopped_cars: 26
     idm_ring_draws_with_one_jam: 26
+  - node: finding/idm-reaction-delay-ring
+    idm_ring_delay_platoon_stable_max_s: 0.75
+    idm_ring_delay_platoon_crash_min_s: 1.35
+    idm_ring_delay_lankershim_platoon_stable_max_s: 0.45
+    idm_ring_delay_table_i_jam_min_tau_s: 0.0
+    idm_ring_delay_table_i_jam_min_b_at_zero: 1.5
+    idm_ring_delay_refit_jam_min_tau_s: 0.0
+    idm_ring_delay_refit_jam_min_b_at_zero: 2.0
+    idm_ring_delay_lankershim_jam_min_tau_s: 0.35
 table_i_runs:
   - cars: 22
     vehicle_length_m: 5.0
@@ -283,3 +292,142 @@ draws:
         max_speed_kmh: [37.2, 37.2]
         wave_speed_kmh: [-17.5, -17.5]
         onset_s: [334.0, 517.5]
+delay:
+  rule: |
+    Every car's gap, speed and approach rate are read τ earlier, interpolated linearly
+    between steps (Treiber, Kesting and Helbing 2006, Eq. 2); no anticipation. Platoon:
+    their §3.1 protocol, 100 cars, lead at 15.34 m/s slowing at 0.7 m/s² to
+    14.0 m/s from 1000 s, to 2500 s, step 0.1 s, cars starting at
+    equilibrium; stable means |acceleration| below 2 m/s² throughout and below 0.01 m/s²
+    over the final 10 s, crash a gap below zero, oscillatory anything else.
+    τ from 0.0 to 2.0 s in 0.05 s steps. Ring: 22 cars, length and
+    perturbation as in the Table I run, 1200 s, τ from 0.0 to 1.5 s in 0.05 s steps;
+    a run jams when a gap reaches zero or its mean speed standard deviation over the final
+    window exceeds 1 km/h. The τ just below the first jam is rerun for
+    7200 s with a ±1.0 m perturbation. by_b replaces b and reports the first
+    jamming τ (null when none on the grid). The Lankershim set is the pooled fit's rounded
+    signals.
+  platoon:
+    - set: tkh-2006
+      params: {v0_kmh: 115.2, t_s: 1.5, a_ms2: 1.0, b_ms2: 1.5, s0_m: 2.0}
+      stable_max_s: 0.75
+      unstable_min_s: 0.8
+      crash_min_s: 1.35
+    - set: lankershim-pooled
+      params: {v0_kmh: 72.0, t_s: 1.11, a_ms2: 3.81, b_ms2: 1.09, s0_m: 2.98}
+      stable_max_s: 0.45
+      unstable_min_s: 0.5
+      crash_min_s: 1.15
+  ring:
+    - set: table-i
+      params: {v0_kmh: 120.0, t_s: 1.6, a_ms2: 0.73, b_ms2: 1.67, s0_m: 2.0}
+      equilibrium_speed_kmh: 7.8
+      jam_min_tau_s: 0.0
+      by_b: {0.5: 0.7, 1.0: 0.4, 1.5: 0.0, 2.0: 0.0, 3.0: 0.0, 4.0: 0.0, 6.0: 0.0, 8.0: 0.0}
+      runs:
+        - {tau_s: 0.0, speed_sd_kmh: 3.7, min_speed_kmh: 2.1, max_speed_kmh: 12.9, stopped_max: 0, jams: True}
+        - {tau_s: 0.05, speed_sd_kmh: 3.8, min_speed_kmh: 2.0, max_speed_kmh: 12.9, stopped_max: 0, jams: True}
+        - {tau_s: 0.1, speed_sd_kmh: 3.8, min_speed_kmh: 1.9, max_speed_kmh: 13.0, stopped_max: 0, jams: True}
+        - {tau_s: 0.15, speed_sd_kmh: 3.9, min_speed_kmh: 1.8, max_speed_kmh: 13.1, stopped_max: 0, jams: True}
+        - {tau_s: 0.2, speed_sd_kmh: 4.0, min_speed_kmh: 1.8, max_speed_kmh: 13.3, stopped_max: 0, jams: True}
+        - {tau_s: 0.25, speed_sd_kmh: 4.0, min_speed_kmh: 1.7, max_speed_kmh: 13.4, stopped_max: 0, jams: True}
+        - {tau_s: 0.3, speed_sd_kmh: 4.0, min_speed_kmh: 1.8, max_speed_kmh: 13.6, stopped_max: 0, jams: True}
+        - {tau_s: 0.35, speed_sd_kmh: 4.0, min_speed_kmh: 1.8, max_speed_kmh: 13.7, stopped_max: 0, jams: True}
+        - {tau_s: 0.4, speed_sd_kmh: 4.1, min_speed_kmh: 1.9, max_speed_kmh: 14.9, stopped_max: 0, jams: True}
+        - {tau_s: 0.45, speed_sd_kmh: 4.2, min_speed_kmh: 1.8, max_speed_kmh: 16.1, stopped_max: 0, jams: True}
+        - {tau_s: 0.5, speed_sd_kmh: 4.0, min_speed_kmh: 2.0, max_speed_kmh: 13.8, stopped_max: 0, jams: True}
+        - {tau_s: 0.55, speed_sd_kmh: 6.3, min_speed_kmh: 0.0, max_speed_kmh: 19.5, stopped_max: 7, jams: True}
+        - {tau_s: 0.6, speed_sd_kmh: 6.9, min_speed_kmh: 0.0, max_speed_kmh: 21.2, stopped_max: 7, jams: True}
+        - {tau_s: 0.65, speed_sd_kmh: 3.5, min_speed_kmh: 0.0, max_speed_kmh: 10.6, stopped_max: 4, jams: True}
+        - {tau_s: 0.7, speed_sd_kmh: 3.5, min_speed_kmh: 0.0, max_speed_kmh: 10.9, stopped_max: 4, jams: True}
+        - {tau_s: 0.75, speed_sd_kmh: 3.4, min_speed_kmh: 0.0, max_speed_kmh: 11.0, stopped_max: 5, jams: True}
+        - {tau_s: 0.8, speed_sd_kmh: 3.5, min_speed_kmh: 0.0, max_speed_kmh: 10.5, stopped_max: 4, jams: True}
+        - {tau_s: 0.85, speed_sd_kmh: 3.6, min_speed_kmh: 0.0, max_speed_kmh: 10.8, stopped_max: 5, jams: True}
+        - {tau_s: 0.9, speed_sd_kmh: 3.5, min_speed_kmh: 0.0, max_speed_kmh: 10.2, stopped_max: 6, jams: True}
+        - {tau_s: 0.95, speed_sd_kmh: 3.4, min_speed_kmh: 0.0, max_speed_kmh: 9.7, stopped_max: 5, jams: True}
+        - {tau_s: 1.0, speed_sd_kmh: 3.5, min_speed_kmh: 0.0, max_speed_kmh: 9.9, stopped_max: 5, jams: True}
+        - {tau_s: 1.05, speed_sd_kmh: 3.6, min_speed_kmh: 0.0, max_speed_kmh: 10.2, stopped_max: 6, jams: True}
+        - {tau_s: 1.1, speed_sd_kmh: 3.7, min_speed_kmh: 0.0, max_speed_kmh: 10.4, stopped_max: 7, jams: True}
+        - {tau_s: 1.15, speed_sd_kmh: 3.9, min_speed_kmh: 0.0, max_speed_kmh: 10.6, stopped_max: 8, jams: True}
+        - {tau_s: 1.2, speed_sd_kmh: 4.0, min_speed_kmh: 0.0, max_speed_kmh: 10.9, stopped_max: 8, jams: True}
+        - {tau_s: 1.25, speed_sd_kmh: 3.8, min_speed_kmh: 0.0, max_speed_kmh: 10.4, stopped_max: 9, jams: True}
+        - {tau_s: 1.3, speed_sd_kmh: 3.9, min_speed_kmh: 0.0, max_speed_kmh: 10.7, stopped_max: 9, jams: True}
+        - {tau_s: 1.35, speed_sd_kmh: 4.0, min_speed_kmh: 0.0, max_speed_kmh: 11.0, stopped_max: 9, jams: True}
+        - {tau_s: 1.4, speed_sd_kmh: 4.1, min_speed_kmh: 0.0, max_speed_kmh: 11.3, stopped_max: 10, jams: True}
+        - {tau_s: 1.45, speed_sd_kmh: 4.2, min_speed_kmh: 0.0, max_speed_kmh: 11.6, stopped_max: 11, jams: True}
+        - {tau_s: 1.5, speed_sd_kmh: 4.3, min_speed_kmh: 0.0, max_speed_kmh: 11.7, stopped_max: 11, jams: True}
+    - set: refit-first-fitting
+      params: {v0_kmh: 50.0, t_s: 0.6, a_ms2: 1.0, b_ms2: 2.0, s0_m: 1.0}
+      equilibrium_speed_kmh: 25.6
+      jam_min_tau_s: 0.0
+      by_b: {0.5: 0.3, 1.0: 0.35, 1.5: 0.1, 2.0: 0.0, 3.0: 0.0, 4.0: 0.0, 6.0: 0.0, 8.0: 0.0}
+      runs:
+        - {tau_s: 0.0, speed_sd_kmh: 13.5, min_speed_kmh: 0.0, max_speed_kmh: 37.2, stopped_max: 7, jams: True}
+        - {tau_s: 0.05, speed_sd_kmh: 13.5, min_speed_kmh: 0.0, max_speed_kmh: 37.5, stopped_max: 8, jams: True}
+        - {tau_s: 0.1, speed_sd_kmh: 13.6, min_speed_kmh: 0.0, max_speed_kmh: 37.7, stopped_max: 8, jams: True}
+        - {tau_s: 0.15, speed_sd_kmh: 13.6, min_speed_kmh: 0.0, max_speed_kmh: 38.0, stopped_max: 8, jams: True}
+        - {tau_s: 0.2, speed_sd_kmh: 13.7, min_speed_kmh: 0.0, max_speed_kmh: 38.2, stopped_max: 8, jams: True}
+        - {tau_s: 0.25, speed_sd_kmh: 13.7, min_speed_kmh: 0.0, max_speed_kmh: 38.4, stopped_max: 9, jams: True}
+        - {tau_s: 0.3, speed_sd_kmh: 8.7, min_speed_kmh: 0.0, max_speed_kmh: 29.3, stopped_max: 2, jams: True}
+        - {tau_s: 0.35, speed_sd_kmh: 12.7, min_speed_kmh: 0.0, max_speed_kmh: 39.2, stopped_max: 9, jams: True}
+        - {tau_s: 0.4, speed_sd_kmh: 7.5, min_speed_kmh: 0.0, max_speed_kmh: 24.2, stopped_max: 2, jams: True}
+        - {tau_s: 0.45, speed_sd_kmh: 12.6, min_speed_kmh: 0.0, max_speed_kmh: 40.2, stopped_max: 12, jams: True}
+        - {tau_s: 0.5, speed_sd_kmh: 12.1, min_speed_kmh: 0.0, max_speed_kmh: 40.1, stopped_max: 12, jams: True}
+        - {tau_s: 0.55, speed_sd_kmh: 11.4, min_speed_kmh: 0.0, max_speed_kmh: 39.6, stopped_max: 11, jams: True}
+        - {tau_s: 0.6, crash_s: 21.5, jams: True}
+        - {tau_s: 0.65, crash_s: 18.1, jams: True}
+        - {tau_s: 0.7, crash_s: 16.0, jams: True}
+        - {tau_s: 0.75, crash_s: 14.05, jams: True}
+        - {tau_s: 0.8, crash_s: 13.05, jams: True}
+        - {tau_s: 0.85, crash_s: 12.15, jams: True}
+        - {tau_s: 0.9, crash_s: 12.3, jams: True}
+        - {tau_s: 0.95, crash_s: 11.25, jams: True}
+        - {tau_s: 1.0, crash_s: 11.4, jams: True}
+        - {tau_s: 1.05, crash_s: 10.5, jams: True}
+        - {tau_s: 1.1, crash_s: 10.45, jams: True}
+        - {tau_s: 1.15, crash_s: 10.6, jams: True}
+        - {tau_s: 1.2, crash_s: 10.55, jams: True}
+        - {tau_s: 1.25, crash_s: 9.9, jams: True}
+        - {tau_s: 1.3, crash_s: 9.85, jams: True}
+        - {tau_s: 1.35, crash_s: 9.85, jams: True}
+        - {tau_s: 1.4, crash_s: 9.95, jams: True}
+        - {tau_s: 1.45, crash_s: 10.0, jams: True}
+        - {tau_s: 1.5, crash_s: 9.95, jams: True}
+    - set: lankershim-pooled
+      params: {v0_kmh: 72.0, t_s: 1.11, a_ms2: 3.81, b_ms2: 1.09, s0_m: 2.98}
+      equilibrium_speed_kmh: 8.0
+      jam_min_tau_s: 0.35
+      long_check: {tau_s: 0.3, speed_sd_kmh: 0.0, min_speed_kmh: 8.0, max_speed_kmh: 8.0, stopped_max: 0, jams: False}
+      by_b: {0.5: 0.35, 1.0: 0.35, 1.5: 0.4, 2.0: 0.4, 3.0: 0.4, 4.0: 0.4, 6.0: 0.4, 8.0: 0.4}
+      runs:
+        - {tau_s: 0.0, speed_sd_kmh: 0.0, min_speed_kmh: 8.0, max_speed_kmh: 8.0, stopped_max: 0, jams: False}
+        - {tau_s: 0.05, speed_sd_kmh: 0.0, min_speed_kmh: 8.0, max_speed_kmh: 8.0, stopped_max: 0, jams: False}
+        - {tau_s: 0.1, speed_sd_kmh: 0.0, min_speed_kmh: 8.0, max_speed_kmh: 8.0, stopped_max: 0, jams: False}
+        - {tau_s: 0.15, speed_sd_kmh: 0.0, min_speed_kmh: 8.0, max_speed_kmh: 8.0, stopped_max: 0, jams: False}
+        - {tau_s: 0.2, speed_sd_kmh: 0.0, min_speed_kmh: 8.0, max_speed_kmh: 8.0, stopped_max: 0, jams: False}
+        - {tau_s: 0.25, speed_sd_kmh: 0.0, min_speed_kmh: 8.0, max_speed_kmh: 8.0, stopped_max: 0, jams: False}
+        - {tau_s: 0.3, speed_sd_kmh: 0.0, min_speed_kmh: 8.0, max_speed_kmh: 8.0, stopped_max: 0, jams: False}
+        - {tau_s: 0.35, speed_sd_kmh: 2.4, min_speed_kmh: 0.0, max_speed_kmh: 10.8, stopped_max: 1, jams: True}
+        - {tau_s: 0.4, speed_sd_kmh: 4.0, min_speed_kmh: 0.0, max_speed_kmh: 11.3, stopped_max: 6, jams: True}
+        - {tau_s: 0.45, speed_sd_kmh: 4.3, min_speed_kmh: 0.0, max_speed_kmh: 12.2, stopped_max: 6, jams: True}
+        - {tau_s: 0.5, speed_sd_kmh: 4.7, min_speed_kmh: 0.0, max_speed_kmh: 13.1, stopped_max: 6, jams: True}
+        - {tau_s: 0.55, speed_sd_kmh: 4.9, min_speed_kmh: 0.0, max_speed_kmh: 15.1, stopped_max: 7, jams: True}
+        - {tau_s: 0.6, speed_sd_kmh: 4.9, min_speed_kmh: 0.0, max_speed_kmh: 13.3, stopped_max: 7, jams: True}
+        - {tau_s: 0.65, speed_sd_kmh: 4.5, min_speed_kmh: 0.0, max_speed_kmh: 13.4, stopped_max: 11, jams: True}
+        - {tau_s: 0.7, speed_sd_kmh: 4.9, min_speed_kmh: 0.0, max_speed_kmh: 14.3, stopped_max: 11, jams: True}
+        - {tau_s: 0.75, speed_sd_kmh: 5.9, min_speed_kmh: 0.0, max_speed_kmh: 15.7, stopped_max: 9, jams: True}
+        - {tau_s: 0.8, speed_sd_kmh: 6.8, min_speed_kmh: 0.0, max_speed_kmh: 18.4, stopped_max: 13, jams: True}
+        - {tau_s: 0.85, speed_sd_kmh: 7.1, min_speed_kmh: 0.0, max_speed_kmh: 19.3, stopped_max: 13, jams: True}
+        - {tau_s: 0.9, speed_sd_kmh: 7.4, min_speed_kmh: 0.0, max_speed_kmh: 20.3, stopped_max: 13, jams: True}
+        - {tau_s: 0.95, speed_sd_kmh: 7.8, min_speed_kmh: 0.0, max_speed_kmh: 21.4, stopped_max: 13, jams: True}
+        - {tau_s: 1.0, speed_sd_kmh: 8.2, min_speed_kmh: 0.0, max_speed_kmh: 22.5, stopped_max: 13, jams: True}
+        - {tau_s: 1.05, speed_sd_kmh: 8.5, min_speed_kmh: 0.0, max_speed_kmh: 23.6, stopped_max: 14, jams: True}
+        - {tau_s: 1.1, crash_s: 8.05, jams: True}
+        - {tau_s: 1.15, crash_s: 6.45, jams: True}
+        - {tau_s: 1.2, crash_s: 6.5, jams: True}
+        - {tau_s: 1.25, crash_s: 6.6, jams: True}
+        - {tau_s: 1.3, crash_s: 6.75, jams: True}
+        - {tau_s: 1.35, crash_s: 6.9, jams: True}
+        - {tau_s: 1.4, crash_s: 7.05, jams: True}
+        - {tau_s: 1.45, crash_s: 7.15, jams: True}
+        - {tau_s: 1.5, crash_s: 5.3, jams: True}

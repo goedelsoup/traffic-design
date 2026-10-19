@@ -5,10 +5,10 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/clearance-interval.py
-input_state: a23a5ee718fcd0b1877ffb125236fa89a2ef3a117ee1d4f3f577805bbec24803
+input_state: 60a22079477de035159ddc2cf13d49fb91d113c3c9e2b0dd5ebf7043bac54c37
 input:
-  commit: 73218cc354890f389cc6acc310ccd66340fa2d5b
-  manifest_sha256: 98e347f6b8a3d5295f0be76653579b09d64775d18b9ed425baae95d853d3eee2
+  commit: 0af1c9d58d88e203a9930a887a3761ddf88c2858
+  manifest_sha256: 2b620fe7de78123e49f58b1a3bb87208589bf0c98bd4582af8b2c7f910b331d9
   config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
   reads:
   - .yidam/capabilities/clearance-interval.py
@@ -22,7 +22,7 @@ input:
   - path: .yidam/capabilities/clearance-interval.py
     sha256: 8f2fa52a4b526ba17a4b727e95f5e39d4eaab54f9699e7350e6fc569e1841df5
   - path: .yidam/corpus/design-parameter/yellow-change-interval.yml
-    sha256: ac7a56167e0987b063dad1dbacf17c0cd3a42b9a84eee1d7e02630e04c766f5e
+    sha256: 3ac3b1a0cad5913acd2e155d9aca088b1218861d6017bf3438da226747f5fd23
   - path: .yidam/corpus/design-standard/mutcd-2009-yellow-change-interval.yml
     sha256: 60774c75e21923d3bbb92ea6f4b22ca4c166714146a724652d9004c95d7c1c75
   - path: .yidam/corpus/finding/nchrp-731-brake-response-deceleration.yml
@@ -33,7 +33,7 @@ input:
     sha256: 943166a2e0c08126b71b798988eec3e0c7105df89fa0274eac99c11d7606eec6
   - path: .yidam/corpus/vehicle-type/passenger-car.yml
     sha256: 4f55733e44d57cc7b276871ae994239240943deab1e2caac580cb15cca97752b
-  resolved_graph_sha256: 31bbebd7e225480362a4c3bb789c14413c28254ae6b806d9fe6ab8b08cb637b7
+  resolved_graph_sha256: ce586298007b66f00ebceb02efedec54ecf47f8ba3b650524cd3426ba5f57aa7
 writes:
 - .yidam/computed/clearance-interval.yml
 outputs:

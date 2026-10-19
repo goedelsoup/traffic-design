@@ -120,7 +120,7 @@ verb   = "compute"
 [capability.idm-ring]
 kind   = "calculator"
 run    = ["python3", ".yidam/capabilities/idm-ring.py"]
-reads  = [".yidam/capabilities/idm-ring.py", ".yidam/corpus/model/intelligent-driver-model.yml", ".yidam/corpus/finding/sugiyama-2008-jam-without-bottleneck.yml"]
+reads  = [".yidam/capabilities/idm-ring.py", ".yidam/corpus/model/intelligent-driver-model.yml", ".yidam/corpus/finding/sugiyama-2008-jam-without-bottleneck.yml", ".yidam/corpus/finding/idm-urban-arterial-fit.yml", ".yidam/corpus/finding/idm-reaction-delay-ring.yml"]
 writes = [".yidam/computed/idm-ring.yml"]
 verb   = "compute"
 

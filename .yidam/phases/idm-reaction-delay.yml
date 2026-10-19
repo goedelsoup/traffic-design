@@ -1,0 +1,9 @@
+format_version: 1
+phase: idm-reaction-delay
+type: Investigation
+input:
+  commit: 85ef8bf38ef4e4fb93debfdca8fe17f530f8d419
+  manifest_sha256: 98e347f6b8a3d5295f0be76653579b09d64775d18b9ed425baae95d853d3eee2
+  config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
+  kuten: inquiry
+  kuten_revision: 2

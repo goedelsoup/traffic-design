@@ -5,10 +5,10 @@ verb: extract
 run:
 - python3
 - .yidam/capabilities/cmf-clearinghouse.py
-input_state: 91a01b6f2364dbd0113c67385398191edbab0963ef9bf2fd8daf9c09bfd2bbc9
+input_state: 57d4b954dc6fa2f673c3d3d43975847f4178f9531732036e49469487be978bff
 input:
-  commit: 93bb07642b9e3a26cd54de8577bbcab785875989
-  manifest_sha256: 98e347f6b8a3d5295f0be76653579b09d64775d18b9ed425baae95d853d3eee2
+  commit: e0fbf5711915d6da04a25e16a16f8c2a7ca682d4
+  manifest_sha256: 2b620fe7de78123e49f58b1a3bb87208589bf0c98bd4582af8b2c7f910b331d9
   config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
   reads:
   - .yidam/capabilities/cmf-clearinghouse.py

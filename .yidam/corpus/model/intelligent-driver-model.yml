@@ -131,6 +131,9 @@ links:
   - target: ../finding/idm-red-light-start-stop.yml
     relationship: validated-by
     claim_tag: inference
+  - target: ../finding/idm-reaction-delay-ring.yml
+    relationship: validated-by
+    claim_tag: inference
   - target: ../../catalog/treiber-hennecke-helbing-2000.md
     relationship: cites
   - target: ../../catalog/kesting-treiber-helbing-2007-mobil.md

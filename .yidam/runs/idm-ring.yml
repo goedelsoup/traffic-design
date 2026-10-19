@@ -5,25 +5,31 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/idm-ring.py
-input_state: 0cf6d3c8a381ad55f2514180c9da70f48e04a978aacbda70d1db694fab75f340
+input_state: d84e907cbb82c113f9058027e94e023f981906e72e23d6c1f032703779be4086
 input:
-  commit: cac1beba5dc14e2af4349de4d12c17b5ca5ae9bd
-  manifest_sha256: 98e347f6b8a3d5295f0be76653579b09d64775d18b9ed425baae95d853d3eee2
+  commit: 04e2f24a0c7328a5e5fb083f3d2734fb05342a0b
+  manifest_sha256: 2b620fe7de78123e49f58b1a3bb87208589bf0c98bd4582af8b2c7f910b331d9
   config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
   reads:
   - .yidam/capabilities/idm-ring.py
   - .yidam/corpus/model/intelligent-driver-model.yml
   - .yidam/corpus/finding/sugiyama-2008-jam-without-bottleneck.yml
+  - .yidam/corpus/finding/idm-urban-arterial-fit.yml
+  - .yidam/corpus/finding/idm-reaction-delay-ring.yml
   files:
   - path: .yidam/capabilities/idm-ring.py
-    sha256: ed56289e0f5d75ccf8a0eaf0e975c1ee358de7cf48bb1f0181bd3335db83f242
+    sha256: 004356b1f3bda736ff1ce09f12486688113bde8cb378ca5a8202315e83dba5c4
+  - path: .yidam/corpus/finding/idm-reaction-delay-ring.yml
+    sha256: ae8afe3a82288cd05ac58c809b94d8881e2fc30e4bb8cb4d614c3b0def688b2a
+  - path: .yidam/corpus/finding/idm-urban-arterial-fit.yml
+    sha256: 604470098db61f668b667d5ec6b4484e9c5f1d365c81dcaf2b832f76b78f2583
   - path: .yidam/corpus/finding/sugiyama-2008-jam-without-bottleneck.yml
     sha256: 901318d19a5abaeae0f08db42d6968ab6b5bcfe0edb9a15f369cc6f7c5e5bc92
   - path: .yidam/corpus/model/intelligent-driver-model.yml
-    sha256: a116f6878f7d05cecaacf13662449a7a9bfe23838d550a85bc8af915bfae0720
-  resolved_graph_sha256: af3fb9debda4cf1a40ab6565259a1075077ce214a9d2c49d042665253f7bc8e7
+    sha256: 8ee104916d0603bdf2ee5f83acdef6481b98b8ccff3741f870491799ee8e183c
+  resolved_graph_sha256: 0c1f3e9c177266de092d7ec939183fad0cd92db7f9114a86ddaa1bdb3f6eddaa
 writes:
 - .yidam/computed/idm-ring.yml
 outputs:
 - path: .yidam/computed/idm-ring.yml
-  sha256: 0351ee3cfe4aecb831ad019c2ba8f18af88126497522c6e43fe1fcd815176695
+  sha256: b6c653b64eead235fcc61daee1019bcba192e87aa5dc2f76c1f893be9ebf2841

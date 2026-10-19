@@ -1,0 +1,37 @@
+id: idm-ring-reaction-delay
+summary: The idm-ring step adds an explicit reaction delay to the IDM, reproduces Treiber, Kesting and Helbing's platoon threshold, and finds on Sugiyama's ring the smallest delay that jams the Table I set, the first fitting refit set and the Lankershim pooled fit, at their own b and across a grid of b
+context: |
+  The car-following node leaves open how much of the instability that makes stop-and-go waves
+  comes from the delay in perceiving and reacting, and how much from over-braking. The IDM has
+  no reaction time; in it, instability comes from the parameters alone, and the node notes it
+  grows with b. Treiber, Kesting and Helbing (2006) add a reaction time by evaluating every
+  stimulus at t − τ, and report the delay at which a 100-car IDM platoon stops being stable,
+  for one parameter set. The corpus holds three IDM sets that bear on the ring: Table I, which
+  jams on it at 7.8 km/h; the refit sets, which reproduce Sugiyama's jam; and the pooled fit
+  to Lankershim followers, which was fitted to real urban following with no delay in the model.
+decision: |
+  - **Delay in the step.** `simulate` takes a delay τ. Every car's gap, speed and approach rate
+    are read τ earlier, interpolated linearly between steps as in their Eq. 2. A run with any
+    gap at or below zero stops and reports when; at τ = 0 nothing changes.
+  - **Platoon check.** Their §3.1 platoon, 100 cars, their parameters and lead manoeuvre,
+    ∆t = 0.1 s, is run at τ from 0 to 2 s in 0.05 s steps and classed by their criteria as
+    stable, oscillatory or crashed, with the Lankershim set run the same way beside it.
+  - **Ring.** The Table I set, the first fitting refit set and the Lankershim pooled fit (v0
+    72 km/h, T 1.11 s, a 3.81, b 1.09, s0 2.98 m, from finding/idm-urban-arterial-fit) are run
+    with 22 cars and the Table I perturbation at τ from 0 to 1.5 s in 0.05 s steps. A run jams
+    when it crashes or its mean speed standard deviation over the final window exceeds
+    1 km/h, as in the refit. The smallest jamming τ is reported, and again with b replaced by
+    each of 0.5, 1, 1.5, 2, 3, 4, 6 and 8 m/s². The τ just below each set's threshold is rerun
+    for 7,200 s with a 1 m perturbation.
+  - **Reads.** A new finding, finding/idm-reaction-delay-ring, carries the signals; the step
+    reads it and finding/idm-urban-arterial-fit.
+rationale: |
+  - **Delay against b, on one ring.** The question asks for a split. Holding the ring, the
+    density and the perturbation fixed and moving only τ and b shows, for each parameter set,
+    whether delay alone, b alone or only both make it jam.
+  - **Their protocol first.** Reproducing their 0.8 s threshold checks the delay before it is
+    used on sets the paper did not run.
+  - **No anticipation.** Their spatial and temporal anticipation is left out. It is what offsets
+    delay in their account, so a delay-only model gives the upper bound of what delay does.
+  - **The Lankershim set as carried values.** The pooled fit's rounded signals are copied with
+    their source named, as Table I is, rather than read from another step's output.
