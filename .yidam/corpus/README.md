@@ -24,7 +24,7 @@ Sorted by: kind, then alphabetically.
 -->
 | Instance | Class | Label | Links out | Claims | Edges | Lines |
 |---|---|---|---|---|---|---|
-| [car-following.yml](behavior/car-following.yml) | behavior | Car following | 7 | 5v / 4i / 1o | 0v / 1i / 0o | 44 |
+| [car-following.yml](behavior/car-following.yml) | behavior | Car following | 7 | 6v / 5i / 1o | 0v / 1i / 0o | 50 |
 | [child-school-route-choice.yml](behavior/child-school-route-choice.yml) | behavior | Child school route choice | 5 | 6v / 5i / 1o | 0v / 1i / 0o | 38 |
 | [crossing-location-choice.yml](behavior/crossing-location-choice.yml) | behavior | Crossing-location choice | 11 | 7v / 8i / 1o | 2v / 1i / 0o | 68 |
 | [crowd-spacing.yml](behavior/crowd-spacing.yml) | behavior | Interpersonal spacing in crowds | 8 | 5v / 3i / 0o | — | 41 |
@@ -251,7 +251,8 @@ Sorted by: kind, then alphabetically.
 | [hu-2023-front-end-height-fatality.yml](finding/hu-2023-front-end-height-fatality.yml) | finding | Hu, Monfort and Cicchino — tall front ends raise pedestrian fatality risk by about 45% | 4 | 3v / 2i / 0o | — | 35 |
 | [huang-cynecki-raised-crosswalk-speed.yml](finding/huang-cynecki-raised-crosswalk-speed.yml) | finding | Huang and Cynecki — vehicles are slower at raised crosswalks than at matched control sites | 5 | 3v / 1i / 0o | 0v / 1i / 0o | 35 |
 | [huang-cynecki-raised-crosswalk-yielding.yml](finding/huang-cynecki-raised-crosswalk-yielding.yml) | finding | Huang and Cynecki — a raised crosswalk alone did not raise yielding | 4 | 4v / 1i / 0o | 0v / 1i / 0o | 31 |
-| [idm-reaction-delay-ring.yml](finding/idm-reaction-delay-ring.yml) | finding | In the IDM on Sugiyama's ring, over-braking alone jams the ring when a is low, but with a fitted to Los Angeles followers no b up to 8 m/s² does, while a reaction delay of 0.35 s does | 7 | 14v / 7i / 0o | 0v / 1i / 0o | 76 |
+| [idm-reaction-delay-ring.yml](finding/idm-reaction-delay-ring.yml) | finding | In the IDM on Sugiyama's ring, over-braking alone jams the ring when a is low, but with a fitted to Los Angeles followers no b up to 8 m/s² does, while a reaction delay of 0.35 s does | 7 | 14v / 8i / 0o | 0v / 1i / 0o | 78 |
+| [idm-reaction-time-arterial-fit.yml](finding/idm-reaction-time-arterial-fit.yml) | finding | On a signalized Los Angeles arterial, adding a reaction delay to the IDM only worsens its fit to followers, and reading the leader about 0.4 s ahead fits slightly better than reading it now | 5 | 15v / 5i / 0o | — | 65 |
 | [idm-red-light-start-stop.yml](finding/idm-red-light-start-stop.yml) | finding | On a signalized Los Angeles arterial, cars with no one ahead start and stop slightly harder than cars behind one, and the IDM's free-road start takes a near 1.9 m/s² | 3 | 14v / 5i / 0o | — | 63 |
 | [idm-ring-table-i-simulation.yml](finding/idm-ring-table-i-simulation.yml) | finding | The IDM with Table I freeway parameters on Sugiyama's 230 m ring forms jams moving upstream at 10–14 km/h, but at about 7 km/h, and whether cars stop depends on the starting draw | 5 | 8v / 7i / 0o | 0v / 1i / 0o | 70 |
 | [idm-urban-acceleration-braking.yml](finding/idm-urban-acceleration-braking.yml) | finding | On a signalized Los Angeles arterial, the IDM fits starts best with a near 3 m/s² and stops behind a queue with b near 1.5 m/s², while drivers' mean starts and stops run near 1.5 | 3 | 9v / 6i / 0o | — | 54 |
@@ -419,7 +420,7 @@ Sorted by: kind, then alphabetically.
 | [turn-across-crosswalk.yml](maneuver/turn-across-crosswalk.yml) | maneuver | Turn across a crosswalk | 5 | 2v / 4i / 1o | — | 34 |
 | [u-turn.yml](maneuver/u-turn.yml) | maneuver | U-turn | 8 | 15v / 13i / 2o | 2v / 2i / 0o | 77 |
 | [advance-yield-line-clears-sightline.yml](mechanism/advance-yield-line-clears-sightline.yml) | mechanism | An advance yield line moves the yielding car back so it does not hide the pedestrian | 7 | 10v / 7i / 2o | 0v / 2i / 0o | 68 |
-| [car-following-instability.yml](mechanism/car-following-instability.yml) | mechanism | Above a critical density, car following amplifies small speed fluctuations into a jam | 8 | 7v / 7i / 2o | 0v / 1i / 0o | 67 |
+| [car-following-instability.yml](mechanism/car-following-instability.yml) | mechanism | Above a critical density, car following amplifies small speed fluctuations into a jam | 10 | 8v / 7i / 2o | 0v / 1i / 0o | 76 |
 | [conflicting-flow-limits-entry-capacity.yml](mechanism/conflicting-flow-limits-entry-capacity.yml) | mechanism | Circulating flow limits roundabout entry capacity | 8 | 10v / 3i / 0o | — | 59 |
 | [corner-radius-turning-speed.yml](mechanism/corner-radius-turning-speed.yml) | mechanism | Corner radius bounds turning speed | 6 | 3v / 3i / 2o | — | 42 |
 | [darkness-detection-delay.yml](mechanism/darkness-detection-delay.yml) | mechanism | Darkness delays detection of pedestrians | 7 | 6v / 6i / 1o | — | 52 |
@@ -453,7 +454,7 @@ Sorted by: kind, then alphabetically.
 | [generalized-centrifugal-force-model.yml](model/generalized-centrifugal-force-model.yml) | model | Generalized centrifugal force model | 8 | 11v / 3i / 1o | 2v / 3i / 0o | 74 |
 | [hcm-2010-roundabout-entry-capacity.yml](model/hcm-2010-roundabout-entry-capacity.yml) | model | HCM 2010 roundabout entry capacity, delay and queue | 8 | 14v / 8i / 1o | — | 83 |
 | [hcm-pedestrian-critical-gap.yml](model/hcm-pedestrian-critical-gap.yml) | model | HCM pedestrian critical gap at an unsignalized crossing | 5 | 4v / 3i / 0o | 0v / 1i / 0o | 35 |
-| [intelligent-driver-model.yml](model/intelligent-driver-model.yml) | model | Intelligent Driver Model (IDM) | 18 | 31v / 10i / 1o | 0v / 5i / 0o | 158 |
+| [intelligent-driver-model.yml](model/intelligent-driver-model.yml) | model | Intelligent Driver Model (IDM) | 19 | 33v / 11i / 1o | 0v / 6i / 0o | 169 |
 | [intend-wait-cross-pedestrian-model.yml](model/intend-wait-cross-pedestrian-model.yml) | model | Intend-Wait-Cross pedestrian crossing model | 8 | 15v / 5i / 1o | 5v / 1i / 0o | 80 |
 | [mobil-lane-changing.yml](model/mobil-lane-changing.yml) | model | MOBIL lane-changing model | 4 | 9v / 3i / 1o | 1v / 0i / 0o | 52 |
 | [nist-tn-1839-stair-exit-flow-correlation.yml](model/nist-tn-1839-stair-exit-flow-correlation.yml) | model | NIST TN 1839 stair exit-flow correlation | 4 | 8v / 2i / 0o | 0v / 1i / 0o | 35 |
