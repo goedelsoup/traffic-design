@@ -90,7 +90,7 @@ description: |
   [reaction delay on the ring](../finding/idm-reaction-delay-ring.yml). So the delay-free form
   stands for drivers whose anticipation covers their reaction time. [inference] Starting
   from a standstill, it does not cover it. Released as a standing queue, the pooled
-  Lankershim fit moves each car off 0.7–0.85 s after the one ahead and discharges at 1.66 s,
+  Lankershim fit moves each car off 0.7–0.84 s after the one ahead and discharges at 1.66 s,
   where those drivers took a median 1.05 s and kept 2.09 s. [verified] Source:
   [the Lankershim start wave](../finding/lankershim-queue-start-wave.yml). So a set fitted
   to following discharges a signal queue about a fifth too fast. [inference]
