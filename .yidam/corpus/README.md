@@ -261,6 +261,7 @@ Sorted by: kind, then alphabetically.
 | [jacobsen-2003-safety-in-numbers.yml](finding/jacobsen-2003-safety-in-numbers.yml) | finding | Jacobsen 2003 — risk per walker or cyclist falls as walking and cycling increase | 3 | 3v / 1i / 0o | 0v / 0i / 1o | 26 |
 | [johansson-2007-social-force-trajectory-fit.yml](finding/johansson-2007-social-force-trajectory-fit.yml) | finding | Johansson et al. 2007 — social force parameters fitted to video trajectories are poorly identified | 5 | 9v / 3i / 0o | 0v / 1i / 0o | 48 |
 | [kraemer-benton-2015-wheelchair-pedestrian-mortality.yml](finding/kraemer-benton-2015-wheelchair-pedestrian-mortality.yml) | finding | US wheelchair users died in pedestrian crashes at about a third above the population rate, 2006–2012 | 4 | 10v / 4i / 0o | — | 44 |
+| [lankershim-queue-discharge.yml](finding/lankershim-queue-discharge.yml) | finding | On a signalized Los Angeles arterial in 2005, queued through cars left the stop line at Kentucky's pace, about 1,720 an hour of green, not at the 1,900 later US sites averaged | 6 | 12v / 6i / 0o | — | 68 |
 | [lusk-2011-montreal-cycle-track-injury.yml](finding/lusk-2011-montreal-cycle-track-injury.yml) | finding | Lusk et al. 2011 — six two-way Montreal cycle tracks had 28% fewer injuries per cyclist than parallel streets, but the gain sat on the two tracks whose streets were safer anyway | 5 | 6v / 3i / 0o | 0v / 1i / 0o | 48 |
 | [mfs-visibility-width-speed-correlation.yml](finding/mfs-visibility-width-speed-correlation.yml) | finding | Manual for Streets — visibility and carriageway width correlate with speed | 6 | 12v / 7i / 0o | 0v / 0i / 1o | 71 |
 | [nchrp-1043-awsc-to-roundabout-cmf.yml](finding/nchrp-1043-awsc-to-roundabout-cmf.yml) | finding | Converting an all-way stop-controlled intersection to a roundabout shows no crash reduction | 8 | 7v / 4i / 1o | 0v / 3i / 0o | 54 |
@@ -325,7 +326,7 @@ Sorted by: kind, then alphabetically.
 | [platoon-dispersion.yml](flow-phenomenon/platoon-dispersion.yml) | flow-phenomenon | Platoon dispersion between signals | 6 | 8v / 4i / 2o | 0v / 3i / 0o | 48 |
 | [platoon-oscillation-growth.yml](flow-phenomenon/platoon-oscillation-growth.yml) | flow-phenomenon | Growth of speed oscillations along a platoon | 8 | 10v / 7i / 1o | — | 69 |
 | [roundabout-entry-queue.yml](flow-phenomenon/roundabout-entry-queue.yml) | flow-phenomenon | Roundabout entry queue | 5 | 3v / 1i / 0o | — | 28 |
-| [signal-queue-discharge.yml](flow-phenomenon/signal-queue-discharge.yml) | flow-phenomenon | Queue discharge at a signal | 8 | 21v / 10i / 1o | 0v / 2i / 0o | 87 |
+| [signal-queue-discharge.yml](flow-phenomenon/signal-queue-discharge.yml) | flow-phenomenon | Queue discharge at a signal | 8 | 22v / 12i / 1o | 0v / 2i / 0o | 94 |
 | [single-file-bicycle-flow-breakdown.yml](flow-phenomenon/single-file-bicycle-flow-breakdown.yml) | flow-phenomenon | Single-file bicycle flow breakdown | 4 | 7v / 12i / 3o | 0v / 1i / 0o | 66 |
 | [stair-bottleneck-flow.yml](flow-phenomenon/stair-bottleneck-flow.yml) | flow-phenomenon | Bottleneck flow at an egress stair | 5 | 12v / 11i / 2o | — | 70 |
 | [stop-and-go-wave.yml](flow-phenomenon/stop-and-go-wave.yml) | flow-phenomenon | Stop-and-go wave (phantom jam) | 10 | 15v / 7i / 3o | — | 87 |
