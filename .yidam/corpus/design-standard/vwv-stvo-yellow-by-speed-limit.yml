@@ -1,0 +1,36 @@
+class: design-standard
+label: VwV-StVO — signal yellow set by the approach speed limit
+description: |
+  Germany's administrative rule for the yellow that ends a green. For motor vehicles the yellow
+  "richtet sich ... nach der zulässigen Höchstgeschwindigkeit in der Zufahrt" (follows the
+  speed limit on the approach), and "In der Regel beträgt die Gelbzeit 3 s bei zul.
+  V = 50 km/h, 4 s bei zul. V = 60 km/h und 5 s bei zul. V = 70 km/h" (as a rule, 3 s at a
+  50 km/h limit, 4 s at 60 and 5 s at 70). [verified] Source:
+  [VwV-StVO zu § 37 Rn. 17](../../catalog/vwv-stvo-2025-s37-signal-timing.md). The
+  red-and-yellow before a green "soll ... eine Sekunde dauern, darf aber nicht länger als zwei
+  Sekunden sein" (should last 1 s and must not exceed 2), and both are set "unabhängig von
+  dieser Zwischenzeit", independently of the intergreen between conflicting greens.
+  [verified] Ramp meters may use a yellow of 1 s. [verified]
+  So the [yellow change interval](../design-parameter/yellow-change-interval.yml) here is a
+  table keyed to the posted limit, not to a measured approach speed as in the US formula, and
+  the clearance of the junction is carried by the intergreen. [inference] Against the
+  kinematic formula with t = 1 s and a = 3.05 m/s² on the level, which gives 3.28, 3.73 and
+  4.19 s at 50, 60 and 70 km/h, the table is shorter at 50 and longer at 60 and 70. Read the
+  other way, with t = 1 s the table's values assume a deceleration of about 3.5, 2.8 and
+  2.4 m/s². [inference] How limits outside 50–70 km/h are handled, and what the three values
+  rest on, are in the RiLSA guideline, which was not read. [verified]
+properties:
+  document: Allgemeine Verwaltungsvorschrift zur Straßenverkehrs-Ordnung (VwV-StVO), version of 3 April 2025
+  clause: zu § 37, zu Absatz 2, Rn. 17 (IX)
+  force: recommended
+links:
+  - target: ../design-parameter/yellow-change-interval.yml
+    relationship: prescribes
+    claim_tag: verified
+    source: vwv-stvo-2025-s37-signal-timing
+  - target: ../jurisdiction/germany.yml
+    relationship: applies-in
+  - target: ../../catalog/vwv-stvo-2025-s37-signal-timing.md
+    relationship: cites
+  - target: ../design-standard.ont.yml
+    relationship: instance-of

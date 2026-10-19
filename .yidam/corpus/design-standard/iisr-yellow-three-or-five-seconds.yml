@@ -1,0 +1,36 @@
+class: design-standard
+label: IISR part 6 — signal yellow fixed at 3 s or 5 s
+description: |
+  France's rule for the steady yellow at a junction signal. The sequence is green, steady
+  yellow, red, green, with no red-and-yellow, and "la période jaune fixe dure obligatoirement
+  soit trois secondes soit cinq secondes" (the steady yellow must last either 3 or 5 s): 3 s
+  "est la règle générale en agglomération" (is the general rule in built-up areas), and 5 s
+  "est obligatoire aux intersections hors agglomération" (is mandatory at junctions outside
+  them), and at any signal whose bottom lamp runs a flashing yellow. [verified] Source:
+  [IISR part 6, art. 110 C.1](../../catalog/iisr-2013-part-6-traffic-signals.md). The minimum
+  green is 6 s. The clearance red that follows is computed for a vehicle entering in the last
+  second of yellow at 10 m/s, or a pedestrian entering in the last second of green at 1 m/s.
+  No user may wait more than 120 s in normal operation. [verified] Source: art. 110 C.1–C.3.
+  Outside built-up areas junction signals go in only after free-flow layouts are ruled out,
+  and with the speed brought down by the layout. [verified] Source: art. 110 B.7.
+  So the [yellow change interval](../design-parameter/yellow-change-interval.yml) here is
+  keyed to place, like the UK's fixed 3 s but with a second value, and not to speed as in
+  the US and Germany. [inference] At a 50 km/h urban limit the 3 s matches Germany's and the
+  UK's, and is below the kinematic formula's 3.28 s with t = 1 s and a = 3.05 m/s².
+  [inference] The consolidation has documentary value only, and amendments after April 2012
+  were not looked for. [verified]
+properties:
+  document: Instruction interministérielle sur la signalisation routière, 6e partie (feux de circulation permanents), consolidated version of 21 March 2013
+  clause: Article 110 C.1 (as amended by the arrêté of 12 January 2012)
+  force: mandatory
+links:
+  - target: ../design-parameter/yellow-change-interval.yml
+    relationship: prescribes
+    claim_tag: verified
+    source: iisr-2013-part-6-traffic-signals
+  - target: ../jurisdiction/france.yml
+    relationship: applies-in
+  - target: ../../catalog/iisr-2013-part-6-traffic-signals.md
+    relationship: cites
+  - target: ../design-standard.ont.yml
+    relationship: instance-of
