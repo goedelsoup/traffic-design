@@ -107,6 +107,8 @@ QUEUE_DIRECTIONS = (2, 4)  # northbound and southbound along Lankershim
 LINE_ENTRIES = 100         # entries an intersection zone needs for its line to be kept
 LINE_UPSTREAM = 30.0       # m of tracked road a line needs behind it
 HALT_AFTER = 100           # frames (10 s) past the line in which a car that stands is flagged
+PLACE_MATCH = 10           # frames (1 s) between a stop's rest and a crossing's last stand
+TRIP_END = 2               # kept samples (1 s) after rest within which a trip's end is counted
 THROUGH_LANES = (1, 2, 3, 4, 5)
 HEAD_NEAR = 10.0           # m; a queue's head stands within this of the line
 HEAD_STAND = 3.0           # s it must stand
@@ -568,8 +570,8 @@ def approaches(seg):
 def load_trips():
     with gzip.open(TRIPS, "rb") as fh:
         trips = json.loads(fh.read())["trips"]
-    return [{"x": [v / 100 for v in t["x_cm"]], "clear": [c == "1" for c in t["clear"]]}
-            for t in trips]
+    return [{"x": [v / 100 for v in t["x_cm"]], "clear": [c == "1" for c in t["clear"]],
+             "period": t["period"], "vehicle": t["vehicle"], "frame": t["frame"]} for t in trips]
 
 
 def load_crossings():
@@ -773,10 +775,48 @@ def trip_events(trip):
             lo, end = max(i, j - STOP_WINDOW), min(len(x) - 1, j + CLEAR_AFTER_STOP)
             dist = max(0.5, x[j] - x[b])
             dec = [(v[m] - v[m + 1]) / 0.5 for m in range(b, j)]
-            found.append({"kind": "stop", "free": all(clear[lo:end + 1]), "x": x[lo:end + 1],
+            found.append({"kind": "stop", "free": all(clear[lo:end + 1]), "x": x[lo:end + 1], "at": j,
                           "rest": x[j], "mean": v[b] * v[b] / (2 * dist), "peak": max(dec)})
         i = j + 1
     return found
+
+
+def stop_places(trips, crossings):
+    """Each free stop's place against the entry lines, keyed by the event's id: at a line
+    (through or turning), before one, past the car's last line (by its movement there, with the
+    distance past it), or elsewhere; and whether its trip ends within TRIP_END samples."""
+    stands, passed = {}, {}
+    for c in crossings:
+        passed.setdefault((c["period"], c["vehicle"]), []).append(c)
+        if c["stand"]:
+            stands.setdefault((c["period"], c["vehicle"]), []).append(c)
+    places = {}
+    for t in trips:
+        key = (t["period"], t["vehicle"])
+        for ev in t["events"]:
+            if ev["kind"] != "stop" or not ev["free"]:
+                continue
+            rest = t["frame"] + STEP * ev["at"]
+            match = next((c for c in stands.get(key, []) if abs(c["stand"][0] / 10 - rest) <= PLACE_MATCH), None)
+            past = None
+            if match is not None:
+                dist = match["stand"][2] / 100
+                if -2 <= dist <= HEAD_NEAR:
+                    place = "at_line_through" if match["movement"] == 1 else "at_line_turning"
+                else:
+                    place = "before_line"
+            else:
+                before = [c for c in passed.get(key, []) if c["front_cs"] / 10 <= rest]
+                if before:
+                    last = max(before, key=lambda c: c["front_cs"])
+                    place = "past_line_" + {1: "through", 2: "left", 3: "right"}.get(last["movement"], "other")
+                    k = min(len(t["x"]) - 1, max(0, round((last["front_cs"] / 10 - t["frame"]) / STEP)))
+                    past = t["x"][ev["at"]] - t["x"][k]
+                else:
+                    place = "elsewhere"
+            places[id(ev)] = {"place": place, "past": past,
+                              "trip_end": len(t["x"]) - 1 - ev["at"] <= TRIP_END}
+    return places
 
 
 def free_start(a, v0, ev):
@@ -940,7 +980,9 @@ def main():
     best_b = min(profile_b, key=lambda row: row[1])
 
     trips = load_trips()
-    events = [e for t in trips for e in trip_events(t)]
+    for t in trips:
+        t["events"] = trip_events(t)
+    events = [e for t in trips for e in t["events"]]
     groups = {(kind, free): [e for e in events if e["kind"] == kind and e["free"] == free]
               for kind in ("start", "stop") for free in (True, False)}
     rng = random.Random(SEED)
@@ -964,6 +1006,18 @@ def main():
                        [20.0], [3.0], ITERATIONS_STOP)
         stop_held.append((g, e, bounded(q[0], 0)))
     stop_best = min(stop_profile, key=lambda row: row[1])
+    places = stop_places(trips, load_crossings()["crossings"])
+    at_line = [e for e in free_stops if places[id(e)]["place"] == "at_line_through"]
+    not_at_line = [e for e in free_stops if places[id(e)]["place"] != "at_line_through"]
+    place_profiles = {}
+    for name, group in (("at_line_through", at_line), ("others", not_at_line)):
+        rows = []
+        for g in GRID_B:
+            q, e = simplex(lambda q: pooled_rmse(lambda ev: red_stop(bounded(q[0], 0), bounded(q[1], 3), g,
+                                                                     best[1], best[2], ev), group),
+                           [20.0, 3.0], [3.0, 0.5], ITERATIONS_STOP)
+            rows.append((g, e, bounded(q[0], 0), bounded(q[1], 3)))
+        place_profiles[name] = (len(group), rows)
 
     reaction = []
     for mode, grid in (("delay", GRID_DELAY), ("anticipate", GRID_DELAY), ("ahead", GRID_AHEAD)):
@@ -1069,6 +1123,11 @@ def main():
         "    Spread: the variance of wave speed less the mean squared standard error of each",
         "    queue's slope, as a standard deviation between queues with a 95% bootstrap interval,",
         "    for all queues and for those of through cars only; eta squared over the approaches.",
+        "    Free stops placed: a free stop is matched to the same car's crossing whose last stand",
+        "    began within 1 s of its rest; at a line when that stand is -2 to 10 m before it,",
+        "    through or turning by the movement, before a line when further; unmatched stops after",
+        "    the car's last crossing are past that line, by its movement. The red-stop profile is",
+        "    refitted over the stops at a line going through, and over the rest.",
         "signals:",
         f"  - node: {NODES[0]}",
         f"    ngsim_arterial_segments: {len(segs)}",
@@ -1110,6 +1169,8 @@ def main():
         f"    ngsim_arterial_free_start_a_p50: {r(quantile(start_a, 0.5), 2)}",
         f"    ngsim_arterial_red_stop_b_best: {stop_best[0]}",
         f"    ngsim_arterial_red_stop_b_best_a_held: {held_best[0]}",
+        f"    ngsim_arterial_free_stops_at_line_through: {len(at_line)}",
+        f"    ngsim_arterial_red_stop_at_line_b_best: {min(place_profiles['at_line_through'][1], key=lambda row: row[1])[0]}",
         f"  - node: {NODES[4]}",
         f"    ngsim_arterial_delay_rmse_0_4_m: {r(by[('delay', 0.4)][3], 2)}",
         f"    ngsim_arterial_delay_rmse_0_8_m: {r(by[('delay', 0.8)][3], 2)}",
@@ -1219,6 +1280,26 @@ def main():
         lines.append(f"    - b: {g}")
         lines.append(f"      rmse_m: {r(e)}")
         lines.append(f"      v0: {r(v0)}")
+
+    lines.append("  free_stop_places:")
+    for name in ("at_line_through", "at_line_turning", "before_line", "past_line_through",
+                 "past_line_left", "past_line_right", "past_line_other", "elsewhere"):
+        group = [e for e in free_stops if places[id(e)]["place"] == name]
+        if not group:
+            continue
+        lines.append(f"    - place: {name}")
+        lines.append(f"      stops: {len(group)}")
+        lines.append(f"      mean_dec_p50: {r(quantile([e['mean'] for e in group], 0.5), 2)}")
+        lines.append(f"      trip_ends_within_1s: {sum(places[id(e)]['trip_end'] for e in group)}")
+        past = [places[id(e)]["past"] for e in group if places[id(e)]["past"] is not None]
+        if past:
+            lines.append(f"      past_line_m_p50: {r(quantile(past, 0.5), 1)}")
+    for name, (count, rows) in place_profiles.items():
+        lines.append(f"  red_stop_profile_{name}:")
+        lines.append(f"    stops: {count}")
+        lines.append("    profile:")
+        for g, e, v0, a in rows:
+            lines.append(f"      - {{b: {g}, rmse_m: {r(e)}, v0: {r(v0)}, a: {r(a)}, sqrt_ab: {r(math.sqrt(a * g))}}}")
 
     lines.append("queue_discharge:")
     lines.append("  lines_m:")
