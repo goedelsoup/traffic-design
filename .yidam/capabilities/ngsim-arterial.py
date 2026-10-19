@@ -6,14 +6,16 @@ doi:10.21949/1504477). It cuts the trajectories into car-following segments, a c
 same leader in the same lane, and fits the IDM to them by simulating each follower behind its
 recorded leader and minimising the error in the gap. It also scores the corpus's two existing
 parameter sets, Table I and the ring refit, on the same segments, and compares starts and
-stops with no car ahead, as at the front of a queue at a red light, against those behind one.
+stops with no car ahead, as at the front of a queue at a red light, against those behind one,
+and reads queue discharge headways at the intersections' entry lines by queue position.
 Writes
 $YIDAM_OUT/.yidam/computed/ngsim-arterial.yml. Standard library only; deterministic.
 
 Offline by default. `yidam run` invokes it against the committed fixture, the segments kept at
 fetch: per segment, its leader's length, the follower's starting speed, and both cars' smoothed
 positions every 0.5 s; and per car trip, its smoothed position every 0.5 s and whether the road
-ahead is clear at each. `--fetch` downloads the trajectories again (about 217 MB) and rebuilds the
+ahead is clear at each; and per crossing of an intersection's entry line, its front and rear
+times, lane, movement, class and last stand before it. `--fetch` downloads the trajectories again (about 217 MB) and rebuilds the
 fixture, for a person to commit as a `refresh:`; `--fetch --csv PATH` rebuilds it from a copy
 of the same query already on disk. Neither is run by `yidam run`.
 
@@ -35,6 +37,7 @@ import urllib.request
 FIXTURE = ".yidam/capabilities/fixtures/ngsim-arterial/lankershim-2005"
 SEGMENTS = os.path.join(FIXTURE, "segments.json.gz")
 TRIPS = os.path.join(FIXTURE, "trips.json.gz")
+CROSSINGS = os.path.join(FIXTURE, "crossings.json.gz")
 SOURCE_JSON = os.path.join(FIXTURE, "source.json")
 DOI = "10.21949/1504477"
 COLUMNS = ("vehicle_id,frame_id,total_frames,global_time,local_x,local_y,v_length,v_class,v_vel,"
@@ -48,7 +51,8 @@ NODES = ("model/intelligent-driver-model",
          "finding/idm-urban-arterial-fit",
          "finding/idm-urban-acceleration-braking",
          "finding/idm-red-light-start-stop",
-         "finding/idm-reaction-time-arterial-fit")
+         "finding/idm-reaction-time-arterial-fit",
+         "finding/lankershim-queue-discharge")
 
 # ── segmentation, applied at fetch ──────────────────────────────────────────────────────────
 # None of these comes from a source; each is a choice of this connector.
@@ -97,6 +101,17 @@ ITERATIONS_STOP = 60
 A_HELD = 3.0             # the regime profile's best a, held in the second stop profile
 GRID_DELAY = (0.4, 0.8, 1.2)        # s, reaction delay, alone and with temporal anticipation
 GRID_AHEAD = (0.2, 0.4, 0.6, 0.8)   # s, leader read ahead (a negative reaction time)
+# Queue discharge: lines and stands are read at fetch, queues in the step.
+QUEUE_DIRECTIONS = (2, 4)  # northbound and southbound along Lankershim
+LINE_ENTRIES = 100         # entries an intersection zone needs for its line to be kept
+LINE_UPSTREAM = 30.0       # m of tracked road a line needs behind it
+HALT_AFTER = 100           # frames (10 s) past the line in which a car that stands is flagged
+THROUGH_LANES = (1, 2, 3, 4, 5)
+HEAD_NEAR = 10.0           # m; a queue's head stands within this of the line
+HEAD_STAND = 3.0           # s it must stand
+HEAD_GO = 15.0             # s from moving off to crossing
+FOLLOW_GO = 5.0            # s; each car moves off within this of the one ahead
+SAT_FROM = 4               # saturation headway from this queue position on, as Kentucky counted
 
 
 # ── fetch ───────────────────────────────────────────────────────────────────────────────────
@@ -204,6 +219,80 @@ def trips_from(path):
     return out
 
 
+def moving_speed(xs, i):
+    """Speed over ±SMOOTH frames of already smoothed positions, m/s."""
+    lo, hi = max(0, i - SMOOTH), min(len(xs) - 1, i + SMOOTH)
+    return (xs[hi] - xs[lo]) / (0.1 * (hi - lo))
+
+
+def crossings_from(path):
+    """Each northbound or southbound vehicle's crossing of each intersection's entry line, with
+    its last stand before it. The line is the median position at which vehicles first enter the
+    intersection's zone; positions are in metres along the direction of travel."""
+    rows = {}
+    with open(path, newline="", encoding="utf-8") as fh:
+        for r in csv.DictReader(fh):
+            period = int(r["global_time"]) - 100 * int(r["frame_id"])
+            rows.setdefault((period, int(r["vehicle_id"])), []).append(
+                (int(r["frame_id"]), float(r["local_y"]) * FT, int(r["lane_id"]), int(r["int_id"]),
+                 int(r["direction"]), int(r["movement"]), int(r["v_class"]), float(r["v_length"]) * FT))
+    trips, entries, reach = [], {}, {}
+    for key, trip in sorted(rows.items()):
+        trip.sort()
+        if any(trip[i + 1][0] != trip[i][0] + 1 for i in range(len(trip) - 1)):
+            continue
+        d = trip[0][4]
+        if d not in QUEUE_DIRECTIONS:
+            continue
+        sign = 1 if d == 2 else -1
+        trips.append((key, trip, sign))
+        for i in range(1, len(trip)):
+            if trip[i - 1][3] == 0 and trip[i][3] != 0:
+                entries.setdefault((d, trip[i][3]), []).append(sign * trip[i][1])
+        lo, hi = reach.get(d, (math.inf, -math.inf))
+        reach[d] = (min(lo, min(sign * row[1] for row in trip)), max(hi, max(sign * row[1] for row in trip)))
+    lines = {k: quantile(v, 0.5) for k, v in sorted(entries.items())
+             if len(v) >= LINE_ENTRIES and quantile(v, 0.5) - reach[k[0]][0] >= LINE_UPSTREAM}
+    out = []
+    for (period, vid), trip, sign in trips:
+        d = trip[0][4]
+        y = smooth([sign * row[1] for row in trip])
+        v = [moving_speed(y, i) for i in range(len(y))]
+        length = trip[0][7]
+        for (dd, ii), line in lines.items():
+            if dd != d:
+                continue
+            i = next((i for i in range(1, len(y)) if y[i - 1] < line <= y[i]), None)
+            if i is None:
+                continue
+            front = trip[i - 1][0] + (line - y[i - 1]) / (y[i] - y[i - 1])
+            m = next((m for m in range(i, len(y)) if y[m - 1] < line + length <= y[m]), None)
+            if m is None:
+                continue
+            rear = trip[m - 1][0] + (line + length - y[m - 1]) / (y[m] - y[m - 1])
+            lane = next((trip[j][2] for j in range(i, -1, -1) if trip[j][3] == 0 and trip[j][2] > 0), 0)
+            stand = None
+            j = i
+            while j > 0 and v[j] >= STAND:
+                j -= 1
+            if v[j] < STAND:
+                k = j
+                while k > 0 and v[k] < STAND:
+                    k -= 1
+                stand = [trip[k][0] * 10, trip[j][0] * 10, round((line - y[j]) * 100), trip[j][2]]
+            after = v[i:i + HALT_AFTER]
+            out.append({
+                "period": period, "vehicle": vid, "direction": d, "intersection": ii,
+                "lane": lane, "movement": trip[i][5], "class": trip[0][6],
+                "length_cm": round(length * 100),
+                "front_cs": round(front * 10), "rear_cs": round(rear * 10),
+                "speed_cms": round(v[i] * 100), "halts": int(min(after) < STAND),
+                "stand": stand,
+            })
+    return {"lines_cm": [[d, ii, round(line * 100)] for (d, ii), line in lines.items()],
+            "crossings": out}
+
+
 def fetch(csv_path=None):
     os.makedirs(FIXTURE, exist_ok=True)
     if csv_path is None:
@@ -219,6 +308,7 @@ def fetch(csv_path=None):
     rows = body.count(b"\n") - 1
     segs = segments_from(csv_path)
     trips = trips_from(csv_path)
+    crossings = crossings_from(csv_path)
     if csv_path.endswith(".tmp"):
         os.remove(csv_path)
     payload = json.dumps({"segments": segs}, separators=(",", ":"), sort_keys=True).encode()
@@ -227,13 +317,17 @@ def fetch(csv_path=None):
     payload = json.dumps({"trips": trips}, separators=(",", ":"), sort_keys=True).encode()
     with open(TRIPS, "wb") as fh:
         fh.write(gzip.compress(payload, compresslevel=9, mtime=0))
+    payload = json.dumps(crossings, separators=(",", ":"), sort_keys=True).encode()
+    with open(CROSSINGS, "wb") as fh:
+        fh.write(gzip.compress(payload, compresslevel=9, mtime=0))
     with open(SOURCE_JSON, "w", encoding="utf-8") as fh:
         json.dump({"doi": DOI, "url": URL, "source": source, "bytes": len(body), "rows": rows,
                    "sha256": hashlib.sha256(body).hexdigest(),
                    "note": "The portal's CSV output is not byte-stable across portal updates; "
                            "the row count is the stable check."}, fh, indent=1, sort_keys=True)
         fh.write("\n")
-    print(f"{rows} rows, {len(segs)} segments -> {SEGMENTS}, {len(trips)} trips -> {TRIPS}")
+    print(f"{rows} rows, {len(segs)} segments -> {SEGMENTS}, {len(trips)} trips -> {TRIPS}, "
+          f"{len(crossings['crossings'])} crossings -> {CROSSINGS}")
 
 
 # ── fit ─────────────────────────────────────────────────────────────────────────────────────
@@ -474,6 +568,77 @@ def load_trips():
             for t in trips]
 
 
+def load_crossings():
+    with gzip.open(CROSSINGS, "rb") as fh:
+        return json.loads(fh.read())
+
+
+def queues(crossings):
+    """Queues discharged across each approach's line, lane by lane: a head that stood near the
+    line, then each car behind it that was standing before the head moved off and moved off
+    within FOLLOW_GO of the car ahead. Times in seconds."""
+    lanes = {}
+    for c in crossings:
+        if c["lane"] in THROUGH_LANES:
+            lanes.setdefault((c["period"], c["direction"], c["intersection"], c["lane"]), []).append(c)
+    out = []
+    for (period, d, ii, lane), cs in sorted(lanes.items()):
+        cs.sort(key=lambda c: c["front_cs"])
+        for i, c in enumerate(cs):
+            st = c["stand"]
+            if (st is None or st[3] != lane or c["halts"]
+                    or not -2 <= st[2] / 100 <= HEAD_NEAR
+                    or (st[1] - st[0]) / 100 < HEAD_STAND
+                    or c["front_cs"] / 100 - st[1] / 100 > HEAD_GO):
+                continue
+            queue, head_go, prev_go = [c], st[1], st[1]
+            for c2 in cs[i + 1:]:
+                s2 = c2["stand"]
+                if (s2 is None or s2[3] != lane or c2["halts"] or s2[0] > head_go - 50
+                        or not prev_go <= s2[1] <= prev_go + FOLLOW_GO * 100):
+                    break
+                queue.append(c2)
+                prev_go = s2[1]
+            out.append({"approach": (d, ii), "lane": lane, "cars": queue,
+                        "head_stand_m": st[2] / 100})
+    return out
+
+
+def through_cars(queue):
+    """The leading run of through cars in a queue."""
+    run = []
+    for c in queue["cars"]:
+        if c["class"] != 2 or c["movement"] != 1:
+            break
+        run.append(c)
+    return run
+
+
+def discharge(qs, rng):
+    """Rear-crossing headways by queue position over through-car runs, and the saturation
+    headway from SAT_FROM on with a bootstrap over queues."""
+    by_position, saturation, check = {}, [], []
+    for q in qs:
+        run = through_cars(q)
+        hs = [(run[n]["rear_cs"] - run[n - 1]["rear_cs"]) / 100 for n in range(1, len(run))]
+        for n, h in enumerate(hs, start=2):
+            by_position.setdefault(n, []).append(h)
+        if hs[SAT_FROM - 2:]:
+            saturation.append(hs[SAT_FROM - 2:])
+        if hs[SAT_FROM - 1:]:
+            check.append(hs[SAT_FROM - 1:])
+    flat = [h for hs in saturation for h in hs]
+    means = []
+    for _ in range(BOOTSTRAP):
+        sample = [h for hs in (rng.choice(saturation) for _ in saturation) for h in hs]
+        means.append(sum(sample) / len(sample))
+    return {"by_position": by_position, "queues": len(saturation), "headways": len(flat),
+            "mean": sum(flat) / len(flat), "median": quantile(flat, 0.5),
+            "ci95": (quantile(means, 0.025), quantile(means, 0.975)),
+            "check_mean": sum(h for hs in check for h in hs) / sum(len(hs) for hs in check),
+            "check_headways": sum(len(hs) for hs in check)}
+
+
 def trip_events(trip):
     """A trip's starts and stops, each with its window of positions and whether the road ahead
     was clear throughout it."""
@@ -711,6 +876,11 @@ def main():
     ahead_best = min((row for row in reaction if row[0] == "ahead"), key=lambda row: row[3])
     held_best = min(stop_held, key=lambda row: row[1])
 
+    crossing_data = load_crossings()
+    qs = queues(crossing_data["crossings"])
+    flow = discharge(qs, random.Random(SEED))
+    runs = [len(through_cars(q)) for q in qs]
+
     lines = [
         "format_version: 1",
         "method:",
@@ -759,6 +929,17 @@ def main():
         "    speed read θ later than now, at its last speed past the record's end (ahead). At each",
         "    point the error is given with the pooled parameters held, and with all five refitted",
         "    over all segments (Nelder–Mead, 100 iterations, from the pooled result).",
+        "    Queue discharge: for northbound and southbound traffic, each intersection's line is",
+        "    the median position of first entry into its int_id zone, kept with 100 entries and",
+        "    30 m of tracked road behind it. A crossing is timed for the front and the rear (front",
+        "    less length), from positions smoothed over ±0.5 s; standing is below 0.5 m/s over",
+        "    ±0.5 s. In lanes 1–5, a queue's head stood at least 3 s within 10 m of the line in its",
+        "    lane and crossed within 15 s of moving off; each car behind it in the lane follows it",
+        "    while it stood there from before the head moved off and moved off within 5 s of the",
+        "    car ahead. A car that stands within 10 s past the line is dropped and ends the queue.",
+        "    Headways are between rear crossings, over each queue's leading run of through cars",
+        "    (class 2, movement 1); the saturation headway is their mean from the fourth position",
+        "    on, with a 95% bootstrap interval resampling queues (2,000, seed 20050616).",
         "signals:",
         f"  - node: {NODES[0]}",
         f"    ngsim_arterial_segments: {len(segs)}",
@@ -809,6 +990,17 @@ def main():
         f"    ngsim_arterial_ahead_best_s: {ahead_best[1]}",
         f"    ngsim_arterial_ahead_best_rmse_m: {r(ahead_best[3], 2)}",
         f"    ngsim_arterial_ahead_best_t_s: {r(ahead_best[4][1], 2)}",
+        f"  - node: {NODES[5]}",
+        f"    ngsim_arterial_queues: {len(qs)}",
+        f"    ngsim_arterial_queues_to_saturation: {flow['queues']}",
+        f"    ngsim_arterial_headway_2_mean_s: {r(sum(flow['by_position'][2]) / len(flow['by_position'][2]), 2)}",
+        f"    ngsim_arterial_headway_3_mean_s: {r(sum(flow['by_position'][3]) / len(flow['by_position'][3]), 2)}",
+        f"    ngsim_arterial_saturation_headway_s: {r(flow['mean'], 2)}",
+        f"    ngsim_arterial_saturation_flow_vphg: {round(3600 / flow['mean'])}",
+        f"    ngsim_arterial_saturation_flow_ci95_low_vphg: {round(3600 / flow['ci95'][1])}",
+        f"    ngsim_arterial_saturation_flow_ci95_high_vphg: {round(3600 / flow['ci95'][0])}",
+        f"    ngsim_arterial_saturation_headway_median_s: {r(flow['median'], 2)}",
+        f"    ngsim_arterial_saturation_headway_from_5_s: {r(flow['check_mean'], 2)}",
         "pooled:",
     ]
     for (p, e), start in zip(pooled, STARTS):
@@ -883,6 +1075,32 @@ def main():
         lines.append(f"    - b: {g}")
         lines.append(f"      rmse_m: {r(e)}")
         lines.append(f"      v0: {r(v0)}")
+
+    lines.append("queue_discharge:")
+    lines.append("  lines_m:")
+    for d, ii, cm in crossing_data["lines_cm"]:
+        lines.append(f"    - {{direction: {d}, intersection: {ii}, along_m: {r(cm / 100, 1)}}}")
+    lines.append(f"  crossings: {len(crossing_data['crossings'])}")
+    lines.append(f"  queues: {len(qs)}")
+    for d, ii in sorted({q['approach'] for q in qs}):
+        here = [n for q, n in zip(qs, runs) if q["approach"] == (d, ii)]
+        lines.append(f"  - {{direction: {d}, intersection: {ii}, queues: {len(here)}, "
+                     f"through_runs_of_4_or_more: {sum(n >= 4 for n in here)}}}")
+    lines.append(f"  head_stand_m_p50: {r(quantile([q['head_stand_m'] for q in qs], 0.5), 2)}")
+    lines.append("  by_position:")
+    for n, hs in sorted(flow["by_position"].items()):
+        lines.append(f"    - {{position: {n}, headways: {len(hs)}, mean_s: {r(sum(hs) / len(hs), 2)}, "
+                     f"median_s: {r(quantile(hs, 0.5), 2)}, p10_s: {r(quantile(hs, 0.1), 2)}, "
+                     f"p90_s: {r(quantile(hs, 0.9), 2)}}}")
+    lines.append(f"  saturation_from_position: {SAT_FROM}")
+    lines.append(f"  saturation_queues: {flow['queues']}")
+    lines.append(f"  saturation_headways: {flow['headways']}")
+    lines.append(f"  saturation_headway_mean_s: {r(flow['mean'])}")
+    lines.append(f"  saturation_headway_ci95_s: [{r(flow['ci95'][0])}, {r(flow['ci95'][1])}]")
+    lines.append(f"  saturation_headway_median_s: {r(flow['median'])}")
+    lines.append(f"  saturation_flow_vphg: {round(3600 / flow['mean'])}")
+    lines.append(f"  saturation_from_5_headways: {flow['check_headways']}")
+    lines.append(f"  saturation_from_5_mean_s: {r(flow['check_mean'])}")
 
     out = os.path.join(os.environ["YIDAM_OUT"], ".yidam", "computed")
     os.makedirs(out, exist_ok=True)
