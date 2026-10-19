@@ -1,0 +1,9 @@
+format_version: 1
+phase: free-stop-place
+type: Investigation
+input:
+  commit: 31e8279734f39e1f41a4fe37266740d673d4fa18
+  manifest_sha256: 05cefa50f0428da2c069b7f58c789dbcaf5b5cdedae0ff265e98c745adad9975
+  config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
+  kuten: inquiry
+  kuten_revision: 2
