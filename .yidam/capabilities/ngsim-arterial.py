@@ -52,7 +52,8 @@ NODES = ("model/intelligent-driver-model",
          "finding/idm-urban-acceleration-braking",
          "finding/idm-red-light-start-stop",
          "finding/idm-reaction-time-arterial-fit",
-         "finding/lankershim-queue-discharge")
+         "finding/lankershim-queue-discharge",
+         "finding/lankershim-queue-start-wave")
 
 # ── segmentation, applied at fetch ──────────────────────────────────────────────────────────
 # None of these comes from a source; each is a choice of this connector.
@@ -112,6 +113,9 @@ HEAD_STAND = 3.0           # s it must stand
 HEAD_GO = 15.0             # s from moving off to crossing
 FOLLOW_GO = 5.0            # s; each car moves off within this of the one ahead
 SAT_FROM = 4               # saturation headway from this queue position on, as Kentucky counted
+WAVE_MIN = 4               # vehicles a queue needs for its start wave to be read
+RELEASED = 15              # cars in the model's released queue
+RELEASE_DT = 0.01          # s, the released queue's integration step
 
 
 # ── fetch ───────────────────────────────────────────────────────────────────────────────────
@@ -639,6 +643,70 @@ def discharge(qs, rng):
             "check_headways": sum(len(hs) for hs in check)}
 
 
+def start_wave(queue):
+    """Least-squares slope of where each vehicle stood before the line on when it moved off,
+    m/s, with the mean spacing between standing fronts and the mean delay between moving off."""
+    xs = [c["stand"][2] / 100 for c in queue["cars"]]
+    ts = [c["stand"][1] / 100 for c in queue["cars"]]
+    mt, mx = sum(ts) / len(ts), sum(xs) / len(xs)
+    stt = sum((t - mt) ** 2 for t in ts)
+    if stt == 0:
+        return None
+    speed = sum((t - mt) * (x - mx) for t, x in zip(ts, xs)) / stt
+    return {"speed": speed, "spacing": (xs[-1] - xs[0]) / (len(xs) - 1),
+            "delay": (ts[-1] - ts[0]) / (len(ts) - 1)}
+
+
+def pearson(pairs):
+    xs, ys = [p[0] for p in pairs], [p[1] for p in pairs]
+    mx, my = sum(xs) / len(xs), sum(ys) / len(ys)
+    sxy = sum((x - mx) * (y - my) for x, y in pairs)
+    sxx, syy = sum((x - mx) ** 2 for x in xs), sum((y - my) ** 2 for y in ys)
+    return sxy / math.sqrt(sxx * syy) if sxx and syy else 0.0
+
+
+def correlation(pairs, rng):
+    """Pearson r and its 95% bootstrap interval over the pairs."""
+    rs = [pearson([rng.choice(pairs) for _ in pairs]) for _ in range(BOOTSTRAP)]
+    return pearson(pairs), quantile(rs, 0.025), quantile(rs, 0.975)
+
+
+def released_queue(p, length):
+    """A standing queue of RELEASED cars s0 apart behind a line at 0, released together with
+    nothing ahead. Each car's time to reach STAND and its rear's time over the line."""
+    v0, t, s0, a, b = p
+    root = 2 * math.sqrt(a * b)
+    x = [-k * (s0 + length) for k in range(RELEASED)]
+    v = [0.0] * RELEASED
+    go, cross = [None] * RELEASED, [None] * RELEASED
+    clock = 0.0
+    while cross[-1] is None and clock < 300:
+        acc = []
+        for k in range(RELEASED):
+            free = 1 - (v[k] / v0) ** DELTA
+            if k == 0:
+                acc.append(a * free)
+                continue
+            gap = x[k - 1] - x[k] - length
+            want = s0 + max(0.0, v[k] * t + v[k] * (v[k] - v[k - 1]) / root)
+            acc.append(a * (free - (want / gap) ** 2))
+        clock += RELEASE_DT
+        for k in range(RELEASED):
+            nv = max(0.0, v[k] + acc[k] * RELEASE_DT)
+            x[k] += (v[k] + nv) / 2 * RELEASE_DT
+            v[k] = nv
+            if go[k] is None and v[k] >= STAND:
+                go[k] = clock
+            if cross[k] is None and x[k] - length >= 0:
+                cross[k] = clock
+    delays = [go[k] - go[k - 1] for k in range(1, RELEASED)]
+    heads = [cross[k] - cross[k - 1] for k in range(1, RELEASED)]
+    later = delays[1:]
+    return {"wave": (s0 + length) / (sum(later) / len(later)), "delays": delays[:4],
+            "headway": sum(heads[SAT_FROM - 2:]) / len(heads[SAT_FROM - 2:]),
+            "headway_2": heads[0]}
+
+
 def trip_events(trip):
     """A trip's starts and stops, each with its window of positions and whether the road ahead
     was clear throughout it."""
@@ -880,6 +948,22 @@ def main():
     qs = queues(crossing_data["crossings"])
     flow = discharge(qs, random.Random(SEED))
     runs = [len(through_cars(q)) for q in qs]
+    waves = []
+    for q in qs:
+        w = start_wave(q) if len(q["cars"]) >= WAVE_MIN else None
+        if w is None:
+            continue
+        run = through_cars(q)
+        hs = [(run[n]["rear_cs"] - run[n - 1]["rear_cs"]) / 100 for n in range(SAT_FROM - 1, len(run))]
+        w["headway"] = sum(hs) / len(hs) if hs else None
+        waves.append(w)
+    wave_rng = random.Random(SEED)
+    paired = [w for w in waves if w["headway"] is not None]
+    wave_vs_headway = correlation([(w["speed"], w["headway"]) for w in paired], wave_rng)
+    wave_vs_delay = correlation([(w["speed"], w["delay"]) for w in waves], wave_rng)
+    queued_length = quantile([c["length_cm"] / 100 for q in qs for c in q["cars"] if c["class"] == 2], 0.5)
+    released = [(name, p, released_queue(p, queued_length))
+                for name, p in (("lankershim_pooled", best), ("table_i", TABLE_I), ("ring_refit", RING_REFIT))]
 
     lines = [
         "format_version: 1",
@@ -940,6 +1024,13 @@ def main():
         "    Headways are between rear crossings, over each queue's leading run of through cars",
         "    (class 2, movement 1); the saturation headway is their mean from the fourth position",
         "    on, with a 95% bootstrap interval resampling queues (2,000, seed 20050616).",
+        "    Start wave: in each queue of at least 4 vehicles, the least-squares slope of standing",
+        "    distance before the line on the time of moving off. Its Pearson correlation with the",
+        "    queue's mean headway from the fourth position on, and with its mean start delay, has a",
+        "    95% bootstrap interval over queues. In the model, 15 cars of the queued through cars'",
+        "    median length stand s0 apart behind the line and are released together with nothing",
+        "    ahead (0.01 s steps); the wave is the spacing over the mean start delay from the",
+        "    third car on, and the headway is between rear crossings from the fourth car on.",
         "signals:",
         f"  - node: {NODES[0]}",
         f"    ngsim_arterial_segments: {len(segs)}",
@@ -1001,6 +1092,17 @@ def main():
         f"    ngsim_arterial_saturation_flow_ci95_high_vphg: {round(3600 / flow['ci95'][0])}",
         f"    ngsim_arterial_saturation_headway_median_s: {r(flow['median'], 2)}",
         f"    ngsim_arterial_saturation_headway_from_5_s: {r(flow['check_mean'], 2)}",
+        f"  - node: {NODES[6]}",
+        f"    ngsim_arterial_start_waves: {len(waves)}",
+        f"    ngsim_arterial_start_wave_p50_kmh: {r(quantile([w['speed'] for w in waves], 0.5) * 3.6, 1)}",
+        f"    ngsim_arterial_start_wave_p10_kmh: {r(quantile([w['speed'] for w in waves], 0.1) * 3.6, 1)}",
+        f"    ngsim_arterial_start_wave_p90_kmh: {r(quantile([w['speed'] for w in waves], 0.9) * 3.6, 1)}",
+        f"    ngsim_arterial_start_delay_p50_s: {r(quantile([w['delay'] for w in waves], 0.5), 2)}",
+        f"    ngsim_arterial_standing_spacing_p50_m: {r(quantile([w['spacing'] for w in waves], 0.5), 2)}",
+        f"    ngsim_arterial_wave_headway_r: {r(wave_vs_headway[0], 2)}",
+        f"    ngsim_arterial_wave_delay_r: {r(wave_vs_delay[0], 2)}",
+        f"    ngsim_arterial_idm_pooled_wave_kmh: {r(released[0][2]['wave'] * 3.6, 1)}",
+        f"    ngsim_arterial_idm_pooled_saturation_headway_s: {r(released[0][2]['headway'], 2)}",
         "pooled:",
     ]
     for (p, e), start in zip(pooled, STARTS):
@@ -1101,6 +1203,25 @@ def main():
     lines.append(f"  saturation_flow_vphg: {round(3600 / flow['mean'])}")
     lines.append(f"  saturation_from_5_headways: {flow['check_headways']}")
     lines.append(f"  saturation_from_5_mean_s: {r(flow['check_mean'])}")
+
+    lines.append("start_wave:")
+    lines.append(f"  queues: {len(waves)}")
+    for key, unit, scale in (("speed", "kmh", 3.6), ("spacing", "m", 1), ("delay", "s", 1)):
+        for q in (0.1, 0.25, 0.5, 0.75, 0.9):
+            lines.append(f"  {key}_p{round(q * 100)}_{unit}: {r(quantile([w[key] for w in waves], q) * scale, 2)}")
+    for name, (rho, lo, hi), count in (("wave_vs_headway", wave_vs_headway, len(paired)),
+                                       ("wave_vs_delay", wave_vs_delay, len(waves))):
+        lines.append(f"  {name}: {{queues: {count}, r: {r(rho)}, ci95: [{r(lo)}, {r(hi)}]}}")
+    lines.append(f"  model_car_length_m: {r(queued_length, 2)}")
+    lines.append("  released_queue:")
+    for name, p, out_ in released:
+        lines.append(f"    - set: {name}")
+        lines.append(f"      parameters: [{', '.join(str(r(v)) for v in p)}]")
+        lines.append(f"      wave_kmh: {r(out_['wave'] * 3.6, 1)}")
+        lines.append(f"      start_delays_s: [{', '.join(str(r(d, 2)) for d in out_['delays'])}]")
+        lines.append(f"      headway_2_s: {r(out_['headway_2'], 2)}")
+        lines.append(f"      saturation_headway_s: {r(out_['headway'], 3)}")
+        lines.append(f"      saturation_flow_vphg: {round(3600 / out_['headway'])}")
 
     out = os.path.join(os.environ["YIDAM_OUT"], ".yidam", "computed")
     os.makedirs(out, exist_ok=True)

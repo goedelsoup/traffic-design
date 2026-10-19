@@ -1,0 +1,66 @@
+class: finding
+label: On a signalized Los Angeles arterial in 2005, the start of motion ran back through queues at a median 24 km/h, varying from queue to queue, and the IDM fitted to the same drivers' following ran it at 30 km/h and discharged too fast
+description: |
+  **The wave.** In 115 Lankershim queues of at least four vehicles, read by
+  [the queue discharge rules](lankershim-queue-discharge.yml), the start of motion ran back
+  through the queue at a median 24.2 km/h, from 18.7 km/h at the 10th percentile to 32.6 km/h
+  at the 90th. Each queue's speed is the slope of where its vehicles stood before the line
+  on when each reached 0.5 m/s. Standing fronts were a median 7.46 m apart and moved off a
+  median 1.05 s apart. [verified] Source: the start_wave block of
+  `.yidam/computed/ngsim-arterial.yml`, from
+  [the NGSIM Lankershim trajectories](../../catalog/ngsim-lankershim-2005-trajectories.md); the
+  method is in [the decision record](../../decisions/ngsim-arterial-start-wave.yml).
+  When a queue moves off, its front is the downstream front of a jam, so this is the speed
+  that the 15 and 20 km/h freeway figures describe, measured at a signal. [inference] It
+  lies above both. [inference] See
+  [Treiber, Hennecke and Helbing](../../catalog/treiber-hennecke-helbing-2000.md) and
+  [Sugiyama et al. 2008](../../catalog/sugiyama-2008.md).
+  **Queue by queue.** Across the 106 queues whose run of through cars reaches the fourth
+  position, a faster wave goes with a shorter discharge headway from the fourth car on, but
+  weakly: r = −0.22, with a 95% bootstrap interval over queues of −0.35 to −0.08. Across all
+  115, a faster wave goes with a shorter start delay, r = −0.68 (−0.78 to −0.57). [verified]
+  The second is close to built in, since the wave is about the spacing over the delay; the
+  first is the test. [inference] So real queues' wave speed varies, and in the direction the
+  model gives it, with the faster wave in the queue that then discharges faster. But how a
+  queue's drivers start explains little of how fast it then flows. [inference]
+  **In the model.** Fifteen cars 4.42 m long, the queued cars' median, stood s0 apart and
+  were released together with nothing ahead. Under the pooled fit to the Lankershim followers
+  the start ran back at 30.4 km/h, each car moving off about 0.7–0.84 s after the one ahead,
+  and the queue discharged at 1.66 s, about 2,160 an hour. Under Table I it was 13.3 km/h and
+  3.01 s, and under the ring refit 25.9 km/h and 1.49 s. [verified] Source: the
+  released_queue entries of the same block. The pooled fit's standing spacing, s0 plus a car,
+  is 7.40 m, the data's 7.46. So its faster wave is its shorter start delay, and it
+  discharges the queue about a fifth faster than the 2.09 s these drivers kept. [inference]
+  This is where the [reaction time](idm-reaction-time-arterial-fit.yml) shows. Following a
+  moving leader, the fit needs none. Moving off from a standstill, these drivers waited
+  about 0.2–0.4 s per car longer than the model does. [inference] Table I's wave sits near
+  the freeway figures but its queue leaves at half the observed rate, so no one set here
+  fits both. [inference]
+  **Limits.** It is one street in one morning peak. The data have no signal phases, so a
+  head may have waited for a blocked junction rather than a red. Wave queues include trucks
+  and turning vehicles. The model's queue all sees the same start, while a real queue's
+  front car waits for the green. [verified]
+properties:
+  method: naturalistic
+  effect_value: 24.2
+  effect_unit: km/h, median speed at which the start of motion ran back through 115 Lankershim queues of at least four vehicles (10th–90th percentile 18.7–32.6 km/h; correlation with the queue's discharge headway from the fourth car on r = −0.22, 95% interval −0.35 to −0.08)
+  conditions: |
+    Lankershim Boulevard, Universal City, Los Angeles, 16 June 2005, 8:30–9:00 a.m., queues at
+    the six entry lines with road in view behind them, lanes 1–5. [verified] Positions are
+    smoothed over ±0.5 s; a vehicle moves off on reaching 0.5 m/s. No signal phases or stop
+    lines are in the data. The model queues are 15 cars of 4.42 m, δ = 4, 0.01 s steps.
+    [verified]
+  standing: inference
+links:
+  - target: ../../catalog/ngsim-lankershim-2005-trajectories.md
+    relationship: cites
+  - target: ../../catalog/treiber-hennecke-helbing-2000.md
+    relationship: cites
+  - target: ../../catalog/sugiyama-2008.md
+    relationship: cites
+  - target: ../performance-measure/lane-throughput.yml
+    relationship: quantifies
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../finding.ont.yml
+    relationship: instance-of

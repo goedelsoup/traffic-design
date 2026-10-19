@@ -88,7 +88,12 @@ description: |
   [reaction time on Lankershim](../finding/idm-reaction-time-arterial-fit.yml). Added to the
   fitted set without anticipation, a delay of 0.35 s jams Sugiyama's ring. [verified] Source:
   [reaction delay on the ring](../finding/idm-reaction-delay-ring.yml). So the delay-free form
-  stands for drivers whose anticipation covers their reaction time. [inference]
+  stands for drivers whose anticipation covers their reaction time. [inference] Starting
+  from a standstill, it does not cover it. Released as a standing queue, the pooled
+  Lankershim fit moves each car off 0.7–0.84 s after the one ahead and discharges at 1.66 s,
+  where those drivers took a median 1.05 s and kept 2.09 s. [verified] Source:
+  [the Lankershim start wave](../finding/lankershim-queue-start-wave.yml). So a set fitted
+  to following discharges a signal queue about a fifth too fast. [inference]
   It is a model of following only. Lane changes, which Stern et al. name as the further
   trigger on multi-lane roads, are outside it. [verified]
   Its authors' group supplied the missing decision as a separate rule, the
@@ -143,6 +148,9 @@ links:
     relationship: validated-by
     claim_tag: inference
   - target: ../finding/idm-reaction-time-arterial-fit.yml
+    relationship: validated-by
+    claim_tag: inference
+  - target: ../finding/lankershim-queue-start-wave.yml
     relationship: validated-by
     claim_tag: inference
   - target: ../../catalog/treiber-hennecke-helbing-2000.md
