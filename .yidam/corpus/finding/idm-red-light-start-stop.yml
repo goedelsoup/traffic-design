@@ -35,7 +35,23 @@ description: |
   √(ab) near 1.7 m/s² rather than b alone; b of about 1.5–2 fits it, as it fits stops behind a
   queue. [inference]
   These stops are not identified as stops at a red light: the data hold no signal phases, and
-  a free stop may be for a turn or a crossing pedestrian. [verified] They are read from up to
+  a free stop may be for a turn or a crossing pedestrian. [verified]
+  **Where they stopped.** Matched to where each car last stood before an intersection's entry
+  line, 37 of the 163 came to rest −2 to 10 m before a line and then went straight through,
+  14 stood there and then turned, and 11 stood further back. 88 stopped past the last line
+  the car crossed: 49 going through, a median 6.3 m past it; 33 turning left, a median 24.8 m
+  past, inside the junction; and 6 turning right. 13 are elsewhere. [verified] Source: the
+  free_stop_places entries of the free_road block; the method is in
+  [the decision record](../../decisions/ngsim-arterial-free-stop-place.yml). 44 of the stops
+  past a line or elsewhere end their trip within 1 s of coming to rest, so what followed is
+  not seen. [verified] So about a quarter of the free stops are the stops a red light makes
+  with no one ahead, or a blocked junction, and the commonest other kind is a left turn
+  waiting in the junction. [inference]
+  Refitted to those 37 alone, the red-stop profile is again least at b = 2 (2.16 m), with a
+  1.32 and √(ab) 1.63, against b = 2, a 1.48 and √(ab) 1.72 over the other 126. [verified]
+  Source: red_stop_profile_at_line_through and red_stop_profile_others. Their median mean
+  deceleration is 1.62 m/s², against 1.64 over all 163. [verified] So the reading of b and
+  √(ab) holds on the stops most likely to be for a red light. [inference] They are read from up to
   10 s before the stop, so a stop braked for over a longer distance is only partly seen.
   [verified] The yellow-interval formula's 3.05 m/s², in
   [the yellow change interval](../design-parameter/yellow-change-interval.yml), sits near these

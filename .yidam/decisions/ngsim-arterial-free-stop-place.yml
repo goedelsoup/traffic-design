@@ -1,0 +1,35 @@
+id: ngsim-arterial-free-stop-place
+summary: The ngsim-arterial step places each Lankershim stop with no one ahead against the intersections' entry lines, from the crossing fixture's record of where each car last stood, and refits the red-light profile to the stops that stood at a line and then went straight on
+context: |
+  The [free-road events](ngsim-arterial-free-events.yml) fit the IDM's meeting of a red light
+  to 163 stops with no vehicle within 60 m ahead. The IDM node leaves open which of them were
+  for a red light rather than a turn or a pedestrian, since the data hold no signal phases.
+  The trip fixture keeps each trip's period, vehicle and first frame, and the
+  [crossing fixture](ngsim-arterial-queue-discharge.yml) keeps, for each crossing of an entry
+  line, when and how far before it the car last stood, and its movement through the
+  intersection.
+decision: |
+  - **Matching.** A stop is matched to a crossing by the same car when the crossing's last
+    stand began within 1 s of the frame at which the stop came to rest.
+  - **Places.**
+    - *At a line, through*: matched, standing −2 to 10 m before the line, as a queue head is
+      read, and then going straight through.
+    - *At a line, turning*: the same, then turning left or right.
+    - *Before a line*: matched, standing further back.
+    - *Past the last line*: not matched, after the car's last crossing of an entry line,
+      split by that crossing's movement, with the median distance past it.
+    - *Elsewhere*: the rest, including cars with no northbound or southbound crossing.
+    Each place gets a count and its median mean deceleration, and the count of stops whose
+    trip ends within 1 s of coming to rest.
+  - **The red light refitted.** The red-stop profile over b, with v0 and a refitted and T and
+    s0 at the pooled fit, is rerun over the stops at a line going through and over all the
+    others.
+  - **Reads.** The signals go to finding/idm-red-light-start-stop.
+rationale: |
+  - **Where a red light stops a car.** With no one ahead, a car that comes to rest just
+    before an entry line and then goes straight on stopped for the signal or for a blocked
+    junction. A car that turns may have stopped for a gap or a pedestrian, and one that stops
+    inside the junction or mid-block did not stop for the red. So the line-through stops are
+    the nearest the data come to red-light stops.
+  - **The refit, not just the count.** If the fit's b and √(ab) hold on that subset, the
+    reading of the free stops as red-light stops stands without signal phases.

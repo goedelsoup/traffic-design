@@ -79,8 +79,13 @@ description: |
   [inference] The textbook's 1.5 sits just below the lone start, and b of about 1.5 fits stops
   at a red light and behind a queue alike. [inference] So a city street is described by a of
   about 2 for the first car away and 2.5–4 behind it, and b of about 1.5–2 m/s², from one
-  arterial's morning peak. [inference] The data hold no signal phases, so which stops with no
-  one ahead were for a red light rather than a turn or a pedestrian is [open].
+  arterial's morning peak. [inference] The data hold no signal phases, but where the stops
+  were can be read. 37 of the 163 stops with no one ahead came to rest just before an
+  intersection's entry line and then went straight through, and refitted to those alone the
+  stop is again best at b = 2, with √(ab) 1.63. [verified] Source:
+  [first in line on Lankershim](../finding/idm-red-light-start-stop.yml). So b of about 2
+  holds for stops at a red light or a blocked junction. [inference] Which of the two each was
+  is still [open], since without phases the data cannot tell them apart.
   It has no reaction time, and real following does not ask for one. On Lankershim an explicit
   delay worsens the fit even with the other parameters refitted, by 4% at 0.4 s and 41% at
   1.2 s, and reading the leader 0.4 s ahead improves it by 1%, with T less the lead staying
