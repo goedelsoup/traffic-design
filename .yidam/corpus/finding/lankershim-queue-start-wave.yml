@@ -36,6 +36,17 @@ description: |
   about 0.2–0.4 s per car longer than the model does. [inference] Table I's wave sits near
   the freeway figures but its queue leaves at half the observed rate, so no one set here
   fits both. [inference]
+  **Where the spread comes from.** Part of it is each queue's own fit: a slope through four
+  to seven points has a standard error. Taking the mean squared error out of the variance
+  leaves a spread between queues of 4.6 km/h as a standard deviation (95% interval 3.2–5.8),
+  about two thirds of the observed 5.7. [verified] Source: the spread entries of the
+  start_wave block. In the 105 queues of through cars only it is 4.7 km/h, and the seven
+  queues holding a truck or bus and the four holding a turning vehicle have median waves of
+  24.7 and 24.5 km/h. The six approaches' means account for 6% of the variance. [verified]
+  So the spread is neither the fit, nor trucks and turners, nor the approach; it lies
+  between queues of cars at the same line. [inference] That leaves the drivers in each queue
+  and how each met its green, which the data cannot separate, since they hold no phases.
+  [inference]
   **Limits.** It is one street in one morning peak. The data have no signal phases, so a
   head may have waited for a blocked junction rather than a red. Wave queues include trucks
   and turning vehicles. The model's queue all sees the same start, while a real queue's
