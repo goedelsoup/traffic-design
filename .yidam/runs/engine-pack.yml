@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 348fa530adbf9238cc58490006fad22538ea16bcf57c401e7c891fe1af07eccd
+input_state: ff9b79d13cb28cd55dc00d270697ea79443ac3f5f3fcd273f5378be102b1bc22
 input:
-  commit: d5d64d5836a33edfedba3c9fa955d23f14dbafea
+  commit: 85c57feb57fb5351ba9aa7acca32984c5f75c748
   manifest_sha256: 05cefa50f0428da2c069b7f58c789dbcaf5b5cdedae0ff265e98c745adad9975
   config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
   reads:
@@ -22,7 +22,7 @@ input:
   - .yidam/corpus/human-factor/walking-speed.yml
   files:
   - path: .yidam/capabilities/engine-pack.py
-    sha256: f0cefa1753062e29a9a1edc2e91ea1aa5ba162c483c49637995e1aa36a4bbf04
+    sha256: 0e147f13f0d6c70c875b88ca7309dab5e8f3cbaa7b2fd0c0b25ea8f3e977242f
   - path: .yidam/corpus/finding/bottleneck-specific-flow-experiments.yml
     sha256: 29a25d020730c401be383f45e7492cee8a41a15d4ae6ba133f5aeca8dc9f2062
   - path: .yidam/corpus/finding/idm-ring-table-i-simulation.yml
@@ -347,6 +347,6 @@ writes:
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 9f9634ebb024ec5802d14655a74d46495a090aa7f5c30a7f0ca672e0766bd8d5
+  sha256: 345cff3903dc231bf652ea45d5be511367f7a1bf29c501f3c4fece4885abd712
 - path: .yidam/computed/engine-pack.json
-  sha256: 367819a257e136483552a0a227fa60190282857c37b50b79fa7ebfb47aea6eb1
+  sha256: ef245bcddf0c5e92c82aebb87c33e2f4dfb924b92f5c3ed1ee111bd1b1be2c94
