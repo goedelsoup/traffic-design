@@ -179,10 +179,11 @@ Sorted by: kind, then alphabetically.
 | [stair-effective-width.yml](design-parameter/stair-effective-width.yml) | design-parameter | Stair effective width | 4 | 6v / 9i / 1o | — | 53 |
 | [stopping-sight-distance.yml](design-parameter/stopping-sight-distance.yml) | design-parameter | Stopping sight distance | 7 | 5v / 7i / 0o | — | 58 |
 | [walk-interval-duration.yml](design-parameter/walk-interval-duration.yml) | design-parameter | Walk interval duration | 10 | 5v / 9i / 1o | 1v / 0i / 0o | 60 |
-| [yellow-change-interval.yml](design-parameter/yellow-change-interval.yml) | design-parameter | Yellow change interval | 4 | 4v / 5i / 1o | — | 45 |
+| [yellow-change-interval.yml](design-parameter/yellow-change-interval.yml) | design-parameter | Yellow change interval | 6 | 7v / 7i / 0o | — | 61 |
 | [aashto-green-book-stopping-sight-distance.yml](design-standard/aashto-green-book-stopping-sight-distance.yml) | design-standard | AASHTO Green Book stopping sight distance | 5 | 2v / 2i / 1o | — | 30 |
 | [adb-volume-2-escape-route-and-exit-width.yml](design-standard/adb-volume-2-escape-route-and-exit-width.yml) | design-standard | Approved Document B, width and number of escape routes and exits | 6 | 13v / 7i / 1o | — | 57 |
 | [austria-stvo-cyclist-passing-distance.yml](design-standard/austria-stvo-cyclist-passing-distance.yml) | design-standard | Austrian minimum distance for overtaking a cyclist (StVO § 15(4)) | 10 | 9v / 4i / 1o | 3v / 2i / 0o | 77 |
+| [iisr-yellow-three-or-five-seconds.yml](design-standard/iisr-yellow-three-or-five-seconds.yml) | design-standard | IISR part 6 — signal yellow fixed at 3 s or 5 s | 4 | 4v / 2i / 0o | 1v / 0i / 0o | 36 |
 | [inclusive-mobility-2021-dropped-kerb.yml](design-standard/inclusive-mobility-2021-dropped-kerb.yml) | design-standard | Inclusive Mobility dropped kerb | 4 | 6v / 2i / 1o | 0v / 1i / 0o | 35 |
 | [ltn-1-20-cycle-track-buffer-separation.yml](design-standard/ltn-1-20-cycle-track-buffer-separation.yml) | design-standard | LTN 1/20 separation between a cycle track and the carriageway, by speed limit | 12 | 7v / 6i / 2o | 2v / 0i / 0o | 70 |
 | [ltn-1-20-cycle-track-width.yml](design-standard/ltn-1-20-cycle-track-width.yml) | design-standard | LTN 1/20 cycle lane and track widths | 6 | 9v / 4i / 1o | 2v / 1i / 0o | 51 |
@@ -202,6 +203,7 @@ Sorted by: kind, then alphabetically.
 | [sa-dpti-scramble-crossing.yml](design-standard/sa-dpti-scramble-crossing.yml) | design-standard | South Australia DPTI conditions for scramble pedestrian crossings | 5 | 11v / 2i / 1o | — | 47 |
 | [tsm-6-cycle-early-release.yml](design-standard/tsm-6-cycle-early-release.yml) | design-standard | Traffic Signs Manual cycle early release duration | 9 | 7v / 5i / 1o | 2v / 3i / 0o | 64 |
 | [tsm-6-pedestrian-clearance-period.yml](design-standard/tsm-6-pedestrian-clearance-period.yml) | design-standard | Traffic Signs Manual pedestrian clearance period | 10 | 9v / 7i / 1o | 5v / 2i / 0o | 81 |
+| [vwv-stvo-yellow-by-speed-limit.yml](design-standard/vwv-stvo-yellow-by-speed-limit.yml) | design-standard | VwV-StVO — signal yellow set by the approach speed limit | 4 | 4v / 2i / 0o | 1v / 0i / 0o | 36 |
 | [wales-20mph-restricted-roads-default.yml](design-standard/wales-20mph-restricted-roads-default.yml) | design-standard | Wales 20 mph default limit on restricted roads | 8 | 17v / 9i / 2o | 1v / 1i / 0o | 85 |
 | [bicycle-street.yml](facility/bicycle-street.yml) | facility | Bicycle street with motor traffic admitted | 13 | 32v / 9i / 1o | 7v / 4i / 0o | 142 |
 | [bus-stop-bypass.yml](facility/bus-stop-bypass.yml) | facility | Bus stop bypass | 10 | 15v / 7i / 1o | — | 69 |
