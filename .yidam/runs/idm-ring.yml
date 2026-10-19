@@ -5,10 +5,10 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/idm-ring.py
-input_state: 45571d6862014363ec5b7a1a3f2761e9f53a957aa380c7d8eb2c955cf1c4d05e
+input_state: 993257479cc662610ea7484fa7f6c3eb2ff473b303425bbc485ef4df2511dbb3
 input:
-  commit: 165f47e237fb3481d3e1e1762daef79644d7fcd8
-  manifest_sha256: 956b1698e4bb22d6a902f1e511a4dd4ce5dc933d00229fb28c7dc7707b749e52
+  commit: 9f1f5a67de2fcd5d3b51fba0f05e40accd7dbcc0
+  manifest_sha256: 13cc46176fdee02620a9ff61f17f5ac8f135659149a34ea7abde188437592c77
   config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
   reads:
   - .yidam/capabilities/idm-ring.py
@@ -20,8 +20,8 @@ input:
   - path: .yidam/corpus/finding/sugiyama-2008-jam-without-bottleneck.yml
     sha256: 901318d19a5abaeae0f08db42d6968ab6b5bcfe0edb9a15f369cc6f7c5e5bc92
   - path: .yidam/corpus/model/intelligent-driver-model.yml
-    sha256: adfb845ce2ae3e5e00beb384ca823c74af4aed74cdd241b599a19c5a9abdc949
-  resolved_graph_sha256: 4bc63ad8b52c21612a0492143a14c11c95672133bc3e1ac0eb7f6d349fd897d6
+    sha256: ec2a3fa29525d5beedaf3cbafc89b155c7386f14b4bf9e60e0b306b076678454
+  resolved_graph_sha256: c25e4369901cc642bfaffa925f5c4c3bb259d74cba20bc8f62b79d474a2fd1d9
 writes:
 - .yidam/computed/idm-ring.yml
 outputs:
