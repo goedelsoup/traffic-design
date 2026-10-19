@@ -1,0 +1,29 @@
+id: engine-pack-widened-units
+summary: The engine-pack step maps the units city-engine's pack schema added at 097b804 from the spellings corpus nodes use, leaves g/km unmapped, and writes no source terms, since this corpus has no source-term nodes
+context: |
+  city-engine widened its pack schema at 097b804 (pack_format still 1). Its unit enum adds
+  `%`, `ft`, `mi`, `d`, `yr`, `degC`, `ug/m^3`, `dB`, `dB/degC`, `g/(veh*km)` and `min/week`,
+  and an optional top-level `source_terms` section holds emission and forcing terms. The
+  [engine-pack decision](engine-pack.yml) names the units the step maps, so a parameter whose
+  unit is not among them is omitted with that unit as its reason. None of the corpus's
+  parameter nodes is spelled in one of the new units today: `ft/s` is not `ft`, and
+  `mph, with R in ft` is a compound. Three are `unstated`, and each node records that its
+  source gives no unit.
+decision: |
+  - **Spellings.** The unit map adds `%` and `percent` as `%`; `ft`; `mi` and `mile` as `mi`;
+    `d` and `days` as `d`; `yr` and `years` as `yr`; `°C` as `degC`; `µg/m3` and `µg/m³` as
+    `ug/m^3`; `dB`; `dB/°C` as `dB/degC`; `g km-1 vehicle-1` as `g/(veh*km)`; and
+    `minutes/week` as `min/week`. The span stays the node's own text; only the pack's `unit`
+    field is mapped.
+  - **Not `g/km`.** Bare `g/km` does not say per vehicle, so it stays unmapped and a node so
+    spelled is omitted with that unit as its reason.
+  - **No source terms.** The corpus holds no emission or forcing terms, so the pack leaves
+    `source_terms` out.
+  - **The three `unstated` units stay omitted.** Their nodes already say the source states
+    none, and the schema has no unit for an unstated one.
+rationale: |
+  - **Ready before the nodes are.** Mapping the spellings now means a later node in feet,
+    days or percent reaches the pack without another change here, and a unit still missing
+    stays listed by its exact spelling for city-engine to weigh.
+  - **No guess at `g/km`.** Whether a figure is per vehicle is the node's claim to make, not
+    the unit map's.
