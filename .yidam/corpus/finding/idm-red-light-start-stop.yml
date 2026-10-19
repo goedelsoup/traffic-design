@@ -48,7 +48,7 @@ description: |
   with no one ahead, or a blocked junction, and the commonest other kind is a left turn
   waiting in the junction. [inference]
   Refitted to those 37 alone, the red-stop profile is again least at b = 2 (2.16 m), with a
-  1.32 and √(ab) 1.62, against b = 2, a 1.48 and √(ab) 1.72 over the other 126. [verified]
+  1.32 and √(ab) 1.63, against b = 2, a 1.48 and √(ab) 1.72 over the other 126. [verified]
   Source: red_stop_profile_at_line_through and red_stop_profile_others. Their median mean
   deceleration is 1.62 m/s², against 1.64 over all 163. [verified] So the reading of b and
   √(ab) holds on the stops most likely to be for a red light. [inference] They are read from up to

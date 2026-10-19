@@ -82,7 +82,7 @@ description: |
   arterial's morning peak. [inference] The data hold no signal phases, but where the stops
   were can be read. 37 of the 163 stops with no one ahead came to rest just before an
   intersection's entry line and then went straight through, and refitted to those alone the
-  stop is again best at b = 2, with √(ab) 1.62. [verified] Source:
+  stop is again best at b = 2, with √(ab) 1.63. [verified] Source:
   [first in line on Lankershim](../finding/idm-red-light-start-stop.yml). So b of about 2
   holds for stops at a red light or a blocked junction. [inference] Which of the two each was
   is still [open], since without phases the data cannot tell them apart.
