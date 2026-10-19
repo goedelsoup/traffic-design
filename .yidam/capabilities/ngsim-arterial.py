@@ -40,7 +40,8 @@ QUERY = {"$select": COLUMNS, "$where": "location='lankershim'",
 URL = "https://data.transportation.gov/resource/8ect-6jqj.csv?" + urllib.parse.urlencode(QUERY)
 
 NODES = ("model/intelligent-driver-model",
-         "finding/idm-urban-arterial-fit")
+         "finding/idm-urban-arterial-fit",
+         "finding/idm-urban-acceleration-braking")
 
 # ── segmentation, applied at fetch ──────────────────────────────────────────────────────────
 # None of these comes from a source; each is a choice of this connector.
@@ -69,6 +70,14 @@ ITERATIONS_SEGMENT = 150
 AT_BOUND = 0.01      # a fitted value within 1% of the range of a bound is counted at the bound
 STANDSTILL = 0.05    # m moved in 0.5 s by both cars, for at least STANDSTILL_SAMPLES samples
 STANDSTILL_SAMPLES = 4
+# Regimes in which a and b show (Treiber & Kesting 2013): a start from standstill, and an
+# approach to a standing leader. Each profile fixes one parameter on a grid, refits the other
+# four over the segments holding that regime, and reports the error at each grid value.
+STAND = 0.5          # m/s; below this a car is standing
+CRUISE = 8.0         # m/s; a start ends, and an approach begins, at this speed
+GRID_A = (1.0, 1.5, 2.0, 2.5, 3.0, 4.0, 6.0)
+GRID_B = (0.5, 1.0, 1.5, 2.0, 3.0, 4.0, 6.0)
+ITERATIONS_PROFILE = 100
 
 
 # ── fetch ───────────────────────────────────────────────────────────────────────────────────
@@ -239,32 +248,101 @@ def rmse(p, segs):
     return math.sqrt(se / n)
 
 
-def nelder_mead(f, x0, iterations):
-    pts = [list(x0)] + [[x0[j] + (STEPS[j] if j == i else 0) for j in range(5)] for i in range(5)]
+def simplex(f, x0, steps, iterations):
+    n = len(x0)
+    pts = [list(x0)] + [[x0[j] + (steps[j] if j == i else 0) for j in range(n)] for i in range(n)]
     vals = [f(p) for p in pts]
     for _ in range(iterations):
-        order = sorted(range(6), key=lambda i: vals[i])
+        order = sorted(range(n + 1), key=lambda i: vals[i])
         pts, vals = [pts[i] for i in order], [vals[i] for i in order]
-        c = [sum(p[j] for p in pts[:-1]) / 5 for j in range(5)]
-        xr = [c[j] + (c[j] - pts[-1][j]) for j in range(5)]
+        c = [sum(p[j] for p in pts[:-1]) / n for j in range(n)]
+        xr = [c[j] + (c[j] - pts[-1][j]) for j in range(n)]
         fr = f(xr)
         if fr < vals[0]:
-            xe = [c[j] + 2 * (c[j] - pts[-1][j]) for j in range(5)]
+            xe = [c[j] + 2 * (c[j] - pts[-1][j]) for j in range(n)]
             fe = f(xe)
             pts[-1], vals[-1] = (xe, fe) if fe < fr else (xr, fr)
         elif fr < vals[-2]:
             pts[-1], vals[-1] = xr, fr
         else:
-            xc = [c[j] + 0.5 * (pts[-1][j] - c[j]) for j in range(5)]
+            xc = [c[j] + 0.5 * (pts[-1][j] - c[j]) for j in range(n)]
             fc = f(xc)
             if fc < vals[-1]:
                 pts[-1], vals[-1] = xc, fc
             else:
-                for i in range(1, 6):
-                    pts[i] = [pts[0][j] + 0.5 * (pts[i][j] - pts[0][j]) for j in range(5)]
+                for i in range(1, n + 1):
+                    pts[i] = [pts[0][j] + 0.5 * (pts[i][j] - pts[0][j]) for j in range(n)]
                     vals[i] = f(pts[i])
-    i = min(range(6), key=lambda i: vals[i])
-    return clip(pts[i]), vals[i]
+    i = min(range(n + 1), key=lambda i: vals[i])
+    return pts[i], vals[i]
+
+
+def nelder_mead(f, x0, iterations):
+    p, v = simplex(f, x0, STEPS, iterations)
+    return clip(p), v
+
+
+def profile(segs, fixed, grid, start):
+    """Error at each value of parameter `fixed`, the other four refitted from `start`."""
+    free = [i for i in range(5) if i != fixed]
+
+    def full(g, q):
+        p = [0.0] * 5
+        p[fixed] = g
+        for k, i in enumerate(free):
+            p[i] = q[k]
+        return clip(p)
+
+    out = []
+    for g in grid:
+        q, v = simplex(lambda q: rmse(full(g, q), segs), [start[i] for i in free],
+                       [STEPS[i] for i in free], ITERATIONS_PROFILE)
+        out.append((g, v, full(g, q)))
+    return out
+
+
+def speeds_of(x):
+    return [(x[k + 1] - x[k]) / 0.5 for k in range(len(x) - 1)]
+
+
+def starts(seg):
+    """Starts from standstill to CRUISE: (mean acceleration, peak 0.5 s acceleration) each."""
+    v, out, i = speeds_of(seg["xf"]), [], 0
+    while i < len(v):
+        if v[i] >= STAND:
+            i += 1
+            continue
+        j = i
+        while j < len(v) and v[j] < STAND:
+            j += 1
+        k = j
+        while k < len(v) and STAND <= v[k] < CRUISE:
+            k += 1
+        if j < len(v) and k < len(v) and v[k] >= CRUISE:
+            acc = [(v[m + 1] - v[m]) / 0.5 for m in range(max(0, j - 1), k)]
+            out.append((CRUISE / ((k - j + 1) * 0.5), max(acc)))
+        i = k + 1
+    return out
+
+
+def approaches(seg):
+    """Stops from CRUISE behind a leader that stands during the approach: (mean deceleration
+    over the braking distance, peak 0.5 s deceleration) each."""
+    v, vl, out, i = speeds_of(seg["xf"]), speeds_of(seg["xl"]), [], 0
+    while i < len(v):
+        if v[i] < CRUISE:
+            i += 1
+            continue
+        j = i
+        while j < len(v) and v[j] >= STAND:
+            j += 1
+        if j < len(v) and min(vl[i:j + 1]) < STAND:
+            b = max(k for k in range(i, j) if v[k] >= CRUISE)
+            dist = max(0.5, seg["xf"][j] - seg["xf"][b])
+            dec = [(v[m] - v[m + 1]) / 0.5 for m in range(b, j)]
+            out.append((v[b] * v[b] / (2 * dist), max(dec)))
+        i = j + 1
+    return out
 
 
 def quantile(xs, q):
@@ -352,6 +430,15 @@ def main():
     # How far the pooled fit's start moves it: the spread between the two starts' results.
     spread = {name: r(abs(pooled[0][0][i] - pooled[1][0][i])) for i, name in enumerate(NAMES)}
 
+    starting = [s for s in segs if starts(s)]
+    approaching = [s for s in segs if approaches(s)]
+    start_events = [e for s in segs for e in starts(s)]
+    approach_events = [e for s in segs for e in approaches(s)]
+    profile_a = profile(starting, 3, GRID_A, best)
+    profile_b = profile(approaching, 4, GRID_B, best)
+    best_a = min(profile_a, key=lambda row: row[1])
+    best_b = min(profile_b, key=lambda row: row[1])
+
     lines = [
         "format_version: 1",
         "method:",
@@ -378,6 +465,13 @@ def main():
         "    out values within 1% of a bound, whose count is given. Bounds: v0 5–40 m/s,",
         "    T 0.1–4 s, s0 0.1–8 m, a 0.1–6 m/s², b 0.1–8 m/s². Standstill gaps are the median",
         "    gap over runs of at least 2 s in which neither car moves 5 cm in 0.5 s.",
+        "    Regimes: a start is a run from below 0.5 m/s to 8 m/s; an approach is a run from",
+        "    8 m/s to below 0.5 m/s during which the leader stands at some sample. The a profile",
+        "    fixes a on a grid and refits v0, T, s0 and b over the segments holding a start",
+        "    (Nelder–Mead, 100 iterations, from the pooled result); the b profile does the same",
+        "    for b over the segments holding an approach. Observed accelerations are from the",
+        "    smoothed positions: a start's mean is 8 m/s over its duration, an approach's is",
+        "    v²/2d over its braking distance, and each peak is the largest 0.5 s change.",
         "signals:",
         f"  - node: {NODES[0]}",
         f"    ngsim_arterial_segments: {len(segs)}",
@@ -398,6 +492,15 @@ def main():
         f"    ngsim_arterial_standstill_runs: {len(standing)}",
         f"    ngsim_arterial_standstill_gap_p50_m: {r(quantile(standing, 0.5), 2)}",
         f"    ngsim_arterial_segment_rmse_p50_m: {r(quantile(seg_rmse, 0.5), 2)}",
+        f"  - node: {NODES[2]}",
+        f"    ngsim_arterial_starts: {len(start_events)}",
+        f"    ngsim_arterial_approaches: {len(approach_events)}",
+        f"    ngsim_arterial_profile_a_best: {best_a[0]}",
+        f"    ngsim_arterial_profile_b_best: {best_b[0]}",
+        f"    ngsim_arterial_start_mean_acc_p50: {r(quantile([e[0] for e in start_events], 0.5), 2)}",
+        f"    ngsim_arterial_start_peak_acc_p50: {r(quantile([e[1] for e in start_events], 0.5), 2)}",
+        f"    ngsim_arterial_approach_mean_dec_p50: {r(quantile([e[0] for e in approach_events], 0.5), 2)}",
+        f"    ngsim_arterial_approach_peak_dec_p50: {r(quantile([e[1] for e in approach_events], 0.5), 2)}",
         "pooled:",
     ]
     for (p, e), start in zip(pooled, STARTS):
@@ -419,6 +522,22 @@ def main():
     lines.append("standstill_gaps_m:")
     for q in (0.1, 0.5, 0.9):
         lines.append(f"  p{round(q * 100)}: {r(quantile(standing, q), 2)}")
+    lines.append("regimes:")
+    for name, events, holding in (("starts", start_events, starting),
+                                  ("approaches", approach_events, approaching)):
+        lines.append(f"  {name}:")
+        lines.append(f"    events: {len(events)}")
+        lines.append(f"    segments: {len(holding)}")
+        for k, label in ((0, "mean"), (1, "peak")):
+            for q in (0.1, 0.5, 0.9):
+                lines.append(f"    {label}_p{round(q * 100)}: {r(quantile([e[k] for e in events], q), 2)}")
+    for name, rows in (("profile_a", profile_a), ("profile_b", profile_b)):
+        lines.append(f"  {name}:")
+        for g, e, p in rows:
+            lines.append(f"    - {NAMES[3 if name == 'profile_a' else 4]}: {g}")
+            lines.append(f"      rmse_m: {r(e)}")
+            lines.extend(f"      {n}: {r(p[i])}" for i, n in enumerate(NAMES)
+                         if n != NAMES[3 if name == 'profile_a' else 4])
 
     out = os.path.join(os.environ["YIDAM_OUT"], ".yidam", "computed")
     os.makedirs(out, exist_ok=True)

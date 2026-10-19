@@ -23,6 +23,13 @@ method:
     out values within 1% of a bound, whose count is given. Bounds: v0 5–40 m/s,
     T 0.1–4 s, s0 0.1–8 m, a 0.1–6 m/s², b 0.1–8 m/s². Standstill gaps are the median
     gap over runs of at least 2 s in which neither car moves 5 cm in 0.5 s.
+    Regimes: a start is a run from below 0.5 m/s to 8 m/s; an approach is a run from
+    8 m/s to below 0.5 m/s during which the leader stands at some sample. The a profile
+    fixes a on a grid and refits v0, T, s0 and b over the segments holding a start
+    (Nelder–Mead, 100 iterations, from the pooled result); the b profile does the same
+    for b over the segments holding an approach. Observed accelerations are from the
+    smoothed positions: a start's mean is 8 m/s over its duration, an approach's is
+    v²/2d over its braking distance, and each peak is the largest 0.5 s change.
 signals:
   - node: model/intelligent-driver-model
     ngsim_arterial_segments: 2015
@@ -43,6 +50,15 @@ signals:
     ngsim_arterial_standstill_runs: 1871
     ngsim_arterial_standstill_gap_p50_m: 2.73
     ngsim_arterial_segment_rmse_p50_m: 0.88
+  - node: finding/idm-urban-acceleration-braking
+    ngsim_arterial_starts: 827
+    ngsim_arterial_approaches: 844
+    ngsim_arterial_profile_a_best: 3.0
+    ngsim_arterial_profile_b_best: 1.5
+    ngsim_arterial_start_mean_acc_p50: 1.45
+    ngsim_arterial_start_peak_acc_p50: 2.96
+    ngsim_arterial_approach_mean_dec_p50: 1.49
+    ngsim_arterial_approach_peak_dec_p50: 2.96
 pooled:
   - start: [33.333, 1.6, 2.0, 0.73, 1.67]
     v0: 19.743
@@ -100,3 +116,108 @@ standstill_gaps_m:
   p10: 1.4
   p50: 2.73
   p90: 5.02
+regimes:
+  starts:
+    events: 827
+    segments: 809
+    mean_p10: 0.94
+    mean_p50: 1.45
+    mean_p90: 2.29
+    peak_p10: 2.08
+    peak_p50: 2.96
+    peak_p90: 4.6
+  approaches:
+    events: 844
+    segments: 830
+    mean_p10: 0.98
+    mean_p50: 1.49
+    mean_p90: 2.26
+    peak_p10: 1.96
+    peak_p50: 2.96
+    peak_p90: 4.43
+  profile_a:
+    - a: 1.0
+      rmse_m: 8.006
+      v0: 40.0
+      T: 0.304
+      s0: 0.1
+      b: 0.542
+    - a: 1.5
+      rmse_m: 4.814
+      v0: 40.0
+      T: 1.165
+      s0: 1.019
+      b: 1.032
+    - a: 2.0
+      rmse_m: 4.188
+      v0: 30.918
+      T: 1.178
+      s0: 2.413
+      b: 1.133
+    - a: 2.5
+      rmse_m: 4.074
+      v0: 24.068
+      T: 1.181
+      s0: 2.826
+      b: 1.394
+    - a: 3.0
+      rmse_m: 4.057
+      v0: 23.213
+      T: 1.209
+      s0: 2.962
+      b: 1.452
+    - a: 4.0
+      rmse_m: 4.076
+      v0: 22.866
+      T: 1.253
+      s0: 3.055
+      b: 1.294
+    - a: 6.0
+      rmse_m: 4.124
+      v0: 22.658
+      T: 1.293
+      s0: 3.107
+      b: 0.94
+  profile_b:
+    - b: 0.5
+      rmse_m: 3.863
+      v0: 22.994
+      T: 1.188
+      s0: 3.016
+      a: 6.0
+    - b: 1.0
+      rmse_m: 3.772
+      v0: 23.952
+      T: 1.141
+      s0: 2.979
+      a: 3.537
+    - b: 1.5
+      rmse_m: 3.764
+      v0: 23.454
+      T: 1.117
+      s0: 2.942
+      a: 3.222
+    - b: 2.0
+      rmse_m: 3.783
+      v0: 22.995
+      T: 1.105
+      s0: 2.927
+      a: 3.16
+    - b: 3.0
+      rmse_m: 3.834
+      v0: 22.424
+      T: 1.09
+      s0: 2.917
+      a: 3.146
+    - b: 4.0
+      rmse_m: 3.882
+      v0: 22.089
+      T: 1.081
+      s0: 2.917
+      a: 3.164
+    - b: 6.0
+      rmse_m: 3.958
+      v0: 21.713
+      T: 1.069
+      s0: 2.922
+      a: 3.217
