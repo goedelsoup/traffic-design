@@ -35,7 +35,15 @@ description: |
   which differ only in driver parameters, it moved upstream at 11.7–26.4 km/h. [verified] Source: the refit block of `.yidam/computed/idm-ring.yml`; see
   [the IDM](../model/intelligent-driver-model.yml). So the model does not force one wave
   speed; drivers who keep shorter headways or brake harder give a faster wave. [inference]
-  Whether real drivers' wave speed varies the same way is still [open].
+  Real queues' wave speed varies too. On Lankershim in 2005, the start of motion ran back
+  through 115 queues at a signal at a median 24.2 km/h, 18.7–32.6 km/h from the 10th to the
+  90th percentile, and the queues with the faster wave discharged faster, though weakly
+  (r = −0.22, 95% interval −0.35 to −0.08). [verified] Source:
+  [the Lankershim start wave](../finding/lankershim-queue-start-wave.yml). That is the
+  direction the model gives. [inference] A queue moving off is a jam's downstream front, so
+  the signal figure belongs with the freeway ones, and it lies above both. [inference]
+  Whether the spread is the drivers or the queues' trucks, turns and signal timing is still
+  [open], and one street cannot say whether city queues start faster than freeway jams.
   A drone study on a Milan urban freeway, co-authored by Treiber, read lower speeds from its
   trajectories: about 4.3 m/s in dense traffic, about 4 m/s in full stop-and-go, and about
   4.6 m/s from the flow-density plot. [verified] Source:
@@ -83,5 +91,8 @@ links:
     relationship: cites
   - target: ../../catalog/zhang-2014-single-file.md
     relationship: cites
+  - target: ../finding/lankershim-queue-start-wave.yml
+    relationship: related-to
+    claim_tag: inference
   - target: ../flow-phenomenon.ont.yml
     relationship: instance-of
