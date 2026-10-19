@@ -1,0 +1,40 @@
+id: ngsim-arterial-regime-profiles
+summary: The ngsim-arterial step adds a profile of a over the segments holding a start from standstill and of b over those holding an approach to a standing leader, refitting the other four parameters at each grid value, and reports the accelerations those events show
+context: |
+  The pooled Lankershim fit pins T and s0 but not a and b: from two starts a moves by
+  0.73 m/s² at the same error, and a or b hit a bound in a quarter of segment fits. The IDM
+  model node leaves open which a and b describe urban drivers. Treiber & Kesting 2013 say a
+  parameter shows only in the regime that exercises it — a for free acceleration, b for
+  closing on a slower or stopped vehicle — and that parameters a situation never shows "must
+  not be calibrated". Most of the pooled data is queued following, which exercises neither.
+  The same fixture holds hundreds of starts at a green and stops behind a standing queue.
+decision: |
+  - **Regimes.** A start is a run of the follower's 0.5 s speed from below 0.5 m/s to 8 m/s.
+    An approach is a run from 8 m/s to below 0.5 m/s during which the leader stands at some
+    sample. A segment holding at least one of either is in that regime's subset.
+  - **Profiles.** a is fixed at 1, 1.5, 2, 2.5, 3, 4 and 6 m/s², and v0, T, s0 and b are refitted
+    over the start subset by Nelder–Mead for 100 iterations from the pooled best. b is fixed at
+    0.5, 1, 1.5, 2, 3, 4 and 6 m/s² over the approach subset, likewise. Each grid value's error
+    and refitted set are reported.
+  - **Observed accelerations.** For each start, its mean (8 m/s over its duration) and its
+    largest 0.5 s rise; for each approach, its mean deceleration (v²/2d over the braking
+    distance from the last sample at 8 m/s) and its largest 0.5 s fall. Quantiles at 10, 50
+    and 90%.
+  - **Reads.** A new finding, finding/idm-urban-acceleration-braking, carries the regime
+    signals.
+rationale: |
+  - **A profile rather than a point.** A point fit hides how flat the error is. A profile with
+    the others refitted shows the range of a or b the data cannot tell apart, which is the
+    answer the open question needs.
+  - **Subsets by regime.** Fitting a over segments with no start lets queued following set it,
+    where it barely shows. Restricting to segments holding the regime lets the profile be
+    shaped by the episodes that exercise it, while whole segments keep the simulation honest.
+  - **Observed accelerations beside the fit.** The IDM's a is a maximum the model approaches,
+    and its b a comfortable deceleration it may exceed; neither is a mean. Reporting the
+    events' means and peaks lets the fitted values be read against what drivers did, rather
+    than taken as either.
+  - **The red light stays out.** Every follower here has a leader, so a stop at a red light
+    with no car ahead is not in the data. How a red light changes a and b is not answered by
+    this step.
+  - **100 iterations, 4 dimensions.** Enough to settle the four free parameters from the
+    pooled best in prototypes, and keeps the whole step near ten minutes.
