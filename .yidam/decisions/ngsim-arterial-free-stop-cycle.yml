@@ -1,0 +1,37 @@
+id: ngsim-arterial-free-stop-cycle
+summary: The ngsim-arterial step fits one signal cycle to the Lankershim queue heads' move-offs, places each line's green onset in it, and reads a free stop at a line as a red-light wait when it moved off within that line's own spread of queue-head move-offs
+context: |
+  The [free-stop places](ngsim-arterial-free-stop-place.yml) find 37 Lankershim stops with no
+  one ahead that came to rest just before an entry line and went straight through. The IDM
+  node leaves open which of them were for a red light and which for a blocked junction, since
+  the data hold no signal phases. But the [queue discharge](ngsim-arterial-queue-discharge.yml)
+  reads 332 queues whose heads stood at a line and moved off, and on a signalized arterial a
+  head moves off when its green begins. If the signals keep a common cycle, those move-offs
+  recur at one phase of it at each line, and a red-light wait ends at that phase where a wait
+  for a blocked junction need not.
+decision: |
+  - **The cycle.** One cycle length for all six lines, the one that maximises the mean
+    resultant length of the queue heads' move-off times over 90–110 s in steps of 0.05 s, on
+    the two periods' shared clock. Reported with that length, and with the same statistic at
+    60–150 s in steps of 10 s and for each period alone.
+  - **Each line's green onset.** The circular mean phase of its heads' move-offs, and their
+    10th to 90th percentile deviation from it, the line's band.
+  - **The free stops at a line going through.** Each is placed against its own line's onset
+    with its own move-off left out of it. One in lanes 1–5 that moved off within the band is
+    read as having waited out a red; one outside it is reported by how long it stood. Stops in
+    other lanes are counted apart, since the onset is read from lanes 1–5.
+  - **The red light refitted.** The red-stop profile over b, with v0 and a refitted and T and
+    s0 at the pooled fit, is rerun over the stops read as red-light waits.
+  - **Not read.** Whether the signals were fixed-time or actuated: a spread of move-offs is
+    both the drivers and any variation in the green.
+  - **Reads.** The cycle's signals go to a new finding, finding/lankershim-signal-cycle; the
+    stops' to finding/idm-red-light-start-stop.
+rationale: |
+  - **A cycle from the queues.** A queue head is the one car whose moving off is set by the
+    signal and not by a car ahead. With 332 of them over 30 minutes at six lines, a common cycle
+    shows as one length at which they line up, and the other lengths as noise.
+  - **Each line its own band.** Lines differ in how sharply heads move off, by the head's
+    reaction, its distance from the line and the green's variation. A stop held to its own
+    line's spread is asked only whether it moved off as a queue head there does.
+  - **Left out of its own onset.** A free stop at a line is itself a queue head. Leaving it out
+    keeps its move-off from voting for the phase it is tested against.
