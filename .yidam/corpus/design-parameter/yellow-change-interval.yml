@@ -26,8 +26,20 @@ description: |
   dilemma zone safely". The dilemma zone is defined as lying between the distances at which
   10% and 90% of drivers stop at the amber. [verified] Source: §§9.3.5–9.3.7, p.56. So
   where the US formula would give a longer yellow on a fast approach, the UK holds 3 s and
-  tries not to end the green while a driver is in the zone. [inference] Values in
-  jurisdictions other than the US and UK are not in the sources read. [open]
+  tries not to end the green while a driver is in the zone. [inference]
+  **Germany keys it to the speed limit.** As a rule the yellow is 3 s at a 50 km/h limit,
+  4 s at 60 and 5 s at 70, set apart from the intergreen, after a red-and-yellow of 1 s.
+  [verified] Source: [the VwV-StVO rule](../design-standard/vwv-stvo-yellow-by-speed-limit.yml).
+  **France keys it to place.** The yellow is either 3 s, the rule in built-up areas, or 5 s,
+  required at junctions outside them, with no red-and-yellow. [verified] Source:
+  [the IISR rule](../design-standard/iisr-yellow-three-or-five-seconds.yml).
+  So at an urban 50 km/h approach the four jurisdictions read agree on about 3 s, where the
+  formula gives 3.3; they part above it, where the US formula and the German table lengthen
+  the yellow with speed, France lengthens it once for rural junctions, and the UK holds 3 s
+  and moves the problem into detection. [inference] With t = 1 s the German table's 4 and
+  5 s imply a deceleration of about 2.8 and 2.4 m/s², gentler than the formula's 3.05.
+  [inference] Values for Australia, Ireland and other jurisdictions were sought and not
+  obtained. [verified]
 properties:
   symbol: y
   unit: s
@@ -40,6 +52,10 @@ links:
   - target: ../../catalog/mutcd-2009.md
     relationship: cites
   - target: ../../catalog/dft-2019-traffic-signs-manual-chapter-6.md
+    relationship: cites
+  - target: ../../catalog/vwv-stvo-2025-s37-signal-timing.md
+    relationship: cites
+  - target: ../../catalog/iisr-2013-part-6-traffic-signals.md
     relationship: cites
   - target: ../design-parameter.ont.yml
     relationship: instance-of
