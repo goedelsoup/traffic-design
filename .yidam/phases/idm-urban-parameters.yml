@@ -1,0 +1,9 @@
+format_version: 1
+phase: idm-urban-parameters
+type: Investigation
+input:
+  commit: db73cd7a941231566c16733c6541c71812ec154c
+  manifest_sha256: 956b1698e4bb22d6a902f1e511a4dd4ce5dc933d00229fb28c7dc7707b749e52
+  config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
+  kuten: inquiry
+  kuten_revision: 2

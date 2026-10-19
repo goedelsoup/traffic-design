@@ -38,7 +38,33 @@ description: |
   and s0. [inference]
   Neither parameter set was fitted to city streets. Table I comes from a freeway, and the
   refit from a 230 m test track with no signals, parked cars or people crossing. [verified]
-  Which values of T, s0, a and b describe drivers on urban streets at 30–50 km/h is [open].
+  **On city streets.** Fitted to 2,015 car-following segments on a signalized Los Angeles
+  arterial, the model takes T of 1.11–1.13 s and s0 of 2.94–2.98 m, missing the gap by 4.6 m
+  RMS. On the same segments Table I misses by 17.2 m and the ring refit by 9.2 m. [verified]
+  Source: [the Lankershim fit](../finding/idm-urban-arterial-fit.yml). Published city fits put
+  T at 1.02–1.39 s on an inner-city street in Stuttgart and at 1.17 s for human pairs in Waymo's
+  mostly urban data, with signals cut out. [verified] Sources:
+  [Kesting & Treiber 2008](../../catalog/kesting-treiber-2008-calibrating-car-following.md)
+  Table 1, dataset 3; [Treiber & Kesting 2013](../../catalog/treiber-kesting-2013-microscopic-calibration.md)
+  Table 1; [Hu et al. 2023](../../catalog/hu-2023-waymo-car-following.md) Table IX. Roadside
+  radar on a 50 mph arterial gives a median of 1.69 s. [verified] Source:
+  [Schrader et al. 2024](../../catalog/schrader-2024-arterial-radar-calibration.md) Table 3.
+  Cars stopped at red lights in Stuttgart stood 1.39–1.64 m apart, and on Lankershim a median
+  of 2.73 m. [verified] Fitted s0 runs from 1.0 to 4.0 m, highest where vehicle lengths are
+  measured roughly. [inference] Drivers differ: on a Shanghai urban expressway, 42 drivers' T
+  ran 0.36–1.43 s. [verified] Source:
+  [Zhu et al. 2018](../../catalog/zhu-2018-shanghai-urban-expressway.md). So a street at
+  30–50 km/h is described by T of about 1.0–1.4 s, between the freeway's 1.6 s and the ring's
+  0.6 s, and s0 of about 1.5–3 m. [inference]
+  a, b and v0 are not settled by following data. "the desired deceleration is unobservable if
+  the data contain only car-following situations rather than “approaching situations”", and
+  Treiber & Kesting would fix such parameters rather than fit them. [verified] The published
+  global fits above give a of 1.4–2.5 m/s² and b of 0.6–2.4 m/s². [verified] On Lankershim the pooled a is 3.8–4.5 m/s², moving
+  by 0.73 between two starts at the same error, and a, b or v0 hit a bound in over a quarter of segment fits.
+  [verified] The authors' textbook takes a 1.5 and b 2.0 m/s² as typical in cities. [verified]
+  Source: [the errata](../../catalog/treiber-kesting-2017-traffic-flow-dynamics-errata.md).
+  So v0 belongs to the street's speed limit, not to a fit. [inference] Which a and b describe
+  urban drivers, and how a red light ahead changes them, is [open].
   It is a model of following only. Lane changes, which Stern et al. name as the further
   trigger on multi-lane roads, are outside it. [verified]
   Its authors' group supplied the missing decision as a separate rule, the
@@ -80,11 +106,26 @@ links:
   - target: ../finding/sugiyama-2008-jam-without-bottleneck.yml
     relationship: validated-by
     claim_tag: inference
+  - target: ../finding/idm-urban-arterial-fit.yml
+    relationship: validated-by
+    claim_tag: inference
   - target: ../../catalog/treiber-hennecke-helbing-2000.md
     relationship: cites
   - target: ../../catalog/kesting-treiber-helbing-2007-mobil.md
     relationship: cites
   - target: ../../catalog/jiang-2014-car-following-platoon-experiment.md
+    relationship: cites
+  - target: ../../catalog/kesting-treiber-2008-calibrating-car-following.md
+    relationship: cites
+  - target: ../../catalog/treiber-kesting-2013-microscopic-calibration.md
+    relationship: cites
+  - target: ../../catalog/hu-2023-waymo-car-following.md
+    relationship: cites
+  - target: ../../catalog/schrader-2024-arterial-radar-calibration.md
+    relationship: cites
+  - target: ../../catalog/zhu-2018-shanghai-urban-expressway.md
+    relationship: cites
+  - target: ../../catalog/treiber-kesting-2017-traffic-flow-dynamics-errata.md
     relationship: cites
   - target: ../flow-phenomenon/platoon-oscillation-growth.yml
     relationship: related-to

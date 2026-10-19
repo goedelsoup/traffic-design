@@ -1,0 +1,102 @@
+format_version: 1
+method:
+  connector: .yidam/capabilities/ngsim-arterial.py
+  source:
+    doi: "10.21949/1504477"
+    url: "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Cv_vel%2Cv_acc%2Clane_id%2Co_zone%2Cd_zone%2Cint_id%2Csection_id%2Cdirection%2Cmovement%2Cpreceding%2Cfollowing%2Cspace_headway%2Ctime_headway&%24where=location%3D%27lankershim%27&%24order=vehicle_id%2Cframe_id&%24limit=2000000"
+    rows: 1607319
+    bytes: 217489773
+    sha256: "059ae763b2840afcf00cb7adb13815f0a38dc7cee7ebbf3510723a367e429486"
+  fixture_sha256: "e1ccbff8a871cb2479b49e8bc675aee29a56b863aad5a2d212fb7879f2cb3dfd"
+  rule: |
+    NGSIM Lankershim Boulevard, both 15-minute periods. A segment is an uninterrupted run
+    of frames in which a car (class 2) has the same leader, not a motorcycle, in the same
+    lane and direction, with the recorded space headway within 1 m of the positions'
+    separation, a bumper-to-bumper gap of at most 60 m, lasting at least 15 s and reaching
+    5 m/s. Positions are averaged over ±5 frames and kept every 0.5 s.
+    Each follower is simulated from its recorded position and speed behind its recorded
+    leader (linear between samples) with the Intelligent Driver Model, δ = 4 and s1 = 0,
+    ballistic update at 0.1 s. The error is the root mean square of the gap error at
+    the kept samples. The pooled fit minimises it over all segments together (Nelder–Mead
+    from Table I and from v0 15 m/s, T 1.2 s, s0 2 m, a 1.5, b 2.0; the better result is
+    kept). Each segment is then fitted alone from the pooled result; its quantiles leave
+    out values within 1% of a bound, whose count is given. Bounds: v0 5–40 m/s,
+    T 0.1–4 s, s0 0.1–8 m, a 0.1–6 m/s², b 0.1–8 m/s². Standstill gaps are the median
+    gap over runs of at least 2 s in which neither car moves 5 cm in 0.5 s.
+signals:
+  - node: model/intelligent-driver-model
+    ngsim_arterial_segments: 2015
+    ngsim_arterial_pooled_v0_kmh: 72.0
+    ngsim_arterial_pooled_t_s: 1.11
+    ngsim_arterial_pooled_s0_m: 2.98
+    ngsim_arterial_pooled_a: 3.81
+    ngsim_arterial_pooled_b: 1.09
+    ngsim_arterial_rmse_pooled_m: 4.62
+    ngsim_arterial_rmse_table_i_m: 17.22
+    ngsim_arterial_rmse_ring_refit_m: 9.25
+  - node: finding/idm-urban-arterial-fit
+    ngsim_arterial_seconds: 86050
+    ngsim_arterial_follower_speed_p50_kmh: 4.2
+    ngsim_arterial_follower_speed_p95_kmh: 52.3
+    ngsim_arterial_follower_speed_max_kmh: 88.7
+    ngsim_arterial_standing_share: 0.468
+    ngsim_arterial_standstill_runs: 1871
+    ngsim_arterial_standstill_gap_p50_m: 2.73
+    ngsim_arterial_segment_rmse_p50_m: 0.88
+pooled:
+  - start: [33.333, 1.6, 2.0, 0.73, 1.67]
+    v0: 19.743
+    T: 1.129
+    s0: 2.938
+    a: 4.541
+    b: 0.943
+    rmse_m: 4.632
+  - start: [15.0, 1.2, 2.0, 1.5, 2.0]
+    v0: 19.989
+    T: 1.114
+    s0: 2.983
+    a: 3.814
+    b: 1.086
+    rmse_m: 4.625
+pooled_start_spread:
+  v0: 0.246
+  T: 0.015
+  s0: 0.045
+  a: 0.727
+  b: 0.142
+scored:
+  table_i_rmse_m: 17.225
+  ring_refit_rmse_m: 9.246
+per_segment:
+  v0:
+    at_bound: 558
+    p10: 11.087
+    median: 16.25
+    p90: 30.147
+  T:
+    at_bound: 211
+    p10: 0.444
+    median: 0.978
+    p90: 1.773
+  s0:
+    at_bound: 484
+    p10: 1.367
+    median: 2.941
+    p90: 5.31
+  a:
+    at_bound: 907
+    p10: 1.821
+    median: 3.356
+    p90: 5.248
+  b:
+    at_bound: 552
+    p10: 0.372
+    median: 1.446
+    p90: 5.009
+  rmse_m_p10: 0.332
+  rmse_m_p50: 0.882
+  rmse_m_p90: 2.052
+standstill_gaps_m:
+  p10: 1.4
+  p50: 2.73
+  p90: 5.02

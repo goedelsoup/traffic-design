@@ -1,0 +1,51 @@
+class: finding
+label: Fitted to car following on a signalized Los Angeles arterial, the IDM takes T near 1.1 s and s0 near 3 m, and leaves a, b and v0 loosely pinned
+description: |
+  **The data.** NGSIM recorded every vehicle on about 500 m of Lankershim Boulevard, a three- to
+  four-lane arterial through three signalized intersections, for 30 minutes of the 2005 morning
+  peak. [verified] Source:
+  [the NGSIM Lankershim trajectories](../../catalog/ngsim-lankershim-2005-trajectories.md).
+  Cut into runs of a car behind one leader in its lane, at least 15 s long and reaching 5 m/s,
+  they give 2,015 segments, 86,050 s in all. The follower's median speed is 4.2 km/h and its
+  95th percentile 52.3 km/h, and it stands still 47% of the time. [verified]
+  **The pooled fit.** The IDM, with δ = 4, was simulated behind each recorded leader and fitted
+  to the gap over all segments at once. From a city start it gives T 1.114 s, s0 2.983 m,
+  a 3.814 m/s², b 1.086 m/s² and v0 19.99 m/s (72 km/h), with an RMS gap error of 4.63 m.
+  From Table I it gives T 1.129 s, s0 2.938 m, a 4.541, b 0.943 and v0 19.74, at 4.63 m too.
+  [verified] Source: the pooled block of `.yidam/computed/ngsim-arterial.yml`. So T and s0 come
+  out within 0.02 s and 0.05 m from either start, while a moves by 0.73 m/s² and b by 0.14 at
+  the same error. [inference]
+  **The corpus's sets on the same segments.** Table I misses the gap by 17.2 m RMS, and the
+  ring refit (T 0.6 s, s0 1 m) by 9.2 m. [verified] Source: the scored block.
+  **Segment by segment.** Fitted alone, half the segments are matched within 0.88 m. T has a
+  median of 0.98 s and runs 0.44–1.77 s from the 10th to the 90th percentile, with 211 of 2,015
+  fits at a bound. s0 has a median of 2.94 m (1.37–5.31), with 484 at a bound. a, b and v0 hit a
+  bound in 907, 552 and 558 fits. [verified] Source: the per_segment block. Where both cars
+  stand still, the gap has a median of 2.73 m, and 1.40 and 5.02 m at the 10th and 90th
+  percentiles, over 1,871 stops. [verified] Source: the standstill_gaps_m block.
+  So on this street the data pin T at about 1.0–1.1 s and s0 at about 3 m, and agree with the
+  standing gaps. [inference] They do not pin a or b: following in a queue seldom shows a car
+  accelerating freely or closing on a stopped one. [inference] The fitted v0 of 72 km/h is
+  above every speed the followers reach, so it is a setting the data never test, not a desired
+  speed. [inference]
+properties:
+  method: naturalistic
+  effect_value: 1.114
+  effect_unit: s, IDM safe time headway T from the pooled gap fit (Lankershim, 2,015 segments; 1.129 from the Table I start; per-segment median 0.98)
+  conditions: |
+    Lankershim Boulevard, Universal City, Los Angeles, 16 June 2005, 8:30–9:00 a.m., which the
+    metadata calls "primarily congested". [verified] Cars only as followers, behind any leader
+    but a motorcycle, gaps at most 60 m. Positions smoothed over ±0.5 s and sampled every
+    0.5 s. The gap is the difference of the two cars' smoothed positions less the leader's
+    recorded length, so an error in that length enters s0 directly. [verified] The IDM was integrated at 0.1 s
+    with δ = 4 and s1 = 0, and fitted by Nelder–Mead within v0 5–40 m/s, T 0.1–4 s, s0
+    0.1–8 m, a 0.1–6 m/s² and b 0.1–8 m/s². [verified] One street, one morning peak, one
+    signal plan; no speed limit is stated in the metadata. [verified]
+  standing: inference
+links:
+  - target: ../../catalog/ngsim-lankershim-2005-trajectories.md
+    relationship: cites
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../finding.ont.yml
+    relationship: instance-of
