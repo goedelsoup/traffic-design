@@ -1,0 +1,9 @@
+format_version: 1
+phase: engine-pack-widened-units
+type: Synthesis
+input:
+  commit: 45e97cf55c82ea43941f8f15eda93c9ecc2c20aa
+  manifest_sha256: 05cefa50f0428da2c069b7f58c789dbcaf5b5cdedae0ff265e98c745adad9975
+  config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
+  kuten: inquiry
+  kuten_revision: 2
