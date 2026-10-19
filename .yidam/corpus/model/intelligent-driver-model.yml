@@ -68,12 +68,19 @@ description: |
   is least at a = 3 and b = 1.5 m/s², and within 1% of it for a of 2.5–4 and b of 1–2. a below
   2 fits badly. [verified] The drivers' mean start was 1.45 m/s² and peak 2.96, and their mean
   stop 1.49. [verified] Source:
-  [acceleration and braking on Lankershim](../finding/idm-urban-acceleration-braking.yml). The
-  model's a is a ceiling it eases off below v0, so it fits near the peak of a start, not its
-  mean, and the textbook's 1.5 launches too slowly; b fits the mean stop. [inference] So a city
-  street is described by a of about 2.5–4 and b of about 1–2 m/s², best near 3 and 1.5, from
-  one arterial's morning peak. [inference] Every follower there had a car ahead, so how a red
-  light with no car ahead changes a and b is [open].
+  [acceleration and braking on Lankershim](../finding/idm-urban-acceleration-braking.yml). With
+  no vehicle within 60 m ahead, as for the first car at a red light, drivers started and
+  stopped about a tenth harder on average. Fitted to each of 240 such starts, the model's
+  free-road start takes a median a of 1.9 m/s² (1.3–2.5). A red light, met as a standing
+  obstacle, pins √(ab) near 1.7 m/s², which b of 1.5–2 fits. [verified] Source:
+  [first in line on Lankershim](../finding/idm-red-light-start-stop.yml). So a in the model
+  depends on whether someone is ahead: a lone start fits near its mean acceleration, 1.78,
+  while a follower's fit rises to about 3, where the gap term holds the model below a.
+  [inference] The textbook's 1.5 sits just below the lone start, and b of about 1.5 fits stops
+  at a red light and behind a queue alike. [inference] So a city street is described by a of
+  about 2 for the first car away and 2.5–4 behind it, and b of about 1.5–2 m/s², from one
+  arterial's morning peak. [inference] The data hold no signal phases, so which stops with no
+  one ahead were for a red light rather than a turn or a pedestrian is [open].
   It is a model of following only. Lane changes, which Stern et al. name as the further
   trigger on multi-lane roads, are outside it. [verified]
   Its authors' group supplied the missing decision as a separate rule, the
@@ -119,6 +126,9 @@ links:
     relationship: validated-by
     claim_tag: inference
   - target: ../finding/idm-urban-acceleration-braking.yml
+    relationship: validated-by
+    claim_tag: inference
+  - target: ../finding/idm-red-light-start-stop.yml
     relationship: validated-by
     claim_tag: inference
   - target: ../../catalog/treiber-hennecke-helbing-2000.md
