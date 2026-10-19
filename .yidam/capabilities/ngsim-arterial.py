@@ -653,8 +653,39 @@ def start_wave(queue):
     if stt == 0:
         return None
     speed = sum((t - mt) * (x - mx) for t, x in zip(ts, xs)) / stt
+    left = sum((x - mx - speed * (t - mt)) ** 2 for t, x in zip(ts, xs))
     return {"speed": speed, "spacing": (xs[-1] - xs[0]) / (len(xs) - 1),
-            "delay": (ts[-1] - ts[0]) / (len(ts) - 1)}
+            "delay": (ts[-1] - ts[0]) / (len(ts) - 1),
+            "se": math.sqrt(left / (len(xs) - 2) / stt),
+            "approach": queue["approach"],
+            "through_cars": all(c["class"] == 2 and c["movement"] == 1 for c in queue["cars"]),
+            "heavy": any(c["class"] != 2 for c in queue["cars"]),
+            "turning": any(c["movement"] != 1 for c in queue["cars"])}
+
+
+def between_queues(waves, rng):
+    """Standard deviation of wave speed between queues once each fit's error is taken out,
+    m/s, its 95% bootstrap interval, the observed one, and the between share of the variance."""
+    def split(ws):
+        speeds = [w["speed"] for w in ws]
+        mean = sum(speeds) / len(speeds)
+        observed = sum((v - mean) ** 2 for v in speeds) / (len(speeds) - 1)
+        error = sum(w["se"] ** 2 for w in ws) / len(ws)
+        return observed, max(0.0, observed - error)
+    observed, between = split(waves)
+    sds = [math.sqrt(split([rng.choice(waves) for _ in waves])[1]) for _ in range(BOOTSTRAP)]
+    return {"queues": len(waves), "observed_sd": math.sqrt(observed), "between_sd": math.sqrt(between),
+            "lo": quantile(sds, 0.025), "hi": quantile(sds, 0.975), "share": between / observed}
+
+
+def eta_squared(waves):
+    """Share of the variance of wave speed that lies between the approaches' means."""
+    mean = sum(w["speed"] for w in waves) / len(waves)
+    groups = {}
+    for w in waves:
+        groups.setdefault(w["approach"], []).append(w["speed"])
+    between = sum(len(g) * (sum(g) / len(g) - mean) ** 2 for g in groups.values())
+    return between / sum((w["speed"] - mean) ** 2 for w in waves)
 
 
 def pearson(pairs):
@@ -961,6 +992,10 @@ def main():
     paired = [w for w in waves if w["headway"] is not None]
     wave_vs_headway = correlation([(w["speed"], w["headway"]) for w in paired], wave_rng)
     wave_vs_delay = correlation([(w["speed"], w["delay"]) for w in waves], wave_rng)
+    spread_rng = random.Random(SEED)
+    spread = between_queues(waves, spread_rng)
+    spread_through = between_queues([w for w in waves if w["through_cars"]], spread_rng)
+    approach_share = eta_squared(waves)
     queued_length = quantile([c["length_cm"] / 100 for q in qs for c in q["cars"] if c["class"] == 2], 0.5)
     released = [(name, p, released_queue(p, queued_length))
                 for name, p in (("lankershim_pooled", best), ("table_i", TABLE_I), ("ring_refit", RING_REFIT))]
@@ -1027,10 +1062,13 @@ def main():
         "    Start wave: in each queue of at least 4 vehicles, the least-squares slope of standing",
         "    distance before the line on the time of moving off. Its Pearson correlation with the",
         "    queue's mean headway from the fourth position on, and with its mean start delay, has a",
-        "    95% bootstrap interval over queues. In the model, 15 cars of the queued through cars'",
+        "    95% bootstrap interval over queues. In the model, 15 cars of the queued cars'",
         "    median length stand s0 apart behind the line and are released together with nothing",
         "    ahead (0.01 s steps); the wave is the spacing over the mean start delay from the",
         "    third car on, and the headway is between rear crossings from the fourth car on.",
+        "    Spread: the variance of wave speed less the mean squared standard error of each",
+        "    queue's slope, as a standard deviation between queues with a 95% bootstrap interval,",
+        "    for all queues and for those of through cars only; eta squared over the approaches.",
         "signals:",
         f"  - node: {NODES[0]}",
         f"    ngsim_arterial_segments: {len(segs)}",
@@ -1103,6 +1141,10 @@ def main():
         f"    ngsim_arterial_wave_delay_r: {r(wave_vs_delay[0], 2)}",
         f"    ngsim_arterial_idm_pooled_wave_kmh: {r(released[0][2]['wave'] * 3.6, 1)}",
         f"    ngsim_arterial_idm_pooled_saturation_headway_s: {r(released[0][2]['headway'], 2)}",
+        f"    ngsim_arterial_wave_between_queue_sd_kmh: {r(spread['between_sd'] * 3.6, 1)}",
+        f"    ngsim_arterial_wave_between_queue_share: {r(spread['share'], 2)}",
+        f"    ngsim_arterial_wave_through_car_between_sd_kmh: {r(spread_through['between_sd'] * 3.6, 1)}",
+        f"    ngsim_arterial_wave_approach_eta2: {r(approach_share, 3)}",
         "pooled:",
     ]
     for (p, e), start in zip(pooled, STARTS):
@@ -1212,6 +1254,15 @@ def main():
     for name, (rho, lo, hi), count in (("wave_vs_headway", wave_vs_headway, len(paired)),
                                        ("wave_vs_delay", wave_vs_delay, len(waves))):
         lines.append(f"  {name}: {{queues: {count}, r: {r(rho)}, ci95: [{r(lo)}, {r(hi)}]}}")
+    lines.append("  spread:")
+    for name, sp in (("all", spread), ("through_cars", spread_through)):
+        lines.append(f"    {name}: {{queues: {sp['queues']}, observed_sd_kmh: {r(sp['observed_sd'] * 3.6, 2)}, "
+                     f"between_sd_kmh: {r(sp['between_sd'] * 3.6, 2)}, ci95_kmh: [{r(sp['lo'] * 3.6, 2)}, "
+                     f"{r(sp['hi'] * 3.6, 2)}], between_share: {r(sp['share'], 2)}}}")
+    for name, key in (("with_heavy", "heavy"), ("with_turning", "turning")):
+        group = [w["speed"] * 3.6 for w in waves if w[key]]
+        lines.append(f"    {name}: {{queues: {len(group)}, p50_kmh: {r(quantile(group, 0.5), 1)}}}")
+    lines.append(f"    approach_eta2: {r(approach_share, 3)}")
     lines.append(f"  model_car_length_m: {r(queued_length, 2)}")
     lines.append("  released_queue:")
     for name, p, out_ in released:
