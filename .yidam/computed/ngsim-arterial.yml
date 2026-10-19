@@ -39,6 +39,12 @@ method:
     a standing obstacle s0 beyond where each car came to rest, T and s0 at the pooled
     best, over up to 10 s before the stop: b on the grid with v0 and a refitted, and
     with a held at 3 (60 iterations each).
+    Reaction time: the pooled fit is rerun with the follower's gap, own speed and
+    approach rate read τ late, linear between 0.1 s steps (delay); with them then
+    extrapolated as s − τΔv and v + τv̇ (anticipate); or with the leader's position and
+    speed read θ later than now, at its last speed past the record's end (ahead). At each
+    point the error is given with the pooled parameters held, and with all five refitted
+    over all segments (Nelder–Mead, 100 iterations, from the pooled result).
 signals:
   - node: model/intelligent-driver-model
     ngsim_arterial_segments: 2015
@@ -80,6 +86,15 @@ signals:
     ngsim_arterial_free_start_a_p50: 1.9
     ngsim_arterial_red_stop_b_best: 2.0
     ngsim_arterial_red_stop_b_best_a_held: 1.5
+  - node: finding/idm-reaction-time-arterial-fit
+    ngsim_arterial_delay_rmse_0_4_m: 4.81
+    ngsim_arterial_delay_rmse_0_8_m: 5.16
+    ngsim_arterial_delay_rmse_1_2_m: 6.54
+    ngsim_arterial_anticipate_rmse_0_8_m: 5.0
+    ngsim_arterial_delay_held_rmse_0_4_m: 4.83
+    ngsim_arterial_ahead_best_s: 0.4
+    ngsim_arterial_ahead_best_rmse_m: 4.57
+    ngsim_arterial_ahead_best_t_s: 1.47
 pooled:
   - start: [33.333, 1.6, 2.0, 0.73, 1.67]
     v0: 19.743
@@ -242,6 +257,17 @@ regimes:
       T: 1.069
       s0: 2.922
       a: 3.217
+reaction:
+  - {mode: delay, s: 0.4, rmse_held_m: 4.828, rmse_m: 4.806, v0: 19.344, T: 1.073, s0: 2.815, a: 4.088, b: 1.281}
+  - {mode: delay, s: 0.8, rmse_held_m: 5.399, rmse_m: 5.165, v0: 18.771, T: 0.961, s0: 2.929, a: 3.842, b: 1.998}
+  - {mode: delay, s: 1.2, rmse_held_m: 8.346, rmse_m: 6.54, v0: 19.255, T: 1.006, s0: 2.504, a: 2.883, b: 3.068}
+  - {mode: anticipate, s: 0.4, rmse_held_m: 4.797, rmse_m: 4.759, v0: 19.646, T: 1.108, s0: 2.903, a: 4.837, b: 1.353}
+  - {mode: anticipate, s: 0.8, rmse_held_m: 5.398, rmse_m: 5.003, v0: 19.249, T: 0.99, s0: 2.844, a: 4.349, b: 4.113}
+  - {mode: anticipate, s: 1.2, rmse_held_m: 7.778, rmse_m: 5.486, v0: 19.074, T: 0.849, s0: 3.076, a: 3.627, b: 8.0}
+  - {mode: ahead, s: 0.2, rmse_held_m: 4.754, rmse_m: 4.591, v0: 20.435, T: 1.291, s0: 3.039, a: 3.388, b: 1.392}
+  - {mode: ahead, s: 0.4, rmse_held_m: 5.182, rmse_m: 4.569, v0: 20.869, T: 1.472, s0: 3.103, a: 3.153, b: 1.716}
+  - {mode: ahead, s: 0.6, rmse_held_m: 5.832, rmse_m: 4.576, v0: 21.22, T: 1.659, s0: 3.139, a: 3.118, b: 2.068}
+  - {mode: ahead, s: 0.8, rmse_held_m: 6.618, rmse_m: 4.604, v0: 21.551, T: 1.848, s0: 3.174, a: 3.206, b: 2.741}
 free_road:
   free_starts:
     events: 240

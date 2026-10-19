@@ -81,6 +81,14 @@ description: |
   about 2 for the first car away and 2.5–4 behind it, and b of about 1.5–2 m/s², from one
   arterial's morning peak. [inference] The data hold no signal phases, so which stops with no
   one ahead were for a red light rather than a turn or a pedestrian is [open].
+  It has no reaction time, and real following does not ask for one. On Lankershim an explicit
+  delay worsens the fit even with the other parameters refitted, by 4% at 0.4 s and 41% at
+  1.2 s, and reading the leader 0.4 s ahead improves it by 1%, with T less the lead staying
+  near 1.07 s. [verified] Source:
+  [reaction time on Lankershim](../finding/idm-reaction-time-arterial-fit.yml). Added to the
+  fitted set without anticipation, a delay of 0.35 s jams Sugiyama's ring. [verified] Source:
+  [reaction delay on the ring](../finding/idm-reaction-delay-ring.yml). So the delay-free form
+  stands for drivers whose anticipation covers their reaction time. [inference]
   It is a model of following only. Lane changes, which Stern et al. name as the further
   trigger on multi-lane roads, are outside it. [verified]
   Its authors' group supplied the missing decision as a separate rule, the
@@ -132,6 +140,9 @@ links:
     relationship: validated-by
     claim_tag: inference
   - target: ../finding/idm-reaction-delay-ring.yml
+    relationship: validated-by
+    claim_tag: inference
+  - target: ../finding/idm-reaction-time-arterial-fit.yml
     relationship: validated-by
     claim_tag: inference
   - target: ../../catalog/treiber-hennecke-helbing-2000.md

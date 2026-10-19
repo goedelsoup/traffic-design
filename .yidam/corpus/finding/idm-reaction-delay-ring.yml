@@ -41,9 +41,11 @@ description: |
   [verified] So what destabilises is the delay left after anticipation, not the reaction time
   itself. [inference]
   The Lankershim fit had no delay in the model, so its parameters already absorb whatever net
-  delay those drivers had, and adding τ to them counts some of it twice. [inference] Fitting τ
-  with anticipation to the same trajectories would give the net delay directly. It has not been
-  done here. [verified]
+  delay those drivers had, and adding τ to them counts some of it twice. [inference] Fitted to
+  the same trajectories, a delay only worsens the fit, and reading the leader ahead slightly
+  improves it; see [reaction time on Lankershim](idm-reaction-time-arterial-fit.yml).
+  [verified] So those drivers' net delay is near zero, below the 0.35 s that jams the ring.
+  [inference]
 properties:
   method: simulation
   effect_value: 0.35

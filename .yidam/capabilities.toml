@@ -58,7 +58,7 @@ verb   = "extract"
 [capability.ngsim-arterial]
 kind   = "calculator"
 run    = ["python3", ".yidam/capabilities/ngsim-arterial.py"]
-reads  = [".yidam/capabilities/ngsim-arterial.py", ".yidam/capabilities/fixtures/ngsim-arterial/**", ".yidam/corpus/model/intelligent-driver-model.yml", ".yidam/corpus/finding/idm-urban-arterial-fit.yml", ".yidam/corpus/finding/idm-urban-acceleration-braking.yml", ".yidam/corpus/finding/idm-red-light-start-stop.yml"]
+reads  = [".yidam/capabilities/ngsim-arterial.py", ".yidam/capabilities/fixtures/ngsim-arterial/**", ".yidam/corpus/model/intelligent-driver-model.yml", ".yidam/corpus/finding/idm-urban-arterial-fit.yml", ".yidam/corpus/finding/idm-urban-acceleration-braking.yml", ".yidam/corpus/finding/idm-red-light-start-stop.yml", ".yidam/corpus/finding/idm-reaction-time-arterial-fit.yml"]
 writes = [".yidam/computed/ngsim-arterial.yml"]
 verb   = "extract"
 

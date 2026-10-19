@@ -33,8 +33,13 @@ description: |
   ahead offsets much of a reaction time, leaving stability close to the delay-free IDM's.
   [verified] Source:
   [Treiber, Kesting & Helbing 2006](../../catalog/treiber-kesting-helbing-2006-delays-anticipation.md).
-  That is why a delay-free model can still fit real following. [inference]
-  How much net delay real drivers keep after anticipation is [open].
+  That is why a delay-free model can still fit real following. [inference] Fitted to
+  Lankershim followers, an explicit delay only worsens the IDM's fit, and reading the leader
+  about 0.4 s ahead slightly improves it, so those drivers keep no net delay. [verified] Source:
+  [reaction time on Lankershim](../finding/idm-reaction-time-arterial-fit.yml) and
+  [Kesting & Treiber 2008](../../catalog/kesting-treiber-2008-calibrating-car-following.md),
+  who found the same on three Stuttgart records. Whether drivers elsewhere or distracted ones
+  keep a positive net delay is [open].
   Which real driver traits set the critical density is [open]. Sugiyama's freeway critical
   density of about 25 veh/km cannot be compared with the ring densities, of 96 veh/km (22
   cars on 230 m) and 81–85 veh/km (21–22 cars on 260 m), because the rings ran at 30 km/h
@@ -60,6 +65,10 @@ links:
   - target: ../../catalog/treiber-hennecke-helbing-2000.md
     relationship: cites
   - target: ../../catalog/bando-2000-delay-of-vehicle-motion-ovm.md
+    relationship: cites
+  - target: ../../catalog/treiber-kesting-helbing-2006-delays-anticipation.md
+    relationship: cites
+  - target: ../../catalog/kesting-treiber-2008-calibrating-car-following.md
     relationship: cites
   - target: ../model/optimal-velocity-model.yml
     relationship: related-to

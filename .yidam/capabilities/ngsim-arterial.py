@@ -47,7 +47,8 @@ URL = "https://data.transportation.gov/resource/8ect-6jqj.csv?" + urllib.parse.u
 NODES = ("model/intelligent-driver-model",
          "finding/idm-urban-arterial-fit",
          "finding/idm-urban-acceleration-braking",
-         "finding/idm-red-light-start-stop")
+         "finding/idm-red-light-start-stop",
+         "finding/idm-reaction-time-arterial-fit")
 
 # ── segmentation, applied at fetch ──────────────────────────────────────────────────────────
 # None of these comes from a source; each is a choice of this connector.
@@ -94,6 +95,8 @@ SEED = 20050616
 ITERATIONS_START = 80
 ITERATIONS_STOP = 60
 A_HELD = 3.0             # the regime profile's best a, held in the second stop profile
+GRID_DELAY = (0.4, 0.8, 1.2)        # s, reaction delay, alone and with temporal anticipation
+GRID_AHEAD = (0.2, 0.4, 0.6, 0.8)   # s, leader read ahead (a negative reaction time)
 
 
 # ── fetch ───────────────────────────────────────────────────────────────────────────────────
@@ -281,6 +284,77 @@ def simulate(p, seg):
                 v += acc * DT
             lead += vl * DT
     return se, n
+
+
+def simulate_lagged(p, seg, lag_s, mode):
+    """As simulate, with a reaction time. mode "delay" reads the gap, own speed and approach
+    rate lag_s late (Treiber, Kesting and Helbing 2006, Eq. 2); "anticipate" also extrapolates
+    them (their Eqs. 9-11); "ahead" reads the leader lag_s later than now."""
+    v0, t, s0, a, b = p
+    xl, gap_obs, length = seg["xl"], seg["gap"], seg["length"]
+    x, v, se = seg["xf"][0], seg["v"], 0.0
+    root = 2 * math.sqrt(a * b)
+    sub = round(0.5 / DT)
+    half = 0.5 * DT * DT
+    n = len(xl)
+    lag = int(lag_s / DT + 1e-9)
+    beta = lag_s / DT - lag
+    hs, hv, hdv, hacc = [], [], [], []
+    acc = 0.0
+    end = 0.5 * (n - 1)
+    for k in range(n):
+        e = xl[k] - x - length - gap_obs[k]
+        se += e * e
+        if k + 1 == n:
+            break
+        vl = (xl[k + 1] - xl[k]) * 2.0
+        for j in range(sub):
+            if mode == "ahead":
+                at = 0.5 * k + j * DT + lag_s
+                if at >= end:
+                    vla = (xl[-1] - xl[-2]) * 2.0
+                    lead = xl[-1] + vla * (at - end)
+                else:
+                    i = int(at / 0.5)
+                    vla = (xl[i + 1] - xl[i]) * 2.0
+                    lead = xl[i] + vla * (at - 0.5 * i)
+                s, vv, dv = lead - x - length, v, v - vla
+            else:
+                hs.append(xl[k] + vl * j * DT - x - length)
+                hv.append(v)
+                hdv.append(v - vl)
+                hacc.append(acc)
+                m = len(hs) - 1
+                i0, i1 = max(0, m - lag), max(0, m - lag - 1)
+                s = (1 - beta) * hs[i0] + beta * hs[i1]
+                vv = (1 - beta) * hv[i0] + beta * hv[i1]
+                dv = (1 - beta) * hdv[i0] + beta * hdv[i1]
+                if mode == "anticipate":
+                    s -= lag_s * dv
+                    vv = max(0.0, vv + lag_s * ((1 - beta) * hacc[i0] + beta * hacc[i1]))
+            if s < 0.1:
+                s = 0.1
+            dyn = vv * t + vv * dv / root
+            ratio = (s0 + (dyn if dyn > 0 else 0.0)) / s
+            w = vv / v0
+            w *= w
+            acc = a * (1 - w * w - ratio * ratio)
+            if v + acc * DT < 0:                # stops within the step
+                x -= v * v / (2 * acc)
+                v, acc = 0.0, 0.0
+            else:
+                x += v * DT + acc * half
+                v += acc * DT
+    return se, n
+
+
+def rmse_lagged(p, segs, lag_s, mode):
+    p, se, n = clip(p), 0.0, 0
+    for seg in segs:
+        e, k = simulate_lagged(p, seg, lag_s, mode)
+        se += e
+        n += k
+    return math.sqrt(se / n)
 
 
 def clip(p):
@@ -626,6 +700,15 @@ def main():
                        [20.0], [3.0], ITERATIONS_STOP)
         stop_held.append((g, e, bounded(q[0], 0)))
     stop_best = min(stop_profile, key=lambda row: row[1])
+
+    reaction = []
+    for mode, grid in (("delay", GRID_DELAY), ("anticipate", GRID_DELAY), ("ahead", GRID_AHEAD)):
+        for g in grid:
+            held = rmse_lagged(best, segs, g, mode)
+            q, e = simplex(lambda q: rmse_lagged(q, segs, g, mode), list(best), STEPS, ITERATIONS_PROFILE)
+            reaction.append((mode, g, held, e, clip(q)))
+    by = {(row[0], row[1]): row for row in reaction}
+    ahead_best = min((row for row in reaction if row[0] == "ahead"), key=lambda row: row[3])
     held_best = min(stop_held, key=lambda row: row[1])
 
     lines = [
@@ -670,6 +753,12 @@ def main():
         "    a standing obstacle s0 beyond where each car came to rest, T and s0 at the pooled",
         "    best, over up to 10 s before the stop: b on the grid with v0 and a refitted, and",
         "    with a held at 3 (60 iterations each).",
+        "    Reaction time: the pooled fit is rerun with the follower's gap, own speed and",
+        "    approach rate read τ late, linear between 0.1 s steps (delay); with them then",
+        "    extrapolated as s − τΔv and v + τv̇ (anticipate); or with the leader's position and",
+        "    speed read θ later than now, at its last speed past the record's end (ahead). At each",
+        "    point the error is given with the pooled parameters held, and with all five refitted",
+        "    over all segments (Nelder–Mead, 100 iterations, from the pooled result).",
         "signals:",
         f"  - node: {NODES[0]}",
         f"    ngsim_arterial_segments: {len(segs)}",
@@ -711,6 +800,15 @@ def main():
         f"    ngsim_arterial_free_start_a_p50: {r(quantile(start_a, 0.5), 2)}",
         f"    ngsim_arterial_red_stop_b_best: {stop_best[0]}",
         f"    ngsim_arterial_red_stop_b_best_a_held: {held_best[0]}",
+        f"  - node: {NODES[4]}",
+        f"    ngsim_arterial_delay_rmse_0_4_m: {r(by[('delay', 0.4)][3], 2)}",
+        f"    ngsim_arterial_delay_rmse_0_8_m: {r(by[('delay', 0.8)][3], 2)}",
+        f"    ngsim_arterial_delay_rmse_1_2_m: {r(by[('delay', 1.2)][3], 2)}",
+        f"    ngsim_arterial_anticipate_rmse_0_8_m: {r(by[('anticipate', 0.8)][3], 2)}",
+        f"    ngsim_arterial_delay_held_rmse_0_4_m: {r(by[('delay', 0.4)][2], 2)}",
+        f"    ngsim_arterial_ahead_best_s: {ahead_best[1]}",
+        f"    ngsim_arterial_ahead_best_rmse_m: {r(ahead_best[3], 2)}",
+        f"    ngsim_arterial_ahead_best_t_s: {r(ahead_best[4][1], 2)}",
         "pooled:",
     ]
     for (p, e), start in zip(pooled, STARTS):
@@ -748,6 +846,11 @@ def main():
             lines.append(f"      rmse_m: {r(e)}")
             lines.extend(f"      {n}: {r(p[i])}" for i, n in enumerate(NAMES)
                          if n != NAMES[3 if name == 'profile_a' else 4])
+
+    lines.append("reaction:")
+    for mode, g, held, e, q in reaction:
+        lines.append(f"  - {{mode: {mode}, s: {g}, rmse_held_m: {r(held)}, rmse_m: {r(e)}, "
+                     + ", ".join(f"{n}: {r(q[i])}" for i, n in enumerate(NAMES)) + "}")
 
     lines.append("free_road:")
     for kind in ("start", "stop"):

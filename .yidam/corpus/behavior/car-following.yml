@@ -23,7 +23,13 @@ description: |
   for city drivers in the model, the instability comes from delay rather than over-braking.
   [inference] That delay is a third of measured reaction times, and anticipating the cars
   further ahead offsets much of a driver's reaction time, so the delay that counts is what is
-  left after anticipation. [inference] How large that net delay is for real drivers is [open].
+  left after anticipation. [inference] Followers on the same Los Angeles arterial keep none:
+  an explicit delay worsens the model's fit to them, by 4% at 0.4 s and 41% at 1.2 s with the
+  other parameters refitted, and reading the leader 0.4 s ahead improves it by 1%. [verified]
+  Source: [reaction time on Lankershim](../finding/idm-reaction-time-arterial-fit.yml). So in
+  the model those drivers stay on the stable side of the ring's 0.35 s. The ring's own
+  drivers, at far shorter headways, jam in the refit sets with no lag at all. [inference] Whether distracted drivers, or
+  drivers on other streets, keep a positive net delay is [open].
 properties:
   behavior_kind: spacing
 links:

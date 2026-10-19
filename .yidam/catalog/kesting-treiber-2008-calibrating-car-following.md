@@ -1,6 +1,6 @@
 ---
 name: "Kesting & Treiber 2008 — Calibrating car-following models by using trajectory data: methodological study"
-description: "IDM and velocity-difference model fitted by genetic algorithm to three radar-car records from a one-lane Stuttgart city road in the 1995 afternoon peak, red-light stops included; Table 1 gives the IDM parameters per record and error measure; read in full from arXiv."
+description: "IDM and velocity-difference model fitted by genetic algorithm to three radar-car records from a one-lane Stuttgart city road in the 1995 afternoon peak, red-light stops included; Table 1 gives the IDM parameters per record and error measure, and Figure 4 finds that an explicit reaction time does not lower the fit error; read in full from arXiv."
 type: paper
 obtained: true
 retrieved: 2026-10-18
@@ -42,6 +42,23 @@ The whole arXiv version.
   lights. The bumper-to-bumper distances are sstop,1 = 1.39 m, sstop,2 = 1.42 m and
   sstop,3 = 1.64 m."
 
+- **An explicit reaction time (the section "Consideration of an Explicit Reaction Time").** A
+  reaction time Tr is added "by evaluating the right-hand side at a previous time t − Tr", with
+  linear interpolation between steps (Eq. 14) and the empirical data as initial conditions.
+  Tr is varied from 0 to 1.8 s "while keeping the other parameters at their optimal values as
+  listed in Table 1 for the mixed error measure" (Figure 4). "Interestingly, an additional
+  reaction time Tr does not decrease the fit errors. Moreover, for small reaction times, there
+  is no influence at all while values larger than a critical reaction time cause collisions".
+  For the IDM that critical value "is smaller but of the order of the calibrated time gap
+  parameters for the three sets."
+- **Their reading.** "the negligible influence of the reaction time as an explanatory variable
+  can be interpreted in the way that the human drivers are able to compensate for their
+  considerable reaction time (which is about 1 s [16]) by anticipation due to their driving
+  experience." The conclusion adds that "it would be interesting to check if a negative
+  “reaction” (or rather “anticipation”) time decreases the calibration errors", and that
+  "multi-leader anticipation requires trajectory data because the data recording using radar
+  sensors of single “floating” cars is limited to the immediate predecessor".
+
 ## Defects noticed
 
 - **Three drivers, one road, one hour.** The records are three, from 1995. Whether they are three
@@ -49,3 +66,6 @@ The whole arXiv version.
 - **v0 is unidentified in two of three records.** It runs to the search bound, so those records
   never show free driving long enough to fix it. Their other parameters are fitted with v0
   effectively infinite.
+- **The reaction time is not refitted.** Figure 4 varies Tr with the other four parameters held
+  at their delay-free optimum, so a delay that the other parameters could absorb is not tested.
+  The critical reaction times are read only from the figure, not stated in the text.

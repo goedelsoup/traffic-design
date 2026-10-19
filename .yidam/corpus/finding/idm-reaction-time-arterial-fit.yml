@@ -1,0 +1,65 @@
+class: finding
+label: On a signalized Los Angeles arterial, adding a reaction delay to the IDM only worsens its fit to followers, and reading the leader about 0.4 s ahead fits slightly better than reading it now
+description: |
+  **The test.** The pooled IDM fit to the Lankershim followers was rerun three ways. With a
+  delay, the follower's gap, speed and approach rate are read τ late. With a delay and
+  anticipation, those delayed values are also extrapolated forward over τ. With the leader read
+  ahead, a negative reaction time, the follower reacts to where the leader will be θ later. At
+  each point all five parameters were refitted, and the error was also taken with them held at
+  the pooled fit. [verified] Source: the reaction block of `.yidam/computed/ngsim-arterial.yml`,
+  from [the NGSIM Lankershim trajectories](../../catalog/ngsim-lankershim-2005-trajectories.md),
+  the same 2,015 segments as [the pooled fit](idm-urban-arterial-fit.yml); the method is in
+  [the decision record](../../decisions/ngsim-arterial-reaction-time.yml).
+  **A delay.** With no delay the gap error is 4.63 m. Refitted, it is 4.81 m at τ = 0.4 s,
+  5.16 at 0.8 and 6.54 at 1.2: 4%, 12% and 41% worse. Held, it is 4.83, 5.40 and 8.35.
+  [verified] The refit absorbs part of the delay by shortening T, to 0.96–1.07 s, and raising
+  b, to 1.3–3.1 m/s². [verified] With anticipation it is 4.76, 5.00 and 5.49, still worse than
+  no delay; at 1.2 s b runs to its 8 m/s² bound. [verified]
+  **The leader ahead.** Refitted, the error is 4.59 m at θ = 0.2 s, 4.57 at 0.4, 4.58 at 0.6 and
+  4.60 at 0.8. [verified] The best, at 0.4 s, is 1.2% below no delay, and every θ tried is
+  within 1% of it. [verified] T rises with θ, to 1.29, 1.47, 1.66 and 1.85 s. Less θ, that is
+  1.09, 1.07, 1.06 and 1.05 s. [verified] Reading the leader θ ahead adds about vθ to the gap
+  the follower sees in steady following, so the headway drivers keep is unchanged and what
+  the shift buys is an earlier response to the leader's changes. [inference]
+  **Reading it.** Kesting and Treiber found the same on three Stuttgart records with the other
+  parameters held: an explicit reaction time "does not decrease the fit errors". [verified]
+  Source: [Kesting & Treiber 2008](../../catalog/kesting-treiber-2008-calibrating-car-following.md).
+  Here it holds with them refitted as well. [verified] Drivers braking at a yellow light reacted
+  after 0.92 s at the median; see
+  [the NCHRP 731 field study](nchrp-731-brake-response-deceleration.yml). [verified] So these
+  followers act on where the leader is going, not where it was, and their anticipation
+  outweighs their reaction time. [inference] That is the compensation Treiber,
+  Kesting and Helbing model; see
+  [their 2006 paper](../../catalog/treiber-kesting-helbing-2006-delays-anticipation.md).
+  [inference] So the net delay these drivers keep, as the IDM measures it, is zero or slightly
+  negative, and not the 0.35 s that jams the ring in
+  [reaction delay on the ring](idm-reaction-delay-ring.yml). [inference]
+  The gain from reading ahead is small and its optimum broad, so the size of the lead is not
+  pinned beyond about 0.2–0.8 s. [inference] Positions are smoothed over ±0.5 s and kept every
+  0.5 s, and the leader is linear between samples, so timing finer than that is read through
+  interpolation. [verified] The data hold the immediate leader only, so anticipation of cars
+  further ahead is not tested. [verified]
+properties:
+  method: naturalistic
+  effect_value: 4.0
+  effect_unit: "% rise in the pooled IDM gap error (RMS) when every stimulus is read 0.4 s late and all five parameters are refitted, over 2,015 Lankershim segments (12% at 0.8 s, 41% at 1.2 s; reading the leader 0.4 s ahead lowers it 1.2%)"
+  conditions: |
+    Lankershim Boulevard, Universal City, Los Angeles, 16 June 2005, 8:30–9:00 a.m., the same
+    2,015 car-following segments as the pooled fit, cars only as followers. [verified] The IDM
+    with δ = 4 and s1 = 0, ballistic update at 0.1 s behind the recorded leader; delayed
+    values linear between steps, the recorded state standing in before the segment starts.
+    Each point is refitted by Nelder–Mead for 100 iterations from the pooled best, within v0
+    5–40 m/s, T 0.1–4 s, s0 0.1–8 m, a 0.1–6 and b 0.1–8 m/s². [verified] One street, one
+    morning peak, followers only, one leader each. [verified]
+  standing: inference
+links:
+  - target: ../../catalog/ngsim-lankershim-2005-trajectories.md
+    relationship: cites
+  - target: ../../catalog/kesting-treiber-2008-calibrating-car-following.md
+    relationship: cites
+  - target: ../../catalog/treiber-kesting-helbing-2006-delays-anticipation.md
+    relationship: cites
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../finding.ont.yml
+    relationship: instance-of
