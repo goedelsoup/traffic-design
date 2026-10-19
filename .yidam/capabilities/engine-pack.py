@@ -530,6 +530,9 @@ def parameter(path, node):
     elif dist == "swept" and "value" in props and "lower" in props and "upper" in props:
         entry["value"] = props["value"]
         span = value_span(text, ["value"])
+    elif dist == "observed-range":
+        # A range seen is not a uniform draw; city-engine decides whether to add a range kind.
+        return None, "observed range, no distribution stated"
     else:
         return None, f"distribution {dist} without the values the schema needs for it"
     if span is None:
