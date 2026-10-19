@@ -32,6 +32,12 @@ data.transportation.gov. The Lankershim Boulevard set. Licensed CC BY-SA 3.0 Unp
 - **Columns.** Per vehicle and frame: local x and y in feet, speed in feet per second, vehicle
   class and length, lane, direction, intersection and section ids, and the id of the vehicle
   ahead in the same lane, `preceding`, with `space_headway` front to front.
+- **Codes, from the record's column descriptions.** `local_y` is the "front center of the
+  vehicle". `int_id` names the intersection a vehicle is "in the immediate vicinity of",
+  numbered 1 to 4 "with intersection 1 at the southernmost", and is 0 on a section between
+  them. `direction` is "1 - east-bound (EB), 2 - north-bound (NB), 3 - west-bound (WB), 4 -
+  south-bound (SB)", and `movement` is "1 - through (TH), 2 - left-turn (LT), 3 - right-turn
+  (RT)". `v_class` is "1 - motorcycle, 2 - auto, 3 - truck".
 - **Kept.** At fetch, pairs where a car (class 2) follows a vehicle other than a motorcycle in
   the same lane and direction, the headway agrees with the positions within 1 m, and the gap
   stays under 60 m for at least 15 s with the follower reaching 5 m/s. Positions are smoothed
@@ -42,6 +48,13 @@ data.transportation.gov. The Lankershim Boulevard set. Licensed CC BY-SA 3.0 Unp
 - Computed by the ngsim-arterial connector, `.yidam/computed/ngsim-arterial.yml`.
 
 ## Defects noticed
+
+- **The lane codes are described for another site.** The `lane_id` description, "Lane 1 is
+  farthest left lane; lane 5 is farthest right lane", goes on to the auxiliary lane and ramps
+  of US-101. The Lankershim rows also carry lanes 11, 12, 31 and 101, which it does not
+  describe.
+- **Stop lines are not given.** The data hold no signal phases and no stop-line positions; the
+  start of an intersection's `int_id` zone is the nearest marked line.
 
 - **The two periods share one clock.** Their `global_time` values overlap and vehicle ids repeat
   between them. The period is recovered as `global_time − 100·frame_id`, which takes exactly two

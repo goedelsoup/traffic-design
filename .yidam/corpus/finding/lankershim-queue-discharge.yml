@@ -1,0 +1,68 @@
+class: finding
+label: On a signalized Los Angeles arterial in 2005, queued through cars left the stop line at Kentucky's pace, about 1,720 an hour of green, not at the 1,900 later US sites averaged
+description: |
+  **The queues.** On Lankershim, each intersection's line is where northbound or southbound
+  traffic first enters its zone, and six lines have road in view behind them. A queue's head
+  stood at least 3 s within 10 m of the line; the cars behind it count while each was standing
+  in the same lane before the head moved off and moved off within 5 s of the car ahead. A car
+  that stops within 10 s past the line is dropped, and so are the cars behind it. That gives
+  332 queues. 106 hold a run of at least four through cars from the head, 58 of them
+  northbound into the second intersection. [verified] Source: the queue_discharge block of
+  `.yidam/computed/ngsim-arterial.yml`, from
+  [the NGSIM Lankershim trajectories](../../catalog/ngsim-lankershim-2005-trajectories.md); the
+  method is in [the decision record](../../decisions/ngsim-arterial-queue-discharge.yml).
+  Heads stood a median 4.0 m before the line, so it lies close to where queues stop.
+  [inference]
+  **By position.** Timed rear to rear, as Agent and Crabtree timed rear wheels over the stop
+  bar, the second through car's mean headway is 2.68 s (213 queues), the third's 2.39, the
+  fourth's 2.21, the fifth's 2.09 and the sixth to eighth's 1.85–2.07. [verified] In Louisville
+  and Lexington it was 2.6, 2.4, 2.3, 2.3, then 2.2–2.1 s; see
+  [Agent & Crabtree 1982](../../catalog/agent-crabtree-1982-saturation-flow.md) Fig. 8.
+  [verified] So the start-up is the same shape and within 0.1 s at each of the first four
+  positions, and later positions run up to 0.3 s shorter. [inference]
+  **The steady rate.** From the fourth position on, 318 headways in 106 queues have a mean of
+  2.09 s, about 1,720 cars per lane per hour of green, with a 95% bootstrap interval over
+  queues of 2.01–2.19 s, 1,640–1,790. [verified] From the fifth on it is 2.04 s. The median is
+  1.95 s, and the 10th to 90th percentiles are 1.40 and 2.80 s. [verified] Through cars cross
+  the line at a median 9.5 m/s from the fourth position on. [verified]
+  **Against the two bases.** Kentucky's recommended base, 1,650, lies just inside the interval;
+  its Louisville figure, 1,731, lies at its centre. [verified] NCHRP 599's 1,894 averaged
+  over 124 later US sites, and the HCM's 1,900, lie above it; see
+  [NCHRP Report 599](../../catalog/nchrp-599.md) pp. 52–53. [verified] So in a city of over
+  250,000 in 2005, cars timed by Kentucky's rules discharged at Kentucky's big-city rate, not
+  at 1,900. [inference] So a large-city fleet a generation after Kentucky's need not
+  discharge at 1,900; which of region, method or site lifts the later average is not settled
+  by one street. [inference]
+  It is one street, one morning peak, and most of the long queues are on one approach.
+  [verified] The traffic is "primarily congested", per the dataset's metadata, though cars held up
+  past the line are dropped. [verified] Lankershim's own conditions, its pedestrians, lane
+  widths and grade, are not adjusted for, so this is a prevailing rate, not a base.
+  [inference]
+properties:
+  method: naturalistic
+  effect_value: 2.09
+  effect_unit: s, mean rear-to-rear headway of queued through cars from the fourth position on (318 headways in 106 queues; 95% bootstrap interval 2.01–2.19 s, that is about 1,640–1,790 cars per lane per hour of green)
+  conditions: |
+    Lankershim Boulevard, Universal City, Los Angeles, 16 June 2005, 8:30–9:00 a.m., northbound
+    approaches to intersections 2–4 and southbound to 1–3 of the four numbered, lanes 1–5.
+    [verified] The metadata gives "complete coverage of three signalized intersections" and
+    does not say which; the queues' heads stood through a red or a blocked junction.
+    [inference] Positions
+    are smoothed over ±0.5 s; a car stands below 0.5 m/s. No signal phases or stop lines are
+    in the data, so a queue is read from cars standing near the line and moving off together.
+    The line is the start of the intersection's zone, not the painted stop bar. Cars only, through
+    only, in each queue's leading run of through cars. [verified]
+  standing: inference
+links:
+  - target: ../../catalog/ngsim-lankershim-2005-trajectories.md
+    relationship: cites
+  - target: ../../catalog/agent-crabtree-1982-saturation-flow.md
+    relationship: cites
+  - target: ../../catalog/nchrp-599.md
+    relationship: cites
+  - target: ../performance-measure/lane-throughput.yml
+    relationship: quantifies
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../finding.ont.yml
+    relationship: instance-of

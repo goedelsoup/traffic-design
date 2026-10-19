@@ -1,4 +1,4 @@
-segments.json.gz and trips.json.gz are derived from the NGSIM Lankershim Boulevard vehicle trajectories:
+segments.json.gz, trips.json.gz and crossings.json.gz are derived from the NGSIM Lankershim Boulevard vehicle trajectories:
 
   U.S. Department of Transportation Federal Highway Administration. (2016). Next Generation
   Simulation (NGSIM) Vehicle Trajectories and Supporting Data. [Dataset]. Provided by ITS
@@ -12,5 +12,8 @@ is source.json beside them. The rest of this repository is under its own licence
 Changes made: only the Lankershim rows were read. They were cut into car-following segments
 (a passenger car behind one leader in the same lane), positions smoothed over ±0.5 s and kept
 every 0.5 s, in centimetres from each segment's start. Each passenger car's unbroken trip was
-kept the same way, with a flag at each kept sample for no vehicle ahead within 60 m. The rule is in
+kept the same way, with a flag at each kept sample for no vehicle ahead within 60 m. Each
+northbound or southbound vehicle's crossing of an intersection's entry line (the median point
+of first entry into its zone) was kept with its front and rear times, lane, movement, class and
+its last stand before the line. The rule is in
 .yidam/capabilities/ngsim-arterial.py; the upstream size and sha256 are in source.json.

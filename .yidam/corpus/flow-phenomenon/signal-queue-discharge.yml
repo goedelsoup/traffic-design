@@ -41,10 +41,17 @@ description: |
   there were no data from the Northeast. [verified] Source:
   [NCHRP Report 599](../../catalog/nchrp-599.md) pp. 52–53, Table 21. The HCM default had moved
   from 1,800 in 1985 to 1,900 in 1994. [verified] Source: p. 24. Even the small-city value is
-  about 6% above Kentucky's 1,650, and 22% above its small towns' 1,434. [inference] So a
-  later US fleet discharged faster than the Kentucky base. [inference] Whether the gap is the
-  era, the region or the method, and how today's fleet compares, is still [open]: the review
-  does not give the years of its data.
+  about 6% above Kentucky's 1,650, and 22% above its small towns' 1,434. [inference] So the
+  later sites discharged faster than the Kentucky base. [inference]
+  One later site timed by Kentucky's rules does not. On Lankershim Boulevard in Los Angeles in
+  2005, queued through cars timed rear to rear left at 2.68, 2.39 and 2.21 s in the second to
+  fourth positions, and at a mean 2.09 s from the fourth on, about 1,720 vphg (95% interval
+  1,640–1,790). [verified] Source:
+  [the Lankershim queue discharge](../finding/lankershim-queue-discharge.yml). That is
+  Louisville's rate, and below 1,894. [inference] So a large-city fleet a generation on need
+  not reach the later average, and the gap is not the era alone. [inference] Whether it is
+  the region, the method or the sites, and how today's fleet compares, is still [open]: the
+  review does not give the years of its data, and Lankershim is one street in one peak.
   So is whether mixed traffic follows the same start-up pattern. Single sites behind the
   darkness and rain figures mean those two are weak. [inference]
 

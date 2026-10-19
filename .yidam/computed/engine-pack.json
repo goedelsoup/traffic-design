@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "traffic-design",
-  "corpus_commit": "75ad5e17649d6a16be421d88f646f887e835dec0",
+  "corpus_commit": "693b06044b8eaea008f41237d9113dd33f7e9612",
   "produced_by": {
     "kind": "capability",
     "name": "traffic-design/.yidam/capabilities/engine-pack.py",

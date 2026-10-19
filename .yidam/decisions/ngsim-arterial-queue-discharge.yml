@@ -1,0 +1,48 @@
+id: ngsim-arterial-queue-discharge
+summary: The ngsim-arterial fixture adds every Lankershim crossing of an intersection's entry line, and the step reads queue discharge headways from it by position, as Agent and Crabtree timed them in Kentucky, with a saturation headway from the fourth car on
+context: |
+  The queue discharge node leaves open whether the gap between Kentucky's 1,650 vehicles per
+  lane per hour of green, from about 1980, and the 1,894 that NCHRP 599 compiled for later US
+  sites is the era, the region or the method. Agent and Crabtree timed the rear wheels of each
+  queued vehicle over the stop bar, dropped vehicles that changed lane, were interrupted or
+  stopped past the line, and counted saturation flow from the fourth vehicle. The Lankershim
+  trajectories hold every vehicle's front position at 10 Hz past three signalized
+  intersections in a 2005 Los Angeles morning peak, with its lane, direction, movement and the
+  intersection zone it is in, but no signal phases and no stop lines.
+decision: |
+  - **Lines.** For each intersection and direction along Lankershim, the line is the median
+    position at which northbound or southbound vehicles first enter that intersection's
+    `int_id` zone. Six approaches have a line inside the view with road behind it: northbound
+    into intersections 2, 3 and 4 and southbound into 1, 2 and 3.
+  - **A crossing fixture.** `--fetch` also keeps, for each vehicle whose frames run unbroken
+    and each line it crosses, the times its front and its rear (front less its length) pass
+    the line, its speed there, its lane before the zone, its movement, class and length,
+    whether it stands within 10 s after the line, and its last stand before the line: when it
+    began and ended and how far before the line it was, and in which lane. Standing is a speed
+    below 0.5 m/s from positions smoothed over ±0.5 s. It goes in
+    `fixtures/ngsim-arterial/lankershim-2005/crossings.json.gz`, under the same NOTICE.
+  - **Queues.** In each lane 1–5 of an approach, a queue's head is a vehicle that stood at
+    least 3 s within 10 m of the line in that lane and crossed it within 15 s of moving off.
+    The vehicles that cross after it in the same lane are its positions 2, 3 and on while each
+    stood in that lane from before the head moved off, moved off no sooner than the one ahead
+    and within 5 s of it, and does not stand within 10 s past the line. The first to fail ends
+    the queue.
+  - **Headways.** A position's headway is the time between its rear and the one ahead's
+    passing the line, as Agent and Crabtree timed rear wheels. The first car's is not read,
+    since the green's start is not known. Means and medians are reported by position for
+    through cars in queues of through cars only, and the saturation headway is the mean from
+    the fourth position on, with a 95% bootstrap interval resampling queues (2,000 resamples,
+    fixed seed), and from the fifth as a check.
+  - **Reads.** A new finding, finding/lankershim-queue-discharge, carries the signals.
+rationale: |
+  - **Kentucky's rules where the data allow.** Rear crossings, through cars, no lane changes,
+    no interruption and no stop past the line follow the Kentucky procedure, so a difference
+    is less likely to be the method. Front crossings would overstate the early headways, since
+    each car crosses faster than the one ahead.
+  - **No signal phases.** A head that stood 3 s at the front stood through a red, or behind a
+    blocked junction; requiring each follower to have been standing before the head moved and
+    to move off within 5 s of the car ahead keeps the cars that left on the same start wave.
+  - **10 s past the line.** A car that stops just past the line was held by the queue ahead,
+    not discharging freely, which Kentucky also dropped.
+  - **The entry line.** It is the nearest marked line to the stop bar the data hold. Its
+    offset from the bar moves every crossing equally and leaves headways alone.
