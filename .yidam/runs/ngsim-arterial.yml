@@ -5,10 +5,10 @@ verb: extract
 run:
 - python3
 - .yidam/capabilities/ngsim-arterial.py
-input_state: 70eda299ea56c83153fd2a67d498d521c73ed4c6e9b80c18d904a0225c1181fa
+input_state: 7f6e26f60aa712d19868c7658440430d8550334901767ce4bc71046a03e6700d
 input:
-  commit: d6f84a94fced5ad4117c136f2dbd32275c0262fa
-  manifest_sha256: e7fe8bf74d5896d9a0472502349e8b607da798735e75bb2cef0cc8312c99f632
+  commit: 1507eb703887894d0d3dede9556909e6b68de3ff
+  manifest_sha256: 05cefa50f0428da2c069b7f58c789dbcaf5b5cdedae0ff265e98c745adad9975
   config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
   reads:
   - .yidam/capabilities/ngsim-arterial.py
@@ -19,6 +19,7 @@ input:
   - .yidam/corpus/finding/idm-red-light-start-stop.yml
   - .yidam/corpus/finding/idm-reaction-time-arterial-fit.yml
   - .yidam/corpus/finding/lankershim-queue-discharge.yml
+  - .yidam/corpus/finding/lankershim-queue-start-wave.yml
   files:
   - path: .yidam/capabilities/fixtures/ngsim-arterial/lankershim-2005/NOTICE
     sha256: 433f461a1e7121c0c0b3dd309c3a15a319a3449de88ba8d24c3d923dbca0079b
@@ -31,7 +32,7 @@ input:
   - path: .yidam/capabilities/fixtures/ngsim-arterial/lankershim-2005/trips.json.gz
     sha256: 1b471d2b1729ae840b7ca6611539309f0f2d8ed5dca337dcdbbbe0439b1dec2f
   - path: .yidam/capabilities/ngsim-arterial.py
-    sha256: 588bcea0631b320d0f55d32865d796bde3a4cef7dd8e1bff49c4f45888b62688
+    sha256: 16b98a362be674895768feb7eab687ec83d40dcc5c06dfa9506ca630e044eae5
   - path: .yidam/corpus/finding/idm-reaction-time-arterial-fit.yml
     sha256: 7c6f9601ef8b8109fe6659c7082b5c6a18c81d0584fa9cc7967ba72392fc1f4b
   - path: .yidam/corpus/finding/idm-red-light-start-stop.yml
@@ -42,11 +43,13 @@ input:
     sha256: 604470098db61f668b667d5ec6b4484e9c5f1d365c81dcaf2b832f76b78f2583
   - path: .yidam/corpus/finding/lankershim-queue-discharge.yml
     sha256: b59ac97bfb25d3da5e660300bd9c128eac6802a8623e6dd02755d764ba6d3644
+  - path: .yidam/corpus/finding/lankershim-queue-start-wave.yml
+    sha256: 1d5c2806636447851db391a0722bd28b2d315e1362dbaf30be18aa67ab4a72d8
   - path: .yidam/corpus/model/intelligent-driver-model.yml
-    sha256: 006d091f895c654532dd34bb63946c05aa516536cdf84cb7864752d2e2f32c99
-  resolved_graph_sha256: 17465c2e8b249ad18852f274113d48becf4fba43417936757aed171ea609c5c0
+    sha256: c8ee3092bb0fa43873ff556b687307282fec88d3d8c32fc4ce1ec40bc9bfd91f
+  resolved_graph_sha256: 950d0dcd4130fa7f5429623e1eb1ae6db1abdecb941523a880980c3818da5abd
 writes:
 - .yidam/computed/ngsim-arterial.yml
 outputs:
 - path: .yidam/computed/ngsim-arterial.yml
-  sha256: 49999914875b8179619ca56b76f35b36ffde3ddd4cedc7911617ed8cd52e40c6
+  sha256: 615eb11517e328a4b41cd5a056480d3e84ba133dcb0b72974dc9006c1c4f6e88

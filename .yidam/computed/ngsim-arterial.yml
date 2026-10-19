@@ -56,6 +56,13 @@ method:
     Headways are between rear crossings, over each queue's leading run of through cars
     (class 2, movement 1); the saturation headway is their mean from the fourth position
     on, with a 95% bootstrap interval resampling queues (2,000, seed 20050616).
+    Start wave: in each queue of at least 4 vehicles, the least-squares slope of standing
+    distance before the line on the time of moving off. Its Pearson correlation with the
+    queue's mean headway from the fourth position on, and with its mean start delay, has a
+    95% bootstrap interval over queues. In the model, 15 cars of the queued through cars'
+    median length stand s0 apart behind the line and are released together with nothing
+    ahead (0.01 s steps); the wave is the spacing over the mean start delay from the
+    third car on, and the headway is between rear crossings from the fourth car on.
 signals:
   - node: model/intelligent-driver-model
     ngsim_arterial_segments: 2015
@@ -117,6 +124,17 @@ signals:
     ngsim_arterial_saturation_flow_ci95_high_vphg: 1790
     ngsim_arterial_saturation_headway_median_s: 1.94
     ngsim_arterial_saturation_headway_from_5_s: 2.03
+  - node: finding/lankershim-queue-start-wave
+    ngsim_arterial_start_waves: 115
+    ngsim_arterial_start_wave_p50_kmh: 24.2
+    ngsim_arterial_start_wave_p10_kmh: 18.7
+    ngsim_arterial_start_wave_p90_kmh: 32.6
+    ngsim_arterial_start_delay_p50_s: 1.05
+    ngsim_arterial_standing_spacing_p50_m: 7.46
+    ngsim_arterial_wave_headway_r: -0.22
+    ngsim_arterial_wave_delay_r: -0.68
+    ngsim_arterial_idm_pooled_wave_kmh: 30.4
+    ngsim_arterial_idm_pooled_saturation_headway_s: 1.66
 pooled:
   - start: [33.333, 1.6, 2.0, 0.73, 1.67]
     v0: 19.743
@@ -432,3 +450,45 @@ queue_discharge:
   saturation_flow_vphg: 1719
   saturation_from_5_headways: 212
   saturation_from_5_mean_s: 2.035
+start_wave:
+  queues: 115
+  speed_p10_kmh: 18.73
+  speed_p25_kmh: 21.47
+  speed_p50_kmh: 24.24
+  speed_p75_kmh: 28.02
+  speed_p90_kmh: 32.6
+  spacing_p10_m: 6.54
+  spacing_p25_m: 6.88
+  spacing_p50_m: 7.46
+  spacing_p75_m: 8.07
+  spacing_p90_m: 9.08
+  delay_p10_s: 0.8
+  delay_p25_s: 0.92
+  delay_p50_s: 1.05
+  delay_p75_s: 1.24
+  delay_p90_s: 1.46
+  wave_vs_headway: {queues: 106, r: -0.219, ci95: [-0.352, -0.075]}
+  wave_vs_delay: {queues: 115, r: -0.677, ci95: [-0.776, -0.571]}
+  model_car_length_m: 4.42
+  released_queue:
+    - set: lankershim_pooled
+      parameters: [19.989, 1.114, 2.983, 3.814, 1.086]
+      wave_kmh: 30.4
+      start_delays_s: [0.68, 0.79, 0.83, 0.84]
+      headway_2_s: 2.04
+      saturation_headway_s: 1.663
+      saturation_flow_vphg: 2164
+    - set: table_i
+      parameters: [33.333, 1.6, 2.0, 0.73, 1.67]
+      wave_kmh: 13.3
+      start_delays_s: [1.78, 1.78, 1.77, 1.76]
+      headway_2_s: 4.34
+      saturation_headway_s: 3.006
+      saturation_flow_vphg: 1198
+    - set: ring_refit
+      parameters: [13.889, 0.6, 1.0, 1.5, 3.0]
+      wave_kmh: 25.9
+      start_delays_s: [0.83, 0.8, 0.79, 0.77]
+      headway_2_s: 2.32
+      saturation_headway_s: 1.49
+      saturation_flow_vphg: 2416
