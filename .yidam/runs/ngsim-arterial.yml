@@ -1,0 +1,36 @@
+format_version: 2
+step: ngsim-arterial
+kind: calculator
+verb: extract
+run:
+- python3
+- .yidam/capabilities/ngsim-arterial.py
+input_state: 24c037166ce0033883abd82c7b148de219fed3a12155232a891c3ea78dc7c24c
+input:
+  commit: f064ae278c22e1260824d9ab723b5f4c404bea40
+  manifest_sha256: 13cc46176fdee02620a9ff61f17f5ac8f135659149a34ea7abde188437592c77
+  config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
+  reads:
+  - .yidam/capabilities/ngsim-arterial.py
+  - .yidam/capabilities/fixtures/ngsim-arterial/**
+  - .yidam/corpus/model/intelligent-driver-model.yml
+  - .yidam/corpus/finding/idm-urban-arterial-fit.yml
+  files:
+  - path: .yidam/capabilities/fixtures/ngsim-arterial/lankershim-2005/NOTICE
+    sha256: 3c6824b5967f9a5e8abc8f918207fe65fa0c221d83299a590ed74a75dc3fdc50
+  - path: .yidam/capabilities/fixtures/ngsim-arterial/lankershim-2005/segments.json.gz
+    sha256: e1ccbff8a871cb2479b49e8bc675aee29a56b863aad5a2d212fb7879f2cb3dfd
+  - path: .yidam/capabilities/fixtures/ngsim-arterial/lankershim-2005/source.json
+    sha256: 3833b46a0848f693c139042c3aa6fbe5359e0cc3cec1692692e8c9585586f4dc
+  - path: .yidam/capabilities/ngsim-arterial.py
+    sha256: 6fe107bf0da8700cdd26f7630879e2705a7efb4e4db9e68414a4c0f214df5ff5
+  - path: .yidam/corpus/finding/idm-urban-arterial-fit.yml
+    sha256: 604470098db61f668b667d5ec6b4484e9c5f1d365c81dcaf2b832f76b78f2583
+  - path: .yidam/corpus/model/intelligent-driver-model.yml
+    sha256: ec2a3fa29525d5beedaf3cbafc89b155c7386f14b4bf9e60e0b306b076678454
+  resolved_graph_sha256: a41d41ac81ff95a899684943200ac1190dad03e6047457b862f73709efe9e66b
+writes:
+- .yidam/computed/ngsim-arterial.yml
+outputs:
+- path: .yidam/computed/ngsim-arterial.yml
+  sha256: 7a1ef95acf0a309ea8004824321a9ea61830796f41baa3acb8ea96e8fbfef6a0
