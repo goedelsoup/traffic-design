@@ -59,10 +59,13 @@ method:
     Start wave: in each queue of at least 4 vehicles, the least-squares slope of standing
     distance before the line on the time of moving off. Its Pearson correlation with the
     queue's mean headway from the fourth position on, and with its mean start delay, has a
-    95% bootstrap interval over queues. In the model, 15 cars of the queued through cars'
+    95% bootstrap interval over queues. In the model, 15 cars of the queued cars'
     median length stand s0 apart behind the line and are released together with nothing
     ahead (0.01 s steps); the wave is the spacing over the mean start delay from the
     third car on, and the headway is between rear crossings from the fourth car on.
+    Spread: the variance of wave speed less the mean squared standard error of each
+    queue's slope, as a standard deviation between queues with a 95% bootstrap interval,
+    for all queues and for those of through cars only; eta squared over the approaches.
 signals:
   - node: model/intelligent-driver-model
     ngsim_arterial_segments: 2015
@@ -135,6 +138,10 @@ signals:
     ngsim_arterial_wave_delay_r: -0.68
     ngsim_arterial_idm_pooled_wave_kmh: 30.4
     ngsim_arterial_idm_pooled_saturation_headway_s: 1.66
+    ngsim_arterial_wave_between_queue_sd_kmh: 4.6
+    ngsim_arterial_wave_between_queue_share: 0.66
+    ngsim_arterial_wave_through_car_between_sd_kmh: 4.7
+    ngsim_arterial_wave_approach_eta2: 0.062
 pooled:
   - start: [33.333, 1.6, 2.0, 0.73, 1.67]
     v0: 19.743
@@ -151,11 +158,12 @@ pooled:
     b: 1.086
     rmse_m: 4.625
 pooled_start_spread:
-  v0: 0.246
-  T: 0.015
-  s0: 0.045
-  a: 0.727
-  b: 0.142
+  queues: 115
+  observed_sd: 1.5697744958692292
+  between_sd: 1.2729136976388973
+  lo: 0.8975334555982184
+  hi: 1.6193518551556492
+  share: 0.6575418241581792
 scored:
   table_i_rmse_m: 17.225
   ring_refit_rmse_m: 9.246
@@ -469,6 +477,12 @@ start_wave:
   delay_p90_s: 1.46
   wave_vs_headway: {queues: 106, r: -0.219, ci95: [-0.352, -0.075]}
   wave_vs_delay: {queues: 115, r: -0.677, ci95: [-0.776, -0.571]}
+  spread:
+    all: {queues: 115, observed_sd_kmh: 5.65, between_sd_kmh: 4.58, ci95_kmh: [3.23, 5.83], between_share: 0.66}
+    through_cars: {queues: 105, observed_sd_kmh: 5.72, between_sd_kmh: 4.74, ci95_kmh: [3.29, 6.08], between_share: 0.69}
+    with_heavy: {queues: 7, p50_kmh: 24.7}
+    with_turning: {queues: 4, p50_kmh: 24.5}
+    approach_eta2: 0.062
   model_car_length_m: 4.42
   released_queue:
     - set: lankershim_pooled

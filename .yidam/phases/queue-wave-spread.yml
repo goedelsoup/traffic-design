@@ -1,0 +1,9 @@
+format_version: 1
+phase: queue-wave-spread
+type: Investigation
+input:
+  commit: 57abb2c641109fafe3c7a4ae8a82f3ec464990f6
+  manifest_sha256: 05cefa50f0428da2c069b7f58c789dbcaf5b5cdedae0ff265e98c745adad9975
+  config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
+  kuten: inquiry
+  kuten_revision: 2
