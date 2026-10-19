@@ -5,10 +5,10 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/egress-time.py
-input_state: 86ff3618334cb1bb9113684a74cd5a9b055ab466493fcc07ad79c2931de92793
+input_state: fee101bbf4f987b9554452a564c02582cc39f67fd353f31a51012e066aa2fe3e
 input:
-  commit: 8120f2126ad31929adf8913fb88dd970245a61d7
-  manifest_sha256: 98e347f6b8a3d5295f0be76653579b09d64775d18b9ed425baae95d853d3eee2
+  commit: 02cd49c4446f7d3fc5e32c8492d747fbef04fc1f
+  manifest_sha256: 2b620fe7de78123e49f58b1a3bb87208589bf0c98bd4582af8b2c7f910b331d9
   config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
   reads:
   - .yidam/capabilities/egress-time.py
