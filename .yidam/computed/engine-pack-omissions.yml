@@ -1,6 +1,6 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: 85c57feb57fb5351ba9aa7acca32984c5f75c748
+input_commit: 7e9369449cd9fedf1695b33d602dd42cdd582f4f
 exported:
   models: 16
   parameter_sets: 23
@@ -50,7 +50,7 @@ omitted_models:
     reason: "no formulation line carries [verified] or [inference]"
 omitted_parameters:
   - node: parameter/bpr-volume-delay-function-b-thessaloniki.yml
-    reason: "distribution observed-range without the values the schema needs for it"
+    reason: "observed range, no distribution stated"
   - node: parameter/brake-light-cellular-automaton-car-length.yml
     reason: "unit 'cells' has no engine unit"
   - node: parameter/brake-light-cellular-automaton-gapsecurity.yml
