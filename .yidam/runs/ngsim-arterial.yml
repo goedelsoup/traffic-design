@@ -5,10 +5,10 @@ verb: extract
 run:
 - python3
 - .yidam/capabilities/ngsim-arterial.py
-input_state: f9a2c3972dccb77735c98dc6e88742c297d23a915bceb18ac92edd815d028c9a
+input_state: cf006f3cf3c22ea2ff656681b025c58897aa3d2560f887587199f6e16cf32a7b
 input:
-  commit: 39b8225aa1c9f0624b5c7242ca96bbdd445d11e1
-  manifest_sha256: c84063e4463cf15410f4dba8bb756dc3b3ec645e7d04206865fc5a1504964d58
+  commit: 0ea7467fa4052dc566afd889e5810efb6d1dbb74
+  manifest_sha256: 98e347f6b8a3d5295f0be76653579b09d64775d18b9ed425baae95d853d3eee2
   config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
   reads:
   - .yidam/capabilities/ngsim-arterial.py
@@ -16,24 +16,29 @@ input:
   - .yidam/corpus/model/intelligent-driver-model.yml
   - .yidam/corpus/finding/idm-urban-arterial-fit.yml
   - .yidam/corpus/finding/idm-urban-acceleration-braking.yml
+  - .yidam/corpus/finding/idm-red-light-start-stop.yml
   files:
   - path: .yidam/capabilities/fixtures/ngsim-arterial/lankershim-2005/NOTICE
-    sha256: 3c6824b5967f9a5e8abc8f918207fe65fa0c221d83299a590ed74a75dc3fdc50
+    sha256: e1041f757beb657d5ce64fd025ba25eb0871d85765163eb04275153b8c5cd4e9
   - path: .yidam/capabilities/fixtures/ngsim-arterial/lankershim-2005/segments.json.gz
     sha256: e1ccbff8a871cb2479b49e8bc675aee29a56b863aad5a2d212fb7879f2cb3dfd
   - path: .yidam/capabilities/fixtures/ngsim-arterial/lankershim-2005/source.json
     sha256: 3833b46a0848f693c139042c3aa6fbe5359e0cc3cec1692692e8c9585586f4dc
+  - path: .yidam/capabilities/fixtures/ngsim-arterial/lankershim-2005/trips.json.gz
+    sha256: 1b471d2b1729ae840b7ca6611539309f0f2d8ed5dca337dcdbbbe0439b1dec2f
   - path: .yidam/capabilities/ngsim-arterial.py
-    sha256: a69927821a0015c3e52961e6f72ed443a454cccc727a8031404236c1da225c0d
+    sha256: 4a2e6b1fe876603eedd9efdffbe328c0c8efb596cb1a90e5387c1ea85abdf73c
+  - path: .yidam/corpus/finding/idm-red-light-start-stop.yml
+    sha256: 64c31ea35035dc6ce1e3495c33f7167a7a2f0cf0ce4b16423d6541f2cf65d5a6
   - path: .yidam/corpus/finding/idm-urban-acceleration-braking.yml
-    sha256: 06e2929c7e92bd1675aa328846aac749cc1e5bfb75c41a462f66aabb3105cff8
+    sha256: 3a04afa0d38a1c5f83bef44f8eb281ae35067eac465a54916a6b9477230c86d8
   - path: .yidam/corpus/finding/idm-urban-arterial-fit.yml
     sha256: 604470098db61f668b667d5ec6b4484e9c5f1d365c81dcaf2b832f76b78f2583
   - path: .yidam/corpus/model/intelligent-driver-model.yml
-    sha256: bc9809ae8868f86d93d1122964934c6d3e6d4b315f1b76fcb47351fc7717b441
-  resolved_graph_sha256: 5d4c12d7d493434f4a386df07704f1b56abe91477a99ddc268fd154bd3447203
+    sha256: a116f6878f7d05cecaacf13662449a7a9bfe23838d550a85bc8af915bfae0720
+  resolved_graph_sha256: c8f887b10773cb9e1bcf01fcff644b50b8be43cc7938a92fa95a0443582e3cba
 writes:
 - .yidam/computed/ngsim-arterial.yml
 outputs:
 - path: .yidam/computed/ngsim-arterial.yml
-  sha256: 683d4e69051e4b2056ec1d9561f9888cb695d1965b0e4cf614aa86ab877930cb
+  sha256: 88e839368bf7de096ef67427438e168c9543079a7ef6f74586c2b1066f83a3be

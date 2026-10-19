@@ -1,0 +1,63 @@
+class: finding
+label: On a signalized Los Angeles arterial, cars with no one ahead start and stop slightly harder than cars behind one, and the IDM's free-road start takes a near 1.9 m/s²
+description: |
+  **The events.** Over 2,370 unbroken car trips on Lankershim, a start runs from standstill to
+  8 m/s and a stop from 8 m/s to standstill. One is free when no vehicle is within 60 m ahead
+  throughout it, as for the first car at a red light or on the green, and led otherwise. There
+  are 240 free starts and 1,341 led, and 163 free stops and 1,541 led. [verified] Source: the
+  free_road block of `.yidam/computed/ngsim-arterial.yml`, from
+  [the NGSIM Lankershim trajectories](../../catalog/ngsim-lankershim-2005-trajectories.md).
+  **Starts.** A free start's mean acceleration to 8 m/s has a median of 1.78 m/s² (1.33–2.67
+  from the 10th to the 90th percentile), against 1.60 led (0.94–2.29). Its largest 0.5 s rise
+  has a median of 3.50 against 3.04. The free-minus-led differences are 0.18 m/s² (95%
+  bootstrap interval 0.18–0.55) and 0.46 (0.26–0.56). [verified] The mean is 8 m/s over a
+  whole number of half-seconds, so its medians move in steps, which is why the first
+  interval starts at its point value. [verified]
+  **Stops.** A free stop's mean deceleration from 8 m/s has a median of 1.64 m/s² (1.04–2.62),
+  against 1.51 led (0.89–2.41); the difference is 0.13 (0.04–0.23). Their largest 0.5 s falls,
+  2.96 and 3.04, do not differ: −0.08 (−0.24 to 0.24). [verified]
+  So with no one ahead, drivers pull away about a tenth harder on average and a seventh harder
+  at their peak, and brake to a stop about a tenth harder on average without braking harder at
+  the peak.
+  [inference] The difference is small beside the spread between drivers. [inference]
+  **The free-road start in the IDM.** With no leader the model's start is v̇ = a[1 − (v/v0)^4].
+  Fitted to each free start alone, from rest, it matches position within 0.60 m at the median,
+  with a of 1.90 m/s² at the median (1.32–2.46), one fit at a bound, and v0 of 13.8 m/s at the
+  median. [verified] Source: free_start_fits. That is near the mean start, 1.78, and well below
+  its peak, 3.50. [inference]
+  **The red light in the IDM.** The model meets a red light as a standing obstacle. With one
+  placed s0 beyond where each free stop came to rest, and T and s0 at the pooled fit's 1.114 s
+  and 2.983 m, the pooled position error is least at b = 2 (2.28 m), with a refitted to 1.43,
+  and within 7% of it for b of 1.5–3. Across that range a and b trade so that √(ab) stays
+  1.59–1.80. [verified] With a held at 3, the error is least at b = 1.5 (2.62 m). [verified]
+  Source: red_stop_profile and red_stop_profile_a_held. In both profiles v0 runs to its 40 m/s
+  bound near the best b, so v0 is not read from stops. [verified] So a stop at a red light pins
+  √(ab) near 1.7 m/s² rather than b alone; b of about 1.5–2 fits it, as it fits stops behind a
+  queue. [inference]
+  These stops are not identified as stops at a red light: the data hold no signal phases, and
+  a free stop may be for a turn or a crossing pedestrian. [verified] They are read from up to
+  10 s before the stop, so a stop braked for over a longer distance is only partly seen.
+  [verified] The yellow-interval formula's 3.05 m/s², in
+  [the yellow change interval](../design-parameter/yellow-change-interval.yml), sits near these
+  stops' peak deceleration and near twice their mean. [inference]
+properties:
+  method: naturalistic
+  effect_value: 1.9
+  effect_unit: m/s², IDM maximum acceleration a fitted to each start with no vehicle within 60 m ahead (median of 240 Lankershim starts; 1.32–2.46 from the 10th to the 90th percentile)
+  conditions: |
+    Lankershim Boulevard, Universal City, Los Angeles, 16 June 2005, 8:30–9:00 a.m.; passenger
+    cars only, over trips whose frames run unbroken. [verified] Positions are smoothed over
+    ±0.5 s and kept every 0.5 s. A free event has no `preceding` vehicle, or one more than 60 m
+    ahead by the recorded space headway, from the last standing sample to 5 s past 8 m/s for a
+    start, and from up to 10 s before a stop to 2 s after it. [verified] The IDM was integrated
+    at 0.1 s with δ = 4 and s1 = 0, within v0 5–40 m/s, a 0.1–6 and b 0.1–8 m/s². [verified]
+    One street, one morning peak, no signal timing; a free stop is a stop with no one ahead,
+    not a stop known to be for a red light. [verified]
+  standing: inference
+links:
+  - target: ../../catalog/ngsim-lankershim-2005-trajectories.md
+    relationship: cites
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../finding.ont.yml
+    relationship: instance-of

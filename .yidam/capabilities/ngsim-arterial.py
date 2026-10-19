@@ -5,12 +5,15 @@ about 500 m of three- to four-lane signalized arterial; data.transportation.gov 
 doi:10.21949/1504477). It cuts the trajectories into car-following segments, a car behind the
 same leader in the same lane, and fits the IDM to them by simulating each follower behind its
 recorded leader and minimising the error in the gap. It also scores the corpus's two existing
-parameter sets, Table I and the ring refit, on the same segments. Writes
+parameter sets, Table I and the ring refit, on the same segments, and compares starts and
+stops with no car ahead, as at the front of a queue at a red light, against those behind one.
+Writes
 $YIDAM_OUT/.yidam/computed/ngsim-arterial.yml. Standard library only; deterministic.
 
 Offline by default. `yidam run` invokes it against the committed fixture, the segments kept at
 fetch: per segment, its leader's length, the follower's starting speed, and both cars' smoothed
-positions every 0.5 s. `--fetch` downloads the trajectories again (about 217 MB) and rebuilds the
+positions every 0.5 s; and per car trip, its smoothed position every 0.5 s and whether the road
+ahead is clear at each. `--fetch` downloads the trajectories again (about 217 MB) and rebuilds the
 fixture, for a person to commit as a `refresh:`; `--fetch --csv PATH` rebuilds it from a copy
 of the same query already on disk. Neither is run by `yidam run`.
 
@@ -24,12 +27,14 @@ import hashlib
 import json
 import math
 import os
+import random
 import sys
 import urllib.parse
 import urllib.request
 
 FIXTURE = ".yidam/capabilities/fixtures/ngsim-arterial/lankershim-2005"
 SEGMENTS = os.path.join(FIXTURE, "segments.json.gz")
+TRIPS = os.path.join(FIXTURE, "trips.json.gz")
 SOURCE_JSON = os.path.join(FIXTURE, "source.json")
 DOI = "10.21949/1504477"
 COLUMNS = ("vehicle_id,frame_id,total_frames,global_time,local_x,local_y,v_length,v_class,v_vel,"
@@ -41,7 +46,8 @@ URL = "https://data.transportation.gov/resource/8ect-6jqj.csv?" + urllib.parse.u
 
 NODES = ("model/intelligent-driver-model",
          "finding/idm-urban-arterial-fit",
-         "finding/idm-urban-acceleration-braking")
+         "finding/idm-urban-acceleration-braking",
+         "finding/idm-red-light-start-stop")
 
 # ── segmentation, applied at fetch ──────────────────────────────────────────────────────────
 # None of these comes from a source; each is a choice of this connector.
@@ -78,6 +84,16 @@ CRUISE = 8.0         # m/s; a start ends, and an approach begins, at this speed
 GRID_A = (1.0, 1.5, 2.0, 2.5, 3.0, 4.0, 6.0)
 GRID_B = (0.5, 1.0, 1.5, 2.0, 3.0, 4.0, 6.0)
 ITERATIONS_PROFILE = 100
+# Starts and stops with the road ahead clear (no preceding vehicle, or one beyond GAP_MAX), as
+# the first car at a red light and on the green, against those behind a car.
+CLEAR_AFTER_START = 10   # samples (5 s) past reaching CRUISE that a free start must stay clear
+STOP_WINDOW = 20         # samples (10 s) before a stop that a stop is read and fitted over
+CLEAR_AFTER_STOP = 4     # samples (2 s) past a stop that a free stop must stay clear
+BOOTSTRAP = 2000
+SEED = 20050616
+ITERATIONS_START = 80
+ITERATIONS_STOP = 60
+A_HELD = 3.0             # the regime profile's best a, held in the second stop profile
 
 
 # ── fetch ───────────────────────────────────────────────────────────────────────────────────
@@ -157,6 +173,34 @@ def segments_from(path):
     return out
 
 
+def trips_from(path):
+    """Each passenger car's unbroken trip: smoothed positions every 0.5 s, and whether the road
+    ahead is clear at each kept sample."""
+    rows = {}
+    with open(path, newline="", encoding="utf-8") as fh:
+        for r in csv.DictReader(fh):
+            period = int(r["global_time"]) - 100 * int(r["frame_id"])
+            rows.setdefault((period, int(r["vehicle_id"])), []).append(
+                (int(r["frame_id"]), float(r["local_y"]) * FT, r["v_class"],
+                 int(r["preceding"]), float(r["space_headway"]) * FT))
+    out = []
+    for (period, vid), trip in sorted(rows.items()):
+        trip.sort()
+        if trip[0][2] != "2" or len(trip) < 2 * STEP:
+            continue
+        if any(trip[i + 1][0] != trip[i][0] + 1 for i in range(len(trip) - 1)):
+            continue
+        direction = 1 if trip[-1][1] >= trip[0][1] else -1
+        x = smooth([direction * row[1] for row in trip])
+        keep = range(0, len(trip), STEP)
+        out.append({
+            "period": period, "vehicle": vid, "frame": trip[0][0],
+            "x_cm": [round((x[k] - x[0]) * 100) for k in keep],
+            "clear": "".join("1" if trip[k][3] == 0 or trip[k][4] > GAP_MAX else "0" for k in keep),
+        })
+    return out
+
+
 def fetch(csv_path=None):
     os.makedirs(FIXTURE, exist_ok=True)
     if csv_path is None:
@@ -171,10 +215,14 @@ def fetch(csv_path=None):
         body = fh.read()
     rows = body.count(b"\n") - 1
     segs = segments_from(csv_path)
+    trips = trips_from(csv_path)
     if csv_path.endswith(".tmp"):
         os.remove(csv_path)
     payload = json.dumps({"segments": segs}, separators=(",", ":"), sort_keys=True).encode()
     with open(SEGMENTS, "wb") as fh:
+        fh.write(gzip.compress(payload, compresslevel=9, mtime=0))
+    payload = json.dumps({"trips": trips}, separators=(",", ":"), sort_keys=True).encode()
+    with open(TRIPS, "wb") as fh:
         fh.write(gzip.compress(payload, compresslevel=9, mtime=0))
     with open(SOURCE_JSON, "w", encoding="utf-8") as fh:
         json.dump({"doi": DOI, "url": URL, "source": source, "bytes": len(body), "rows": rows,
@@ -182,7 +230,7 @@ def fetch(csv_path=None):
                    "note": "The portal's CSV output is not byte-stable across portal updates; "
                            "the row count is the stable check."}, fh, indent=1, sort_keys=True)
         fh.write("\n")
-    print(f"{rows} rows, {len(segs)} segments -> {SEGMENTS}")
+    print(f"{rows} rows, {len(segs)} segments -> {SEGMENTS}, {len(trips)} trips -> {TRIPS}")
 
 
 # ── fit ─────────────────────────────────────────────────────────────────────────────────────
@@ -345,6 +393,120 @@ def approaches(seg):
     return out
 
 
+def load_trips():
+    with gzip.open(TRIPS, "rb") as fh:
+        trips = json.loads(fh.read())["trips"]
+    return [{"x": [v / 100 for v in t["x_cm"]], "clear": [c == "1" for c in t["clear"]]}
+            for t in trips]
+
+
+def trip_events(trip):
+    """A trip's starts and stops, each with its window of positions and whether the road ahead
+    was clear throughout it."""
+    x, clear = trip["x"], trip["clear"]
+    v = speeds_of(x)
+    found, i = [], 0
+    while i < len(v):
+        if v[i] >= STAND:
+            i += 1
+            continue
+        j = i
+        while j < len(v) and v[j] < STAND:
+            j += 1
+        k = j
+        while k < len(v) and STAND <= v[k] < CRUISE:
+            k += 1
+        if j < len(v) and k < len(v) and v[k] >= CRUISE and j - i >= 2:
+            end = min(len(x) - 1, k + CLEAR_AFTER_START)
+            acc = [(v[m + 1] - v[m]) / 0.5 for m in range(j - 1, k)]
+            found.append({"kind": "start", "free": all(clear[j - 1:end + 1]), "x": x[j - 1:end + 1],
+                          "mean": CRUISE / ((k - j + 1) * 0.5), "peak": max(acc)})
+        i = k + 1
+    i = 0
+    while i < len(v):
+        if v[i] < CRUISE:
+            i += 1
+            continue
+        j = i
+        while j < len(v) and v[j] >= STAND:
+            j += 1
+        if j < len(v):
+            b = max(m for m in range(i, j) if v[m] >= CRUISE)
+            lo, end = max(i, j - STOP_WINDOW), min(len(x) - 1, j + CLEAR_AFTER_STOP)
+            dist = max(0.5, x[j] - x[b])
+            dec = [(v[m] - v[m + 1]) / 0.5 for m in range(b, j)]
+            found.append({"kind": "stop", "free": all(clear[lo:end + 1]), "x": x[lo:end + 1],
+                          "rest": x[j], "mean": v[b] * v[b] / (2 * dist), "peak": max(dec)})
+        i = j + 1
+    return found
+
+
+def free_start(a, v0, ev):
+    """Squared position error of the free-road IDM from rest, and the sample count."""
+    x = ev["x"]
+    pos, v, se = x[0], 0.0, 0.0
+    sub = round(0.5 / DT)
+    for k in range(len(x)):
+        e = pos - x[k]
+        se += e * e
+        for _ in range(sub):
+            w = v / v0
+            w *= w
+            acc = a * (1 - w * w)
+            pos += v * DT + 0.5 * acc * DT * DT
+            v += acc * DT
+    return se, len(x)
+
+
+def red_stop(v0, a, b, t, s0, ev):
+    """Squared position error of the IDM meeting a standing obstacle s0 beyond where the car
+    came to rest, from the window's first sample, and the sample count."""
+    x = ev["x"]
+    pos, v, se = x[0], (x[1] - x[0]) / 0.5, 0.0
+    obstacle = ev["rest"] + s0
+    root = 2 * math.sqrt(a * b)
+    sub = round(0.5 / DT)
+    for k in range(len(x)):
+        e = pos - x[k]
+        se += e * e
+        for _ in range(sub):
+            s = max(0.1, obstacle - pos)
+            dyn = v * t + v * v / root
+            ratio = (s0 + dyn) / s
+            w = v / v0
+            w *= w
+            acc = a * (1 - w * w - ratio * ratio)
+            if v + acc * DT < 0:
+                pos -= v * v / (2 * acc)
+                v = 0.0
+            else:
+                pos += v * DT + 0.5 * acc * DT * DT
+                v += acc * DT
+    return se, len(x)
+
+
+def pooled_rmse(f, events):
+    se = n = 0
+    for ev in events:
+        a, b = f(ev)
+        se, n = se + a, n + b
+    return math.sqrt(se / n)
+
+
+def bounded(value, i):
+    return min(HIGH[i], max(LOW[i], value))
+
+
+def median_difference(free, led, key, rng):
+    """Free median less led median, and its 95% bootstrap interval."""
+    xs, ys = [e[key] for e in free], [e[key] for e in led]
+    diffs = []
+    for _ in range(BOOTSTRAP):
+        diffs.append(quantile([rng.choice(xs) for _ in xs], 0.5)
+                     - quantile([rng.choice(ys) for _ in ys], 0.5))
+    return quantile(xs, 0.5) - quantile(ys, 0.5), quantile(diffs, 0.025), quantile(diffs, 0.975)
+
+
 def quantile(xs, q):
     xs = sorted(xs)
     if not xs:
@@ -439,6 +601,33 @@ def main():
     best_a = min(profile_a, key=lambda row: row[1])
     best_b = min(profile_b, key=lambda row: row[1])
 
+    trips = load_trips()
+    events = [e for t in trips for e in trip_events(t)]
+    groups = {(kind, free): [e for e in events if e["kind"] == kind and e["free"] == free]
+              for kind in ("start", "stop") for free in (True, False)}
+    rng = random.Random(SEED)
+    contrasts = {(kind, key): median_difference(groups[(kind, True)], groups[(kind, False)], key, rng)
+                 for kind in ("start", "stop") for key in ("mean", "peak")}
+    start_fits = []
+    for ev in groups[("start", True)]:
+        q, e = simplex(lambda q: pooled_rmse(lambda ev_: free_start(bounded(q[0], 3), bounded(q[1], 0), ev_), [ev]),
+                       [2.0, 10.0], [1.0, 3.0], ITERATIONS_START)
+        start_fits.append((bounded(q[0], 3), bounded(q[1], 0), e))
+    start_a = [f[0] for f in start_fits if not at_bound(f[0], 3)]
+    free_stops = groups[("stop", True)]
+    stop_profile, stop_held = [], []
+    for g in GRID_B:
+        q, e = simplex(lambda q: pooled_rmse(lambda ev: red_stop(bounded(q[0], 0), bounded(q[1], 3), g,
+                                                                 best[1], best[2], ev), free_stops),
+                       [20.0, 3.0], [3.0, 0.5], ITERATIONS_STOP)
+        stop_profile.append((g, e, bounded(q[0], 0), bounded(q[1], 3)))
+        q, e = simplex(lambda q: pooled_rmse(lambda ev: red_stop(bounded(q[0], 0), A_HELD, g,
+                                                                 best[1], best[2], ev), free_stops),
+                       [20.0], [3.0], ITERATIONS_STOP)
+        stop_held.append((g, e, bounded(q[0], 0)))
+    stop_best = min(stop_profile, key=lambda row: row[1])
+    held_best = min(stop_held, key=lambda row: row[1])
+
     lines = [
         "format_version: 1",
         "method:",
@@ -472,6 +661,15 @@ def main():
         "    for b over the segments holding an approach. Observed accelerations are from the",
         "    smoothed positions: a start's mean is 8 m/s over its duration, an approach's is",
         "    v²/2d over its braking distance, and each peak is the largest 0.5 s change.",
+        "    Free road: over each passenger car's unbroken trip, a start or stop is free when no",
+        "    preceding vehicle is within 60 m (space headway) from the last standing sample to",
+        "    5 s past 8 m/s, or from up to 10 s before a stop to 2 s after it; led otherwise. The",
+        "    free-minus-led difference of medians has a 95% bootstrap interval (2,000 resamples,",
+        "    seed 20050616). Each free start is fitted alone with the free-road IDM from rest,",
+        "    a and v0 free (Nelder–Mead, 80 iterations). The free stops are fitted together with",
+        "    a standing obstacle s0 beyond where each car came to rest, T and s0 at the pooled",
+        "    best, over up to 10 s before the stop: b on the grid with v0 and a refitted, and",
+        "    with a held at 3 (60 iterations each).",
         "signals:",
         f"  - node: {NODES[0]}",
         f"    ngsim_arterial_segments: {len(segs)}",
@@ -501,6 +699,18 @@ def main():
         f"    ngsim_arterial_start_peak_acc_p50: {r(quantile([e[1] for e in start_events], 0.5), 2)}",
         f"    ngsim_arterial_approach_mean_dec_p50: {r(quantile([e[0] for e in approach_events], 0.5), 2)}",
         f"    ngsim_arterial_approach_peak_dec_p50: {r(quantile([e[1] for e in approach_events], 0.5), 2)}",
+        f"  - node: {NODES[3]}",
+        f"    ngsim_arterial_free_starts: {len(groups[('start', True)])}",
+        f"    ngsim_arterial_led_starts: {len(groups[('start', False)])}",
+        f"    ngsim_arterial_free_stops: {len(free_stops)}",
+        f"    ngsim_arterial_led_stops: {len(groups[('stop', False)])}",
+        f"    ngsim_arterial_free_start_mean_acc_p50: {r(quantile([e['mean'] for e in groups[('start', True)]], 0.5), 2)}",
+        f"    ngsim_arterial_led_start_mean_acc_p50: {r(quantile([e['mean'] for e in groups[('start', False)]], 0.5), 2)}",
+        f"    ngsim_arterial_free_stop_mean_dec_p50: {r(quantile([e['mean'] for e in free_stops], 0.5), 2)}",
+        f"    ngsim_arterial_led_stop_mean_dec_p50: {r(quantile([e['mean'] for e in groups[('stop', False)]], 0.5), 2)}",
+        f"    ngsim_arterial_free_start_a_p50: {r(quantile(start_a, 0.5), 2)}",
+        f"    ngsim_arterial_red_stop_b_best: {stop_best[0]}",
+        f"    ngsim_arterial_red_stop_b_best_a_held: {held_best[0]}",
         "pooled:",
     ]
     for (p, e), start in zip(pooled, STARTS):
@@ -538,6 +748,38 @@ def main():
             lines.append(f"      rmse_m: {r(e)}")
             lines.extend(f"      {n}: {r(p[i])}" for i, n in enumerate(NAMES)
                          if n != NAMES[3 if name == 'profile_a' else 4])
+
+    lines.append("free_road:")
+    for kind in ("start", "stop"):
+        for free in (True, False):
+            group = groups[(kind, free)]
+            lines.append(f"  {'free' if free else 'led'}_{kind}s:")
+            lines.append(f"    events: {len(group)}")
+            for key in ("mean", "peak"):
+                for q in (0.1, 0.5, 0.9):
+                    lines.append(f"    {key}_p{round(q * 100)}: {r(quantile([e[key] for e in group], q), 2)}")
+        for key in ("mean", "peak"):
+            d, lo, hi = contrasts[(kind, key)]
+            lines.append(f"  {kind}_{key}_free_less_led: {{median: {r(d, 2)}, ci95: [{r(lo, 2)}, {r(hi, 2)}]}}")
+    lines.append("  free_start_fits:")
+    lines.append(f"    fits: {len(start_fits)}")
+    lines.append(f"    a_at_bound: {len(start_fits) - len(start_a)}")
+    for q in (0.1, 0.5, 0.9):
+        lines.append(f"    a_p{round(q * 100)}: {r(quantile(start_a, q), 2)}")
+    lines.append(f"    v0_p50: {r(quantile([f[1] for f in start_fits], 0.5), 2)}")
+    lines.append(f"    rmse_m_p50: {r(quantile([f[2] for f in start_fits], 0.5), 2)}")
+    lines.append("  red_stop_profile:")
+    for g, e, v0, a in stop_profile:
+        lines.append(f"    - b: {g}")
+        lines.append(f"      rmse_m: {r(e)}")
+        lines.append(f"      v0: {r(v0)}")
+        lines.append(f"      a: {r(a)}")
+        lines.append(f"      sqrt_ab: {r(math.sqrt(a * g))}")
+    lines.append("  red_stop_profile_a_held:")
+    for g, e, v0 in stop_held:
+        lines.append(f"    - b: {g}")
+        lines.append(f"      rmse_m: {r(e)}")
+        lines.append(f"      v0: {r(v0)}")
 
     out = os.path.join(os.environ["YIDAM_OUT"], ".yidam", "computed")
     os.makedirs(out, exist_ok=True)

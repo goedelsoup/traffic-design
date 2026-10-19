@@ -30,6 +30,15 @@ method:
     for b over the segments holding an approach. Observed accelerations are from the
     smoothed positions: a start's mean is 8 m/s over its duration, an approach's is
     v²/2d over its braking distance, and each peak is the largest 0.5 s change.
+    Free road: over each passenger car's unbroken trip, a start or stop is free when no
+    preceding vehicle is within 60 m (space headway) from the last standing sample to
+    5 s past 8 m/s, or from up to 10 s before a stop to 2 s after it; led otherwise. The
+    free-minus-led difference of medians has a 95% bootstrap interval (2,000 resamples,
+    seed 20050616). Each free start is fitted alone with the free-road IDM from rest,
+    a and v0 free (Nelder–Mead, 80 iterations). The free stops are fitted together with
+    a standing obstacle s0 beyond where each car came to rest, T and s0 at the pooled
+    best, over up to 10 s before the stop: b on the grid with v0 and a refitted, and
+    with a held at 3 (60 iterations each).
 signals:
   - node: model/intelligent-driver-model
     ngsim_arterial_segments: 2015
@@ -59,6 +68,18 @@ signals:
     ngsim_arterial_start_peak_acc_p50: 2.96
     ngsim_arterial_approach_mean_dec_p50: 1.49
     ngsim_arterial_approach_peak_dec_p50: 2.96
+  - node: finding/idm-red-light-start-stop
+    ngsim_arterial_free_starts: 240
+    ngsim_arterial_led_starts: 1341
+    ngsim_arterial_free_stops: 163
+    ngsim_arterial_led_stops: 1541
+    ngsim_arterial_free_start_mean_acc_p50: 1.78
+    ngsim_arterial_led_start_mean_acc_p50: 1.6
+    ngsim_arterial_free_stop_mean_dec_p50: 1.64
+    ngsim_arterial_led_stop_mean_dec_p50: 1.51
+    ngsim_arterial_free_start_a_p50: 1.9
+    ngsim_arterial_red_stop_b_best: 2.0
+    ngsim_arterial_red_stop_b_best_a_held: 1.5
 pooled:
   - start: [33.333, 1.6, 2.0, 0.73, 1.67]
     v0: 19.743
@@ -221,3 +242,106 @@ regimes:
       T: 1.069
       s0: 2.922
       a: 3.217
+free_road:
+  free_starts:
+    events: 240
+    mean_p10: 1.33
+    mean_p50: 1.78
+    mean_p90: 2.67
+    peak_p10: 2.48
+    peak_p50: 3.5
+    peak_p90: 4.64
+  led_starts:
+    events: 1341
+    mean_p10: 0.94
+    mean_p50: 1.6
+    mean_p90: 2.29
+    peak_p10: 2.12
+    peak_p50: 3.04
+    peak_p90: 4.96
+  start_mean_free_less_led: {median: 0.18, ci95: [0.18, 0.55]}
+  start_peak_free_less_led: {median: 0.46, ci95: [0.26, 0.56]}
+  free_stops:
+    events: 163
+    mean_p10: 1.04
+    mean_p50: 1.64
+    mean_p90: 2.62
+    peak_p10: 2.16
+    peak_p50: 2.96
+    peak_p90: 5.31
+  led_stops:
+    events: 1541
+    mean_p10: 0.89
+    mean_p50: 1.51
+    mean_p90: 2.41
+    peak_p10: 2.0
+    peak_p50: 3.04
+    peak_p90: 4.76
+  stop_mean_free_less_led: {median: 0.13, ci95: [0.04, 0.23]}
+  stop_peak_free_less_led: {median: -0.08, ci95: [-0.24, 0.24]}
+  free_start_fits:
+    fits: 240
+    a_at_bound: 1
+    a_p10: 1.32
+    a_p50: 1.9
+    a_p90: 2.46
+    v0_p50: 13.76
+    rmse_m_p50: 0.6
+  red_stop_profile:
+    - b: 0.5
+      rmse_m: 3.632
+      v0: 40.0
+      a: 6.0
+      sqrt_ab: 1.732
+    - b: 1.0
+      rmse_m: 2.752
+      v0: 40.0
+      a: 3.766
+      sqrt_ab: 1.941
+    - b: 1.5
+      rmse_m: 2.43
+      v0: 40.0
+      a: 2.153
+      sqrt_ab: 1.797
+    - b: 2.0
+      rmse_m: 2.279
+      v0: 40.0
+      a: 1.431
+      sqrt_ab: 1.692
+    - b: 3.0
+      rmse_m: 2.366
+      v0: 40.0
+      a: 0.845
+      sqrt_ab: 1.592
+    - b: 4.0
+      rmse_m: 2.622
+      v0: 22.061
+      a: 0.722
+      sqrt_ab: 1.7
+    - b: 6.0
+      rmse_m: 3.003
+      v0: 17.307
+      a: 0.65
+      sqrt_ab: 1.974
+  red_stop_profile_a_held:
+    - b: 0.5
+      rmse_m: 5.439
+      v0: 40.0
+    - b: 1.0
+      rmse_m: 2.856
+      v0: 40.0
+    - b: 1.5
+      rmse_m: 2.624
+      v0: 40.0
+    - b: 2.0
+      rmse_m: 2.923
+      v0: 23.222
+    - b: 3.0
+      rmse_m: 3.381
+      v0: 19.108
+    - b: 4.0
+      rmse_m: 3.683
+      v0: 17.791
+    - b: 6.0
+      rmse_m: 4.054
+      v0: 16.674

@@ -48,15 +48,17 @@ verb   = "extract"
 
 # IDM parameters fitted to car following on the NGSIM Lankershim Boulevard arterial (Los Angeles,
 # 2005), pooled and per segment, with Table I and the ring refit scored on the same segments,
-# and profiles of a over starts from standstill and of b over approaches to a standing leader.
+# profiles of a over starts from standstill and of b over approaches to a standing leader, and
+# starts and stops with no car ahead, as at a red light, against those behind one.
 # Offline against a compact segment fixture kept at fetch, CC BY-SA 3.0 as its source is;
 # `--fetch` rebuilds it, by hand. Declared a calculator because `yidam run` invokes no connector
 # and this step, as run, reads only committed files. Built in .yidam/decisions/ngsim-arterial.yml;
-# the regime profiles in .yidam/decisions/ngsim-arterial-regime-profiles.yml.
+# the regime profiles in .yidam/decisions/ngsim-arterial-regime-profiles.yml; the free-road
+# events in .yidam/decisions/ngsim-arterial-free-events.yml.
 [capability.ngsim-arterial]
 kind   = "calculator"
 run    = ["python3", ".yidam/capabilities/ngsim-arterial.py"]
-reads  = [".yidam/capabilities/ngsim-arterial.py", ".yidam/capabilities/fixtures/ngsim-arterial/**", ".yidam/corpus/model/intelligent-driver-model.yml", ".yidam/corpus/finding/idm-urban-arterial-fit.yml", ".yidam/corpus/finding/idm-urban-acceleration-braking.yml"]
+reads  = [".yidam/capabilities/ngsim-arterial.py", ".yidam/capabilities/fixtures/ngsim-arterial/**", ".yidam/corpus/model/intelligent-driver-model.yml", ".yidam/corpus/finding/idm-urban-arterial-fit.yml", ".yidam/corpus/finding/idm-urban-acceleration-braking.yml", ".yidam/corpus/finding/idm-red-light-start-stop.yml"]
 writes = [".yidam/computed/ngsim-arterial.yml"]
 verb   = "extract"
 

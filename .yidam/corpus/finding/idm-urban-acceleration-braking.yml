@@ -25,7 +25,10 @@ description: |
   [inference] Its b is the comfortable deceleration of a controlled approach, and the fitted
   1.5 matches the approaches' mean of 1.49. [inference] So a of about 2.5–4 and b of about
   1–2, best near 3 and 1.5, describe these drivers in the model; the textbook's city a of 1.5
-  is the mean start, which in the model gives too slow a launch. [inference]
+  is the mean start, which in the model gives a follower too slow a launch. [inference] That
+  reading holds behind a leader only. A start with no one ahead, fitted with the free-road term
+  alone, takes a of about 1.9, near its mean; see
+  [first in line on Lankershim](idm-red-light-start-stop.yml). [inference]
   Every follower here has a car ahead. A stop at a red light with no car ahead, or a start as
   the first in the queue, is not in these segments. [verified]
 properties:
