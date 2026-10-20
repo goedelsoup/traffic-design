@@ -48,7 +48,19 @@ description: |
   [Melbourne counts, every sensor](../../catalog/melbourne-pedestrian-counting-system-grand-final-all-sensors.md),
   "Hour against the peak hour, every sensor". So a 17:00 count is safe where the evening
   commute sets the peak and can miss by a sixth to two-fifths on a midday street.
-  [inference] How far that carries to British high streets is [open].
+  [inference]
+  On British shopping streets the rule held. At 8 Leeds city-centre counters on the retail
+  core, in August–October 2025, a weekday 17:00 count reached a median 0.864 of the peak hour,
+  within 10% at 3 and within 20% at 6. The 5 counters that peak at 12:00–13:00 ran
+  0.775–0.892, and the 3 that peak at 16:00–17:00 ran 0.929–1.000. The same months of
+  2022–2024 gave medians of 0.853–0.897. [verified] Source:
+  [Leeds counts against the peak hour](../../catalog/leeds-city-centre-footfall-2022-2025-peak-hour.md),
+  whose test was set before running. So on a British shopping street a 17:00 count misses the
+  weekday peak by a tenth to a quarter, unless the street peaks in the afternoon. [inference]
+  Against the Saturday peak hour it fell further, to a median 0.669 and as low as 0.563.
+  [verified] So the design hour on these streets is Saturday afternoon, and a weekday evening
+  count misses it by about a third. [inference] Leeds has only shopping streets, so whether
+  the rule carries to British business districts and convenience streets is still [open].
   The Saturday walking peak meets a car peak. British motor traffic on Saturday peaked at
   12:00–13:00 in 2025, with cars and taxis at 198.1 on an index where Tuesday's evening peak
   was 213.7. [verified] Source:
@@ -100,6 +112,8 @@ links:
   - target: ../../catalog/dft-tra0307-tra0308-traffic-by-hour-and-day.md
     relationship: cites
   - target: ../../catalog/melbourne-pedestrian-counting-system-grand-final-all-sensors.md
+    relationship: cites
+  - target: ../../catalog/leeds-city-centre-footfall-2022-2025-peak-hour.md
     relationship: cites
   - target: ../demand-profile.ont.yml
     relationship: instance-of
