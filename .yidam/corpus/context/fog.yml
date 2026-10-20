@@ -58,8 +58,21 @@ description: |
   fall in towns, and the data cannot tell which. [inference] Per vehicle-mile the ratio is
   the hourly one divided by the share of traffic still running. Overall it passes 1 only if
   fog takes more than about 6% of traffic off the road. On fast roads it is about 1.05 per
-  hour already, so any fall in traffic there makes it higher per mile. [inference] How much traffic fog keeps off British roads is not held,
-  so whether fog makes crashes more frequent per mile is still [open].
+  hour already, so any fall in traffic there makes it higher per mile. [inference]
+  **Motorway traffic in fog.** At 53 main-carriageway loop sites on English motorways near ten
+  airports, 2016–2025, hourly volume in airport fog was 0.996 (0.988–1.004) of clear hours, in
+  the same site, month, day type and clock hour. [verified] Source:
+  [WebTRIS in fog](../../catalog/national-highways-webtris-2016-2025-motorway-traffic-in-fog.md),
+  whose test was set before running. Mean speed was 0.51 mph lower (0.32–0.72), and 0.80 mph
+  lower under 200 m, against 61.5 mph in clear hours. [verified] So fog keeps almost no
+  traffic off a motorway, and on these figures motorway collisions per vehicle-mile in fog
+  are about as many as in clear air, 0.993 / 0.996 ≈ 1.00. [inference] The speeds fall by
+  about 1%, far less than the 17% the simulator gave in severe fog. [inference] Both readings
+  share the airport's fog, which is often not fog on the road, so the true slowing and the
+  true collision ratio in fog proper may both be larger. [inference] So drivers slowing
+  enough to cancel the later detection is not shown on motorways. [inference] How much
+  traffic fog keeps off town streets, where collisions per hour fell most, is not held, so
+  whether fog makes urban crashes more frequent per mile is still [open].
 properties:
   context_kind: weather
 links:
@@ -75,6 +88,8 @@ links:
   - target: ../../catalog/dft-stats19-1999-2025-fog.md
     relationship: cites
   - target: ../../catalog/dft-stats19-2005-2025-fog-hours-airport-visibility.md
+    relationship: cites
+  - target: ../../catalog/national-highways-webtris-2016-2025-motorway-traffic-in-fog.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
