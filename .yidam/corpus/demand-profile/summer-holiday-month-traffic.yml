@@ -70,13 +70,21 @@ description: |
   weekday × hour was still a weekday commuting hour at most sites, and its busiest average
   hour was 0.924 of the commuter peak. [verified] Source:
   [WebTRIS, August peak hour](../../catalog/national-highways-webtris-2016-2025-motorway-august-peak-hour.md);
-  see the [freeway weekday PM peak](freeway-weekday-pm-peak.yml). The 2021 rows
+  see the [freeway weekday PM peak](freeway-weekday-pm-peak.yml). On the trunk roads of Devon
+  and Cornwall it is the reverse. August's busiest weekday × hour fell most often on Friday
+  10:00–11:00, mostly out of the peninsula, or Saturday 10:00–11:00, mostly into it. Its
+  busiest average hour was 1.106 of the commuter peak. [verified] Source:
+  [WebTRIS, Devon and Cornwall holiday routes](../../catalog/national-highways-webtris-2022-2025-south-west-holiday-routes-august-peak-hour.md).
+  So the holiday weekend is real where the holiday traffic goes, and the month's daily index
+  hides it in both directions. [inference] The 2021 rows
   include the pandemic, and the table's note 5 warns about them. [verified] The pattern is
   one country's school calendar; where the long holiday falls in another month, the peak
   should move with it. [inference]
 properties:
   period: daily
 links:
+  - target: ../../catalog/national-highways-webtris-2022-2025-south-west-holiday-routes-august-peak-hour.md
+    relationship: cites
   - target: ../../catalog/national-highways-webtris-2016-2025-motorway-august-peak-hour.md
     relationship: cites
   - target: ../../catalog/dft-stats19-2021-2025-collisions-per-traffic-by-hour.md
