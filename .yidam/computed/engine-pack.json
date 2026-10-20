@@ -1,11 +1,11 @@
 {
   "pack_format": 1,
   "corpus": "traffic-design",
-  "corpus_commit": "0b82e8ec54c0c580a12cc21fc53b3aeaf42afa90",
+  "corpus_commit": "d9594356cd7fd896e5158e2e98e444754ed4a5da",
   "produced_by": {
     "kind": "capability",
     "name": "traffic-design/.yidam/capabilities/engine-pack.py",
-    "note": "Models and parameter sets are generated from the parameter class; scenarios, fixtures, effects and the IDM ring-refit set are curated in the capability. Every span is checked against the corpus at corpus_commit before the pack is written. Omissions are listed in .yidam/computed/engine-pack-omissions.yml."
+    "note": "Models and parameter sets are generated from the parameter class; scenarios, fixtures, effects and the IDM ring-refit and Lankershim sets are curated in the capability. Every span is checked against the corpus at corpus_commit before the pack is written. Omissions are listed in .yidam/computed/engine-pack-omissions.yml."
   },
   "models": [
     {
@@ -630,6 +630,170 @@
                 "span": "- δ = 4; s0 = 2 m; s1 = 0; vehicle length 5 m.",
                 "tier_span": "Table I values [verified]:",
                 "note": "Carried unchanged from Table I."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lankershim-2005-pooled-fit",
+          "label": "The IDM fitted to car following on one signalized Los Angeles arterial, pooled over 2,015 segments",
+          "context": "Lankershim Boulevard, 16 June 2005, 8:30–9:00 a.m., primarily congested; one street, one morning peak, one signal plan. Fitted to the gap from a city start. T and s0 are pinned to within 0.02 s and 0.05 m; a, b and v0 are not. Not a general urban set: the IDM node reads city streets at T of about 1.0–1.4 s and s0 of about 1.5–3 m [inference], and a of about 2 for the first car away and 2.5–4 behind it, with b of about 1.5–2, from this one arterial.",
+          "parameters": [
+            {
+              "name": "v0",
+              "symbol": "v0",
+              "value": 19.99,
+              "unit": "m/s",
+              "tier": "verified",
+              "source": {
+                "node": "finding/idm-urban-arterial-fit.yml",
+                "span": "a 3.814 m/s², b 1.086 m/s² and v0 19.99 m/s (72 km/h), with an RMS gap error of 4.63 m.",
+                "tier_span": "[verified] Source: the pooled block",
+                "note": "Above every speed the followers reach, so a setting the data never test, not a desired speed (the finding, [inference]). The IDM node gives v0 to the street's speed limit."
+              },
+              "valid_range": {
+                "min": 19.74,
+                "max": 19.99,
+                "tier": "verified",
+                "source": {
+                  "node": "finding/idm-urban-arterial-fit.yml",
+                  "span": "From Table I it gives T 1.129 s, s0 2.938 m, a 4.541, b 0.943 and v0 19.74, at 4.63 m too.",
+                  "tier_span": "[verified] Source: the pooled block",
+                  "note": "The range spans the city start and the Table I start, which reach the same 4.63 m RMS error."
+                }
+              }
+            },
+            {
+              "name": "time_headway",
+              "symbol": "T",
+              "value": 1.114,
+              "unit": "s",
+              "tier": "verified",
+              "source": {
+                "node": "finding/idm-urban-arterial-fit.yml",
+                "span": "From a city start it gives T 1.114 s, s0 2.983 m,",
+                "tier_span": "[verified] Source: the pooled block"
+              },
+              "valid_range": {
+                "min": 1.114,
+                "max": 1.129,
+                "tier": "verified",
+                "source": {
+                  "node": "finding/idm-urban-arterial-fit.yml",
+                  "span": "From Table I it gives T 1.129 s, s0 2.938 m, a 4.541, b 0.943 and v0 19.74, at 4.63 m too.",
+                  "tier_span": "[verified] Source: the pooled block",
+                  "note": "The range spans the city start and the Table I start, which reach the same 4.63 m RMS error."
+                }
+              }
+            },
+            {
+              "name": "max_acceleration",
+              "symbol": "a",
+              "value": 3.814,
+              "unit": "m/s^2",
+              "tier": "verified",
+              "source": {
+                "node": "finding/idm-urban-arterial-fit.yml",
+                "span": "a 3.814 m/s², b 1.086 m/s² and v0 19.99 m/s (72 km/h), with an RMS gap error of 4.63 m.",
+                "tier_span": "[verified] Source: the pooled block",
+                "note": "Not pinned by following data: the two starts reach the same error 0.73 m/s² apart in a and 0.14 in b."
+              },
+              "valid_range": {
+                "min": 3.814,
+                "max": 4.541,
+                "tier": "verified",
+                "source": {
+                  "node": "finding/idm-urban-arterial-fit.yml",
+                  "span": "From Table I it gives T 1.129 s, s0 2.938 m, a 4.541, b 0.943 and v0 19.74, at 4.63 m too.",
+                  "tier_span": "[verified] Source: the pooled block",
+                  "note": "The range spans the city start and the Table I start, which reach the same 4.63 m RMS error."
+                }
+              }
+            },
+            {
+              "name": "comfortable_deceleration",
+              "symbol": "b",
+              "value": 1.086,
+              "unit": "m/s^2",
+              "tier": "verified",
+              "source": {
+                "node": "finding/idm-urban-arterial-fit.yml",
+                "span": "a 3.814 m/s², b 1.086 m/s² and v0 19.99 m/s (72 km/h), with an RMS gap error of 4.63 m.",
+                "tier_span": "[verified] Source: the pooled block",
+                "note": "Not pinned by following data: the two starts reach the same error 0.73 m/s² apart in a and 0.14 in b."
+              },
+              "valid_range": {
+                "min": 0.943,
+                "max": 1.086,
+                "tier": "verified",
+                "source": {
+                  "node": "finding/idm-urban-arterial-fit.yml",
+                  "span": "From Table I it gives T 1.129 s, s0 2.938 m, a 4.541, b 0.943 and v0 19.74, at 4.63 m too.",
+                  "tier_span": "[verified] Source: the pooled block",
+                  "note": "The range spans the city start and the Table I start, which reach the same 4.63 m RMS error."
+                }
+              }
+            },
+            {
+              "name": "acceleration_exponent",
+              "symbol": "δ",
+              "value": 4,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "finding/idm-urban-arterial-fit.yml",
+                "span": "with δ = 4 and s1 = 0, and fitted by Nelder–Mead within v0 5–40 m/s, T 0.1–4 s, s0",
+                "tier_span": "0.1–8 m, a 0.1–6 m/s² and b 0.1–8 m/s². [verified]",
+                "note": "Held fixed in the fit, not fitted."
+              }
+            },
+            {
+              "name": "jam_distance",
+              "symbol": "s0",
+              "value": 2.983,
+              "unit": "m",
+              "tier": "verified",
+              "source": {
+                "node": "finding/idm-urban-arterial-fit.yml",
+                "span": "From a city start it gives T 1.114 s, s0 2.983 m,",
+                "tier_span": "[verified] Source: the pooled block"
+              },
+              "valid_range": {
+                "min": 2.938,
+                "max": 2.983,
+                "tier": "verified",
+                "source": {
+                  "node": "finding/idm-urban-arterial-fit.yml",
+                  "span": "From Table I it gives T 1.129 s, s0 2.938 m, a 4.541, b 0.943 and v0 19.74, at 4.63 m too.",
+                  "tier_span": "[verified] Source: the pooled block",
+                  "note": "The range spans the city start and the Table I start, which reach the same 4.63 m RMS error."
+                }
+              }
+            },
+            {
+              "name": "jam_distance_sqrt_term",
+              "symbol": "s1",
+              "value": 0,
+              "unit": "m",
+              "tier": "verified",
+              "source": {
+                "node": "finding/idm-urban-arterial-fit.yml",
+                "span": "with δ = 4 and s1 = 0, and fitted by Nelder–Mead within v0 5–40 m/s, T 0.1–4 s, s0",
+                "tier_span": "0.1–8 m, a 0.1–6 m/s² and b 0.1–8 m/s². [verified]",
+                "note": "Held fixed in the fit, not fitted."
+              }
+            },
+            {
+              "name": "vehicle_length",
+              "symbol": "l",
+              "value": 5.0,
+              "unit": "m",
+              "tier": "verified",
+              "source": {
+                "node": "model/intelligent-driver-model.yml",
+                "span": "- δ = 4; s0 = 2 m; s1 = 0; vehicle length 5 m.",
+                "tier_span": "Table I values [verified]:",
+                "note": "Carried from Table I for the engine's uniform cars. The fit used each leader's recorded length, which enters s0 directly."
               }
             }
           ]
@@ -1463,7 +1627,7 @@
             "node": "finding/idm-ring-table-i-simulation.yml",
             "span": "starting at the model's uniform equilibrium, each displaced by up to ±0.1 m (seed 1; seeds",
             "tier_span": "Table I draws; figures are taken over the last 300 s. [verified]",
-            "note": "The draw is Python's random.Random(1). Over seeds 1–50 the 22-car ring settles into one jam with eight cars stopped (26 draws) or two jams with none (24); seed 1 gives two jams. The engine's generator is not Python's, so the same seed draws a different start."
+            "note": "The draw is Python's random.Random(1). Over seeds 1–50 the 22-car ring settles into one jam with eight cars stopped (26 draws) or two jams with none (24); seed 1 gives two jams. The engine's generator is not Python's, so the same seed draws a different start. The reference fixtures hold in every draw, so any seed serves them."
           }
         },
         {
@@ -1486,7 +1650,7 @@
             "node": "finding/idm-ring-table-i-simulation.yml",
             "span": "Ballistic update with a 0.05 s step, for 1200 s, or 7200 s for the",
             "tier_span": "Table I draws; figures are taken over the last 300 s. [verified]",
-            "note": "1200 s for the seed-1 runs the reference fixtures are taken from; 7200 s for the draws."
+            "note": "1200 s, the length of Sugiyama's refit runs; at 1200 s some Table I draws have not settled."
           }
         },
         {
@@ -1547,7 +1711,7 @@
             "node": "finding/idm-ring-table-i-simulation.yml",
             "span": "starting at the model's uniform equilibrium, each displaced by up to ±0.1 m (seed 1; seeds",
             "tier_span": "Table I draws; figures are taken over the last 300 s. [verified]",
-            "note": "The draw is Python's random.Random(1). Over seeds 1–50 the 22-car ring settles into one jam with eight cars stopped (26 draws) or two jams with none (24); seed 1 gives two jams. The engine's generator is not Python's, so the same seed draws a different start."
+            "note": "The draw is Python's random.Random(1). Over seeds 1–50 the 22-car ring settles into one jam with eight cars stopped (26 draws) or two jams with none (24); seed 1 gives two jams. The engine's generator is not Python's, so the same seed draws a different start. The reference fixtures hold in every draw, so any seed serves them."
           }
         },
         {
@@ -1570,7 +1734,175 @@
             "node": "finding/idm-ring-table-i-simulation.yml",
             "span": "Ballistic update with a 0.05 s step, for 1200 s, or 7200 s for the",
             "tier_span": "Table I draws; figures are taken over the last 300 s. [verified]",
-            "note": "1200 s for the seed-1 runs the reference fixtures are taken from; 7200 s for the draws."
+            "note": "1200 s, the length of Sugiyama's refit runs; at 1200 s some Table I draws have not settled."
+          }
+        },
+        {
+          "name": "window",
+          "value": 300,
+          "unit": "s",
+          "tier": "verified",
+          "source": {
+            "node": "finding/idm-ring-table-i-simulation.yml",
+            "span": "figures are taken over the last 300 s. [verified]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "idm-ring-22-settled",
+      "kind": "idm-ring",
+      "parameters": [
+        {
+          "name": "ring_length",
+          "value": 230,
+          "unit": "m",
+          "tier": "verified",
+          "source": {
+            "node": "finding/sugiyama-2008-jam-without-bottleneck.yml",
+            "span": "ring of 230 m.",
+            "tier_span": "20 km h−1\" and kept its size and speed. [verified]"
+          }
+        },
+        {
+          "name": "cars",
+          "value": 22,
+          "unit": "veh",
+          "tier": "verified",
+          "source": {
+            "node": "finding/sugiyama-2008-jam-without-bottleneck.yml",
+            "span": "Twenty-two cars began cruising at about 30 km/h, almost evenly spaced, on a flat single-lane",
+            "tier_span": "20 km h−1\" and kept its size and speed. [verified]"
+          }
+        },
+        {
+          "name": "perturbation",
+          "value": 0.1,
+          "unit": "m",
+          "tier": "verified",
+          "source": {
+            "node": "finding/idm-ring-table-i-simulation.yml",
+            "span": "starting at the model's uniform equilibrium, each displaced by up to ±0.1 m (seed 1; seeds",
+            "tier_span": "Table I draws; figures are taken over the last 300 s. [verified]"
+          }
+        },
+        {
+          "name": "seed",
+          "value": 1,
+          "unit": "1",
+          "tier": "verified",
+          "source": {
+            "node": "finding/idm-ring-table-i-simulation.yml",
+            "span": "starting at the model's uniform equilibrium, each displaced by up to ±0.1 m (seed 1; seeds",
+            "tier_span": "Table I draws; figures are taken over the last 300 s. [verified]",
+            "note": "The draw is Python's random.Random(1). Over seeds 1–50 the 22-car ring settles into one jam with eight cars stopped (26 draws) or two jams with none (24); seed 1 gives two jams. The engine's generator is not Python's, so the same seed draws a different start. The reference fixtures hold in every draw, so any seed serves them."
+          }
+        },
+        {
+          "name": "time_step",
+          "value": 0.05,
+          "unit": "s",
+          "tier": "verified",
+          "source": {
+            "node": "finding/idm-ring-table-i-simulation.yml",
+            "span": "Ballistic update with a 0.05 s step, for 1200 s, or 7200 s for the",
+            "tier_span": "Table I draws; figures are taken over the last 300 s. [verified]"
+          }
+        },
+        {
+          "name": "duration",
+          "value": 7200,
+          "unit": "s",
+          "tier": "verified",
+          "source": {
+            "node": "finding/idm-ring-table-i-simulation.yml",
+            "span": "Ballistic update with a 0.05 s step, for 1200 s, or 7200 s for the",
+            "tier_span": "Table I draws; figures are taken over the last 300 s. [verified]",
+            "note": "7200 s, at which every Table I draw has settled into one end state; the reference fixtures hold in every draw at this length."
+          }
+        },
+        {
+          "name": "window",
+          "value": 300,
+          "unit": "s",
+          "tier": "verified",
+          "source": {
+            "node": "finding/idm-ring-table-i-simulation.yml",
+            "span": "figures are taken over the last 300 s. [verified]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "idm-ring-23-settled",
+      "kind": "idm-ring",
+      "parameters": [
+        {
+          "name": "ring_length",
+          "value": 230,
+          "unit": "m",
+          "tier": "verified",
+          "source": {
+            "node": "finding/sugiyama-2008-jam-without-bottleneck.yml",
+            "span": "ring of 230 m.",
+            "tier_span": "20 km h−1\" and kept its size and speed. [verified]"
+          }
+        },
+        {
+          "name": "cars",
+          "value": 23,
+          "unit": "veh",
+          "tier": "verified",
+          "source": {
+            "node": "finding/sugiyama-2008-jam-without-bottleneck.yml",
+            "span": "With 23 cars, a jam formed again at the",
+            "tier_span": "same speed. [verified]"
+          }
+        },
+        {
+          "name": "perturbation",
+          "value": 0.1,
+          "unit": "m",
+          "tier": "verified",
+          "source": {
+            "node": "finding/idm-ring-table-i-simulation.yml",
+            "span": "starting at the model's uniform equilibrium, each displaced by up to ±0.1 m (seed 1; seeds",
+            "tier_span": "Table I draws; figures are taken over the last 300 s. [verified]"
+          }
+        },
+        {
+          "name": "seed",
+          "value": 1,
+          "unit": "1",
+          "tier": "verified",
+          "source": {
+            "node": "finding/idm-ring-table-i-simulation.yml",
+            "span": "starting at the model's uniform equilibrium, each displaced by up to ±0.1 m (seed 1; seeds",
+            "tier_span": "Table I draws; figures are taken over the last 300 s. [verified]",
+            "note": "The draw is Python's random.Random(1). Over seeds 1–50 the 22-car ring settles into one jam with eight cars stopped (26 draws) or two jams with none (24); seed 1 gives two jams. The engine's generator is not Python's, so the same seed draws a different start. The reference fixtures hold in every draw, so any seed serves them."
+          }
+        },
+        {
+          "name": "time_step",
+          "value": 0.05,
+          "unit": "s",
+          "tier": "verified",
+          "source": {
+            "node": "finding/idm-ring-table-i-simulation.yml",
+            "span": "Ballistic update with a 0.05 s step, for 1200 s, or 7200 s for the",
+            "tier_span": "Table I draws; figures are taken over the last 300 s. [verified]"
+          }
+        },
+        {
+          "name": "duration",
+          "value": 7200,
+          "unit": "s",
+          "tier": "verified",
+          "source": {
+            "node": "finding/idm-ring-table-i-simulation.yml",
+            "span": "Ballistic update with a 0.05 s step, for 1200 s, or 7200 s for the",
+            "tier_span": "Table I draws; figures are taken over the last 300 s. [verified]",
+            "note": "7200 s, at which every Table I draw has settled into one end state; the reference fixtures hold in every draw at this length."
           }
         },
         {
@@ -1958,28 +2290,21 @@
       "parameter_sets": [
         "table-i"
       ],
-      "scenario": "sugiyama-ring-22",
+      "scenario": "idm-ring-22-settled",
       "measure": "wave_speed",
       "target": {
-        "value": -12.3,
-        "stated": "12.3",
-        "unit": "km/h",
-        "tier": "verified",
+        "band": [
+          -14,
+          -12
+        ],
+        "tier": "inference",
         "source": {
           "node": "finding/idm-ring-table-i-simulation.yml",
-          "span": "- the jams moved upstream at 12.3 km/h.",
-          "tier_span": "perturbation, they moved at 9.6–12.8 km/h, always as two jams. [verified]",
-          "note": "Seed 1, which settles into two jams. In the 26 of 50 draws that settle into one jam the wave moves at 13.6 km/h and the spread is 6.7 km/h; the mean is 7.0–7.1 km/h in both states."
-        }
-      },
-      "tolerance": {
-        "kind": "absolute",
-        "value": 0.1,
-        "source": {
-          "node": "finding/idm-ring-table-i-simulation.yml",
-          "span": "figure but onset moved by more than 0.1 km/h. [verified]",
-          "note": "The corpus's own step-size sensitivity: at a 0.02 s step no figure but onset moved by more than this."
-        }
+          "span": "- The jams are slower: 12–14 km/h against about 20 km/h.",
+          "tier_span": "[inference] Source: [Sugiyama et al. 2008]",
+          "note": "Upstream, so negative in the engine's convention. Holds in every draw: over seeds 1–50 at 7200 s the jams move at 13.6 km/h in the one-jam state and 12.3 in the two-jam state with 22 cars, and 13.6 and 12.8 with 23."
+        },
+        "unit": "km/h"
       }
     },
     {
@@ -1990,28 +2315,21 @@
       "parameter_sets": [
         "table-i"
       ],
-      "scenario": "sugiyama-ring-23",
+      "scenario": "idm-ring-23-settled",
       "measure": "wave_speed",
       "target": {
-        "value": -12.8,
-        "stated": "12.8",
-        "unit": "km/h",
-        "tier": "verified",
+        "band": [
+          -14,
+          -12
+        ],
+        "tier": "inference",
         "source": {
           "node": "finding/idm-ring-table-i-simulation.yml",
-          "span": "With 23 cars they moved at 12.8 km/h.",
-          "tier_span": "perturbation, they moved at 9.6–12.8 km/h, always as two jams. [verified]",
-          "note": "Seed 1. With 23 cars, 49 of 50 draws settle into two jams."
-        }
-      },
-      "tolerance": {
-        "kind": "absolute",
-        "value": 0.1,
-        "source": {
-          "node": "finding/idm-ring-table-i-simulation.yml",
-          "span": "figure but onset moved by more than 0.1 km/h. [verified]",
-          "note": "The corpus's own step-size sensitivity: at a 0.02 s step no figure but onset moved by more than this."
-        }
+          "span": "- The jams are slower: 12–14 km/h against about 20 km/h.",
+          "tier_span": "[inference] Source: [Sugiyama et al. 2008]",
+          "note": "Upstream, so negative in the engine's convention. Holds in every draw: over seeds 1–50 at 7200 s the jams move at 13.6 km/h in the one-jam state and 12.3 in the two-jam state with 22 cars, and 13.6 and 12.8 with 23."
+        },
+        "unit": "km/h"
       }
     },
     {
@@ -2022,54 +2340,22 @@
       "parameter_sets": [
         "table-i"
       ],
-      "scenario": "sugiyama-ring-22",
+      "scenario": "idm-ring-22-settled",
       "measure": "equilibrium_speed",
       "target": {
         "value": 7.8,
         "stated": "7.8",
-        "unit": "km/h",
         "tier": "inference",
         "source": {
           "node": "finding/idm-ring-table-i-simulation.yml",
           "span": "- The model's uniform speed at the ring's spacing is 7.8 km/h, and its cars average about",
           "tier_span": "[inference] Source: [Sugiyama et al. 2008]",
           "note": "The uniform equilibrium does not depend on the draw."
-        }
+        },
+        "unit": "km/h"
       },
       "tolerance": {
         "kind": "stated-precision"
-      }
-    },
-    {
-      "id": "idm-ring-22-min-speed",
-      "finding": "finding/idm-ring-table-i-simulation.yml",
-      "kind": "reference-implementation",
-      "model": "model/intelligent-driver-model.yml",
-      "parameter_sets": [
-        "table-i"
-      ],
-      "scenario": "sugiyama-ring-22",
-      "measure": "min_speed",
-      "target": {
-        "value": 2.1,
-        "stated": "2.1",
-        "unit": "km/h",
-        "tier": "verified",
-        "source": {
-          "node": "finding/idm-ring-table-i-simulation.yml",
-          "span": "- over the last 300 s, the slowest car fell to 2.1 km/h, around a mean of 7.1 km/h, with a",
-          "tier_span": "perturbation, they moved at 9.6–12.8 km/h, always as two jams. [verified]",
-          "note": "Seed 1, which settles into two jams. In the 26 of 50 draws that settle into one jam the wave moves at 13.6 km/h and the spread is 6.7 km/h; the mean is 7.0–7.1 km/h in both states."
-        }
-      },
-      "tolerance": {
-        "kind": "absolute",
-        "value": 0.1,
-        "source": {
-          "node": "finding/idm-ring-table-i-simulation.yml",
-          "span": "figure but onset moved by more than 0.1 km/h. [verified]",
-          "note": "The corpus's own step-size sensitivity: at a 0.02 s step no figure but onset moved by more than this."
-        }
       }
     },
     {
@@ -2080,60 +2366,21 @@
       "parameter_sets": [
         "table-i"
       ],
-      "scenario": "sugiyama-ring-22",
+      "scenario": "idm-ring-22-settled",
       "measure": "mean_speed",
       "target": {
-        "value": 7.1,
-        "stated": "7.1",
-        "unit": "km/h",
+        "band": [
+          6.95,
+          7.15
+        ],
         "tier": "verified",
         "source": {
           "node": "finding/idm-ring-table-i-simulation.yml",
-          "span": "- over the last 300 s, the slowest car fell to 2.1 km/h, around a mean of 7.1 km/h, with a",
-          "tier_span": "perturbation, they moved at 9.6–12.8 km/h, always as two jams. [verified]",
-          "note": "Seed 1, which settles into two jams. In the 26 of 50 draws that settle into one jam the wave moves at 13.6 km/h and the spread is 6.7 km/h; the mean is 7.0–7.1 km/h in both states."
-        }
-      },
-      "tolerance": {
-        "kind": "absolute",
-        "value": 0.1,
-        "source": {
-          "node": "finding/idm-ring-table-i-simulation.yml",
-          "span": "figure but onset moved by more than 0.1 km/h. [verified]",
-          "note": "The corpus's own step-size sensitivity: at a 0.02 s step no figure but onset moved by more than this."
-        }
-      }
-    },
-    {
-      "id": "idm-ring-22-speed-sd",
-      "finding": "finding/idm-ring-table-i-simulation.yml",
-      "kind": "reference-implementation",
-      "model": "model/intelligent-driver-model.yml",
-      "parameter_sets": [
-        "table-i"
-      ],
-      "scenario": "sugiyama-ring-22",
-      "measure": "speed_sd",
-      "target": {
-        "value": 3.7,
-        "stated": "3.7",
-        "unit": "km/h",
-        "tier": "verified",
-        "source": {
-          "node": "finding/idm-ring-table-i-simulation.yml",
-          "span": "spread across cars of 3.7 km/h;",
-          "tier_span": "perturbation, they moved at 9.6–12.8 km/h, always as two jams. [verified]",
-          "note": "Seed 1, which settles into two jams. In the 26 of 50 draws that settle into one jam the wave moves at 13.6 km/h and the spread is 6.7 km/h; the mean is 7.0–7.1 km/h in both states."
-        }
-      },
-      "tolerance": {
-        "kind": "absolute",
-        "value": 0.1,
-        "source": {
-          "node": "finding/idm-ring-table-i-simulation.yml",
-          "span": "figure but onset moved by more than 0.1 km/h. [verified]",
-          "note": "The corpus's own step-size sensitivity: at a 0.02 s step no figure but onset moved by more than this."
-        }
+          "span": "The mean speed was 7.0–7.1 km/h in both.",
+          "tier_span": "gave a single jam with nine cars stopped. [verified]",
+          "note": "Holds in every draw: 7.0 km/h in the one-jam state and 7.1 in the two-jam state. The band is the stated 7.0–7.1 widened by half a unit in the last digit, as the harness widens a stated value."
+        },
+        "unit": "km/h"
       }
     },
     {
@@ -2253,7 +2500,8 @@
         "source": {
           "node": "finding/bottleneck-specific-flow-experiments.yml",
           "span": "With 60 people, specific flow was 1.61, 1.86, 1.90, 1.93 and 1.97 persons per",
-          "tier_span": "metre per second at 0.8 to 1.2 m, \"a small but systematic increase\". [verified]"
+          "tier_span": "metre per second at 0.8 to 1.2 m, \"a small but systematic increase\". [verified]",
+          "note": "Expected to fail against weidmann-1993, and recorded as a result: mechanism/egress-width-bottleneck.yml reads Weidmann's free-walking peak (about 1.23) as a placid crowd's and Seyfried's 1.6–1.9 as a purposeful laboratory crowd's, so that a specific flow chooses an arrival condition more than a door [inference]. Which condition a design should assume is open there. No set in the corpus models the purposeful crowd."
         }
       }
     },
@@ -2275,7 +2523,8 @@
         "source": {
           "node": "finding/bottleneck-specific-flow-experiments.yml",
           "span": "With 60 people, specific flow was 1.61, 1.86, 1.90, 1.93 and 1.97 persons per",
-          "tier_span": "metre per second at 0.8 to 1.2 m, \"a small but systematic increase\". [verified]"
+          "tier_span": "metre per second at 0.8 to 1.2 m, \"a small but systematic increase\". [verified]",
+          "note": "Expected to fail against weidmann-1993, and recorded as a result: mechanism/egress-width-bottleneck.yml reads Weidmann's free-walking peak (about 1.23) as a placid crowd's and Seyfried's 1.6–1.9 as a purposeful laboratory crowd's, so that a specific flow chooses an arrival condition more than a door [inference]. Which condition a design should assume is open there. No set in the corpus models the purposeful crowd."
         }
       }
     },
@@ -2297,7 +2546,8 @@
         "source": {
           "node": "finding/bottleneck-specific-flow-experiments.yml",
           "span": "With 60 people, specific flow was 1.61, 1.86, 1.90, 1.93 and 1.97 persons per",
-          "tier_span": "metre per second at 0.8 to 1.2 m, \"a small but systematic increase\". [verified]"
+          "tier_span": "metre per second at 0.8 to 1.2 m, \"a small but systematic increase\". [verified]",
+          "note": "Expected to fail against weidmann-1993, and recorded as a result: mechanism/egress-width-bottleneck.yml reads Weidmann's free-walking peak (about 1.23) as a placid crowd's and Seyfried's 1.6–1.9 as a purposeful laboratory crowd's, so that a specific flow chooses an arrival condition more than a door [inference]. Which condition a design should assume is open there. No set in the corpus models the purposeful crowd."
         }
       }
     },
@@ -2319,7 +2569,8 @@
         "source": {
           "node": "finding/bottleneck-specific-flow-experiments.yml",
           "span": "With 60 people, specific flow was 1.61, 1.86, 1.90, 1.93 and 1.97 persons per",
-          "tier_span": "metre per second at 0.8 to 1.2 m, \"a small but systematic increase\". [verified]"
+          "tier_span": "metre per second at 0.8 to 1.2 m, \"a small but systematic increase\". [verified]",
+          "note": "Expected to fail against weidmann-1993, and recorded as a result: mechanism/egress-width-bottleneck.yml reads Weidmann's free-walking peak (about 1.23) as a placid crowd's and Seyfried's 1.6–1.9 as a purposeful laboratory crowd's, so that a specific flow chooses an arrival condition more than a door [inference]. Which condition a design should assume is open there. No set in the corpus models the purposeful crowd."
         }
       }
     },
@@ -2341,7 +2592,8 @@
         "source": {
           "node": "finding/bottleneck-specific-flow-experiments.yml",
           "span": "With 60 people, specific flow was 1.61, 1.86, 1.90, 1.93 and 1.97 persons per",
-          "tier_span": "metre per second at 0.8 to 1.2 m, \"a small but systematic increase\". [verified]"
+          "tier_span": "metre per second at 0.8 to 1.2 m, \"a small but systematic increase\". [verified]",
+          "note": "Expected to fail against weidmann-1993, and recorded as a result: mechanism/egress-width-bottleneck.yml reads Weidmann's free-walking peak (about 1.23) as a placid crowd's and Seyfried's 1.6–1.9 as a purposeful laboratory crowd's, so that a specific flow chooses an arrival condition more than a door [inference]. Which condition a design should assume is open there. No set in the corpus models the purposeful crowd."
         }
       }
     },
@@ -2363,7 +2615,8 @@
         "source": {
           "node": "finding/bottleneck-specific-flow-experiments.yml",
           "span": "The 1.9 recorded here is the slope of the line labelled \"1.9 b\" in the paper's Figure 9.",
-          "tier_span": "The text does not call it a fit. [verified]"
+          "tier_span": "The text does not call it a fit. [verified]",
+          "note": "Expected to fail against weidmann-1993, and recorded as a result: mechanism/egress-width-bottleneck.yml reads Weidmann's free-walking peak (about 1.23) as a placid crowd's and Seyfried's 1.6–1.9 as a purposeful laboratory crowd's, so that a specific flow chooses an arrival condition more than a door [inference]. Which condition a design should assume is open there. No set in the corpus models the purposeful crowd."
         }
       }
     }
