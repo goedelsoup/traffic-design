@@ -64,8 +64,22 @@ description: |
   motorways the holiday month adds traffic across the day, about 5% a day over spring and
   autumn, and does not raise the peak hour. The commuter peak stays the design hour. [inference]
   The borrowed-shape figure of 1.03 was wrong for them. [inference] The sites ring the cities.
-  None lies on a holiday route to the coast, so whether a holiday route's August peak
-  beats its commuter peak is still [open].
+  On the holiday routes the answer turns. On the same test, set before running, at 140
+  trunk-road and motorway sites in Devon and Cornwall in 2022–2025, August's busiest average
+  hour carried a median 1.106 (1.037–1.168) of the commuter peak, over 352 site-years.
+  [verified] It was 1.260 on the A30 and 1.206 on the M5. The busiest average August
+  Saturday hour reached 1.322, and 35.4% of each site-year's 30 highest hours fell in
+  22 July–31 August, against 12.5% around the cities. [verified] Source:
+  [WebTRIS, Devon and Cornwall holiday routes](../../catalog/national-highways-webtris-2022-2025-south-west-holiday-routes-august-peak-hour.md).
+  The peak was most often Friday or Saturday 10:00–11:00, not a commuting hour. [verified] The
+  A38 through Plymouth stayed at 0.935. [verified] So the design hour of a road depends on
+  what it serves. On a city-ring motorway it is the weekday commuter peak. On a holiday
+  route it is a summer Friday or Saturday morning, about a tenth higher. On those roads a
+  check at the commuter peak alone does miss it, as the inference above feared. [inference]
+  The busiest single hour of the year differed by only 1.4% on the holiday routes. So
+  August raises many hours to near the year's maximum rather than setting a new one.
+  [inference] These are flows, and a queue caps them, so holiday demand may be higher still.
+  [inference]
   Arrivals are recorded as random because no upstream signals platoon them. Ramp metering or a
   nearby interchange could change this. [inference] No hourly volume is recorded, because
   none of the sources held reports one for a profiled freeway. [verified] Of the 249 counts
@@ -87,6 +101,8 @@ links:
   - target: ../../catalog/dft-tra0307-tra0308-traffic-by-hour-and-day.md
     relationship: cites
   - target: ../../catalog/national-highways-webtris-2016-2025-motorway-august-peak-hour.md
+    relationship: cites
+  - target: ../../catalog/national-highways-webtris-2022-2025-south-west-holiday-routes-august-peak-hour.md
     relationship: cites
   - target: ../demand-profile.ont.yml
     relationship: instance-of
