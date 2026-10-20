@@ -1,0 +1,82 @@
+id: engine-pack-three-questions
+summary: The engine pack exports the pooled Lankershim fit as an IDM set for one arterial, gives the ring's reference fixtures only targets that hold in every draw, and keeps Seyfried's flows paired with Weidmann's curve as a recorded gap
+context: |
+  city-engine put three questions to the pack, read at 7e9369449cd9 and at 3e09bdfa. Its own
+  figures are evidence about the engine, not about streets or crowds, and none is used below as
+  evidence for a claim.
+  - **An urban IDM set.** The pack exports only Table I and the ring refit, neither fitted to a
+    street. The corpus holds one IDM set fitted to a street: the pooled fit to 2,015
+    car-following segments on Lankershim Boulevard, in finding/idm-urban-arterial-fit. It also
+    holds urban ranges (T about 1.0–1.4 s, s0 about 1.5–3 m, a about 2 for the first car away
+    and 2.5–4 behind it, b about 1.5–2), drawn at [inference] from several fits in the IDM
+    node's prose.
+  - **The ring's reference fixtures.** Five take seed 1's figures, with the 0.1 km/h step-size
+    sensitivity as tolerance. The draws block of `.yidam/computed/idm-ring.yml` shows that every
+    figure but onset is fixed within each end state and differs between them. With 22 cars the
+    wave runs at −13.6 or −12.3 km/h, the slowest car at 0 or 2.1–2.2 km/h, and the spread
+    across cars at 6.7 or 3.7 km/h. The mean speed is 7.0 or 7.1 km/h. The engine's generator
+    is not Python's, so its seed 1 is another draw, and 1200 s does not settle every draw.
+  - **Seyfried's flows.** Six empirical fixtures set Seyfried's N = 60 flows against
+    weidmann-1993. The mechanism node reads the gap between them as a difference in how the
+    crowd arrives, a placid crowd against a purposeful laboratory one. Which condition a design
+    should assume is [open].
+decision: |
+  - **An IDM set for Lankershim, curated.** The set is `lankershim-2005-pooled-fit`, with its
+    values from the city start:
+    - T 1.114 s, s0 2.983 m, a 3.814 m/s², b 1.086 m/s² and v0 19.99 m/s, at [verified];
+    - δ 4 and s1 0, as the fit held them;
+    - a 5 m car carried from Table I, since the fit used each leader's recorded length.
+    Each fitted value takes as its valid range the span between the two starts that reached
+    the same error, also at [verified]. The set's context names one arterial, one morning peak
+    and congested traffic. Its notes say that a, b and v0 are not pinned, and that v0 is a
+    setting the data never test. The set stays curated, as the ring refit does: the values
+    are stated in a finding's prose, and no parameter node holds them. The step reads that
+    finding.
+  - **The urban ranges are not exported.** They are observed ranges with no distribution,
+    stated at [inference], so the generator's existing rule leaves them out. Recasting them as
+    a uniform draw would state a distribution no node gives.
+  - **Ring reference fixtures: only what holds in every draw.** The fixtures keep their ids.
+    - `idm-ring-22-wave-speed` and `idm-ring-23-wave-speed` take the band −14 to −12 km/h, at
+      [inference], from the finding's "The jams are slower: 12–14 km/h", said of every draw.
+    - `idm-ring-22-mean-speed` takes the band 6.95–7.15 km/h, at [verified]. That is "7.0–7.1
+      km/h in both" states, widened by half a unit in the last digit, as the harness widens a
+      stated value.
+    - `idm-ring-22-equilibrium-speed` is unchanged; it does not depend on the draw.
+    - `idm-ring-22-min-speed` and `idm-ring-22-speed-sd` are dropped. Each takes one figure in
+      one end state and another in the other. A fixture cannot name the state a draw ends in,
+      and a band joining the two would admit the unsettled figures between them, where the
+      finding says no settled draw lies.
+    - The four kept fixtures move to new scenarios, `idm-ring-22-settled` and
+      `idm-ring-23-settled`. These are the ring at 7200 s, the duration at which the draws were
+      read. The Sugiyama fixtures keep the 1200 s scenarios the refit was run at.
+    - The scenario does not fix the state. The corpus knows no starting condition that selects
+      one, other than a draw.
+  - **Seyfried stays paired with Weidmann.** The six fixtures are empirical. A fail against
+    weidmann-1993 is the gap the mechanism node reads, and the engine's baseline records it as
+    a result, not a target. Each fixture now notes that, so the fail reads as an arrival
+    condition and not as the engine's code. No purposeful-crowd set is made, since no node
+    holds one. No specific flow per arrival condition is exported either. Those figures are
+    [inference] in a mechanism and a finding, they are not parameters of any model, and which
+    one a design should use is [open].
+  - **What is left out is listed.** The omissions file gains `omitted_fixtures`, which names
+    the two dropped fixtures and the reason.
+rationale: |
+  - **A street's set, said to be one street's.** A simulator of city streets with only a
+    freeway set and a test-track set will pick one of them. The Lankershim fit is the corpus's
+    only set fitted to a street, and it fixes T and s0 to within 0.02 s and 0.05 m from either
+    start. Exporting it with its context and its unpinned values gives the engine a street set
+    and states how narrow it is. Withholding it would leave the engine with two sets the
+    corpus says are wrong for streets.
+  - **Its own values, not a blend.** The urban ranges and the start-and-stop fits suggest a
+    near 2–3 and b near 1.5–2. Putting those beside the pooled T and s0 would make a new
+    calibration, which the parameter class says mixing sets is. The pooled set is the one the
+    fit ran as a whole, with one stated error.
+  - **A code check that the draw cannot fail.** A reference-implementation fixture checks the
+    engine's code against the corpus's code. When the target belongs to one state and the
+    state belongs to the draw, the check fails on the draw before it reaches the code. A target
+    that holds in every draw, at a duration where every draw has settled, fails only on the
+    code.
+  - **An empirical fail is a result.** The Sugiyama fixtures already pair Table I with
+    figures the corpus says it misses. Dropping the Seyfried fixtures would hide a gap the
+    corpus has read and named. Restating them against a set no node holds would invent a
+    calibration.
