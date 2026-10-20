@@ -5,10 +5,10 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/stopping-sight-distance.py
-input_state: 3c65e95a94e7360e623275e862167b61998778c529ecd3682c220b885808f470
+input_state: f600d23e50178364935471fe0764ba34d6b13d80f53d73948c1bc17df2f3c4fe
 input:
-  commit: 9b1f5c596c3cdad3d95201a4f81d9493c36ef8b4
-  manifest_sha256: 05cefa50f0428da2c069b7f58c789dbcaf5b5cdedae0ff265e98c745adad9975
+  commit: e1010a7227f34344698a61cd5c23e5e92516c709
+  manifest_sha256: 73a9581ba829b5cc11bc0d05cd455703d24c0f72862c6eaa4fe6dbb1128d44ae
   config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
   reads:
   - .yidam/capabilities/stopping-sight-distance.py
