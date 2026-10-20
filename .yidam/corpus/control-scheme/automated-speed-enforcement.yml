@@ -72,6 +72,12 @@ description: |
   fell 20%. [verified] Source: the same entry, p. 37. That is motorway evidence, against
   England's falls at 30 and 40 mph sites, so a spot camera's crash effect may depend on the
   speed at which drivers brake for it. [inference]
+  On a city street the fall at the camera was smaller. At seven Seattle school-zone cameras
+  with a 20 mph limit, mean speed over the loops fell 1.12 mph (0.60–1.64) after citations
+  replaced warning letters, and the maximum violation speed fell 2.14 mph. [verified] Source:
+  [Quistberg et al. 2019](../../catalog/quistberg-2019-seattle-school-zone-speed-cameras.md)
+  Table 2. The reference period already had the cameras, so the full effect of installing one
+  is not measured. [verified] Source: Defects.
   Plates that are false, obscured or stolen escape it. A 2024 city audit estimated
   "$108 million in lost revenue" from this in the prior year. [verified] Source: Discussion.
 properties:
@@ -96,6 +102,8 @@ links:
   - target: ../../catalog/soole-2013-average-speed-enforcement-review.md
     relationship: cites
   - target: ../../catalog/de-pauw-2015-flemish-motorway-speed-cameras-section-control.md
+    relationship: cites
+  - target: ../../catalog/quistberg-2019-seattle-school-zone-speed-cameras.md
     relationship: cites
   - target: ../control-scheme.ont.yml
     relationship: instance-of
