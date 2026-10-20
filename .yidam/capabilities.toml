@@ -145,6 +145,7 @@ reads  = [
   ".yidam/corpus/model/**",
   ".yidam/corpus/finding/sugiyama-2008-jam-without-bottleneck.yml",
   ".yidam/corpus/finding/idm-ring-table-i-simulation.yml",
+  ".yidam/corpus/finding/idm-urban-arterial-fit.yml",
   ".yidam/corpus/finding/bottleneck-specific-flow-experiments.yml",
   ".yidam/corpus/performance-measure/pedestrian-density.yml",
   ".yidam/corpus/mechanism/density-limits-walking-speed.yml",
