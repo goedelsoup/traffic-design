@@ -69,8 +69,9 @@ decision: |
     node's worked example is an assumption at [inference]. The corpus's saturation flows are
     findings for named places and methods: Lankershim's prevailing 1,720, Kentucky's base
     1,650, NCHRP 599's 1,894, the HCM's 1,900. A scenario may cite them as inputs. Lost time
-    cannot be read from Lankershim at all, since the data have no signal phases. The discharge
-    finding now says so.
+    cannot be read from Lankershim. The data have no signal phases, and each line's green onset
+    in the signal-cycle finding is read from the queue heads' own move-offs, so a head's delay
+    after green is near zero by construction. The discharge finding now says so.
 rationale: |
   - **The omissions list is a contract.** An absent model reads as an unread one. A reader of
     the pack cannot tell "left out for units" from "never considered" unless every model is
