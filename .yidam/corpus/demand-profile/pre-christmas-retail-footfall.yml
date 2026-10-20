@@ -50,8 +50,16 @@ description: |
   [verified] So the season lifts a British shopping street too, by about a quarter on
   weekdays, a little over half the mall's rise. [inference] Saturdays rose by only a tenth,
   where in the mall they rose most. [inference] The rise was 1.36–1.56 on weekdays in
-  2008–2011 and 1.03–1.24 in 2021–2025. [verified] So it has shrunk, but the counters changed
-  between those years, so how much is habit is [open]. Leeds also had a surge on the Friday
+  2008–2011 and 1.03–1.24 in 2021–2025. [verified] The counters changed in 2019, so the fall
+  was tested on fixed streets before running. On the five streets the council maps from its
+  old cameras to its current ones, the weekday rise fell from 1.468 (1.392–1.555) in 2008–2011
+  to 1.128 (1.083–1.175) in 2021–2025, a ratio of 0.768 (0.718–0.826). [verified] Source:
+  [Leeds before Christmas on fixed streets](../../catalog/leeds-city-centre-footfall-2008-2025-pre-christmas-fixed-streets.md).
+  On the old cameras alone it had already fallen to 1.183 by 2016–2019, and most of the fall
+  came by 2014. [verified] So the shrinking rise is not the change of counters. [inference]
+  That the old sites map to the new ones is itself read from fixed hourly multiples in 2021,
+  not stated by the council. [inference] Why the season's lift fell, whether online shopping,
+  longer trading or earlier sales, is not in the counts. [open] Leeds also had a surge on the Friday
   after the fourth Thursday of November. From 2014 it ran 1.330 times the median ordinary
   Friday, beat every one at 47 of 76 counter-years, and ran 1.265 times the Fridays either
   side. [verified] That met the rule set before running. In 2011 and 2012 the same Friday ran
@@ -111,6 +119,8 @@ links:
   - target: ../jurisdiction/england.yml
     relationship: related-to
   - target: ../../catalog/leeds-city-centre-footfall-2008-2025-pre-christmas.md
+    relationship: cites
+  - target: ../../catalog/leeds-city-centre-footfall-2008-2025-pre-christmas-fixed-streets.md
     relationship: cites
   - target: ../demand-profile.ont.yml
     relationship: instance-of
