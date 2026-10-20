@@ -31,14 +31,21 @@ properties:
   formulation: |
     A vehicle c considers the adjacent lane, with n its new follower there and o its old
     follower in the present lane. All accelerations come from the underlying car-following
-    model; a tilde marks the value after the prospective change.
-    Safety: ã_n ≥ −b_safe.
-    Incentive (symmetric rules): ã_c − a_c + p (ã_n − a_n + ã_o − a_o) > Δa_th.
-    With asymmetric (keep-right) rules, a bias Δa_bias is subtracted from the threshold for
-    changes to the right lane and added for changes to the left, and the follower in the
-    right lane is ignored.
+    model; a tilde marks the value after the prospective change. [verified] Source: pp. 5–6.
+    Safety: ã_n ≥ −b_safe (Eq. 2). [verified] Source: p. 5.
+    Incentive (symmetric rules): ã_c − a_c + p (ã_n − a_n + ã_o − a_o) > Δa_th (Eq. 3).
+    [verified] Source: p. 6.
+    With asymmetric (keep-right) rules, the follower in the right lane is ignored and a bias
+    Δa_bias moves the threshold. Left to right: ã_c^eur − a_c + p (ã_o − a_o) > Δa_th − Δa_bias
+    (Eq. 6). Right to left: ã_c − a_c^eur + p (ã_n − a_n) > Δa_th + Δa_bias (Eq. 7). The
+    superscript eur marks the right-lane acceleration under the rule against passing on the
+    right: min(a_c, ã_c) when v_c > ṽ_lead > v_crit, and a_c otherwise, where ã_c is the
+    acceleration behind the car ahead in the left lane, ṽ_lead that car's speed, and v_crit a
+    speed below which traffic counts as congested, "e.g., vcrit = 60 km/h" (Eq. 5). [verified]
+    Source: pp. 7–8.
     Values used with the IDM: p from 0 to 1, Δa_th = 0.1 m/s², b_safe = 4 m/s²,
-    Δa_bias = 0.3 m/s² (Table 1).
+    Δa_bias = 0.3 m/s² (Table 1). [verified] The table adds that "the values depend on the
+    respective longitudinal traffic model". [verified] Source: p. 10.
 links:
   - target: ../performance-measure/operating-speed.yml
     relationship: predicts
