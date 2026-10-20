@@ -74,8 +74,21 @@ description: |
   light hours. [verified] So darkness, not sunset, costs an evening hour about a tenth of its
   walkers, at the smaller end of the Melbourne range. [inference] Applied to Britain, the ×1.81
   in casualties would be about ×1.9–2.0 per walker. [inference] That carries a Swiss hour to
-  British streets. No British count of walkers by hour is held, so the British share itself is
-  still [open].
+  British streets.
+  **A British count.** Leeds city-centre cameras count walkers by hour, and their 17:00 hour
+  turns dark at the autumn change, the same hour as the British casualties. Over 17 changes
+  in 2008–2025, at up to 16 counters, it changed by 0.790 (0.772–0.809) against hours that
+  stay light and 1.007 (0.913–1.085) against hours that stay dark, in the week either side.
+  [verified] Source:
+  [Leeds footfall across the clock change](../../catalog/leeds-city-centre-footfall-2008-2025-clock-change.md),
+  whose primary test was set before running. The two controls drifted apart by a quarter over
+  those weeks, which often hold the half-term. In the second week either side, a check set
+  before running, they agree within 3% and the 17:00 hour changed by 0.817 (0.798–0.835) and
+  0.833 (0.785–0.895). In spring the hour that turns light gained 7–9%. [verified] So in a
+  British city the hour that turns dark loses about a sixth to a fifth of its walkers, more
+  than Zürich's tenth. [inference] The ×1.81 in British casualties then comes to about ×2.2
+  per walker, and to no less than ×1.8 under the control that shows no loss. [inference]
+  That is one city's shopping streets, read for all of Britain. [inference]
   The [Ramadan fasting month](ramadan-fasting-month.yml) runs the experiment the other way:
   light keeps its solar time while trips move toward sunset, when the fast is broken.
   [inference] In Saudi Arabia in 2021, 24.47% of Ramadan road injuries attended by the
@@ -106,6 +119,8 @@ links:
   - target: ../../catalog/melbourne-pedestrian-counting-system-2025.md
     relationship: cites
   - target: ../../catalog/zurich-pedestrian-counts-2015-2025-clock-change.md
+    relationship: cites
+  - target: ../../catalog/leeds-city-centre-footfall-2008-2025-clock-change.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
