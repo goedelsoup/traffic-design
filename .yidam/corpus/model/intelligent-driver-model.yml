@@ -83,9 +83,12 @@ description: |
   were can be read. 37 of the 163 stops with no one ahead came to rest just before an
   intersection's entry line and then went straight through, and refitted to those alone the
   stop is again best at b = 2, with √(ab) 1.63. [verified] Source:
-  [first in line on Lankershim](../finding/idm-red-light-start-stop.yml). So b of about 2
-  holds for stops at a red light or a blocked junction. [inference] Which of the two each was
-  is still [open], since without phases the data cannot tell them apart.
+  [first in line on Lankershim](../finding/idm-red-light-start-stop.yml). The street's queue
+  heads move off on one cycle of about 100 s, and 23 of those stops in lanes 1–5 moved off as
+  their line's heads do, so they waited out a red; refitted to those 23 the stop is best at
+  b = 2 again, with √(ab) 1.53. [verified] Source: the same finding and
+  [the Lankershim signal cycle](../finding/lankershim-signal-cycle.yml). So b of about 2
+  holds for stops at a red light. [inference]
   It has no reaction time, and real following does not ask for one. On Lankershim an explicit
   delay worsens the fit even with the other parameters refitted, by 4% at 0.4 s and 41% at
   1.2 s, and reading the leader 0.4 s ahead improves it by 1%, with T less the lead staying
