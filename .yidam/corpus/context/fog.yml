@@ -41,7 +41,25 @@ description: |
   55.4%. [verified] Source: same. So the excess is on motorways and fast dual carriageways,
   where following gaps are shortest against stopping distance. [inference] Chain collisions of
   three or more vehicles were left out. [verified] These are shares of crashes, not crash
-  rates, so whether fog makes crashes more frequent per mile is still [open].
+  rates. [inference]
+  **Collisions per hour in fog.** Airport visibility gives a fog measure apart from the police
+  form. Within 25 km of 17 British airports in 2005–2025, hours with reported visibility
+  under 1,000 m carried 0.941 (0.919–0.960) times the injury collisions of hours at 10 km or
+  more. The comparison is in the same station, month, day type and clock hour, with
+  precipitation left out on both sides. [verified] Source:
+  [STATS19 with airport visibility](../../catalog/dft-stats19-2005-2025-fog-hours-airport-visibility.md),
+  whose primary test was set before running. Under 200 m it was 0.958 (0.920–0.986), and
+  for fatal or serious collisions 0.936 (0.891–0.988). [verified] On 20 and 30 mph roads it
+  was 0.913 (0.889–0.932), and on 60 and 70 mph roads 1.048 (1.000–1.094). [verified] Police
+  coded fog on only 18.9% of the collisions in those hours, so fog at the airport was often
+  not fog at the crash, which pulls the ratios towards 1. [verified] So fog does not bring
+  more collisions per hour in Britain. In towns there are fewer, and on fast roads about as
+  many or slightly more. [inference] Fewer trips, slower driving, or both, could give the
+  fall in towns, and the data cannot tell which. [inference] Per vehicle-mile the ratio is
+  the hourly one divided by the share of traffic still running. Overall it passes 1 only if
+  fog takes more than about 6% of traffic off the road. On fast roads it is about 1.05 per
+  hour already, so any fall in traffic there makes it higher per mile. [inference] How much traffic fog keeps off British roads is not held,
+  so whether fog makes crashes more frequent per mile is still [open].
 properties:
   context_kind: weather
 links:
@@ -55,6 +73,8 @@ links:
   - target: ../../catalog/pretto-2012-fog-speed-perception.md
     relationship: cites
   - target: ../../catalog/dft-stats19-1999-2025-fog.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2005-2025-fog-hours-airport-visibility.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
