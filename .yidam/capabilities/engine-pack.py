@@ -92,6 +92,10 @@ WEIDMANN = "model/weidmann-speed-density-function.yml"
 SUGIYAMA = "finding/sugiyama-2008-jam-without-bottleneck.yml"
 RING = "finding/idm-ring-table-i-simulation.yml"
 SEYFRIED = "finding/bottleneck-specific-flow-experiments.yml"
+GHM = "model/gazis-herman-maradudin-dilemma-zone.yml"
+NCHRP_731 = "finding/nchrp-731-brake-response-deceleration.yml"
+NCHRP_731_TAG = "[verified] Source: [NCHRP Report 731](../../catalog/nchrp-731.md)."
+DISCHARGE = "finding/lankershim-queue-discharge.yml"
 
 
 def src(node, span, tier_span=None, note=None):
@@ -143,7 +147,8 @@ def other_start(lo, hi, tag=LANKERSHIM_TAG):
 
 # Sets the parameter class does not hold, by model. The ring refit is stated in the IDM node's
 # prose, from the refit block of .yidam/computed/idm-ring.yml; the Lankershim fit in its finding's,
-# from the pooled block of .yidam/computed/ngsim-arterial.yml.
+# from the pooled block of .yidam/computed/ngsim-arterial.yml; NCHRP 731's means in its finding's.
+# The last is in .yidam/decisions/engine-pack-signal-questions.yml.
 CURATED_SETS = {
     IDM: [
         {
@@ -200,6 +205,34 @@ CURATED_SETS = {
             ],
         },
     ],
+    GHM: [
+        {
+            "id": "nchrp-731-first-to-stop",
+            "label": "NCHRP 731's means for the first driver per lane to stop after yellow onset",
+            "context": (
+                "Over 80 signalized approaches in five US states, through vehicles at 15 mph or more with no "
+                "queue. Only drivers who chose to stop were measured, so the set says how a driver who stops "
+                "brakes, not where drivers choose between stopping and going; the finding reads it as biased "
+                "toward drivers comfortable with stopping [inference]. Whether drivers' choices follow the "
+                "model's x_0 and x_c is [open] in the model node. Means only: the finding states no "
+                "distribution, and the two inputs are negatively correlated, so independent draws from the "
+                "stated spreads would make drivers at both extremes more common than they were."),
+            "parameters": [
+                par("perception_reaction_time", 1.0, "s", "verified", src(
+                    NCHRP_731, "first vehicle to stop after yellow onset had a mean brake-response time of 1.00 s",
+                    NCHRP_731_TAG,
+                    "Brake response from yellow onset, read as the model's δ by the model node (\"That validates "
+                    "δ = 1 s and a ≈ 3 m/s² as central values\", [inference]). SD 0.37 s; 15th to 85th percentile "
+                    "0.68 to 1.33 s; n 2,422."), "δ"),
+                par("deceleration", 3.07, "m/s^2", "verified", src(
+                    NCHRP_731, "10.08 ft/s² (3.07 m/s²; SD 2.83; 15th to 85th percentile 7.32 to 12.89 ft/s²; n 2,458).",
+                    NCHRP_731_TAG,
+                    "The mean deceleration of drivers who stopped, as the finding states it in m/s². The SD and "
+                    "percentiles are stated in ft/s² only and are not converted here: SD 2.83, 15th to 85th "
+                    "percentile 7.32 to 12.89 ft/s². Drivers who decelerated harder took longer to brake."), "a"),
+            ],
+        },
+    ],
 }
 
 SUGIYAMA_TAG = "20 km h−1\" and kept its size and speed. [verified]"
@@ -250,6 +283,19 @@ ARRIVAL_NOTE = (
     "purposeful crowd."
 )
 
+DISCHARGE_TAG = "1,640–1,790. [verified]"
+DISCHARGE_RULES_TAG = "58 of them\n  northbound into the second intersection. [verified]"
+DISCHARGE_TIMING = (
+    "Headways are timed rear to rear at the line, as Agent and Crabtree timed rear wheels over the stop bar. "
+    "The line is where traffic first enters the intersection's zone, not the painted stop bar; heads stood "
+    "a median 4.0 m before it [inference]. Positions in the data are smoothed over ±0.5 s.")
+DISCHARGE_HEAD = "A queue begins with a head standing at least 3 s within 10 m of the line, through a red or a blocked junction."
+DISCHARGE_HELD = (
+    "A car held up past the line is dropped with every car behind it, so the measure is discharge into a "
+    "road that let the counted cars through; the downstream road is not otherwise conditioned on. The "
+    "traffic was \"primarily congested\". No signal phases are in the data, so the scenario has no green "
+    "onset to start from: the measure runs from the head's moving off.")
+
 RING_22 = src(SUGIYAMA, "Twenty-two cars began cruising at about 30 km/h, almost evenly spaced, on a flat single-lane",
               SUGIYAMA_TAG)
 RING_23 = src(SUGIYAMA, "With 23 cars, a jam formed again at the", "same speed. [verified]")
@@ -271,6 +317,25 @@ SCENARIOS = [
     ]}
     for key, (width, _, _) in SEYFRIED_FLOWS.items()
 ] + [
+    {"id": "lankershim-queue-discharge", "kind": "signal-queue-discharge", "parameters": [
+        par("first_position", 4, "1", "verified", src(DISCHARGE, "From the fourth position on, 318 headways in 106 queues have a mean of",
+                                                      DISCHARGE_TAG, DISCHARGE_TIMING)),
+        par("min_through_cars", 4, "veh", "verified", src(
+            DISCHARGE, "106 hold a run of at least four through cars from the head", DISCHARGE_RULES_TAG,
+            "A queue counts only with at least four through cars from its head, so that a fourth position exists.")),
+        par("head_standing_time", 3, "s", "verified", src(
+            DISCHARGE, "A queue's head\n  stood at least 3 s within 10 m of the line", DISCHARGE_RULES_TAG, DISCHARGE_HEAD)),
+        par("head_distance", 10, "m", "verified", src(
+            DISCHARGE, "A queue's head\n  stood at least 3 s within 10 m of the line", DISCHARGE_RULES_TAG, DISCHARGE_HEAD)),
+        par("move_off_within", 5, "s", "verified", src(
+            DISCHARGE, "moved off within 5 s of the car ahead", DISCHARGE_RULES_TAG,
+            "A car behind the head counts while it stood in the same lane before the head moved off and "
+            "moved off within 5 s of the car ahead.")),
+        par("held_past_line_window", 10, "s", "verified", src(
+            DISCHARGE, "A car\n  that stops within 10 s past the line is dropped, and so are the cars behind it.",
+            DISCHARGE_RULES_TAG, DISCHARGE_HELD)),
+        par("standing_speed", 0.5, "m/s", "verified", src(DISCHARGE, "a car stands below 0.5 m/s.", "only, in each queue's leading run of through cars. [verified]")),
+    ]},
     {"id": "seyfried-bottleneck-widths", "kind": "level-bottleneck-widths", "parameters": [
         par("width_min", 0.8, "m", "verified", src(SEYFRIED, SEYFRIED_WIDTHS, "[verified] With 60 people, specific flow was")),
         par("width_max", 1.2, "m", "verified", src(SEYFRIED, SEYFRIED_WIDTHS, "[verified] With 60 people, specific flow was")),
@@ -403,6 +468,21 @@ FIXTURES = [
                 "source": src(SEYFRIED, "The 1.9 recorded here is the slope of the line labelled \"1.9 b\" in the paper's Figure 9.",
                               "The text does not call it a fit. [verified]", ARRIVAL_NOTE)}},
 ]
+
+FIXTURES.append({
+    "id": "lankershim-discharge-headway", "finding": DISCHARGE, "kind": "empirical", "model": IDM,
+    "parameter_sets": ["lankershim-2005-pooled-fit"], "scenario": "lankershim-queue-discharge",
+    "measure": "mean_discharge_headway",
+    "target": {"value": 2.09, "stated": "2.09", "band": [2.01, 2.19], "unit": "s", "tier": "verified",
+               "source": src(DISCHARGE, "From the fourth position on, 318 headways in 106 queues have a mean of",
+                             DISCHARGE_TAG, (
+                                 "The mean rear-to-rear headway of queued through cars from the fourth position on, "
+                                 "about 1,720 cars per lane per hour of green. The same street, morning and half-hour "
+                                 "the set was fitted to, so the fixture tests the set against its own street; the "
+                                 "finding reads the rate as prevailing, not a base [inference], and it is not a "
+                                 "saturation flow for other streets.")),
+               "band_source": src(DISCHARGE, "with a 95% bootstrap interval over\n  queues of 2.01–2.19 s", DISCHARGE_TAG,
+                                  "The interval is over queues, for the street's mean, not a spread of single headways.")}})
 
 EFFECTS = [
     {"id": "crowding-slows-walking", "cause": "performance-measure/pedestrian-density.yml",
@@ -692,8 +772,22 @@ def models(graph, omitted):
         for key in [k for k, s in sets[model].items() if not s["params"]]:
             del sets[model][key]
 
+    # Every model node is either exported or listed, with the reason.
+    params_of = {}
+    for path, n in graph.items():
+        if n["class"] == "parameter":
+            for rel, _, resolved, ok in n["links"]:
+                if rel == "parameter-of" and ok:
+                    params_of.setdefault(short(resolved), []).append(path)
     out = []
-    for model in sorted(set(sets) | set(CURATED_SETS)):
+    every = {p for p, n in graph.items() if n["class"] == "model"}
+    for model in sorted(every | set(sets) | set(CURATED_SETS)):
+        if model in every and model not in sets and model not in CURATED_SETS:
+            n = len(params_of.get(model, []))
+            omitted["models"].append({"node": model, "reason": (
+                f"no parameter set: all {n} of its parameter nodes are omitted (see omitted_parameters)" if n else
+                "no parameter set: no parameter node is a parameter-of it, and none is curated")})
+            continue
         node = graph.get(model)
         if node is None:
             omitted["models"].append({"node": model, "reason": "not in the input tree"})
