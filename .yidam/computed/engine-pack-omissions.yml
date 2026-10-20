@@ -1,12 +1,12 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: 0b82e8ec54c0c580a12cc21fc53b3aeaf42afa90
+input_commit: d9594356cd7fd896e5158e2e98e444754ed4a5da
 exported:
   models: 16
-  parameter_sets: 23
-  parameters: 79
-  scenarios: 10
-  fixtures: 21
+  parameter_sets: 24
+  parameters: 87
+  scenarios: 12
+  fixtures: 19
   effects: 1
 models:
   - model: model/bpr-volume-delay-function.yml
@@ -22,7 +22,7 @@ models:
   - model: model/hcm-pedestrian-critical-gap.yml
     sets: [nchrp-562]
   - model: model/intelligent-driver-model.yml
-    sets: [table-i, sugiyama-ring-refit]
+    sets: [table-i, sugiyama-ring-refit, lankershim-2005-pooled-fit]
   - model: model/intend-wait-cross-pedestrian-model.yml
     sets: [rasouli-kotseruba-2022]
   - model: model/optimal-velocity-model.yml
@@ -137,3 +137,8 @@ omitted_parameters:
     reason: "unit 'm²/s²' has no engine unit"
   - node: parameter/time-to-collision-power-law-k.yml
     reason: "unit 'arbitrary' has no engine unit"
+omitted_fixtures:
+  - fixture: idm-ring-22-min-speed
+    reason: "the slowest car takes one figure in each of the ring's two end states (0 and 2.1–2.2 km/h), and a fixture cannot name the state a draw ends in; a band joining them would admit unsettled figures no settled draw gives"
+  - fixture: idm-ring-22-speed-sd
+    reason: "the spread across cars takes one figure in each of the ring's two end states (6.7 and 3.7 km/h), and a fixture cannot name the state a draw ends in; a band joining them would admit unsettled figures no settled draw gives"

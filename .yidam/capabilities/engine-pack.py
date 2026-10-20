@@ -9,8 +9,9 @@ Two parts, held to one rule:
 - Models and parameter sets are generated from the `parameter` class: every parameter node at
   `verified` or `inference` whose unit and distribution the schema can carry, grouped by the
   model it is a parameter-of and by its `parameter_set`.
-- Scenarios, fixtures, effects and the IDM's ring-refit set are curated below. The corpus holds
-  them as prose, not as typed properties, so each entry quotes the text it rests on.
+- Scenarios, fixtures, effects and the IDM's ring-refit and Lankershim sets are curated below.
+  The corpus holds them as prose, not as typed properties, so each entry quotes the text it
+  rests on.
 Every source the pack records, generated or curated, is checked as city-engine's check-spans
 checks it: the span appears verbatim in the node file, a text carrying the tier's tag lies
 within 600 bytes of it, and no span carries [open]. A curated entry that fails stops the run; a
@@ -123,8 +124,26 @@ REFIT_EXAMPLE = src(
 UNPINNED = "fixes only T\n  and s0. [inference]"
 BOTH_GRID_VALUES = "Passing sets take both of the grid's values (1.0 and 1.5 for a; 2.0 and 3.0 for b)."
 
+LANKERSHIM = "finding/idm-urban-arterial-fit.yml"
+LANKERSHIM_TAG = "[verified] Source: the pooled block"
+LANKERSHIM_TS0 = src(LANKERSHIM, "From a city start it gives T 1.114 s, s0 2.983 m,", LANKERSHIM_TAG)
+LANKERSHIM_ABV = src(LANKERSHIM, "a 3.814 m/s², b 1.086 m/s² and v0 19.99 m/s (72 km/h), with an RMS gap error of 4.63 m.",
+                     LANKERSHIM_TAG)
+LANKERSHIM_OTHER_START = "From Table I it gives T 1.129 s, s0 2.938 m, a 4.541, b 0.943 and v0 19.74, at 4.63 m too."
+LANKERSHIM_HELD = src(LANKERSHIM, "with δ = 4 and s1 = 0, and fitted by Nelder–Mead within v0 5–40 m/s, T 0.1–4 s, s0",
+                      "0.1–8 m, a 0.1–6 m/s² and b 0.1–8 m/s². [verified]", "Held fixed in the fit, not fitted.")
+UNPINNED_LANKERSHIM = "Not pinned by following data: the two starts reach the same error 0.73 m/s² apart in a and 0.14 in b."
+
+
+def other_start(lo, hi, tag=LANKERSHIM_TAG):
+    return {"min": lo, "max": hi, "tier": "verified", "source": src(
+        LANKERSHIM, LANKERSHIM_OTHER_START, tag,
+        "The range spans the city start and the Table I start, which reach the same 4.63 m RMS error.")}
+
+
 # Sets the parameter class does not hold, by model. The ring refit is stated in the IDM node's
-# prose, from the refit block of .yidam/computed/idm-ring.yml.
+# prose, from the refit block of .yidam/computed/idm-ring.yml; the Lankershim fit in its finding's,
+# from the pooled block of .yidam/computed/ngsim-arterial.yml.
 CURATED_SETS = {
     IDM: [
         {
@@ -153,6 +172,33 @@ CURATED_SETS = {
                     dict(TABLE_I_CARRIED, note="Carried unchanged from Table I."), "l"),
             ],
         },
+        {
+            "id": "lankershim-2005-pooled-fit",
+            "label": "The IDM fitted to car following on one signalized Los Angeles arterial, pooled over 2,015 segments",
+            "context": (
+                "Lankershim Boulevard, 16 June 2005, 8:30–9:00 a.m., primarily congested; one street, one "
+                "morning peak, one signal plan. Fitted to the gap from a city start. T and s0 are pinned to "
+                "within 0.02 s and 0.05 m; a, b and v0 are not. Not a general urban set: the IDM node reads "
+                "city streets at T of about 1.0–1.4 s and s0 of about 1.5–3 m [inference], and a of about 2 "
+                "for the first car away and 2.5–4 behind it, with b of about 1.5–2, from this one arterial."),
+            "parameters": [
+                par("v0", 19.99, "m/s", "verified", dict(LANKERSHIM_ABV, note=(
+                    "Above every speed the followers reach, so a setting the data never test, not a desired speed "
+                    "(the finding, [inference]). The IDM node gives v0 to the street's speed limit.")),
+                    "v0", other_start(19.74, 19.99)),
+                par("time_headway", 1.114, "s", "verified", LANKERSHIM_TS0, "T", other_start(1.114, 1.129)),
+                par("max_acceleration", 3.814, "m/s^2", "verified", dict(LANKERSHIM_ABV, note=UNPINNED_LANKERSHIM),
+                    "a", other_start(3.814, 4.541)),
+                par("comfortable_deceleration", 1.086, "m/s^2", "verified", dict(LANKERSHIM_ABV, note=UNPINNED_LANKERSHIM),
+                    "b", other_start(0.943, 1.086)),
+                par("acceleration_exponent", 4, "1", "verified", LANKERSHIM_HELD, "δ"),
+                par("jam_distance", 2.983, "m", "verified", LANKERSHIM_TS0, "s0", other_start(2.938, 2.983)),
+                par("jam_distance_sqrt_term", 0, "m", "verified", LANKERSHIM_HELD, "s1"),
+                par("vehicle_length", 5.0, "m", "verified", dict(TABLE_I_CARRIED, note=(
+                    "Carried from Table I for the engine's uniform cars. The fit used each leader's recorded "
+                    "length, which enters s0 directly.")), "l"),
+            ],
+        },
     ],
 }
 
@@ -161,13 +207,14 @@ RING_RUN = "Table I draws; figures are taken over the last 300 s. [verified]"
 RING_SEED_NOTE = (
     "The draw is Python's random.Random(1). Over seeds 1–50 the 22-car ring settles into one jam "
     "with eight cars stopped (26 draws) or two jams with none (24); seed 1 gives two jams. The "
-    "engine's generator is not Python's, so the same seed draws a different start."
+    "engine's generator is not Python's, so the same seed draws a different start. The reference "
+    "fixtures hold in every draw, so any seed serves them."
 )
 
 
-def ring_scenario(cars, cars_source):
+def ring_scenario(cars, cars_source, settled=False):
     return {
-        "id": f"sugiyama-ring-{cars}",
+        "id": f"idm-ring-{cars}-settled" if settled else f"sugiyama-ring-{cars}",
         "kind": "idm-ring",
         "parameters": [
             par("ring_length", 230, "m", "verified", src(SUGIYAMA, "ring of 230 m.", SUGIYAMA_TAG)),
@@ -179,9 +226,11 @@ def ring_scenario(cars, cars_source):
                 RING_SEED_NOTE)),
             par("time_step", 0.05, "s", "verified", src(
                 RING, "Ballistic update with a 0.05 s step, for 1200 s, or 7200 s for the", RING_RUN)),
-            par("duration", 1200, "s", "verified", src(
+            par("duration", 7200 if settled else 1200, "s", "verified", src(
                 RING, "Ballistic update with a 0.05 s step, for 1200 s, or 7200 s for the", RING_RUN,
-                "1200 s for the seed-1 runs the reference fixtures are taken from; 7200 s for the draws.")),
+                "7200 s, at which every Table I draw has settled into one end state; the reference fixtures "
+                "hold in every draw at this length." if settled else
+                "1200 s, the length of Sugiyama's refit runs; at 1200 s some Table I draws have not settled.")),
             par("window", 300, "s", "verified", src(RING, "figures are taken over the last 300 s. [verified]")),
         ],
     }
@@ -193,12 +242,23 @@ SEYFRIED_WIDTHS = "Widths ran from 0.8 to 1.2 m, with 20, 40 or 60 people starti
 SEYFRIED_FLOWS = {"0-8": (0.8, 1.61, "1.61"), "0-9": (0.9, 1.86, "1.86"), "1-0": (1.0, 1.9, "1.90"),
                   "1-1": (1.1, 1.93, "1.93"), "1-2": (1.2, 1.97, "1.97")}
 WEIDMANN_AT_1_5 = "0.81 m/s, 60% of free speed. [inference]"
+ARRIVAL_NOTE = (
+    "Expected to fail against weidmann-1993, and recorded as a result: mechanism/egress-width-bottleneck.yml "
+    "reads Weidmann's free-walking peak (about 1.23) as a placid crowd's and Seyfried's 1.6–1.9 as a "
+    "purposeful laboratory crowd's, so that a specific flow chooses an arrival condition more than a door "
+    "[inference]. Which condition a design should assume is open there. No set in the corpus models the "
+    "purposeful crowd."
+)
+
+RING_22 = src(SUGIYAMA, "Twenty-two cars began cruising at about 30 km/h, almost evenly spaced, on a flat single-lane",
+              SUGIYAMA_TAG)
+RING_23 = src(SUGIYAMA, "With 23 cars, a jam formed again at the", "same speed. [verified]")
 
 SCENARIOS = [
-    ring_scenario(22, src(
-        SUGIYAMA, "Twenty-two cars began cruising at about 30 km/h, almost evenly spaced, on a flat single-lane",
-        SUGIYAMA_TAG)),
-    ring_scenario(23, src(SUGIYAMA, "With 23 cars, a jam formed again at the", "same speed. [verified]")),
+    ring_scenario(22, RING_22),
+    ring_scenario(23, RING_23),
+    ring_scenario(22, RING_22, settled=True),
+    ring_scenario(23, RING_23, settled=True),
     {"id": "weidmann-curve", "kind": "speed-density-curve", "parameters": []},
     {"id": "weidmann-at-1-5", "kind": "speed-density-point", "parameters": [
         par("density", 1.5, "1/m^2", "inference", src(WEIDMANN, "At 1.5 P/m², the formula gives about", WEIDMANN_AT_1_5)),
@@ -234,21 +294,42 @@ def band_source(span):
     return src(IDM, span, REFIT_BANDS_TAG, REFIT_BAND_NOTE)
 
 
-RING_FIGURES = "perturbation, they moved at 9.6–12.8 km/h, always as two jams. [verified]"
-STEP_TOLERANCE = {"kind": "absolute", "value": 0.1, "source": src(
-    RING, "figure but onset moved by more than 0.1 km/h. [verified]",
-    note="The corpus's own step-size sensitivity: at a 0.02 s step no figure but onset moved by more than this.")}
-SEED_ONE = (
-    "Seed 1, which settles into two jams. In the 26 of 50 draws that settle into one jam the wave "
-    "moves at 13.6 km/h and the spread is 6.7 km/h; the mean is 7.0–7.1 km/h in both states."
+EVERY_DRAW = (
+    "Holds in every draw: over seeds 1–50 at 7200 s the jams move at 13.6 km/h in the one-jam state and "
+    "12.3 in the two-jam state with 22 cars, and 13.6 and 12.8 with 23."
+)
+MEAN_BOTH = (
+    "Holds in every draw: 7.0 km/h in the one-jam state and 7.1 in the two-jam state. The band is the "
+    "stated 7.0–7.1 widened by half a unit in the last digit, as the harness widens a stated value."
 )
 
 
-def ring_fixture(id_, scenario, measure, value, stated, tier, source, tolerance):
-    return {"id": id_, "finding": RING, "kind": "reference-implementation", "model": IDM,
-            "parameter_sets": ["table-i"], "scenario": scenario, "measure": measure,
-            "target": {"value": value, "stated": stated, "unit": "km/h", "tier": tier, "source": source},
-            "tolerance": tolerance}
+def ring_fixture(id_, scenario, measure, target, tolerance=None):
+    f = {"id": id_, "finding": RING, "kind": "reference-implementation", "model": IDM,
+         "parameter_sets": ["table-i"], "scenario": scenario, "measure": measure,
+         "target": dict(target, unit="km/h")}
+    if tolerance is not None:
+        f["tolerance"] = tolerance
+    return f
+
+
+def wave_band():
+    return {"band": [-14, -12], "tier": "inference",
+            "source": src(RING, "- The jams are slower: 12–14 km/h against about 20 km/h.",
+                          "[inference] Source: [Sugiyama et al. 2008]",
+                          "Upstream, so negative in the engine's convention. " + EVERY_DRAW)}
+
+
+# Dropped by .yidam/decisions/engine-pack-three-questions.yml, and listed in the omissions.
+OMITTED_FIXTURES = [
+    {"fixture": f"idm-ring-22-{m}", "reason": (
+        f"the {what} takes one figure in each of the ring's two end states ({figures}), and a fixture cannot "
+        "name the state a draw ends in; a band joining them would admit unsettled figures no settled draw gives")}
+    for m, what, figures in [
+        ("min-speed", "slowest car", "0 and 2.1–2.2 km/h"),
+        ("speed-sd", "spread across cars", "6.7 and 3.7 km/h"),
+    ]
+]
 
 
 WEIDMANN_PEAK = src(
@@ -293,24 +374,18 @@ FIXTURES = [
         "source": src(IDM, "- fastest car 35–45 km/h;", REFIT_BANDS_TAG,
                       "The 40 km/h the band surrounds is stated in catalog/sugiyama-2008.md, not in a node, so only the band is exported."),
         "band_source": band_source("- fastest car 35–45 km/h;")}),
-    ring_fixture("idm-ring-22-wave-speed", "sugiyama-ring-22", "wave_speed", -12.3, "12.3", "verified",
-                 src(RING, "- the jams moved upstream at 12.3 km/h.", RING_FIGURES, SEED_ONE), STEP_TOLERANCE),
-    ring_fixture("idm-ring-23-wave-speed", "sugiyama-ring-23", "wave_speed", -12.8, "12.8", "verified",
-                 src(RING, "With 23 cars they moved at 12.8 km/h.", RING_FIGURES,
-                     "Seed 1. With 23 cars, 49 of 50 draws settle into two jams."), STEP_TOLERANCE),
-    ring_fixture("idm-ring-22-equilibrium-speed", "sugiyama-ring-22", "equilibrium_speed", 7.8, "7.8", "inference",
-                 src(RING, "- The model's uniform speed at the ring's spacing is 7.8 km/h, and its cars average about",
-                     "[inference] Source: [Sugiyama et al. 2008]",
-                     "The uniform equilibrium does not depend on the draw."),
-                 {"kind": "stated-precision"}),
-    ring_fixture("idm-ring-22-min-speed", "sugiyama-ring-22", "min_speed", 2.1, "2.1", "verified",
-                 src(RING, "- over the last 300 s, the slowest car fell to 2.1 km/h, around a mean of 7.1 km/h, with a",
-                     RING_FIGURES, SEED_ONE), STEP_TOLERANCE),
-    ring_fixture("idm-ring-22-mean-speed", "sugiyama-ring-22", "mean_speed", 7.1, "7.1", "verified",
-                 src(RING, "- over the last 300 s, the slowest car fell to 2.1 km/h, around a mean of 7.1 km/h, with a",
-                     RING_FIGURES, SEED_ONE), STEP_TOLERANCE),
-    ring_fixture("idm-ring-22-speed-sd", "sugiyama-ring-22", "speed_sd", 3.7, "3.7", "verified",
-                 src(RING, "spread across cars of 3.7 km/h;", RING_FIGURES, SEED_ONE), STEP_TOLERANCE),
+    ring_fixture("idm-ring-22-wave-speed", "idm-ring-22-settled", "wave_speed", wave_band()),
+    ring_fixture("idm-ring-23-wave-speed", "idm-ring-23-settled", "wave_speed", wave_band()),
+    ring_fixture("idm-ring-22-equilibrium-speed", "idm-ring-22-settled", "equilibrium_speed", {
+        "value": 7.8, "stated": "7.8", "tier": "inference",
+        "source": src(RING, "- The model's uniform speed at the ring's spacing is 7.8 km/h, and its cars average about",
+                      "[inference] Source: [Sugiyama et al. 2008]",
+                      "The uniform equilibrium does not depend on the draw.")},
+        {"kind": "stated-precision"}),
+    ring_fixture("idm-ring-22-mean-speed", "idm-ring-22-settled", "mean_speed", {
+        "band": [6.95, 7.15], "tier": "verified",
+        "source": src(RING, "The mean speed was 7.0–7.1 km/h in both.",
+                      "gave a single jam with nine cars stopped. [verified]", MEAN_BOTH)}),
     weidmann_fixture("weidmann-peak-specific-flow", "weidmann-curve", "peak_specific_flow", 1.225, "1.225", "1/(m*s)", WEIDMANN_PEAK),
     weidmann_fixture("weidmann-density-at-peak", "weidmann-curve", "density_at_peak", 1.75, "1.75", "1/m^2", WEIDMANN_PEAK),
     weidmann_fixture("weidmann-speed-at-peak", "weidmann-curve", "speed_at_peak", 0.7, "0.70", "m/s", WEIDMANN_PEAK),
@@ -319,14 +394,14 @@ FIXTURES = [
     {"id": f"seyfried-n60-specific-flow-{key}", "finding": SEYFRIED, "kind": "empirical", "model": WEIDMANN,
      "parameter_sets": ["weidmann-1993"], "scenario": f"seyfried-bottleneck-{key}", "measure": "bottleneck_specific_flow",
      "target": {"value": flow, "stated": stated, "unit": "1/(m*s)", "tier": "verified",
-                "source": src(SEYFRIED, SEYFRIED_N60, SEYFRIED_TAG)}}
+                "source": src(SEYFRIED, SEYFRIED_N60, SEYFRIED_TAG, ARRIVAL_NOTE)}}
     for key, (_, flow, stated) in SEYFRIED_FLOWS.items()
 ] + [
     {"id": "seyfried-flow-width-slope", "finding": SEYFRIED, "kind": "empirical", "model": WEIDMANN,
      "parameter_sets": ["weidmann-1993"], "scenario": "seyfried-bottleneck-widths", "measure": "bottleneck_flow_per_width",
      "target": {"value": 1.9, "stated": "1.9", "unit": "1/(m*s)", "tier": "verified",
                 "source": src(SEYFRIED, "The 1.9 recorded here is the slope of the line labelled \"1.9 b\" in the paper's Figure 9.",
-                              "The text does not call it a fit. [verified]")}},
+                              "The text does not call it a fit. [verified]", ARRIVAL_NOTE)}},
 ]
 
 EFFECTS = [
@@ -701,8 +776,8 @@ def main():
             "name": "traffic-design/.yidam/capabilities/engine-pack.py",
             "note": (
                 "Models and parameter sets are generated from the parameter class; scenarios, fixtures, "
-                "effects and the IDM ring-refit set are curated in the capability. Every span is checked "
-                "against the corpus at corpus_commit before the pack is written. Omissions are listed in "
+                "effects and the IDM ring-refit and Lankershim sets are curated in the capability. Every span "
+                "is checked against the corpus at corpus_commit before the pack is written. Omissions are listed in "
                 ".yidam/computed/engine-pack-omissions.yml."
             ),
         },
@@ -740,6 +815,8 @@ def main():
     for kind in ("models", "parameters"):
         lines.append(f"omitted_{kind}:" + ("" if omitted[kind] else " []"))
         lines += [f"  - node: {o['node']}\n    reason: {yaml_str(o['reason'])}" for o in omitted[kind]]
+    lines.append("omitted_fixtures:" + ("" if OMITTED_FIXTURES else " []"))
+    lines += [f"  - fixture: {o['fixture']}\n    reason: {yaml_str(o['reason'])}" for o in OMITTED_FIXTURES]
     with open(os.path.join(out, "engine-pack-omissions.yml"), "w", encoding="utf-8") as fh:
         fh.write("\n".join(lines) + "\n")
 
