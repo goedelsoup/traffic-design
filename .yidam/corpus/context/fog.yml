@@ -70,9 +70,22 @@ description: |
   about 1%, far less than the 17% the simulator gave in severe fog. [inference] Both readings
   share the airport's fog, which is often not fog on the road, so the true slowing and the
   true collision ratio in fog proper may both be larger. [inference] So drivers slowing
-  enough to cancel the later detection is not shown on motorways. [inference] How much
-  traffic fog keeps off town streets, where collisions per hour fell most, is not held, so
-  whether fog makes urban crashes more frequent per mile is still [open].
+  enough to cancel the later detection is not shown on motorways. [inference]
+  **City street traffic in fog.** At 221 measuring sites on the City of Zürich's streets,
+  2014–2025 without 2020–2021, hourly vehicles in fog at Zürich airport were 1.011
+  (0.994–1.027) times those in clear hours, in the same site, month, day type and clock hour.
+  [verified] Source:
+  [Zürich traffic counts in fog](../../catalog/zurich-motor-traffic-counts-2014-2025-fog-hours.md),
+  whose test was set before running. Under 200 m it was 1.011, and in the peak hours 1.022
+  (1.003–1.043). [verified] So fog keeps no motor traffic off a city's streets either.
+  [inference] If British town streets carry their usual traffic in fog as Zürich's do, the
+  fall in collisions per hour on 20 and 30 mph roads, 0.913, is a fall per vehicle of about
+  a tenth. [inference] Fewer trips cannot explain it. Slower or more careful driving in towns
+  would, but no urban speeds in fog are held. [inference] The slightly higher peak traffic
+  could be people driving who would have cycled or walked. [inference] That carries a Swiss
+  count to British collisions, and Zürich's accident file holds no dates to test it in one
+  city. So whether fog lowers urban crashes per mile in Britain is still [open], with a
+  fall of about a tenth the reading that the evidence points to.
 properties:
   context_kind: weather
 links:
@@ -90,6 +103,8 @@ links:
   - target: ../../catalog/dft-stats19-2005-2025-fog-hours-airport-visibility.md
     relationship: cites
   - target: ../../catalog/national-highways-webtris-2016-2025-motorway-traffic-in-fog.md
+    relationship: cites
+  - target: ../../catalog/zurich-motor-traffic-counts-2014-2025-fog-hours.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
