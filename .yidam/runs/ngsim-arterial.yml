@@ -5,10 +5,10 @@ verb: extract
 run:
 - python3
 - .yidam/capabilities/ngsim-arterial.py
-input_state: d34767aac14b133766c6cfb859c28cb8f7414583cd8ecfdd6c8e92ed21ae6d0d
+input_state: c58817993eb293029a07e603dffff2f9c8649d669b559c917dcd89a6dde126ca
 input:
-  commit: b26a82502250a747b171efaeb437f5ae8c8873c5
-  manifest_sha256: 73a9581ba829b5cc11bc0d05cd455703d24c0f72862c6eaa4fe6dbb1128d44ae
+  commit: 6af9002fad5413e4bab2b663c9784819e9dda63f
+  manifest_sha256: 8fa52238be3b10a1feb163ea2a669a422a6146265002b92d4ee01d719a1a3c2e
   config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
   reads:
   - .yidam/capabilities/ngsim-arterial.py
@@ -33,7 +33,7 @@ input:
   - path: .yidam/capabilities/fixtures/ngsim-arterial/lankershim-2005/trips.json.gz
     sha256: 1b471d2b1729ae840b7ca6611539309f0f2d8ed5dca337dcdbbbe0439b1dec2f
   - path: .yidam/capabilities/ngsim-arterial.py
-    sha256: dda8ed43e809379687e21d9464f5ffd04885e5583e6be95541af9dec2c4f36a8
+    sha256: 8c9466852b45ac0612646da9a39b5c0435237c19987bff5b0248534e34208aa7
   - path: .yidam/corpus/finding/idm-reaction-time-arterial-fit.yml
     sha256: 7c6f9601ef8b8109fe6659c7082b5c6a18c81d0584fa9cc7967ba72392fc1f4b
   - path: .yidam/corpus/finding/idm-red-light-start-stop.yml
@@ -55,4 +55,4 @@ writes:
 - .yidam/computed/ngsim-arterial.yml
 outputs:
 - path: .yidam/computed/ngsim-arterial.yml
-  sha256: 106545e3e0e3645b23fcf812fea563e503d4b6b08d2907b28f92d464d4a98abf
+  sha256: 1b8c946c19fc679461c2323906fad0020b95cc33f1aaada55c65850bda102203
