@@ -64,8 +64,16 @@ description: |
   Tables 2–3. The reference already had the cameras, signs and warning letters, and no
   speeds were taken before them. [verified] So a school-zone camera trims the mean at itself by
   about a mile an hour, less than the Flemish 4 km/h, and the fall in the mean may not last
-  while the fall in fast drivers does. [inference] Speed away from a school-zone camera on a
-  city street is still [open].
+  while the fall in fast drivers does. [inference] Away from the camera, one county-wide
+  programme gives a partial answer. In Montgomery County, Maryland, cameras went onto
+  residential streets and school zones with limits of 35 mph or less. Against a comparison
+  community, the share of drivers more than 10 mph over fell about 70% at camera sites, 39% at
+  signed sites without cameras and 16% on residential streets with neither. [verified] Source:
+  [Retting et al. 2008](../../catalog/retting-farmer-mccartt-2008-montgomery-county-speed-cameras.md), abstract. So on city streets some of the
+  effect reaches streets with no camera, unlike the Flemish spot cameras. Signed streets
+  without a camera kept more than half of the camera sites' fall. [inference] Only the abstract was read, and it does not
+  say how far those streets were from a camera or how mean speed changed. [verified] How
+  speed falls off with distance from a school-zone camera on a city street is still [open].
   At a corner, speed choice shows up as the speed of the turn across the crosswalk. [inference]
   Speed choice rests partly on perceived speed, and what the eye sees can bias it. In a
   simulator, drivers holding a target speed drove 70.9 km/h in dense [fog](../context/fog.yml)
@@ -130,6 +138,8 @@ links:
   - target: ../../catalog/de-pauw-2015-flemish-motorway-speed-cameras-section-control.md
     relationship: cites
   - target: ../../catalog/quistberg-2019-seattle-school-zone-speed-cameras.md
+    relationship: cites
+  - target: ../../catalog/retting-farmer-mccartt-2008-montgomery-county-speed-cameras.md
     relationship: cites
   - target: ../control-scheme/automated-speed-enforcement.yml
     relationship: related-to

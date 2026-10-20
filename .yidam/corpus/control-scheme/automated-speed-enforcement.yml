@@ -40,6 +40,13 @@ description: |
   authors read as "generalized caution rather than displaced speeding". [verified] Source:
   Results. Whether drivers slow for the whole street or only near the camera is therefore
   not established by a causal design. [inference]
+  A before–after design with a comparison community points to some spread. When Montgomery
+  County, Maryland, put cameras and warning signs on residential streets and school zones,
+  the share of drivers more than 10 mph over fell about 70% at camera sites, 39% at signed
+  sites without cameras and 16% on residential streets with neither, relative to the
+  comparison community. [verified] Source:
+  [Retting et al. 2008](../../catalog/retting-farmer-mccartt-2008-montgomery-county-speed-cameras.md), abstract. Where the unenforced sites lay
+  relative to the cameras is not in what was read. [verified]
   The question of whole street or near the camera has a partial answer in
   [work zones](../context/active-work-zone.yml). There a mobile radar and camera unit, with
   signs 500 ft and 1000 ft ahead, fined speeds more than 11 mph over the limit. [verified]
@@ -104,6 +111,8 @@ links:
   - target: ../../catalog/de-pauw-2015-flemish-motorway-speed-cameras-section-control.md
     relationship: cites
   - target: ../../catalog/quistberg-2019-seattle-school-zone-speed-cameras.md
+    relationship: cites
+  - target: ../../catalog/retting-farmer-mccartt-2008-montgomery-county-speed-cameras.md
     relationship: cites
   - target: ../control-scheme.ont.yml
     relationship: instance-of
