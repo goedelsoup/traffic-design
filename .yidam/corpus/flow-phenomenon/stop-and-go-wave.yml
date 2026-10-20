@@ -45,9 +45,13 @@ description: |
   About two thirds of that spread is real, a 4.6 km/h standard deviation between queues once
   each queue's fit error is taken out, and it is as wide in queues of through cars alone and
   barely differs between approaches. [verified] Source: the same finding. So it is not the
-  queues' trucks, turns or place. [inference] Whether it is the drivers or how each queue met
-  its green is still [open], since the data hold no signal phases, and one street cannot say
-  whether city queues start faster than freeway jams.
+  queues' trucks, turns or place. [inference] Against each line's green onset, read from the
+  queue heads in a common cycle of 100.5 s, it is 4.9 km/h among the 96 queues whose heads
+  moved off as heads there do, and wave speed follows neither the head's deviation from the
+  onset nor how long it stood. [verified] Source: the same finding. So it is not how each
+  queue met its green, and is left to the drivers in each queue or to what the data do not
+  record. [inference] Whether city queues start faster than freeway jams is still [open]: it
+  is one street.
   A drone study on a Milan urban freeway, co-authored by Treiber, read lower speeds from its
   trajectories: about 4.3 m/s in dense traffic, about 4 m/s in full stop-and-go, and about
   4.6 m/s from the flow-density plot. [verified] Source:

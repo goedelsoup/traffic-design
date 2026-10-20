@@ -44,11 +44,23 @@ description: |
   queues holding a truck or bus and the four holding a turning vehicle have median waves of
   24.7 and 24.5 km/h. The six approaches' means account for 6% of the variance. [verified]
   So the spread is neither the fit, nor trucks and turners, nor the approach; it lies
-  between queues of cars at the same line. [inference] That leaves the drivers in each queue
-  and how each met its green, which the data cannot separate, since they hold no phases.
+  between queues of cars at the same line. [inference]
+  **How each met its green.** Placed against its line's green onset in
+  [the signal cycle](lankershim-signal-cycle.yml), with its own move-off left out, 96 of the
+  115 queues' heads moved off within their line's band. Across all 115, wave speed hardly
+  follows the head's deviation from the onset, r = −0.03 (95% interval −0.21 to 0.18), nor its
+  size, r = 0.11 (−0.07 to 0.26), nor how long the head stood, 20.5–59.7 s from the 10th to
+  the 90th percentile, r = −0.14 (−0.31 to 0.07). Over the 96 on the onset the spread between
+  queues is 4.9 km/h (3.3–6.3), and their median wave 23.8 km/h, against 25.6 km/h for the 19
+  off it. [verified] Source: the against_onset entries of the start_wave block; the method is
+  in [the decision record](../../decisions/ngsim-arterial-wave-onset.yml). So the spread is not
+  queues that met their green otherwise, nor how long they had stood: it is as wide among
+  queues whose heads moved off as heads at that line do. [inference] That leaves the drivers in
+  each queue, and whatever else differs between queues that the data do not record.
   [inference]
-  **Limits.** It is one street in one morning peak. The data have no signal phases, so a
-  head may have waited for a blocked junction rather than a red. Wave queues include trucks
+  **Limits.** It is one street in one morning peak. The data have no signal phases; a
+  queue's green is read from its line's heads, so a head's own start delay is in its
+  deviation as well as the green's. Wave queues include trucks
   and turning vehicles. The model's queue all sees the same start, while a real queue's
   front car waits for the green. [verified]
 properties:
@@ -69,6 +81,8 @@ links:
     relationship: cites
   - target: ../../catalog/sugiyama-2008.md
     relationship: cites
+  - target: lankershim-signal-cycle.yml
+    relationship: related-to
   - target: ../performance-measure/lane-throughput.yml
     relationship: quantifies
   - target: ../jurisdiction/united-states.yml
