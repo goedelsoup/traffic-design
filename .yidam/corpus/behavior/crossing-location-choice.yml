@@ -24,8 +24,25 @@ description: |
   figure. [verified] Source: Al Bargi catalog entry, Defects.
   For prediction, then: a crossing on a narrow, two-lane street without railings should
   expect a large minority to cross elsewhere. [inference] Wider streets and railings raise
-  the share at the crossing. [inference] How far a pedestrian will divert to reach the
-  crossing, as a function of distance, is not given by either source. [open]
+  the share at the crossing. [inference]
+  **How far people will divert.** One Virginia study gives distance a role, but only through
+  time. At 35 mid-block sites in Hampton Roads, chosen 300 ft or more from the nearest
+  crosswalk, 331 of 720 crossers, 46%, crossed mid-block. [verified] Source:
+  [Xie et al. 2024](../../catalog/xie-2024-vtrc-25-r6-mid-block-crossing-choice.md) p. 18.
+  Shown a crosswalk 80, 160 or 240 ft away and the travel time of each route, 540 surveyed
+  residents chose to cross mid-block 11–33% of the time, about 20% on average. [verified]
+  Source: p. 20; Table B1. In the choice model, each minute the crosswalk adds raises the
+  propensity to cross mid-block by 0.22 (SE 0.04). Distance has no term of its own and enters
+  as walking time at 4.4 ft/s. [verified] Source: Table 7, pp. 7–8. Brought to the field share
+  by raising its intercept, the model puts one site at 71% mid-block. It gives 64% with the
+  crosswalk 100 ft nearer and 58% with it 200 ft nearer. [verified] Source: Table 11.
+  The field share is more than twice the stated one, but the field crosswalks were also
+  farther away, so the gap mixes what people say with how far they were asked to walk.
+  [inference] A design that takes surveyed willingness to divert at face value should expect
+  more crossing elsewhere than it predicts. [inference] The survey's
+  distances stop at 240 ft and the field sites start at 300 ft. The curve between them is a
+  fitted intercept, not an observation. [inference] How the share at the crossing falls with
+  distance in what pedestrians do, site by site, is still [open].
   Those who cross elsewhere perform
   [crossing away from a crosswalk](../maneuver/crossing-away-from-crosswalk.yml), which has
   its own gap and severity evidence. [inference]
@@ -59,6 +76,8 @@ links:
   - target: ../../catalog/dft-2009-ltn-2-09-pedestrian-guardrailing.md
     relationship: cites
   - target: ../../catalog/al-bargi-2023-zebra-crossing-utilization.md
+    relationship: cites
+  - target: ../../catalog/xie-2024-vtrc-25-r6-mid-block-crossing-choice.md
     relationship: cites
   - target: ../facility/pedestrian-footbridge.yml
     relationship: related-to

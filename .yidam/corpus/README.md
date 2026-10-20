@@ -26,7 +26,7 @@ Sorted by: kind, then alphabetically.
 |---|---|---|---|---|---|---|
 | [car-following.yml](behavior/car-following.yml) | behavior | Car following | 7 | 6v / 5i / 1o | 0v / 1i / 0o | 50 |
 | [child-school-route-choice.yml](behavior/child-school-route-choice.yml) | behavior | Child school route choice | 5 | 6v / 5i / 1o | 0v / 1i / 0o | 38 |
-| [crossing-location-choice.yml](behavior/crossing-location-choice.yml) | behavior | Crossing-location choice | 11 | 7v / 8i / 1o | 2v / 1i / 0o | 68 |
+| [crossing-location-choice.yml](behavior/crossing-location-choice.yml) | behavior | Crossing-location choice | 12 | 11v / 11i / 1o | 2v / 1i / 0o | 87 |
 | [crowd-spacing.yml](behavior/crowd-spacing.yml) | behavior | Interpersonal spacing in crowds | 8 | 5v / 3i / 0o | — | 41 |
 | [cyclist-head-on-evasion.yml](behavior/cyclist-head-on-evasion.yml) | behavior | Cyclist head-on evasion (side and timing of the swerve) | 7 | 11v / 13i / 1o | 1v / 4i / 0o | 78 |
 | [cyclist-lateral-position.yml](behavior/cyclist-lateral-position.yml) | behavior | Cyclist lateral position on a cycle track | 8 | 19v / 5i / 2o | 2v / 2i / 0o | 77 |
