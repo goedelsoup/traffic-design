@@ -93,5 +93,3 @@ rationale: |
     the set can fail it. Its band is the street's own sampling interval. If the set fails, the
     corpus learns that this street's following fit does not carry to its discharge. If it
     passes, the corpus learns nothing about other streets, and the note says that.
-</content>
-</invoke>
