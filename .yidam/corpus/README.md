@@ -121,7 +121,7 @@ Sorted by: kind, then alphabetically.
 | [indian-arterial-mixed-traffic.yml](demand-profile/indian-arterial-mixed-traffic.yml) | demand-profile | Mixed motor traffic on an Indian urban arterial, weekday daytime | 5 | 6v / 3i / 1o | — | 33 |
 | [motorcycle-riding-season.yml](demand-profile/motorcycle-riding-season.yml) | demand-profile | Motorcycle riding season (summer peak, winter trough) | 7 | 18v / 21i / 2o | 1v / 0i / 0o | 92 |
 | [new-years-eve-midnight-dispersal.yml](demand-profile/new-years-eve-midnight-dispersal.yml) | demand-profile | Pedestrian dispersal after midnight on New Year's Eve, at a city riverfront | 7 | 6v / 20i / 2o | — | 91 |
-| [pre-christmas-retail-footfall.yml](demand-profile/pre-christmas-retail-footfall.yml) | demand-profile | Pre-Christmas and Boxing Day footfall on a city-centre shopping street | 12 | 16v / 25i / 3o | — | 116 |
+| [pre-christmas-retail-footfall.yml](demand-profile/pre-christmas-retail-footfall.yml) | demand-profile | Pre-Christmas and Boxing Day footfall on a city-centre shopping street | 13 | 18v / 27i / 3o | — | 126 |
 | [recreational-path-cycling-season.yml](demand-profile/recreational-path-cycling-season.yml) | demand-profile | Recreational path cycling across the week and season | 3 | 18v / 8i / 1o | 1v / 0i / 0o | 66 |
 | [saturday-midday-peak.yml](demand-profile/saturday-midday-peak.yml) | demand-profile | Saturday midday peak | 6 | 8v / 9i / 1o | 0v / 1i / 0o | 52 |
 | [shared-e-scooter-trip-demand.yml](demand-profile/shared-e-scooter-trip-demand.yml) | demand-profile | Shared e-scooter trips across the day and season | 7 | 13v / 6i / 1o | 3v / 1i / 0o | 62 |
