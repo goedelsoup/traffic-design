@@ -1,12 +1,12 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: d9594356cd7fd896e5158e2e98e444754ed4a5da
+input_commit: d247ce8c0216591332a13dfb89111f0a3fb61130
 exported:
-  models: 16
-  parameter_sets: 24
-  parameters: 87
-  scenarios: 12
-  fixtures: 19
+  models: 18
+  parameter_sets: 26
+  parameters: 92
+  scenarios: 13
+  fixtures: 20
   effects: 1
 models:
   - model: model/bpr-volume-delay-function.yml
@@ -19,12 +19,16 @@ models:
     sets: [cross-slope-e-minus-0-02, cross-slope-e-plus-0-02]
   - model: model/floor-field-cellular-automaton.yml
     sets: [kirchner-and-schadschneider-2002]
+  - model: model/gazis-herman-maradudin-dilemma-zone.yml
+    sets: [nchrp-731-first-to-stop]
   - model: model/hcm-pedestrian-critical-gap.yml
     sets: [nchrp-562]
   - model: model/intelligent-driver-model.yml
     sets: [table-i, sugiyama-ring-refit, lankershim-2005-pooled-fit]
   - model: model/intend-wait-cross-pedestrian-model.yml
     sets: [rasouli-kotseruba-2022]
+  - model: model/mobil-lane-changing.yml
+    sets: [kesting-treiber-helbing-2007]
   - model: model/optimal-velocity-model.yml
     sets: [bando-2000]
   - model: model/pedestrian-behavioral-heuristics-model.yml
@@ -46,8 +50,10 @@ omitted_models:
     reason: "no formulation line carries [verified] or [inference]"
   - node: model/generalized-centrifugal-force-model.yml
     reason: "no formulation line carries [verified] or [inference]"
-  - node: model/mobil-lane-changing.yml
-    reason: "no formulation line carries [verified] or [inference]"
+  - node: model/hcm-2010-roundabout-entry-capacity.yml
+    reason: "no parameter set: all 6 of its parameter nodes are omitted (see omitted_parameters)"
+  - node: model/nist-tn-1839-stair-exit-flow-correlation.yml
+    reason: "no parameter set: all 2 of its parameter nodes are omitted (see omitted_parameters)"
 omitted_parameters:
   - node: parameter/bpr-volume-delay-function-b-thessaloniki.yml
     reason: "observed range, no distribution stated"

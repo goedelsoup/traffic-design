@@ -38,6 +38,11 @@ description: |
   past the line are dropped. [verified] Lankershim's own conditions, its pedestrians, lane
   widths and grade, are not adjusted for, so this is a prevailing rate, not a base.
   [inference]
+  No signal phases are in the data. [verified] Each line's green onset is read from its
+  queue heads' own move-offs, in [the signal cycle](lankershim-signal-cycle.yml), so a head's
+  delay after green is near zero by construction. [inference] The start-up lost time cannot
+  be read here, then; what the queues give is the headways from the second car on.
+  [inference]
 properties:
   method: naturalistic
   effect_value: 2.09
@@ -60,6 +65,9 @@ links:
     relationship: cites
   - target: ../../catalog/nchrp-599.md
     relationship: cites
+  - target: lankershim-signal-cycle.yml
+    relationship: related-to
+    claim_tag: inference
   - target: ../performance-measure/lane-throughput.yml
     relationship: quantifies
   - target: ../jurisdiction/united-states.yml

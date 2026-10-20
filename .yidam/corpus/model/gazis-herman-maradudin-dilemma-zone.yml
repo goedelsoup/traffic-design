@@ -14,7 +14,10 @@ description: |
   Source: [NCHRP 731 field study](../finding/nchrp-731-brake-response-deceleration.yml).
   That validates δ = 1 s and a ≈ 3 m/s² as central values. It does not validate the model's
   prediction of where drivers stop or go; NCHRP 731 does not test that against this
-  formulation. [inference]
+  formulation. [inference] Those drivers were only the ones who chose to stop, so the values
+  say how a driver who stops brakes, not where drivers choose between stopping and going.
+  [inference] Whether drivers' choices follow x_0 and x_c, with these values or any others,
+  is [open].
   Spread matters too. At 40 mph (58.7 ft/s), stopping takes about 231 ft at the mean values,
   but about 314 ft for a driver at both the 85th-percentile brake-response time (1.33 s) and
   the 15th-percentile deceleration (7.32 ft/s²), which is roughly 1.4 s more travel.
