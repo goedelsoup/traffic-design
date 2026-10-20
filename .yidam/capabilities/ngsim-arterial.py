@@ -1469,9 +1469,10 @@ def main():
         lines.append(f"    - {{direction: {d}, intersection: {ii}, along_m: {r(cm / 100, 1)}}}")
     lines.append(f"  crossings: {len(crossing_data['crossings'])}")
     lines.append(f"  queues: {len(qs)}")
+    lines.append("  by_approach:")
     for d, ii in sorted({q['approach'] for q in qs}):
         here = [n for q, n in zip(qs, runs) if q["approach"] == (d, ii)]
-        lines.append(f"  - {{direction: {d}, intersection: {ii}, queues: {len(here)}, "
+        lines.append(f"    - {{direction: {d}, intersection: {ii}, queues: {len(here)}, "
                      f"through_runs_of_4_or_more: {sum(n >= 4 for n in here)}}}")
     lines.append(f"  head_stand_m_p50: {r(quantile([q['head_stand_m'] for q in qs], 0.5), 2)}")
     lines.append("  by_position:")
