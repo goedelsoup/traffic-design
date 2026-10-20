@@ -812,6 +812,32 @@ def onset_reading(stop, cycle):
     return {"group": "on_onset" if lo <= dev <= hi else "off_onset", "stood": stood, "deviation": dev}
 
 
+def wave_onsets(waves, cycle):
+    """Each start-wave queue's head against its line's onset, with its own move-off left out:
+    wave speed's correlation with the deviation, its absolute value and how long the head
+    stood, and the spread between the queues on the onset, with the median wave on and off."""
+    rows = []
+    for w in waves:
+        h, line = w["head"], w["approach"]
+        key = (h["period"], h["vehicle"])
+        onset = circular_mean([t for t, k in cycle["heads"][line] if k != key], cycle["length"])
+        dev = deviation((h["period"] - cycle["origin"]) / 1000 + h["stand"][1] / 100, onset, cycle["length"])
+        lo, hi = cycle["lines"][line]["band"]
+        rows.append((w, dev, lo <= dev <= hi, (h["stand"][1] - h["stand"][0]) / 100))
+    rng = random.Random(SEED)
+    on = [w for w, _, inside, _ in rows if inside]
+    off = [w for w, _, inside, _ in rows if not inside]
+    return {"queues": len(rows), "on": len(on),
+            "vs_deviation": correlation([(w["speed"], d) for w, d, _, _ in rows], rng),
+            "vs_abs_deviation": correlation([(w["speed"], abs(d)) for w, d, _, _ in rows], rng),
+            "vs_stood": correlation([(w["speed"], s) for w, _, _, s in rows], rng),
+            "spread_on": between_queues(on, rng),
+            "on_p50": quantile([w["speed"] for w in on], 0.5),
+            "off_p50": quantile([w["speed"] for w in off], 0.5),
+            "deviation_p10_p90": (quantile([d for _, d, _, _ in rows], 0.1), quantile([d for _, d, _, _ in rows], 0.9)),
+            "stood_p10_p90": (quantile([s for *_, s in rows], 0.1), quantile([s for *_, s in rows], 0.9))}
+
+
 def trip_events(trip):
     """A trip's starts and stops, each with its window of positions and whether the road ahead
     was clear throughout it."""
@@ -1113,6 +1139,7 @@ def main():
         run = through_cars(q)
         hs = [(run[n]["rear_cs"] - run[n - 1]["rear_cs"]) / 100 for n in range(SAT_FROM - 1, len(run))]
         w["headway"] = sum(hs) / len(hs) if hs else None
+        w["head"] = q["cars"][0]
         waves.append(w)
     wave_rng = random.Random(SEED)
     paired = [w for w in waves if w["headway"] is not None]
@@ -1128,6 +1155,7 @@ def main():
     cycle = signal_cycle(qs)
     onsets = {id(e): onset_reading(places[id(e)], cycle) for e in at_line}
     on_onset = [e for e in at_line if onsets[id(e)]["group"] == "on_onset"]
+    met = wave_onsets(waves, cycle)
     on_onset_profile = []
     for g in GRID_B:
         q, e = simplex(lambda q: pooled_rmse(lambda ev: red_stop(bounded(q[0], 0), bounded(q[1], 3), g,
@@ -1216,7 +1244,10 @@ def main():
         "    and its band their 10th to 90th percentile deviation from it. A free stop at a line",
         "    going through, in lanes 1-5, is on the onset when its move-off, against its line's",
         "    onset with its own move-off left out, lies in the band; the red-stop profile is",
-        "    refitted over those.",
+        "    refitted over those. Each start-wave queue's head is placed against its line's onset",
+        "    the same way; wave speed's Pearson correlation with that deviation, its absolute value",
+        "    and how long the head stood has a 95% bootstrap interval over queues, and the spread",
+        "    between queues is taken over those on the onset.",
         "signals:",
         f"  - node: {NODES[0]}",
         f"    ngsim_arterial_segments: {len(segs)}",
@@ -1298,6 +1329,10 @@ def main():
         f"    ngsim_arterial_wave_between_queue_share: {r(spread['share'], 2)}",
         f"    ngsim_arterial_wave_through_car_between_sd_kmh: {r(spread_through['between_sd'] * 3.6, 1)}",
         f"    ngsim_arterial_wave_approach_eta2: {r(approach_share, 3)}",
+        f"    ngsim_arterial_wave_queues_on_onset: {met['on']}",
+        f"    ngsim_arterial_wave_onset_deviation_r: {r(met['vs_deviation'][0], 2)}",
+        f"    ngsim_arterial_wave_head_stood_r: {r(met['vs_stood'][0], 2)}",
+        f"    ngsim_arterial_wave_on_onset_between_sd_kmh: {r(met['spread_on']['between_sd'] * 3.6, 1)}",
         f"  - node: {NODES[7]}",
         f"    ngsim_arterial_cycle_heads: {sum(v['heads'] for v in cycle['lines'].values())}",
         f"    ngsim_arterial_cycle_s: {r(cycle['length'], 2)}",
@@ -1471,6 +1506,20 @@ def main():
         group = [w["speed"] * 3.6 for w in waves if w[key]]
         lines.append(f"    {name}: {{queues: {len(group)}, p50_kmh: {r(quantile(group, 0.5), 1)}}}")
     lines.append(f"    approach_eta2: {r(approach_share, 3)}")
+    lines.append("  against_onset:")
+    lines.append(f"    queues: {met['queues']}")
+    lines.append(f"    on_onset: {met['on']}")
+    lines.append(f"    deviation_p10_p90_s: [{r(met['deviation_p10_p90'][0], 2)}, {r(met['deviation_p10_p90'][1], 2)}]")
+    lines.append(f"    head_stood_p10_p90_s: [{r(met['stood_p10_p90'][0], 2)}, {r(met['stood_p10_p90'][1], 2)}]")
+    for name in ("vs_deviation", "vs_abs_deviation", "vs_stood"):
+        rho, lo, hi = met[name]
+        lines.append(f"    {name}: {{r: {r(rho)}, ci95: [{r(lo)}, {r(hi)}]}}")
+    sp = met["spread_on"]
+    lines.append(f"    spread_on_onset: {{queues: {sp['queues']}, observed_sd_kmh: {r(sp['observed_sd'] * 3.6, 2)}, "
+                 f"between_sd_kmh: {r(sp['between_sd'] * 3.6, 2)}, ci95_kmh: [{r(sp['lo'] * 3.6, 2)}, "
+                 f"{r(sp['hi'] * 3.6, 2)}], between_share: {r(sp['share'], 2)}}}")
+    lines.append(f"    on_onset_p50_kmh: {r(met['on_p50'] * 3.6, 1)}")
+    lines.append(f"    off_onset_p50_kmh: {r(met['off_p50'] * 3.6, 1)}")
     lines.append(f"  model_car_length_m: {r(queued_length, 2)}")
     lines.append("  released_queue:")
     for name, p, out_ in released:

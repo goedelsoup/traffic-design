@@ -1,0 +1,31 @@
+id: ngsim-arterial-wave-onset
+summary: The ngsim-arterial step places each Lankershim start-wave queue's head against its line's green onset in the common signal cycle, and asks whether how a queue met its green accounts for the spread of wave speed between queues
+context: |
+  The [wave spread](ngsim-arterial-wave-spread.yml) leaves a spread of start-wave speed between
+  queues of about 4.6 km/h that is neither each queue's fit, nor trucks and turners, nor the
+  approach. The start-wave node leaves it to the drivers in each queue or to how each met its
+  green, and says the data cannot separate them for want of phases. The
+  [signal cycle](ngsim-arterial-free-stop-cycle.yml) now gives each line a green onset read
+  from its queue heads, so each queue's head can be placed against it.
+decision: |
+  - **Each queue against its green.** For each of the start-wave queues, its head's move-off
+    deviation from its line's onset, with the head's own move-off left out of the onset as
+    for the free stops, and how long the head stood. A queue is on the onset when the
+    deviation lies in its line's band.
+  - **What it is read against.** The Pearson correlation of wave speed with the deviation,
+    with its absolute value, and with how long the head stood, each with a 95% bootstrap
+    interval over queues (2,000 resamples, fixed seed); and the spread between queues, as in
+    the wave spread, over the queues on the onset, with the median wave of those on it and
+    off it.
+  - **Not read.** The drivers themselves: what is left once the green is placed is their
+    spread and anything else between queues the data do not record.
+  - **Reads.** The signals go to finding/lankershim-queue-start-wave.
+rationale: |
+  - **The head's deviation.** A queue whose head moved off late against its line's green,
+    or early, met its green otherwise than one whose head moved off with it: it may have
+    waited for a blocked junction, or still been forming. If that set its wave, the speed
+    would follow the deviation.
+  - **How long the head stood.** A head that stood long arrived early in the red, and its
+    queue had long to settle; one that stood briefly arrived just before the green.
+  - **The spread on the onset.** If the spread between queues were queues that met their
+    green otherwise, it would shrink among those that met it as the heads do.
