@@ -57,6 +57,21 @@ description: |
   evidence" of any effect beyond it. [verified] Source:
   [Soole et al. 2013](../../catalog/soole-2013-average-speed-enforcement-review.md) §3.1, §4.
   So both kinds of camera seem to act where they enforce and little further. [inference]
+  **The speed profile around a fixed camera.** On Flemish motorways, speeds were measured
+  before and after cameras went in, at five points from 3 km before to 3.8 km beyond, against
+  comparison sites without cameras. At the camera, mean speed fell 3.93 km/h, offenders 53%
+  and offenders more than 10% over the limit 61%. [verified] At the warning sign the mean fell
+  0.65 km/h, 1 km beyond it rose 0.27 km/h, and 3.3–3.8 km beyond it fell 0.11 km/h.
+  [verified] Source:
+  [De Pauw et al. 2015](../../catalog/de-pauw-2015-flemish-motorway-speed-cameras-section-control.md)
+  Figure 1. The authors call it a kangaroo effect: drivers brake for the camera and resume
+  their speed past it. [verified] So a fixed camera lowers mean speed at its own spot by a few
+  km/h, and within about a kilometre the street is back to what it was. [inference] At 26
+  Flemish camera sites, crashes from 1,200 m before to 200 m beyond rose significantly, by 27%
+  for injury crashes and 53% for damage-only crashes. From 200 m to 5 km beyond, injury crashes
+  fell 20%. [verified] Source: the same entry, p. 37. That is motorway evidence, against
+  England's falls at 30 and 40 mph sites, so a spot camera's crash effect may depend on the
+  speed at which drivers brake for it. [inference]
   Plates that are false, obscured or stolen escape it. A 2024 city audit estimated
   "$108 million in lost revenue" from this in the prior year. [verified] Source: Discussion.
 properties:
@@ -79,6 +94,8 @@ links:
     claim_tag: verified
     source: soole-2013-average-speed-enforcement-review
   - target: ../../catalog/soole-2013-average-speed-enforcement-review.md
+    relationship: cites
+  - target: ../../catalog/de-pauw-2015-flemish-motorway-speed-cameras-section-control.md
     relationship: cites
   - target: ../control-scheme.ont.yml
     relationship: instance-of
