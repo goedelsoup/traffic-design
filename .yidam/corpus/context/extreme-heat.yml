@@ -51,8 +51,23 @@ description: |
   [verified] So walking does not fall steadily with heat. It holds through warm days and
   drops sharply near 40 °C, by about a third. [inference] If heat of Californian size thins
   walking by about a fifth there too, a per-day rise in struck walkers on those days is about
-  a quarter larger per walker (1 / 0.78 ≈ 1.28). [inference] Whether Californian walkers stay
-  away as central Melbourne's do, in cities that walk less and drive more, is still [open].
+  a quarter larger per walker (1 / 0.78 ≈ 1.28). [inference]
+  **In a United States city, Seattle.** At five pedestrian counters in 2013–2026, four of them
+  on multi-use trails, the 58 days at or above the 99th percentile of daily maximum, 30.2 °C
+  on the ERA5 grid, carried 1.155 (0.939–1.404) of the walkers of ordinary days of the same
+  month, counter and day type. [verified] Source:
+  [Seattle counts on hot days](../../catalog/seattle-trail-pedestrian-counters-2013-2026-hot-days.md),
+  whose test was set before running. Some counter-days were faults, such as 19,016 walkers
+  on one trail against a monthly median of 338. With counter-days beyond four times or a
+  quarter of their monthly median removed, a rule chosen after the result, the ratio was
+  1.032 (0.932–1.164), and 0.983 against dry days only. [verified] Days of 30–35 °C barely
+  changed. On the two days at 36–38 °C, 16 August 2020 and 28 June 2021, walking fell to
+  0.737 and 0.502. [verified] As in Zürich and Melbourne, walkers moved out of 11:00–16:59,
+  whose share fell to 0.908, into the evening. [verified] So an American city with more
+  driving shows the same shape: walking holds through heat that is extreme for the place and
+  falls only near or above 36 °C. [inference] The Seattle days so hot are too few, and the
+  counters mostly on trails, to give a size. [inference] Whether walkers on Californian
+  streets, in heat of 40 °C and above, stay away as central Melbourne's do is still [open].
   **Severity in Britain.** If heat made each struck pedestrian worse hurt, the share killed
   or seriously injured would rise, and that share does not depend on how many people walk.
   [inference] On days at or above each area's 99th percentile of daily maximum temperature in
@@ -121,6 +136,8 @@ links:
   - target: ../../catalog/zurich-pedestrian-counts-2015-2025-hot-days.md
     relationship: cites
   - target: ../../catalog/melbourne-pedestrian-counting-system-hot-days.md
+    relationship: cites
+  - target: ../../catalog/seattle-trail-pedestrian-counters-2013-2026-hot-days.md
     relationship: cites
   - target: ../../catalog/leeds-city-centre-footfall-2008-2026-hot-days.md
     relationship: cites
