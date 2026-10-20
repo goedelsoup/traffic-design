@@ -65,13 +65,20 @@ description: |
 
   **Limits.** The indices are daily averages for a whole month. [verified] Source: TRA0305
   note 7. They say nothing about the peak hour or the weekend; holiday traffic may be
-  concentrated on Fridays and Saturdays, but these data cannot show it. [inference] The 2021 rows
+  concentrated on Fridays and Saturdays, but these data cannot show it. [inference]
+  At 51 English motorway sites near cities, hourly counts do show it: August's busiest
+  weekday × hour was still a weekday commuting hour at most sites, and its busiest average
+  hour was 0.924 of the commuter peak. [verified] Source:
+  [WebTRIS, August peak hour](../../catalog/national-highways-webtris-2016-2025-motorway-august-peak-hour.md);
+  see the [freeway weekday PM peak](freeway-weekday-pm-peak.yml). The 2021 rows
   include the pandemic, and the table's note 5 warns about them. [verified] The pattern is
   one country's school calendar; where the long holiday falls in another month, the peak
   should move with it. [inference]
 properties:
   period: daily
 links:
+  - target: ../../catalog/national-highways-webtris-2016-2025-motorway-august-peak-hour.md
+    relationship: cites
   - target: ../../catalog/dft-stats19-2021-2025-collisions-per-traffic-by-hour.md
     relationship: cites
   - target: ../../catalog/nchrp-599.md
