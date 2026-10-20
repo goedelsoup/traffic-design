@@ -50,6 +50,18 @@ description: |
   abstract claims fewer halo effects, a tension noted in the catalog entry. [verified]
   The authors add that it "should not represent a long-term alternative to addressing
   underlying road design or maintenance deficiencies". [verified] Source: §4.
+  One evaluation with comparison sites found a wider reach. On both directions of a Flemish
+  motorway section, the E40 between Erpe-Mere and Wetteren, mean speed fell 5 km/h on the
+  section, offenders 71% and offenders more than 10% over the limit 85%. [verified] At points
+  from 6.4 km before to 6.4 km beyond the section, mean speed also fell, by 2 to 6 km/h, and
+  offenders by 39% to 70%. [verified] Source:
+  [De Pauw et al. 2015](../../catalog/de-pauw-2015-flemish-motorway-speed-cameras-section-control.md)
+  pp. 38–39, Figures 2–3. The authors allow that drivers may not know where the section
+  begins and ends, and a weigh-in-motion site stands about 3 km before it in one direction.
+  [verified] So on this road the effect reached several kilometres either side of the
+  section. Whether that is a halo or uncertainty about the section's ends is not settled by
+  one road. [inference] Spot cameras on the same motorways showed no such reach: speeds were
+  back to before levels 1 km past the camera. [verified] Source: Figure 1.
 
   **Where it is used.** England has run over 200 temporary systems in major roadworks,
   besides dozens of permanent sites. [verified] Source: §1.1. That fits the [active work zone](../context/active-work-zone.yml), where a lowered
@@ -83,6 +95,8 @@ links:
     relationship: related-to
     claim_tag: inference
   - target: ../../catalog/soole-2013-average-speed-enforcement-review.md
+    relationship: cites
+  - target: ../../catalog/de-pauw-2015-flemish-motorway-speed-cameras-section-control.md
     relationship: cites
   - target: ../control-scheme.ont.yml
     relationship: instance-of
