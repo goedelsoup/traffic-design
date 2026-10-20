@@ -43,7 +43,7 @@ Sorted by: kind, then alphabetically.
 | [pedestrian-gap-acceptance.yml](behavior/pedestrian-gap-acceptance.yml) | behavior | Pedestrian gap acceptance at an uncontrolled crossing | 10 | 10v / 6i / 0o | — | 65 |
 | [pedestrian-red-light-crossing.yml](behavior/pedestrian-red-light-crossing.yml) | behavior | Pedestrian crossing against the signal | 6 | 11v / 5i / 2o | 2v / 0i / 0o | 62 |
 | [pedestrian-scanning-before-crossing.yml](behavior/pedestrian-scanning-before-crossing.yml) | behavior | Pedestrian scanning before crossing (looking left and right) | 7 | 7v / 2i / 1o | — | 43 |
-| [speed-choice.yml](behavior/speed-choice.yml) | behavior | Driver speed choice | 20 | 20v / 15i / 2o | 1v / 2i / 0o | 139 |
+| [speed-choice.yml](behavior/speed-choice.yml) | behavior | Driver speed choice | 21 | 22v / 16i / 2o | 1v / 2i / 0o | 149 |
 | [stop-go-decision-at-yellow.yml](behavior/stop-go-decision-at-yellow.yml) | behavior | Stop-or-go decision at yellow onset | 3 | 0v / 2i / 0o | — | 16 |
 | [walking-direction-along-carriageway.yml](behavior/walking-direction-along-carriageway.yml) | behavior | Which way a pedestrian faces when walking along the carriageway | 13 | 18v / 19i / 1o | 1v / 3i / 0o | 114 |
 | [active-work-zone.yml](context/active-work-zone.yml) | context | Active road work zone | 9 | 17v / 11i / 2o | 2v / 0i / 0o | 97 |
@@ -92,7 +92,7 @@ Sorted by: kind, then alphabetically.
 | [yield-sign.yml](control-device/yield-sign.yml) | control-device | Yield sign | 4 | 4v / 3i / 0o | — | 28 |
 | [zig-zag-controlled-area-marking.yml](control-device/zig-zag-controlled-area-marking.yml) | control-device | Zig-zag controlled-area marking | 10 | 11v / 10i / 1o | — | 73 |
 | [all-way-stop-control.yml](control-scheme/all-way-stop-control.yml) | control-scheme | All-way stop control | 8 | 24v / 17i / 3o | — | 100 |
-| [automated-speed-enforcement.yml](control-scheme/automated-speed-enforcement.yml) | control-scheme | Automated speed enforcement | 9 | 23v / 15i / 1o | 1v / 0i / 0o | 109 |
+| [automated-speed-enforcement.yml](control-scheme/automated-speed-enforcement.yml) | control-scheme | Automated speed enforcement | 10 | 25v / 15i / 1o | 1v / 0i / 0o | 118 |
 | [average-speed-enforcement.yml](control-scheme/average-speed-enforcement.yml) | control-scheme | Average speed enforcement | 9 | 23v / 9i / 2o | 2v / 3i / 0o | 102 |
 | [contraflow-cycling.yml](control-scheme/contraflow-cycling.yml) | control-scheme | Contraflow cycling on a one-way street | 12 | 33v / 9i / 1o | 1v / 1i / 0o | 130 |
 | [cordon-congestion-charge.yml](control-scheme/cordon-congestion-charge.yml) | control-scheme | Cordon congestion charge | 6 | 16v / 13i / 3o | 0v / 1i / 0o | 90 |
