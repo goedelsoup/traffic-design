@@ -54,7 +54,18 @@ description: |
   [De Pauw et al. 2015](../../catalog/de-pauw-2015-flemish-motorway-speed-cameras-section-control.md)
   Figures 1–3. So a spot camera moves speed choice only near itself, and section control
   along its length and, on that road, beyond it. [inference]
-  Whether a school-zone camera on a city street behaves the same way is [open].
+  At a school-zone camera on a city street, part of that has been measured. At seven fixed
+  cameras on arterials beside four Seattle elementary schools, with a 20 mph limit in school
+  travel hours, mean speed over the camera's loops fell 1.12 mph (0.60–1.64) once citations
+  began, against a five-week warning period. [verified] It fell about 1.1 mph in the first
+  year and by 0.07 mph, an interval spanning zero, in the second, while violations stayed
+  about halved. [verified] Source:
+  [Quistberg et al. 2019](../../catalog/quistberg-2019-seattle-school-zone-speed-cameras.md)
+  Tables 2–3. The reference already had the cameras, signs and warning letters, and no
+  speeds were taken before them. [verified] So a school-zone camera trims the mean at itself by
+  about a mile an hour, less than the Flemish 4 km/h, and the fall in the mean may not last
+  while the fall in fast drivers does. [inference] Speed away from a school-zone camera on a
+  city street is still [open].
   At a corner, speed choice shows up as the speed of the turn across the crosswalk. [inference]
   Speed choice rests partly on perceived speed, and what the eye sees can bias it. In a
   simulator, drivers holding a target speed drove 70.9 km/h in dense [fog](../context/fog.yml)
@@ -117,6 +128,8 @@ links:
     relationship: related-to
     claim_tag: inference
   - target: ../../catalog/de-pauw-2015-flemish-motorway-speed-cameras-section-control.md
+    relationship: cites
+  - target: ../../catalog/quistberg-2019-seattle-school-zone-speed-cameras.md
     relationship: cites
   - target: ../control-scheme/automated-speed-enforcement.yml
     relationship: related-to
