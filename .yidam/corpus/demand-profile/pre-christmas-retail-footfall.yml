@@ -40,7 +40,27 @@ description: |
   for the quieter part of the year. [inference] At 4,620 an hour, about 77 people a minute
   passed one sensor, both directions together. [inference] Whether that crowds the mall's
   footway to a lower level of service depends on its width, which these counts do not give,
-  so it is [open]. So is whether other cities show the same rise. [open]
+  so it is [open].
+  **In a British city, Leeds.** On Leeds' central shopping streets, at up to 16 counters over
+  16 seasons from 2008 to 2025, weekdays from 9 to 23 December carried 1.256 (1.227–1.287)
+  times the walkers of 14 October to 24 November, and Saturdays 1.106 (1.067–1.148).
+  [verified] Source:
+  [Leeds counts before Christmas](../../catalog/leeds-city-centre-footfall-2008-2025-pre-christmas.md),
+  whose test used the mall's windows and was set before running. Sundays rose 1.314.
+  [verified] So the season lifts a British shopping street too, by about a quarter on
+  weekdays, a little over half the mall's rise. [inference] Saturdays rose by only a tenth,
+  where in the mall they rose most. [inference] The rise was 1.36–1.56 on weekdays in
+  2008–2011 and 1.03–1.24 in 2021–2025. [verified] So it has shrunk, but the counters changed
+  between those years, so how much is habit is [open]. Leeds also had a surge on the Friday
+  after the fourth Thursday of November. From 2014 it ran 1.330 times the median ordinary
+  Friday, beat every one at 47 of 76 counter-years, and ran 1.265 times the Fridays either
+  side. [verified] That met the rule set before running. In 2011 and 2012 the same Friday ran
+  0.89–0.90 times its neighbours. [verified] So the late-November surge seen once in Melbourne
+  recurs each year in Leeds, and appeared there around 2013. [inference] Boxing Day differs.
+  In Leeds it carried 0.38–0.84 of an ordinary Saturday in every year, with no peak hour to
+  match. [verified] So the mall's busiest hour after Christmas is not a general rule. A design
+  in Britain should take the weeks before Christmas, and the late-November Friday, as the busy
+  period, not the days after. [inference]
   Other Melbourne sensors in 2025 show that the rise belongs to the shopping street, not the
   city centre. Over the same windows, Chinatown on Little Bourke Street rose 15% on weekdays,
   1.15 (0.98–1.34), and 11% on Saturdays. King Street in the business district stayed flat,
@@ -87,6 +107,10 @@ links:
   - target: ../../catalog/melbourne-pedestrian-counting-system-bourke-street-mall-christmas-2024.md
     relationship: cites
   - target: ../../catalog/melbourne-pedestrian-counting-system-bourke-street-mall-south-2025.md
+    relationship: cites
+  - target: ../jurisdiction/england.yml
+    relationship: related-to
+  - target: ../../catalog/leeds-city-centre-footfall-2008-2025-pre-christmas.md
     relationship: cites
   - target: ../demand-profile.ont.yml
     relationship: instance-of
