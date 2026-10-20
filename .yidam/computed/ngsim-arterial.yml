@@ -71,6 +71,13 @@ method:
     through or turning by the movement, before a line when further; unmatched stops after
     the car's last crossing are past that line, by its movement. The red-stop profile is
     refitted over the stops at a line going through, and over the rest.
+    Signal cycle: one length for all six lines, the one in 90-110 s (steps of 0.05 s) at
+    which the queue heads' move-off times, on the two periods' shared clock, have the
+    greatest mean resultant length; each line's onset is its heads' circular mean phase,
+    and its band their 10th to 90th percentile deviation from it. A free stop at a line
+    going through, in lanes 1-5, is on the onset when its move-off, against its line's
+    onset with its own move-off left out, lies in the band; the red-stop profile is
+    refitted over those.
 signals:
   - node: model/intelligent-driver-model
     ngsim_arterial_segments: 2015
@@ -114,6 +121,9 @@ signals:
     ngsim_arterial_red_stop_b_best_a_held: 1.5
     ngsim_arterial_free_stops_at_line_through: 37
     ngsim_arterial_red_stop_at_line_b_best: 2.0
+    ngsim_arterial_free_stops_on_green_onset: 23
+    ngsim_arterial_free_stops_off_green_onset: 9
+    ngsim_arterial_red_stop_on_onset_b_best: 2.0
   - node: finding/idm-reaction-time-arterial-fit
     ngsim_arterial_delay_rmse_0_4_m: 4.81
     ngsim_arterial_delay_rmse_0_8_m: 5.16
@@ -149,6 +159,11 @@ signals:
     ngsim_arterial_wave_between_queue_share: 0.66
     ngsim_arterial_wave_through_car_between_sd_kmh: 4.7
     ngsim_arterial_wave_approach_eta2: 0.062
+  - node: finding/lankershim-signal-cycle
+    ngsim_arterial_cycle_heads: 332
+    ngsim_arterial_cycle_s: 100.5
+    ngsim_arterial_cycle_strength: 0.854
+    ngsim_arterial_cycle_other_lengths_max_strength: 0.17
 pooled:
   - start: [33.333, 1.6, 2.0, 0.73, 1.67]
     v0: 19.743
@@ -478,6 +493,55 @@ free_road:
       - {b: 3.0, rmse_m: 2.328, v0: 40.0, a: 0.887, sqrt_ab: 1.631}
       - {b: 4.0, rmse_m: 2.553, v0: 26.514, a: 0.708, sqrt_ab: 1.682}
       - {b: 6.0, rmse_m: 2.928, v0: 18.746, a: 0.627, sqrt_ab: 1.939}
+signal_cycle:
+  heads: 332
+  length_s: 100.5
+  strength: 0.854
+  other_lengths:
+    - {length_s: 60, strength: 0.146}
+    - {length_s: 70, strength: 0.156}
+    - {length_s: 80, strength: 0.17}
+    - {length_s: 90, strength: 0.135}
+    - {length_s: 100, strength: 0.843}
+    - {length_s: 110, strength: 0.148}
+    - {length_s: 120, strength: 0.112}
+    - {length_s: 130, strength: 0.123}
+    - {length_s: 140, strength: 0.09}
+    - {length_s: 150, strength: 0.109}
+  periods:
+    - {period: 1118935679900, heads: 156, length_s: 100.3, strength: 0.85}
+    - {period: 1118936699900, heads: 176, length_s: 100.05, strength: 0.886}
+  lines:
+    - {direction: 2, intersection: 2, heads: 106, onset_s: 82.0, band_s: [-3.0, 5.5]}
+    - {direction: 2, intersection: 3, heads: 16, onset_s: 37.9, band_s: [-12.1, 7.3]}
+    - {direction: 2, intersection: 4, heads: 55, onset_s: 52.5, band_s: [-13.9, 16.6]}
+    - {direction: 4, intersection: 1, heads: 61, onset_s: 40.0, band_s: [-8.6, 6.3]}
+    - {direction: 4, intersection: 2, heads: 64, onset_s: 65.7, band_s: [-8.9, 11.6]}
+    - {direction: 4, intersection: 3, heads: 30, onset_s: 40.9, band_s: [-14.1, 7.3]}
+  free_stops_at_line_through:
+    - group: on_onset
+      stops: 23
+      stood_s_p50: 23.7
+      stood_s: [5.3, 7.3, 9.9, 15.4, 15.6, 16.3, 19.9, 20.4, 21.6, 22.1, 22.6, 23.7, 24.3, 24.5, 25.4, 26.1, 26.9, 28.6, 29.6, 30.0, 36.3, 49.6, 51.2]
+    - group: off_onset
+      stops: 9
+      stood_s_p50: 3.4
+      stood_s: [0.1, 0.4, 1.5, 2.1, 3.4, 10.6, 17.8, 21.5, 30.8]
+      under_4s: 5
+    - group: other_lane
+      stops: 5
+      stood_s_p50: 55.0
+      stood_s: [13.9, 32.1, 55.0, 70.3, 71.9]
+  red_stop_profile_on_onset:
+    stops: 23
+    profile:
+      - {b: 0.5, rmse_m: 3.622, v0: 40.0, a: 6.0, sqrt_ab: 1.732}
+      - {b: 1.0, rmse_m: 2.641, v0: 40.0, a: 3.474, sqrt_ab: 1.864}
+      - {b: 1.5, rmse_m: 2.254, v0: 40.0, a: 1.895, sqrt_ab: 1.686}
+      - {b: 2.0, rmse_m: 2.081, v0: 40.0, a: 1.172, sqrt_ab: 1.531}
+      - {b: 3.0, rmse_m: 2.264, v0: 22.222, a: 0.712, sqrt_ab: 1.461}
+      - {b: 4.0, rmse_m: 2.536, v0: 17.201, a: 0.672, sqrt_ab: 1.64}
+      - {b: 6.0, rmse_m: 2.916, v0: 14.891, a: 0.64, sqrt_ab: 1.959}
 queue_discharge:
   lines_m:
     - {direction: 2, intersection: 2, along_m: 105.2}

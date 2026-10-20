@@ -1,0 +1,47 @@
+class: finding
+label: On a signalized Los Angeles arterial in 2005, the queues' heads moved off on one cycle of about 100 s at every intersection, so a stop can be read against its line's green without the signal timing
+description: |
+  **The cycle.** The 332 Lankershim queues read by
+  [the queue discharge rules](lankershim-queue-discharge.yml) each have a head, the one car
+  whose moving off is set by the signal and not by a car ahead. [inference] On the two
+  periods' shared clock, the heads' move-off times line up best at a cycle of 100.5 s, with a
+  mean resultant length of 0.854 over the six entry lines. At 60, 70, 80, 90 and 110–150 s it
+  is at most 0.17. [verified] Source: the signal_cycle block of
+  `.yidam/computed/ngsim-arterial.yml`, from
+  [the NGSIM Lankershim trajectories](../../catalog/ngsim-lankershim-2005-trajectories.md); the
+  method is in [the decision record](../../decisions/ngsim-arterial-free-stop-cycle.yml).
+  Each period alone gives 100.3 s over 156 heads and 100.05 s over 176. [verified] So the six
+  approaches, northbound and southbound across all four intersections, ran one cycle of
+  about 100 s through the half hour, as signals coordinated along an arterial do.
+  [inference] It lies inside the 60–150 s range the HCM quick estimate is bounded by, in
+  [fixed-time signal control](../control-scheme/fixed-time-signal-control.yml). [inference]
+  **Each line's green.** At each line the heads' move-offs fall around one phase of the
+  cycle, the line's green onset. Their 10th to 90th percentile deviation from it spans 8.5 s
+  northbound into intersection 2 (−3.0 to +5.5 s), where 106 queues stood, and 15–31 s at the
+  other five lines. [verified] A spread is both the drivers and any variation in when the
+  green came. [inference] Whether these signals were fixed-time or actuated within a common
+  cycle is [open]: the data hold no phases, and a head's own start delay and distance from
+  the line spread its move-off too.
+  **What it reads.** A car standing at a line with no one ahead waited out a red when it moved
+  off as that line's heads do, and a car that moved off far from the onset stopped for
+  something else. [inference] Read so, 23 of the 32 such stops in lanes 1–5 were red-light
+  waits; see [first in line on Lankershim](idm-red-light-start-stop.yml). [verified]
+properties:
+  method: naturalistic
+  effect_value: 100.5
+  effect_unit: s, the common cycle at which 332 Lankershim queue heads' move-off times line up best (mean resultant length 0.854, against at most 0.17 at 60–150 s in steps of 10 s; 100.3 and 100.05 s in each period alone)
+  conditions: |
+    Lankershim Boulevard, Universal City, Los Angeles, 16 June 2005, 8:30–9:00 a.m.; queue heads
+    that stood at least 3 s within 10 m of one of the six entry lines with road in view behind
+    them, northbound into intersections 2–4 and southbound into 1–3, lanes 1–5. [verified]
+    Positions are smoothed over ±0.5 s; a head moves off on reaching 0.5 m/s. The cycle is
+    searched over 90–110 s in steps of 0.05 s. No signal phases or timing plans are in the
+    data. [verified]
+  standing: inference
+links:
+  - target: ../../catalog/ngsim-lankershim-2005-trajectories.md
+    relationship: cites
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../finding.ont.yml
+    relationship: instance-of
