@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "traffic-design",
-  "corpus_commit": "d9594356cd7fd896e5158e2e98e444754ed4a5da",
+  "corpus_commit": "d247ce8c0216591332a13dfb89111f0a3fb61130",
   "produced_by": {
     "kind": "capability",
     "name": "traffic-design/.yidam/capabilities/engine-pack.py",
@@ -335,6 +335,53 @@
                 "node": "parameter/floor-field-cellular-automaton-time-step.yml",
                 "span": "value: 0.3",
                 "tier_span": "automaton](../model/floor-field-cellular-automaton.yml): 0.3 s. [verified]"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "model/gazis-herman-maradudin-dilemma-zone.yml",
+      "label": "Gazis–Herman–Maradudin dilemma zone model",
+      "fidelity": [
+        "macro"
+      ],
+      "formulation": {
+        "node": "model/gazis-herman-maradudin-dilemma-zone.yml",
+        "span": "Minimum stopping distance x_c = v·δ + v² / (2a) (eq. 4). Maximum distance from which the",
+        "tier_span": "τ ≥ δ + v/(2a) + (w + L)/v (eq. 9). [verified]"
+      },
+      "parameter_sets": [
+        {
+          "id": "nchrp-731-first-to-stop",
+          "label": "NCHRP 731's means for the first driver per lane to stop after yellow onset",
+          "context": "Over 80 signalized approaches in five US states, through vehicles at 15 mph or more with no queue. Only drivers who chose to stop were measured, so the set says how a driver who stops brakes, not where drivers choose between stopping and going; the finding reads it as biased toward drivers comfortable with stopping [inference]. Whether drivers' choices follow the model's x_0 and x_c is [open] in the model node. Means only: the finding states no distribution, and the two inputs are negatively correlated, so independent draws from the stated spreads would make drivers at both extremes more common than they were.",
+          "parameters": [
+            {
+              "name": "perception_reaction_time",
+              "symbol": "δ",
+              "value": 1.0,
+              "unit": "s",
+              "tier": "verified",
+              "source": {
+                "node": "finding/nchrp-731-brake-response-deceleration.yml",
+                "span": "first vehicle to stop after yellow onset had a mean brake-response time of 1.00 s",
+                "tier_span": "[verified] Source: [NCHRP Report 731](../../catalog/nchrp-731.md).",
+                "note": "Brake response from yellow onset, read as the model's δ by the model node (\"That validates δ = 1 s and a ≈ 3 m/s² as central values\", [inference]). SD 0.37 s; 15th to 85th percentile 0.68 to 1.33 s; n 2,422."
+              }
+            },
+            {
+              "name": "deceleration",
+              "symbol": "a",
+              "value": 3.07,
+              "unit": "m/s^2",
+              "tier": "verified",
+              "source": {
+                "node": "finding/nchrp-731-brake-response-deceleration.yml",
+                "span": "10.08 ft/s² (3.07 m/s²; SD 2.83; 15th to 85th percentile 7.32 to 12.89 ft/s²; n 2,458).",
+                "tier_span": "[verified] Source: [NCHRP Report 731](../../catalog/nchrp-731.md).",
+                "note": "The mean deceleration of drivers who stopped, as the finding states it in m/s². The SD and percentiles are stated in ft/s² only and are not converted here: SD 2.83, 15th to 85th percentile 7.32 to 12.89 ft/s². Drivers who decelerated harder took longer to brake."
               }
             }
           ]
@@ -902,6 +949,62 @@
                 "node": "parameter/intend-wait-cross-pedestrian-model-wt-const.yml",
                 "span": "value: 1",
                 "tier_span": "model](../model/intend-wait-cross-pedestrian-model.yml): 1 s/s. [verified]"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "model/mobil-lane-changing.yml",
+      "label": "MOBIL lane-changing model",
+      "fidelity": [
+        "micro"
+      ],
+      "formulation": {
+        "node": "model/mobil-lane-changing.yml",
+        "span": "A vehicle c considers the adjacent lane, with n its new follower there and o its old",
+        "tier_span": "model; a tilde marks the value after the prospective change. [verified]"
+      },
+      "parameter_sets": [
+        {
+          "id": "kesting-treiber-helbing-2007",
+          "label": "kesting-treiber-helbing-2007-mobil",
+          "parameters": [
+            {
+              "name": "b_safe",
+              "symbol": "b_safe",
+              "value": 4,
+              "unit": "m/s^2",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/mobil-lane-changing-b-safe.yml",
+                "span": "value: 4",
+                "tier_span": "model](../model/mobil-lane-changing.yml): 4 m/s². [verified]"
+              }
+            },
+            {
+              "name": "delta_a_bias",
+              "symbol": "Δa_bias",
+              "value": 0.3,
+              "unit": "m/s^2",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/mobil-lane-changing-delta-a-bias.yml",
+                "span": "value: 0.3",
+                "tier_span": "model](../model/mobil-lane-changing.yml): 0.3 m/s². [verified]"
+              }
+            },
+            {
+              "name": "delta_a_th",
+              "symbol": "Δa_th",
+              "value": 0.1,
+              "unit": "m/s^2",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/mobil-lane-changing-delta-a-th.yml",
+                "span": "value: 0.1",
+                "tier_span": "model](../model/mobil-lane-changing.yml): 0.1 m/s². [verified]"
               }
             }
           ]
@@ -2085,6 +2188,95 @@
       ]
     },
     {
+      "id": "lankershim-queue-discharge",
+      "kind": "signal-queue-discharge",
+      "parameters": [
+        {
+          "name": "first_position",
+          "value": 4,
+          "unit": "1",
+          "tier": "verified",
+          "source": {
+            "node": "finding/lankershim-queue-discharge.yml",
+            "span": "From the fourth position on, 318 headways in 106 queues have a mean of",
+            "tier_span": "1,640–1,790. [verified]",
+            "note": "Headways are timed rear to rear at the line, as Agent and Crabtree timed rear wheels over the stop bar. The line is where traffic first enters the intersection's zone, not the painted stop bar; heads stood a median 4.0 m before it [inference]. Positions in the data are smoothed over ±0.5 s."
+          }
+        },
+        {
+          "name": "min_through_cars",
+          "value": 4,
+          "unit": "veh",
+          "tier": "verified",
+          "source": {
+            "node": "finding/lankershim-queue-discharge.yml",
+            "span": "106 hold a run of at least four through cars from the head",
+            "tier_span": "58 of them\n  northbound into the second intersection. [verified]",
+            "note": "A queue counts only with at least four through cars from its head, so that a fourth position exists."
+          }
+        },
+        {
+          "name": "head_standing_time",
+          "value": 3,
+          "unit": "s",
+          "tier": "verified",
+          "source": {
+            "node": "finding/lankershim-queue-discharge.yml",
+            "span": "A queue's head\n  stood at least 3 s within 10 m of the line",
+            "tier_span": "58 of them\n  northbound into the second intersection. [verified]",
+            "note": "A queue begins with a head standing at least 3 s within 10 m of the line, through a red or a blocked junction."
+          }
+        },
+        {
+          "name": "head_distance",
+          "value": 10,
+          "unit": "m",
+          "tier": "verified",
+          "source": {
+            "node": "finding/lankershim-queue-discharge.yml",
+            "span": "A queue's head\n  stood at least 3 s within 10 m of the line",
+            "tier_span": "58 of them\n  northbound into the second intersection. [verified]",
+            "note": "A queue begins with a head standing at least 3 s within 10 m of the line, through a red or a blocked junction."
+          }
+        },
+        {
+          "name": "move_off_within",
+          "value": 5,
+          "unit": "s",
+          "tier": "verified",
+          "source": {
+            "node": "finding/lankershim-queue-discharge.yml",
+            "span": "moved off within 5 s of the car ahead",
+            "tier_span": "58 of them\n  northbound into the second intersection. [verified]",
+            "note": "A car behind the head counts while it stood in the same lane before the head moved off and moved off within 5 s of the car ahead."
+          }
+        },
+        {
+          "name": "held_past_line_window",
+          "value": 10,
+          "unit": "s",
+          "tier": "verified",
+          "source": {
+            "node": "finding/lankershim-queue-discharge.yml",
+            "span": "A car\n  that stops within 10 s past the line is dropped, and so are the cars behind it.",
+            "tier_span": "58 of them\n  northbound into the second intersection. [verified]",
+            "note": "A car held up past the line is dropped with every car behind it, so the measure is discharge into a road that let the counted cars through; the downstream road is not otherwise conditioned on. The traffic was \"primarily congested\". No signal phases are in the data, so the scenario has no green onset to start from: the measure runs from the head's moving off."
+          }
+        },
+        {
+          "name": "standing_speed",
+          "value": 0.5,
+          "unit": "m/s",
+          "tier": "verified",
+          "source": {
+            "node": "finding/lankershim-queue-discharge.yml",
+            "span": "a car stands below 0.5 m/s.",
+            "tier_span": "only, in each queue's leading run of through cars. [verified]"
+          }
+        }
+      ]
+    },
+    {
       "id": "seyfried-bottleneck-widths",
       "kind": "level-bottleneck-widths",
       "parameters": [
@@ -2617,6 +2809,39 @@
           "span": "The 1.9 recorded here is the slope of the line labelled \"1.9 b\" in the paper's Figure 9.",
           "tier_span": "The text does not call it a fit. [verified]",
           "note": "Expected to fail against weidmann-1993, and recorded as a result: mechanism/egress-width-bottleneck.yml reads Weidmann's free-walking peak (about 1.23) as a placid crowd's and Seyfried's 1.6–1.9 as a purposeful laboratory crowd's, so that a specific flow chooses an arrival condition more than a door [inference]. Which condition a design should assume is open there. No set in the corpus models the purposeful crowd."
+        }
+      }
+    },
+    {
+      "id": "lankershim-discharge-headway",
+      "finding": "finding/lankershim-queue-discharge.yml",
+      "kind": "empirical",
+      "model": "model/intelligent-driver-model.yml",
+      "parameter_sets": [
+        "lankershim-2005-pooled-fit"
+      ],
+      "scenario": "lankershim-queue-discharge",
+      "measure": "mean_discharge_headway",
+      "target": {
+        "value": 2.09,
+        "stated": "2.09",
+        "band": [
+          2.01,
+          2.19
+        ],
+        "unit": "s",
+        "tier": "verified",
+        "source": {
+          "node": "finding/lankershim-queue-discharge.yml",
+          "span": "From the fourth position on, 318 headways in 106 queues have a mean of",
+          "tier_span": "1,640–1,790. [verified]",
+          "note": "The mean rear-to-rear headway of queued through cars from the fourth position on, about 1,720 cars per lane per hour of green. The same street, morning and half-hour the set was fitted to, so the fixture tests the set against its own street; the finding reads the rate as prevailing, not a base [inference], and it is not a saturation flow for other streets."
+        },
+        "band_source": {
+          "node": "finding/lankershim-queue-discharge.yml",
+          "span": "with a 95% bootstrap interval over\n  queues of 2.01–2.19 s",
+          "tier_span": "1,640–1,790. [verified]",
+          "note": "The interval is over queues, for the street's mean, not a spread of single headways."
         }
       }
     }
