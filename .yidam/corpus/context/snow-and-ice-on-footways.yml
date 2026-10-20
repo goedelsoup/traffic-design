@@ -27,6 +27,17 @@ description: |
   whose primary test was set before running. So snow cuts walking by about a twentieth, far
   less than cycling. The surface does not keep people at home, and nearly everyone who would
   have walked still walks over it. [inference] On weekdays the ratio was 0.945. [verified]
+  **In a British city, Leeds.** On Leeds' central shopping streets in November–March
+  2008–2026, the 253 days with at least 1 cm of ERA5 snow lying at 07:00 carried 0.949
+  (0.927–0.971) of the walkers of comparable days with none. [verified] Source:
+  [Leeds counts on snow days](../../catalog/leeds-city-centre-footfall-2008-2026-snow-days.md),
+  whose test repeated Zürich's and was set before running. At 5 cm or more it was 0.920, after
+  fresh snowfall 0.908, and against cold days without snow 0.955. [verified] On dry days only
+  it was 0.980 (0.944–1.012). [verified] So a British city less used to snow walks over it
+  about as Zürich does, a fall of about a twentieth. [inference] In Leeds much of the fall
+  comes on days when snow is falling, not only lying. [inference] The snow measure is a
+  reanalysis grid cell, not a station. [verified] It may keep snow lying after the streets
+  clear, which would pull the ratio towards 1. [inference]
   If commuting on foot in Finland falls by a similar share, the slip ratios above are 3.4–5.9
   per walker rather than 3.2–5.5. So nearly all of the Finnish excess is risk, not a change in
   exposure. [inference] That carries a Swiss walking ratio to Finnish cities with more snow.
@@ -63,6 +74,8 @@ links:
   - target: ../../catalog/ruuhela-2025.md
     relationship: cites
   - target: ../../catalog/zurich-pedestrian-counts-2015-2025-snow-days.md
+    relationship: cites
+  - target: ../../catalog/leeds-city-centre-footfall-2008-2026-snow-days.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
