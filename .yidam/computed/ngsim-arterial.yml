@@ -559,12 +559,13 @@ queue_discharge:
     - {direction: 4, intersection: 3, along_m: -339.3}
   crossings: 4757
   queues: 332
-  - {direction: 2, intersection: 2, queues: 106, through_runs_of_4_or_more: 58}
-  - {direction: 2, intersection: 3, queues: 16, through_runs_of_4_or_more: 1}
-  - {direction: 2, intersection: 4, queues: 55, through_runs_of_4_or_more: 12}
-  - {direction: 4, intersection: 1, queues: 61, through_runs_of_4_or_more: 14}
-  - {direction: 4, intersection: 2, queues: 64, through_runs_of_4_or_more: 19}
-  - {direction: 4, intersection: 3, queues: 30, through_runs_of_4_or_more: 2}
+  by_approach:
+    - {direction: 2, intersection: 2, queues: 106, through_runs_of_4_or_more: 58}
+    - {direction: 2, intersection: 3, queues: 16, through_runs_of_4_or_more: 1}
+    - {direction: 2, intersection: 4, queues: 55, through_runs_of_4_or_more: 12}
+    - {direction: 4, intersection: 1, queues: 61, through_runs_of_4_or_more: 14}
+    - {direction: 4, intersection: 2, queues: 64, through_runs_of_4_or_more: 19}
+    - {direction: 4, intersection: 3, queues: 30, through_runs_of_4_or_more: 2}
   head_stand_m_p50: 3.97
   by_position:
     - {position: 2, headways: 213, mean_s: 2.68, median_s: 2.23, p10_s: 1.66, p90_s: 3.41}
