@@ -51,6 +51,23 @@ description: |
   delay down by pushing the queue onto surface streets is [open]: the paper has no arterial
   data. [verified] Source: p. 17.
 
+  **Walking on a planned rail strike.** Britain's national rail strikes of 2022–2023 were
+  announced in advance, ran on single days, and left about a fifth of trains running and the
+  buses on. [verified] Source:
+  [Leeds counts on rail strike days](../../catalog/leeds-city-centre-footfall-2022-2023-rail-strike-days.md),
+  Defects. On the 16 strike days, Leeds' central shopping streets carried 0.895 (0.856–0.932)
+  times the walkers of the same weekday one and two weeks either side. [verified] Source: the
+  same entry, whose test was set before running. Weekdays ran 0.869 and Saturdays 0.924. In
+  07:00–09:59 the ratio was 0.865, and on the day after a strike 0.992. [verified] So a rail
+  stoppage removes about a tenth of a city centre's walkers, most of them in the morning, and
+  walking is back to normal the next day. [inference] Whether the missing walkers stayed away
+  or reached the centre another way and walked less is not in the counts. [open] The strikes in June to
+  October ran 0.942 and those in December and January 0.861. Leaving out the days with snow
+  lying did not change the winter figure. [verified] Why the winter strikes cut more, whether
+  because they came in runs or because of the season, is not in the counts. [open]
+  For a design, footways and crossings near a station should not be sized from counts taken
+  on a strike day. [inference]
+
   **Limits.** One city, one strike, freeways only. [verified] The author writes that the
   magnitudes "are thus unlikely to generalize to other U.S. urban areas". [verified] Source:
   p. 25. The paper read is the working paper; the journal version was not read. [verified]
@@ -84,5 +101,9 @@ links:
     claim_tag: inference
   - target: ../../catalog/anderson-2013-los-angeles-transit-strike-congestion.md
     relationship: cites
+  - target: ../../catalog/leeds-city-centre-footfall-2022-2023-rail-strike-days.md
+    relationship: cites
+  - target: ../jurisdiction/england.yml
+    relationship: related-to
   - target: ../context.ont.yml
     relationship: instance-of

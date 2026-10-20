@@ -63,7 +63,7 @@ Sorted by: kind, then alphabetically.
 | [oil-or-diesel-on-carriageway.yml](context/oil-or-diesel-on-carriageway.yml) | context | Oil or diesel on the carriageway | 10 | 19v / 28i / 2o | 0v / 2i / 0o | 100 |
 | [pandemic-movement-restriction.yml](context/pandemic-movement-restriction.yml) | context | Pandemic movement restriction | 3 | 2v / 4i / 2o | — | 30 |
 | [precipitation.yml](context/precipitation.yml) | context | Precipitation (rain and snow) | 7 | 3v / 6i / 0o | 0v / 4i / 0o | 48 |
-| [public-transport-service-stoppage.yml](context/public-transport-service-stoppage.yml) | context | Public transport service stoppage (strike or shutdown) | 9 | 17v / 9i / 2o | 2v / 5i / 0o | 88 |
+| [public-transport-service-stoppage.yml](context/public-transport-service-stoppage.yml) | context | Public transport service stoppage (strike or shutdown) | 11 | 21v / 11i / 4o | 2v / 5i / 0o | 109 |
 | [ramadan-fasting-month.yml](context/ramadan-fasting-month.yml) | context | Ramadan fasting month | 7 | 14v / 10i / 2o | 0v / 2i / 0o | 70 |
 | [snow-and-ice-on-footways.yml](context/snow-and-ice-on-footways.yml) | context | Snow and ice on footways | 7 | 17v / 9i / 3o | 1v / 0i / 0o | 81 |
 | [traffic-signal-outage.yml](context/traffic-signal-outage.yml) | context | Traffic signal outage | 11 | 16v / 15i / 2o | 0v / 2i / 0o | 95 |
