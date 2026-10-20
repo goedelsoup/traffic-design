@@ -261,7 +261,7 @@ Sorted by: kind, then alphabetically.
 | [jacobsen-2003-safety-in-numbers.yml](finding/jacobsen-2003-safety-in-numbers.yml) | finding | Jacobsen 2003 — risk per walker or cyclist falls as walking and cycling increase | 3 | 3v / 1i / 0o | 0v / 0i / 1o | 26 |
 | [johansson-2007-social-force-trajectory-fit.yml](finding/johansson-2007-social-force-trajectory-fit.yml) | finding | Johansson et al. 2007 — social force parameters fitted to video trajectories are poorly identified | 5 | 9v / 3i / 0o | 0v / 1i / 0o | 48 |
 | [kraemer-benton-2015-wheelchair-pedestrian-mortality.yml](finding/kraemer-benton-2015-wheelchair-pedestrian-mortality.yml) | finding | US wheelchair users died in pedestrian crashes at about a third above the population rate, 2006–2012 | 4 | 10v / 4i / 0o | — | 44 |
-| [lankershim-queue-discharge.yml](finding/lankershim-queue-discharge.yml) | finding | On a signalized Los Angeles arterial in 2005, queued through cars left the stop line at Kentucky's pace, about 1,720 an hour of green, not at the 1,900 later US sites averaged | 6 | 12v / 6i / 0o | — | 68 |
+| [lankershim-queue-discharge.yml](finding/lankershim-queue-discharge.yml) | finding | On a signalized Los Angeles arterial in 2005, queued through cars left the stop line at Kentucky's pace, about 1,720 an hour of green, not at the 1,900 later US sites averaged | 7 | 13v / 8i / 0o | 0v / 1i / 0o | 76 |
 | [lankershim-queue-start-wave.yml](finding/lankershim-queue-start-wave.yml) | finding | On a signalized Los Angeles arterial in 2005, the start of motion ran back through queues at a median 24 km/h, varying from queue to queue, and the IDM fitted to the same drivers' following ran it at 30 km/h and discharged too fast | 7 | 9v / 10i / 0o | — | 91 |
 | [lankershim-signal-cycle.yml](finding/lankershim-signal-cycle.yml) | finding | On a signalized Los Angeles arterial in 2005, the queues' heads moved off on one cycle of about 100 s at every intersection, so a stop can be read against its line's green without the signal timing | 3 | 6v / 5i / 1o | — | 47 |
 | [lusk-2011-montreal-cycle-track-injury.yml](finding/lusk-2011-montreal-cycle-track-injury.yml) | finding | Lusk et al. 2011 — six two-way Montreal cycle tracks had 28% fewer injuries per cyclist than parallel streets, but the gain sat on the two tracks whose streets were safer anyway | 5 | 6v / 3i / 0o | 0v / 1i / 0o | 48 |
@@ -453,13 +453,13 @@ Sorted by: kind, then alphabetically.
 | [collision-free-speed-model.yml](model/collision-free-speed-model.yml) | model | Collision-free speed model | 7 | 13v / 6i / 1o | 0v / 1i / 0o | 66 |
 | [fastest-path-speed-radius.yml](model/fastest-path-speed-radius.yml) | model | Fastest-path speed–radius relation | 9 | 10v / 4i / 0o | 0v / 3i / 0o | 71 |
 | [floor-field-cellular-automaton.yml](model/floor-field-cellular-automaton.yml) | model | Floor-field cellular automaton | 10 | 17v / 8i / 1o | 0v / 2i / 0o | 89 |
-| [gazis-herman-maradudin-dilemma-zone.yml](model/gazis-herman-maradudin-dilemma-zone.yml) | model | Gazis–Herman–Maradudin dilemma zone model | 6 | 5v / 4i / 0o | 0v / 1i / 0o | 45 |
+| [gazis-herman-maradudin-dilemma-zone.yml](model/gazis-herman-maradudin-dilemma-zone.yml) | model | Gazis–Herman–Maradudin dilemma zone model | 6 | 5v / 5i / 1o | 0v / 1i / 0o | 48 |
 | [generalized-centrifugal-force-model.yml](model/generalized-centrifugal-force-model.yml) | model | Generalized centrifugal force model | 8 | 11v / 3i / 1o | 2v / 3i / 0o | 74 |
 | [hcm-2010-roundabout-entry-capacity.yml](model/hcm-2010-roundabout-entry-capacity.yml) | model | HCM 2010 roundabout entry capacity, delay and queue | 8 | 14v / 8i / 1o | — | 83 |
 | [hcm-pedestrian-critical-gap.yml](model/hcm-pedestrian-critical-gap.yml) | model | HCM pedestrian critical gap at an unsignalized crossing | 5 | 4v / 3i / 0o | 0v / 1i / 0o | 35 |
 | [intelligent-driver-model.yml](model/intelligent-driver-model.yml) | model | Intelligent Driver Model (IDM) | 20 | 36v / 13i / 0o | 0v / 7i / 0o | 185 |
 | [intend-wait-cross-pedestrian-model.yml](model/intend-wait-cross-pedestrian-model.yml) | model | Intend-Wait-Cross pedestrian crossing model | 8 | 15v / 5i / 1o | 5v / 1i / 0o | 80 |
-| [mobil-lane-changing.yml](model/mobil-lane-changing.yml) | model | MOBIL lane-changing model | 4 | 9v / 3i / 1o | 1v / 0i / 0o | 52 |
+| [mobil-lane-changing.yml](model/mobil-lane-changing.yml) | model | MOBIL lane-changing model | 4 | 15v / 3i / 1o | 1v / 0i / 0o | 59 |
 | [nist-tn-1839-stair-exit-flow-correlation.yml](model/nist-tn-1839-stair-exit-flow-correlation.yml) | model | NIST TN 1839 stair exit-flow correlation | 4 | 8v / 2i / 0o | 0v / 1i / 0o | 35 |
 | [optimal-velocity-model.yml](model/optimal-velocity-model.yml) | model | Optimal Velocity Model (OVM) | 8 | 22v / 10i / 1o | — | 80 |
 | [pedestrian-behavioral-heuristics-model.yml](model/pedestrian-behavioral-heuristics-model.yml) | model | Pedestrian behavioural heuristics model | 12 | 21v / 10i / 1o | 5v / 3i / 0o | 110 |
