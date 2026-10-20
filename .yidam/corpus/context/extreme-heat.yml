@@ -75,6 +75,21 @@ description: |
   Californian one, and the comparison is within the month rather than against the safest
   temperature. [verified] So this does not contradict the severity rise at Californian heat.
   It shows that a local extreme of British size does not produce one. [inference]
+  **How much British walking changes, in Leeds.** On Leeds' central shopping streets in
+  May–September 2008–2026, the 63 days at or above the 99th percentile of daily maximum,
+  25.8 °C on the ERA5 grid, carried 0.972 (0.947–0.996) of the walkers of ordinary days of the
+  same month, counter and day type. [verified] Source:
+  [Leeds counts on hot days](../../catalog/leeds-city-centre-footfall-2008-2026-hot-days.md),
+  whose test was set before running. Against dry days only it was 0.932 (0.896–0.968), and
+  with strata by week 0.986 (0.952–1.019). [verified] Below 30 °C walking barely changed. On
+  the two hottest days of July 2022, at 32.4 and 36.5 °C, it fell to 0.756 and 0.702.
+  [verified] Walkers moved out of 11:00–16:59, whose share fell to 0.962, into the evening.
+  [verified] So a British hot day thins walking by a few percent, as in Zürich. [inference]
+  If that holds across Britain, the 1.07 struck pedestrians per area-day is about 1.10 per
+  walker, and the 1.10 killed or seriously injured about 1.13. [inference] That is a modest
+  rise in risk per walker, which the steady severity odds do not show. [inference] The Leeds
+  counters stand on shopping streets only, so how residential and commuter walking changes
+  on British hot days is [open].
   Heat also costs some walkers more than others. In one physiological model, the reserve an
   older walker with impaired mobility has against heat is 0.5 met, against 2.1 for a young
   adult. [verified] Source:
@@ -106,6 +121,8 @@ links:
   - target: ../../catalog/zurich-pedestrian-counts-2015-2025-hot-days.md
     relationship: cites
   - target: ../../catalog/melbourne-pedestrian-counting-system-hot-days.md
+    relationship: cites
+  - target: ../../catalog/leeds-city-centre-footfall-2008-2026-hot-days.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
