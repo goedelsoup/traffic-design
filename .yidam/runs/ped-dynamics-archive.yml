@@ -5,10 +5,10 @@ verb: extract
 run:
 - python3
 - .yidam/capabilities/ped-dynamics-archive.py
-input_state: 34ef166fbe824053037bcb7e23e12b31f292f93cde6dcec53b6dfa9ae773daa8
+input_state: ca846259cc9b2ba11b304008d1cb49a5fe33fab4af9e821237273d947b9326a5
 input:
-  commit: fbcc7dd17ac51246640754d663814d4bbd8d0c24
-  manifest_sha256: 05cefa50f0428da2c069b7f58c789dbcaf5b5cdedae0ff265e98c745adad9975
+  commit: 896362cdf596229c1453b9b273084ec9bebcc6e0
+  manifest_sha256: 73a9581ba829b5cc11bc0d05cd455703d24c0f72862c6eaa4fe6dbb1128d44ae
   config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
   reads:
   - .yidam/capabilities/ped-dynamics-archive.py
