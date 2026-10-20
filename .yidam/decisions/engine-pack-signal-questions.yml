@@ -1,0 +1,96 @@
+id: engine-pack-signal-questions
+summary: The engine pack exports the Gazis–Herman–Maradudin model with NCHRP 731's means as a set for drivers who stop, exports MOBIL once its formulation is tagged, adds a Lankershim queue-discharge fixture for the set fitted to the same street, and lists every model it leaves out
+context: |
+  city-engine put three questions to the pack from its first signalized street, read at
+  d9594356 and 12d9a3bc. Its own figures are evidence about the engine, not about streets or
+  drivers, and none is used below as evidence for a claim.
+  - **The stop-or-go decision.** model/gazis-herman-maradudin-dilemma-zone gives x_c and x_0
+    at [verified] and has no parameter nodes. finding/nchrp-731-brake-response-deceleration
+    gives a mean brake response of 1.00 s and a mean deceleration of 10.08 ft/s² (3.07 m/s²),
+    with SDs and 15th–85th percentiles, the deceleration's in ft/s² only. The two are
+    negatively correlated. Only drivers who chose to stop were measured. The model was in
+    neither the pack nor the omissions list, and neither were
+    hcm-2010-roundabout-entry-capacity and nist-tn-1839-stair-exit-flow-correlation. The
+    generator listed only models that had a parameter set, so a model whose parameters were
+    all left out, or that had none, went unlisted. The capability's docstring promises every
+    model left out.
+  - **MOBIL.** Its formulation lines carried no tag, so the generator left the model out. The
+    preprint (author-hosted, revision of 15 November 2006) was read again against each line:
+    Eq. 2 safety and Eq. 3 symmetric incentive (pp. 5–6), the passing rule Eq. 5 and the
+    asymmetric incentives Eqs. 6–7 (pp. 7–8), and Table 1 (p. 10). The politeness p is a
+    swept parameter with no value. Whether real drivers' p is near 0, near 1 or spread across
+    the range is [open] in the model node.
+  - **Queue discharge.** finding/lankershim-queue-discharge, standing [inference], gives a mean
+    headway of 2.09 s (95% interval over queues 2.01–2.19 s) from the fourth position on.
+    Those are 318 headways in 106 queues, read on the street, morning and half-hour that the
+    pack's lankershim-2005-pooled-fit set was fitted to. Its rules are stated: a head standing,
+    cars that move off together, cars held past the line dropped. The finding calls it a
+    prevailing rate, not a base. model/webster-optimum-cycle-length exports its two constants
+    and takes lost time L and saturation flow through Y.
+decision: |
+  - **Every model is listed.** The generator now walks every model node. A model with no set
+    is omitted with one of two reasons: all its parameter nodes were omitted (the roundabout
+    and stair models, for units), or no parameter node is a parameter-of it and none is
+    curated.
+  - **GHM is exported, with a curated set of means: `nchrp-731-first-to-stop`.** δ is
+    1.00 s and a is 3.07 m/s², at [verified]. Each is a point value. The SD and percentiles go
+    in the notes as stated, the deceleration's in ft/s². No distribution is exported. The
+    finding states none, and independent draws would break the correlation it reports. The
+    set's context says it describes drivers who stop.
+  - **The stoppers-only bias does not rule the set out of computing a stopping distance. It
+    rules it out as evidence for the choice.** The values say how a driver who stops brakes.
+    They do not say where drivers choose to stop or go. The model node now says so at
+    [inference], and records whether drivers' choices follow x_0 and x_c as [open]. No fixture
+    for stop-or-go is exported, since no node holds a measured choice to test against. The
+    model's family is analytical-procedure, so the pack gives its fidelity as macro. The node
+    is not re-classed to suit a per-vehicle tier.
+  - **MOBIL is tagged and exported, without p.** The formulation now carries [verified] on
+    each line it was checked against, with page references. It adds Eqs. 5–7 explicitly and
+    Table 1's note that the values depend on the longitudinal model. b_safe, Δa_th and Δa_bias
+    export as the generated set. p stays out: the authors swept it from 0 to 1 and the node
+    gives it no value, so the omissions list carries it, and the real value is still [open].
+    No value is invented for it, and no uniform draw stands in for a sweep.
+  - **A Lankershim discharge fixture, for the Lankershim set only: `lankershim-discharge-headway`.**
+    It is empirical, at [verified], with value 2.09 s and band 2.01–2.19 s. It pairs with
+    `lankershim-2005-pooled-fit` on a new scenario, `lankershim-queue-discharge`, of kind
+    `signal-queue-discharge`, which the engine does not yet run. The scenario carries the
+    queue rules as parameters, each quoted from the finding: from the fourth position, at
+    least four through cars, head standing 3 s within 10 m, moved off within 5 s of the car
+    ahead, a car stopping within 10 s past the line dropped with those behind, standing below
+    0.5 m/s. The notes say three things. Timing is rear to rear at the start of the
+    intersection zone, not the painted bar. The downstream road is conditioned on only through
+    the dropping rule. With no signal phases in the data, the measure starts from the head
+    moving off, not from green.
+  - **One street is a narrow base, and the fixture says so.** The set was fitted to that
+    street alone, so a test on the same street is the test it can take. The fixture's note
+    calls the rate prevailing and not a saturation flow for other streets.
+  - **Webster gets no exportable lost time or saturation flow.** No parameter node holds
+    either one. Both are inputs per site, not constants of the model. The 12 s in the model
+    node's worked example is an assumption at [inference]. The corpus's saturation flows are
+    findings for named places and methods: Lankershim's prevailing 1,720, Kentucky's base
+    1,650, NCHRP 599's 1,894, the HCM's 1,900. A scenario may cite them as inputs. Lost time
+    cannot be read from Lankershim at all, since the data have no signal phases. The discharge
+    finding now says so.
+rationale: |
+  - **The omissions list is a contract.** An absent model reads as an unread one. A reader of
+    the pack cannot tell "left out for units" from "never considered" unless every model is
+    named, as the docstring promised.
+  - **A set for what was measured.** The corpus's measured δ and a are central values from
+    drivers who stopped. Exporting them, with that stated, gives the engine the only measured
+    braking the corpus holds. Withholding them would leave the engine with nothing measured,
+    and it would choose a value anyway. Calling them a stop-or-go calibration would claim what
+    the finding says it cannot show.
+  - **Means, not draws.** A normal fitted to a stated SD is a distribution no node gives. Two
+    independent draws would put more drivers at both extremes than the finding reports. The
+    model node computed the cost of that combination, about 1.4 s more travel.
+  - **Tagging is reading, not fitting.** The MOBIL lines were untagged because nobody had set
+    them against the source line by line. They now have been, and the tags follow that
+    reading. The node is not edited to pass the generator. p is left out because the corpus
+    does not know it.
+  - **A fixture the set can fail on its own ground.** The set fitted gaps in following. The
+    discharge headway is a different quantity from the same cars, timed by stated rules, so
+    the set can fail it. Its band is the street's own sampling interval. If the set fails, the
+    corpus learns that this street's following fit does not carry to its discharge. If it
+    passes, the corpus learns nothing about other streets, and the note says that.
+</content>
+</invoke>
