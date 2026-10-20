@@ -1,0 +1,9 @@
+format_version: 1
+phase: melbourne-heat-walking-volume
+type: Investigation
+input:
+  commit: 7cd0e74adf104107ec569803e45e11747e3f1fca
+  manifest_sha256: 73a9581ba829b5cc11bc0d05cd455703d24c0f72862c6eaa4fe6dbb1128d44ae
+  config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
+  kuten: inquiry
+  kuten_revision: 2

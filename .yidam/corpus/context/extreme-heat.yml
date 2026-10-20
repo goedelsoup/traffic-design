@@ -37,9 +37,22 @@ description: |
   into the morning and late evening. [verified] So in a temperate city extreme heat thins
   walking by about a twentieth to a tenth over the day. [inference] At midday it falls
   further, to about 0.86 of an ordinary midday, so daily totals understate how much heat
-  moves walking within the day. [inference] Zürich's extreme is far milder than California's, so how
-  much walking falls at Californian heat, and therefore each walker's risk there, is still
-  [open].
+  moves walking within the day. [inference]
+  **In a hot city, Melbourne.** Zürich's extreme is far milder than California's. Melbourne's
+  is not: at the city's pedestrian sensors in 2024–2026, the 12 days at or above the 99th
+  percentile of a 30-year climatology of daily maximum, 36.4 °C on the ERA5 grid at the CBD,
+  reached 36.8–43.4 °C and carried 0.781 (0.699–0.845) of the walkers of ordinary days of the
+  same month, sensor and day type. [verified] Source:
+  [Melbourne counts on hot days](../../catalog/melbourne-pedestrian-counting-system-hot-days.md),
+  whose test was set before running. Against dry days only it was 0.771 (0.660–0.853), and
+  with strata by week 0.753 (0.667–0.879). Below 35 °C walking barely changed; at 40 °C and
+  above it was 0.658 (0.617–0.685). [verified] As in Zürich, walkers moved out of
+  11:00–16:59, whose share of the day fell to 0.905, into the morning and evening.
+  [verified] So walking does not fall steadily with heat. It holds through warm days and
+  drops sharply near 40 °C, by about a third. [inference] If heat of Californian size thins
+  walking by about a fifth there too, a per-day rise in struck walkers on those days is about
+  a quarter larger per walker (1 / 0.78 ≈ 1.28). [inference] Whether Californian walkers stay
+  away as central Melbourne's do, in cities that walk less and drive more, is still [open].
   **Severity in Britain.** If heat made each struck pedestrian worse hurt, the share killed
   or seriously injured would rise, and that share does not depend on how many people walk.
   [inference] On days at or above each area's 99th percentile of daily maximum temperature in
@@ -91,6 +104,8 @@ links:
   - target: ../../catalog/dft-stats19-2005-2025-extreme-heat-merra2.md
     relationship: cites
   - target: ../../catalog/zurich-pedestrian-counts-2015-2025-hot-days.md
+    relationship: cites
+  - target: ../../catalog/melbourne-pedestrian-counting-system-hot-days.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
