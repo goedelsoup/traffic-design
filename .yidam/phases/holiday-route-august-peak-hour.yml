@@ -1,0 +1,9 @@
+format_version: 1
+phase: holiday-route-august-peak-hour
+type: Investigation
+input:
+  commit: 2bc02be95d34985d68838fbcc93716dc65050bcf
+  manifest_sha256: 39a2d7a819a89720c8cc6c987b5299e45e76f1d4da0987491dc2a19efd3139db
+  config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
+  kuten: inquiry
+  kuten_revision: 2
