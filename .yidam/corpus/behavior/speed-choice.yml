@@ -2,9 +2,45 @@ class: behavior
 label: Driver speed choice
 description: |
   The speed a driver adopts where the road and traffic leave the choice free. [inference]
-  Speed choice responds more to how the road looks and feels — its width, enclosure,
-  curvature and deflection — than to the posted limit, which is the premise of
-  self-explaining street design. [inference] How much each cue contributes is [open].
+  Self-explaining street design rests on the premise that speed choice responds more to how
+  the road looks and feels, through its width, enclosure, curvature and deflection, than to
+  the posted limit. [inference] The evidence read supports the "feels" half of that premise
+  better than the "looks" half. [inference]
+  **What each cue has been shown to do.**
+  - *The limit alone.* A cut in the signed limit on unchanged streets lowered mean speed by
+    1.34 mph (95% CI 0.95–1.72) in Edinburgh, from 23.63 mph. [verified] Source:
+    [Nightingale et al. 2021](../../catalog/nightingale-2021-edinburgh-20mph.md) Table 3. In
+    Wales, a cut from 30 to 20 mph lowered the weighted mean on 38 main roads from 28.5 to
+    25.1 mph. [verified] Source:
+    [TfW speed monitoring](../../catalog/tfw-20mph-speed-monitoring-2023-2025.md) Table 1.
+    So a 10 mph cut in the limit brought about 1.3–3.4 mph, a seventh to a third of the cut.
+    [inference]
+  - *Width seen but not felt.* Narrowing a lane with colour only, on a 50 km/h collector, gave
+    no significant change. [verified] Source:
+    [Hadayeghi et al. 2006](../../catalog/hadayeghi-2006-coloured-slurry-lane-narrowing.md).
+    On 19 US arterials, lanes of 9.5 ft and 11.8 ft on the same road carried 41.8 and
+    41.7 mph. [verified] Source: [NCHRP 783](../../catalog/nchrp-783.md) Table 51.
+  - *Width felt.* Narrowing bounded by rumble strips cut the 85th percentile by 4.5 mph
+    (95% CI 3.9–5.1) on rural stop approaches. [verified] Source:
+    [FHWA-HRT-08-063](../../catalog/fhwa-hrt-08-063.md) Table 3.
+  - *Deflection.* In Portland, 85th percentile speeds were about 21 mph at a hump and 25–26 mph
+    100 ft either side. [verified] Source: [Ewing 1999](../../catalog/ewing-1999.md). That
+    effect fades with distance; see
+    [speed recovery between devices](../mechanism/speed-recovery-between-devices.yml).
+    [inference]
+  - *Across sites.* At 78 US tangent sites, the 85th percentile ran 7.675 + 0.980 times the
+    posted limit, with an adjusted R² of 0.901. No road variable was significant at 5%, and
+    none entered a stepwise model at 20%. [verified] Source:
+    [NCHRP 504](../../catalog/nchrp-504.md) Tables 14–15. The authors warn that limits are set
+    from the 85th percentile, so "posted speed limit can be a surrogate for several factors
+    associated with the roadway". [verified] Source: the same entry. The fit therefore shows
+    how well limits track speeds, not what a sign does to them. [inference] At 30 mph sites,
+    on-street parking went with 7.6 mph lower speeds, but with t = −0.99 on 15 sites.
+    [verified] Source: Table 18.
+  The cues that cost the driver something to ignore, a jolt, rumble or vibration, move speed
+  by 4–5 mph, at least as much as a 10 mph cut in the limit does, but only near the device. Paint and
+  colour move it by nothing measurable. [inference] No study read sets the cues against each
+  other on the same streets, so how much each contributes in a given design is still [open].
   Enforcement can move speed choice where the street itself does not. After New York City
   switched on a school-zone speed camera, its violations of more than 10 mph over the limit
   fell 26.5% from the first month to the second and were 47.7% below "baseline" by the fifth.
@@ -53,6 +89,23 @@ links:
     relationship: cites
   - target: ../../catalog/masinick-2014-rubbernecking-urban-freeway.md
     relationship: cites
+  - target: ../../catalog/nightingale-2021-edinburgh-20mph.md
+    relationship: cites
+  - target: ../../catalog/tfw-20mph-speed-monitoring-2023-2025.md
+    relationship: cites
+  - target: ../../catalog/hadayeghi-2006-coloured-slurry-lane-narrowing.md
+    relationship: cites
+  - target: ../../catalog/nchrp-783.md
+    relationship: cites
+  - target: ../../catalog/fhwa-hrt-08-063.md
+    relationship: cites
+  - target: ../../catalog/ewing-1999.md
+    relationship: cites
+  - target: ../../catalog/nchrp-504.md
+    relationship: cites
+  - target: ../mechanism/speed-recovery-between-devices.yml
+    relationship: related-to
+    claim_tag: inference
   - target: ../flow-phenomenon/opposite-direction-rubbernecking-slowdown.yml
     relationship: related-to
     claim_tag: inference
