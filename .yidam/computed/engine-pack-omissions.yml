@@ -1,6 +1,6 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: d247ce8c0216591332a13dfb89111f0a3fb61130
+input_commit: 64d798d77f6f764214693f26c7e1dd2c385a6d5d
 exported:
   models: 18
   parameter_sets: 26
@@ -148,3 +148,7 @@ omitted_fixtures:
     reason: "the slowest car takes one figure in each of the ring's two end states (0 and 2.1–2.2 km/h), and a fixture cannot name the state a draw ends in; a band joining them would admit unsettled figures no settled draw gives"
   - fixture: idm-ring-22-speed-sd
     reason: "the spread across cars takes one figure in each of the ring's two end states (6.7 and 3.7 km/h), and a fixture cannot name the state a draw ends in; a band joining them would admit unsettled figures no settled draw gives"
+  - fixture: mobil-onramp-peak-rate-p0
+    reason: "the peak lane-changing rate at p = 0, about 1100 per hour and kilometre of both lanes on the 5–6 km section (band 1050–1150), is stated in 1/(h km), and the scenario's inflows of 100–1800 per hour and lane and 500 per hour on the ramp in veh/h; the schema has neither unit, and stated values are not converted. Decided in .yidam/decisions/engine-pack-mobil-fixture.yml"
+  - fixture: mobil-onramp-peak-rate-p1
+    reason: "the peak lane-changing rate at p = 1, about 600 per hour and kilometre of both lanes on the 5–6 km section (band 550–650), is stated in 1/(h km), and the scenario's inflows of 100–1800 per hour and lane and 500 per hour on the ramp in veh/h; the schema has neither unit, and stated values are not converted. Decided in .yidam/decisions/engine-pack-mobil-fixture.yml"
