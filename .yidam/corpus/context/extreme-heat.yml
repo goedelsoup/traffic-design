@@ -82,7 +82,15 @@ description: |
   [verified] Checks run afterwards on daily mean temperature, and on ERA5 for a third of the
   areas, gave the same picture. [verified] So in Britain a hot day brings more struck walkers
   and many more struck cyclists, but no clear shift in how badly they are hurt. [inference]
-  The rise in cyclist casualties most likely reflects more cycling in warm, dry weather.
+  English count points carried 1.178 (1.115–1.258) times the cycles on weekdays at or above
+  their area's 95th percentile of daily maximum as on days below its 90th, and 1.150
+  (1.025–1.281) at the 99th. Motor traffic was unchanged at 1.007. Against dry days only, the
+  cycle rise was 1.057 (1.006–1.113). [verified] Source:
+  [DfT counts on hot days](../../catalog/dft-raw-counts-2015-2025-cycling-on-hot-days.md),
+  whose test was set before running. So about half of the 1.30 rise in cyclist casualties is
+  more cycling, which leaves roughly 1.13 per cyclist counted. The counts hold weekday daytime
+  on roads only, so leisure riding on hot weekends is not in them, and the remainder may be
+  exposure they miss. [inference] Most of the rise in cycling comes from hot days being dry.
   [inference] In Zürich cycling rose 1.153 (1.090–1.224) on hot days but 1.010
   (0.965–1.059) against dry days only, so its rise there came from hot days being dry, not
   from heat. [verified] Source: Zürich counts on hot days. That supports reading the British
@@ -132,6 +140,8 @@ links:
   - target: ../../catalog/tomasi-2023-direct-sun-exposure-pedestrians.md
     relationship: cites
   - target: ../../catalog/dft-stats19-2005-2025-extreme-heat-merra2.md
+    relationship: cites
+  - target: ../../catalog/dft-raw-counts-2015-2025-cycling-on-hot-days.md
     relationship: cites
   - target: ../../catalog/zurich-pedestrian-counts-2015-2025-hot-days.md
     relationship: cites
