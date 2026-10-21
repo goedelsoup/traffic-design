@@ -1189,7 +1189,7 @@ def main():
     queued_length = quantile([c["length_cm"] / 100 for q in qs for c in q["cars"] if c["class"] == 2], 0.5)
     released = [(name, p, released_queue(p, queued_length))
                 for name, p in (("lankershim_pooled", best), ("table_i", TABLE_I), ("ring_refit", RING_REFIT))]
-    held = [(h, released_queue(best, queued_length, h)) for h in RELEASE_HOLDS]
+    held_queues = [(h, released_queue(best, queued_length, h)) for h in RELEASE_HOLDS]
     cycle = signal_cycle(qs)
     onsets = {id(e): onset_reading(places[id(e)], cycle) for e in at_line}
     on_onset = [e for e in at_line if onsets[id(e)]["group"] == "on_onset"]
@@ -1579,7 +1579,7 @@ def main():
         lines.append(f"      move_off_p50_s: {r(out_['move_off_p50'], 3)}")
         lines.append(f"      line_speed_p50_ms: {r(out_['line_speed_p50'], 2)}")
     lines.append("  released_queue_held:")
-    for h, out_ in held:
+    for h, out_ in held_queues:
         lines.append(f"    - set: lankershim_pooled")
         lines.append(f"      hold_s: {h}")
         lines.append(f"      wave_kmh: {r(out_['wave'] * 3.6, 1)}")
