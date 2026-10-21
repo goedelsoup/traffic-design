@@ -67,7 +67,7 @@ Sorted by: kind, then alphabetically.
 | [ramadan-fasting-month.yml](context/ramadan-fasting-month.yml) | context | Ramadan fasting month | 7 | 14v / 10i / 2o | 0v / 2i / 0o | 70 |
 | [snow-and-ice-on-footways.yml](context/snow-and-ice-on-footways.yml) | context | Snow and ice on footways | 7 | 17v / 9i / 3o | 1v / 0i / 0o | 81 |
 | [traffic-signal-outage.yml](context/traffic-signal-outage.yml) | context | Traffic signal outage | 11 | 16v / 15i / 2o | 0v / 2i / 0o | 95 |
-| [wet-surface.yml](context/wet-surface.yml) | context | Wet riding surface | 5 | 11v / 5i / 3o | — | 54 |
+| [wet-surface.yml](context/wet-surface.yml) | context | Wet riding surface | 6 | 16v / 7i / 2o | — | 68 |
 | [accessible-pedestrian-signal.yml](control-device/accessible-pedestrian-signal.yml) | control-device | Accessible pedestrian signal | 7 | 28v / 7i / 1o | 0v / 1i / 0o | 109 |
 | [advanced-stop-line-for-two-wheelers.yml](control-device/advanced-stop-line-for-two-wheelers.yml) | control-device | Advanced stop line for motorized two-wheelers | 6 | 8v / 6i / 3o | 0v / 1i / 0o | 57 |
 | [belisha-beacon.yml](control-device/belisha-beacon.yml) | control-device | Belisha beacon (flashing yellow globe at a Zebra crossing) | 7 | 8v / 8i / 1o | 0v / 1i / 0o | 58 |
