@@ -1,0 +1,73 @@
+id: engine-pack-discharge-measures
+summary: The Lankershim discharge scenario gains a crossing-speed fixture and four position-headway fixtures, each banded by a bootstrap over queues; every Lankershim fixture says the set's v0 is untested, since no speed limit is held; and the start-wave finding no longer puts the fast discharge on the late start, which a held start reproduces without closing the gap
+context: |
+  city-engine asked four questions about `lankershim-discharge-headway`, read at d247ce8c. On
+  `lankershim-2005-pooled-fit` the engine discharges at 1.718 s from the fourth position, against
+  2.09 s and 2.01–2.19 s. Its own runs are evidence about the engine, not about streets or
+  drivers, and none is used below.
+  - **Two figures had no committed source.** The finding's crossing speed of 9.5 m/s and its
+    position means were tagged [verified]. The means were in the queue_discharge block, but the
+    speed was in no computed file, and no position had an interval. ngsim-arterial now gives
+    both. The speed is 9.53 m/s over 318 crossings, with an interval of 9.31–9.77 m/s over
+    queues. The position intervals for 2–5 are 2.37–3.12, 2.08–2.93, 2.05–2.40 and
+    1.94–2.26 s.
+  - **No speed limit.** The data's metadata states none, per finding/idm-urban-arterial-fit. No
+    catalog entry or node holds one from elsewhere. Los Angeles's speed-zone schedule is today's,
+    not 2005's, and was not read.
+  - **The released queue's move-off.** The start-wave finding gave "0.7–0.84 s". Those are the
+    first four delays, 0.68, 0.79, 0.83 and 0.84 s. The wave is computed from the mean delay
+    from the third car on, which is 0.876 s.
+  - **A held start.** ngsim-arterial now releases the pooled queue with each car held 0.4, 0.8
+    or 1.2 s after the car ahead reached 0.5 m/s. At 0.8 s the median move-off is 1.06 s and the
+    wave 25.2 km/h, against the street's 1.05 s and 24.2 km/h. The discharge from the fourth
+    position is still 1.696 s. At 1.2 s it is 1.886 s, with move-off at 1.38 s and the wave at
+    19.3 km/h. With no hold, the released cars cross the line from the fourth position at a
+    median 12.8 m/s. The ring refit's cross at 9.4 m/s, the street's speed, and discharge at
+    1.49 s.
+decision: |
+  - **Five fixtures added beside `lankershim-discharge-headway`.** Each is empirical, on the
+    same set and the same `lankershim-queue-discharge` scenario, and quoted from
+    finding/lankershim-queue-discharge:
+    - `lankershim-discharge-line-speed`: the median front-crossing speed of through cars from
+      the fourth position on. The value is 9.53 m/s, stated "9.5", with a band of 9.31–9.77 m/s.
+    - `lankershim-discharge-headway-position-2` to `-5`: the mean rear-to-rear headway at each
+      position, with the bands above.
+    - Each band is a 95% bootstrap over queues for the street's figure, not a spread of single
+      cars, and the band_source says so. No position from the sixth on is exported. Each holds
+      under 50 headways, and the sixth to eighth are no longer shorter in order (1.96, 1.85,
+      2.07 s).
+  - **The speed note says what the line is.** It is the start of the intersection's zone,
+    smoothed over ±0.5 s, and cars that stop within 10 s past it are dropped. Traffic beyond
+    the line is "primarily congested". A scenario whose exit is clear tests the speed against
+    a street whose cars may have been slowed by the next queue. The speed fixture can show
+    that mismatch. It cannot rule out such slowing as the cause.
+  - **Every Lankershim fixture says v0 is untested.** The corpus holds no speed limit for the
+    street, and the set's v0 of 19.99 m/s is a fit value that the fit finding calls loosely
+    pinned. The IDM node gives v0 to the street's limit at [inference]. So a failure of these
+    fixtures may be the set's v0 or a, not the model, and the note says so. No v0 is set
+    for the street and no new set is made.
+  - **The start-wave finding is revised.** Two corrections:
+    - The released queue's move-off is 0.68–0.84 s over the first four cars and 0.88 s on
+      average, the figure the wave is read from. These drivers moved off about 0.17 s per car
+      later than the model, not 0.2–0.4 s.
+    - The finding no longer says the fast discharge is where the reaction time shows. In the
+      calculator, a held start that matches the street's move-off brings the wave near the
+      street's, and it leaves the discharge at 1.70 s. So the late start accounts for the
+      slower wave and for under a tenth of the gap in the discharge, at [inference].
+    - The finding does not move the gap onto crossing speed. The pooled fit's cars cross at
+      12.8 m/s against the street's 9.5 m/s. But the ring refit's cross at 9.4 m/s and
+      discharge faster still, so crossing speed alone does not give the street's discharge.
+      What does is [open]: the set's v0 and a, or the road beyond the line.
+    - The IDM node's matching sentence is revised the same way.
+rationale: |
+  - **A mean alone does not tell the accounts apart.** The start-up shape and the crossing
+    speed are separate verified claims about the same queues, so each can be a fixture of its
+    own. Banded by the same bootstrap as the mean, they test the street's figures and not the
+    spread of single cars.
+  - **Saying "untested" is not choosing a value.** With no limit held, giving v0 a value would
+    be invention. Leaving the fixture silent would let a failure read as the model's.
+  - **The calculator, not the engine, revises the finding.** The engine's figures prompted the
+    check. The revision rests on ngsim-arterial's own released queue, rerun with a hold, which
+    agrees with the engine's.
+  - **Positions from the sixth on are thin.** Exporting them would add three fixtures with
+    bands wider than the start-up they describe.
