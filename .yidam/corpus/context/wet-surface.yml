@@ -32,8 +32,16 @@ description: |
   [inference] Mean flow was also about 2% lower in rain, while queues were more frequent.
   [verified] So part of the fall is lower capacity, though a flow percentile is not a queue
   discharge rate. [inference] "Wet" here is inferred from recent rain at an airport, not
-  observed on the road. [verified] What the split is at a measured queue discharge is still
-  [open]. See [precipitation](precipitation.yml).
+  observed on the road. [verified] At the same sites, the mean flow while a queue lasted after
+  breakdown was 0.973 (0.945–0.985) of dry in rain and 1.001 (0.974–1.045) on a wet road
+  without rain, at the 11 sites with enough events. [verified] Source:
+  [WebTRIS queue flow in rain](../../catalog/national-highways-webtris-2016-2025-motorway-queue-discharge-in-rain.md),
+  whose test was set before running. With looser thresholds, at 20 sites, rain gave 0.976
+  (0.948–1.019). [verified] Source: the same entry, a check added after the result. So the
+  flow out of a motorway queue falls by a few per cent in rain, and no fall on the wet road
+  alone is shown. [inference] The data are too few to split so small a loss, and whether the
+  wet surface lowers queue discharge at all is still [open]. See
+  [precipitation](precipitation.yml).
   In British injury collisions, 2021–2025, 11.0% of vehicles on a wet or damp surface skidded,
   against 5.7% on a dry one. [verified] Source:
   [STATS19 flooded surface](../../catalog/dft-stats19-2021-2025-flooded-surface.md). One vehicle
@@ -54,6 +62,8 @@ description: |
 properties:
   context_kind: surface-condition
 links:
+  - target: ../../catalog/national-highways-webtris-2016-2025-motorway-queue-discharge-in-rain.md
+    relationship: cites
   - target: ../../catalog/national-highways-webtris-2016-2025-motorway-flow-in-rain-and-on-a-wet-road.md
     relationship: cites
   - target: ../../catalog/bhuiyan-2023-atrf.md
