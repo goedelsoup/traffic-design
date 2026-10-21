@@ -132,7 +132,7 @@ Sorted by: kind, then alphabetically.
 | [transit-hub-commuter-footfall.yml](demand-profile/transit-hub-commuter-footfall.yml) | demand-profile | Pedestrian footfall outside a city rail terminal on a weekday morning | 8 | 7v / 21i / 3o | 0v / 1i / 0o | 98 |
 | [weekday-am-peak.yml](demand-profile/weekday-am-peak.yml) | demand-profile | Weekday morning peak hour | 3 | 4v / 3i / 0o | — | 28 |
 | [weekday-evening-zebra-crossing-cyclists.yml](demand-profile/weekday-evening-zebra-crossing-cyclists.yml) | demand-profile | Weekday late-afternoon cyclists and pedestrians at a German zebra crossing | 5 | 6v / 7i / 2o | — | 45 |
-| [weekday-pm-peak.yml](demand-profile/weekday-pm-peak.yml) | demand-profile | Weekday evening peak hour | 8 | 6v / 8i / 1o | 0v / 1i / 0o | 60 |
+| [weekday-pm-peak.yml](demand-profile/weekday-pm-peak.yml) | demand-profile | Weekday evening peak hour | 9 | 7v / 9i / 1o | 0v / 1i / 0o | 74 |
 | [weekday-school-run.yml](demand-profile/weekday-school-run.yml) | demand-profile | Weekday school run | 8 | 14v / 9i / 4o | — | 77 |
 | [weekend-late-night-footfall.yml](demand-profile/weekend-late-night-footfall.yml) | demand-profile | Weekend late-night footfall | 9 | 11v / 20i / 2o | 0v / 1i / 0o | 87 |
 | [weekend-small-hours-traffic.yml](demand-profile/weekend-small-hours-traffic.yml) | demand-profile | Weekend small-hours motor traffic | 8 | 12v / 16i / 1o | 0v / 5i / 0o | 83 |
