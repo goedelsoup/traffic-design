@@ -57,7 +57,7 @@ Sorted by: kind, then alphabetically.
 | [extreme-heat.yml](context/extreme-heat.yml) | context | Extreme heat | 12 | 32v / 19i / 2o | 0v / 4i / 0o | 145 |
 | [flooded-carriageway.yml](context/flooded-carriageway.yml) | context | Flooded carriageway | 6 | 15v / 10i / 2o | 0v / 4i / 0o | 62 |
 | [fog.yml](context/fog.yml) | context | Fog | 8 | 21v / 22i / 2o | 1v / 1i / 0o | 110 |
-| [high-winds.yml](context/high-winds.yml) | context | High winds | 11 | 23v / 17i / 2o | 1v / 2i / 0o | 116 |
+| [high-winds.yml](context/high-winds.yml) | context | High winds | 12 | 25v / 18i / 2o | 1v / 2i / 0o | 132 |
 | [low-sun-glare.yml](context/low-sun-glare.yml) | context | Low-sun glare | 6 | 23v / 18i / 2o | 0v / 2i / 0o | 92 |
 | [mass-public-event.yml](context/mass-public-event.yml) | context | Mass public event | 4 | 14v / 7i / 1o | 0v / 1i / 0o | 65 |
 | [oil-or-diesel-on-carriageway.yml](context/oil-or-diesel-on-carriageway.yml) | context | Oil or diesel on the carriageway | 10 | 19v / 28i / 2o | 0v / 2i / 0o | 100 |
