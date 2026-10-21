@@ -35,12 +35,26 @@ description: |
   hour of day". So school term lifts the morning car hour by about a fifth but the 15:00 car
   hour, against 17:00, by under 2%: the school run's trip-start peak barely registers as
   vehicles passing, at network level. [inference] The sheet pools all roads and all days of
-  the week, so an intersection next to a school may still peak at 15:00. [open]
+  the week, which hides roads next to schools. On English minor roads counted in term time,
+  2015–2019 and 2022–2025, the 15:00 car hour carried 0.971 (0.953–0.990) of the 17:00 hour
+  within 150 m of a primary school, and 0.773 where no school lay within 750 m. On major roads
+  the two were 0.862 and 0.788. Set against points 300–750 m from a primary school with as
+  many schools within 2 km, the 15:00 hour beside the school was 1.07–1.19 times as large on
+  minor roads and 1.02–1.06 on major roads. On minor roads, 54.5% of single-day counts beside
+  a school had more cars at 15:00 than at 17:00. [verified] Source:
+  [DfT raw counts beside primary schools](../../catalog/dft-raw-counts-2015-2025-cars-beside-primary-schools.md),
+  whose test was set before running and whose density split came after it. So a minor street
+  beside a primary school carries about as many cars at 15:00 as at 17:00, and on about half of
+  term days it carries more. A main road beside a school still peaks at 17:00. [inference]
+  Within the 15:00 hour the school's peak quarter hour, and how it sets against an intersection's
+  own peak, is still [open]: the counts are by clock hour.
 properties:
   volume: 1800
   period: peak-hour
   arrival_pattern: platooned
 links:
+  - target: ../../catalog/dft-raw-counts-2015-2025-cars-beside-primary-schools.md
+    relationship: cites
   - target: ../road-user-type/driver.yml
     relationship: composed-of
   - target: ../road-user-type/pedestrian.yml
