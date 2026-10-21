@@ -1,0 +1,25 @@
+class: parameter
+label: Fambro 1977 turn headway H without a left-turn lane
+description: |
+  The turn headway H of the [Fambro permitted left-turn capacity
+  model](../model/fambro-1977-permitted-left-turn-capacity.yml) where the approach has no
+  left-turn lane: 2.6 s. [verified] Source:
+  [Fambro, Messer & Andersen 1977](../../catalog/fambro-1977-unprotected-left-turn-capacity.md)
+  p. 117. The 35 headways measured at three Texas sites without left-turn lanes averaged
+  2.62 s, with site means from 2.32 to 2.72 s. [verified] Source: p. 116. Five of those
+  headways came from one site, so the figure rests mostly on two. [inference]
+properties:
+  symbol: H
+  parameter_set: without left-turn lane
+  value: 2.6
+  unit: s
+  distribution: point
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/fambro-1977-permitted-left-turn-capacity.yml
+    relationship: parameter-of
+  - target: ../../catalog/fambro-1977-unprotected-left-turn-capacity.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

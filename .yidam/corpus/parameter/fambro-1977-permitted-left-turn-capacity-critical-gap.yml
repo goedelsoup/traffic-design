@@ -1,0 +1,25 @@
+class: parameter
+label: Fambro 1977 critical gap T0 for a permitted left turn
+description: |
+  The critical gap T0 of the [Fambro permitted left-turn capacity
+  model](../model/fambro-1977-permitted-left-turn-capacity.yml): 4.5 s. [verified] Source:
+  [Fambro, Messer & Andersen 1977](../../catalog/fambro-1977-unprotected-left-turn-capacity.md)
+  p. 116. It is the gap "for which an equal percentage of turning traffic will accept a
+  smaller gap as will reject a larger one", read off the accepted and rejected gaps at three
+  Texas intersections with left-turn lanes, and "selected as a reasonable value". [verified]
+  The paper uses it with and without a left-turn lane, so it belongs to both sets. [inference]
+  No count of drivers and no spread is given. [verified]
+properties:
+  symbol: T0
+  value: 4.5
+  unit: s
+  distribution: point
+  basis: chosen
+  standing: verified
+links:
+  - target: ../model/fambro-1977-permitted-left-turn-capacity.yml
+    relationship: parameter-of
+  - target: ../../catalog/fambro-1977-unprotected-left-turn-capacity.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
