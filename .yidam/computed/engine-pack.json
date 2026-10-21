@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "traffic-design",
-  "corpus_commit": "64d798d77f6f764214693f26c7e1dd2c385a6d5d",
+  "corpus_commit": "c5d4d6b3495ccf8f6723e97483f6be7ef0e2fa28",
   "produced_by": {
     "kind": "capability",
     "name": "traffic-design/.yidam/capabilities/engine-pack.py",
@@ -2835,13 +2835,178 @@
           "node": "finding/lankershim-queue-discharge.yml",
           "span": "From the fourth position on, 318 headways in 106 queues have a mean of",
           "tier_span": "1,640–1,790. [verified]",
-          "note": "The mean rear-to-rear headway of queued through cars from the fourth position on, about 1,720 cars per lane per hour of green. The same street, morning and half-hour the set was fitted to, so the fixture tests the set against its own street; the finding reads the rate as prevailing, not a base [inference], and it is not a saturation flow for other streets."
+          "note": "The mean rear-to-rear headway of queued through cars from the fourth position on, about 1,720 cars per lane per hour of green. The same street, morning and half-hour the set was fitted to, so the fixture tests the set against its own street; the finding reads the rate as prevailing, not a base [inference], and it is not a saturation flow for other streets. v0 is untested here: the data state no speed limit for the street, and the set's v0 of 19.99 m/s is a fit value the fit calls loosely pinned. A failure may be the set's v0 or a, not the model."
         },
         "band_source": {
           "node": "finding/lankershim-queue-discharge.yml",
           "span": "with a 95% bootstrap interval over\n  queues of 2.01–2.19 s",
           "tier_span": "1,640–1,790. [verified]",
           "note": "The interval is over queues, for the street's mean, not a spread of single headways."
+        }
+      }
+    },
+    {
+      "id": "lankershim-discharge-headway-position-2",
+      "finding": "finding/lankershim-queue-discharge.yml",
+      "kind": "empirical",
+      "model": "model/intelligent-driver-model.yml",
+      "parameter_sets": [
+        "lankershim-2005-pooled-fit"
+      ],
+      "scenario": "lankershim-queue-discharge",
+      "measure": "mean_headway_position_2",
+      "target": {
+        "value": 2.68,
+        "stated": "2.68",
+        "band": [
+          2.37,
+          3.12
+        ],
+        "unit": "s",
+        "tier": "verified",
+        "source": {
+          "node": "finding/lankershim-queue-discharge.yml",
+          "span": "mean headway is 2.68 s (213 queues)",
+          "tier_span": "1.85–2.07. [verified]",
+          "note": "The mean rear-to-rear headway of the second through car in a queue's leading run, timed as Agent and Crabtree timed rear wheels over the stop bar. v0 is untested here: the data state no speed limit for the street, and the set's v0 of 19.99 m/s is a fit value the fit calls loosely pinned. A failure may be the set's v0 or a, not the model."
+        },
+        "band_source": {
+          "node": "finding/lankershim-queue-discharge.yml",
+          "span": "2.37–3.12, 2.08–2.93, 2.05–2.40\n  and 1.94–2.26 s",
+          "tier_span": "1.94–2.26 s. [verified]",
+          "note": "The interval is over queues, for the street's mean at the position, not a spread of single headways."
+        }
+      }
+    },
+    {
+      "id": "lankershim-discharge-headway-position-3",
+      "finding": "finding/lankershim-queue-discharge.yml",
+      "kind": "empirical",
+      "model": "model/intelligent-driver-model.yml",
+      "parameter_sets": [
+        "lankershim-2005-pooled-fit"
+      ],
+      "scenario": "lankershim-queue-discharge",
+      "measure": "mean_headway_position_3",
+      "target": {
+        "value": 2.39,
+        "stated": "2.39",
+        "band": [
+          2.08,
+          2.93
+        ],
+        "unit": "s",
+        "tier": "verified",
+        "source": {
+          "node": "finding/lankershim-queue-discharge.yml",
+          "span": "the third's 2.39",
+          "tier_span": "1.85–2.07. [verified]",
+          "note": "The mean rear-to-rear headway of the third through car in a queue's leading run, timed as Agent and Crabtree timed rear wheels over the stop bar. v0 is untested here: the data state no speed limit for the street, and the set's v0 of 19.99 m/s is a fit value the fit calls loosely pinned. A failure may be the set's v0 or a, not the model."
+        },
+        "band_source": {
+          "node": "finding/lankershim-queue-discharge.yml",
+          "span": "2.37–3.12, 2.08–2.93, 2.05–2.40\n  and 1.94–2.26 s",
+          "tier_span": "1.94–2.26 s. [verified]",
+          "note": "The interval is over queues, for the street's mean at the position, not a spread of single headways."
+        }
+      }
+    },
+    {
+      "id": "lankershim-discharge-headway-position-4",
+      "finding": "finding/lankershim-queue-discharge.yml",
+      "kind": "empirical",
+      "model": "model/intelligent-driver-model.yml",
+      "parameter_sets": [
+        "lankershim-2005-pooled-fit"
+      ],
+      "scenario": "lankershim-queue-discharge",
+      "measure": "mean_headway_position_4",
+      "target": {
+        "value": 2.21,
+        "stated": "2.21",
+        "band": [
+          2.05,
+          2.4
+        ],
+        "unit": "s",
+        "tier": "verified",
+        "source": {
+          "node": "finding/lankershim-queue-discharge.yml",
+          "span": "fourth's 2.21",
+          "tier_span": "1.85–2.07. [verified]",
+          "note": "The mean rear-to-rear headway of the fourth through car in a queue's leading run, timed as Agent and Crabtree timed rear wheels over the stop bar. v0 is untested here: the data state no speed limit for the street, and the set's v0 of 19.99 m/s is a fit value the fit calls loosely pinned. A failure may be the set's v0 or a, not the model."
+        },
+        "band_source": {
+          "node": "finding/lankershim-queue-discharge.yml",
+          "span": "2.37–3.12, 2.08–2.93, 2.05–2.40\n  and 1.94–2.26 s",
+          "tier_span": "1.94–2.26 s. [verified]",
+          "note": "The interval is over queues, for the street's mean at the position, not a spread of single headways."
+        }
+      }
+    },
+    {
+      "id": "lankershim-discharge-headway-position-5",
+      "finding": "finding/lankershim-queue-discharge.yml",
+      "kind": "empirical",
+      "model": "model/intelligent-driver-model.yml",
+      "parameter_sets": [
+        "lankershim-2005-pooled-fit"
+      ],
+      "scenario": "lankershim-queue-discharge",
+      "measure": "mean_headway_position_5",
+      "target": {
+        "value": 2.09,
+        "stated": "2.09",
+        "band": [
+          1.94,
+          2.26
+        ],
+        "unit": "s",
+        "tier": "verified",
+        "source": {
+          "node": "finding/lankershim-queue-discharge.yml",
+          "span": "the fifth's 2.09",
+          "tier_span": "1.85–2.07. [verified]",
+          "note": "The mean rear-to-rear headway of the fifth through car in a queue's leading run, timed as Agent and Crabtree timed rear wheels over the stop bar. v0 is untested here: the data state no speed limit for the street, and the set's v0 of 19.99 m/s is a fit value the fit calls loosely pinned. A failure may be the set's v0 or a, not the model."
+        },
+        "band_source": {
+          "node": "finding/lankershim-queue-discharge.yml",
+          "span": "2.37–3.12, 2.08–2.93, 2.05–2.40\n  and 1.94–2.26 s",
+          "tier_span": "1.94–2.26 s. [verified]",
+          "note": "The interval is over queues, for the street's mean at the position, not a spread of single headways."
+        }
+      }
+    },
+    {
+      "id": "lankershim-discharge-line-speed",
+      "finding": "finding/lankershim-queue-discharge.yml",
+      "kind": "empirical",
+      "model": "model/intelligent-driver-model.yml",
+      "parameter_sets": [
+        "lankershim-2005-pooled-fit"
+      ],
+      "scenario": "lankershim-queue-discharge",
+      "measure": "median_line_speed",
+      "target": {
+        "value": 9.53,
+        "stated": "9.5",
+        "band": [
+          9.31,
+          9.77
+        ],
+        "unit": "m/s",
+        "tier": "verified",
+        "source": {
+          "node": "finding/lankershim-queue-discharge.yml",
+          "span": "Through cars cross\n  the line at a median 9.5 m/s from the fourth position on",
+          "tier_span": "of 9.31–9.77 m/s. [verified]",
+          "note": "The median speed of through cars from the fourth position on as each front crosses the line, the start of the intersection's zone, over positions smoothed ±0.5 s. Cars that stop within 10 s past the line are dropped, but the traffic beyond it is primarily congested, so a scenario with a clear exit may give a higher speed for that reason alone. v0 is untested here: the data state no speed limit for the street, and the set's v0 of 19.99 m/s is a fit value the fit calls loosely pinned. A failure may be the set's v0 or a, not the model."
+        },
+        "band_source": {
+          "node": "finding/lankershim-queue-discharge.yml",
+          "span": "interval over queues of 9.31–9.77 m/s",
+          "tier_span": "of 9.31–9.77 m/s. [verified]",
+          "note": "The interval is over queues, for the street's median, not a spread of single cars."
         }
       }
     }

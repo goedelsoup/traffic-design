@@ -1,12 +1,12 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: 64d798d77f6f764214693f26c7e1dd2c385a6d5d
+input_commit: c5d4d6b3495ccf8f6723e97483f6be7ef0e2fa28
 exported:
   models: 18
   parameter_sets: 26
   parameters: 92
   scenarios: 13
-  fixtures: 20
+  fixtures: 25
   effects: 1
 models:
   - model: model/bpr-volume-delay-function.yml
