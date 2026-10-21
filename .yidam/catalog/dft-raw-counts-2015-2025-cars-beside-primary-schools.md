@@ -10,7 +10,7 @@ location:
     value: "https://storage.googleapis.com/dft-statistics/road-traffic/downloads/data-gov-uk/dft_traffic_counts_raw_counts.zip"
     description: "DfT raw manual counts for Great Britain, one row per count point, direction, date and hour, dated June 2026 inside the archive (sha256 8b5ff900…)"
   - kind: url
-    value: "https://overpass-api.de/api/interpreter?data=[out:json][timeout:300];area[\"ISO3166-2\"=\"GB-ENG\"]->.e;nwr[\"amenity\"=\"school\"](area.e);out center tags;"
+    value: "https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A300%5D%3Barea%5B%22ISO3166-2%22%3D%22GB-ENG%22%5D-%3E.e%3Bnwr%5B%22amenity%22%3D%22school%22%5D%28area.e%29%3Bout%20center%20tags%3B"
     description: "OpenStreetMap schools in England through the Overpass API, 25,535 features at OSM base 2026-10-21T20:12Z, © OpenStreetMap contributors, ODbL (sha256 e7ccacb1…)"
 ---
 
