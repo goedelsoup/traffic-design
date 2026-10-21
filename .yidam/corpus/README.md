@@ -56,7 +56,7 @@ Sorted by: kind, then alphabetically.
 | [emergency-evacuation.yml](context/emergency-evacuation.yml) | context | Emergency evacuation | 3 | 0v / 2i / 1o | — | 17 |
 | [extreme-heat.yml](context/extreme-heat.yml) | context | Extreme heat | 13 | 33v / 20i / 2o | 0v / 4i / 0o | 155 |
 | [flooded-carriageway.yml](context/flooded-carriageway.yml) | context | Flooded carriageway | 6 | 15v / 10i / 2o | 0v / 4i / 0o | 62 |
-| [fog.yml](context/fog.yml) | context | Fog | 9 | 24v / 26i / 2o | 1v / 1i / 0o | 124 |
+| [fog.yml](context/fog.yml) | context | Fog | 10 | 26v / 29i / 2o | 1v / 1i / 0o | 136 |
 | [high-winds.yml](context/high-winds.yml) | context | High winds | 12 | 25v / 18i / 2o | 1v / 2i / 0o | 132 |
 | [low-sun-glare.yml](context/low-sun-glare.yml) | context | Low-sun glare | 6 | 23v / 18i / 2o | 0v / 2i / 0o | 92 |
 | [mass-public-event.yml](context/mass-public-event.yml) | context | Mass public event | 4 | 14v / 7i / 1o | 0v / 1i / 0o | 65 |
