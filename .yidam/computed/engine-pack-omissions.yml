@@ -1,10 +1,10 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: 683505c177001dec7138c60dcf15cb63259d8fc2
+input_commit: b06775a9ac9e206297c653ec0bfd52c12352ecaf
 exported:
-  models: 18
-  parameter_sets: 26
-  parameters: 92
+  models: 20
+  parameter_sets: 30
+  parameters: 99
   scenarios: 13
   fixtures: 25
   effects: 1
@@ -15,6 +15,8 @@ models:
     sets: [knospe-2000]
   - model: model/collision-free-speed-model.yml
     sets: [2015]
+  - model: model/fambro-1977-permitted-left-turn-capacity.yml
+    sets: [with-left-turn-lane, without-left-turn-lane]
   - model: model/fastest-path-speed-radius.yml
     sets: [cross-slope-e-minus-0-02, cross-slope-e-plus-0-02]
   - model: model/floor-field-cellular-automaton.yml
@@ -45,19 +47,17 @@ models:
     sets: [fhwa-hop-08-024-signal-timing-manual]
   - model: model/weidmann-speed-density-function.yml
     sets: [weidmann-1993]
+  - model: model/zgonnikov-2024-left-turn-go-probability.yml
+    sets: [pooled-over-turns, typical-driver]
 omitted_models:
   - node: model/bicycle-free-riding-power-model.yml
     reason: "no formulation line carries [verified] or [inference]"
-  - node: model/fambro-1977-permitted-left-turn-capacity.yml
-    reason: "no parameter set: no parameter node is a parameter-of it, and none is curated"
   - node: model/generalized-centrifugal-force-model.yml
     reason: "no formulation line carries [verified] or [inference]"
   - node: model/hcm-2010-roundabout-entry-capacity.yml
     reason: "no parameter set: all 6 of its parameter nodes are omitted (see omitted_parameters)"
   - node: model/nist-tn-1839-stair-exit-flow-correlation.yml
     reason: "no parameter set: all 2 of its parameter nodes are omitted (see omitted_parameters)"
-  - node: model/zgonnikov-2024-left-turn-go-probability.yml
-    reason: "no parameter set: no parameter node is a parameter-of it, and none is curated"
 omitted_parameters:
   - node: parameter/bpr-volume-delay-function-b-thessaloniki.yml
     reason: "observed range, no distribution stated"
@@ -147,6 +147,12 @@ omitted_parameters:
     reason: "unit 'm²/s²' has no engine unit"
   - node: parameter/time-to-collision-power-law-k.yml
     reason: "unit 'arbitrary' has no engine unit"
+  - node: parameter/zgonnikov-2024-left-turn-go-probability-b-distance-pooled.yml
+    reason: "unit 'm⁻¹' has no engine unit"
+  - node: parameter/zgonnikov-2024-left-turn-go-probability-b-distance-typical-driver.yml
+    reason: "unit 'm⁻¹' has no engine unit"
+  - node: parameter/zgonnikov-2024-left-turn-go-probability-b-tta-typical-driver.yml
+    reason: "no [verified] within 600 bytes of its value"
 omitted_fixtures:
   - fixture: idm-ring-22-min-speed
     reason: "the slowest car takes one figure in each of the ring's two end states (0 and 2.1–2.2 km/h), and a fixture cannot name the state a draw ends in; a band joining them would admit unsettled figures no settled draw gives"
