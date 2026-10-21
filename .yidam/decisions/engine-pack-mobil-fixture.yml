@@ -1,0 +1,74 @@
+id: engine-pack-mobil-fixture
+summary: MOBIL's on-ramp peaks become a finding and two fixtures, held out of the pack until the schema carries changes per hour and kilometre and vehicles per hour; the run's IDM values go in the scenario, not a parameter set; and the fixtures say that the count is per kilometre of both lanes in 1 km × 1 min cells, with the density interval and the ramp merges unstated
+context: |
+  city-engine asked three questions about MOBIL, read at d247ce8c and d363a12e. Its own lane-change
+  counts are evidence about the engine, not about drivers or roads, and none is used below.
+  - **What the source says.** The preprint was read again for the run and the measure. The
+    findings are in catalog/kesting-treiber-helbing-2007-mobil.md and the new
+    finding/mobil-onramp-lane-changing-rate.
+    - The rate is n/(∆x∆t) in cells of 1 km and 1 min, per hour and kilometre of road, on a
+      two-lane road, against density per kilometre and lane. The cells are averaged within
+      density intervals whose width is not stated.
+    - Figure 3 pools runs with inflows from 100 to 1,800 vehicles/h/lane and a ramp of
+      500 vehicles/h. It is measured on two sections, 5–6 km and 7–8 km, around a ramp at
+      7.5 km. The single 1,000 vehicles/h/lane inflow is Figure 2's run, not these curves.
+    - The text's "about 1100" at p = 0 and "only 600" at p = 1 do not name a section. Read
+      from the plot, they sit on the 5–6 km curve (about 1,080 and 630). The on-ramp section
+      peaks near 1,330 and 840. [inference]
+    - Whether a merge from the ramp counts as a lane change is not stated.
+  - **What the pack holds.** The `kesting-treiber-helbing-2007` set gives b_safe, Δa_th and
+    Δa_bias. p is omitted as swept. The schema's units include neither changes per hour and
+    kilometre nor vehicles per hour. The pack has never converted a stated unit. NCHRP 731's
+    ft/s² percentiles are left as stated.
+decision: |
+  - **Two fixtures, held out for their unit: `mobil-onramp-peak-rate-p0` and
+    `mobil-onramp-peak-rate-p1`.** Each is a reference-implementation fixture for MOBIL's
+    set, on a scenario of the source's run with p fixed at 0 or 1. The targets are the stated
+    1,100 and 600 per hour and kilometre, at [inference], because the section is read from
+    the figure. Both are in omitted_fixtures until the schema carries `1/(h*km)` and `veh/h`.
+    The scenario's inflows, 100–1,800 per hour and lane and 500 per hour on the ramp, need the
+    second.
+    - The value is not converted to 1/(m*s). A target of 3.06e-7 beside a stated "1100" could
+      not be read against the source, and the stated-precision rule would act on the wrong
+      digit.
+  - **Bands, with reasons.** 1,050–1,150 at p = 0 and 550–650 at p = 1. "About" is read as
+    rounded to the nearest hundred, and the plotted peaks of the 5–6 km curve lie inside
+    both. This is in the finding at [inference]. Stated-precision tolerance would give ±0.5
+    on "1100", which is finer than the source can be read. The fixtures take the band, with
+    the finding's rounding sentence as band_source.
+  - **The scenario, when it can be exported, is the source's run.** Its kind is new, so the
+    harness reports it n/r until the engine has the parts. Its parameters, each quoted from
+    the finding:
+    - two lanes, 10 km, with the ramp at 7.5 km and a 300 m merging lane that ends in a
+      standing virtual vehicle;
+    - merging vehicles use p = 0, the update is explicit with a 0.25 s step, and lane changes
+      are instantaneous;
+    - the inflow is swept over 100–1,800 per hour and lane, with 500 per hour on the ramp;
+    - the measuring section is 5–6 km, in 1 km × 1 min cells.
+  - **No IDM parameter set for this run.** The IDM values go into the scenario as parameters,
+    as the Lankershim queue rules did, quoted from the finding's conditions:
+    - T 1.2 s, a 1.5 m/s², b 2 m/s² and s0 2 m;
+    - car v0 120 km/h and truck v0 80 km/h, each uniform ±20% per vehicle;
+    - lengths 4 m and 12 m, and a truck share of 20%.
+    δ and s1 are not stated, and the scenario says so rather than filling them.
+  - **The count is stated in the fixture notes.** It is lane changes per hour and kilometre
+    of both lanes together, not per lane. The density is per kilometre and lane, and the
+    cells are 1 km and 1 min. The density interval behind each plotted point is not stated,
+    and the markers suggest about 2 vehicles/km/lane at [inference]. The source does not say
+    whether ramp merges count; that matters only on the 7–8 km section, which the fixtures
+    do not use.
+rationale: |
+  - **A fixture names one model, and its sets are that model's.** The run's IDM values are not
+    MOBIL's. They describe two vehicle classes with uniform v0 spreads, which no single IDM
+    set holds, and two of the IDM's values are unstated. They were chosen for the run, not
+    fitted to traffic. `lankershim-2005-pooled-fit` is a fit to one street. A set made from
+    these values would sit in the pack as if it described drivers.
+  - **The homogeneous section is the stated one.** Fixing the target to 5–6 km keeps the
+    fixtures away from the unstated merge count, and it is the section whose curve the
+    stated figures match.
+  - **The source's own simulation is the reference.** The fixtures test whether an engine
+    reproduces the authors' implementation. They say nothing about how often drivers change
+    lane; whether drivers' p is near 0, near 1 or spread is still [open] in the model node.
+  - **Holding out, not converting.** The pack carries stated values in their stated units, so
+    a reader can check each one against its source. Two missing units are a schema request,
+    not a reason to change that.
