@@ -135,6 +135,36 @@ hours in which the route carries almost nothing, and those hours grow with the w
 heavy-goods figures below 35 kt are too noisy to place an onset of their own. Traffic moved
 to the Prince of Wales route from 20 kt to 40 kt. At 40 kt and over that gain was gone.
 
+## Split by the end of filtering
+
+Added on 2026-10-21, after the operator's
+[wind management page](national-highways-severn-bridges-wind-management.md) was read. It says
+lorries, motorcycles and high-sided vehicles were filtered on the M48 until "late 2019", and
+that the bridge now closes to all traffic above 40 kt. The test was written before running:
+in 2019, heavy goods should fall more than all traffic, and from 2022 the two should fall
+alike. The six M5 sites hold no hours before 2022, so before any result was read the measure
+was changed to the M48's own ratios, with no comparison group. Period A is January to
+September 2019, and site 9362 starts in April. Period B is 2022–2025. 400 draws.
+
+| M48, peak band | Period | Volume ratio | Heavy-goods ratio | Heavy goods ÷ volume | Wind site-hours |
+|---|---|---:|---:|---:|---:|
+| 30 kt and over | A, 2019 | 0.786 (0.617–1.099) | 0.753 (0.515–1.053) | 0.957 (0.724–1.150) | 186 |
+| 30 kt and over | B, 2022–2025 | 0.555 (0.468–0.686) | 0.931 (0.441–1.825) | 1.679 (0.885–2.791) | 859 |
+| 35 kt and over | A, 2019 | 0.592 (0.423–0.913) | 0.556 (0.264–0.836) | 0.939 (0.514–1.136) | 93 |
+| 35 kt and over | B, 2022–2025 | 0.288 (0.194–0.414) | 0.232 (0.145–0.339) | 0.806 (0.642–0.983) | 319 |
+
+| Near-closure hours | A, 2019 | B, 2022–2025 |
+|---|---:|---:|
+| Under 12 kt | 397 of 7,204, 5.5% | 846 of 29,382, 2.9% |
+| 30–35 kt | 10 of 94, 10.6% | 199 of 591, 33.7% |
+| 35 kt and over | 23 of 97, 23.7% | 255 of 349, 73.1% |
+
+Neither expectation held. In 2019 heavy goods fell no more than all traffic. From 2022, at
+35 kt and over, they fell somewhat more. The two periods differ instead in how often the
+bridge carried almost nothing: at 35 kt and over, about a quarter of hours in 2019 against
+nearly three quarters from 2022. Period A has 93 wind site-hours at 35 kt and covers nine
+months.
+
 ## Defects noticed
 
 - **The airport is 22–26 km from the crossing sites.** The kt figures are airport readings,
@@ -148,5 +178,8 @@ to the Prince of Wales route from 20 kt to 40 kt. At 40 kt and over that gain wa
   9362 and 9363 are listed at junction 2, not on the bridge span.
 - **The comparison sites are on the M5, 13–14 km from the airport**, not beside the
   crossings, and they have their own exposure.
+- **The comparison sites hold no hours before 2022.** Each group's ratio is taken over its own
+  strata, so the crossings' 2019 hours are set against comparison hours from 2022–2025 only.
+  Noticed on 2026-10-21.
 - **Rain allowed.** Storm hours bring rain, and the comparison sites share the same airport
   hours.

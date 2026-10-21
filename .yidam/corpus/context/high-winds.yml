@@ -80,14 +80,30 @@ description: |
   20–25 kt, 0.913, and 0.267 at 40 kt and over. Hours carrying under a tenth of their calm
   volume rose from 3.8% when calm to 53% at 35–40 kt. [verified] Source: same. So the bridge
   shuts to most traffic in a share of windy hours that rises with the wind. Traffic moves to
-  the other crossing, rather than a few lorries staying off. [inference] Both crossings are
-  bridges, so exposure alone does not set the threshold. The bridge's design and its operator's
-  rule do too. [inference] Whether a closure policy, and not drivers, sets the M48 fall, and
-  what deck wind it answers to, is still [open]. So is whether embankments and lesser
-  exposed sections show any fall beyond open road. [open]
+  the other crossing, rather than a few lorries staying off. [inference]
+  **The operator's rule.** The M48 Severn Bridge has a 40 mph limit at 30 kt and its leeward
+  lanes closed at 35 kt, and it is closed to all traffic when gusts above 40 kt are expected.
+  The decision rests on forecasts and instruments on the bridge itself. Lorries, motorcycles
+  and high-sided vehicles have not been filtered there since late 2019. The Prince of Wales
+  Bridge has wind barriers and the Severn Bridge has none. [verified] Source:
+  [National Highways on the Severn Bridges](../../catalog/national-highways-severn-bridges-wind-management.md).
+  Split at the end of filtering, hours of 35 kt and over at the airport in which the route
+  carried under a tenth of its calm volume were 23.7% of 97 in 2019 and 73.1% of 349 in
+  2022–2025. In 2019 heavy goods fell no more than all traffic, 0.94 (0.51–1.14) of the
+  volume ratio. [verified] Source:
+  [WebTRIS on the Severn crossings](../../catalog/national-highways-webtris-2019-2025-severn-crossings-in-wind.md),
+  "Split by the end of filtering", whose test was set before running and did not hold. So the
+  M48 fall is set mainly by the operator closing the bridge, not by drivers choosing to stay
+  off, and since filtering ended it closes in more of the hours with the same airport wind.
+  [inference] The barriers, not exposure alone, are why the other crossing stays open.
+  [inference] The bridge's own wind readings are not published, so which airport gust goes
+  with its 40 kt is still [open]. So is whether embankments and lesser exposed sections show
+  any fall beyond open road. [open]
 properties:
   context_kind: weather
 links:
+  - target: ../../catalog/national-highways-severn-bridges-wind-management.md
+    relationship: cites
   - target: ../../catalog/national-highways-webtris-2019-2025-severn-crossings-in-wind.md
     relationship: cites
   - target: ../../catalog/national-highways-webtris-2016-2025-motorway-traffic-in-strong-wind.md
