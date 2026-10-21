@@ -1,0 +1,62 @@
+class: model
+label: Fambro 1977 permitted left-turn capacity at a pretimed signal
+description: |
+  A gap-acceptance model of a left turn that has no protected arrow at a pretimed signal and
+  must yield to oncoming vehicles. The capacity per hour is the share of the cycle open to
+  turning, after the longest opposing queue has cleared, times Drew's capacity across random
+  opposing traffic. [verified] Source:
+  [Fambro, Messer and Andersen 1977](../../catalog/fambro-1977-unprotected-left-turn-capacity.md)
+  Eqs. 1–4.
+  **Parameters.** The critical gap is 4.5 s and the turn headway, the time between turners
+  going through the same gap, is 2.5 s with a left-turn lane and 2.6 s without. [verified]
+  Source: pp. 116–117. The critical gap was "selected as a reasonable value" from accepted
+  and rejected gaps at three Texas intersections, with no count of drivers given. The
+  headways are means over 311 and 35 turns at five and three sites. [verified] No edition of
+  the Highway Capacity Manual was read, so whether it carries these values today is [open].
+  **Against a roundabout entry.** The critical gap, 4.5 s, lies inside the 4.2–5.9 s of US
+  single-lane roundabout entries, below their 5.0 s mean. The turn headway, 2.5 s, lies below
+  their 2.6–4.3 s follow-up headways. [inference] Source:
+  [gap acceptance](../behavior/gap-acceptance.yml). Both sets come from US field sites, 40
+  years and a different kind of junction apart, so the gap is not shown to be one
+  behaviour with one set of numbers. [inference]
+  **Worked across opposing flow.** On the paper's own example, two opposing lanes, a 70 s
+  cycle with 28 s green, 3 s yellow and 4 s of lost time, the model gives 392, 276, 187, 114
+  and 54 left turns an hour at 200, 400, 600, 800 and 1,000 opposing vehicles an hour. The
+  floor of 1.6 turns a cycle, 82 an hour, takes over above about 900. [inference] Computed
+  here from Eqs. 1–4; the 187 at 600 is the paper's own. [verified] Most of the fall is the
+  queue clearance: the time open to turning falls from 22.8 s to 6.6 s. [inference] With the
+  roundabout's 5.0 s and 3.2 s in place of 4.5 s and 2.5 s, the 187 falls to 142. [inference]
+  **Bounds.** Pretimed signals, opposing arrivals random once the queue has cleared, Texas
+  drivers filmed in 1974–75, opposing flow of 200–1,000 automobiles an hour, and no
+  pedestrians in the turner's path. [verified] It holds no probability for one driver and
+  one gap; the critical gap is a single threshold for all drivers. [verified] For that, see
+  the [Zgonnikov go probability](zgonnikov-2024-left-turn-go-probability.yml).
+properties:
+  model_family: analytical-procedure
+  formulation: |
+    Q_L = (T_A/C)·Q_L-H, vehicles/h; at least 1.6·3,600/C. [verified]
+    T_A = G + Y − L1 − L2 − Tq, the seconds per cycle open to turning. [verified]
+    Tq = P·Q1·(L1 + R + L2)/(S1 − P·Q1), the time for the longest opposing lane to clear, with
+    S1 = 1,750 per lane-hour. [verified]
+    P = 0.55 + 0.45·exp(−0.18m) for two opposing lanes, 0.40 + 0.60·exp(−0.13m) for three,
+    m = Q1·C/3,600. [verified]
+    Q_L-H = Q1·exp(−q1·T0)/[1 − exp(−q1·H)], q1 = Q1/3,600. [verified]
+    Q1 is the opposing through and right-turning flow (automobiles/h); C, G, Y, R the cycle,
+    green, yellow and red (s); L1 the unused yellow and L2 the start-up lost time (s).
+    T0 = 4.5 s; H = 2.5 s with a left-turn lane, 2.6 s without. [verified]
+    All from Fambro, Messer and Andersen 1977, Eqs. 1–4 and 20, pp. 114–117.
+links:
+  - target: ../mechanism/opposing-flow-limits-permitted-left-turn.yml
+    relationship: represents
+    claim_tag: verified
+    source: fambro-1977-unprotected-left-turn-capacity
+  - target: ../performance-measure/permitted-left-turn-capacity.yml
+    relationship: predicts
+    claim_tag: verified
+    source: fambro-1977-unprotected-left-turn-capacity
+  - target: ../behavior/gap-acceptance.yml
+    relationship: related-to
+  - target: ../../catalog/fambro-1977-unprotected-left-turn-capacity.md
+    relationship: cites
+  - target: ../model.ont.yml
+    relationship: instance-of

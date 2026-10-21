@@ -36,7 +36,7 @@ Sorted by: kind, then alphabetically.
 | [driver-yielding.yml](behavior/driver-yielding.yml) | behavior | Driver yielding to pedestrians | 5 | 4v / 3i / 0o | — | 31 |
 | [e-bike-red-light-running.yml](behavior/e-bike-red-light-running.yml) | behavior | E-bike rider running a red light | 7 | 17v / 15i / 7o | 1v / 2i / 0o | 97 |
 | [footway-cycling.yml](behavior/footway-cycling.yml) | behavior | Cycling on the footway | 9 | 17v / 8i / 3o | — | 68 |
-| [gap-acceptance.yml](behavior/gap-acceptance.yml) | behavior | Gap acceptance at a yield-controlled entry | 6 | 10v / 4i / 0o | — | 50 |
+| [gap-acceptance.yml](behavior/gap-acceptance.yml) | behavior | Gap acceptance at a yield-controlled entry | 8 | 13v / 7i / 1o | 1v / 0i / 0o | 72 |
 | [looking-back-before-opening-a-door.yml](behavior/looking-back-before-opening-a-door.yml) | behavior | Looking back before opening a vehicle door | 7 | 8v / 7i / 2o | 1v / 4i / 0o | 61 |
 | [micromobility-route-choice.yml](behavior/micromobility-route-choice.yml) | behavior | Micromobility route choice | 4 | 6v / 3i / 1o | 0v / 1i / 0o | 34 |
 | [passing-clearance-choice.yml](behavior/passing-clearance-choice.yml) | behavior | Passing-clearance choice | 5 | 4v / 2i / 1o | — | 30 |
@@ -434,6 +434,7 @@ Sorted by: kind, then alphabetically.
 | [lane-narrowing-speed-reduction.yml](mechanism/lane-narrowing-speed-reduction.yml) | mechanism | Lane narrowing lowers chosen speed | 9 | 10v / 5i / 3o | — | 84 |
 | [marked-crosswalk-multiple-threat.yml](mechanism/marked-crosswalk-multiple-threat.yml) | mechanism | Marking alone on a multilane road sets up multiple-threat crashes | 6 | 4v / 4i / 0o | 0v / 3i / 0o | 44 |
 | [oncoming-traffic-compresses-passing-clearance.yml](mechanism/oncoming-traffic-compresses-passing-clearance.yml) | mechanism | Oncoming traffic and a narrow half-carriageway compress the clearance drivers leave cyclists | 5 | 3v / 4i / 1o | — | 42 |
+| [opposing-flow-limits-permitted-left-turn.yml](mechanism/opposing-flow-limits-permitted-left-turn.yml) | mechanism | Opposing flow limits a permitted left turn at a signal | 6 | 4v / 2i / 0o | 2v / 0i / 0o | 41 |
 | [pedestrian-head-start.yml](mechanism/pedestrian-head-start.yml) | mechanism | A pedestrian head start establishes priority over turning vehicles | 7 | 9v / 4i / 1o | — | 57 |
 | [physical-separation-lowers-cyclist-injury.yml](mechanism/physical-separation-lowers-cyclist-injury.yml) | mechanism | A physical barrier between cyclists and motor traffic lowers cyclist injury risk | 6 | 9v / 8i / 2o | 0v / 1i / 0o | 69 |
 | [rail-groove-wheel-capture.yml](mechanism/rail-groove-wheel-capture.yml) | mechanism | Rail grooves in the riding surface catch bicycle wheels | 5 | 6v / 4i / 3o | — | 44 |
@@ -452,6 +453,7 @@ Sorted by: kind, then alphabetically.
 | [bpr-volume-delay-function.yml](model/bpr-volume-delay-function.yml) | model | BPR volume delay function | 5 | 11v / 6i / 1o | 1v / 2i / 0o | 58 |
 | [brake-light-cellular-automaton.yml](model/brake-light-cellular-automaton.yml) | model | Brake-light cellular automaton for highway traffic | 4 | 12v / 4i / 0o | 1v / 1i / 0o | 54 |
 | [collision-free-speed-model.yml](model/collision-free-speed-model.yml) | model | Collision-free speed model | 7 | 13v / 6i / 1o | 0v / 1i / 0o | 66 |
+| [fambro-1977-permitted-left-turn-capacity.yml](model/fambro-1977-permitted-left-turn-capacity.yml) | model | Fambro 1977 permitted left-turn capacity at a pretimed signal | 5 | 12v / 5i / 1o | 2v / 0i / 0o | 62 |
 | [fastest-path-speed-radius.yml](model/fastest-path-speed-radius.yml) | model | Fastest-path speed–radius relation | 9 | 10v / 4i / 0o | 0v / 3i / 0o | 71 |
 | [floor-field-cellular-automaton.yml](model/floor-field-cellular-automaton.yml) | model | Floor-field cellular automaton | 10 | 17v / 8i / 1o | 0v / 2i / 0o | 89 |
 | [gazis-herman-maradudin-dilemma-zone.yml](model/gazis-herman-maradudin-dilemma-zone.yml) | model | Gazis–Herman–Maradudin dilemma zone model | 6 | 5v / 5i / 1o | 0v / 1i / 0o | 48 |
@@ -470,6 +472,7 @@ Sorted by: kind, then alphabetically.
 | [time-to-collision-power-law.yml](model/time-to-collision-power-law.yml) | model | Anticipatory time-to-collision power law for pedestrian interaction | 12 | 17v / 5i / 1o | 0v / 2i / 0o | 80 |
 | [webster-optimum-cycle-length.yml](model/webster-optimum-cycle-length.yml) | model | Webster optimum cycle length | 8 | 10v / 8i / 1o | 0v / 1i / 0o | 60 |
 | [weidmann-speed-density-function.yml](model/weidmann-speed-density-function.yml) | model | Weidmann's speed–density function | 8 | 12v / 5i / 0o | — | 57 |
+| [zgonnikov-2024-left-turn-go-probability.yml](model/zgonnikov-2024-left-turn-go-probability.yml) | model | Zgonnikov 2024 go probability for a left turn across one oncoming car | 5 | 11v / 6i / 1o | 0v / 1i / 0o | 54 |
 | [bicycle-free-riding-power-model-a-max.yml](parameter/bicycle-free-riding-power-model-a-max.yml) | parameter | Bicycle power model acceleration limit amax | 3 | 1v / 0i / 0o | — | 21 |
 | [bicycle-free-riding-power-model-b-max.yml](parameter/bicycle-free-riding-power-model-b-max.yml) | parameter | Bicycle power model deceleration limit bmax | 3 | 1v / 0i / 0o | — | 20 |
 | [bpr-volume-delay-function-a.yml](parameter/bpr-volume-delay-function-a.yml) | parameter | BPR default scale a | 3 | 1v / 0i / 0o | — | 20 |
@@ -613,6 +616,7 @@ Sorted by: kind, then alphabetically.
 | [pedestrian-fatality-risk.yml](performance-measure/pedestrian-fatality-risk.yml) | performance-measure | Pedestrian fatality risk given a crash | 7 | 4v / 4i / 0o | 0v / 1i / 0o | 45 |
 | [pedestrian-mortality-rate.yml](performance-measure/pedestrian-mortality-rate.yml) | performance-measure | Pedestrian mortality rate per person-year | 2 | 1v / 2i / 0o | — | 22 |
 | [pedestrian-vehicle-crash-frequency.yml](performance-measure/pedestrian-vehicle-crash-frequency.yml) | performance-measure | Pedestrian–vehicle crash frequency | 4 | 1v / 2i / 0o | 0v / 1i / 0o | 26 |
+| [permitted-left-turn-capacity.yml](performance-measure/permitted-left-turn-capacity.yml) | performance-measure | Permitted left-turn capacity at a signal | 3 | 1v / 2i / 0o | 0v / 1i / 0o | 23 |
 | [post-encroachment-time.yml](performance-measure/post-encroachment-time.yml) | performance-measure | Post-encroachment time | 5 | 7v / 5i / 1o | 0v / 1i / 0o | 47 |
 | [specific-flow.yml](performance-measure/specific-flow.yml) | performance-measure | Specific flow | 2 | 0v / 2i / 0o | — | 15 |
 | [stair-exit-flow.yml](performance-measure/stair-exit-flow.yml) | performance-measure | Stair exit flow | 3 | 2v / 1i / 0o | 0v / 1i / 0o | 21 |
