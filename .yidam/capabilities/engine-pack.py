@@ -499,7 +499,7 @@ V0_UNTESTED = (
     "v0 is untested here: the data state no speed limit for the street, and the set's v0 of 19.99 m/s "
     "is a fit value the fit calls loosely pinned. A failure may be the set's v0 or a, not the model.")
 POSITION_TAG = "1.85–2.07. [verified]"
-POSITION_BAND = src(DISCHARGE, "2.37–3.12, 2.08–2.93, 2.05–2.40 and 1.94–2.26 s", "1.94–2.26 s. [verified]",
+POSITION_BAND = src(DISCHARGE, "2.37–3.12, 2.08–2.93, 2.05–2.40\n  and 1.94–2.26 s", "1.94–2.26 s. [verified]",
                     "The interval is over queues, for the street's mean at the position, not a spread of single headways.")
 FIXTURES += [
     {"id": f"lankershim-discharge-headway-position-{n}", "finding": DISCHARGE, "kind": "empirical", "model": IDM,
@@ -521,7 +521,7 @@ FIXTURES += [
     "parameter_sets": ["lankershim-2005-pooled-fit"], "scenario": "lankershim-queue-discharge",
     "measure": "median_line_speed",
     "target": {"value": 9.53, "stated": "9.5", "band": [9.31, 9.77], "unit": "m/s", "tier": "verified",
-               "source": src(DISCHARGE, "Through cars cross the line at a median 9.5 m/s from the fourth position on",
+               "source": src(DISCHARGE, "Through cars cross\n  the line at a median 9.5 m/s from the fourth position on",
                              "of 9.31–9.77 m/s. [verified]", (
                                  "The median speed of through cars from the fourth position on as each front crosses "
                                  "the line, the start of the intersection's zone, over positions smoothed ±0.5 s. Cars "
