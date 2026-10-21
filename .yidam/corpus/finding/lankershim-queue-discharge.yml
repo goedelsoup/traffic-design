@@ -15,7 +15,9 @@ description: |
   [inference]
   **By position.** Timed rear to rear, as Agent and Crabtree timed rear wheels over the stop
   bar, the second through car's mean headway is 2.68 s (213 queues), the third's 2.39, the
-  fourth's 2.21, the fifth's 2.09 and the sixth to eighth's 1.85–2.07. [verified] In Louisville
+  fourth's 2.21, the fifth's 2.09 and the sixth to eighth's 1.85–2.07. [verified] Over queues,
+  the 95% bootstrap intervals of the second to fifth means are 2.37–3.12, 2.08–2.93, 2.05–2.40
+  and 1.94–2.26 s. [verified] Source: the by_position entries of the same block. In Louisville
   and Lexington it was 2.6, 2.4, 2.3, 2.3, then 2.2–2.1 s; see
   [Agent & Crabtree 1982](../../catalog/agent-crabtree-1982-saturation-flow.md) Fig. 8.
   [verified] So the start-up is the same shape and within 0.1 s at each of the first four
@@ -24,7 +26,11 @@ description: |
   2.09 s, about 1,720 cars per lane per hour of green, with a 95% bootstrap interval over
   queues of 2.01–2.19 s, 1,640–1,790. [verified] From the fifth on it is 2.04 s. The median is
   1.95 s, and the 10th to 90th percentiles are 1.40 and 2.80 s. [verified] Through cars cross
-  the line at a median 9.5 m/s from the fourth position on. [verified]
+  the line at a median 9.5 m/s from the fourth position on, over 318 speeds read as each front
+  crossed, with a 95% bootstrap interval over queues of 9.31–9.77 m/s. [verified] Source: the
+  line_speed_from_4 entry of the same block. The data state no speed limit for the street; see
+  [the IDM fit to its followers](idm-urban-arterial-fit.yml). [verified] So these queues do
+  not test the desired speed a model takes for it. [inference]
   **Against the two bases.** Kentucky's recommended base, 1,650, lies just inside the interval;
   its Louisville figure, 1,731, lies at its centre. [verified] NCHRP 599's 1,894 averaged
   over 124 later US sites, and the HCM's 1,900, lie above it; see

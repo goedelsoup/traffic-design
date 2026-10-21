@@ -25,15 +25,28 @@ description: |
   queue's drivers start explains little of how fast it then flows. [inference]
   **In the model.** Fifteen cars 4.42 m long, the queued cars' median, stood s0 apart and
   were released together with nothing ahead. Under the pooled fit to the Lankershim followers
-  the start ran back at 30.4 km/h, each car moving off about 0.7–0.84 s after the one ahead,
-  and the queue discharged at 1.66 s, about 2,160 an hour. Under Table I it was 13.3 km/h and
+  the start ran back at 30.4 km/h. The first four followers moved off 0.68–0.84 s after the
+  car ahead, and from the third car on the mean was 0.88 s, the delay the wave is read from.
+  The queue discharged at 1.66 s, about 2,160 an hour. Under Table I it was 13.3 km/h and
   3.01 s, and under the ring refit 25.9 km/h and 1.49 s. [verified] Source: the
   released_queue entries of the same block. The pooled fit's standing spacing, s0 plus a car,
   is 7.40 m, the data's 7.46. So its faster wave is its shorter start delay, and it
   discharges the queue about a fifth faster than the 2.09 s these drivers kept. [inference]
-  This is where the [reaction time](idm-reaction-time-arterial-fit.yml) shows. Following a
-  moving leader, the fit needs none. Moving off from a standstill, these drivers waited
-  about 0.2–0.4 s per car longer than the model does. [inference] Table I's wave sits near
+  Moving off from a standstill, these drivers waited about 0.17 s per car longer than the
+  model does, 1.05 s against 0.88 s. [inference] Following a moving leader, the fit needs no
+  [reaction time](idm-reaction-time-arterial-fit.yml). [inference]
+  **A held start.** With each released car held until 0.4, 0.8 or 1.2 s after the car ahead
+  reached 0.5 m/s, the pooled fit's queue moved off a median 0.92, 1.06 and 1.38 s apart. The
+  wave ran at 29.2, 25.2 and 19.3 km/h, and the queue discharged at 1.67, 1.70 and 1.89 s from
+  the fourth position. [verified] Source: the released_queue_held entries of the same block.
+  So a start as late as these drivers' brings the model's wave near theirs. It leaves the
+  discharge at 1.70 s and closes less than a tenth of the gap to 2.09 s. In this model the
+  late start accounts for the slower wave, not for the slower discharge. [inference]
+  Unheld, the released cars cross the line from the fourth position at a median 12.8 m/s,
+  against the street's 9.5. Under the ring refit they cross at 9.4 m/s and discharge at
+  1.49 s. [verified] Source: the released_queue entries. So a lower crossing speed alone does
+  not give the street's discharge either. What sets it, the set's v0 and a or the road
+  beyond the line, is [open]. Table I's wave sits near
   the freeway figures but its queue leaves at half the observed rate, so no one set here
   fits both. [inference]
   **Where the spread comes from.** Part of it is each queue's own fit: a slope through four
