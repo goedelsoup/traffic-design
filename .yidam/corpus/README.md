@@ -492,6 +492,9 @@ Sorted by: kind, then alphabetically.
 | [collision-free-speed-model-ell.yml](parameter/collision-free-speed-model-ell.yml) | parameter | Collision-free speed model body length ℓ (2015) | 3 | 1v / 0i / 0o | — | 22 |
 | [collision-free-speed-model-t.yml](parameter/collision-free-speed-model-t.yml) | parameter | Collision-free speed model time gap T (2015) | 3 | 1v / 0i / 0o | — | 21 |
 | [collision-free-speed-model-v0.yml](parameter/collision-free-speed-model-v0.yml) | parameter | Collision-free speed model desired speed v₀ (2015) | 4 | 1v / 0i / 0o | 0v / 1i / 0o | 25 |
+| [fambro-1977-permitted-left-turn-capacity-critical-gap.yml](parameter/fambro-1977-permitted-left-turn-capacity-critical-gap.yml) | parameter | Fambro 1977 critical gap T0 for a permitted left turn | 3 | 3v / 1i / 0o | — | 25 |
+| [fambro-1977-permitted-left-turn-capacity-turn-headway-with-lane.yml](parameter/fambro-1977-permitted-left-turn-capacity-turn-headway-with-lane.yml) | parameter | Fambro 1977 turn headway H with a left-turn lane | 3 | 2v / 0i / 0o | — | 25 |
+| [fambro-1977-permitted-left-turn-capacity-turn-headway-without-lane.yml](parameter/fambro-1977-permitted-left-turn-capacity-turn-headway-without-lane.yml) | parameter | Fambro 1977 turn headway H without a left-turn lane | 3 | 2v / 1i / 0o | — | 25 |
 | [fastest-path-speed-radius-coefficient-minus.yml](parameter/fastest-path-speed-radius-coefficient-minus.yml) | parameter | Fastest-path speed–radius coefficient A (cross slope e = −0.02) | 3 | 1v / 0i / 0o | — | 21 |
 | [fastest-path-speed-radius-coefficient-plus.yml](parameter/fastest-path-speed-radius-coefficient-plus.yml) | parameter | Fastest-path speed–radius coefficient A (cross slope e = +0.02) | 3 | 2v / 0i / 0o | — | 22 |
 | [fastest-path-speed-radius-exponent-minus.yml](parameter/fastest-path-speed-radius-exponent-minus.yml) | parameter | Fastest-path speed–radius exponent B (cross slope e = −0.02) | 3 | 1v / 0i / 0o | — | 21 |
@@ -600,6 +603,12 @@ Sorted by: kind, then alphabetically.
 | [weidmann-speed-density-function-d-max.yml](parameter/weidmann-speed-density-function-d-max.yml) | parameter | Weidmann jam density D_max | 3 | 1v / 0i / 0o | — | 20 |
 | [weidmann-speed-density-function-gamma.yml](parameter/weidmann-speed-density-function-gamma.yml) | parameter | Weidmann shape constant γ | 3 | 1v / 0i / 0o | — | 20 |
 | [weidmann-speed-density-function-v-f.yml](parameter/weidmann-speed-density-function-v-f.yml) | parameter | Weidmann free walking speed v_f | 4 | 1v / 0i / 0o | 0v / 1i / 0o | 23 |
+| [zgonnikov-2024-left-turn-go-probability-b-distance-pooled.yml](parameter/zgonnikov-2024-left-turn-go-probability-b-distance-pooled.yml) | parameter | Zgonnikov 2024 go-probability distance coefficient, pooled over turns | 3 | 2v / 2i / 0o | — | 26 |
+| [zgonnikov-2024-left-turn-go-probability-b-distance-typical-driver.yml](parameter/zgonnikov-2024-left-turn-go-probability-b-distance-typical-driver.yml) | parameter | Zgonnikov 2024 go-probability distance coefficient, typical driver | 3 | 1v / 2i / 0o | — | 27 |
+| [zgonnikov-2024-left-turn-go-probability-b-tta-pooled.yml](parameter/zgonnikov-2024-left-turn-go-probability-b-tta-pooled.yml) | parameter | Zgonnikov 2024 go-probability time-to-arrival coefficient, pooled over turns | 3 | 2v / 2i / 0o | — | 26 |
+| [zgonnikov-2024-left-turn-go-probability-b-tta-typical-driver.yml](parameter/zgonnikov-2024-left-turn-go-probability-b-tta-typical-driver.yml) | parameter | Zgonnikov 2024 go-probability time-to-arrival coefficient, typical driver | 3 | 1v / 2i / 0o | — | 27 |
+| [zgonnikov-2024-left-turn-go-probability-b0-pooled.yml](parameter/zgonnikov-2024-left-turn-go-probability-b0-pooled.yml) | parameter | Zgonnikov 2024 go-probability intercept, pooled over turns | 3 | 2v / 2i / 0o | — | 26 |
+| [zgonnikov-2024-left-turn-go-probability-b0-typical-driver.yml](parameter/zgonnikov-2024-left-turn-go-probability-b0-typical-driver.yml) | parameter | Zgonnikov 2024 go-probability intercept, typical driver | 3 | 1v / 2i / 0o | — | 27 |
 | [control-delay.yml](performance-measure/control-delay.yml) | performance-measure | Control delay | 5 | 5v / 2i / 1o | — | 37 |
 | [cyclist-injury-risk.yml](performance-measure/cyclist-injury-risk.yml) | performance-measure | Cyclist injury risk by route type | 2 | 2v / 1i / 0o | — | 22 |
 | [driver-yielding-rate.yml](performance-measure/driver-yielding-rate.yml) | performance-measure | Driver yielding rate | 3 | 2v / 1i / 0o | 0v / 1i / 0o | 23 |
