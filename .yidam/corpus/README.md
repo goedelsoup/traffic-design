@@ -117,7 +117,7 @@ Sorted by: kind, then alphabetically.
 | [commercial-street-delivery-peak.yml](demand-profile/commercial-street-delivery-peak.yml) | demand-profile | Commercial street delivery and service peak | 5 | 16v / 7i / 4o | 0v / 2i / 0o | 66 |
 | [evacuation-surge.yml](demand-profile/evacuation-surge.yml) | demand-profile | Platform evacuation surge | 3 | 0v / 5i / 0o | — | 24 |
 | [freeway-weekday-pm-peak.yml](demand-profile/freeway-weekday-pm-peak.yml) | demand-profile | Freeway weekday evening peak hour | 8 | 20v / 18i / 1o | 0v / 1i / 0o | 108 |
-| [high-street-retail-footfall.yml](demand-profile/high-street-retail-footfall.yml) | demand-profile | Pedestrian footfall on a city-centre high street, by hour and day of week | 10 | 13v / 20i / 4o | 0v / 1i / 0o | 119 |
+| [high-street-retail-footfall.yml](demand-profile/high-street-retail-footfall.yml) | demand-profile | Pedestrian footfall on a city-centre high street, by hour and day of week | 12 | 17v / 23i / 3o | 0v / 1i / 0o | 135 |
 | [indian-arterial-mixed-traffic.yml](demand-profile/indian-arterial-mixed-traffic.yml) | demand-profile | Mixed motor traffic on an Indian urban arterial, weekday daytime | 5 | 6v / 3i / 1o | — | 33 |
 | [motorcycle-riding-season.yml](demand-profile/motorcycle-riding-season.yml) | demand-profile | Motorcycle riding season (summer peak, winter trough) | 7 | 18v / 21i / 2o | 1v / 0i / 0o | 92 |
 | [new-years-eve-midnight-dispersal.yml](demand-profile/new-years-eve-midnight-dispersal.yml) | demand-profile | Pedestrian dispersal after midnight on New Year's Eve, at a city riverfront | 7 | 6v / 20i / 2o | — | 91 |
