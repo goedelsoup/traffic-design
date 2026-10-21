@@ -1,0 +1,9 @@
+format_version: 1
+phase: sunday-trading-and-the-sunday-dip
+type: Investigation
+input:
+  commit: 88daedbe36dd117aa33f920753a38538195e0fd3
+  manifest_sha256: 39a2d7a819a89720c8cc6c987b5299e45e76f1d4da0987491dc2a19efd3139db
+  config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
+  kuten: inquiry
+  kuten_revision: 2
