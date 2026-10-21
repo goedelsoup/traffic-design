@@ -67,11 +67,29 @@ description: |
   hour. [inference] On that reading, the overturn excess changes the kind of crash per
   mile, and lorries staying off does not explain it. [inference]
   A day's peak gust over a 30 km grid square is not the gust on a bridge. [verified] Source:
-  same, "Defects noticed". At what local wind speed exposed sections such as bridges and
-  embankments start to matter is still [open].
+  same, "Defects noticed".
+  **Long bridges.** A long exposed bridge loses traffic at airport winds that leave open road
+  almost unchanged. On the M48 Severn Bridge route, 2019 and 2022–2025, hours of 35 kt peak
+  wind at Bristol Airport carried 0.390 (0.284–0.536) of the heavy goods of hours under 12 kt.
+  That is set against six open M5 sites over the same hours, which carried 0.966. [verified]
+  All vehicles fell about as much, to 0.446 against open road at 35 kt. [verified] At 25 kt
+  the bridge route already carried 0.781 (0.708–0.875). The M4 Prince of Wales Bridge route
+  carried 1.058 (1.032–1.081). [verified] Source:
+  [WebTRIS on the Severn crossings](../../catalog/national-highways-webtris-2019-2025-severn-crossings-in-wind.md),
+  whose test was set before running. Splits made after the result put the first fall at
+  20–25 kt, 0.913, and 0.267 at 40 kt and over. Hours carrying under a tenth of their calm
+  volume rose from 3.8% when calm to 53% at 35–40 kt. [verified] Source: same. So the bridge
+  shuts to most traffic in a share of windy hours that rises with the wind. Traffic moves to
+  the other crossing, rather than a few lorries staying off. [inference] Both crossings are
+  bridges, so exposure alone does not set the threshold. The bridge's design and its operator's
+  rule do too. [inference] Whether a closure policy, and not drivers, sets the M48 fall, and
+  what deck wind it answers to, is still [open]. So is whether embankments and lesser
+  exposed sections show any fall beyond open road. [open]
 properties:
   context_kind: weather
 links:
+  - target: ../../catalog/national-highways-webtris-2019-2025-severn-crossings-in-wind.md
+    relationship: cites
   - target: ../../catalog/national-highways-webtris-2016-2025-motorway-traffic-in-strong-wind.md
     relationship: cites
   - target: ../facility/two-lane-rural-road.yml
