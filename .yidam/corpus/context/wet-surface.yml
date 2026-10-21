@@ -20,8 +20,20 @@ description: |
   Kyte's regression, as reported, has no term for falling rain, so its wet-road figure may
   carry rain too. [inference] Of the studies reviewed, only Prevedouros and Chang, in
   Honolulu, are said to have measured "wet pavement (no rain)" as its own condition. The review gives only its pooled 8.3% capacity loss. [verified] Source: p. 2-4.
-  How much of rain's 10–11% capacity loss is due to the wet surface, and how much to falling
-  rain and lower visibility, therefore remains [open]. See [precipitation](precipitation.yml).
+  British motorway counts give a first split. At 29 English MIDAS sites that reach breakdown,
+  2016–2019 and 2022–2025, the 95th percentile of weekday daytime 15-minute flow was 0.965
+  (0.961–0.970) of dry in hours of rain at the nearest airport. It was 0.986 (0.978–0.991) in
+  dry hours within two hours of rain. [verified] Source:
+  [WebTRIS in rain and on a wet road](../../catalog/national-highways-webtris-2016-2025-motorway-flow-in-rain-and-on-a-wet-road.md), whose test was set before running. So the wet road
+  alone carried about two-fifths of the rain loss, 0.41 (0.23–0.64). [verified] Heavy rain
+  cut the same measure to 0.897. Free-flow speed fell by 2.07 mph in rain and 0.49 mph on the
+  wet road after it. [verified] So for flow and speed, unlike grip, falling rain does more
+  than the wet surface, about three-fifths of the flow loss and three-quarters of the slowing.
+  [inference] Mean flow was also about 2% lower in rain, while queues were more frequent.
+  [verified] So part of the fall is lower capacity, though a flow percentile is not a queue
+  discharge rate. [inference] "Wet" here is inferred from recent rain at an airport, not
+  observed on the road. [verified] What the split is at a measured queue discharge is still
+  [open]. See [precipitation](precipitation.yml).
   In British injury collisions, 2021–2025, 11.0% of vehicles on a wet or damp surface skidded,
   against 5.7% on a dry one. [verified] Source:
   [STATS19 flooded surface](../../catalog/dft-stats19-2021-2025-flooded-surface.md). One vehicle
@@ -37,11 +49,13 @@ description: |
   excess in rain and falling rain the rest. [inference] Rain added less in darkness (1.08)
   than in daylight (1.13), so lower visibility does not show as extra skidding. [inference]
   These are crash mixes without exposure, and "fine" may mean rain had just stopped.
-  [verified] So for grip the surface dominates; whether the same holds for capacity, which
-  also turns on visibility and drivers' choice of headway, is still [open]. [inference]
+  [verified] So for grip the surface dominates. For motorway flow it does not, by the
+  counts above. [inference]
 properties:
   context_kind: surface-condition
 links:
+  - target: ../../catalog/national-highways-webtris-2016-2025-motorway-flow-in-rain-and-on-a-wet-road.md
+    relationship: cites
   - target: ../../catalog/bhuiyan-2023-atrf.md
     relationship: cites
   - target: ../../catalog/teschke-2016.md
