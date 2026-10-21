@@ -568,13 +568,13 @@ queue_discharge:
     - {direction: 4, intersection: 3, queues: 30, through_runs_of_4_or_more: 2}
   head_stand_m_p50: 3.97
   by_position:
-    - {position: 2, headways: 213, mean_s: 2.68, median_s: 2.23, p10_s: 1.66, p90_s: 3.41}
-    - {position: 3, headways: 150, mean_s: 2.39, median_s: 2.08, p10_s: 1.48, p90_s: 2.8}
-    - {position: 4, headways: 106, mean_s: 2.21, median_s: 2.06, p10_s: 1.42, p90_s: 2.89}
-    - {position: 5, headways: 74, mean_s: 2.09, median_s: 1.94, p10_s: 1.46, p90_s: 2.81}
-    - {position: 6, headways: 45, mean_s: 1.96, median_s: 1.91, p10_s: 1.44, p90_s: 2.38}
-    - {position: 7, headways: 32, mean_s: 1.85, median_s: 1.82, p10_s: 1.39, p90_s: 2.64}
-    - {position: 8, headways: 21, mean_s: 2.07, median_s: 1.82, p10_s: 1.52, p90_s: 2.9}
+    - {position: 2, headways: 213, mean_s: 2.68, median_s: 2.23, p10_s: 1.66, p90_s: 3.41, mean_ci95_s: [2.37, 3.12]}
+    - {position: 3, headways: 150, mean_s: 2.39, median_s: 2.08, p10_s: 1.48, p90_s: 2.8, mean_ci95_s: [2.08, 2.93]}
+    - {position: 4, headways: 106, mean_s: 2.21, median_s: 2.06, p10_s: 1.42, p90_s: 2.89, mean_ci95_s: [2.05, 2.4]}
+    - {position: 5, headways: 74, mean_s: 2.09, median_s: 1.94, p10_s: 1.46, p90_s: 2.81, mean_ci95_s: [1.94, 2.26]}
+    - {position: 6, headways: 45, mean_s: 1.96, median_s: 1.91, p10_s: 1.44, p90_s: 2.38, mean_ci95_s: [1.82, 2.12]}
+    - {position: 7, headways: 32, mean_s: 1.85, median_s: 1.82, p10_s: 1.39, p90_s: 2.64, mean_ci95_s: [1.69, 2.03]}
+    - {position: 8, headways: 21, mean_s: 2.07, median_s: 1.82, p10_s: 1.52, p90_s: 2.9, mean_ci95_s: [1.83, 2.33]}
     - {position: 9, headways: 16, mean_s: 2.19, median_s: 2.08, p10_s: 1.27, p90_s: 3.17}
     - {position: 10, headways: 11, mean_s: 2.46, median_s: 2.15, p10_s: 1.3, p90_s: 3.62}
     - {position: 11, headways: 7, mean_s: 1.94, median_s: 1.86, p10_s: 1.31, p90_s: 2.65}
@@ -589,6 +589,7 @@ queue_discharge:
   saturation_flow_vphg: 1719
   saturation_from_5_headways: 212
   saturation_from_5_mean_s: 2.035
+  line_speed_from_4: {speeds: 318, p50_ms: 9.53, ci95_ms: [9.31, 9.77]}
 start_wave:
   queues: 115
   speed_p10_kmh: 18.73
@@ -634,6 +635,10 @@ start_wave:
       headway_2_s: 2.04
       saturation_headway_s: 1.663
       saturation_flow_vphg: 2164
+      headways_2_6_s: [2.04, 1.78, 1.67, 1.63, 1.61]
+      move_off_mean_s: 0.878
+      move_off_p50_s: 0.89
+      line_speed_p50_ms: 12.76
     - set: table_i
       parameters: [33.333, 1.6, 2.0, 0.73, 1.67]
       wave_kmh: 13.3
@@ -641,6 +646,10 @@ start_wave:
       headway_2_s: 4.34
       saturation_headway_s: 3.006
       saturation_flow_vphg: 1198
+      headways_2_6_s: [4.34, 3.81, 3.53, 3.35, 3.22]
+      move_off_mean_s: 1.736
+      move_off_p50_s: 1.73
+      line_speed_p50_ms: 7.04
     - set: ring_refit
       parameters: [13.889, 0.6, 1.0, 1.5, 3.0]
       wave_kmh: 25.9
@@ -648,3 +657,32 @@ start_wave:
       headway_2_s: 2.32
       saturation_headway_s: 1.49
       saturation_flow_vphg: 2416
+      headways_2_6_s: [2.32, 1.97, 1.79, 1.68, 1.6]
+      move_off_mean_s: 0.752
+      move_off_p50_s: 0.74
+      line_speed_p50_ms: 9.45
+  released_queue_held:
+    - set: lankershim_pooled
+      hold_s: 0.4
+      wave_kmh: 29.2
+      move_off_mean_s: 0.912
+      move_off_p50_s: 0.92
+      headways_2_6_s: [2.05, 1.79, 1.68, 1.63, 1.62]
+      saturation_headway_s: 1.665
+      line_speed_p50_ms: 12.82
+    - set: lankershim_pooled
+      hold_s: 0.8
+      wave_kmh: 25.2
+      move_off_mean_s: 1.056
+      move_off_p50_s: 1.06
+      headways_2_6_s: [2.16, 1.86, 1.74, 1.68, 1.66]
+      saturation_headway_s: 1.696
+      line_speed_p50_ms: 13.38
+    - set: lankershim_pooled
+      hold_s: 1.2
+      wave_kmh: 19.3
+      move_off_mean_s: 1.378
+      move_off_p50_s: 1.38
+      headways_2_6_s: [2.44, 2.1, 1.98, 1.92, 1.89]
+      saturation_headway_s: 1.886
+      line_speed_p50_ms: 15.37
