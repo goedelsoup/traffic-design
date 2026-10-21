@@ -81,6 +81,21 @@ Crossref.
   distance mean 119.95 m, SD 24.51 m; RT over all rows mean 1.545 s, SD 1.562 s; go-decision
   RT mean 0.540 s (882 rows).
 
+- **Go probability in natural units** (computed here, 2026-10-21, from measures.csv, sha256
+  cb7aad45…). Written down before running: convert the notebook's fixed effects by the
+  predictors' means and standard deviations (n − 1, as R's scale()); expect predicted go
+  shares within 0.10 of the observed in at least 7 of 9 conditions; refit a pooled logit with
+  no driver effects and expect its slopes smaller, 0.8–1.25 per s and 0.035–0.057 per m.
+  - Fixed part of the mixed model, a typical driver: logit P(go) = −13.51 + 1.278·TTA (s) +
+    0.05705·d (m).
+  - Pooled logit over all 1,878 turns: −11.12 + 1.076·TTA (SE 0.073) + 0.0465·d (SE 0.0025).
+  - Predicted against observed go share, typical driver and pooled, in all 9 conditions within
+    0.10. The largest gap is 5 s at 90 m: observed 0.204, predicted 0.121 and 0.174. Both slope
+    ranges were met.
+  - Added after the run: the time gap at which P(go) = 0.5 for an oncoming car held at one
+    speed, −b0/(b_TTA + b_d·v), is 6.33, 5.59, 5.00 and 4.52 s at 15, 20, 25 and 30 m/s for
+    the typical driver, and 6.27, 5.54, 4.97 and 4.50 s pooled.
+
 **Defects noticed:**
 - Sixteen young drivers in a fixed-base simulator. Each faced one oncoming car that appeared
   suddenly while they were stopped; real gaps arrive in a stream that drivers can watch.
@@ -98,3 +113,6 @@ Crossref.
   the min_distance values but is not documented.
 - The OSF folder also holds a parameter CSV with a slightly different group fit (α 1.166,
   β 0.045, θcrit 10.41); SI Table 1 is the version cited here.
+- The pooled logit's standard errors treat 1,878 turns as independent, though each driver made
+  about 120, so they are too small. The typical-driver equation is the fixed part of a model
+  with driver effects, so it is not the share of a population of drivers who would go.
