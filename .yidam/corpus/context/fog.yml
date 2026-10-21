@@ -82,10 +82,22 @@ description: |
   fall in collisions per hour on 20 and 30 mph roads, 0.913, is a fall per vehicle of about
   a tenth. [inference] Fewer trips cannot explain it. Slower or more careful driving in towns
   would, but no urban speeds in fog are held. [inference] The slightly higher peak traffic
-  could be people driving who would have cycled or walked. [inference] That carries a Swiss
-  count to British collisions, and Zürich's accident file holds no dates to test it in one
-  city. So whether fog lowers urban crashes per mile in Britain is still [open], with a
-  fall of about a tenth the reading that the evidence points to.
+  could be people driving who would have cycled or walked. [inference]
+  **English road traffic in fog.** At DfT manual count points within 15 km of 13 English
+  airports, 2015–2025 without 2020–2021, a morning hour in airport fog under 1,000 m carried
+  1.002 (0.963–1.039) times the cars of a clear hour. Each hour is taken against the same
+  count's clear afternoon, in the same airport, road type, clock hour and month. [verified]
+  Source: [DfT counts in fog](../../catalog/dft-raw-counts-2015-2025-traffic-in-fog-hours.md),
+  whose test was set before running. On Minor roads it was 0.999, and under 200 m 0.973
+  (0.918–1.028). Pedal cycles were 0.928 (0.839–1.038). [verified] So fog keeps no cars off
+  ordinary English roads either, and the Swiss count is not needed. [inference] Then the
+  0.913 per hour on 20 and 30 mph roads is a fall of about a tenth per vehicle in towns.
+  [inference] It rests on airport fog, which often misses the road, so the fall in fog proper
+  may be larger. [inference] The counts are weekday daytime and term time only, and they give
+  road type, not speed limit. [verified] So they say nothing of fog in the evening or at
+  night, which the collision reading includes. [inference] What lowers urban crashes per vehicle in fog, slower or
+  more careful driving or fewer people on foot and on cycles, is [open]. No urban speeds in fog
+  are held, and the cycle figure's interval holds 1.
 properties:
   context_kind: weather
 links:
@@ -105,6 +117,8 @@ links:
   - target: ../../catalog/national-highways-webtris-2016-2025-motorway-traffic-in-fog.md
     relationship: cites
   - target: ../../catalog/zurich-motor-traffic-counts-2014-2025-fog-hours.md
+    relationship: cites
+  - target: ../../catalog/dft-raw-counts-2015-2025-traffic-in-fog-hours.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
