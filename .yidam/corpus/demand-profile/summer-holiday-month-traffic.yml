@@ -47,9 +47,17 @@ description: |
   100 km from home, far from "primarily" visitors, so the guidance would keep 1.00 for
   British motorways in August. [inference] The measured gap between commuter and other
   traffic is nonetheless about 7% even on an ordinary weekday afternoon, so a smaller
-  August reduction is not excluded. [inference] The report's own method, queue discharge at a
-  bottleneck in August against the weekday morning peak, would settle it; no such British
-  measurement is held, so the size of any August reduction stays [open].
+  August reduction is not excluded. [inference] The report's own method, queue discharge, has
+  now been applied to British counts. At 15 city-ring motorway sites in dry weather, the mean
+  flow while a queue lasted after breakdown was 1.011 (0.995–1.037) times that of March–June
+  and September–November; at 18 sites on the holiday routes into Devon and Cornwall, over all
+  days, it was 1.022 (0.984–1.108). [verified] Source:
+  [WebTRIS August queue flow](../../catalog/national-highways-webtris-2016-2025-august-queue-discharge.md),
+  whose test was set before running. So British motorway queues in August discharge no slower
+  than in term time, and a driver-population factor below 1 is not supported for them.
+  [inference] August weekend queues on the holiday routes ran 0.946 (0.883–1.084) of the
+  weekday reference at five sites, a check added after the result. [verified] Source: the same
+  entry. Whether holiday weekends alone carry a small reduction is still [open].
   Drivers in injury collisions give a proxy. Among car drivers in motorway collisions, the
   share on personal business or leisure was 41.0% in August against 35.0% in other months,
   the highest of the year. The share over 100 km from home was 16.2% against 14.1%, within
@@ -83,6 +91,8 @@ description: |
 properties:
   period: daily
 links:
+  - target: ../../catalog/national-highways-webtris-2016-2025-august-queue-discharge.md
+    relationship: cites
   - target: ../../catalog/national-highways-webtris-2022-2025-south-west-holiday-routes-august-peak-hour.md
     relationship: cites
   - target: ../../catalog/national-highways-webtris-2016-2025-motorway-august-peak-hour.md
