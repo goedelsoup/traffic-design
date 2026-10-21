@@ -494,6 +494,48 @@ FIXTURES.append({
                "band_source": src(DISCHARGE, "with a 95% bootstrap interval over\n  queues of 2.01–2.19 s", DISCHARGE_TAG,
                                   "The interval is over queues, for the street's mean, not a spread of single headways.")}})
 
+# The set's v0 is a fit value with no speed limit behind it, so no Lankershim fixture tests it.
+V0_UNTESTED = (
+    "v0 is untested here: the data state no speed limit for the street, and the set's v0 of 19.99 m/s "
+    "is a fit value the fit calls loosely pinned. A failure may be the set's v0 or a, not the model.")
+POSITION_TAG = "1.85–2.07. [verified]"
+POSITION_BAND = src(DISCHARGE, "2.37–3.12, 2.08–2.93, 2.05–2.40\n  and 1.94–2.26 s", "1.94–2.26 s. [verified]",
+                    "The interval is over queues, for the street's mean at the position, not a spread of single headways.")
+FIXTURES += [
+    {"id": f"lankershim-discharge-headway-position-{n}", "finding": DISCHARGE, "kind": "empirical", "model": IDM,
+     "parameter_sets": ["lankershim-2005-pooled-fit"], "scenario": "lankershim-queue-discharge",
+     "measure": f"mean_headway_position_{n}",
+     "target": {"value": value, "stated": f"{value:.2f}", "band": band, "unit": "s", "tier": "verified",
+                "source": src(DISCHARGE, span, POSITION_TAG, (
+                    f"The mean rear-to-rear headway of the {word} through car in a queue's leading run, "
+                    "timed as Agent and Crabtree timed rear wheels over the stop bar.")),
+                "band_source": POSITION_BAND}}
+    for n, word, value, band, span in [
+        (2, "second", 2.68, [2.37, 3.12], "mean headway is 2.68 s (213 queues)"),
+        (3, "third", 2.39, [2.08, 2.93], "the third's 2.39"),
+        (4, "fourth", 2.21, [2.05, 2.40], "fourth's 2.21"),
+        (5, "fifth", 2.09, [1.94, 2.26], "the fifth's 2.09"),
+    ]
+] + [{
+    "id": "lankershim-discharge-line-speed", "finding": DISCHARGE, "kind": "empirical", "model": IDM,
+    "parameter_sets": ["lankershim-2005-pooled-fit"], "scenario": "lankershim-queue-discharge",
+    "measure": "median_line_speed",
+    "target": {"value": 9.53, "stated": "9.5", "band": [9.31, 9.77], "unit": "m/s", "tier": "verified",
+               "source": src(DISCHARGE, "Through cars cross\n  the line at a median 9.5 m/s from the fourth position on",
+                             "of 9.31–9.77 m/s. [verified]", (
+                                 "The median speed of through cars from the fourth position on as each front crosses "
+                                 "the line, the start of the intersection's zone, over positions smoothed ±0.5 s. Cars "
+                                 "that stop within 10 s past the line are dropped, but the traffic beyond it is "
+                                 "primarily congested, so a scenario with a clear exit may give a higher speed for "
+                                 "that reason alone.")),
+               "band_source": src(DISCHARGE, "interval over queues of 9.31–9.77 m/s", "of 9.31–9.77 m/s. [verified]",
+                                  "The interval is over queues, for the street's median, not a spread of single cars.")}},
+]
+for f in FIXTURES:
+    if f["id"].startswith("lankershim-discharge-"):
+        source = f["target"]["source"]
+        source["note"] = f"{source['note']} {V0_UNTESTED}" if source.get("note") else V0_UNTESTED
+
 EFFECTS = [
     {"id": "crowding-slows-walking", "cause": "performance-measure/pedestrian-density.yml",
      "mechanism": "mechanism/density-limits-walking-speed.yml", "measure": "human-factor/walking-speed.yml",

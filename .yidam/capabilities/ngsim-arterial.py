@@ -119,6 +119,8 @@ SAT_FROM = 4               # saturation headway from this queue position on, as 
 WAVE_MIN = 4               # vehicles a queue needs for its start wave to be read
 RELEASED = 15              # cars in the model's released queue
 RELEASE_DT = 0.01          # s, the released queue's integration step
+RELEASE_HOLDS = (0.4, 0.8, 1.2)  # s a released car is held after the car ahead moves off
+POSITION_CI = range(2, 9)  # queue positions whose mean headway gets a bootstrap interval
 # Signal cycle: one length for all lines, read from the queue heads' move-offs.
 CYCLE_GRID = tuple(90 + 0.05 * i for i in range(401))   # s, 90-110
 CYCLE_CHECK = tuple(range(60, 151, 10))                 # s, the same statistic at other lengths
@@ -647,7 +649,32 @@ def discharge(qs, rng):
             "mean": sum(flat) / len(flat), "median": quantile(flat, 0.5),
             "ci95": (quantile(means, 0.025), quantile(means, 0.975)),
             "check_mean": sum(h for hs in check for h in hs) / sum(len(hs) for hs in check),
-            "check_headways": sum(len(hs) for hs in check)}
+            "check_headways": sum(len(hs) for hs in check),
+            "position_ci95": position_ci95(qs, rng), "line_speed": line_speed(qs, rng)}
+
+
+def position_ci95(qs, rng):
+    """For each position in POSITION_CI, a 95% bootstrap interval of its mean headway over the
+    queues whose through-car run reaches it."""
+    out = {}
+    for n in POSITION_CI:
+        hs = [(run[n - 1]["rear_cs"] - run[n - 2]["rear_cs"]) / 100
+              for run in (through_cars(q) for q in qs) if len(run) >= n]
+        means = sorted(sum(rng.choice(hs) for _ in hs) / len(hs) for _ in range(BOOTSTRAP))
+        out[n] = (quantile(means, 0.025), quantile(means, 0.975))
+    return out
+
+
+def line_speed(qs, rng):
+    """Median front-crossing speed of through cars from SAT_FROM on, m/s, with a 95% bootstrap
+    interval over queues."""
+    runs = [[c["speed_cms"] / 100 for c in run[SAT_FROM - 1:]]
+            for run in (through_cars(q) for q in qs)]
+    runs = [vs for vs in runs if vs]
+    meds = [quantile([v for vs in (rng.choice(runs) for _ in runs) for v in vs], 0.5)
+            for _ in range(BOOTSTRAP)]
+    return {"speeds": sum(len(vs) for vs in runs), "p50": quantile([v for vs in runs for v in vs], 0.5),
+            "ci95": (quantile(meds, 0.025), quantile(meds, 0.975))}
 
 
 def start_wave(queue):
@@ -709,14 +736,17 @@ def correlation(pairs, rng):
     return pearson(pairs), quantile(rs, 0.025), quantile(rs, 0.975)
 
 
-def released_queue(p, length):
+def released_queue(p, length, hold=0.0):
     """A standing queue of RELEASED cars s0 apart behind a line at 0, released together with
-    nothing ahead. Each car's time to reach STAND and its rear's time over the line."""
+    nothing ahead. Each car's time to reach STAND and its rear's time over the line. With a
+    hold, a standing car may not accelerate until hold seconds after the car ahead reached
+    STAND: a start delay that leaves following a moving car unchanged."""
     v0, t, s0, a, b = p
     root = 2 * math.sqrt(a * b)
     x = [-k * (s0 + length) for k in range(RELEASED)]
     v = [0.0] * RELEASED
     go, cross = [None] * RELEASED, [None] * RELEASED
+    front = [None] * RELEASED
     clock = 0.0
     while cross[-1] is None and clock < 300:
         acc = []
@@ -724,6 +754,9 @@ def released_queue(p, length):
             free = 1 - (v[k] / v0) ** DELTA
             if k == 0:
                 acc.append(a * free)
+                continue
+            if hold and go[k] is None and (go[k - 1] is None or clock < go[k - 1] + hold):
+                acc.append(0.0)
                 continue
             gap = x[k - 1] - x[k] - length
             want = s0 + max(0.0, v[k] * t + v[k] * (v[k] - v[k - 1]) / root)
@@ -735,6 +768,8 @@ def released_queue(p, length):
             v[k] = nv
             if go[k] is None and v[k] >= STAND:
                 go[k] = clock
+            if front[k] is None and x[k] > 0:
+                front[k] = v[k]
             if cross[k] is None and x[k] - length >= 0:
                 cross[k] = clock
     delays = [go[k] - go[k - 1] for k in range(1, RELEASED)]
@@ -742,7 +777,9 @@ def released_queue(p, length):
     later = delays[1:]
     return {"wave": (s0 + length) / (sum(later) / len(later)), "delays": delays[:4],
             "headway": sum(heads[SAT_FROM - 2:]) / len(heads[SAT_FROM - 2:]),
-            "headway_2": heads[0]}
+            "headway_2": heads[0], "headways": heads[:5],
+            "move_off_mean": sum(later) / len(later), "move_off_p50": quantile(later, 0.5),
+            "line_speed_p50": quantile(front[SAT_FROM - 1:], 0.5)}
 
 
 def resultant(times, c):
@@ -1152,6 +1189,7 @@ def main():
     queued_length = quantile([c["length_cm"] / 100 for q in qs for c in q["cars"] if c["class"] == 2], 0.5)
     released = [(name, p, released_queue(p, queued_length))
                 for name, p in (("lankershim_pooled", best), ("table_i", TABLE_I), ("ring_refit", RING_REFIT))]
+    held_queues = [(h, released_queue(best, queued_length, h)) for h in RELEASE_HOLDS]
     cycle = signal_cycle(qs)
     onsets = {id(e): onset_reading(places[id(e)], cycle) for e in at_line}
     on_onset = [e for e in at_line if onsets[id(e)]["group"] == "on_onset"]
@@ -1479,7 +1517,9 @@ def main():
     for n, hs in sorted(flow["by_position"].items()):
         lines.append(f"    - {{position: {n}, headways: {len(hs)}, mean_s: {r(sum(hs) / len(hs), 2)}, "
                      f"median_s: {r(quantile(hs, 0.5), 2)}, p10_s: {r(quantile(hs, 0.1), 2)}, "
-                     f"p90_s: {r(quantile(hs, 0.9), 2)}}}")
+                     f"p90_s: {r(quantile(hs, 0.9), 2)}"
+                     + (f", mean_ci95_s: [{r(flow['position_ci95'][n][0], 2)}, {r(flow['position_ci95'][n][1], 2)}]"
+                        if n in flow["position_ci95"] else "") + "}")
     lines.append(f"  saturation_from_position: {SAT_FROM}")
     lines.append(f"  saturation_queues: {flow['queues']}")
     lines.append(f"  saturation_headways: {flow['headways']}")
@@ -1489,6 +1529,9 @@ def main():
     lines.append(f"  saturation_flow_vphg: {round(3600 / flow['mean'])}")
     lines.append(f"  saturation_from_5_headways: {flow['check_headways']}")
     lines.append(f"  saturation_from_5_mean_s: {r(flow['check_mean'])}")
+    ls = flow["line_speed"]
+    lines.append(f"  line_speed_from_{SAT_FROM}: {{speeds: {ls['speeds']}, p50_ms: {r(ls['p50'], 2)}, "
+                 f"ci95_ms: [{r(ls['ci95'][0], 2)}, {r(ls['ci95'][1], 2)}]}}")
 
     lines.append("start_wave:")
     lines.append(f"  queues: {len(waves)}")
@@ -1531,6 +1574,20 @@ def main():
         lines.append(f"      headway_2_s: {r(out_['headway_2'], 2)}")
         lines.append(f"      saturation_headway_s: {r(out_['headway'], 3)}")
         lines.append(f"      saturation_flow_vphg: {round(3600 / out_['headway'])}")
+        lines.append(f"      headways_2_6_s: [{', '.join(str(r(h, 2)) for h in out_['headways'])}]")
+        lines.append(f"      move_off_mean_s: {r(out_['move_off_mean'], 3)}")
+        lines.append(f"      move_off_p50_s: {r(out_['move_off_p50'], 3)}")
+        lines.append(f"      line_speed_p50_ms: {r(out_['line_speed_p50'], 2)}")
+    lines.append("  released_queue_held:")
+    for h, out_ in held_queues:
+        lines.append(f"    - set: lankershim_pooled")
+        lines.append(f"      hold_s: {h}")
+        lines.append(f"      wave_kmh: {r(out_['wave'] * 3.6, 1)}")
+        lines.append(f"      move_off_mean_s: {r(out_['move_off_mean'], 3)}")
+        lines.append(f"      move_off_p50_s: {r(out_['move_off_p50'], 3)}")
+        lines.append(f"      headways_2_6_s: [{', '.join(str(r(x, 2)) for x in out_['headways'])}]")
+        lines.append(f"      saturation_headway_s: {r(out_['headway'], 3)}")
+        lines.append(f"      line_speed_p50_ms: {r(out_['line_speed_p50'], 2)}")
 
     out = os.path.join(os.environ["YIDAM_OUT"], ".yidam", "computed")
     os.makedirs(out, exist_ok=True)
