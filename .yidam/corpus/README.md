@@ -127,7 +127,7 @@ Sorted by: kind, then alphabetically.
 | [shared-e-scooter-trip-demand.yml](demand-profile/shared-e-scooter-trip-demand.yml) | demand-profile | Shared e-scooter trips across the day and season | 7 | 13v / 6i / 1o | 3v / 1i / 0o | 62 |
 | [signalised-intersection-daily-pedestrians.yml](demand-profile/signalised-intersection-daily-pedestrians.yml) | demand-profile | Daily pedestrian demand at a signalised intersection | 5 | 11v / 4i / 0o | — | 50 |
 | [stadium-event-pulse.yml](demand-profile/stadium-event-pulse.yml) | demand-profile | Pedestrian arrival and departure pulses on a park path to a stadium | 9 | 5v / 25i / 2o | — | 86 |
-| [summer-holiday-month-traffic.yml](demand-profile/summer-holiday-month-traffic.yml) | demand-profile | Summer holiday month traffic (motorways up, towns down) | 13 | 21v / 18i / 2o | 2v / 4i / 0o | 127 |
+| [summer-holiday-month-traffic.yml](demand-profile/summer-holiday-month-traffic.yml) | demand-profile | Summer holiday month traffic (motorways up, towns down) | 13 | 22v / 19i / 2o | 2v / 4i / 0o | 131 |
 | [summer-weekday-commuter-trail-cycling.yml](demand-profile/summer-weekday-commuter-trail-cycling.yml) | demand-profile | Summer weekday cycling on a commuter trail, Monday to Friday | 4 | 14v / 14i / 2o | 1v / 0i / 0o | 74 |
 | [transit-hub-commuter-footfall.yml](demand-profile/transit-hub-commuter-footfall.yml) | demand-profile | Pedestrian footfall outside a city rail terminal on a weekday morning | 8 | 7v / 21i / 3o | 0v / 1i / 0o | 98 |
 | [weekday-am-peak.yml](demand-profile/weekday-am-peak.yml) | demand-profile | Weekday morning peak hour | 3 | 4v / 3i / 0o | — | 28 |
