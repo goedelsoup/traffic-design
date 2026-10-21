@@ -32,7 +32,16 @@ decision: |
     them from the model's formulation span.
   - **Zgonnikov: six nodes, two sets.** `typical-driver` has basis `derived`, converted from the
     authors' z-scored fit. `pooled-over-turns` has basis `fitted`. b0 is in `dimensionless` and
-    b_T in `s⁻¹`, and both export.
+    b_T in `s⁻¹`, and both have engine units.
+  - **What the run at b06775a9 exported** (compute c3284372). Fambro: both sets, each with its
+    headway and `critical_gap`. Zgonnikov `pooled-over-turns`: `b0_pooled` and
+    `b_tta_pooled`. Zgonnikov `typical-driver`: `b0_typical_driver` only. Its b_T node was
+    omitted because its `[verified]` tag lies more than 600 bytes before the value line. The
+    node is not reworded to bring the tag closer, since no node is edited to fit a span. So
+    the typical-driver set lacks two of its three terms and is not runnable from the pack.
+  - **The Zgonnikov names carry the set in them**, `b0_pooled` beside `b0_typical_driver`,
+    because the stem rule names each node from its file. A shared name per coefficient would
+    need NAMES entries, and those wait for city-engine to bind one.
   - **Zgonnikov: b_d stays in m⁻¹ and is omitted.** It is not rescaled to a unit the schema
     has. Each set therefore ships without its distance term. That term is about 4–9 on the
     logit scale over the fitted 90–150 m, so a set run without it gives a go probability near
@@ -43,7 +52,7 @@ rationale: |
     states it. Two T0 nodes would claim it was measured twice.
   - The partial Zgonnikov set follows the pack's convention for partial sets, and dropping the
     whole set instead would treat this model unlike the 36 omitted parameters already in
-    exported models. The cost is a set that is wrong if run alone, and the reply to
+    exported models. The cost is a pooled set that is wrong if run without b_d, and the reply to
     city-engine says so in its first line about the set.
   - Converting b_d to a unit the schema has, such as per foot, would put a figure in the pack
     that the source never stated. The pack has never done that.
