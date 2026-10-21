@@ -394,6 +394,16 @@ OMITTED_FIXTURES = [
         ("min-speed", "slowest car", "0 and 2.1–2.2 km/h"),
         ("speed-sd", "spread across cars", "6.7 and 3.7 km/h"),
     ]
+] + [
+    {"fixture": f"mobil-onramp-peak-rate-{key}", "reason": (
+        f"the peak lane-changing rate at p = {p}, about {stated} per hour and kilometre of both lanes on the 5–6 km "
+        f"section (band {band}), is stated in 1/(h km), and the scenario's inflows of 100–1800 per hour and lane and "
+        "500 per hour on the ramp in veh/h; the schema has neither unit, and stated values are not converted. "
+        "Decided in .yidam/decisions/engine-pack-mobil-fixture.yml")}
+    for key, p, stated, band in [
+        ("p0", 0, "1100", "1050–1150"),
+        ("p1", 1, "600", "550–650"),
+    ]
 ]
 
 
