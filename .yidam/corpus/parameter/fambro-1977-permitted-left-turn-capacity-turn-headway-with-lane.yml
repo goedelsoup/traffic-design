@@ -1,0 +1,25 @@
+class: parameter
+label: Fambro 1977 turn headway H with a left-turn lane
+description: |
+  The turn headway H of the [Fambro permitted left-turn capacity
+  model](../model/fambro-1977-permitted-left-turn-capacity.yml) where the approach has a
+  left-turn lane: 2.5 s. [verified] Source:
+  [Fambro, Messer & Andersen 1977](../../catalog/fambro-1977-unprotected-left-turn-capacity.md)
+  p. 117. It is the time between successive left turners going through the same gap. The 311
+  headways measured at five Texas sites with left-turn lanes averaged 2.48 s, with site means
+  from 2.31 to 2.79 s. [verified] Source: p. 116.
+properties:
+  symbol: H
+  parameter_set: with left-turn lane
+  value: 2.5
+  unit: s
+  distribution: point
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/fambro-1977-permitted-left-turn-capacity.yml
+    relationship: parameter-of
+  - target: ../../catalog/fambro-1977-unprotected-left-turn-capacity.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

@@ -1,0 +1,26 @@
+class: parameter
+label: Zgonnikov 2024 go-probability distance coefficient, pooled over turns
+description: |
+  The distance coefficient b_d of the [Zgonnikov left-turn go-probability
+  model](../model/zgonnikov-2024-left-turn-go-probability.yml), pooled over turns: 0.0465 per
+  metre of the oncoming car's distance, standard error 0.0025. [verified] Source: [Zgonnikov et
+  al. 2024](../../catalog/zgonnikov-2024-left-turn-gap.md), "Go probability in natural units",
+  computed here from the released measures.csv with the test written down before running. It is
+  a logit over all 1,878 turns of sixteen drivers with no driver effects. [verified] Its
+  standard errors treat the turns as independent, so they are too small. [inference] It holds
+  only together with the other two coefficients of its set. [inference]
+properties:
+  symbol: b_d
+  parameter_set: pooled over turns
+  value: 0.0465
+  unit: m⁻¹
+  distribution: point
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/zgonnikov-2024-left-turn-go-probability.yml
+    relationship: parameter-of
+  - target: ../../catalog/zgonnikov-2024-left-turn-gap.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

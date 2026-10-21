@@ -1,0 +1,58 @@
+id: engine-pack-left-turn-sets
+summary: The Fambro permitted left-turn capacity model ships two sets, with and without a left-turn lane, sharing the 4.5 s critical gap; the Zgonnikov go-probability model ships its typical-driver and pooled sets without the distance coefficient, which waits for a per-metre unit and must not be dropped by a user of the set
+context: |
+  The permissive-left-turn-gap-acceptance phase added two models with no parameter nodes, so
+  the pack listed both in omitted_models. city-engine's starter city keeps a protected-only
+  left turn until a permitted one has a set. Nothing city-engine has run is used below.
+  - **Fambro 1977.** The paper recommends a turn headway of 2.5 s with a left-turn lane and
+    2.6 s without, and one critical gap of 4.5 s, measured only at sites with turn lanes but
+    used for both. S1 = 1,750 automobiles per lane-hour, the lane-share constants of P and the
+    floor of 1.6 turns per cycle are also in the paper.
+  - **Zgonnikov 2024.** The go probability has one form and two coefficient sets, the fixed
+    part of the mixed model for a typical driver and a logit pooled over turns. Each set has
+    an intercept, a time-to-arrival coefficient per second and a distance coefficient per
+    metre.
+  - **The pack.** Names come from the file stem unless engine-pack.py's NAMES map holds the
+    path, and that map is kept for names city-engine already binds by. A parameter with no
+    parameter_set goes into every named set of its model. A unit outside the UNITS map is
+    omitted with a reason, never converted. The schema has `1/s` and `1` but no `1/m`.
+    Partial sets are already exported: hcm-pedestrian-critical-gap ships without its walking
+    speed in ft/s.
+decision: |
+  - **Fambro: three nodes, two sets.** `with-left-turn-lane` holds H = 2.5 s and
+    `without-left-turn-lane` H = 2.6 s. T0 = 4.5 s has no parameter_set, so it is copied into
+    both, as the paper uses it. Its basis is `chosen`, from the paper's "selected as a
+    reasonable value", and the headways are `fitted`, from the measured means.
+  - **Fambro: the headways keep their stem names**, `turn_headway_with_lane` and
+    `turn_headway_without_lane`, as the fastest-path sets keep `exponent_plus` and
+    `exponent_minus`. No NAMES entry is added, since city-engine binds no left-turn name yet.
+    A shared name such as `turn_headway` is a change city-engine may ask for.
+  - **Fambro: S1, P's constants and the floor are left out for now.** They are fixed constants
+    of the procedure, not driver parameters. Until they have nodes a user of the set must take
+    them from the model's formulation span.
+  - **Zgonnikov: six nodes, two sets.** `typical-driver` has basis `derived`, converted from the
+    authors' z-scored fit. `pooled-over-turns` has basis `fitted`. b0 is in `dimensionless` and
+    b_T in `s⁻¹`, and both have engine units.
+  - **What the run at b06775a9 exported** (compute c3284372). Fambro: both sets, each with its
+    headway and `critical_gap`. Zgonnikov `pooled-over-turns`: `b0_pooled` and
+    `b_tta_pooled`. Zgonnikov `typical-driver`: `b0_typical_driver` only. Its b_T node was
+    omitted because its `[verified]` tag lies more than 600 bytes before the value line. The
+    node is not reworded to bring the tag closer, since no node is edited to fit a span. So
+    the typical-driver set lacks two of its three terms and is not runnable from the pack.
+  - **The Zgonnikov names carry the set in them**, `b0_pooled` beside `b0_typical_driver`,
+    because the stem rule names each node from its file. A shared name per coefficient would
+    need NAMES entries, and those wait for city-engine to bind one.
+  - **Zgonnikov: b_d stays in m⁻¹ and is omitted.** It is not rescaled to a unit the schema
+    has. Each set therefore ships without its distance term. That term is about 4–9 on the
+    logit scale over the fitted 90–150 m, so a set run without it gives a go probability near
+    zero. The omission's reason names only the unit, so this record and the parameter nodes
+    carry the warning, and `1/m` is a schema request.
+rationale: |
+  - Holding T0 once and copying it keeps one source for one value, which is how the paper
+    states it. Two T0 nodes would claim it was measured twice.
+  - The partial Zgonnikov set follows the pack's convention for partial sets, and dropping the
+    whole set instead would treat this model unlike the 36 omitted parameters already in
+    exported models. The cost is a pooled set that is wrong if run without b_d, and the reply to
+    city-engine says so in its first line about the set.
+  - Converting b_d to a unit the schema has, such as per foot, would put a figure in the pack
+    that the source never stated. The pack has never done that.

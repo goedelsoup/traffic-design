@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "traffic-design",
-  "corpus_commit": "683505c177001dec7138c60dcf15cb63259d8fc2",
+  "corpus_commit": "b06775a9ac9e206297c653ec0bfd52c12352ecaf",
   "produced_by": {
     "kind": "capability",
     "name": "traffic-design/.yidam/capabilities/engine-pack.py",
@@ -219,6 +219,79 @@
                 "node": "parameter/collision-free-speed-model-v0.yml",
                 "span": "value: 1.2",
                 "tier_span": "model](../model/collision-free-speed-model.yml), in the 2015 set: 1.2 m/s. [verified]"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "model/fambro-1977-permitted-left-turn-capacity.yml",
+      "label": "Fambro 1977 permitted left-turn capacity at a pretimed signal",
+      "fidelity": [
+        "macro"
+      ],
+      "formulation": {
+        "node": "model/fambro-1977-permitted-left-turn-capacity.yml",
+        "span": "Q_L = (T_A/C)·Q_L-H, vehicles/h; at least 1.6·3,600/C. [verified]"
+      },
+      "parameter_sets": [
+        {
+          "id": "with-left-turn-lane",
+          "label": "with left-turn lane (fambro-1977-unprotected-left-turn-capacity)",
+          "parameters": [
+            {
+              "name": "turn_headway_with_lane",
+              "symbol": "H",
+              "value": 2.5,
+              "unit": "s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/fambro-1977-permitted-left-turn-capacity-turn-headway-with-lane.yml",
+                "span": "value: 2.5",
+                "tier_span": "left-turn lane: 2.5 s. [verified]"
+              }
+            },
+            {
+              "name": "critical_gap",
+              "symbol": "T0",
+              "value": 4.5,
+              "unit": "s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/fambro-1977-permitted-left-turn-capacity-critical-gap.yml",
+                "span": "value: 4.5",
+                "tier_span": "Texas intersections with left-turn lanes, and \"selected as a reasonable value\". [verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "without-left-turn-lane",
+          "label": "without left-turn lane (fambro-1977-unprotected-left-turn-capacity)",
+          "parameters": [
+            {
+              "name": "turn_headway_without_lane",
+              "symbol": "H",
+              "value": 2.6,
+              "unit": "s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/fambro-1977-permitted-left-turn-capacity-turn-headway-without-lane.yml",
+                "span": "value: 2.6",
+                "tier_span": "left-turn lane: 2.6 s. [verified]"
+              }
+            },
+            {
+              "name": "critical_gap",
+              "symbol": "T0",
+              "value": 4.5,
+              "unit": "s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/fambro-1977-permitted-left-turn-capacity-critical-gap.yml",
+                "span": "value: 4.5",
+                "tier_span": "Texas intersections with left-turn lanes, and \"selected as a reasonable value\". [verified]"
               }
             }
           ]
@@ -1656,6 +1729,67 @@
                 "node": "parameter/weidmann-speed-density-function-v-f.yml",
                 "span": "value: 1.34",
                 "tier_span": "function](../model/weidmann-speed-density-function.yml): 1.34 m/s. [verified]"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "model/zgonnikov-2024-left-turn-go-probability.yml",
+      "label": "Zgonnikov 2024 go probability for a left turn across one oncoming car",
+      "fidelity": [
+        "macro"
+      ],
+      "formulation": {
+        "node": "model/zgonnikov-2024-left-turn-go-probability.yml",
+        "span": "P(go) = 1/(1 + exp(−z)). [verified]"
+      },
+      "parameter_sets": [
+        {
+          "id": "pooled-over-turns",
+          "label": "pooled over turns (zgonnikov-2024-left-turn-gap)",
+          "parameters": [
+            {
+              "name": "b_tta_pooled",
+              "symbol": "b_T",
+              "value": 1.076,
+              "unit": "1/s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/zgonnikov-2024-left-turn-go-probability-b-tta-pooled.yml",
+                "span": "value: 1.076",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "b0_pooled",
+              "symbol": "b0",
+              "value": -11.12,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/zgonnikov-2024-left-turn-go-probability-b0-pooled.yml",
+                "span": "value: -11.12",
+                "tier_span": "the logit scale. [verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "typical-driver",
+          "label": "typical driver (zgonnikov-2024-left-turn-gap)",
+          "parameters": [
+            {
+              "name": "b0_typical_driver",
+              "symbol": "b0",
+              "value": -13.51,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/zgonnikov-2024-left-turn-go-probability-b0-typical-driver.yml",
+                "span": "value: -13.51",
+                "tier_span": "logit scale. [verified]"
               }
             }
           ]
