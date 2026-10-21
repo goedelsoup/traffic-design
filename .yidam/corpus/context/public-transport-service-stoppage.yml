@@ -55,7 +55,8 @@ description: |
   announced in advance, ran on single days, and left about a fifth of trains running and the
   buses on. [verified] Source:
   [Leeds counts on rail strike days](../../catalog/leeds-city-centre-footfall-2022-2023-rail-strike-days.md),
-  Defects. On the 16 strike days, Leeds' central shopping streets carried 0.895 (0.856–0.932)
+  Defects. Each strike lasted one day, but 29 of 37 came within three days of another.
+  [verified] Source: the runs-and-season entry cited below, Set before running. On the 16 strike days, Leeds' central shopping streets carried 0.895 (0.856–0.932)
   times the walkers of the same weekday one and two weeks either side. [verified] Source: the
   same entry, whose test was set before running. Weekdays ran 0.869 and Saturdays 0.924. In
   07:00–09:59 the ratio was 0.865, and on the day after a strike 0.992. [verified] So a rail
@@ -64,7 +65,19 @@ description: |
   or reached the centre another way and walked less is not in the counts. [open] The strikes in June to
   October ran 0.942 and those in December and January 0.861. Leaving out the days with snow
   lying did not change the winter figure. [verified] Why the winter strikes cut more, whether
-  because they came in runs or because of the season, is not in the counts. [open]
+  because they came in runs or because of the season, was tested on 37 strike days to
+  October 2023. [verified] Source:
+  [Leeds counts on strikes in runs and alone](../../catalog/leeds-city-centre-footfall-2022-2024-rail-strikes-runs-and-season.md).
+  In March–October, strikes that came two or three in a week carried 1.029 (0.960–1.095)
+  times the walkers of lone strikes, and winter runs carried 0.918 (0.873–0.965) times those
+  of March–October runs. [verified] Source: the same entry, whose tests were set before
+  running. So the runs do not explain the deeper winter cut. [inference] Without December days
+  as controls, which fall in the busier weeks before Christmas, the winter contrast shrank to
+  0.968 (0.927–1.028). [verified] Source: the same entry, a check added after the result.
+  Whether winter strikes cut walking more for the season or only seem to, against
+  pre-Christmas controls, is not settled by these counts. [open] The day after the last strike
+  of a run was still 0.930 (0.868–0.997), and the day after a lone strike 0.991. [verified]
+  Source: the same entry.
   For a design, footways and crossings near a station should not be sized from counts taken
   on a strike day. [inference]
 
@@ -76,6 +89,8 @@ description: |
 properties:
   context_kind: temporal
 links:
+  - target: ../../catalog/leeds-city-centre-footfall-2022-2024-rail-strikes-runs-and-season.md
+    relationship: cites
   - target: ../flow-phenomenon/bottleneck-capacity-drop.yml
     relationship: related-to
     claim_tag: inference
