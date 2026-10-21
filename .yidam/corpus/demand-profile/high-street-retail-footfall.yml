@@ -74,7 +74,19 @@ description: |
   [Melbourne Pedestrian Counting System, 2025 extract](../../catalog/melbourne-pedestrian-counting-system-2025.md).
   Its Sunday mean of 22,439 was about 5% below the other days' mean, against 26–32% in the
   British centres. [inference] So the Sunday dip is not a general property of shopping streets
-  and may depend on local trading hours, which neither source records. [open]
+  and may depend on local trading hours. [inference] In England and Wales a shop over 280 m²
+  may open on a Sunday only for six continuous hours between 10 am and 6 pm. [verified] Source:
+  [Sunday Trading Act 1994](../../catalog/sunday-trading-act-1994-and-2012-olympic-suspension.md),
+  Sch. 1 paras 1–2. The limit was lifted for the eight Sundays from 22 July to 9 September 2012.
+  [verified] Source: same, the 2012 Act s. 1. On those Sundays Leeds city centre carried 0.927
+  (0.883–0.972) times its usual Sunday share of the week, against the same weeks of other
+  years, and no more of its Sunday walkers came outside 10:00–17:59. [verified] Source:
+  [Leeds Sundays in 2012](../../catalog/leeds-city-centre-footfall-2009-2016-sunday-trading-suspension.md),
+  whose test was set before running and expected a rise. 2012 Sundays with the limit in force
+  were also low, 0.948, so the low figure is not the suspension's. [verified] So lifting the
+  limit for one summer did not shrink the Sunday dip in Leeds. [inference] Whether shops there
+  opened longer is not recorded, so this does not show that permanent hours would leave the dip
+  unchanged. [inference]
   Within one city, under one set of trading hours, the Sunday change ran from −87% to +31%
   across 59 Melbourne sensors in spring 2025; the deepest dips were at station and office
   sensors. The 16 sensors that peaked at midday and were busier on Saturday than on weekdays
@@ -98,6 +110,10 @@ properties:
 links:
   - target: pre-christmas-retail-footfall.yml
     relationship: related-to
+  - target: ../../catalog/sunday-trading-act-1994-and-2012-olympic-suspension.md
+    relationship: cites
+  - target: ../../catalog/leeds-city-centre-footfall-2009-2016-sunday-trading-suspension.md
+    relationship: cites
   - target: ../../catalog/melbourne-pedestrian-counting-system-bourke-street-mall-christmas-2024.md
     relationship: cites
   - target: ../road-user-type/pedestrian.yml
