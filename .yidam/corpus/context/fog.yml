@@ -95,9 +95,19 @@ description: |
   [inference] It rests on airport fog, which often misses the road, so the fall in fog proper
   may be larger. [inference] The counts are weekday daytime and term time only, and they give
   road type, not speed limit. [verified] So they say nothing of fog in the evening or at
-  night, which the collision reading includes. [inference] What lowers urban crashes per vehicle in fog, slower or
-  more careful driving or fewer people on foot and on cycles, is [open]. No urban speeds in fog
-  are held, and the cycle figure's interval holds 1.
+  night, which the collision reading includes. [inference]
+  **Walkers in fog.** In Leeds city centre, 2008–2026, an hour with Leeds Bradford visibility
+  under 1,000 m carried 0.956 (0.940–0.973) times the walkers of a clear hour, in the same
+  counter, year, month, day type and clock hour. [verified] Source:
+  [Leeds footfall in fog](../../catalog/leeds-city-centre-footfall-2008-2026-fog-hours.md),
+  whose test was set before running. Under 200 m it was also 0.956, and in commuting hours
+  0.969. [verified] So fog keeps a few people off foot, about 4%. [inference] Fewer walkers
+  can lower only the collisions that involve one. So this fall alone is too small to give a
+  tenth fewer collisions of all kinds, and most of the fall per vehicle in towns is left to
+  how people drive, ride and walk in fog. [inference] The airport stands higher and about
+  10 km away, so the fall in the centre's own fog may be larger. [inference] How much of the
+  fall is slower or more careful driving is [open], since no urban speeds in fog are held, and
+  the cycle figure's interval holds 1.
 properties:
   context_kind: weather
 links:
@@ -119,6 +129,8 @@ links:
   - target: ../../catalog/zurich-motor-traffic-counts-2014-2025-fog-hours.md
     relationship: cites
   - target: ../../catalog/dft-raw-counts-2015-2025-traffic-in-fog-hours.md
+    relationship: cites
+  - target: ../../catalog/leeds-city-centre-footfall-2008-2026-fog-hours.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
