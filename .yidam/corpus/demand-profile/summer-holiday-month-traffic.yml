@@ -57,7 +57,11 @@ description: |
   than in term time, and a driver-population factor below 1 is not supported for them.
   [inference] August weekend queues on the holiday routes ran 0.946 (0.883–1.084) of the
   weekday reference at five sites, a check added after the result. [verified] Source: the same
-  entry. Whether holiday weekends alone carry a small reduction is still [open].
+  entry. Set against weekend queues outside August instead, only 3 of the 18 sites held
+  enough weekend queues to compare, and that test, set before running, reads nothing from
+  under 5. [verified] Source: the same entry, "August weekends against term-time weekends".
+  On these routes a weekend queue is mostly an August event. [inference] Whether holiday
+  weekends alone carry a small reduction is still [open], and these counts cannot settle it.
   Drivers in injury collisions give a proxy. Among car drivers in motorway collisions, the
   share on personal business or leisure was 41.0% in August against 35.0% in other months,
   the highest of the year. The share over 100 km from home was 16.2% against 14.1%, within
