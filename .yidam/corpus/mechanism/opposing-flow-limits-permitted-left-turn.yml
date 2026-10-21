@@ -1,0 +1,41 @@
+class: mechanism
+label: Opposing flow limits a permitted left turn at a signal
+description: |
+  At a signal with no protected arrow, a left turner may go only through gaps in the opposing
+  traffic, and cannot start until the opposing queue that built up during red has cleared.
+  "the left-turn capacity of an intersection having no exclusive turn phase is a function not
+  only of the probability of gaps occurring in the opposing traffic stream but also of the
+  length of the gaps." [verified] Source:
+  [Fambro, Messer and Andersen 1977](../../catalog/fambro-1977-unprotected-left-turn-capacity.md)
+  p. 114. Opposing flow acts twice: it lengthens the queue to clear, shortening the time open
+  to turning, and it thins the gaps in that time. [inference] So capacity falls faster than
+  at a roundabout entry as the conflicting flow rises. [inference]
+  Turning lanes on the opposing approach are not equally loaded, and the turner must wait for
+  the busiest one. [verified] Source: p. 114, Figure 4.
+properties:
+  pathway: |
+    No protected phase → the turn yields to opposing traffic → during red the opposing queue
+    builds → on green the turner waits for the longest opposing lane to discharge → in the
+    rest of the green the turner accepts gaps of at least the critical gap, and queued turners
+    follow at the turn headway → more opposing flow means a longer clearance and fewer
+    acceptable gaps → fewer turns per hour. [verified] The steps are the paper's model. Their
+    rates are its Texas measurements of 1974–75. [verified]
+  direction_of_effect: decreases
+  standing: verified
+links:
+  - target: ../control-scheme/fixed-time-signal-control.yml
+    relationship: acts-on
+    claim_tag: verified
+    source: fambro-1977-unprotected-left-turn-capacity
+  - target: ../behavior/gap-acceptance.yml
+    relationship: produces
+    claim_tag: verified
+    source: fambro-1977-unprotected-left-turn-capacity
+  - target: conflicting-flow-limits-entry-capacity.yml
+    relationship: related-to
+  - target: ../control-scheme/protected-left-turn-phasing.yml
+    relationship: related-to
+  - target: ../../catalog/fambro-1977-unprotected-left-turn-capacity.md
+    relationship: cites
+  - target: ../mechanism.ont.yml
+    relationship: instance-of

@@ -1,0 +1,54 @@
+class: model
+label: Zgonnikov 2024 go probability for a left turn across one oncoming car
+description: |
+  The probability that a driver stopped at the line turns in front of an oncoming car rather
+  than waiting, as a logistic function of the car's time gap and distance gap when it
+  appears. [verified] Source:
+  [Zgonnikov et al. 2024](../../catalog/zgonnikov-2024-left-turn-gap.md) Table 2 and the OSF
+  notebook, whose mixed logit has both gaps z-scored. Put back into seconds and metres, the
+  fixed part, for a typical driver, is −13.51 + 1.278 per second + 0.0571 per metre. A logit
+  pooled over all 1,878 turns, with no driver effects, gives −11.12 + 1.076 per second +
+  0.0465 per metre. [verified] Source: the catalog entry, computed here from measures.csv
+  with the test written down before running. Both reproduce the go share of all nine
+  conditions to within 0.10. [verified]
+  **What the coefficients say.** At a given time gap, a farther car, which is a faster one,
+  is gone in front of more often. Holding speed fixed, both terms grow together, so the time
+  gap at which half go is 6.3 s for a car at 15 m/s, 5.6 s at 20, 5.0 s at 25 and 4.5 s at
+  30. [verified] Source: same, added after the run. So these drivers waited for a longer gap
+  from a slower car, the reverse of what the margin for error favours. [inference] Fambro's 4.5 s critical gap at a
+  Texas signal is shorter than any of these up to 30 m/s, but it was measured in a stream,
+  by another definition, on moving drivers, so the two are not one quantity. [inference]
+  Source: [the Fambro model](fambro-1977-permitted-left-turn-capacity.yml).
+  **Bounds, from the study itself.** Sixteen drivers aged 22–34 in a fixed-base simulator,
+  each stopped at the line, each facing one car that appeared suddenly at 90–150 m and 4–6 s,
+  at 15–37.5 m/s. [verified] Source: Method. Outside those ranges the equation is an
+  extrapolation. [inference] How older drivers, rolling turns or a stream of oncoming
+  vehicles change the share of gaps accepted is [open]; see the
+  [maneuver](../maneuver/far-side-turn-across-oncoming.yml). The typical-driver equation is
+  not a population share; the pooled one is, for these sixteen drivers. [inference]
+  The authors' own model is a drift-diffusion process on TTA + β·d, which also gives the
+  response time; its group parameters are in the catalog entry. [verified] The logistic form
+  here gives only the choice. [inference]
+properties:
+  model_family: statistical
+  formulation: |
+    P(go) = 1/(1 + exp(−z)). [verified]
+    Typical driver (mixed-model fixed part): z = −13.51 + 1.278·T + 0.05705·d. [verified]
+    Pooled over turns: z = −11.12 + 1.076·T + 0.0465·d. [verified]
+    T is the oncoming car's time to arrival (s) and d its distance (m), both when it appears
+    and the driver is stopped. Fitted for T in 4–6 s and d in 90–150 m. [verified]
+    Converted here from the authors' z-scored estimates (−0.2827, 1.0445, 1.3984) by the
+    released data's means 4.996 s and 119.95 m and SDs 0.8174 s and 24.51 m. [verified]
+    For a car at a constant speed v, T50 = −b0/(b_T + b_d·v). [inference]
+links:
+  - target: ../human-factor/time-to-arrival-judgement.yml
+    relationship: parameterized-by
+    claim_tag: inference
+  - target: ../maneuver/far-side-turn-across-oncoming.yml
+    relationship: related-to
+  - target: ../behavior/gap-acceptance.yml
+    relationship: related-to
+  - target: ../../catalog/zgonnikov-2024-left-turn-gap.md
+    relationship: cites
+  - target: ../model.ont.yml
+    relationship: instance-of

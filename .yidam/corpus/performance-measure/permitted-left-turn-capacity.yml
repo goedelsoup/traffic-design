@@ -1,0 +1,23 @@
+class: performance-measure
+label: Permitted left-turn capacity at a signal
+description: |
+  The most vehicles per hour that can turn across the opposing traffic at a signal when the
+  turn has no protected arrow and must yield. [inference] It is set by the share of the cycle
+  left once the opposing queue has cleared, and by how many gaps in the opposing flow turners
+  accept in that time. [verified] Source:
+  [Fambro, Messer and Andersen 1977](../../catalog/fambro-1977-unprotected-left-turn-capacity.md)
+  pp. 114–115. It is the signal counterpart of a roundabout's
+  [entry-lane capacity](entry-lane-capacity.yml), with a queue-clearance term the roundabout
+  does not have. [inference]
+properties:
+  measure_family: efficiency
+  unit: vehicles/h per approach
+  better_when: higher
+links:
+  - target: ../interaction/far-side-turn-opposing-through-conflict.yml
+    relationship: measures
+    claim_tag: inference
+  - target: ../../catalog/fambro-1977-unprotected-left-turn-capacity.md
+    relationship: cites
+  - target: ../performance-measure.ont.yml
+    relationship: instance-of
