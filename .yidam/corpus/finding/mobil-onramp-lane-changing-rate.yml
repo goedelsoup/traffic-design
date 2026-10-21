@@ -1,0 +1,59 @@
+class: finding
+label: In Kesting, Treiber and Helbing's two-lane simulation, MOBIL under symmetric rules peaks at about 1,100 lane changes per hour and kilometre with p = 0 and about 600 with p = 1, on the section away from the on-ramp
+description: |
+  The authors ran the [MOBIL lane-changing model](../model/mobil-lane-changing.yml) on the
+  [Intelligent Driver Model](../model/intelligent-driver-model.yml), on a two-lane road 10 km
+  long with an on-ramp at 7.5 km. They measured the lane-changing rate against traffic density.
+  [verified] Source:
+  [Kesting, Treiber & Helbing 2007](../../catalog/kesting-treiber-helbing-2007-mobil.md)
+  pp. 9–13. These are model outputs from the authors' own code, not observations of drivers.
+  [verified] Source: same, p. 15, where calibration against trajectory data is "the next step".
+
+  **The measure.** The road is cut into cells of 1 km and 1 min. In each cell the number n of
+  lane changes and the average density are found, and the rate is n/(∆x∆t). [verified] Source:
+  same, pp. 10–12, Eq. 10. The rates are then averaged over cells in the same density
+  interval, whose width is not stated. [verified] Source: same, p. 12. The rate is stated per
+  hour and kilometre of road, not per lane, and the density per kilometre and lane. [verified]
+  Source: same, Figure 3 axes. So n counts the changes in both lanes of the 1 km cell, and a
+  change from either lane counts once. [inference] The markers of Figure 3 lie about
+  2 vehicles/km/lane apart, which suggests intervals of that width. [inference] The authors
+  report that other cell sizes and intervals "have not changed the results qualitatively".
+  [verified] Source: same, p. 12.
+
+  **The runs behind the curves.** Figure 3 pools runs with upstream inflows from 100 to
+  1,800 vehicles/h/lane and a constant ramp flow of 500 vehicles/h. It is measured in the
+  sections from 5 to 6 km and from 7 to 8 km. [verified] Source: same, p. 12 and the Figure 3
+  caption. The single inflow of 1,000 vehicles/h/lane belongs to the spatial run of Figure 2,
+  not to these curves. [verified] Source: same, p. 9.
+
+  **The peaks.** Under symmetric rules the text gives a maximum of "about 1100/h/km" at p = 0
+  and "only 600" at p = 1, at about 15 vehicles/km/lane. [verified] Source: same, p. 13. It
+  does not say which section these are. [verified] Read from the plot, the 5–6 km curve
+  peaks near 1,080 at p = 0 and near 630 at p = 1, and the on-ramp section's curve near 1,330
+  and 840. So the stated maxima are the homogeneous section's. [inference] Read as rounded to
+  the nearest hundred, "about 1100" spans 1,050–1,150 and "600" spans 550–650, and the
+  plotted 5–6 km peaks lie inside both. [inference] Near 30 vehicles/km/lane the 5–6 km rate
+  is "negligible", while the text's "still about 100–200 lane changes per hour and kilometer"
+  at high density matches only the on-ramp section's curve. [inference]
+properties:
+  method: simulation
+  effect_value: 1100
+  effect_unit: lane changes per hour and kilometre of two-lane road, peak over density, symmetric rules, p = 0, the 5–6 km section (600 at p = 1)
+  conditions: |
+    IDM with T 1.2 s, a 1.5 m/s², b 2 m/s² and s0 2 m. Cars have v0 120 km/h and a length of
+    4 m, and trucks v0 80 km/h and 12 m. Each vehicle's v0 is uniformly distributed ±20%
+    about its type's, and 20% are trucks. δ and s1 are not stated. [verified] MOBIL with
+    ∆a_th 0.1 m/s² and b_safe 4 m/s². The followers' accelerations are computed with their
+    own parameters. Changes are instantaneous, checked every step of an explicit 0.25 s
+    update. [verified] Two lanes, 10 km, open boundaries. The on-ramp at 7.5 km has a 300 m
+    merging lane that ends in a standing virtual vehicle, and merging vehicles use p = 0.
+    [verified] Whether a merge from the ramp counts as a lane change in the 7–8 km section
+    is not stated. [verified] Source:
+    [Kesting, Treiber & Helbing 2007](../../catalog/kesting-treiber-helbing-2007-mobil.md)
+    pp. 9–13.
+  standing: inference
+links:
+  - target: ../../catalog/kesting-treiber-helbing-2007-mobil.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

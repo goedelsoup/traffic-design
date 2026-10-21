@@ -3,7 +3,7 @@ name: "Kesting, Treiber & Helbing 2007 — MOBIL: general lane-changing model fo
 description: "Defines lane-change incentive and safety criteria in terms of the accelerations a car-following model computes for the changing vehicle and its old and new followers, weighted by a politeness factor; simulated with the IDM on a two-lane road with an on-ramp. No empirical calibration. Read in full from the authors' preprint."
 type: paper
 obtained: true
-retrieved: 2026-10-01
+retrieved: 2026-10-21
 location:
   - kind: url
     value: https://mtreiber.de/publications/MOBIL_TRB.pdf
@@ -53,6 +53,42 @@ The whole preprint, pp. 1–17.
   (1978)" (p. 13). Under symmetric rules, p = 1 "increases the mean speed of both lanes for
   traffic densities of about ρ ≤ 20 /km/lane" (p. 14). Raising Δa_th from 0.1 to 0.3 m/s²
   cut the peak by about 100/h/km; b_safe had negligible influence (p. 13).
+- **Re-read on 2026-10-21 for the run and its measure (pp. 9–14, Figure 3).** The same
+  preprint, sha256 ce10163b….
+  - *Vehicles* (p. 9). Desired speeds are "uniformly distributed … with a variation of ±20%
+    for each single vehicle". The vehicle length is "4 m for cars and 12 m for trucks". δ and
+    s1 are not stated.
+  - *Update* (p. 9). Explicit, ∆t = 0.25 s. 0.25, 0.1 and 0.01 s gave "only a marginal
+    quantitative difference" in lane-changing rates. MOBIL's accelerations for the followers
+    are evaluated "with the model parameters of the respective successors".
+  - *Merge* (p. 9). The ramp is a lane ending in "a 'virtual vehicle' standing at the end of
+    the merging lane". The merging vehicle has p = 0.
+  - *Two runs.* The spatial run of Figure 2 has a constant inflow of 1000 vehicles/h/lane
+    (p. 9). The rate–density curves of Figure 3 come from "multiple simulations … with
+    inflows varying from 100 vehicles/h/lane up to 1800 vehicles/h/lane and a constant ramp
+    flow of Qrmp = 500 vehicles/h" (p. 12).
+  - *The measure* (pp. 10–12). "The road is divided into subsections, e.g., of length
+    ∆x = 1 km, and time is divided into time intervals of durations ∆t = 1 min." In each cell,
+    "the number n of lane changes and the average density ρ is determined", and
+    r(ρ) = n/(∆x∆t) (Eq. 10). Then "we average over all lane-changing rates belonging to the
+    same density interval". The interval's width is not stated for the rate. "Taking
+    different values of ∆x, ∆t, or ∆ρ have not changed the results qualitatively." The rate
+    axis is "1/(h km)" and the density axis "vehicles/km/lane".
+  - *Sections* (Figure 3 caption). The curves are "measured in the road sections [5, 6] km
+    and [7, 8] km". The text calls the first homogeneous and the second the one "including the
+    merging area" (p. 13).
+  - *Where the stated figures lie* (p. 13). The maximum "is located between 10/km/lane (for
+    p = 1 and asymmetric rules), and 15/km/lane (other cases)". Rates "on the homogeneous road
+    section around x = 5.5 km are negligible" near 30 vehicles/km/lane. "For high traffic
+    densities, the lane-changing rate does not drop to zero. There are still about 100–200
+    lane changes per hour and kilometer."
+  - *Figure 3, symmetric rules, read from the plot.* At p = 0 the [5, 6] km curve peaks
+    near 1,080 per hour and km, at about 13–15 vehicles/km/lane, and the [7, 8] km curve near
+    1,330, at about 12. At p = 1 they peak near 630, at about 15, and near 840, at about 11–13.
+    The markers lie about 2 vehicles/km/lane apart. At 30 vehicles/km/lane and above, the
+    [5, 6] km curve falls to about 0 and the [7, 8] km curve stays at about 170–440.
+  - *Speeds* (p. 13). The mean speeds of Figure 4 come from a virtual detector at x = 5 km,
+    in 1-min samples, with density from Q = ρV and classes 2 /km/lane wide.
 - **Validation.** "research into empirical justification and model calibration and
   validation is the next step using highly resolved trajectory data" (p. 15).
 
@@ -65,5 +101,13 @@ The whole preprint, pp. 1–17.
 - The lane-change rates are simulation outputs of one parameter set on one road layout; no
   observed rate is compared except the one-line agreement with Sparmann (1978), which was
   not read.
+- **The stated maxima do not name their section.** The text's "about 1100" and "600" sit
+  under a list headed by both sections. Figure 3 places them on the homogeneous [5, 6] km
+  curve, whose peaks are near 1,080 and 630. The on-ramp section peaks near 1,330 and 840.
+  The "100–200" at high density fits only the on-ramp section. (Reader's inference, from the
+  figure.)
+- **The density cell is not fully defined.** Whether ρ is per lane over the 1 km cell, and
+  whether a ramp vehicle's merge counts as a lane change, is not said. The axis label gives
+  per lane.
 - The change is instantaneous, so the model says nothing about lane-change duration or the
   lateral movement. (Reader's inference, from p. 9.)

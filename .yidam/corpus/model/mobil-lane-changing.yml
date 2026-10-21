@@ -12,7 +12,10 @@ description: |
   on the followers against the changer's own gain. [verified] Source: pp. 6–7. In the
   authors' two-lane simulation with an on-ramp, the peak lane-changing rate was about
   1,100 per hour-km at p = 0 and about 600 at p = 1, under symmetric rules. [verified]
-  Source: pp. 12–13. Under the same rules, p = 1 raised mean speed in both lanes up to about
+  Source: pp. 12–13. These maxima are the section away from the on-ramp, counted per
+  kilometre of both lanes in 1 km × 1 min cells; the run and the measure are in
+  [the on-ramp lane-changing finding](../finding/mobil-onramp-lane-changing-rate.yml).
+  [inference] Under the same rules, p = 1 raised mean speed in both lanes up to about
   20 vehicles/km/lane. [verified] Source: p. 14. So in the model, with symmetric
   rules, fewer and more considerate lane changes move traffic faster. [inference] Whether real drivers' politeness is near 0,
   near 1, or spread across that range is [open]; the authors call calibration against
