@@ -89,6 +89,25 @@ Of the 485 August events, 195 began on a Friday, 104 on a Monday and 82 on a Sat
 weekend queues ran a few per cent below the weekday reference at four or five sites, with
 intervals that span 1. Before breakdown, the South West's August flows were about 3% higher.
 
+## August weekends against term-time weekends
+
+Added on 2026-10-21, to set August weekend queues against weekend queues outside August
+rather than against weekdays. The test was written before running, on the same South West
+events. Strata need at least 3 August and 5 reference weekend events, and a result from fewer
+than 5 sites is reported but not read.
+
+| South West, weekend events | Median | 95% interval | Sites |
+|---|---:|---:|---:|
+| August weekends ÷ reference weekends | 1.000 | 0.990–1.101 | 3 |
+| Saturdays only, 3 events each | 1.096 | 1.009–1.197 | 4 |
+| Weekdays at the same 3 sites | 1.000 | 0.926–1.002 | 3 |
+| Pre-breakdown flow, weekends | 0.980 | 0.966–1.028 | 3 |
+
+Only 3 of the 18 sites hold enough weekend queues outside August: 44 reference weekend events
+against 27 in August at those sites. By the rule set before running, nothing is read from these
+figures. On these routes a weekend queue is mostly an August event, so the counts cannot set
+August weekends against term-time ones.
+
 ## Defects noticed
 
 - **Few sites.** Fifteen city-ring sites and 18 South West sites met the thresholds. A
