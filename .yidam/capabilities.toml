@@ -151,6 +151,7 @@ reads  = [
   ".yidam/corpus/finding/lankershim-signal-cycle.yml",
   ".yidam/corpus/finding/nchrp-731-brake-response-deceleration.yml",
   ".yidam/corpus/finding/bottleneck-specific-flow-experiments.yml",
+  ".yidam/corpus/finding/mobil-onramp-lane-changing-rate.yml",
   ".yidam/corpus/performance-measure/pedestrian-density.yml",
   ".yidam/corpus/mechanism/density-limits-walking-speed.yml",
   ".yidam/corpus/human-factor/walking-speed.yml",
