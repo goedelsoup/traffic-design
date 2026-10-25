@@ -7,7 +7,8 @@ same leader in the same lane, and fits the IDM to them by simulating each follow
 recorded leader and minimising the error in the gap. It also scores the corpus's two existing
 parameter sets, Table I and the ring refit, on the same segments, and compares starts and
 stops with no car ahead, as at the front of a queue at a red light, against those behind one,
-and reads queue discharge headways at the intersections' entry lines by queue position.
+and reads queue discharge headways at the intersections' entry lines by queue position, with
+what lay past each line for the queues' heads.
 Writes
 $YIDAM_OUT/.yidam/computed/ngsim-arterial.yml. Standard library only; deterministic.
 
@@ -121,6 +122,7 @@ RELEASED = 15              # cars in the model's released queue
 RELEASE_DT = 0.01          # s, the released queue's integration step
 RELEASE_HOLDS = (0.4, 0.8, 1.2)  # s a released car is held after the car ahead moves off
 POSITION_CI = range(2, 9)  # queue positions whose mean headway gets a bootstrap interval
+HEAD_AFTER = (5, 10, 15)   # s after a queue head's front crosses its line that its speed is read
 # Signal cycle: one length for all lines, read from the queue heads' move-offs.
 CYCLE_GRID = tuple(90 + 0.05 * i for i in range(401))   # s, 90-110
 CYCLE_CHECK = tuple(range(60, 151, 10))                 # s, the same statistic at other lengths
@@ -736,24 +738,26 @@ def correlation(pairs, rng):
     return pearson(pairs), quantile(rs, 0.025), quantile(rs, 0.975)
 
 
-def released_queue(p, length, hold=0.0):
+def released_queue(p, length, hold=0.0, head_a=None):
     """A standing queue of RELEASED cars s0 apart behind a line at 0, released together with
-    nothing ahead. Each car's time to reach STAND and its rear's time over the line. With a
-    hold, a standing car may not accelerate until hold seconds after the car ahead reached
-    STAND: a start delay that leaves following a moving car unchanged."""
+    nothing ahead. Each car's time to reach STAND and its rear's time over the line, and the
+    head's speed HEAD_AFTER seconds after its front crossed. With a hold, a standing car may
+    not accelerate until hold seconds after the car ahead reached STAND: a start delay that
+    leaves following a moving car unchanged. With head_a, the head alone takes that a."""
     v0, t, s0, a, b = p
     root = 2 * math.sqrt(a * b)
     x = [-k * (s0 + length) for k in range(RELEASED)]
     v = [0.0] * RELEASED
     go, cross = [None] * RELEASED, [None] * RELEASED
     front = [None] * RELEASED
+    head_cross, head_after = None, []
     clock = 0.0
-    while cross[-1] is None and clock < 300:
+    while (cross[-1] is None or len(head_after) < len(HEAD_AFTER)) and clock < 300:
         acc = []
         for k in range(RELEASED):
             free = 1 - (v[k] / v0) ** DELTA
             if k == 0:
-                acc.append(a * free)
+                acc.append((head_a or a) * free)
                 continue
             if hold and go[k] is None and (go[k - 1] is None or clock < go[k - 1] + hold):
                 acc.append(0.0)
@@ -772,6 +776,11 @@ def released_queue(p, length, hold=0.0):
                 front[k] = v[k]
             if cross[k] is None and x[k] - length >= 0:
                 cross[k] = clock
+        if head_cross is None and x[0] > 0:
+            head_cross = clock
+        if head_cross is not None and len(head_after) < len(HEAD_AFTER) \
+                and clock >= head_cross + HEAD_AFTER[len(head_after)]:
+            head_after.append(v[0])
     delays = [go[k] - go[k - 1] for k in range(1, RELEASED)]
     heads = [cross[k] - cross[k - 1] for k in range(1, RELEASED)]
     later = delays[1:]
@@ -779,7 +788,68 @@ def released_queue(p, length, hold=0.0):
             "headway": sum(heads[SAT_FROM - 2:]) / len(heads[SAT_FROM - 2:]),
             "headway_2": heads[0], "headways": heads[:5],
             "move_off_mean": sum(later) / len(later), "move_off_p50": quantile(later, 0.5),
-            "line_speed_p50": quantile(front[SAT_FROM - 1:], 0.5)}
+            "line_speed_p50": quantile(front[SAT_FROM - 1:], 0.5), "head_after": head_after}
+
+
+def past_line(qs, trips, crossing_data, cycle):
+    """What lay past the line for each queue whose run of through cars reaches SAT_FROM, read
+    from its head's trip: whether the road ahead was clear as its front crossed, and its speed
+    HEAD_AFTER seconds later. Where the next line downstream is in view, the two lines'
+    distance apart and the later one's onset after the earlier's, and of the heads, how many
+    reached it without standing, stood first, or left view first; with the time they took and
+    their speed over it."""
+    by_trip = {(t["period"], t["vehicle"]): t for t in trips}
+    by_crossing = {(c["period"], c["vehicle"], c["direction"], c["intersection"]): c
+                   for c in crossing_data["crossings"]}
+    along = {(d, ii): cm / 100 for d, ii, cm in crossing_data["lines_cm"]}
+    after = {}
+    for d in QUEUE_DIRECTIONS:
+        order = sorted((x, ii) for (dd, ii), x in along.items() if dd == d)
+        for (x1, i1), (x2, i2) in zip(order, order[1:]):
+            after[(d, i1)] = (i2, x2 - x1)
+    heads, speeds, lines = [], {s: [] for s in HEAD_AFTER}, {}
+    for q in qs:
+        run = through_cars(q)
+        if len(run) < SAT_FROM:
+            continue
+        h = run[0]
+        t = by_trip.get((h["period"], h["vehicle"]))
+        if t is None:
+            continue
+
+        def at(cs):
+            k = (cs / 10 - t["frame"]) / STEP
+            i = int(k)
+            if k < 0 or i + 1 >= len(t["x"]):
+                return None
+            return t["x"][i] + (t["x"][i + 1] - t["x"][i]) * (k - i), i
+        x0, i0 = at(h["front_cs"])
+        heads.append(t["clear"][i0])
+        for s in HEAD_AFTER:
+            lo, hi = at(h["front_cs"] + 100 * s - 50), at(h["front_cs"] + 100 * s + 50)
+            if lo is not None and hi is not None:
+                speeds[s].append(hi[0] - lo[0])
+        line = lines.setdefault(q["approach"], {"heads": 0, "reached": [], "stood": 0, "left": 0})
+        line["heads"] += 1
+        if q["approach"] not in after:
+            continue
+        nxt, apart = after[q["approach"]]
+        for k in range(i0 + 1, len(t["x"]) - 1):
+            if t["x"][k] - x0 >= apart:
+                c = by_crossing.get((h["period"], h["vehicle"], q["approach"][0], nxt))
+                line["reached"].append(((k - i0) * STEP / 10, c and c["speed_cms"] / 100))
+                break
+            if (t["x"][k + 1] - t["x"][k - 1]) / (2 * STEP / 10) < STAND:
+                line["stood"] += 1
+                break
+        else:
+            line["left"] += 1
+    for (d, ii), line in lines.items():
+        if (d, ii) in after:
+            nxt, apart = after[(d, ii)]
+            line.update(next=nxt, apart=apart, onset_after=(cycle["lines"][(d, nxt)]["onset"]
+                                                            - cycle["lines"][(d, ii)]["onset"]) % cycle["length"])
+    return {"heads": len(heads), "clear": sum(heads), "speeds": speeds, "lines": lines}
 
 
 def resultant(times, c):
@@ -1190,7 +1260,10 @@ def main():
     released = [(name, p, released_queue(p, queued_length))
                 for name, p in (("lankershim_pooled", best), ("table_i", TABLE_I), ("ring_refit", RING_REFIT))]
     held_queues = [(h, released_queue(best, queued_length, h)) for h in RELEASE_HOLDS]
+    free_head_a = quantile(start_a, 0.5)
+    free_head = released_queue(best, queued_length, head_a=free_head_a)
     cycle = signal_cycle(qs)
+    beyond = past_line(qs, trips, crossing_data, cycle)
     onsets = {id(e): onset_reading(places[id(e)], cycle) for e in at_line}
     on_onset = [e for e in at_line if onsets[id(e)]["group"] == "on_onset"]
     met = wave_onsets(waves, cycle)
@@ -1258,6 +1331,12 @@ def main():
         "    lane and crossed within 15 s of moving off; each car behind it in the lane follows it",
         "    while it stood there from before the head moved off and moved off within 5 s of the",
         "    car ahead. A car that stands within 10 s past the line is dropped and ends the queue.",
+        "    Past the line: for each queue whose run of through cars reaches the fourth position,",
+        "    its head's trip gives whether the road ahead was clear (no vehicle within 60 m) as its",
+        "    front crossed, and its speed over ±0.5 s at 5, 10 and 15 s after. Where the next",
+        "    line downstream is in view, the head reached it, stood first, or left view first; the",
+        "    lines' distance apart is between their positions, and the next line's onset after",
+        "    this one's is between their signal-cycle onsets, modulo the cycle.",
         "    Headways are between rear crossings, over each queue's leading run of through cars",
         "    (class 2, movement 1); the saturation headway is their mean from the fourth position",
         "    on, with a 95% bootstrap interval resampling queues (2,000, seed 20050616).",
@@ -1268,6 +1347,7 @@ def main():
         "    median length stand s0 apart behind the line and are released together with nothing",
         "    ahead (0.01 s steps); the wave is the spacing over the mean start delay from the",
         "    third car on, and the headway is between rear crossings from the fourth car on.",
+        "    The free-head queue gives its head alone the free-start fits' median a.",
         "    Spread: the variance of wave speed less the mean squared standard error of each",
         "    queue's slope, as a standard deviation between queues with a 95% bootstrap interval,",
         "    for all queues and for those of through cars only; eta squared over the approaches.",
@@ -1532,6 +1612,27 @@ def main():
     ls = flow["line_speed"]
     lines.append(f"  line_speed_from_{SAT_FROM}: {{speeds: {ls['speeds']}, p50_ms: {r(ls['p50'], 2)}, "
                  f"ci95_ms: [{r(ls['ci95'][0], 2)}, {r(ls['ci95'][1], 2)}]}}")
+    lines.append("  past_line:")
+    lines.append(f"    heads: {beyond['heads']}")
+    lines.append(f"    clear_at_crossing: {beyond['clear']}")
+    lines.append("    head_speed_after_crossing:")
+    for s_, vs in beyond["speeds"].items():
+        lines.append(f"      - {{after_s: {s_}, heads: {len(vs)}, p10_ms: {r(quantile(vs, 0.1), 1)}, "
+                     f"p50_ms: {r(quantile(vs, 0.5), 1)}, p90_ms: {r(quantile(vs, 0.9), 1)}}}")
+    lines.append("    by_line:")
+    for (d, ii), v in sorted(beyond["lines"].items()):
+        row = f"      - {{direction: {d}, intersection: {ii}, heads: {v['heads']}"
+        if "next" in v:
+            reached = v["reached"]
+            row += (f", next_intersection: {v['next']}, apart_m: {r(v['apart'], 1)}, "
+                    f"next_onset_after_s: {r(v['onset_after'], 1)}, reached: {len(reached)}, "
+                    f"stood_first: {v['stood']}, left_view_first: {v['left']}")
+            if reached:
+                row += (f", time_p50_s: {r(quantile([x[0] for x in reached], 0.5), 1)}, "
+                        f"speed_there_p50_ms: {r(quantile([x[1] for x in reached if x[1] is not None], 0.5), 1)}")
+        else:
+            row += ", next_intersection: null"
+        lines.append(row + "}")
 
     lines.append("start_wave:")
     lines.append(f"  queues: {len(waves)}")
@@ -1578,6 +1679,16 @@ def main():
         lines.append(f"      move_off_mean_s: {r(out_['move_off_mean'], 3)}")
         lines.append(f"      move_off_p50_s: {r(out_['move_off_p50'], 3)}")
         lines.append(f"      line_speed_p50_ms: {r(out_['line_speed_p50'], 2)}")
+        lines.append(f"      head_speed_after_crossing_ms: [{', '.join(str(r(v, 1)) for v in out_['head_after'])}]")
+    lines.append("  released_queue_free_head:")
+    lines.append("    set: lankershim_pooled")
+    lines.append(f"    head_a: {r(free_head_a, 2)}")
+    lines.append(f"    wave_kmh: {r(free_head['wave'] * 3.6, 1)}")
+    lines.append(f"    move_off_mean_s: {r(free_head['move_off_mean'], 3)}")
+    lines.append(f"    headways_2_6_s: [{', '.join(str(r(x, 2)) for x in free_head['headways'])}]")
+    lines.append(f"    saturation_headway_s: {r(free_head['headway'], 3)}")
+    lines.append(f"    line_speed_p50_ms: {r(free_head['line_speed_p50'], 2)}")
+    lines.append(f"    head_speed_after_crossing_ms: [{', '.join(str(r(v, 1)) for v in free_head['head_after'])}]")
     lines.append("  released_queue_held:")
     for h, out_ in held_queues:
         lines.append(f"    - set: lankershim_pooled")
