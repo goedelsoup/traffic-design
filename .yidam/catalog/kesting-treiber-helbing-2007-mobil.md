@@ -105,9 +105,10 @@ The whole preprint, pp. 1–17.
     "models a certain inertia and prevents lane changes if the overall advantage is only
     marginal" (p. 6). No least time between one vehicle's changes, and no delay before a
     change takes effect, is stated anywhere in the preprint.
-  - *Code* (p. 8 and references). The only software named is "Treiber, M., 2006. The website
-    http://www.traffic-simulation.de provides an interactive simulation of the Intelligent
-    Driver Model (IDM) in combination with the lane-changing model MOBIL", cited for the IDM's
+  - *Code* (p. 8 and references). The only software named is Treiber 2006, a reference
+    entry that gives the website traffic-simulation.de (scheme dropped here) as one that
+    "provides an interactive simulation of the Intelligent Driver Model (IDM) in combination
+    with the lane-changing model MOBIL". It is cited for the IDM's
     "descriptive parameters". The preprint does not say that the runs of Figures 2–4 used it,
     and it describes no code of its own. That website was not read.
 - **Validation.** "research into empirical justification and model calibration and
