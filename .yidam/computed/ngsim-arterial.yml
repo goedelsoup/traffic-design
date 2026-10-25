@@ -53,6 +53,12 @@ method:
     lane and crossed within 15 s of moving off; each car behind it in the lane follows it
     while it stood there from before the head moved off and moved off within 5 s of the
     car ahead. A car that stands within 10 s past the line is dropped and ends the queue.
+    Past the line: for each queue whose run of through cars reaches the fourth position,
+    its head's trip gives whether the road ahead was clear (no vehicle within 60 m) as its
+    front crossed, and its speed over ±0.5 s at 5, 10 and 15 s after. Where the next
+    line downstream is in view, the head reached it, stood first, or left view first; the
+    lines' distance apart is between their positions, and the next line's onset after
+    this one's is between their signal-cycle onsets, modulo the cycle.
     Headways are between rear crossings, over each queue's leading run of through cars
     (class 2, movement 1); the saturation headway is their mean from the fourth position
     on, with a 95% bootstrap interval resampling queues (2,000, seed 20050616).
@@ -63,6 +69,7 @@ method:
     median length stand s0 apart behind the line and are released together with nothing
     ahead (0.01 s steps); the wave is the spacing over the mean start delay from the
     third car on, and the headway is between rear crossings from the fourth car on.
+    The free-head queue gives its head alone the free-start fits' median a.
     Spread: the variance of wave speed less the mean squared standard error of each
     queue's slope, as a standard deviation between queues with a 95% bootstrap interval,
     for all queues and for those of through cars only; eta squared over the approaches.
@@ -590,6 +597,20 @@ queue_discharge:
   saturation_from_5_headways: 212
   saturation_from_5_mean_s: 2.035
   line_speed_from_4: {speeds: 318, p50_ms: 9.53, ci95_ms: [9.31, 9.77]}
+  past_line:
+    heads: 106
+    clear_at_crossing: 47
+    head_speed_after_crossing:
+      - {after_s: 5, heads: 81, p10_ms: 9.2, p50_ms: 11.5, p90_ms: 14.3}
+      - {after_s: 10, heads: 79, p10_ms: 11.1, p50_ms: 15.0, p90_ms: 18.2}
+      - {after_s: 15, heads: 61, p10_ms: 12.8, p50_ms: 17.8, p90_ms: 21.6}
+    by_line:
+      - {direction: 2, intersection: 2, heads: 58, next_intersection: 3, apart_m: 208.1, next_onset_after_s: 56.4, reached: 57, stood_first: 0, left_view_first: 1, time_p50_s: 16.0, speed_there_p50_ms: 19.5}
+      - {direction: 2, intersection: 3, heads: 1, next_intersection: 4, apart_m: 138.6, next_onset_after_s: 14.6, reached: 0, stood_first: 1, left_view_first: 0}
+      - {direction: 2, intersection: 4, heads: 12, next_intersection: null}
+      - {direction: 4, intersection: 1, heads: 14, next_intersection: null}
+      - {direction: 4, intersection: 2, heads: 19, next_intersection: 1, apart_m: 118.4, next_onset_after_s: 74.8, reached: 14, stood_first: 0, left_view_first: 5, time_p50_s: 12.0, speed_there_p50_ms: 11.4}
+      - {direction: 4, intersection: 3, heads: 2, next_intersection: 2, apart_m: 193.1, next_onset_after_s: 24.8, reached: 1, stood_first: 1, left_view_first: 0, time_p50_s: 24.5, speed_there_p50_ms: 7.7}
 start_wave:
   queues: 115
   speed_p10_kmh: 18.73
@@ -639,6 +660,7 @@ start_wave:
       move_off_mean_s: 0.878
       move_off_p50_s: 0.89
       line_speed_p50_ms: 12.76
+      head_speed_after_crossing_ms: [16.8, 19.9, 20.0]
     - set: table_i
       parameters: [33.333, 1.6, 2.0, 0.73, 1.67]
       wave_kmh: 13.3
@@ -650,6 +672,7 @@ start_wave:
       move_off_mean_s: 1.736
       move_off_p50_s: 1.73
       line_speed_p50_ms: 7.04
+      head_speed_after_crossing_ms: [3.7, 7.3, 10.9]
     - set: ring_refit
       parameters: [13.889, 0.6, 1.0, 1.5, 3.0]
       wave_kmh: 25.9
@@ -661,6 +684,16 @@ start_wave:
       move_off_mean_s: 0.752
       move_off_p50_s: 0.74
       line_speed_p50_ms: 9.45
+      head_speed_after_crossing_ms: [7.4, 12.4, 13.7]
+  released_queue_free_head:
+    set: lankershim_pooled
+    head_a: 1.9
+    wave_kmh: 29.3
+    move_off_mean_s: 0.91
+    headways_2_6_s: [2.37, 1.97, 1.81, 1.73, 1.69]
+    saturation_headway_s: 1.71
+    line_speed_p50_ms: 11.8
+    head_speed_after_crossing_ms: [9.4, 16.7, 19.4]
   released_queue_held:
     - set: lankershim_pooled
       hold_s: 0.4
