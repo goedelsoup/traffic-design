@@ -453,9 +453,10 @@ Sorted by: kind, then alphabetically.
 | [bpr-volume-delay-function.yml](model/bpr-volume-delay-function.yml) | model | BPR volume delay function | 5 | 11v / 6i / 1o | 1v / 2i / 0o | 58 |
 | [brake-light-cellular-automaton.yml](model/brake-light-cellular-automaton.yml) | model | Brake-light cellular automaton for highway traffic | 4 | 12v / 4i / 0o | 1v / 1i / 0o | 54 |
 | [collision-free-speed-model.yml](model/collision-free-speed-model.yml) | model | Collision-free speed model | 7 | 13v / 6i / 1o | 0v / 1i / 0o | 66 |
-| [fambro-1977-permitted-left-turn-capacity.yml](model/fambro-1977-permitted-left-turn-capacity.yml) | model | Fambro 1977 permitted left-turn capacity at a pretimed signal | 5 | 12v / 5i / 1o | 2v / 0i / 0o | 62 |
+| [fambro-1977-permitted-left-turn-capacity.yml](model/fambro-1977-permitted-left-turn-capacity.yml) | model | Fambro 1977 permitted left-turn capacity at a pretimed signal | 5 | 13v / 6i / 1o | 2v / 0i / 0o | 66 |
 | [fastest-path-speed-radius.yml](model/fastest-path-speed-radius.yml) | model | Fastest-path speed–radius relation | 9 | 10v / 4i / 0o | 0v / 3i / 0o | 71 |
 | [floor-field-cellular-automaton.yml](model/floor-field-cellular-automaton.yml) | model | Floor-field cellular automaton | 10 | 17v / 8i / 1o | 0v / 2i / 0o | 89 |
+| [gap-acceptance-queue-delay.yml](model/gap-acceptance-queue-delay.yml) | model | Delay to a stream giving way to random priority traffic, from Adams' delay for a lone driver to the time-dependent queue delay near capacity | 6 | 12v / 12i / 1o | 0v / 3i / 0o | 84 |
 | [gazis-herman-maradudin-dilemma-zone.yml](model/gazis-herman-maradudin-dilemma-zone.yml) | model | Gazis–Herman–Maradudin dilemma zone model | 6 | 5v / 5i / 1o | 0v / 1i / 0o | 48 |
 | [generalized-centrifugal-force-model.yml](model/generalized-centrifugal-force-model.yml) | model | Generalized centrifugal force model | 8 | 11v / 3i / 1o | 2v / 3i / 0o | 74 |
 | [hcm-2010-roundabout-entry-capacity.yml](model/hcm-2010-roundabout-entry-capacity.yml) | model | HCM 2010 roundabout entry capacity, delay and queue | 8 | 14v / 8i / 1o | — | 83 |
