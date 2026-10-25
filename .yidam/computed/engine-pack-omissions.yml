@@ -1,10 +1,10 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: 3555eb664d068298c3f96b5b72942bd0ac6fd1b7
+input_commit: b3f596a79646162240b39dd4e53bba835047015e
 exported:
   models: 20
   parameter_sets: 30
-  parameters: 102
+  parameters: 108
   scenarios: 15
   fixtures: 27
   effects: 1
@@ -103,10 +103,6 @@ omitted_parameters:
     reason: "unit 'unstated' has no engine unit"
   - node: parameter/pedestrian-behavioral-heuristics-model-mass.yml
     reason: "unit 'kg' has no engine unit"
-  - node: parameter/pedestrian-behavioral-heuristics-model-phi-crowd.yml
-    reason: "unit '°' has no engine unit"
-  - node: parameter/pedestrian-behavioral-heuristics-model-phi-two-person.yml
-    reason: "unit '°' has no engine unit"
   - node: parameter/pouw-2024-stair-speed-mixture-asc-mu-f-linear.yml
     reason: "unit 'm/s per ped/m²' has no engine unit"
   - node: parameter/pouw-2024-stair-speed-mixture-asc-mu-f-quadratic.yml
@@ -139,12 +135,6 @@ omitted_parameters:
     reason: "unit 'kg/(m·s)' has no engine unit"
   - node: parameter/social-force-model-mass-2000.yml
     reason: "unit 'kg' has no engine unit"
-  - node: parameter/social-force-model-sight-angle-1995.yml
-    reason: "unit '°' has no engine unit"
-  - node: parameter/social-force-model-u0-1995.yml
-    reason: "unit 'm²/s²' has no engine unit"
-  - node: parameter/social-force-model-v0-repulsion-1995.yml
-    reason: "unit 'm²/s²' has no engine unit"
   - node: parameter/time-to-collision-power-law-k.yml
     reason: "unit 'arbitrary' has no engine unit"
   - node: parameter/zgonnikov-2024-left-turn-go-probability-b-distance-typical-driver.yml

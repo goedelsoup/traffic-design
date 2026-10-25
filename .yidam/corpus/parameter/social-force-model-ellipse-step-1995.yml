@@ -1,0 +1,21 @@
+class: parameter
+label: Social force model ellipse step Δt (1995 simulation)
+description: |
+  The step Δt by which another walker's speed stretches the elliptical potential of the
+  [Social force model](../model/social-force-model.yml), in the 1995 simulation set: 2 s.
+  [verified] Source: [Helbing & Molnár 1995](../../catalog/helbing-molnar-1995.md), eq. 4.
+properties:
+  symbol: Δt
+  parameter_set: 1995 simulation
+  value: 2
+  unit: s
+  distribution: point
+  basis: chosen
+  standing: verified
+links:
+  - target: ../model/social-force-model.yml
+    relationship: parameter-of
+  - target: ../../catalog/helbing-molnar-1995.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

@@ -1,0 +1,66 @@
+id: engine-pack-social-force-1995
+summary: With m^2/s^2 and deg in city-engine's schema, the pack exports the social force model's V⁰, U⁰ and 2φ with the 1995 set, read as the engine reads the angle, and the set's ellipse step Δt of 2 s, which the source states and the corpus had not held; the source sets no bound on the push where the ellipse's b falls to zero, gives fluctuations no size and ran none, and holds walls only by their potential
+context: |
+  city-engine asked four questions, drafted against traffic-design at b06775a9 and main at
+  125e94bd, and read here at 548f1e12. From its 7a2ca34 its schema lists `m^2/s^2`, already
+  SI, and `deg`, converted to radians. Its crowd-probe counts of walkers escaping walls are
+  evidence about the engine, not about walkers. None is used below, and none is cited as a
+  claim.
+  - **What the pack held out.** Three parameter nodes of the 1995 simulation set, each for
+    its unit: V⁰ = 2.1 m²/s², U⁰ = 10 m²/s² and 2φ = 200°.
+  - **The source, re-read on 2026-10-25.** The arXiv text of Helbing and Molnár 1995 (PDF
+    sha256 9eee6fd4…6746a9), with eqs. 4, 5, 7, 8, 10 and 13 and §IV.
+    - "For ∆t in formula (4) we took ∆t = 2s." s_β := v_β Δt "is of the order of the step
+      width of pedestrian β". [verified] The catalog held the value and the model node did
+      not.
+    - Eq. 7 gives weight 1 if e · f ≥ ‖f‖ cos φ, so φ is the half-angle. Eq. 8 applies it to
+      the pedestrian term, as w(e_α, −f_αβ), and to the attraction term, and gives none for
+      borders. [verified] The model node had said all three were weighted.
+    - The potentials are exponential with no hard core and no cap: "Potentials with a hard
+      core would be more realistic, of course, but they will not yield other results since
+      the simulated pedestrians always keep enough distance." [verified]
+    - "For simplicity, no attractive effects … or fluctuations were taken into account." No
+      amplitude or distribution is given. [verified]
+    - Borders act through U_αB(‖r_αB‖) alone, measured to the nearest piece of border.
+      [verified]
+    - Walkways were 10 m wide, and Fig. 3 is at 0.3 pedestrians/m². [verified]
+decision: |
+  - **Question 1: yes.** UNITS maps `m²/s²` to `m^2/s^2` and `°` to `deg`. V⁰, U⁰ and 2φ are
+    exported in the 1995 set as `v0_repulsion`, `u0` and `sight_angle`, the names the engine
+    binds. 2φ is the full angle of sight. A walker weighs a force fully when the other walker
+    lies within 100° of its desired direction e_α on either side. That is the engine's
+    reading, and it is eq. 7's: φ = 100° and cos φ ≈ −0.17. Eq. 7 measures from the desired
+    direction e_α, not the direction of motion. The engine should check which it uses.
+  - **Question 2, the step: 2 s.** A new parameter node holds it,
+    parameter/social-force-model-ellipse-step-1995.yml, and it is exported in the 1995 set as
+    `ellipse_step`. The engine's 0.25 s is its own value. Once the pack carries 2 s, keeping
+    0.25 s is a gameplay departure from the set, for the engine to label as such. The
+    corpus does not reword the set to fit the engine's walls.
+  - **Question 2, the bound: no.** The source sets none. From eq. 4, the gradient of b has no
+    bound as b falls to zero, on the segment the other walker covers in Δt. [inference] The
+    authors set a hard core aside, saying their walkers kept their distance. They showed that
+    on 10 m walkways at about 0.3 walkers/m². The engine's probes run at 1 to 3 per m² in a
+    4 m corridor. Nothing in the source says whether the set keeps its walkers apart there,
+    and the model node holds that [open]. Nothing is exported for a bound.
+  - **Question 3: no.** The source names the fluctuation term and its causes but gives no
+    amplitude or distribution, and its simulations used none. Leaving them out is what the
+    1995 runs did. Nothing is exported.
+  - **Question 4: no.** Borders act through U⁰ e^{−d/R} alone, and the text holds no rule
+    that stops a walker crossing one. The engine's wall rule is its own. Eq. 8 gives the
+    border force no sight weight, though eq. 9 writes F_αB with e_α among its arguments.
+    Whether 1995's borders were weighted cannot be read from the page, and nothing is
+    exported for it.
+rationale: |
+  - **A unit the schema now carries is no longer a reason to omit.** All three values were
+    held out only for their units, and all three are [verified] in nodes whose spans already
+    sit in reach.
+  - **The source states Δt, so the set is incomplete without it.** It is as much a value of
+    the 1995 simulations as σ or R. Its absence from the model node was an extraction gap,
+    and the engine's question found it, as engine-pack-schema-units found δ.
+  - **An equation's singularity is the model's, not the walkers'.** That the push grows
+    without bound near b = 0 follows from eq. 4 and is tagged [inference] as a property of
+    the formulation. The engine's escape counts say how its integrator meets that property.
+    They are kept out of the corpus, as its brief asks.
+  - **Unstated stays unstated.** A fluctuation amplitude, a force cap, a wall rule or a
+    border weight would each assert something the page does not give.
+  - **No conformance outcome changes.** The pack has no social force fixture.
