@@ -125,6 +125,14 @@ description: |
   [verified] So a single T per driver is a simplification that matters for platoon stability,
   not only for calibration. [inference] See
   [growth of speed oscillations along a platoon](../flow-phenomenon/platoon-oscillation-growth.yml).
+  The formulation below writes s* with no floor, so behind a leader pulling away fast enough
+  s* falls below s0. The corpus's own calculators, `.yidam/capabilities/idm-ring.py` and
+  `ngsim-arterial.py`, floor its dynamic part, T·v + v·Δv/(2√(a·b)), at zero, so their s*
+  never falls below s0. [verified] MOBIL's authors write the run's s* with no floor and no s1
+  term. [verified] Source:
+  [Kesting, Treiber & Helbing 2007](../../catalog/kesting-treiber-helbing-2007-mobil.md)
+  p. 8, Eq. 9. Whether a source the corpus holds states the floor, and how far it moves a
+  run's figures, is [open].
 properties:
   model_family: microscopic-simulation
   formulation: |
