@@ -45,8 +45,20 @@ description: |
   Unheld, the released cars cross the line from the fourth position at a median 12.8 m/s,
   against the street's 9.5. Under the ring refit they cross at 9.4 m/s and discharge at
   1.49 s. [verified] Source: the released_queue entries. So a lower crossing speed alone does
-  not give the street's discharge either. What sets it, the set's v0 and a or the road
-  beyond the line, is [open]. Table I's wave sits near
+  not give the street's discharge either.
+  **A gentler head.** Given alone the 1.90 m/s² of
+  [the free-start fits](idm-red-light-start-stop.yml), with the rest at the pooled 3.814, the
+  queue's start ran back at 29.3 km/h, its cars moved off 0.91 s apart, and its second to sixth
+  headways were 2.37, 1.97, 1.81, 1.73 and 1.69 s. It discharged at 1.71 s from the fourth
+  position, and its cars crossed the line at a median 11.8 m/s. [verified] Source: the
+  released_queue_free_head entry of the same block. So a slower head lifts the second
+  headway most and the discharge little, and still leaves it a fifth short of 2.09 s.
+  [inference] Five, 10 and 15 s after crossing, that model head moved at 9.4, 16.7 and
+  19.4 m/s, and the street's heads at a median 11.5, 15.0 and 17.8 m/s, with the road ahead of
+  them mostly clear; see
+  [the road past the line](lankershim-queue-discharge.yml). [verified] So the street's road
+  beyond the line held its queues no more than the model's empty one, and what sets the
+  discharge, the set's v0 and a or the model's form, is [open]. Table I's wave sits near
   the freeway figures but its queue leaves at half the observed rate, so no one set here
   fits both. [inference]
   **Where the spread comes from.** Part of it is each queue's own fit: a slope through four

@@ -103,7 +103,9 @@ description: |
   [the Lankershim start wave](../finding/lankershim-queue-start-wave.yml). So a set fitted
   to following discharges a signal queue about a fifth too fast. [inference] Held to move
   off as late as those drivers, the same queue still discharges at 1.70 s, so the late
-  start is not what the set misses. [inference] What it misses is [open].
+  start is not what the set misses. [inference] Nor is a gentler first car, at 1.71 s, or
+  the road past the line, which let the street's queue heads through. [inference] What it
+  misses is [open].
   It is a model of following only. Lane changes, which Stern et al. name as the further
   trigger on multi-lane roads, are outside it. [verified]
   Its authors' group supplied the missing decision as a separate rule, the

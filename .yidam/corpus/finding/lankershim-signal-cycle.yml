@@ -22,6 +22,18 @@ description: |
   green came. [inference] Whether these signals were fixed-time or actuated within a common
   cycle is [open]: the data hold no phases, and a head's own start delay and distance from
   the line spread its move-off too.
+  **Between lines.** Along each direction the next line lies 208 m past northbound 2 and
+  139 m past northbound 3, and 193 m past southbound 3 and 118 m past southbound 2. The next
+  line's green onset falls after this one's by 56.4, 14.6, 24.8 and 74.8 s of the cycle.
+  [verified] Source: the past_line entry of the queue_discharge block of the same file. Each
+  onset is read from its own line's heads, and northbound 3 has 16, so its two offsets are the
+  least certain. [inference] The data hold no green durations. 57 of the 58 heads leaving
+  northbound 2 passed northbound 3 without standing, a median 16.0 s after crossing.
+  [verified] They reached it about 20 s after their own line's onset, some 36 s before the
+  onset read at northbound 3. So either northbound 3's green ran on for at least about 60 s
+  from its previous onset, or the onset read there from 16 heads is not when it turned green.
+  [inference]
+  Whether these signals ran a progression for that direction is [open].
   **What it reads.** A car standing at a line with no one ahead waited out a red when it moved
   off as that line's heads do, and a car that moved off far from the onset stopped for
   something else. [inference] Read so, 23 of the 32 such stops in lanes 1–5 were red-light
