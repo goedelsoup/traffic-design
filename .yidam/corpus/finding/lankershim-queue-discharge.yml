@@ -41,7 +41,18 @@ description: |
   by one street. [inference]
   It is one street, one morning peak, and most of the long queues are on one approach.
   [verified] The traffic is "primarily congested", per the dataset's metadata, though cars held up
-  past the line are dropped. [verified] Lankershim's own conditions, its pedestrians, lane
+  past the line are dropped. [verified]
+  **Past the line.** From the fourth position on, the car ahead of a counted car is the car
+  before it in the queue, so what lay beyond the line shows in each queue's head. [inference]
+  As its front crossed, 47 of the 106 heads had no vehicle within 60 m ahead. Five, 10 and 15 s
+  later they moved at a median 11.5, 15.0 and 17.8 m/s, over the 81, 79 and 61 heads still in
+  view. Northbound into intersection 2, 57 of 58 heads reached the next line, 208 m on,
+  without standing, a median 16.0 s after crossing and at a median 19.5 m/s; one left view
+  first. Southbound into intersection 2, 14 of 19 reached the next line, 118 m on, without
+  standing, at a median 11.4 m/s, and 5 left view first. [verified] Source: the past_line entry
+  of the queue_discharge block. So the road past the line let the queues' heads through,
+  most of all at the line with most queues, and the 9.5 m/s crossing speed is the queue's own,
+  not a hold-up beyond it. [inference] Lankershim's own conditions, its pedestrians, lane
   widths and grade, are not adjusted for, so this is a prevailing rate, not a base.
   [inference]
   No signal phases are in the data. [verified] Each line's green onset is read from its
