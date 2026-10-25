@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "traffic-design",
-  "corpus_commit": "b06775a9ac9e206297c653ec0bfd52c12352ecaf",
+  "corpus_commit": "73747bdb93d61c6e0d07619cdd725415288cd4c8",
   "produced_by": {
     "kind": "capability",
     "name": "traffic-design/.yidam/capabilities/engine-pack.py",
@@ -757,7 +757,7 @@
         {
           "id": "lankershim-2005-pooled-fit",
           "label": "The IDM fitted to car following on one signalized Los Angeles arterial, pooled over 2,015 segments",
-          "context": "Lankershim Boulevard, 16 June 2005, 8:30–9:00 a.m., primarily congested; one street, one morning peak, one signal plan. Fitted to the gap from a city start. T and s0 are pinned to within 0.02 s and 0.05 m; a, b and v0 are not. Not a general urban set: the IDM node reads city streets at T of about 1.0–1.4 s and s0 of about 1.5–3 m [inference], and a of about 2 for the first car away and 2.5–4 behind it, with b of about 1.5–2, from this one arterial.",
+          "context": "Lankershim Boulevard, 16 June 2005, 8:30–9:00 a.m., primarily congested; one street, one morning peak, one signal plan. Fitted to the gap from a city start. T and s0 are pinned to within 0.02 s and 0.05 m; a, b and v0 are not. Not a general urban set: the IDM node reads city streets at T of about 1.0–1.4 s and s0 of about 1.5–3 m [inference], and a of about 2 for the first car away and 2.5–4 behind it, with b of about 1.5–2, from this one arterial. Its a was fitted to following; free_start_max_acceleration is the a fitted to free starts, for a car with no one ahead.",
           "parameters": [
             {
               "name": "v0",
@@ -816,7 +816,7 @@
                 "node": "finding/idm-urban-arterial-fit.yml",
                 "span": "a 3.814 m/s², b 1.086 m/s² and v0 19.99 m/s (72 km/h), with an RMS gap error of 4.63 m.",
                 "tier_span": "[verified] Source: the pooled block",
-                "note": "Not pinned by following data: the two starts reach the same error 0.73 m/s² apart in a and 0.14 in b."
+                "note": "Not pinned by following data: the two starts reach the same error 0.73 m/s² apart in a and 0.14 in b. Fitted to cars following a leader, not to a car with no one ahead; for a queue's head, or any car starting on a clear road, see free_start_max_acceleration."
               },
               "valid_range": {
                 "min": 3.814,
@@ -827,6 +827,30 @@
                   "span": "From Table I it gives T 1.129 s, s0 2.938 m, a 4.541, b 0.943 and v0 19.74, at 4.63 m too.",
                   "tier_span": "[verified] Source: the pooled block",
                   "note": "The range spans the city start and the Table I start, which reach the same 4.63 m RMS error."
+                }
+              }
+            },
+            {
+              "name": "free_start_max_acceleration",
+              "symbol": "a",
+              "value": 1.9,
+              "unit": "m/s^2",
+              "tier": "verified",
+              "source": {
+                "node": "finding/idm-red-light-start-stop.yml",
+                "span": "with a of 1.90 m/s² at the median (1.32–2.46), one fit at a bound, and v0 of 13.8 m/s at the",
+                "tier_span": "median. [verified] Source: free_start_fits.",
+                "note": "The median a of the IDM's free-road start fitted to each of 240 starts from a standstill to 8 m/s with no vehicle within 60 m ahead, 1.32–2.46 from the 10th to the 90th percentile. Each start was fitted with its own v0, a median 13.8 m/s, not with this set's v0, and the pooled fit to following never set it. For the first car away from a standstill, as a queue's head; the other cars keep max_acceleration."
+              },
+              "valid_range": {
+                "min": 1.32,
+                "max": 2.46,
+                "tier": "verified",
+                "source": {
+                  "node": "finding/idm-red-light-start-stop.yml",
+                  "span": "with a of 1.90 m/s² at the median (1.32–2.46)",
+                  "tier_span": "median. [verified] Source: free_start_fits.",
+                  "note": "The 10th to 90th percentile of the 240 single-start fits, a spread between starts."
                 }
               }
             },
@@ -2394,7 +2418,7 @@
             "node": "finding/lankershim-queue-discharge.yml",
             "span": "A car\n  that stops within 10 s past the line is dropped, and so are the cars behind it.",
             "tier_span": "58 of them\n  northbound into the second intersection. [verified]",
-            "note": "A car held up past the line is dropped with every car behind it, so the measure is discharge into a road that let the counted cars through; the downstream road is not otherwise conditioned on. The traffic was \"primarily congested\". No signal phases are in the data, so the scenario has no green onset to start from: the measure runs from the head's moving off."
+            "note": "A car held up past the line is dropped with every car behind it, so the measure is discharge into a road that let the counted cars through. Read along the queues' heads, that road was mostly clear: at the line with 58 of the 106 queues, 57 heads reached the next line 208 m on without standing (the finding). So a clear exit downstream matches the street. No signal phases are in the data, so the scenario has no green onset to start from: the measure runs from the head's moving off."
           }
         },
         {
@@ -2406,6 +2430,18 @@
             "node": "finding/lankershim-queue-discharge.yml",
             "span": "a car stands below 0.5 m/s.",
             "tier_span": "only, in each queue's leading run of through cars. [verified]"
+          }
+        },
+        {
+          "name": "cycle_length",
+          "value": 100.5,
+          "unit": "s",
+          "tier": "verified",
+          "source": {
+            "node": "finding/lankershim-signal-cycle.yml",
+            "span": "line up best at a cycle of 100.5 s, with a",
+            "tier_span": "is at most 0.17. [verified]",
+            "note": "The one cycle the street's queue heads moved off on, common to all six entry lines. It is not a timing plan: the data hold no phases or green durations, so the scenario states no green."
           }
         }
       ]
@@ -3134,7 +3170,7 @@
           "node": "finding/lankershim-queue-discharge.yml",
           "span": "Through cars cross\n  the line at a median 9.5 m/s from the fourth position on",
           "tier_span": "of 9.31–9.77 m/s. [verified]",
-          "note": "The median speed of through cars from the fourth position on as each front crosses the line, the start of the intersection's zone, over positions smoothed ±0.5 s. Cars that stop within 10 s past the line are dropped, but the traffic beyond it is primarily congested, so a scenario with a clear exit may give a higher speed for that reason alone. v0 is untested here: the data state no speed limit for the street, and the set's v0 of 19.99 m/s is a fit value the fit calls loosely pinned. A failure may be the set's v0 or a, not the model."
+          "note": "The median speed of through cars from the fourth position on as each front crosses the line, the start of the intersection's zone, over positions smoothed ±0.5 s. Cars that stop within 10 s past the line are dropped. The road beyond was mostly clear for the queues' heads, 47 of 106 with no vehicle within 60 m ahead as they crossed, so a scenario with a clear exit matches the street, and a higher speed is not the exit's doing (the finding). v0 is untested here: the data state no speed limit for the street, and the set's v0 of 19.99 m/s is a fit value the fit calls loosely pinned. A failure may be the set's v0 or a, not the model."
         },
         "band_source": {
           "node": "finding/lankershim-queue-discharge.yml",
