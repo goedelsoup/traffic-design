@@ -1,0 +1,88 @@
+id: engine-pack-queue-head-and-exit
+summary: The Lankershim pooled set carries the free-start fits' median a beside its own, for a car with no one ahead, and says its a was fitted to following; the discharge scenario carries the street's 100.5 s cycle; the line-speed fixture says the street's queue heads met a clear road past the line; and no downstream signal is exported, since the heads at the main line passed the next one without standing
+context: |
+  city-engine asked five questions about `lankershim-queue-discharge`, read at b06775a9. On
+  `lankershim-2005-pooled-fit` all six of its fixtures fail one way: the engine's queues
+  discharge too fast. Its own runs are evidence about the engine, not about streets or
+  drivers, and none is used below except as a figure to check.
+  - **The head's start.** The set's a, 3.814 m/s², is the pooled fit to following, and the
+    engine gives it to every car. finding/idm-red-light-start-stop holds the IDM's free-road
+    start fitted to each of 240 starts with no vehicle within 60 m ahead: a median a of
+    1.90 m/s² (1.32–2.46 from the 10th to the 90th percentile), with v0 a median 13.8 m/s.
+    The pack did not carry it, so an engine could not give a queue's head its own a from the
+    corpus.
+  - **The head split in the calculator.** ngsim-arterial now releases the pooled queue with
+    its head alone at the free-start median and the rest at 3.814. The second car's headway
+    is 2.37 s, the third's 1.97, the fourth's 1.81, and the mean from the fourth 1.71 s, with
+    the wave at 29.3 km/h. The engine reported 2.36, 1.97, 1.81 and 1.710 s and 29.2 km/h. So
+    the calculator and the engine agree within 0.01 s and 0.1 km/h.
+  - **The road past the line.** The data's metadata calls the half hour "primarily
+    congested". Each counted queue's head was read along its own trip past the line. As its
+    front crossed, 47 of 106 heads had no vehicle within 60 m ahead. Ten seconds later they
+    moved at a median 15.0 m/s. Northbound into intersection 2, which has 58 of the 106 queues,
+    the next line lies 208 m on. 57 heads reached it without standing, at a median 19.5 m/s,
+    and one left view first. Southbound into intersection 2, 14 of 19 reached the next line,
+    118 m on, without standing, and 5 left view first.
+  - **The lines and their onsets.** In each direction the next line's onset falls after this
+    one's by 56.4 s (northbound 2 to 3, 208 m apart), 14.6 s (northbound 3 to 4, 139 m),
+    24.8 s (southbound 3 to 2, 193 m) and 74.8 s (southbound 2 to 1, 118 m). Each onset is
+    read from that line's own queue heads, and northbound 3 has only 16. The data hold no
+    green durations.
+  - **The car ahead of a counted car.** From the fourth position on, the nearest vehicle ahead
+    of a counted car is the car before it in its own queue, which the scenario already
+    simulates. So the head is where the road past the line shows.
+  - **The cycle.** The harness picks 60 s. finding/lankershim-signal-cycle gives 100.5 s, common
+    to all six lines.
+decision: |
+  - **The set carries a second a.** `lankershim-2005-pooled-fit` gains
+    `free_start_max_acceleration`, 1.90 m/s², [verified], quoted from
+    finding/idm-red-light-start-stop. Its note says what it is and what it is not:
+    - It is the median of fits to single starts with no one ahead, from a standstill to
+      8 m/s.
+    - The pooled fit never made it.
+    - Each start was fitted with its own v0, a median 13.8 m/s, and not with the set's 19.99.
+    - It is for the first car away, where the IDM node reads a of about 2 for a city street
+      [inference].
+  - **The set's own a says what it was fitted to.** The note on `max_acceleration` now says
+    it was fitted to following, not to a car with no one ahead, and points to
+    `free_start_max_acceleration`. The set's context says the same. The engine's binding
+    reads the eight IDM names and ignores a ninth, so no engine changes to load the pack.
+  - **The scenario carries the cycle.** `lankershim-queue-discharge` gains `cycle_length`,
+    100.5 s, [verified], quoted from finding/lankershim-signal-cycle. Its note says:
+    - the cycle is one common length that the queue heads' move-offs line up on;
+    - it is not a timing plan;
+    - the data hold no phases or green durations, so the scenario states no green.
+  - **No downstream signal is exported.** The line spacing and onset offsets now stand in the
+    signal-cycle finding. They are not scenario parameters. At the line with most queues the
+    heads passed the next line at about twice the counted cars' crossing speed. A signal
+    placed there would hold up a road that did not hold up the street's queues.
+  - **The line-speed fixture's note says what lay past the line.** It no longer says a clear
+    exit may give a higher speed for that reason alone. It says the street's heads met a clear
+    road, so the harness's clear exit matches the street and a failure is not the exit's. The
+    scenario's held-past-line note says the same.
+  - **Three findings are revised.**
+    - finding/lankershim-queue-discharge gains the reading past the line.
+    - finding/lankershim-signal-cycle gains the line spacing and onset offsets.
+    - finding/lankershim-queue-start-wave gains the free-head release. The road beyond the
+      line leaves its [open] account of what sets the discharge.
+    - The IDM node's matching sentence is revised the same way.
+  - **engine-pack reads two more findings.** Its manifest entry adds
+    finding/idm-red-light-start-stop and finding/lankershim-signal-cycle, the nodes the new
+    spans quote.
+rationale: |
+  - **Exporting the value beside a note does both things asked.** A note alone would leave an
+    engine to type 1.90 from prose. A ninth parameter alone would leave the set's own a reading
+    as fit for every car. Each carries its own source, so the pooled fit's provenance is not
+    blurred.
+  - **No free-start set is made.** The engine's IDM binding needs all eight names in a set.
+    The free-start fits pin only a and v0. A set filling T, s0 and b from the pooled fit
+    would be a combination nobody fitted.
+  - **The head is the road past the line.** A counted car's own leader is simulated. What the
+    scenario cannot simulate is what lay ahead of the queue, and the head's trip reads that
+    directly.
+  - **Offsets read from heads are not a signal plan.** An onset is when a line's heads moved
+    off. Northbound 3 has 16, with a band of −12.1 to 7.3 s, and no line has a green duration.
+    Exporting a downstream signal from them would need a green length the corpus does not
+    hold. The heads' own passage answers the question that signal was meant to answer.
+  - **The cycle costs nothing to state.** The engine finds that it matters little. With it
+    stated, the harness's choice has a source.
