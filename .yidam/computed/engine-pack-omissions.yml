@@ -1,6 +1,6 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: 72b202b945f5be1273de272cf64011ae7e6b591f
+input_commit: 3555eb664d068298c3f96b5b72942bd0ac6fd1b7
 exported:
   models: 20
   parameter_sets: 30
@@ -52,6 +52,8 @@ models:
 omitted_models:
   - node: model/bicycle-free-riding-power-model.yml
     reason: "no formulation line carries [verified] or [inference]"
+  - node: model/gap-acceptance-queue-delay.yml
+    reason: "no parameter set: no parameter node is a parameter-of it, and none is curated"
   - node: model/generalized-centrifugal-force-model.yml
     reason: "no formulation line carries [verified] or [inference]"
   - node: model/hcm-2010-roundabout-entry-capacity.yml

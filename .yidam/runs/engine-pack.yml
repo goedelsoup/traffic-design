@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 9331486c8723ea69229b3a2a35762d10145caaf4ec5f957ce8dfe09f1211e39b
+input_state: aab47c369a8a3c07f01f7e914b4772d864551783a79a3bf28b9d8ed184d50604
 input:
-  commit: 72b202b945f5be1273de272cf64011ae7e6b591f
+  commit: 3555eb664d068298c3f96b5b72942bd0ac6fd1b7
   manifest_sha256: c59349371e23dd8db16c068f59a3658aff3449e5a4d65fd5caf4d5fea99febe4
   config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
   reads:
@@ -64,11 +64,13 @@ input:
   - path: .yidam/corpus/model/collision-free-speed-model.yml
     sha256: 2372f24ee484f764c42f02ccd81467e86be9b16421fb4c3bbcd2433f59703408
   - path: .yidam/corpus/model/fambro-1977-permitted-left-turn-capacity.yml
-    sha256: ca93a0fd0e13b5f8c976acc6d1f65ac4884af31f601faa82a65dc995b5c43fe6
+    sha256: 409ffac280170e29e8fc8ead53780c4cccb6e8592cadf8ebfb8e30f34cbb1bb6
   - path: .yidam/corpus/model/fastest-path-speed-radius.yml
     sha256: 15f0e3bd6dfacfdcc35bc20b7a8d59f3e552d7accdc2dea5dc76481b49536972
   - path: .yidam/corpus/model/floor-field-cellular-automaton.yml
     sha256: 80424b26743565a907045067de99f879a3dfcaf56f8f1dc1c1e0dcab3beb7bcf
+  - path: .yidam/corpus/model/gap-acceptance-queue-delay.yml
+    sha256: 36c762046ba04430a321973727e02640cd94f4baa112e2c1826de927a1730e68
   - path: .yidam/corpus/model/gazis-herman-maradudin-dilemma-zone.yml
     sha256: f9ae79cd63ccbea9b38773b23664df33aa891765ad6acea3bb9813c85ba13f66
   - path: .yidam/corpus/model/generalized-centrifugal-force-model.yml
@@ -381,12 +383,12 @@ input:
     sha256: 298f818fdbad62ecdce8c8306895be40880af015674b8ca54e34e6c5f1dbe877
   - path: .yidam/corpus/performance-measure/pedestrian-density.yml
     sha256: b1f201d63e3e40e701af53c1105a43f182704427dd5cb613731f458d82bc8138
-  resolved_graph_sha256: 15074683ae628762d4c443b6ffe3cb146dadbbd978a8989b48e4ceb148dad206
+  resolved_graph_sha256: f9bd5444f7298675434f7ef6bf088b60046c44f3a238c3e9b1c191c384441147
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: aa2e77a8d1b31ff3486c840c9c7cfc7cc0bc8849ff6da744e83c7ed38b3bdd3c
+  sha256: 6700f36f115b681195d925c2890746c0b1b05d1d654c73426061e02316fc0281
 - path: .yidam/computed/engine-pack.json
-  sha256: 5214b71b8965da1a76f189ed113c06ef6d7f35c8fd2c28abee7a3ae564c5e8ce
+  sha256: a4c915ba8948be2b634660d9c8bb98552ab9033ff64894a2d80e58c65d7e9680
