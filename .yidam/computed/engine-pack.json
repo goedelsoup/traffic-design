@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "traffic-design",
-  "corpus_commit": "0fec2028a2442845129e6f862b6fd480230b082e",
+  "corpus_commit": "72b202b945f5be1273de272cf64011ae7e6b591f",
   "produced_by": {
     "kind": "capability",
     "name": "traffic-design/.yidam/capabilities/engine-pack.py",
@@ -1161,6 +1161,18 @@
               }
             },
             {
+              "name": "tanh_slope",
+              "symbol": "C",
+              "value": 0.086,
+              "unit": "1/m",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/optimal-velocity-model-tanh-slope.yml",
+                "span": "value: 0.0860",
+                "tier_span": "(OVM)](../model/optimal-velocity-model.yml): 0.0860 m⁻¹. [verified]"
+              }
+            },
+            {
               "name": "v_scale",
               "symbol": "A",
               "value": 16.8,
@@ -1774,6 +1786,18 @@
           "id": "pooled-over-turns",
           "label": "pooled over turns (zgonnikov-2024-left-turn-gap)",
           "parameters": [
+            {
+              "name": "b_distance_pooled",
+              "symbol": "b_d",
+              "value": 0.0465,
+              "unit": "1/m",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/zgonnikov-2024-left-turn-go-probability-b-distance-pooled.yml",
+                "span": "value: 0.0465",
+                "tier_span": "a logit over all 1,878 turns of sixteen drivers with no driver effects. [verified]"
+              }
+            },
             {
               "name": "b_tta_pooled",
               "symbol": "b_T",
@@ -2470,6 +2494,590 @@
             "node": "finding/bottleneck-specific-flow-experiments.yml",
             "span": "Widths ran from 0.8 to 1.2 m, with 20, 40 or 60 people starting at 3.3 persons/m².",
             "tier_span": "[verified] With 60 people, specific flow was"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mobil-onramp-p0",
+      "kind": "onramp",
+      "parameters": [
+        {
+          "name": "road_length",
+          "value": 10000,
+          "unit": "m",
+          "tier": "verified",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "Two lanes,\n    10 km, open boundaries.",
+            "tier_span": "standing virtual vehicle, and merging vehicles use p = 0.\n    [verified]",
+            "note": "Stated in km; written here in m, since the schema has no km."
+          }
+        },
+        {
+          "name": "ramp_position",
+          "value": 7500,
+          "unit": "m",
+          "tier": "verified",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "The on-ramp at 7.5 km has a 300 m merging lane that ends in a",
+            "tier_span": "standing virtual vehicle, and merging vehicles use p = 0.\n    [verified]",
+            "note": "The merge lane begins at the ramp, on the kerb side, and ends in a standing virtual vehicle; merging vehicles use p = 0. Whether a merge counts as a lane change is not stated, which matters only on the 7–8 km section, not on the measured one. Stated in km; written here in m, since the schema has no km."
+          }
+        },
+        {
+          "name": "merge_length",
+          "value": 300,
+          "unit": "m",
+          "tier": "verified",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "The on-ramp at 7.5 km has a 300 m merging lane that ends in a",
+            "tier_span": "standing virtual vehicle, and merging vehicles use p = 0.\n    [verified]",
+            "note": "The merge lane begins at the ramp, on the kerb side, and ends in a standing virtual vehicle; merging vehicles use p = 0. Whether a merge counts as a lane change is not stated, which matters only on the 7–8 km section, not on the measured one."
+          }
+        },
+        {
+          "name": "inflow_min",
+          "value": 100,
+          "unit": "veh/h",
+          "tier": "verified",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "Figure 3 pools runs with upstream inflows from 100 to\n  1,800 vehicles/h/lane",
+            "tier_span": "and from 7 to 8 km. [verified]",
+            "note": "Per main lane, not for the road. The runs Figure 3 pools sweep the upstream inflow from this value; the step between runs is not stated."
+          }
+        },
+        {
+          "name": "inflow_max",
+          "value": 1800,
+          "unit": "veh/h",
+          "tier": "verified",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "Figure 3 pools runs with upstream inflows from 100 to\n  1,800 vehicles/h/lane",
+            "tier_span": "and from 7 to 8 km. [verified]",
+            "note": "Per main lane, not for the road. The highest inflow of the runs Figure 3 pools."
+          }
+        },
+        {
+          "name": "ramp_inflow",
+          "value": 500,
+          "unit": "veh/h",
+          "tier": "verified",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "a constant ramp flow of 500 vehicles/h",
+            "tier_span": "and from 7 to 8 km. [verified]",
+            "note": "The ramp in all, which has one lane; held constant in every run of the sweep."
+          }
+        },
+        {
+          "name": "politeness",
+          "value": 0,
+          "unit": "1",
+          "tier": "verified",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "\"about 1100/h/km\" at p = 0",
+            "tier_span": "at about 15 vehicles/km/lane. [verified]",
+            "note": "MOBIL's p for every vehicle on the main road; merging vehicles use p = 0 whatever this is."
+          }
+        },
+        {
+          "name": "time_step",
+          "value": 0.25,
+          "unit": "s",
+          "tier": "verified",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "0.25 s update. [verified]",
+            "note": "An explicit update; the source does not say which. It reports 0.25, 0.1 and 0.01 s giving only a marginal difference in the rates."
+          }
+        },
+        {
+          "name": "section_start",
+          "value": 5000,
+          "unit": "m",
+          "tier": "inference",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "the 5–6 km curve",
+            "tier_span": "So the stated maxima are the homogeneous section's. [inference]",
+            "note": "Stated as one of the two sections Figure 3 is measured on, 5–6 km and 7–8 km; that the stated peaks are this section's is read from the figure. Stated in km, written here in m."
+          }
+        },
+        {
+          "name": "section_end",
+          "value": 6000,
+          "unit": "m",
+          "tier": "inference",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "the 5–6 km curve",
+            "tier_span": "So the stated maxima are the homogeneous section's. [inference]",
+            "note": "Stated as one of the two sections Figure 3 is measured on, 5–6 km and 7–8 km; that the stated peaks are this section's is read from the figure. Stated in km, written here in m."
+          }
+        },
+        {
+          "name": "cell_length",
+          "value": 1000,
+          "unit": "m",
+          "tier": "verified",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "The road is cut into cells of 1 km and 1 min.",
+            "tier_span": "the rate is n/(∆x∆t). [verified]",
+            "note": "Stated as 1 km and 1 min. Stated in km; written here in m, since the schema has no km."
+          }
+        },
+        {
+          "name": "cell_duration",
+          "value": 1,
+          "unit": "min",
+          "tier": "verified",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "The road is cut into cells of 1 km and 1 min.",
+            "tier_span": "the rate is n/(∆x∆t). [verified]",
+            "note": "Stated as 1 km and 1 min."
+          }
+        },
+        {
+          "name": "time_headway",
+          "symbol": "T",
+          "value": 1.2,
+          "unit": "s",
+          "tier": "verified",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "IDM with T 1.2 s, a 1.5 m/s², b 2 m/s² and s0 2 m.",
+            "tier_span": "about its type's, and 20% are trucks. [verified]",
+            "note": "The run's IDM values, shared by cars and trucks; chosen for the run, not fitted to traffic."
+          }
+        },
+        {
+          "name": "max_acceleration",
+          "symbol": "a",
+          "value": 1.5,
+          "unit": "m/s^2",
+          "tier": "verified",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "IDM with T 1.2 s, a 1.5 m/s², b 2 m/s² and s0 2 m.",
+            "tier_span": "about its type's, and 20% are trucks. [verified]",
+            "note": "The run's IDM values, shared by cars and trucks; chosen for the run, not fitted to traffic."
+          }
+        },
+        {
+          "name": "comfortable_deceleration",
+          "symbol": "b",
+          "value": 2,
+          "unit": "m/s^2",
+          "tier": "verified",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "IDM with T 1.2 s, a 1.5 m/s², b 2 m/s² and s0 2 m.",
+            "tier_span": "about its type's, and 20% are trucks. [verified]",
+            "note": "The run's IDM values, shared by cars and trucks; chosen for the run, not fitted to traffic."
+          }
+        },
+        {
+          "name": "jam_distance",
+          "symbol": "s0",
+          "value": 2,
+          "unit": "m",
+          "tier": "verified",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "IDM with T 1.2 s, a 1.5 m/s², b 2 m/s² and s0 2 m.",
+            "tier_span": "about its type's, and 20% are trucks. [verified]",
+            "note": "The run's IDM values, shared by cars and trucks; chosen for the run, not fitted to traffic."
+          }
+        },
+        {
+          "name": "acceleration_exponent",
+          "symbol": "δ",
+          "value": 4,
+          "unit": "1",
+          "tier": "verified",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "δ is 4, written into the IDM's equation",
+            "tier_span": "rather than listed with the other values. [verified]",
+            "note": "Eq. 8 writes the free-road term as a[1 − (v/v0)⁴]."
+          }
+        },
+        {
+          "name": "jam_distance_sqrt_term",
+          "symbol": "s1",
+          "value": 0,
+          "unit": "m",
+          "tier": "inference",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "s1 is 0. [inference]",
+            "note": "Eq. 9 writes the desired gap as s0 + vT + v∆v/(2√(ab)), with no s1 term. It writes no floor on the gap either, and whether the authors' code floored it is not stated."
+          }
+        },
+        {
+          "name": "car_v0",
+          "value": 120,
+          "unit": "km/h",
+          "tier": "verified",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "Cars have v0 120 km/h and a length of\n    4 m, and trucks v0 80 km/h and 12 m.",
+            "tier_span": "about its type's, and 20% are trucks. [verified]"
+          }
+        },
+        {
+          "name": "truck_v0",
+          "value": 80,
+          "unit": "km/h",
+          "tier": "verified",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "Cars have v0 120 km/h and a length of\n    4 m, and trucks v0 80 km/h and 12 m.",
+            "tier_span": "about its type's, and 20% are trucks. [verified]"
+          }
+        },
+        {
+          "name": "v0_spread",
+          "value": 0.2,
+          "unit": "1",
+          "tier": "verified",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "Each vehicle's v0 is uniformly distributed ±20%",
+            "tier_span": "about its type's, and 20% are trucks. [verified]",
+            "note": "±20% about its class's v0, read as a uniform draw of the class's v0 times 1 ± 0.2."
+          }
+        },
+        {
+          "name": "car_length",
+          "value": 4,
+          "unit": "m",
+          "tier": "verified",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "Cars have v0 120 km/h and a length of\n    4 m, and trucks v0 80 km/h and 12 m.",
+            "tier_span": "about its type's, and 20% are trucks. [verified]"
+          }
+        },
+        {
+          "name": "truck_length",
+          "value": 12,
+          "unit": "m",
+          "tier": "verified",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "Cars have v0 120 km/h and a length of\n    4 m, and trucks v0 80 km/h and 12 m.",
+            "tier_span": "about its type's, and 20% are trucks. [verified]"
+          }
+        },
+        {
+          "name": "truck_share",
+          "value": 0.2,
+          "unit": "1",
+          "tier": "verified",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "and 20% are trucks. [verified]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mobil-onramp-p1",
+      "kind": "onramp",
+      "parameters": [
+        {
+          "name": "road_length",
+          "value": 10000,
+          "unit": "m",
+          "tier": "verified",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "Two lanes,\n    10 km, open boundaries.",
+            "tier_span": "standing virtual vehicle, and merging vehicles use p = 0.\n    [verified]",
+            "note": "Stated in km; written here in m, since the schema has no km."
+          }
+        },
+        {
+          "name": "ramp_position",
+          "value": 7500,
+          "unit": "m",
+          "tier": "verified",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "The on-ramp at 7.5 km has a 300 m merging lane that ends in a",
+            "tier_span": "standing virtual vehicle, and merging vehicles use p = 0.\n    [verified]",
+            "note": "The merge lane begins at the ramp, on the kerb side, and ends in a standing virtual vehicle; merging vehicles use p = 0. Whether a merge counts as a lane change is not stated, which matters only on the 7–8 km section, not on the measured one. Stated in km; written here in m, since the schema has no km."
+          }
+        },
+        {
+          "name": "merge_length",
+          "value": 300,
+          "unit": "m",
+          "tier": "verified",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "The on-ramp at 7.5 km has a 300 m merging lane that ends in a",
+            "tier_span": "standing virtual vehicle, and merging vehicles use p = 0.\n    [verified]",
+            "note": "The merge lane begins at the ramp, on the kerb side, and ends in a standing virtual vehicle; merging vehicles use p = 0. Whether a merge counts as a lane change is not stated, which matters only on the 7–8 km section, not on the measured one."
+          }
+        },
+        {
+          "name": "inflow_min",
+          "value": 100,
+          "unit": "veh/h",
+          "tier": "verified",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "Figure 3 pools runs with upstream inflows from 100 to\n  1,800 vehicles/h/lane",
+            "tier_span": "and from 7 to 8 km. [verified]",
+            "note": "Per main lane, not for the road. The runs Figure 3 pools sweep the upstream inflow from this value; the step between runs is not stated."
+          }
+        },
+        {
+          "name": "inflow_max",
+          "value": 1800,
+          "unit": "veh/h",
+          "tier": "verified",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "Figure 3 pools runs with upstream inflows from 100 to\n  1,800 vehicles/h/lane",
+            "tier_span": "and from 7 to 8 km. [verified]",
+            "note": "Per main lane, not for the road. The highest inflow of the runs Figure 3 pools."
+          }
+        },
+        {
+          "name": "ramp_inflow",
+          "value": 500,
+          "unit": "veh/h",
+          "tier": "verified",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "a constant ramp flow of 500 vehicles/h",
+            "tier_span": "and from 7 to 8 km. [verified]",
+            "note": "The ramp in all, which has one lane; held constant in every run of the sweep."
+          }
+        },
+        {
+          "name": "politeness",
+          "value": 1,
+          "unit": "1",
+          "tier": "verified",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "\"only 600\" at p = 1",
+            "tier_span": "at about 15 vehicles/km/lane. [verified]",
+            "note": "MOBIL's p for every vehicle on the main road; merging vehicles use p = 0 whatever this is."
+          }
+        },
+        {
+          "name": "time_step",
+          "value": 0.25,
+          "unit": "s",
+          "tier": "verified",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "0.25 s update. [verified]",
+            "note": "An explicit update; the source does not say which. It reports 0.25, 0.1 and 0.01 s giving only a marginal difference in the rates."
+          }
+        },
+        {
+          "name": "section_start",
+          "value": 5000,
+          "unit": "m",
+          "tier": "inference",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "the 5–6 km curve",
+            "tier_span": "So the stated maxima are the homogeneous section's. [inference]",
+            "note": "Stated as one of the two sections Figure 3 is measured on, 5–6 km and 7–8 km; that the stated peaks are this section's is read from the figure. Stated in km, written here in m."
+          }
+        },
+        {
+          "name": "section_end",
+          "value": 6000,
+          "unit": "m",
+          "tier": "inference",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "the 5–6 km curve",
+            "tier_span": "So the stated maxima are the homogeneous section's. [inference]",
+            "note": "Stated as one of the two sections Figure 3 is measured on, 5–6 km and 7–8 km; that the stated peaks are this section's is read from the figure. Stated in km, written here in m."
+          }
+        },
+        {
+          "name": "cell_length",
+          "value": 1000,
+          "unit": "m",
+          "tier": "verified",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "The road is cut into cells of 1 km and 1 min.",
+            "tier_span": "the rate is n/(∆x∆t). [verified]",
+            "note": "Stated as 1 km and 1 min. Stated in km; written here in m, since the schema has no km."
+          }
+        },
+        {
+          "name": "cell_duration",
+          "value": 1,
+          "unit": "min",
+          "tier": "verified",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "The road is cut into cells of 1 km and 1 min.",
+            "tier_span": "the rate is n/(∆x∆t). [verified]",
+            "note": "Stated as 1 km and 1 min."
+          }
+        },
+        {
+          "name": "time_headway",
+          "symbol": "T",
+          "value": 1.2,
+          "unit": "s",
+          "tier": "verified",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "IDM with T 1.2 s, a 1.5 m/s², b 2 m/s² and s0 2 m.",
+            "tier_span": "about its type's, and 20% are trucks. [verified]",
+            "note": "The run's IDM values, shared by cars and trucks; chosen for the run, not fitted to traffic."
+          }
+        },
+        {
+          "name": "max_acceleration",
+          "symbol": "a",
+          "value": 1.5,
+          "unit": "m/s^2",
+          "tier": "verified",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "IDM with T 1.2 s, a 1.5 m/s², b 2 m/s² and s0 2 m.",
+            "tier_span": "about its type's, and 20% are trucks. [verified]",
+            "note": "The run's IDM values, shared by cars and trucks; chosen for the run, not fitted to traffic."
+          }
+        },
+        {
+          "name": "comfortable_deceleration",
+          "symbol": "b",
+          "value": 2,
+          "unit": "m/s^2",
+          "tier": "verified",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "IDM with T 1.2 s, a 1.5 m/s², b 2 m/s² and s0 2 m.",
+            "tier_span": "about its type's, and 20% are trucks. [verified]",
+            "note": "The run's IDM values, shared by cars and trucks; chosen for the run, not fitted to traffic."
+          }
+        },
+        {
+          "name": "jam_distance",
+          "symbol": "s0",
+          "value": 2,
+          "unit": "m",
+          "tier": "verified",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "IDM with T 1.2 s, a 1.5 m/s², b 2 m/s² and s0 2 m.",
+            "tier_span": "about its type's, and 20% are trucks. [verified]",
+            "note": "The run's IDM values, shared by cars and trucks; chosen for the run, not fitted to traffic."
+          }
+        },
+        {
+          "name": "acceleration_exponent",
+          "symbol": "δ",
+          "value": 4,
+          "unit": "1",
+          "tier": "verified",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "δ is 4, written into the IDM's equation",
+            "tier_span": "rather than listed with the other values. [verified]",
+            "note": "Eq. 8 writes the free-road term as a[1 − (v/v0)⁴]."
+          }
+        },
+        {
+          "name": "jam_distance_sqrt_term",
+          "symbol": "s1",
+          "value": 0,
+          "unit": "m",
+          "tier": "inference",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "s1 is 0. [inference]",
+            "note": "Eq. 9 writes the desired gap as s0 + vT + v∆v/(2√(ab)), with no s1 term. It writes no floor on the gap either, and whether the authors' code floored it is not stated."
+          }
+        },
+        {
+          "name": "car_v0",
+          "value": 120,
+          "unit": "km/h",
+          "tier": "verified",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "Cars have v0 120 km/h and a length of\n    4 m, and trucks v0 80 km/h and 12 m.",
+            "tier_span": "about its type's, and 20% are trucks. [verified]"
+          }
+        },
+        {
+          "name": "truck_v0",
+          "value": 80,
+          "unit": "km/h",
+          "tier": "verified",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "Cars have v0 120 km/h and a length of\n    4 m, and trucks v0 80 km/h and 12 m.",
+            "tier_span": "about its type's, and 20% are trucks. [verified]"
+          }
+        },
+        {
+          "name": "v0_spread",
+          "value": 0.2,
+          "unit": "1",
+          "tier": "verified",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "Each vehicle's v0 is uniformly distributed ±20%",
+            "tier_span": "about its type's, and 20% are trucks. [verified]",
+            "note": "±20% about its class's v0, read as a uniform draw of the class's v0 times 1 ± 0.2."
+          }
+        },
+        {
+          "name": "car_length",
+          "value": 4,
+          "unit": "m",
+          "tier": "verified",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "Cars have v0 120 km/h and a length of\n    4 m, and trucks v0 80 km/h and 12 m.",
+            "tier_span": "about its type's, and 20% are trucks. [verified]"
+          }
+        },
+        {
+          "name": "truck_length",
+          "value": 12,
+          "unit": "m",
+          "tier": "verified",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "Cars have v0 120 km/h and a length of\n    4 m, and trucks v0 80 km/h and 12 m.",
+            "tier_span": "about its type's, and 20% are trucks. [verified]"
+          }
+        },
+        {
+          "name": "truck_share",
+          "value": 0.2,
+          "unit": "1",
+          "tier": "verified",
+          "source": {
+            "node": "finding/mobil-onramp-lane-changing-rate.yml",
+            "span": "and 20% are trucks. [verified]"
           }
         }
       ]
@@ -3177,6 +3785,72 @@
           "span": "interval over queues of 9.31–9.77 m/s",
           "tier_span": "of 9.31–9.77 m/s. [verified]",
           "note": "The interval is over queues, for the street's median, not a spread of single cars."
+        }
+      }
+    },
+    {
+      "id": "mobil-onramp-peak-rate-p0",
+      "finding": "finding/mobil-onramp-lane-changing-rate.yml",
+      "kind": "reference-implementation",
+      "model": "model/mobil-lane-changing.yml",
+      "parameter_sets": [
+        "kesting-treiber-helbing-2007"
+      ],
+      "scenario": "mobil-onramp-p0",
+      "measure": "peak_lane_change_rate",
+      "target": {
+        "value": 1100,
+        "stated": "1100",
+        "band": [
+          1050,
+          1150
+        ],
+        "unit": "1/(h*km)",
+        "tier": "inference",
+        "source": {
+          "node": "finding/mobil-onramp-lane-changing-rate.yml",
+          "span": "\"about 1100/h/km\" at p = 0",
+          "tier_span": "So the stated maxima are the homogeneous section's. [inference]",
+          "note": "Lane changes per hour and kilometre of road, both lanes counted together, not per lane; density is per kilometre and lane. Each 1 km × 1 min cell's rate is n/(∆x∆t), and the rates are averaged over cells in the same density interval, whose width is not stated (the markers suggest about 2 vehicles/km/lane, [inference]). The peak is the 5–6 km section's, under symmetric rules. A reference-implementation target: the authors' own simulation, not observed drivers. Whether the authors' code floored the IDM's desired gap is not stated."
+        },
+        "band_source": {
+          "node": "finding/mobil-onramp-lane-changing-rate.yml",
+          "span": "\"about 1100\" spans 1,050–1,150",
+          "tier_span": "lie inside both. [inference]",
+          "note": "The stated figure read as rounded to the nearest hundred; the 5–6 km curve's plotted peak lies inside the band."
+        }
+      }
+    },
+    {
+      "id": "mobil-onramp-peak-rate-p1",
+      "finding": "finding/mobil-onramp-lane-changing-rate.yml",
+      "kind": "reference-implementation",
+      "model": "model/mobil-lane-changing.yml",
+      "parameter_sets": [
+        "kesting-treiber-helbing-2007"
+      ],
+      "scenario": "mobil-onramp-p1",
+      "measure": "peak_lane_change_rate",
+      "target": {
+        "value": 600,
+        "stated": "600",
+        "band": [
+          550,
+          650
+        ],
+        "unit": "1/(h*km)",
+        "tier": "inference",
+        "source": {
+          "node": "finding/mobil-onramp-lane-changing-rate.yml",
+          "span": "\"only 600\" at p = 1",
+          "tier_span": "So the stated maxima are the homogeneous section's. [inference]",
+          "note": "Lane changes per hour and kilometre of road, both lanes counted together, not per lane; density is per kilometre and lane. Each 1 km × 1 min cell's rate is n/(∆x∆t), and the rates are averaged over cells in the same density interval, whose width is not stated (the markers suggest about 2 vehicles/km/lane, [inference]). The peak is the 5–6 km section's, under symmetric rules. A reference-implementation target: the authors' own simulation, not observed drivers. Whether the authors' code floored the IDM's desired gap is not stated."
+        },
+        "band_source": {
+          "node": "finding/mobil-onramp-lane-changing-rate.yml",
+          "span": "\"600\" spans 550–650",
+          "tier_span": "lie inside both. [inference]",
+          "note": "The stated figure read as rounded to the nearest hundred; the 5–6 km curve's plotted peak lies inside the band."
         }
       }
     }
