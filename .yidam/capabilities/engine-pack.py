@@ -41,6 +41,9 @@ UNITS = {
     "s⁻¹": "1/s",
     # Added with city-engine's schema at 85d59ec; see .yidam/decisions/engine-pack-schema-units.yml.
     "m⁻¹": "1/m",
+    # Added with city-engine's schema at 7a2ca34; see .yidam/decisions/engine-pack-social-force-1995.yml.
+    "m²/s²": "m^2/s^2",
+    "°": "deg",
     # Added with city-engine's schema at 097b804; see .yidam/decisions/engine-pack-widened-units.yml.
     # Bare g/km is not here: it does not say per vehicle.
     "%": "%",
