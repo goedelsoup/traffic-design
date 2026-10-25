@@ -1,5 +1,5 @@
 id: engine-pack-schema-units
-summary: With 1/m, veh/h and 1/(h*km) in city-engine's schema, the pack exports the Zgonnikov distance coefficients and the OVM's tanh slope per metre, and MOBIL's two on-ramp fixtures on scenarios of the engine's kind `onramp`, the inflows in veh/h per main lane and the ramp's in all; the run's δ of 4 and its s* with no s1 term go in the scenario, since the source writes both into its equations; and the source states neither a least time between one vehicle's changes nor a floor on s*
+summary: With 1/m, veh/h and 1/(h*km) in city-engine's schema, the pack exports the pooled Zgonnikov distance coefficient and the OVM's tanh slope per metre, the typical driver's b_d staying out for span reach, and MOBIL's two on-ramp fixtures on scenarios of the engine's kind `onramp`, the inflows in veh/h per main lane and the ramp's in all; the run's δ of 4 and its s* with no s1 term go in the scenario, since the source writes both into its equations; and the source states neither a least time between one vehicle's changes nor a floor on s*
 context: |
   city-engine asked five questions, drafted against traffic-design at b06775a9 and main at
   125e94bd, and read here at 4a4fc08f. From its 85d59ec its schema lists the units `1/m`,
@@ -32,9 +32,11 @@ decision: |
   - **Question 1: map `m⁻¹` to `1/m`, and export the three coefficients.** Each node already
     says what its metre is: b_d per metre of the oncoming car's distance d, and C per metre of
     the headway ∆x, front to front, including the vehicle. Each is exported as its node states
-    it. The typical-driver set keeps lacking b_T, for the reason engine-pack-left-turn-sets
-    gave, so it holds b0 and b_d but not the whole logit. An engine must not evaluate a
-    Zgonnikov set that lacks one of the three.
+    it, if its span holds. Two do: the pooled b_d and C. The typical driver's b_d, 0.05705, is
+    still omitted. With its unit mapped, it fails the span reach the way that set's b_T does,
+    with no [verified] within 600 bytes of its value. As engine-pack-left-turn-sets decided,
+    the node is not reworded to fit. So the typical-driver set still holds b0 alone. An engine
+    must not evaluate a Zgonnikov set that lacks one of the three.
   - **Question 2: export the two fixtures, in `1/(h*km)`, with targets 1,100 and 600 and
     bands 1,050–1,150 and 550–650, as decided in engine-pack-mobil-fixture.** The inflows go
     in `veh/h`: `inflow_min` 100 and `inflow_max` 1,800 per main lane, and `ramp_inflow` 500
