@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "traffic-design",
-  "corpus_commit": "3555eb664d068298c3f96b5b72942bd0ac6fd1b7",
+  "corpus_commit": "b3f596a79646162240b39dd4e53bba835047015e",
   "produced_by": {
     "kind": "capability",
     "name": "traffic-design/.yidam/capabilities/engine-pack.py",
@@ -1217,6 +1217,18 @@
               }
             },
             {
+              "name": "phi_crowd",
+              "symbol": "φ",
+              "value": 45,
+              "unit": "deg",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/pedestrian-behavioral-heuristics-model-phi-crowd.yml",
+                "span": "value: 45",
+                "tier_span": "[verified]"
+              }
+            },
+            {
               "name": "v0_crowd",
               "symbol": "v⁰",
               "distribution": {
@@ -1247,6 +1259,18 @@
               "source": {
                 "node": "parameter/pedestrian-behavioral-heuristics-model-dmax-two-person.yml",
                 "span": "value: 10",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "phi_two_person",
+              "symbol": "φ",
+              "value": 75,
+              "unit": "deg",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/pedestrian-behavioral-heuristics-model-phi-two-person.yml",
+                "span": "value: 75",
                 "tier_span": "[verified]"
               }
             },
@@ -1525,6 +1549,18 @@
               }
             },
             {
+              "name": "ellipse_step",
+              "symbol": "Δt",
+              "value": 2,
+              "unit": "s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/social-force-model-ellipse-step-1995.yml",
+                "span": "value: 2",
+                "tier_span": "[verified]"
+              }
+            },
+            {
               "name": "r",
               "symbol": "R",
               "value": 0.2,
@@ -1534,6 +1570,18 @@
                 "node": "parameter/social-force-model-r-1995.yml",
                 "span": "value: 0.2",
                 "tier_span": "the 1995 simulation set: 0.2 m. [verified]"
+              }
+            },
+            {
+              "name": "sight_angle",
+              "symbol": "2φ",
+              "value": 200,
+              "unit": "deg",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/social-force-model-sight-angle-1995.yml",
+                "span": "value: 200",
+                "tier_span": "1995 simulation set: 200 °. [verified]"
               }
             },
             {
@@ -1561,6 +1609,18 @@
               }
             },
             {
+              "name": "u0",
+              "symbol": "U⁰",
+              "value": 10,
+              "unit": "m^2/s^2",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/social-force-model-u0-1995.yml",
+                "span": "value: 10",
+                "tier_span": "in the 1995 simulation set: 10 m²/s². [verified]"
+              }
+            },
+            {
               "name": "v0",
               "symbol": "v⁰",
               "distribution": {
@@ -1574,6 +1634,18 @@
                 "node": "parameter/social-force-model-v0-1995.yml",
                 "span": "value: 1.34\n  spread: 0.26",
                 "tier_span": "deviation 0.26 m/s. [verified]"
+              }
+            },
+            {
+              "name": "v0_repulsion",
+              "symbol": "V⁰",
+              "value": 2.1,
+              "unit": "m^2/s^2",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/social-force-model-v0-repulsion-1995.yml",
+                "span": "value: 2.1",
+                "tier_span": "model](../model/social-force-model.yml), in the 1995 simulation set: 2.1 m²/s². [verified]"
               }
             },
             {
