@@ -39,6 +39,8 @@ UNITS = {
     "s/s": "1",
     "P/m²": "1/m^2",
     "s⁻¹": "1/s",
+    # Added with city-engine's schema at 85d59ec; see .yidam/decisions/engine-pack-schema-units.yml.
+    "m⁻¹": "1/m",
     # Added with city-engine's schema at 097b804; see .yidam/decisions/engine-pack-widened-units.yml.
     # Bare g/km is not here: it does not say per vehicle.
     "%": "%",
@@ -419,16 +421,6 @@ OMITTED_FIXTURES = [
         ("min-speed", "slowest car", "0 and 2.1–2.2 km/h"),
         ("speed-sd", "spread across cars", "6.7 and 3.7 km/h"),
     ]
-] + [
-    {"fixture": f"mobil-onramp-peak-rate-{key}", "reason": (
-        f"the peak lane-changing rate at p = {p}, about {stated} per hour and kilometre of both lanes on the 5–6 km "
-        f"section (band {band}), is stated in 1/(h km), and the scenario's inflows of 100–1800 per hour and lane and "
-        "500 per hour on the ramp in veh/h; the schema has neither unit, and stated values are not converted. "
-        "Decided in .yidam/decisions/engine-pack-mobil-fixture.yml")}
-    for key, p, stated, band in [
-        ("p0", 0, "1100", "1050–1150"),
-        ("p1", 1, "600", "550–650"),
-    ]
 ]
 
 
@@ -561,6 +553,100 @@ for f in FIXTURES:
     if f["id"].startswith("lankershim-discharge-"):
         source = f["target"]["source"]
         source["note"] = f"{source['note']} {V0_UNTESTED}" if source.get("note") else V0_UNTESTED
+
+# MOBIL's on-ramp run, for city-engine's `onramp` kind; .yidam/decisions/engine-pack-mobil-fixture.yml
+# and engine-pack-schema-units.yml. Every value is quoted from the finding. Lengths the source states
+# in km are written in m, since the schema has no km; nothing else is converted.
+MOBIL = "model/mobil-lane-changing.yml"
+ONRAMP = "finding/mobil-onramp-lane-changing-rate.yml"
+ONRAMP_TAG = "about its type's, and 20% are trucks. [verified]"
+ONRAMP_ROAD_TAG = "standing virtual vehicle, and merging vehicles use p = 0.\n    [verified]"
+ONRAMP_RUNS_TAG = "and from 7 to 8 km. [verified]"
+ONRAMP_PEAKS_TAG = "at about 15 vehicles/km/lane. [verified]"
+ONRAMP_SECTION_TAG = "So the stated maxima are the homogeneous section's. [inference]"
+ONRAMP_IDM = src(ONRAMP, "IDM with T 1.2 s, a 1.5 m/s², b 2 m/s² and s0 2 m.", ONRAMP_TAG,
+                 "The run's IDM values, shared by cars and trucks; chosen for the run, not fitted to traffic.")
+ONRAMP_CLASSES = src(ONRAMP, "Cars have v0 120 km/h and a length of\n    4 m, and trucks v0 80 km/h and 12 m.", ONRAMP_TAG)
+ONRAMP_RAMP = src(ONRAMP, "The on-ramp at 7.5 km has a 300 m merging lane that ends in a", ONRAMP_ROAD_TAG, (
+    "The merge lane begins at the ramp, on the kerb side, and ends in a standing virtual vehicle; merging "
+    "vehicles use p = 0. Whether a merge counts as a lane change is not stated, which matters only on the "
+    "7–8 km section, not on the measured one."))
+ONRAMP_INFLOWS = "Figure 3 pools runs with upstream inflows from 100 to\n  1,800 vehicles/h/lane"
+ONRAMP_CELLS = src(ONRAMP, "The road is cut into cells of 1 km and 1 min.", "the rate is n/(∆x∆t). [verified]",
+                   "Stated as 1 km and 1 min.")
+ONRAMP_SECTION = src(ONRAMP, "the 5–6 km curve", ONRAMP_SECTION_TAG, (
+    "Stated as one of the two sections Figure 3 is measured on, 5–6 km and 7–8 km; that the stated peaks "
+    "are this section's is read from the figure. Stated in km, written here in m."))
+ONRAMP_IN_M = "Stated in km; written here in m, since the schema has no km."
+
+
+def onramp_scenario(key, p, span):
+    return {"id": f"mobil-onramp-{key}", "kind": "onramp", "parameters": [
+        par("road_length", 10000, "m", "verified", src(ONRAMP, "Two lanes,\n    10 km, open boundaries.", ONRAMP_ROAD_TAG,
+                                                        ONRAMP_IN_M)),
+        par("ramp_position", 7500, "m", "verified", dict(ONRAMP_RAMP, note=f"{ONRAMP_RAMP['note']} {ONRAMP_IN_M}")),
+        par("merge_length", 300, "m", "verified", ONRAMP_RAMP),
+        par("inflow_min", 100, "veh/h", "verified", src(ONRAMP, ONRAMP_INFLOWS, ONRAMP_RUNS_TAG, (
+            "Per main lane, not for the road. The runs Figure 3 pools sweep the upstream inflow from this "
+            "value; the step between runs is not stated."))),
+        par("inflow_max", 1800, "veh/h", "verified", src(ONRAMP, ONRAMP_INFLOWS, ONRAMP_RUNS_TAG, (
+            "Per main lane, not for the road. The highest inflow of the runs Figure 3 pools."))),
+        par("ramp_inflow", 500, "veh/h", "verified", src(
+            ONRAMP, "a constant ramp flow of 500 vehicles/h", ONRAMP_RUNS_TAG,
+            "The ramp in all, which has one lane; held constant in every run of the sweep.")),
+        par("politeness", p, "1", "verified", src(ONRAMP, span, ONRAMP_PEAKS_TAG, (
+            "MOBIL's p for every vehicle on the main road; merging vehicles use p = 0 whatever this is."))),
+        par("time_step", 0.25, "s", "verified", src(ONRAMP, "0.25 s update. [verified]", note=(
+            "An explicit update; the source does not say which. It reports 0.25, 0.1 and 0.01 s giving "
+            "only a marginal difference in the rates."))),
+        par("section_start", 5000, "m", "inference", ONRAMP_SECTION),
+        par("section_end", 6000, "m", "inference", ONRAMP_SECTION),
+        par("cell_length", 1000, "m", "verified", dict(ONRAMP_CELLS, note=f"{ONRAMP_CELLS['note']} {ONRAMP_IN_M}")),
+        par("cell_duration", 1, "min", "verified", ONRAMP_CELLS),
+        par("time_headway", 1.2, "s", "verified", ONRAMP_IDM, "T"),
+        par("max_acceleration", 1.5, "m/s^2", "verified", ONRAMP_IDM, "a"),
+        par("comfortable_deceleration", 2, "m/s^2", "verified", ONRAMP_IDM, "b"),
+        par("jam_distance", 2, "m", "verified", ONRAMP_IDM, "s0"),
+        par("acceleration_exponent", 4, "1", "verified", src(
+            ONRAMP, "δ is 4, written into the IDM's equation", "rather than listed with the other values. [verified]",
+            "Eq. 8 writes the free-road term as a[1 − (v/v0)⁴]."), "δ"),
+        par("jam_distance_sqrt_term", 0, "m", "inference", src(ONRAMP, "s1 is 0. [inference]", note=(
+            "Eq. 9 writes the desired gap as s0 + vT + v∆v/(2√(ab)), with no s1 term. It writes no floor "
+            "on the gap either, and whether the authors' code floored it is not stated.")), "s1"),
+        par("car_v0", 120, "km/h", "verified", ONRAMP_CLASSES),
+        par("truck_v0", 80, "km/h", "verified", ONRAMP_CLASSES),
+        par("v0_spread", 0.2, "1", "verified", src(
+            ONRAMP, "Each vehicle's v0 is uniformly distributed ±20%", ONRAMP_TAG,
+            "±20% about its class's v0, read as a uniform draw of the class's v0 times 1 ± 0.2.")),
+        par("car_length", 4, "m", "verified", ONRAMP_CLASSES),
+        par("truck_length", 12, "m", "verified", ONRAMP_CLASSES),
+        par("truck_share", 0.2, "1", "verified", src(ONRAMP, "and 20% are trucks. [verified]")),
+    ]}
+
+
+ONRAMP_COUNT = (
+    "Lane changes per hour and kilometre of road, both lanes counted together, not per lane; density is per "
+    "kilometre and lane. Each 1 km × 1 min cell's rate is n/(∆x∆t), and the rates are averaged over cells in "
+    "the same density interval, whose width is not stated (the markers suggest about 2 vehicles/km/lane, "
+    "[inference]). The peak is the 5–6 km section's, under symmetric rules. A reference-implementation "
+    "target: the authors' own simulation, not observed drivers. Whether the authors' code floored the IDM's "
+    "desired gap is not stated.")
+SCENARIOS += [onramp_scenario("p0", 0, "\"about 1100/h/km\" at p = 0"),
+              onramp_scenario("p1", 1, "\"only 600\" at p = 1")]
+FIXTURES += [
+    {"id": f"mobil-onramp-peak-rate-{key}", "finding": ONRAMP, "kind": "reference-implementation", "model": MOBIL,
+     "parameter_sets": ["kesting-treiber-helbing-2007"], "scenario": f"mobil-onramp-{key}",
+     "measure": "peak_lane_change_rate",
+     "target": {"value": value, "stated": stated, "band": band, "unit": "1/(h*km)", "tier": "inference",
+                "source": src(ONRAMP, span, ONRAMP_SECTION_TAG, ONRAMP_COUNT),
+                "band_source": src(ONRAMP, band_span, "lie inside both. [inference]", (
+                    "The stated figure read as rounded to the nearest hundred; the 5–6 km curve's plotted "
+                    "peak lies inside the band."))}}
+    for key, value, stated, band, span, band_span in [
+        ("p0", 1100, "1100", [1050, 1150], "\"about 1100/h/km\" at p = 0", "\"about 1100\" spans 1,050–1,150"),
+        ("p1", 600, "600", [550, 650], "\"only 600\" at p = 1", "\"600\" spans 550–650"),
+    ]
+]
 
 EFFECTS = [
     {"id": "crowding-slows-walking", "cause": "performance-measure/pedestrian-density.yml",
