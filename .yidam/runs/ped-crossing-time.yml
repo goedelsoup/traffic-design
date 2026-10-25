@@ -5,10 +5,10 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/ped-crossing-time.py
-input_state: de7a2d0e4917d9c1b3bdc68f362ab364b2d39788282034206a00521972f6be9f
+input_state: e6fca58f39fe6553bca98cea060cf4d886692c2af3c46fe1bdfd33d73c4d72ec
 input:
-  commit: 6e764233543bfbb15f6c39366813057e5ab66273
-  manifest_sha256: 39a2d7a819a89720c8cc6c987b5299e45e76f1d4da0987491dc2a19efd3139db
+  commit: 47cc8282172d9dc641d51e4f2413bbdc6dee4b80
+  manifest_sha256: 5173a3c09f10041e2833240cca64bc41ecd7fcf77085c69ce1534aa1cfe8fc90
   config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
   reads:
   - .yidam/capabilities/ped-crossing-time.py
