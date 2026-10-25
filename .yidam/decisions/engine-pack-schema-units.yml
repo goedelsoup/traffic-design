@@ -1,0 +1,80 @@
+id: engine-pack-schema-units
+summary: With 1/m, veh/h and 1/(h*km) in city-engine's schema, the pack exports the pooled Zgonnikov distance coefficient and the OVM's tanh slope per metre, the typical driver's b_d staying out for span reach, and MOBIL's two on-ramp fixtures on scenarios of the engine's kind `onramp`, the inflows in veh/h per main lane and the ramp's in all; the run's δ of 4 and its s* with no s1 term go in the scenario, since the source writes both into its equations; and the source states neither a least time between one vehicle's changes nor a floor on s*
+context: |
+  city-engine asked five questions, drafted against traffic-design at b06775a9 and main at
+  125e94bd, and read here at 4a4fc08f. From its 85d59ec its schema lists the units `1/m`,
+  `veh/h` and `1/(h*km)`. Its own on-ramp runs are evidence about the engine, not about
+  drivers or roads, and none is used below.
+  - **What the pack held out.** Three parameter nodes in `m⁻¹`: the Zgonnikov distance
+    coefficient b_d of each set, 0.0465 pooled and 0.05705 for the typical driver, and the
+    OVM's steepness C, 0.0860. Two fixtures, `mobil-onramp-peak-rate-p0` and `-p1`, whose
+    targets are per hour and kilometre and whose scenario's inflows are per hour
+    (decision engine-pack-mobil-fixture).
+  - **What each per-metre value is per metre of.** b_d multiplies d, the oncoming car's
+    distance in metres, in z = b0 + b_T·T + b_d·d. C multiplies ∆x − x_c, the headway to the
+    car ahead in metres, in V(∆x) = A[tanh C(∆x − x_c) + B]. That headway includes the 5 m
+    vehicle, since the OVM node gives the least headway as 7.0 m including it. [verified]
+  - **The source, re-read for questions 4 and 5.** The MOBIL preprint (sha256 ce10163b…),
+    with Eqs. 8 and 9 checked on the rendered page.
+    - Eq. 8 writes the IDM's exponent as 4. So "δ … not stated" in the earlier record and
+      finding was wrong for δ. [verified]
+    - Eq. 9 writes s* = s0 + vT + v∆v/(2√(ab)), with no s1 term and no floor. [verified]
+    - The incentive is "evaluated in each numerical update step" and a favourable, safe
+      change "is performed immediately". Δa_th "models a certain inertia". Nothing else
+      limits how soon a vehicle changes again. [verified]
+    - The only code named is the traffic-simulation.de applet, cited for the IDM, not named
+      as the code behind the runs. It was not read. [verified]
+  - **The corpus's own IDM.** idm-ring.py and ngsim-arterial.py floor s*'s dynamic part at
+    zero, which the IDM node's formulation does not write. That is now said in the node, and
+    whether a held source states the floor is [open] there.
+  - **The schema has no km.** `min` and `km/h` are there.
+decision: |
+  - **Question 1: map `m⁻¹` to `1/m`, and export the three coefficients.** Each node already
+    says what its metre is: b_d per metre of the oncoming car's distance d, and C per metre of
+    the headway ∆x, front to front, including the vehicle. Each is exported as its node states
+    it, if its span holds. Two do: the pooled b_d and C. The typical driver's b_d, 0.05705, is
+    still omitted. With its unit mapped, it fails the span reach the way that set's b_T does,
+    with no [verified] within 600 bytes of its value. As engine-pack-left-turn-sets decided,
+    the node is not reworded to fit. So the typical-driver set still holds b0 alone. An engine
+    must not evaluate a Zgonnikov set that lacks one of the three.
+  - **Question 2: export the two fixtures, in `1/(h*km)`, with targets 1,100 and 600 and
+    bands 1,050–1,150 and 550–650, as decided in engine-pack-mobil-fixture.** The inflows go
+    in `veh/h`: `inflow_min` 100 and `inflow_max` 1,800 per main lane, and `ramp_inflow` 500
+    for the ramp in all. Each one's source note says which, since `veh/h` alone does not.
+  - **Question 3: two scenarios, `mobil-onramp-p0` and `mobil-onramp-p1`, of the engine's
+    kind `onramp`, with its parameter names.** Every value is quoted from
+    finding/mobil-onramp-lane-changing-rate. One reading enters:
+    - Lengths the source states in km (road 10 km, ramp at 7.5 km, the 5–6 km section and the
+      1 km cell) are written in metres, since the schema has no km. Each note says "stated in
+      km". The no-conversion rule of engine-pack-mobil-fixture stands for targets, where a
+      converted figure could not be read against the source. A length times 1,000 can be.
+    - The cell's 1 min goes in `min`, as stated.
+    - The section is at [inference], because the stated peaks are placed on 5–6 km from the
+      figure.
+  - **The run's δ and s1 go in the scenario too, as `acceleration_exponent` 4 [verified] and
+    `jam_distance_sqrt_term` 0 [inference].** The engine's contract holds them as harness
+    rules because the source "does not state them". It states δ in Eq. 8. It states s1 by
+    leaving the term out of Eq. 9. The engine may read them in place of its rules. They are
+    named as in an IDM set, as the contract names the other IDM values.
+  - **Question 4: no.** The source states no least time between one vehicle's changes and
+    no delay before a change takes effect. Its incentive is checked every 0.25 s step, and a
+    change happens at once. Δa_th is the only inertia it names. The finding now says so.
+  - **Question 5: δ is 4 and s1 is absent, as above. The floor is not stated.** Eq. 9 writes
+    none. The code is not described, so whether it floored s* cannot be read from the source.
+    Nothing is exported for the floor. A scenario parameter would assert a value the source
+    does not give.
+rationale: |
+  - **A unit the schema now carries is not a reason to keep a value out.** Each
+    coefficient was held out only for its unit, and is per metre as its node states.
+  - **The source wrote δ, and the record said it did not.** Exporting it corrects the
+    pack's account of the run, whatever the engine then does with its rule. The correction
+    came from the engine's question. The earlier reading had looked for δ in the list of
+    values and not in the equation.
+  - **A length in metres stays checkable; a rate in SI does not.** "10 km" against 10,000 m
+    needs no arithmetic a reader would doubt. 3.06e-7 against "1100" does.
+  - **The floor stays unstated, and that is an answer.** The source's equation has no floor,
+    but an equation in a paper is not the code behind its figures. Exporting "unfloored"
+    would claim more than the page says.
+  - **The fixtures stay reference-implementation fixtures.** They test whether an engine
+    reproduces the authors' simulation, not how often drivers change lane. Whether drivers'
+    p is near 0, near 1 or spread is still [open] in the model node.

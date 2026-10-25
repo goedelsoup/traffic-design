@@ -42,11 +42,16 @@ properties:
   conditions: |
     IDM with T 1.2 s, a 1.5 m/s², b 2 m/s² and s0 2 m. Cars have v0 120 km/h and a length of
     4 m, and trucks v0 80 km/h and 12 m. Each vehicle's v0 is uniformly distributed ±20%
-    about its type's, and 20% are trucks. δ and s1 are not stated. [verified] MOBIL with
-    ∆a_th 0.1 m/s² and b_safe 4 m/s². The followers' accelerations are computed with their
-    own parameters. Changes are instantaneous, checked every step of an explicit 0.25 s
-    update. [verified] Two lanes, 10 km, open boundaries. The on-ramp at 7.5 km has a 300 m
-    merging lane that ends in a standing virtual vehicle, and merging vehicles use p = 0.
+    about its type's, and 20% are trucks. [verified] δ is 4, written into the IDM's equation
+    rather than listed with the other values. [verified] The desired gap is written
+    s0 + vT + v∆v/(2√(ab)), with no s1 term and nothing flooring it at zero. [verified] So
+    s1 is 0. [inference] Whether the authors' code floored the gap is not stated. [verified]
+    MOBIL with ∆a_th 0.1 m/s² and b_safe 4 m/s². The followers' accelerations are computed
+    with their own parameters. Changes are instantaneous, checked every step of an explicit
+    0.25 s update. [verified] No least time between one vehicle's changes and no delay before a
+    change takes effect is stated. ∆a_th is the only inertia named. [verified] Two lanes,
+    10 km, open boundaries. The on-ramp at 7.5 km has a 300 m merging lane that ends in a
+    standing virtual vehicle, and merging vehicles use p = 0.
     [verified] Whether a merge from the ramp counts as a lane change in the 7–8 km section
     is not stated. [verified] Source:
     [Kesting, Treiber & Helbing 2007](../../catalog/kesting-treiber-helbing-2007-mobil.md)

@@ -57,7 +57,8 @@ The whole preprint, pp. 1–17.
   preprint, sha256 ce10163b….
   - *Vehicles* (p. 9). Desired speeds are "uniformly distributed … with a variation of ±20%
     for each single vehicle". The vehicle length is "4 m for cars and 12 m for trucks". δ and
-    s1 are not stated.
+    s1 are not in the list of IDM parameters. (Corrected on 2026-10-25: Eq. 8 writes δ as 4,
+    and Eq. 9 has no s1 term; see below.)
   - *Update* (p. 9). Explicit, ∆t = 0.25 s. 0.25, 0.1 and 0.01 s gave "only a marginal
     quantitative difference" in lane-changing rates. MOBIL's accelerations for the followers
     are evaluated "with the model parameters of the respective successors".
@@ -89,6 +90,27 @@ The whole preprint, pp. 1–17.
     [5, 6] km curve falls to about 0 and the [7, 8] km curve stays at about 170–440.
   - *Speeds* (p. 13). The mean speeds of Figure 4 come from a virtual detector at x = 5 km,
     in 1-min samples, with density from Q = ρV and classes 2 /km/lane wide.
+- **Re-read on 2026-10-25 for the run's IDM and for changes back (pp. 5–9, the references).**
+  The same preprint, sha256 ce10163b…, with Eqs. 8 and 9 checked on the rendered page.
+  - *δ* (p. 8, Eq. 8). The IDM is written v̇ = a[1 − (v/v0)⁴ − (s*/s)²], and the text names
+    the free-road term "a[1 − (v/v0)⁴]". So the run's δ is 4, written into the equation
+    rather than listed with T, a, b and s0.
+  - *s1 and the desired gap* (p. 8, Eq. 9). s*(v, ∆v) = s0 + vT + v∆v/(2√(ab)). There is no
+    s1 term, and nothing floors the sum or its dynamic part. The text says only that the last
+    term "is only active in non-stationary traffic" and that "the IDM guarantees crash-free
+    driving" (pp. 8–9).
+  - *Changing back* (pp. 6, 9). "The incentive criterion is evaluated in each numerical update
+    step in the simulation, i.e., the drivers continuously check their incentives. If a lane
+    change is favorable and safe, the lane change is performed immediately" (p. 9). Δa_th
+    "models a certain inertia and prevents lane changes if the overall advantage is only
+    marginal" (p. 6). No least time between one vehicle's changes, and no delay before a
+    change takes effect, is stated anywhere in the preprint.
+  - *Code* (p. 8 and references). The only software named is Treiber 2006, a reference
+    entry that gives the website traffic-simulation.de (scheme dropped here) as one that
+    "provides an interactive simulation of the Intelligent Driver Model (IDM) in combination
+    with the lane-changing model MOBIL". It is cited for the IDM's
+    "descriptive parameters". The preprint does not say that the runs of Figures 2–4 used it,
+    and it describes no code of its own. That website was not read.
 - **Validation.** "research into empirical justification and model calibration and
   validation is the next step using highly resolved trajectory data" (p. 15).
 
