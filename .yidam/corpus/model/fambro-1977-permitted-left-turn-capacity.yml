@@ -31,6 +31,10 @@ description: |
   pedestrians in the turner's path. [verified] It holds no probability for one driver and
   one gap; the critical gap is a single threshold for all drivers. [verified] For that, see
   the [Zgonnikov go probability](zgonnikov-2024-left-turn-go-probability.yml).
+  It predicts capacity, not delay. [verified] Its Drew term is the capacity in
+  [the gap-acceptance queue delay](gap-acceptance-queue-delay.yml), which gives the delay to
+  a giving-way stream below and near capacity at an unsignalized line, but is not shown to
+  hold within a permissive green. [inference]
 properties:
   model_family: analytical-procedure
   formulation: |
