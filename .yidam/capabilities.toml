@@ -147,6 +147,8 @@ reads  = [
   ".yidam/corpus/finding/idm-ring-table-i-simulation.yml",
   ".yidam/corpus/finding/idm-urban-arterial-fit.yml",
   ".yidam/corpus/finding/lankershim-queue-discharge.yml",
+  ".yidam/corpus/finding/idm-red-light-start-stop.yml",
+  ".yidam/corpus/finding/lankershim-signal-cycle.yml",
   ".yidam/corpus/finding/nchrp-731-brake-response-deceleration.yml",
   ".yidam/corpus/finding/bottleneck-specific-flow-experiments.yml",
   ".yidam/corpus/performance-measure/pedestrian-density.yml",

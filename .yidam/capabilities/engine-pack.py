@@ -96,6 +96,8 @@ GHM = "model/gazis-herman-maradudin-dilemma-zone.yml"
 NCHRP_731 = "finding/nchrp-731-brake-response-deceleration.yml"
 NCHRP_731_TAG = "[verified] Source: [NCHRP Report 731](../../catalog/nchrp-731.md)."
 DISCHARGE = "finding/lankershim-queue-discharge.yml"
+FREE_START = "finding/idm-red-light-start-stop.yml"
+SIGNAL_CYCLE = "finding/lankershim-signal-cycle.yml"
 
 
 def src(node, span, tier_span=None, note=None):
@@ -137,6 +139,17 @@ LANKERSHIM_OTHER_START = "From Table I it gives T 1.129 s, s0 2.938 m, a 4.541, 
 LANKERSHIM_HELD = src(LANKERSHIM, "with δ = 4 and s1 = 0, and fitted by Nelder–Mead within v0 5–40 m/s, T 0.1–4 s, s0",
                       "0.1–8 m, a 0.1–6 m/s² and b 0.1–8 m/s². [verified]", "Held fixed in the fit, not fitted.")
 UNPINNED_LANKERSHIM = "Not pinned by following data: the two starts reach the same error 0.73 m/s² apart in a and 0.14 in b."
+FOLLOWING_A = (
+    "Fitted to cars following a leader, not to a car with no one ahead; for a queue's head, or any car "
+    "starting on a clear road, see free_start_max_acceleration.")
+FREE_START_A = src(
+    FREE_START, "with a of 1.90 m/s² at the median (1.32–2.46), one fit at a bound, and v0 of 13.8 m/s at the",
+    "median. [verified] Source: free_start_fits.", (
+        "The median a of the IDM's free-road start fitted to each of 240 starts from a standstill to 8 m/s "
+        "with no vehicle within 60 m ahead, 1.32–2.46 from the 10th to the 90th percentile. Each start was "
+        "fitted with its own v0, a median 13.8 m/s, not with this set's v0, and the pooled fit to following "
+        "never set it. For the first car away from a standstill, as a queue's head; the other cars keep "
+        "max_acceleration."))
 
 
 def other_start(lo, hi, tag=LANKERSHIM_TAG):
@@ -185,15 +198,22 @@ CURATED_SETS = {
                 "morning peak, one signal plan. Fitted to the gap from a city start. T and s0 are pinned to "
                 "within 0.02 s and 0.05 m; a, b and v0 are not. Not a general urban set: the IDM node reads "
                 "city streets at T of about 1.0–1.4 s and s0 of about 1.5–3 m [inference], and a of about 2 "
-                "for the first car away and 2.5–4 behind it, with b of about 1.5–2, from this one arterial."),
+                "for the first car away and 2.5–4 behind it, with b of about 1.5–2, from this one arterial. "
+                "Its a was fitted to following; free_start_max_acceleration is the a fitted to free starts, "
+                "for a car with no one ahead."),
             "parameters": [
                 par("v0", 19.99, "m/s", "verified", dict(LANKERSHIM_ABV, note=(
                     "Above every speed the followers reach, so a setting the data never test, not a desired speed "
                     "(the finding, [inference]). The IDM node gives v0 to the street's speed limit.")),
                     "v0", other_start(19.74, 19.99)),
                 par("time_headway", 1.114, "s", "verified", LANKERSHIM_TS0, "T", other_start(1.114, 1.129)),
-                par("max_acceleration", 3.814, "m/s^2", "verified", dict(LANKERSHIM_ABV, note=UNPINNED_LANKERSHIM),
-                    "a", other_start(3.814, 4.541)),
+                par("max_acceleration", 3.814, "m/s^2", "verified",
+                    dict(LANKERSHIM_ABV, note=f"{UNPINNED_LANKERSHIM} {FOLLOWING_A}"), "a", other_start(3.814, 4.541)),
+                par("free_start_max_acceleration", 1.90, "m/s^2", "verified", FREE_START_A, "a",
+                    {"min": 1.32, "max": 2.46, "tier": "verified", "source": src(
+                        FREE_START, "with a of 1.90 m/s² at the median (1.32–2.46)",
+                        "median. [verified] Source: free_start_fits.",
+                        "The 10th to 90th percentile of the 240 single-start fits, a spread between starts.")}),
                 par("comfortable_deceleration", 1.086, "m/s^2", "verified", dict(LANKERSHIM_ABV, note=UNPINNED_LANKERSHIM),
                     "b", other_start(0.943, 1.086)),
                 par("acceleration_exponent", 4, "1", "verified", LANKERSHIM_HELD, "δ"),
@@ -292,9 +312,10 @@ DISCHARGE_TIMING = (
 DISCHARGE_HEAD = "A queue begins with a head standing at least 3 s within 10 m of the line, through a red or a blocked junction."
 DISCHARGE_HELD = (
     "A car held up past the line is dropped with every car behind it, so the measure is discharge into a "
-    "road that let the counted cars through; the downstream road is not otherwise conditioned on. The "
-    "traffic was \"primarily congested\". No signal phases are in the data, so the scenario has no green "
-    "onset to start from: the measure runs from the head's moving off.")
+    "road that let the counted cars through. Read along the queues' heads, that road was mostly clear: "
+    "at the line with 58 of the 106 queues, 57 heads reached the next line 208 m on without standing "
+    "(the finding). So a clear exit downstream matches the street. No signal phases are in the data, so "
+    "the scenario has no green onset to start from: the measure runs from the head's moving off.")
 
 RING_22 = src(SUGIYAMA, "Twenty-two cars began cruising at about 30 km/h, almost evenly spaced, on a flat single-lane",
               SUGIYAMA_TAG)
@@ -335,6 +356,10 @@ SCENARIOS = [
             DISCHARGE, "A car\n  that stops within 10 s past the line is dropped, and so are the cars behind it.",
             DISCHARGE_RULES_TAG, DISCHARGE_HELD)),
         par("standing_speed", 0.5, "m/s", "verified", src(DISCHARGE, "a car stands below 0.5 m/s.", "only, in each queue's leading run of through cars. [verified]")),
+        par("cycle_length", 100.5, "s", "verified", src(
+            SIGNAL_CYCLE, "line up best at a cycle of 100.5 s, with a", "is at most 0.17. [verified]", (
+                "The one cycle the street's queue heads moved off on, common to all six entry lines. It is not "
+                "a timing plan: the data hold no phases or green durations, so the scenario states no green."))),
     ]},
     {"id": "seyfried-bottleneck-widths", "kind": "level-bottleneck-widths", "parameters": [
         par("width_min", 0.8, "m", "verified", src(SEYFRIED, SEYFRIED_WIDTHS, "[verified] With 60 people, specific flow was")),
@@ -525,9 +550,10 @@ FIXTURES += [
                              "of 9.31–9.77 m/s. [verified]", (
                                  "The median speed of through cars from the fourth position on as each front crosses "
                                  "the line, the start of the intersection's zone, over positions smoothed ±0.5 s. Cars "
-                                 "that stop within 10 s past the line are dropped, but the traffic beyond it is "
-                                 "primarily congested, so a scenario with a clear exit may give a higher speed for "
-                                 "that reason alone.")),
+                                 "that stop within 10 s past the line are dropped. The road beyond was mostly clear "
+                                 "for the queues' heads, 47 of 106 with no vehicle within 60 m ahead as they crossed, "
+                                 "so a scenario with a clear exit matches the street, and a higher speed is not the "
+                                 "exit's doing (the finding).")),
                "band_source": src(DISCHARGE, "interval over queues of 9.31–9.77 m/s", "of 9.31–9.77 m/s. [verified]",
                                   "The interval is over queues, for the street's median, not a spread of single cars.")}},
 ]
