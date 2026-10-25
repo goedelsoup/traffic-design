@@ -1,0 +1,84 @@
+class: model
+label: Delay to a stream giving way to random priority traffic, from Adams' delay for a lone driver to the time-dependent queue delay near capacity
+description: |
+  The delay to minor-stream vehicles that give way to a priority stream by gap acceptance,
+  below and near the minor stream's capacity. Three forms, from
+  [Troutbeck and Brilon 1997](../../catalog/troutbeck-brilon-1997-unsignalized-intersection-theory.md)
+  §8.4:
+  - **Adams' delay**, D_min, is "the average delay to minor stream vehicles when minor stream
+    flow is very low. It is also the minimum average delay experienced by minor stream
+    vehicles." [verified]
+  - **The steady-state queue delay** treats the first position at the line as a server.
+    With service time included, D = (1/q_m)(1 + C·x/(1 − x)). C = 1 is the M/M/1 queue,
+    which "some authors recommend" as an approximation, since neither M/D/1 nor M/M/1
+    "applies exactly". [verified]
+  - **The time-dependent delay** is the M/M/1 form over a finite period T with no initial
+    queue. It holds at and above capacity too. [verified]
+  Its capacity, q_m, is Eq. 8.32, the same equation as Drew's capacity in
+  [the Fambro permitted left-turn model](fambro-1977-permitted-left-turn-capacity.yml), with
+  the critical gap and follow-up time in place of T0 and H. [inference] Written in hours, the
+  time-dependent form is the HCM's unsignalized control delay in
+  [the roundabout model](hcm-2010-roundabout-entry-capacity.yml) without its 5·min(x, 1)
+  seconds, the term the HCM adds for slowing to and leaving the line. [inference] The two
+  match term by term: 1/q_m is 3,600/c, T/4 is 900T, and 8x/(q_m·T) is (3,600/c)x/(450T).
+  [inference]
+  **Worked at 600 opposing vehicles an hour.** With Fambro's 4.5 s critical gap and 2.5 s
+  turn headway, a random opposing stream of 600 veh/h leaves a stream that may turn across
+  it at any time a capacity of 832 veh/h. Adams' delay is 2.20 s, against 4.33 s for the M/M/1 delay of a lone driver,
+  1/q_m. Over T = 0.25 h, the time-dependent delay is 5.69 s at 200 veh/h (x = 0.24),
+  8.27 s at 400, 14.68 s at 600 and 29.6 s at 750 (x = 0.90). The steady-state form gives
+  5.70, 8.34, 15.54 and 44.05 s. [inference] Computed here from Eqs. 8.32, 8.45, 8.48 and
+  8.75, none printed in the source. Below half of capacity the forms agree to a tenth of a
+  second. Near capacity they part, because a quarter hour is too short for the queue to
+  reach its steady state: at 750 veh/h Eq. 8.63 asks for T well above 28 minutes. [inference]
+  At low flow the M/M/1 form charges a lone driver about twice Adams' delay, because it
+  counts a mean service time of 1/q_m where the lone driver waits only for its own gap.
+  [inference] So below capacity Adams' delay is the floor and the M/M/1 form an upper
+  approximation. [inference]
+  **Bounds.** The source states these forms for unsignalized intersections. Their
+  assumptions are a random priority stream, one critical gap and one follow-up time for all
+  drivers, demand and capacity near constant over T, and, for the steady state, x below 1
+  with T "considerably greater than" 1/(√q_m − √q_n)². [verified] By Grossmann's
+  simulations, spread in drivers' gaps, inconsistent drivers and non-random priority
+  headways offset one another in capacity. [verified] Whether they cancel in delay too is not stated.
+  [inference]
+  **At a signal's permissive phase.** The chapter gives no form for a turn that gives way
+  only during a green. [verified] There the opposing stream is first a discharging queue,
+  which Fambro's model clears before any turn, and only then near random, and the turners'
+  queue is cut off at each red. [inference] So neither the steady state nor the period T of
+  these forms is the permissive green's, and they are not shown to hold there. [inference]
+  The peak-period delay the chapter cites from Kimber and Hollis takes its queue factor C as
+  1 at unsignalized intersections and 0.5 at signalized ones. [verified] That factor is for
+  a signalized approach's queue as a whole, not for a permissive turn's. [inference] How far these forms hold within a permissive
+  green is [open].
+properties:
+  model_family: analytical-procedure
+  formulation: |
+    D = 1/q_m + (T/4)[(x − 1) + √((x − 1)² + 8x/(q_m·T))], the time-dependent M/M/1 delay
+    with no initial queue (Eq. 8.75). [verified]
+    D = (1/q_m)(1 + C·x/(1 − x)), the steady-state M/G/1 delay with service time, x < 1;
+    C = 1 for M/M/1, 0.5 for M/D/1 (Eq. 8.48). [verified]
+    D_min = e^(q_p(t_c − t_m))/((1 − t_m·q_p)·q_p) − t_c − 1/q_p
+    + q_p·t_m²(2t_m·q_p − 1)/(2(1 − t_m·q_p)²), Adams' delay for Tanner's priority stream
+    (Eq. 8.45). [verified] With t_m = 0, a random priority stream, it is
+    (e^(q_p·t_c) − q_p·t_c − 1)/q_p. [inference]
+    q_m = q_p·e^(−q_p·t_c)/(1 − e^(−q_p·t_f)), the capacity (Eq. 8.32). [verified]
+    q_p is the priority flow and q_n the minor flow, both veh/s; x = q_n/q_m; t_c the
+    critical gap and t_f the follow-up time (s); t_m the priority stream's minimum headway
+    (s); T the period and D the mean delay per minor vehicle (s). [verified]
+links:
+  - target: ../mechanism/opposing-flow-limits-permitted-left-turn.yml
+    relationship: represents
+    claim_tag: inference
+  - target: ../mechanism/conflicting-flow-limits-entry-capacity.yml
+    relationship: represents
+    claim_tag: inference
+  - target: ../performance-measure/control-delay.yml
+    relationship: predicts
+    claim_tag: inference
+  - target: ../behavior/gap-acceptance.yml
+    relationship: related-to
+  - target: ../../catalog/troutbeck-brilon-1997-unsignalized-intersection-theory.md
+    relationship: cites
+  - target: ../model.ont.yml
+    relationship: instance-of
