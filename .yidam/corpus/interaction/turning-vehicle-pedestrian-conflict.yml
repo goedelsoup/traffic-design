@@ -7,6 +7,15 @@ description: |
   How severe it is depends on the vehicle's speed at the crosswalk, which the corner radius
   bounds. [inference]
   The conflict is located where the turning path crosses the crosswalk: at the kerb return that shapes the turn and at the crossing that the pedestrian occupies. [inference]
+  **Occupancy over the green.** At nine US intersections in 1995–96, the conflict zone in a
+  turner's path was occupied for v_pedg/2,000 of the green up to 1,000 pedestrians an hour of
+  green, half the green at 1,000 and 0.9 of it at 5,000. [verified] Source:
+  [FHWA-RD-98-106](../../catalog/fhwa-rd-98-106.md) §4.2, Table 4. FHWA built a time profile
+  of that occupancy over the green but does not report it. [verified] Source: chapter 3. Its
+  procedure's left-turn step implies occupancy falling linearly from 1.5 times the mean at the
+  start of the green to 0.5 times at its end. [inference] Whether the measured profile has that
+  shape is [open]. See the
+  [HCM 2000 pedestrian-bicycle turn adjustment](../model/hcm-2000-pedestrian-bicycle-turn-adjustment.yml).
   The pedestrian is not always the other party. [inference] Where a large truck turns on the
   near side, the [right-turning truck conflict](right-turning-truck-vulnerable-user-conflict.yml)
   is the heavier-vehicle case. At four Nanjing intersections, 149 of 171 coded conflicts with
@@ -51,6 +60,8 @@ links:
   - target: ../../catalog/zhu-2025-nanjing-right-turn-trucks.md
     relationship: cites
   - target: ../../catalog/dft-stats19-2021-2025-moving-off-pedestrians.md
+    relationship: cites
+  - target: ../../catalog/fhwa-rd-98-106.md
     relationship: cites
   - target: ../interaction.ont.yml
     relationship: instance-of

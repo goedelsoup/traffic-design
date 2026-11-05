@@ -16,6 +16,15 @@ description: |
   lane hides the pedestrian from the next. [inference] See
   [the multiple-threat conflict](../interaction/multiple-threat-conflict.yml).
   Yielding is observed in the turn across a crosswalk, where the turning driver meets a pedestrian with a concurrent walk indication. [inference]
+  At signals with concurrent phasing, the only yielding rates held are Tel Aviv's: the first
+  right turner yielded to all pedestrians starting out in 73–89% of cycles before a leading
+  interval and 96–99% after. [verified] Source:
+  [the pedestrian head start](../mechanism/pedestrian-head-start.yml). The FHWA procedure
+  instead assumes a turner does not enter an occupied conflict zone, "except under low speeds
+  and at least one aggressive user". [verified] Source:
+  [FHWA-RD-98-106](../../catalog/fhwa-rd-98-106.md) chapter 3. Where drivers wait, at the
+  stop line or partway into the turn, and whether a held turner in a shared kerb lane holds
+  the through vehicles behind it or they change lane, is [open]: no source read observes it.
 properties:
   behavior_kind: yielding
 links:
@@ -26,6 +35,8 @@ links:
   - target: ../maneuver/turn-across-crosswalk.yml
     relationship: realized-in
   - target: ../../catalog/nchrp-562.md
+    relationship: cites
+  - target: ../../catalog/fhwa-rd-98-106.md
     relationship: cites
   - target: ../behavior.ont.yml
     relationship: instance-of
