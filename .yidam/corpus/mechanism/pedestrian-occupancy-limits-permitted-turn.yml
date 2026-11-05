@@ -1,0 +1,68 @@
+class: mechanism
+label: Pedestrians in the conflict zone limit a permitted turn at a signal
+description: |
+  Where a turn shares its green with the crosswalk it crosses, a queued turner can go only
+  when the part of the crosswalk in its path is free. FHWA put the problem "from the
+  perspective of the turning driver": she "is searching for a usable gap in the nonmotorized
+  traffic stream", and asks "Is there a space open now for me to execute my turn?", not "Is
+  the entire crosswalk free of pedestrians?". [verified] Source:
+  [FHWA-RD-98-106](../../catalog/fhwa-rd-98-106.md) chapter 3, Figure 5. "In general, a
+  pedestrian cannot occupy a conflict zone at the same time as a vehicle, except under low
+  speeds and at least one aggressive user." [verified] So the cost of pedestrians to the turn
+  is the share of green that the conflict zone is occupied, not the number of pedestrians.
+  [inference]
+  **Fitted and adopted.** The occupancy came from 935 cycles of pedestrians crossing without
+  vehicles at eight sites, and its effect on saturation flow from 266 turning queues of five or
+  more at eight sites, nine US intersections in 1995–96, mostly CBDs with permitted phasing.
+  [verified] Source: chapter 3, Table 1. HCM 2000 adopted the procedure as Appendix D of its
+  signalized-intersection chapter. [verified] Source:
+  [HCM 2000 Chapter 16](../../catalog/hcm-2000-chapter-16-signalized-intersections.md)
+  Equations D16-1 to D16-12. The model is the
+  [HCM 2000 pedestrian-bicycle turn adjustment](../model/hcm-2000-pedestrian-bicycle-turn-adjustment.yml).
+  **Where the turn can go round.** Where the turn has more receiving lanes than turning lanes,
+  turners "may have opportunities to maneuver around" pedestrians, and lose 0.6 of the
+  occupied time rather than all of it. [verified] Source: §4.2. Where they cannot, the loss is
+  "logically the proportion of time the conflict zone is unoccupied". [verified] That is the
+  same rule as holding every turner while the zone is occupied. [inference] Neither source
+  derives the 0.6, so whether it was fitted to the 266 queues is [open].
+  **Opposed left turns.** A left turner from a two-way street meets the crosswalk only after
+  the opposing queue has cleared and then only in gaps in opposing traffic, so it sees less of
+  the occupancy. [verified] Source: §4.2. That phase was "a theoretical model"; "no data
+  collection was performed related to phase two." [verified] Source: chapter 3. See
+  [opposing flow limits a permitted left turn](opposing-flow-limits-permitted-left-turn.yml).
+properties:
+  pathway: |
+    Concurrent pedestrian phase → pedestrians cross during the turn's green → the conflict zone
+    in the turn's path is occupied for a share of the green that rises with pedestrian flow per
+    hour of green → a queued turner waits while the zone is occupied → with one receiving lane
+    per turning lane the turn loses that whole share of its saturation flow, with more it loses
+    0.6 of it → the lane group's saturation flow falls by that loss times the share of turners
+    and the share of them not protected. [verified] The steps and the rates are the FHWA
+    procedure as HCM 2000 adopted it. [verified]
+  direction_of_effect: decreases
+  standing: verified
+links:
+  - target: ../control-scheme/fixed-time-signal-control.yml
+    relationship: acts-on
+    claim_tag: verified
+    source: fhwa-rd-98-106
+  - target: ../behavior/driver-yielding.yml
+    relationship: produces
+    claim_tag: verified
+    source: fhwa-rd-98-106
+  - target: ../flow-phenomenon/signal-queue-discharge.yml
+    relationship: drives
+    claim_tag: verified
+    source: fhwa-rd-98-106
+  - target: opposing-flow-limits-permitted-left-turn.yml
+    relationship: related-to
+  - target: pedestrian-head-start.yml
+    relationship: related-to
+  - target: ../interaction/turning-vehicle-pedestrian-conflict.yml
+    relationship: related-to
+  - target: ../../catalog/fhwa-rd-98-106.md
+    relationship: cites
+  - target: ../../catalog/hcm-2000-chapter-16-signalized-intersections.md
+    relationship: cites
+  - target: ../mechanism.ont.yml
+    relationship: instance-of

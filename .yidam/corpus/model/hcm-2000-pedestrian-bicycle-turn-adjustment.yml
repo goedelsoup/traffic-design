@@ -1,0 +1,79 @@
+class: model
+label: HCM 2000 pedestrian-bicycle adjustment for permitted turns at a signal
+description: |
+  The FHWA conflict-zone occupancy procedure for the factors f_Rpb and f_Lpb, which scale a
+  lane group's saturation flow for pedestrians and bicycles on the crosswalk its turners
+  cross. Occupancy comes from pedestrian flow per hour of pedestrian green, is cut for an
+  opposed left turn by the opposing queue and opposing vehicles, and is charged in full where
+  turners cannot go round pedestrians and at 0.6 where they can. [verified] Source:
+  [FHWA-RD-98-106](../../catalog/fhwa-rd-98-106.md) §4.2, adopted as
+  [HCM 2000 Chapter 16](../../catalog/hcm-2000-chapter-16-signalized-intersections.md)
+  Equations D16-1 to D16-12.
+  **Worked.** For a right-turn lane (P_RT = 1, no protection) with g_p/C = 0.5, 200, 500 and
+  1,000 pedestrians an hour give an occupancy of 0.20, 0.50 and 0.60, and f_Rpb 0.80, 0.50
+  and 0.40 with one receiving lane, 0.88, 0.70 and 0.64 with two. [inference] Computed here
+  from D16-1, D16-2 and D16-9 to D16-11; the 0.50 at 500 is FHWA's own example. [verified]
+  Source: chapter 5. In a shared lane with a share P_RT of turners the loss scales with P_RT,
+  so at 500 an hour a lane of 20% turners keeps 0.90 of its saturation flow. [inference]
+  **Occupancy over the green.** The procedure holds only the mean occupancy over the
+  pedestrian green. [verified] FHWA built "a time profile of occupancy over the green phase"
+  from its event data, but reports it only by reference to Milazzo II (1996), which was not
+  read. [verified] Source: chapter 3. D16-7 gives the occupancy left after an opposing queue
+  that clears g_q into the green as OCC_pedg·(1 − 0.5·g_q/g_p). Read as the mean over the rest
+  of the green for every g_q, that fixes the profile: occupancy falling linearly from 1.5
+  times the mean at the start of the green to 0.5 times at its end. [inference] So the
+  procedure's left-turn step treats the conflict zone as busiest at the start of the green,
+  three times as busy as at its end. [inference] Neither source says that 0.5 was fitted or
+  that it came from the profile, so whether the measured profile has that shape is [open].
+  **Bounds.** Permitted turns at signals with concurrent pedestrian phasing, pedestrian flow
+  up to 5,000 per hour of green, US CBD sites in 1995–96. [verified] Source: chapter 3,
+  Table 1. Pedestrians crossing against the signal are left out of the input. [verified]
+  Source: chapter 4, Table 2. It predicts saturation flow for the lane group as a whole: it
+  does not say which vehicles wait, how long a turner is held, or whether through vehicles
+  behind a held turner in a shared lane change lane. [verified] The HCM treats a lane group's
+  lanes "as a single entity", and its lane utilization factor covers "the prepositioning of
+  traffic within a lane group for heavy turning movements". [verified] Source: HCM 2000
+  pp. 16-6, 16-11. So it assumes through traffic spreads across the group's lanes, without
+  observing it. [inference] What happens behind one held turner is [open].
+  The left-turn branch was not fitted: no left turns from a two-way street were observed.
+  [verified] Source: FHWA chapter 3.
+properties:
+  model_family: analytical-procedure
+  formulation: |
+    v_pedg = v_ped·(C/g_p), at most 5,000 pedestrians per hour of green. [verified]
+    OCC_pedg = v_pedg/2,000 for v_pedg ≤ 1,000; 0.4 + v_pedg/10,000 for 1,000 < v_pedg ≤ 5,000.
+    [verified] Restated in seconds: each pedestrian per hour of green occupies 1.8 s of the
+    hour's green below 1,000, and 0.36 s above it. [inference]
+    Right turn with bicycles: OCC_bicg = 0.02 + v_bicg/2,700 and
+    OCC_r = OCC_pedg + OCC_bicg − OCC_pedg·OCC_bicg; without, OCC_r = OCC_pedg. [verified]
+    Opposed left turn: if g_q ≥ g_p, f_Lpb = 1; otherwise OCC_pedu = OCC_pedg·(1 − 0.5·g_q/g_p)
+    and OCC_r = OCC_pedu·exp(−(5/3,600)·v_o). [verified]
+    A_pbT = 1 − OCC_r where N_rec = N_turn; A_pbT = 1 − 0.6·OCC_r where N_rec > N_turn. [verified]
+    f_Rpb = 1 − P_RT·(1 − A_pbT)·(1 − P_RTA), at least 0.03; f_Lpb = 1 − P_LT·(1 − A_pbT)·(1 − P_LTA),
+    at least 0.10. [verified]
+    v_ped, v_bicg, v_o in per hour; C, g_p (pedestrian green: WALK plus flashing DON'T WALK),
+    g_q (opposing queue clearance) in s; P_RT, P_LT the turning shares of the lane group and
+    P_RTA, P_LTA the shares of them turning on a protected phase. [verified]
+    All from FHWA-RD-98-106 §4.2 and HCM 2000 Equations D16-1 to D16-12; the floors from
+    FHWA Tables 9–10. [verified]
+links:
+  - target: ../mechanism/pedestrian-occupancy-limits-permitted-turn.yml
+    relationship: represents
+    claim_tag: verified
+    source: fhwa-rd-98-106
+  - target: ../performance-measure/lane-throughput.yml
+    relationship: predicts
+    claim_tag: verified
+    source: hcm-2000-chapter-16-signalized-intersections
+  - target: ../performance-measure/permitted-left-turn-capacity.yml
+    relationship: predicts
+    claim_tag: verified
+    source: hcm-2000-chapter-16-signalized-intersections
+  - target: fambro-1977-permitted-left-turn-capacity.yml
+    relationship: related-to
+  - target: ../../catalog/fhwa-rd-98-106.md
+    relationship: cites
+  - target: ../../catalog/hcm-2000-chapter-16-signalized-intersections.md
+    relationship: cites
+  - target: ../model.ont.yml
+    relationship: instance-of

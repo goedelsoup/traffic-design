@@ -33,7 +33,7 @@ Sorted by: kind, then alphabetically.
 | [cyclist-red-light-running.yml](behavior/cyclist-red-light-running.yml) | behavior | Cyclist running a red light | 6 | 11v / 6i / 3o | 0v / 1i / 0o | 56 |
 | [driver-phone-use.yml](behavior/driver-phone-use.yml) | behavior | Driver phone use while driving | 3 | 10v / 4i / 2o | 1v / 0i / 0o | 42 |
 | [driver-scanning-at-intersections.yml](behavior/driver-scanning-at-intersections.yml) | behavior | Driver head scanning on the approach to an intersection | 12 | 11v / 9i / 1o | 0v / 3i / 0o | 78 |
-| [driver-yielding.yml](behavior/driver-yielding.yml) | behavior | Driver yielding to pedestrians | 5 | 4v / 3i / 0o | — | 31 |
+| [driver-yielding.yml](behavior/driver-yielding.yml) | behavior | Driver yielding to pedestrians | 6 | 6v / 3i / 1o | — | 42 |
 | [e-bike-red-light-running.yml](behavior/e-bike-red-light-running.yml) | behavior | E-bike rider running a red light | 7 | 17v / 15i / 7o | 1v / 2i / 0o | 97 |
 | [footway-cycling.yml](behavior/footway-cycling.yml) | behavior | Cycling on the footway | 9 | 17v / 8i / 3o | — | 68 |
 | [gap-acceptance.yml](behavior/gap-acceptance.yml) | behavior | Gap acceptance at a yield-controlled entry | 8 | 13v / 7i / 1o | 1v / 0i / 0o | 72 |
@@ -329,7 +329,7 @@ Sorted by: kind, then alphabetically.
 | [platoon-dispersion.yml](flow-phenomenon/platoon-dispersion.yml) | flow-phenomenon | Platoon dispersion between signals | 6 | 8v / 4i / 2o | 0v / 3i / 0o | 48 |
 | [platoon-oscillation-growth.yml](flow-phenomenon/platoon-oscillation-growth.yml) | flow-phenomenon | Growth of speed oscillations along a platoon | 8 | 10v / 7i / 1o | — | 69 |
 | [roundabout-entry-queue.yml](flow-phenomenon/roundabout-entry-queue.yml) | flow-phenomenon | Roundabout entry queue | 5 | 3v / 1i / 0o | — | 28 |
-| [signal-queue-discharge.yml](flow-phenomenon/signal-queue-discharge.yml) | flow-phenomenon | Queue discharge at a signal | 8 | 22v / 12i / 1o | 0v / 2i / 0o | 94 |
+| [signal-queue-discharge.yml](flow-phenomenon/signal-queue-discharge.yml) | flow-phenomenon | Queue discharge at a signal | 9 | 23v / 13i / 1o | 0v / 2i / 0o | 102 |
 | [single-file-bicycle-flow-breakdown.yml](flow-phenomenon/single-file-bicycle-flow-breakdown.yml) | flow-phenomenon | Single-file bicycle flow breakdown | 4 | 7v / 12i / 3o | 0v / 1i / 0o | 66 |
 | [stair-bottleneck-flow.yml](flow-phenomenon/stair-bottleneck-flow.yml) | flow-phenomenon | Bottleneck flow at an egress stair | 5 | 12v / 11i / 2o | — | 70 |
 | [stop-and-go-wave.yml](flow-phenomenon/stop-and-go-wave.yml) | flow-phenomenon | Stop-and-go wave (phantom jam) | 11 | 18v / 11i / 3o | 0v / 1i / 0o | 106 |
@@ -375,7 +375,7 @@ Sorted by: kind, then alphabetically.
 | [same-direction-far-side-turn-cyclist-car-conflict.yml](interaction/same-direction-far-side-turn-cyclist-car-conflict.yml) | interaction | Cyclist and car both making the far-side turn at a signal | 9 | 23v / 9i / 2o | — | 81 |
 | [stop-go-rear-end-conflict.yml](interaction/stop-go-rear-end-conflict.yml) | interaction | Rear-end conflict between a stopping and a proceeding driver at yellow | 11 | 7v / 4i / 1o | 1v / 0i / 0o | 65 |
 | [trail-user-street-crossing.yml](interaction/trail-user-street-crossing.yml) | interaction | Trail user crossing a street at a trail junction | 5 | 6v / 4i / 1o | 1v / 2i / 0o | 43 |
-| [turning-vehicle-pedestrian-conflict.yml](interaction/turning-vehicle-pedestrian-conflict.yml) | interaction | Turning vehicle–pedestrian conflict | 9 | 5v / 9i / 1o | — | 56 |
+| [turning-vehicle-pedestrian-conflict.yml](interaction/turning-vehicle-pedestrian-conflict.yml) | interaction | Turning vehicle–pedestrian conflict | 10 | 7v / 10i / 2o | — | 67 |
 | [two-lane-overtaking.yml](interaction/two-lane-overtaking.yml) | interaction | Overtaking through the opposing lane on a two-lane road | 7 | 11v / 8i / 1o | 1v / 1i / 0o | 64 |
 | [two-way-cycle-track-meeting.yml](interaction/two-way-cycle-track-meeting.yml) | interaction | Meeting an oncoming rider on a two-way cycle track | 7 | 14v / 5i / 2o | 0v / 3i / 0o | 67 |
 | [vehicle-meets-pedestrian-crossing-elsewhere.yml](interaction/vehicle-meets-pedestrian-crossing-elsewhere.yml) | interaction | Vehicle meets a pedestrian crossing away from a crossing | 6 | 15v / 16i / 1o | — | 81 |
@@ -421,7 +421,7 @@ Sorted by: kind, then alphabetically.
 | [roundabout-entry-merge.yml](maneuver/roundabout-entry-merge.yml) | maneuver | Roundabout entry merge | 4 | 1v / 2i / 0o | — | 19 |
 | [stair-descent.yml](maneuver/stair-descent.yml) | maneuver | Descending a stair | 8 | 9v / 7i / 1o | — | 57 |
 | [stop-at-signal.yml](maneuver/stop-at-signal.yml) | maneuver | Stopping at a signal | 4 | 1v / 1i / 0o | — | 18 |
-| [turn-across-crosswalk.yml](maneuver/turn-across-crosswalk.yml) | maneuver | Turn across a crosswalk | 5 | 2v / 4i / 1o | — | 34 |
+| [turn-across-crosswalk.yml](maneuver/turn-across-crosswalk.yml) | maneuver | Turn across a crosswalk | 6 | 3v / 4i / 2o | — | 44 |
 | [u-turn.yml](maneuver/u-turn.yml) | maneuver | U-turn | 8 | 15v / 13i / 2o | 2v / 2i / 0o | 77 |
 | [advance-yield-line-clears-sightline.yml](mechanism/advance-yield-line-clears-sightline.yml) | mechanism | An advance yield line moves the yielding car back so it does not hide the pedestrian | 7 | 10v / 7i / 2o | 0v / 2i / 0o | 68 |
 | [car-following-instability.yml](mechanism/car-following-instability.yml) | mechanism | Above a critical density, car following amplifies small speed fluctuations into a jam | 10 | 8v / 7i / 2o | 0v / 1i / 0o | 76 |
@@ -436,6 +436,7 @@ Sorted by: kind, then alphabetically.
 | [oncoming-traffic-compresses-passing-clearance.yml](mechanism/oncoming-traffic-compresses-passing-clearance.yml) | mechanism | Oncoming traffic and a narrow half-carriageway compress the clearance drivers leave cyclists | 5 | 3v / 4i / 1o | — | 42 |
 | [opposing-flow-limits-permitted-left-turn.yml](mechanism/opposing-flow-limits-permitted-left-turn.yml) | mechanism | Opposing flow limits a permitted left turn at a signal | 6 | 4v / 2i / 0o | 2v / 0i / 0o | 41 |
 | [pedestrian-head-start.yml](mechanism/pedestrian-head-start.yml) | mechanism | A pedestrian head start establishes priority over turning vehicles | 7 | 9v / 4i / 1o | — | 57 |
+| [pedestrian-occupancy-limits-permitted-turn.yml](mechanism/pedestrian-occupancy-limits-permitted-turn.yml) | mechanism | Pedestrians in the conflict zone limit a permitted turn at a signal | 9 | 10v / 2i / 1o | 3v / 0i / 0o | 68 |
 | [physical-separation-lowers-cyclist-injury.yml](mechanism/physical-separation-lowers-cyclist-injury.yml) | mechanism | A physical barrier between cyclists and motor traffic lowers cyclist injury risk | 6 | 9v / 8i / 2o | 0v / 1i / 0o | 69 |
 | [rail-groove-wheel-capture.yml](mechanism/rail-groove-wheel-capture.yml) | mechanism | Rail grooves in the riding surface catch bicycle wheels | 5 | 6v / 4i / 3o | — | 44 |
 | [rail-surface-slip.yml](mechanism/rail-surface-slip.yml) | mechanism | A bicycle tyre slips on the smooth steel of a rail head, especially when wet | 5 | 4v / 3i / 1o | — | 37 |
@@ -459,6 +460,7 @@ Sorted by: kind, then alphabetically.
 | [gap-acceptance-queue-delay.yml](model/gap-acceptance-queue-delay.yml) | model | Delay to a stream giving way to random priority traffic, from Adams' delay for a lone driver to the time-dependent queue delay near capacity | 6 | 12v / 12i / 1o | 0v / 3i / 0o | 84 |
 | [gazis-herman-maradudin-dilemma-zone.yml](model/gazis-herman-maradudin-dilemma-zone.yml) | model | Gazis–Herman–Maradudin dilemma zone model | 6 | 5v / 5i / 1o | 0v / 1i / 0o | 48 |
 | [generalized-centrifugal-force-model.yml](model/generalized-centrifugal-force-model.yml) | model | Generalized centrifugal force model | 8 | 11v / 3i / 1o | 2v / 3i / 0o | 74 |
+| [hcm-2000-pedestrian-bicycle-turn-adjustment.yml](model/hcm-2000-pedestrian-bicycle-turn-adjustment.yml) | model | HCM 2000 pedestrian-bicycle adjustment for permitted turns at a signal | 7 | 17v / 6i / 2o | 3v / 0i / 0o | 79 |
 | [hcm-2010-roundabout-entry-capacity.yml](model/hcm-2010-roundabout-entry-capacity.yml) | model | HCM 2010 roundabout entry capacity, delay and queue | 8 | 14v / 8i / 1o | — | 83 |
 | [hcm-pedestrian-critical-gap.yml](model/hcm-pedestrian-critical-gap.yml) | model | HCM pedestrian critical gap at an unsignalized crossing | 5 | 4v / 3i / 0o | 0v / 1i / 0o | 35 |
 | [intelligent-driver-model.yml](model/intelligent-driver-model.yml) | model | Intelligent Driver Model (IDM) | 20 | 38v / 15i / 2o | 0v / 7i / 0o | 197 |
@@ -512,6 +514,18 @@ Sorted by: kind, then alphabetically.
 | [generalized-centrifugal-force-model-tau-a.yml](parameter/generalized-centrifugal-force-model-tau-a.yml) | parameter | GCFM length semi-axis growth with speed τ_a | 3 | 1v / 0i / 0o | — | 20 |
 | [generalized-centrifugal-force-model-tau.yml](parameter/generalized-centrifugal-force-model-tau.yml) | parameter | GCFM relaxation time τ | 3 | 1v / 0i / 0o | — | 20 |
 | [generalized-centrifugal-force-model-v0.yml](parameter/generalized-centrifugal-force-model-v0.yml) | parameter | GCFM desired speed v_i0 | 4 | 1v / 0i / 0o | 0v / 1i / 0o | 25 |
+| [hcm-2000-pedestrian-bicycle-turn-adjustment-bicycle-occupancy-intercept.yml](parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-bicycle-occupancy-intercept.yml) | parameter | HCM 2000 pedestrian-bicycle turn adjustment: bicycle occupancy intercept | 4 | 1v / 0i / 0o | — | 23 |
+| [hcm-2000-pedestrian-bicycle-turn-adjustment-bicycle-occupancy-time.yml](parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-bicycle-occupancy-time.yml) | parameter | HCM 2000 pedestrian-bicycle turn adjustment: bicycle occupancy time per bicycle per hour of green | 4 | 1v / 1i / 0o | — | 25 |
+| [hcm-2000-pedestrian-bicycle-turn-adjustment-floor-left.yml](parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-floor-left.yml) | parameter | HCM 2000 pedestrian-bicycle turn adjustment: lowest left-turn pedestrian-bicycle factor | 4 | 1v / 0i / 0o | — | 23 |
+| [hcm-2000-pedestrian-bicycle-turn-adjustment-floor-right.yml](parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-floor-right.yml) | parameter | HCM 2000 pedestrian-bicycle turn adjustment: lowest right-turn pedestrian-bicycle factor | 4 | 1v / 0i / 0o | — | 23 |
+| [hcm-2000-pedestrian-bicycle-turn-adjustment-occupancy-intercept-high.yml](parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-occupancy-intercept-high.yml) | parameter | HCM 2000 pedestrian-bicycle turn adjustment: pedestrian occupancy intercept above 1,000 per hour of green | 4 | 1v / 0i / 0o | — | 25 |
+| [hcm-2000-pedestrian-bicycle-turn-adjustment-occupancy-time-high.yml](parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-occupancy-time-high.yml) | parameter | HCM 2000 pedestrian-bicycle turn adjustment: pedestrian occupancy time above 1,000 per hour of green | 4 | 1v / 1i / 0o | — | 25 |
+| [hcm-2000-pedestrian-bicycle-turn-adjustment-occupancy-time-low.yml](parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-occupancy-time-low.yml) | parameter | HCM 2000 pedestrian-bicycle turn adjustment: pedestrian occupancy time below 1,000 per hour of green | 4 | 1v / 1i / 0o | — | 26 |
+| [hcm-2000-pedestrian-bicycle-turn-adjustment-pedestrian-flow-break.yml](parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-pedestrian-flow-break.yml) | parameter | HCM 2000 pedestrian-bicycle turn adjustment: pedestrian flow at which the occupancy branches meet | 4 | 1v / 1i / 0o | — | 25 |
+| [hcm-2000-pedestrian-bicycle-turn-adjustment-pedestrian-flow-cap.yml](parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-pedestrian-flow-cap.yml) | parameter | HCM 2000 pedestrian-bicycle turn adjustment: highest pedestrian flow the procedure covers | 4 | 1v / 1i / 0o | — | 25 |
+| [hcm-2000-pedestrian-bicycle-turn-adjustment-queue-weight.yml](parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-queue-weight.yml) | parameter | HCM 2000 pedestrian-bicycle turn adjustment: weight of the opposing queue on pedestrian occupancy | 4 | 2v / 0i / 0o | — | 26 |
+| [hcm-2000-pedestrian-bicycle-turn-adjustment-receiving-lane-factor.yml](parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-receiving-lane-factor.yml) | parameter | HCM 2000 pedestrian-bicycle turn adjustment: share of occupancy charged where turners can go round | 4 | 1v / 0i / 1o | — | 26 |
+| [hcm-2000-pedestrian-bicycle-turn-adjustment-screening-time.yml](parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-screening-time.yml) | parameter | HCM 2000 pedestrian-bicycle turn adjustment: time an opposing vehicle screens the conflict zone | 4 | 1v / 0i / 0o | — | 24 |
 | [hcm-2010-roundabout-entry-capacity-b-one-lane.yml](parameter/hcm-2010-roundabout-entry-capacity-b-one-lane.yml) | parameter | HCM 2010 roundabout conflicting-flow coefficient B (one entry lane, one circulating lane) | 3 | 1v / 0i / 0o | — | 22 |
 | [hcm-2010-roundabout-entry-capacity-b-two-lane-left.yml](parameter/hcm-2010-roundabout-entry-capacity-b-two-lane-left.yml) | parameter | HCM 2010 roundabout conflicting-flow coefficient B (left lane of a two-lane entry, two circulating lanes) | 3 | 1v / 0i / 0o | — | 22 |
 | [hcm-2010-roundabout-entry-capacity-b-two-lane-right.yml](parameter/hcm-2010-roundabout-entry-capacity-b-two-lane-right.yml) | parameter | HCM 2010 roundabout conflicting-flow coefficient B (one-lane entry or right lane of a two-lane entry, two circulating lanes) | 3 | 1v / 0i / 0o | — | 22 |

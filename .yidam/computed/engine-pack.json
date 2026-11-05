@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "traffic-design",
-  "corpus_commit": "b3f596a79646162240b39dd4e53bba835047015e",
+  "corpus_commit": "5f080e0d498d744ab2823bd732338bf43a25748a",
   "produced_by": {
     "kind": "capability",
     "name": "traffic-design/.yidam/capabilities/engine-pack.py",
@@ -455,6 +455,169 @@
                 "span": "10.08 ft/s² (3.07 m/s²; SD 2.83; 15th to 85th percentile 7.32 to 12.89 ft/s²; n 2,458).",
                 "tier_span": "[verified] Source: [NCHRP Report 731](../../catalog/nchrp-731.md).",
                 "note": "The mean deceleration of drivers who stopped, as the finding states it in m/s². The SD and percentiles are stated in ft/s² only and are not converted here: SD 2.83, 15th to 85th percentile 7.32 to 12.89 ft/s². Drivers who decelerated harder took longer to brake."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "model/hcm-2000-pedestrian-bicycle-turn-adjustment.yml",
+      "label": "HCM 2000 pedestrian-bicycle adjustment for permitted turns at a signal",
+      "fidelity": [
+        "macro"
+      ],
+      "formulation": {
+        "node": "model/hcm-2000-pedestrian-bicycle-turn-adjustment.yml",
+        "span": "v_pedg = v_ped·(C/g_p), at most 5,000 pedestrians per hour of green. [verified]"
+      },
+      "parameter_sets": [
+        {
+          "id": "hcm-2000",
+          "label": "hcm-2000-chapter-16-signalized-intersections",
+          "parameters": [
+            {
+              "name": "bicycle_occupancy_intercept",
+              "symbol": "OCC_b0",
+              "value": 0.02,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-bicycle-occupancy-intercept.yml",
+                "span": "value: 0.02",
+                "tier_span": "OCC_bicg = 0.02 + v_bicg/2,700: 0.02. [verified]"
+              }
+            },
+            {
+              "name": "bicycle_occupancy_time",
+              "symbol": "t_bic",
+              "value": 1.3333,
+              "unit": "s",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-bicycle-occupancy-time.yml",
+                "span": "value: 1.3333",
+                "tier_span": "hour of green occupies the conflict zone for 4/3 s of that hour: 3,600/2,700. [inference]"
+              }
+            },
+            {
+              "name": "floor_left",
+              "symbol": "f_Lpb_min",
+              "value": 0.1,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-floor-left.yml",
+                "span": "value: 0.1",
+                "tier_span": "the procedure tabulates: 0.10. [verified]"
+              }
+            },
+            {
+              "name": "floor_right",
+              "symbol": "f_Rpb_min",
+              "value": 0.03,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-floor-right.yml",
+                "span": "value: 0.03",
+                "tier_span": "the procedure tabulates: 0.03. [verified]"
+              }
+            },
+            {
+              "name": "occupancy_intercept_high",
+              "symbol": "OCC_0",
+              "value": 0.4,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-occupancy-intercept-high.yml",
+                "span": "value: 0.4",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "occupancy_time_high",
+              "symbol": "t_ped2",
+              "value": 0.36,
+              "unit": "s",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-occupancy-time-high.yml",
+                "span": "value: 0.36",
+                "tier_span": "3,600/10,000. [inference]"
+              }
+            },
+            {
+              "name": "occupancy_time_low",
+              "symbol": "t_ped1",
+              "value": 1.8,
+              "unit": "s",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-occupancy-time-low.yml",
+                "span": "value: 1.8",
+                "tier_span": "3,600/2,000. [inference]"
+              }
+            },
+            {
+              "name": "pedestrian_flow_break",
+              "symbol": "v_pedg1",
+              "value": 0.2778,
+              "unit": "1/s",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-pedestrian-flow-break.yml",
+                "span": "value: 0.2778",
+                "tier_span": "per second. [inference]"
+              }
+            },
+            {
+              "name": "pedestrian_flow_cap",
+              "symbol": "v_pedg_max",
+              "value": 1.3889,
+              "unit": "1/s",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-pedestrian-flow-cap.yml",
+                "span": "value: 1.3889",
+                "tier_span": "second, where occupancy reaches 0.9. [inference]"
+              }
+            },
+            {
+              "name": "queue_weight",
+              "symbol": "k_q",
+              "value": 0.5,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-queue-weight.yml",
+                "span": "value: 0.5",
+                "tier_span": "queue clears. [verified]"
+              }
+            },
+            {
+              "name": "receiving_lane_factor",
+              "symbol": "k_rec",
+              "value": 0.6,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-receiving-lane-factor.yml",
+                "span": "value: 0.6",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "screening_time",
+              "symbol": "t_s",
+              "value": 5,
+              "unit": "s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-screening-time.yml",
+                "span": "value: 5",
+                "tier_span": "zone from a left turner. [verified]"
               }
             }
           ]

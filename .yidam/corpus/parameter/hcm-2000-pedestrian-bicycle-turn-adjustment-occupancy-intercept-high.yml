@@ -1,0 +1,25 @@
+class: parameter
+label: "HCM 2000 pedestrian-bicycle turn adjustment: pedestrian occupancy intercept above 1,000 per hour of green"
+description: |
+  The pedestrian occupancy intercept above 1,000 per hour of green in the [HCM 2000
+  pedestrian-bicycle turn
+  adjustment](../model/hcm-2000-pedestrian-bicycle-turn-adjustment.yml). The intercept of
+  the upper branch, OCC_pedg = 0.4 + v_pedg/10,000 for 1,000 < v_pedg ≤ 5,000: 0.4.
+  [verified] Source: [HCM 2000 Chapter
+  16](../../catalog/hcm-2000-chapter-16-signalized-intersections.md) Eq. D16-2.
+properties:
+  symbol: OCC_0
+  value: 0.4
+  unit: dimensionless
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../model/hcm-2000-pedestrian-bicycle-turn-adjustment.yml
+    relationship: parameter-of
+  - target: ../../catalog/hcm-2000-chapter-16-signalized-intersections.md
+    relationship: cites
+  - target: ../../catalog/fhwa-rd-98-106.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

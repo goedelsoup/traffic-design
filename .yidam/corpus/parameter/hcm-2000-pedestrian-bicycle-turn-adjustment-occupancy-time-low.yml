@@ -1,0 +1,26 @@
+class: parameter
+label: "HCM 2000 pedestrian-bicycle turn adjustment: pedestrian occupancy time below 1,000 per hour of green"
+description: |
+  The pedestrian occupancy time below 1,000 per hour of green in the [HCM 2000
+  pedestrian-bicycle turn
+  adjustment](../model/hcm-2000-pedestrian-bicycle-turn-adjustment.yml). Each pedestrian per
+  hour of green occupies the conflict zone for 1.8 s of that hour, up to 1,000 an hour:
+  3,600/2,000. [inference] The source writes OCC_pedg = v_pedg/2,000. [verified] Source:
+  [HCM 2000 Chapter 16](../../catalog/hcm-2000-chapter-16-signalized-intersections.md) Eq.
+  D16-2.
+properties:
+  symbol: t_ped1
+  value: 1.8
+  unit: s
+  distribution: point
+  basis: derived
+  standing: inference
+links:
+  - target: ../model/hcm-2000-pedestrian-bicycle-turn-adjustment.yml
+    relationship: parameter-of
+  - target: ../../catalog/hcm-2000-chapter-16-signalized-intersections.md
+    relationship: cites
+  - target: ../../catalog/fhwa-rd-98-106.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

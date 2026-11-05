@@ -12,6 +12,14 @@ description: |
   [Zgonnikov et al. 2024](../../catalog/zgonnikov-2024-left-turn-gap.md) Table 3. The
   crosswalk on the receiving leg was not part of that study, so how a pedestrian there
   changes the choice is [open].
+  At a signal with concurrent pedestrian phasing, what pedestrians on the receiving crosswalk
+  cost the turn is held for the lane group: the turn loses the share of green that the
+  conflict zone in its path is occupied, all of it with one receiving lane per turning lane
+  and 0.6 of it with more. [verified] Source:
+  [FHWA-RD-98-106](../../catalog/fhwa-rd-98-106.md) §4.2. See
+  [pedestrians in the conflict zone](../mechanism/pedestrian-occupancy-limits-permitted-turn.yml).
+  How far into the turn a driver stops to wait, and how long one turner is held, is not
+  reported. [open]
   Under [right turn on red](../control-scheme/right-turn-on-red.yml) the near-side turn is
   also made against a red, after a stop, while the crosswalk beside it may be in use. [inference]
   In US fatal-crash data for 1982–1992, 407 of the 926 fatal crashes with a vehicle turning
@@ -29,6 +37,8 @@ links:
   - target: ../../catalog/nhtsa-1995-rtor.md
     relationship: cites
   - target: ../../catalog/zgonnikov-2024-left-turn-gap.md
+    relationship: cites
+  - target: ../../catalog/fhwa-rd-98-106.md
     relationship: cites
   - target: ../maneuver.ont.yml
     relationship: instance-of

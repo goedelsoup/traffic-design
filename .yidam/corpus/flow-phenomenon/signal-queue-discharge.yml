@@ -30,7 +30,13 @@ description: |
   Table 1. That is about 5% less. [inference] The authors' factor for heavy pedestrian
   activity is 0.96. [verified] Source: Recommendations. Vehicles actually held up by a
   pedestrian were left out of the figure. [verified] Source: p. 4. So it is the effect of a
-  busy crossing on the drivers who were not blocked. [inference] At one site, 1,659 vphg in daylight
+  busy crossing on the drivers who were not blocked. [inference] The blocking itself is the
+  [HCM 2000 pedestrian-bicycle turn adjustment](../model/hcm-2000-pedestrian-bicycle-turn-adjustment.yml),
+  fitted to 266 turning queues: at 500 pedestrians an hour and half the cycle green, an
+  exclusive right-turn lane keeps 0.50 of its saturation flow. [verified] Source:
+  [FHWA-RD-98-106](../../catalog/fhwa-rd-98-106.md) chapter 5. The two effects are separate
+  and would multiply, 0.96 on through lanes beside a busy crossing and f_Rpb on the turn.
+  [inference] At one site, 1,659 vphg in daylight
   fell to 1,558 in darkness, 6%. [verified] Source: p. 9. Light rain at one site made almost
   no difference. [verified] Source: p. 9.
 
@@ -89,6 +95,8 @@ links:
     relationship: related-to
     claim_tag: inference
   - target: ../../catalog/kucharski-2019-multichannel-bicycle-queueing.md
+    relationship: cites
+  - target: ../../catalog/fhwa-rd-98-106.md
     relationship: cites
   - target: ../flow-phenomenon.ont.yml
     relationship: instance-of

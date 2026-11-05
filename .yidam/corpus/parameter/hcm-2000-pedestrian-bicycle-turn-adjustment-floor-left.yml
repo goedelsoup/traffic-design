@@ -1,0 +1,23 @@
+class: parameter
+label: "HCM 2000 pedestrian-bicycle turn adjustment: lowest left-turn pedestrian-bicycle factor"
+description: |
+  The lowest left-turn pedestrian-bicycle factor in the [HCM 2000 pedestrian-bicycle turn
+  adjustment](../model/hcm-2000-pedestrian-bicycle-turn-adjustment.yml). The lowest f_Lpb
+  the procedure tabulates: 0.10. [verified] Source:
+  [FHWA-RD-98-106](../../catalog/fhwa-rd-98-106.md) Table 10.
+properties:
+  symbol: f_Lpb_min
+  value: 0.1
+  unit: dimensionless
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../model/hcm-2000-pedestrian-bicycle-turn-adjustment.yml
+    relationship: parameter-of
+  - target: ../../catalog/hcm-2000-chapter-16-signalized-intersections.md
+    relationship: cites
+  - target: ../../catalog/fhwa-rd-98-106.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

@@ -1,0 +1,26 @@
+class: parameter
+label: "HCM 2000 pedestrian-bicycle turn adjustment: weight of the opposing queue on pedestrian occupancy"
+description: |
+  The weight of the opposing queue on pedestrian occupancy in the [HCM 2000
+  pedestrian-bicycle turn
+  adjustment](../model/hcm-2000-pedestrian-bicycle-turn-adjustment.yml). The 0.5 in OCC_pedu
+  = OCC_pedg·(1 − 0.5·g_q/g_p), the occupancy an opposed left turn meets after the opposing
+  queue clears. [verified] Source: [HCM 2000 Chapter
+  16](../../catalog/hcm-2000-chapter-16-signalized-intersections.md) Eq. D16-7. No
+  derivation is given. [verified]
+properties:
+  symbol: k_q
+  value: 0.5
+  unit: dimensionless
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../model/hcm-2000-pedestrian-bicycle-turn-adjustment.yml
+    relationship: parameter-of
+  - target: ../../catalog/hcm-2000-chapter-16-signalized-intersections.md
+    relationship: cites
+  - target: ../../catalog/fhwa-rd-98-106.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
