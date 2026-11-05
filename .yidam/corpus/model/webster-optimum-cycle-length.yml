@@ -16,7 +16,11 @@ description: |
   The cost of a long cycle falls on pedestrians. Suppose a pedestrian arrives at random and
   gets a 7 s walk each cycle, the Table 5-8 value for typical volume and a shorter cycle. Then
   the mean wait is (C − 7)² / 2C. [inference] That is about 23 s at a 60 s cycle, 38 s at 90 s,
-  53 s at 120 s and 68 s at 150 s. [inference] The manual warns that long cycles "increase the
+  53 s at 120 s and 68 s at 150 s. [inference] The same form is the HCM's uniform delay for a
+  vehicle with no traffic, 0.5C(1 − g/C)², which Chapter 16 takes from "the first term of
+  Webster's delay formulation". [verified] Source:
+  [HCM 2000 Chapter 16](../../catalog/hcm-2000-chapter-16-signalized-intersections.md)
+  Eq. 16-11. See the [HCM 2000 control delay](hcm-2000-signalized-control-delay.yml). The manual warns that long cycles "increase the
   delay for pedestrians, which may reduce the compliance of pedestrians or increase mid-block
   crossings". [verified] Source: p.2-6. It gives no data for that warning. [verified] Source:
   catalog entry, Defects.
@@ -55,6 +59,8 @@ links:
   - target: ../../catalog/fhwa-hop-08-024-signal-timing-manual.md
     relationship: cites
   - target: ../../catalog/mead-2014-pedestrian-roadway-measures-review.md
+    relationship: cites
+  - target: ../../catalog/hcm-2000-chapter-16-signalized-intersections.md
     relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of

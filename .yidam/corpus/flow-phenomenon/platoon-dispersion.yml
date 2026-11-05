@@ -8,7 +8,14 @@ description: |
   [Cheng & Chen 2023](../../catalog/cheng-2023-platoon-dispersion-mixed-traffic.md)
   Introduction. It matters to design because signal coordination times the downstream green
   to the platoon's arrival. A platoon that has spread out arrives over a longer stretch of
-  time, and part of it meets red. [inference]
+  time, and part of it meets red. [inference] The HCM grades that by arrival type, from AT 1,
+  over 80% of the flow arriving at the start of red, through AT 3, random arrivals typical of
+  "isolated and noninterconnected" signals "characterized by highly dispersed platoons", to
+  AT 5 and 6, dense platoons at the start of green. [verified] Source:
+  [HCM 2000 Chapter 16](../../catalog/hcm-2000-chapter-16-signalized-intersections.md)
+  Exhibit 16-4. Its progression factor scales the uniform delay by the share arriving on
+  green. [verified] Source: Eq. 16-10. See the
+  [HCM 2000 control delay](../model/hcm-2000-signalized-control-delay.yml).
   The standard description is Robertson's model. In it, the downstream flow in each interval
   is a weighted mix of the upstream departures one lag earlier and the downstream flow in
   the interval before. The weight is F = 1/(1 + α·β·Ta), where Ta is the mean travel time
@@ -43,6 +50,8 @@ links:
     relationship: related-to
     claim_tag: inference
   - target: ../../catalog/cheng-2023-platoon-dispersion-mixed-traffic.md
+    relationship: cites
+  - target: ../../catalog/hcm-2000-chapter-16-signalized-intersections.md
     relationship: cites
   - target: ../flow-phenomenon.ont.yml
     relationship: instance-of
