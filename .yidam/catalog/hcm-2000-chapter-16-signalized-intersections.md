@@ -1,6 +1,6 @@
 ---
 name: "Highway Capacity Manual 2000, Chapter 16 — Signalized Intersections"
-description: "TRB's HCM 2000 signalized-intersection methodology, read for its lane grouping, its lane utilization factor and Appendix D, which adopts the FHWA conflict-zone occupancy procedure for the pedestrian-bicycle saturation flow factors f_Rpb and f_Lpb as Equations D16-1 to D16-12. Read from a municipal copy of the chapter."
+description: "TRB's HCM 2000 signalized-intersection methodology, read for its lane grouping, its lane utilization factor, its control delay with uniform and incremental terms, arrival types and the progression adjustment factor, and Appendix D, which adopts the FHWA conflict-zone occupancy procedure for the pedestrian-bicycle saturation flow factors f_Rpb and f_Lpb as Equations D16-1 to D16-12. Read from a municipal copy of the chapter."
 type: standard
 obtained: true
 retrieved: 2026-11-05
@@ -42,5 +42,33 @@ its fidelity to the printed manual is taken on trust.
   observation rather than on the basis of intersection striping". If g_p is unknown it "may
   be assumed to be equal to g". The appendix gives no derivation of the 0.5 or the 0.6, and
   no profile of occupancy over the green.
+- **Inputs** (pp. 16-3–16-4, 16-10). Flow rates are for "the 15-min analysis period, which is
+  the duration of the typical analysis period (T = 0.25)"; where v/c exceeds about 0.9 and the
+  flow holds longer, that longer time "should be used as the analysis period". The base
+  saturation flow is "usually 1,900 passenger cars per hour per lane". Capacity is
+  c_i = s_i(g_i/C) (Eq. 16-6) and X_i = v_i/c_i (Eq. 16-7).
+- **Arrival type** (pp. 16-4–16-5, Exhibit 16-4, Eq. 16-1). Six arrival types, from AT 1, a
+  "dense platoon containing over 80 percent of the lane group volume, arriving at the start of
+  the red phase", through AT 3, "random arrivals in which the main platoon contains less than
+  40 percent", representative of "isolated and noninterconnected signalized intersections", to
+  AT 5, over 80% "arriving at the start of the green phase", and AT 6, "exceptional
+  progression". The platoon ratio is R_p = P/(g_i/C), P the proportion of vehicles arriving
+  during green; "there are no definitive parameters to precisely quantify arrival type".
+- **Control delay** (pp. 16-19–16-22, Eqs. 16-9 to 16-12, Exhibits 16-11 to 16-13).
+  d = d1(PF) + d2 + d3. d1 = 0.5C(1 − g/C)²/[1 − min(1, X)(g/C)], "assuming uniform arrivals,
+  stable flow, and no initial queue", "based on the first term of Webster's delay formulation"
+  (ref. 7, Webster and Cobbe, *Traffic Signals*, HMSO, not read). PF = (1 − P)f_PA/(1 − g/C),
+  applied to d1 only, for "all coordinated lane groups, including both pretimed control and
+  nonactuated lane groups in semiactuated control systems"; Exhibit 16-11 gives default R_p
+  0.333, 0.667, 1.000, 1.333, 1.667, 2.000 and Exhibit 16-12 f_PA 1.00, 0.93, 1.00, 1.15, 1.00,
+  1.00 for AT 1–6, with PF at most 1.0 for AT 3–6. Arrival Type 4 is the base for coordinated
+  lane groups "(except left turns)", Arrival Type 3 for "all uncoordinated lane groups" and
+  usually for coordinated left turns. d2 = 900T[(X − 1) + √((X − 1)² + 8kIX/(cT))], for
+  "nonuniform arrivals and temporary cycle failures ... as well as ... sustained periods of
+  oversaturation", "valid for all values of X"; k = 0.50 for pretimed signals, "based on a
+  queuing process with random arrivals and uniform service time"; I, the upstream filtering
+  or metering factor, is 1.0 for an isolated intersection and otherwise from Chapter 15, not
+  read. d3, for an initial queue, is in Appendix F, not read. No field data are given for any
+  of these equations in the sections read.
 - **Worked examples** (Appendix worksheets). The supplemental worksheet computes OCC_pedu and
   OCC_r row by row; one example's right turn gives f_Rpb 0.958, others 0.99 and above.
