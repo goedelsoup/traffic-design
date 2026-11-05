@@ -1,0 +1,22 @@
+class: parameter
+label: "HCM 2000 control delay: upstream filtering factor for an isolated signal"
+description: |
+  The upstream filtering factor for an isolated signal in the [HCM 2000 control
+  delay](../model/hcm-2000-signalized-control-delay.yml). I = 1.0 "for a signal analysis of
+  an isolated intersection". [verified] Source: [HCM 2000 Chapter
+  16](../../catalog/hcm-2000-chapter-16-signalized-intersections.md) p. 16-22. Its value for
+  metered arrivals is in Chapter 15, not read.
+properties:
+  symbol: I
+  value: 1.0
+  unit: dimensionless
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../model/hcm-2000-signalized-control-delay.yml
+    relationship: parameter-of
+  - target: ../../catalog/hcm-2000-chapter-16-signalized-intersections.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

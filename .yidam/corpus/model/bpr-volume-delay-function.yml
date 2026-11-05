@@ -33,6 +33,11 @@ description: |
   how far its v/c moves along a curve that, in this study, was fitted mostly below
   congestion. [inference] Whether default or locally fitted parameters give better route
   forecasts for a design change is [open].
+  On a signalized link it also misses the red. At low v/c it gives the free-flow time, but a
+  signal costs a lone driver r²/2C on average whatever the flow, by the HCM's uniform delay at
+  X = 0. [inference] Source: the
+  [HCM 2000 control delay](hcm-2000-signalized-control-delay.yml). So BPR on a capacity scaled
+  by g/C prices the queue but not the red. [inference]
 properties:
   model_family: macroscopic-flow
   formulation: |
@@ -53,6 +58,8 @@ links:
     relationship: related-to
     claim_tag: inference
   - target: ../../catalog/barka-2021-thessaloniki-volume-delay-functions.md
+    relationship: cites
+  - target: ../../catalog/hcm-2000-chapter-16-signalized-intersections.md
     relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of

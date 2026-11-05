@@ -1,0 +1,23 @@
+class: parameter
+label: "HCM 2000 control delay: default platoon ratio for arrival type 2"
+description: |
+  The default platoon ratio for arrival type 2 in the [HCM 2000 control
+  delay](../model/hcm-2000-signalized-control-delay.yml). The default platoon ratio R_p for
+  Arrival Type 2, progression quality "Unfavorable": 0.667. [verified] Source: [HCM 2000
+  Chapter 16](../../catalog/hcm-2000-chapter-16-signalized-intersections.md) Exhibit 16-11.
+  P = R_p·g/C, at most 1. [verified]
+properties:
+  symbol: R_p
+  parameter_set: "arrival type 2"
+  value: 0.667
+  unit: dimensionless
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../model/hcm-2000-signalized-control-delay.yml
+    relationship: parameter-of
+  - target: ../../catalog/hcm-2000-chapter-16-signalized-intersections.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

@@ -1,0 +1,45 @@
+class: mechanism
+label: Red time holds arriving vehicles at a fixed-time signal
+description: |
+  A vehicle that reaches a fixed-time signal while its movement is shown red waits for the
+  green, and then for the queue ahead of it to discharge at the saturation flow. So the delay
+  a signal costs a driver has two parts: the red itself, which costs a driver even when
+  no one else is there, and the queue, which grows with how full the movement is.
+  [inference] The HCM computes the first, for uniform arrivals, as Webster's first term, and
+  the second as an incremental term "for nonuniform arrivals and temporary cycle failures"
+  that also covers "sustained periods of oversaturation". [verified] Source:
+  [HCM 2000 Chapter 16](../../catalog/hcm-2000-chapter-16-signalized-intersections.md)
+  pp. 16-20–16-21. The model is the
+  [HCM 2000 control delay](../model/hcm-2000-signalized-control-delay.yml).
+  **When vehicles arrive.** How many arrive on red depends on progression from the signal
+  upstream: "Good signal progression will result in a high proportion of vehicles arriving on
+  the green." [verified] Source: p. 16-19. Progression "primarily affects uniform delay", so
+  the HCM adjusts only that term. [verified] A platoon spreads as it travels, so a long link
+  between signals moves arrivals towards random. [inference] See
+  [platoon dispersion](../flow-phenomenon/platoon-dispersion.yml).
+properties:
+  pathway: |
+    Fixed-time signal shows a movement red for r of every C seconds → a vehicle arriving in red
+    waits for the green → vehicles arriving in red and early green form a queue that discharges
+    at the saturation flow → the mean wait grows with the square of the red when the movement
+    is nearly empty, and with the degree of saturation as it fills → arrivals timed by an
+    upstream signal to the green wait less, arrivals timed to the red wait more. [verified]
+    The steps are the HCM 2000 delay model; its own sections read give no field data.
+    [verified]
+  direction_of_effect: increases
+  standing: verified
+links:
+  - target: ../control-scheme/fixed-time-signal-control.yml
+    relationship: acts-on
+    claim_tag: verified
+    source: hcm-2000-chapter-16-signalized-intersections
+  - target: ../flow-phenomenon/signal-queue-discharge.yml
+    relationship: drives
+    claim_tag: verified
+    source: hcm-2000-chapter-16-signalized-intersections
+  - target: ../flow-phenomenon/platoon-dispersion.yml
+    relationship: related-to
+  - target: ../../catalog/hcm-2000-chapter-16-signalized-intersections.md
+    relationship: cites
+  - target: ../mechanism.ont.yml
+    relationship: instance-of

@@ -18,7 +18,12 @@ description: |
   to 54 s. [verified] Source:
   [Zawodny et al. 2023](../../catalog/zawodny-2023-level-crossing-closure.md) Table 3. That is
   a larger proportional fall than the closure's own 68.6%, as expected if delay grows with
-  the square of the time traffic is held. [inference] Whether the HCM's level-of-service
+  the square of the time traffic is held. [inference] At a signal that square is the HCM's:
+  with little traffic its uniform delay is r²/2C for an effective red r. [inference] Source:
+  the [HCM 2000 control delay](../model/hcm-2000-signalized-control-delay.yml). Held to the
+  square alone, the cut from 172 s to 54 s would take 90% off the delay; the simulated falls
+  fell 84% and 88% at the two ends of their range. [inference] The closures are not a regular cycle, so this is an analogy.
+  [inference] Whether the HCM's level-of-service
   grades, written for intersections, fit closures this long is [open].
 properties:
   measure_family: efficiency
@@ -32,6 +37,8 @@ links:
   - target: ../../catalog/nchrp-672.md
     relationship: cites
   - target: ../../catalog/zawodny-2023-level-crossing-closure.md
+    relationship: cites
+  - target: ../../catalog/hcm-2000-chapter-16-signalized-intersections.md
     relationship: cites
   - target: ../performance-measure.ont.yml
     relationship: instance-of

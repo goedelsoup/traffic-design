@@ -326,7 +326,7 @@ Sorted by: kind, then alphabetically.
 | [pedestrian-merge-congestion.yml](flow-phenomenon/pedestrian-merge-congestion.yml) | flow-phenomenon | Congestion before a pedestrian merge | 4 | 11v / 12i / 1o | 0v / 1i / 0o | 63 |
 | [pedestrian-social-group-formation.yml](flow-phenomenon/pedestrian-social-group-formation.yml) | flow-phenomenon | Social-group walking formations | 9 | 6v / 8i / 1o | — | 57 |
 | [pedestrian-speed-density-relation.yml](flow-phenomenon/pedestrian-speed-density-relation.yml) | flow-phenomenon | Pedestrian fundamental diagram | 13 | 19v / 10i / 2o | 0v / 1i / 0o | 111 |
-| [platoon-dispersion.yml](flow-phenomenon/platoon-dispersion.yml) | flow-phenomenon | Platoon dispersion between signals | 6 | 8v / 4i / 2o | 0v / 3i / 0o | 48 |
+| [platoon-dispersion.yml](flow-phenomenon/platoon-dispersion.yml) | flow-phenomenon | Platoon dispersion between signals | 7 | 10v / 4i / 2o | 0v / 3i / 0o | 57 |
 | [platoon-oscillation-growth.yml](flow-phenomenon/platoon-oscillation-growth.yml) | flow-phenomenon | Growth of speed oscillations along a platoon | 8 | 10v / 7i / 1o | — | 69 |
 | [roundabout-entry-queue.yml](flow-phenomenon/roundabout-entry-queue.yml) | flow-phenomenon | Roundabout entry queue | 5 | 3v / 1i / 0o | — | 28 |
 | [signal-queue-discharge.yml](flow-phenomenon/signal-queue-discharge.yml) | flow-phenomenon | Queue discharge at a signal | 9 | 23v / 13i / 1o | 0v / 2i / 0o | 102 |
@@ -442,6 +442,7 @@ Sorted by: kind, then alphabetically.
 | [rail-surface-slip.yml](mechanism/rail-surface-slip.yml) | mechanism | A bicycle tyre slips on the smooth steel of a rail head, especially when wet | 5 | 4v / 3i / 1o | — | 37 |
 | [raised-crosswalk-deflection.yml](mechanism/raised-crosswalk-deflection.yml) | mechanism | Raised crosswalk deflection slows and yields | 8 | 2v / 1i / 3o | — | 40 |
 | [red-indication-compels-yielding.yml](mechanism/red-indication-compels-yielding.yml) | mechanism | A red indication compels drivers to stop where a yield rule does not | 6 | 9v / 8i / 1o | — | 68 |
+| [red-time-holds-arrivals.yml](mechanism/red-time-holds-arrivals.yml) | mechanism | Red time holds arriving vehicles at a fixed-time signal | 5 | 5v / 2i / 0o | 2v / 0i / 0o | 45 |
 | [refuge-island-two-stage-crossing.yml](mechanism/refuge-island-two-stage-crossing.yml) | mechanism | A refuge island halves the gap a pedestrian needs | 8 | 3v / 6i / 0o | 0v / 1i / 0o | 45 |
 | [roundabout-conflict-point-reduction.yml](mechanism/roundabout-conflict-point-reduction.yml) | mechanism | The central island removes high-speed-difference conflicts | 4 | 5v / 3i / 0o | — | 33 |
 | [roundabout-geometric-speed-control.yml](mechanism/roundabout-geometric-speed-control.yml) | mechanism | Entry geometry holds roundabout speeds down | 5 | 6v / 4i / 0o | — | 46 |
@@ -451,7 +452,7 @@ Sorted by: kind, then alphabetically.
 | [speed-recovery-between-devices.yml](mechanism/speed-recovery-between-devices.yml) | mechanism | Speed recovery between calming devices | 9 | 5v / 5i / 0o | — | 58 |
 | [yellow-interval-dilemma-zone.yml](mechanism/yellow-interval-dilemma-zone.yml) | mechanism | Yellow interval creates a dilemma zone | 10 | 8v / 3i / 2o | — | 62 |
 | [bicycle-free-riding-power-model.yml](model/bicycle-free-riding-power-model.yml) | model | Power-based bicycle free-riding speed model | 5 | 8v / 4i / 1o | 0v / 1i / 0o | 54 |
-| [bpr-volume-delay-function.yml](model/bpr-volume-delay-function.yml) | model | BPR volume delay function | 5 | 11v / 6i / 1o | 1v / 2i / 0o | 58 |
+| [bpr-volume-delay-function.yml](model/bpr-volume-delay-function.yml) | model | BPR volume delay function | 6 | 11v / 8i / 1o | 1v / 2i / 0o | 65 |
 | [brake-light-cellular-automaton.yml](model/brake-light-cellular-automaton.yml) | model | Brake-light cellular automaton for highway traffic | 4 | 12v / 4i / 0o | 1v / 1i / 0o | 54 |
 | [collision-free-speed-model.yml](model/collision-free-speed-model.yml) | model | Collision-free speed model | 7 | 13v / 6i / 1o | 0v / 1i / 0o | 66 |
 | [fambro-1977-permitted-left-turn-capacity.yml](model/fambro-1977-permitted-left-turn-capacity.yml) | model | Fambro 1977 permitted left-turn capacity at a pretimed signal | 5 | 13v / 6i / 1o | 2v / 0i / 0o | 66 |
@@ -461,6 +462,7 @@ Sorted by: kind, then alphabetically.
 | [gazis-herman-maradudin-dilemma-zone.yml](model/gazis-herman-maradudin-dilemma-zone.yml) | model | Gazis–Herman–Maradudin dilemma zone model | 6 | 5v / 5i / 1o | 0v / 1i / 0o | 48 |
 | [generalized-centrifugal-force-model.yml](model/generalized-centrifugal-force-model.yml) | model | Generalized centrifugal force model | 8 | 11v / 3i / 1o | 2v / 3i / 0o | 74 |
 | [hcm-2000-pedestrian-bicycle-turn-adjustment.yml](model/hcm-2000-pedestrian-bicycle-turn-adjustment.yml) | model | HCM 2000 pedestrian-bicycle adjustment for permitted turns at a signal | 7 | 17v / 6i / 2o | 3v / 0i / 0o | 79 |
+| [hcm-2000-signalized-control-delay.yml](model/hcm-2000-signalized-control-delay.yml) | model | HCM 2000 control delay at a signalized lane group | 6 | 16v / 11i / 3o | 2v / 0i / 0o | 75 |
 | [hcm-2010-roundabout-entry-capacity.yml](model/hcm-2010-roundabout-entry-capacity.yml) | model | HCM 2010 roundabout entry capacity, delay and queue | 8 | 14v / 8i / 1o | — | 83 |
 | [hcm-pedestrian-critical-gap.yml](model/hcm-pedestrian-critical-gap.yml) | model | HCM pedestrian critical gap at an unsignalized crossing | 5 | 4v / 3i / 0o | 0v / 1i / 0o | 35 |
 | [intelligent-driver-model.yml](model/intelligent-driver-model.yml) | model | Intelligent Driver Model (IDM) | 20 | 38v / 15i / 2o | 0v / 7i / 0o | 197 |
@@ -473,7 +475,7 @@ Sorted by: kind, then alphabetically.
 | [single-file-required-length.yml](model/single-file-required-length.yml) | model | Single-file required-length relation | 6 | 4v / 2i / 0o | 0v / 2i / 0o | 33 |
 | [social-force-model.yml](model/social-force-model.yml) | model | Social force model | 15 | 18v / 7i / 8o | 0v / 3i / 1o | 132 |
 | [time-to-collision-power-law.yml](model/time-to-collision-power-law.yml) | model | Anticipatory time-to-collision power law for pedestrian interaction | 12 | 17v / 5i / 1o | 0v / 2i / 0o | 80 |
-| [webster-optimum-cycle-length.yml](model/webster-optimum-cycle-length.yml) | model | Webster optimum cycle length | 8 | 10v / 8i / 1o | 0v / 1i / 0o | 60 |
+| [webster-optimum-cycle-length.yml](model/webster-optimum-cycle-length.yml) | model | Webster optimum cycle length | 9 | 11v / 8i / 1o | 0v / 1i / 0o | 66 |
 | [weidmann-speed-density-function.yml](model/weidmann-speed-density-function.yml) | model | Weidmann's speed–density function | 8 | 12v / 5i / 0o | — | 57 |
 | [zgonnikov-2024-left-turn-go-probability.yml](model/zgonnikov-2024-left-turn-go-probability.yml) | model | Zgonnikov 2024 go probability for a left turn across one oncoming car | 5 | 11v / 6i / 1o | 0v / 1i / 0o | 54 |
 | [bicycle-free-riding-power-model-a-max.yml](parameter/bicycle-free-riding-power-model-a-max.yml) | parameter | Bicycle power model acceleration limit amax | 3 | 1v / 0i / 0o | — | 21 |
@@ -526,6 +528,23 @@ Sorted by: kind, then alphabetically.
 | [hcm-2000-pedestrian-bicycle-turn-adjustment-queue-weight.yml](parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-queue-weight.yml) | parameter | HCM 2000 pedestrian-bicycle turn adjustment: weight of the opposing queue on pedestrian occupancy | 4 | 2v / 0i / 0o | — | 26 |
 | [hcm-2000-pedestrian-bicycle-turn-adjustment-receiving-lane-factor.yml](parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-receiving-lane-factor.yml) | parameter | HCM 2000 pedestrian-bicycle turn adjustment: share of occupancy charged where turners can go round | 4 | 1v / 0i / 1o | — | 26 |
 | [hcm-2000-pedestrian-bicycle-turn-adjustment-screening-time.yml](parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-screening-time.yml) | parameter | HCM 2000 pedestrian-bicycle turn adjustment: time an opposing vehicle screens the conflict zone | 4 | 1v / 0i / 0o | — | 24 |
+| [hcm-2000-signalized-control-delay-analysis-period.yml](parameter/hcm-2000-signalized-control-delay-analysis-period.yml) | parameter | HCM 2000 control delay: typical analysis period | 3 | 2v / 1i / 0o | — | 23 |
+| [hcm-2000-signalized-control-delay-base-saturation-headway.yml](parameter/hcm-2000-signalized-control-delay-base-saturation-headway.yml) | parameter | HCM 2000 control delay: headway at the base saturation flow | 3 | 2v / 1i / 0o | — | 23 |
+| [hcm-2000-signalized-control-delay-f-pa-at-1.yml](parameter/hcm-2000-signalized-control-delay-f-pa-at-1.yml) | parameter | HCM 2000 control delay: supplemental platoon adjustment for arrival type 1 | 3 | 2v / 0i / 0o | — | 23 |
+| [hcm-2000-signalized-control-delay-f-pa-at-2.yml](parameter/hcm-2000-signalized-control-delay-f-pa-at-2.yml) | parameter | HCM 2000 control delay: supplemental platoon adjustment for arrival type 2 | 3 | 2v / 0i / 0o | — | 23 |
+| [hcm-2000-signalized-control-delay-f-pa-at-3.yml](parameter/hcm-2000-signalized-control-delay-f-pa-at-3.yml) | parameter | HCM 2000 control delay: supplemental platoon adjustment for arrival type 3 | 3 | 2v / 0i / 0o | — | 23 |
+| [hcm-2000-signalized-control-delay-f-pa-at-4.yml](parameter/hcm-2000-signalized-control-delay-f-pa-at-4.yml) | parameter | HCM 2000 control delay: supplemental platoon adjustment for arrival type 4 | 3 | 2v / 0i / 0o | — | 23 |
+| [hcm-2000-signalized-control-delay-f-pa-at-5.yml](parameter/hcm-2000-signalized-control-delay-f-pa-at-5.yml) | parameter | HCM 2000 control delay: supplemental platoon adjustment for arrival type 5 | 3 | 2v / 0i / 0o | — | 23 |
+| [hcm-2000-signalized-control-delay-f-pa-at-6.yml](parameter/hcm-2000-signalized-control-delay-f-pa-at-6.yml) | parameter | HCM 2000 control delay: supplemental platoon adjustment for arrival type 6 | 3 | 2v / 0i / 0o | — | 23 |
+| [hcm-2000-signalized-control-delay-k-pretimed.yml](parameter/hcm-2000-signalized-control-delay-k-pretimed.yml) | parameter | HCM 2000 control delay: incremental delay factor for a pretimed signal | 3 | 1v / 0i / 0o | — | 23 |
+| [hcm-2000-signalized-control-delay-platoon-ratio-at-1.yml](parameter/hcm-2000-signalized-control-delay-platoon-ratio-at-1.yml) | parameter | HCM 2000 control delay: default platoon ratio for arrival type 1 | 3 | 2v / 0i / 0o | — | 23 |
+| [hcm-2000-signalized-control-delay-platoon-ratio-at-2.yml](parameter/hcm-2000-signalized-control-delay-platoon-ratio-at-2.yml) | parameter | HCM 2000 control delay: default platoon ratio for arrival type 2 | 3 | 2v / 0i / 0o | — | 23 |
+| [hcm-2000-signalized-control-delay-platoon-ratio-at-3.yml](parameter/hcm-2000-signalized-control-delay-platoon-ratio-at-3.yml) | parameter | HCM 2000 control delay: default platoon ratio for arrival type 3 | 3 | 2v / 0i / 0o | — | 23 |
+| [hcm-2000-signalized-control-delay-platoon-ratio-at-4.yml](parameter/hcm-2000-signalized-control-delay-platoon-ratio-at-4.yml) | parameter | HCM 2000 control delay: default platoon ratio for arrival type 4 | 3 | 2v / 0i / 0o | — | 23 |
+| [hcm-2000-signalized-control-delay-platoon-ratio-at-5.yml](parameter/hcm-2000-signalized-control-delay-platoon-ratio-at-5.yml) | parameter | HCM 2000 control delay: default platoon ratio for arrival type 5 | 3 | 2v / 0i / 0o | — | 23 |
+| [hcm-2000-signalized-control-delay-platoon-ratio-at-6.yml](parameter/hcm-2000-signalized-control-delay-platoon-ratio-at-6.yml) | parameter | HCM 2000 control delay: default platoon ratio for arrival type 6 | 3 | 2v / 0i / 0o | — | 23 |
+| [hcm-2000-signalized-control-delay-uniform-delay-coefficient.yml](parameter/hcm-2000-signalized-control-delay-uniform-delay-coefficient.yml) | parameter | HCM 2000 control delay: the coefficient of the uniform delay | 3 | 1v / 0i / 0o | — | 21 |
+| [hcm-2000-signalized-control-delay-upstream-filtering-isolated.yml](parameter/hcm-2000-signalized-control-delay-upstream-filtering-isolated.yml) | parameter | HCM 2000 control delay: upstream filtering factor for an isolated signal | 3 | 1v / 0i / 0o | — | 22 |
 | [hcm-2010-roundabout-entry-capacity-b-one-lane.yml](parameter/hcm-2010-roundabout-entry-capacity-b-one-lane.yml) | parameter | HCM 2010 roundabout conflicting-flow coefficient B (one entry lane, one circulating lane) | 3 | 1v / 0i / 0o | — | 22 |
 | [hcm-2010-roundabout-entry-capacity-b-two-lane-left.yml](parameter/hcm-2010-roundabout-entry-capacity-b-two-lane-left.yml) | parameter | HCM 2010 roundabout conflicting-flow coefficient B (left lane of a two-lane entry, two circulating lanes) | 3 | 1v / 0i / 0o | — | 22 |
 | [hcm-2010-roundabout-entry-capacity-b-two-lane-right.yml](parameter/hcm-2010-roundabout-entry-capacity-b-two-lane-right.yml) | parameter | HCM 2010 roundabout conflicting-flow coefficient B (one-lane entry or right lane of a two-lane entry, two circulating lanes) | 3 | 1v / 0i / 0o | — | 22 |
@@ -625,7 +644,7 @@ Sorted by: kind, then alphabetically.
 | [zgonnikov-2024-left-turn-go-probability-b-tta-typical-driver.yml](parameter/zgonnikov-2024-left-turn-go-probability-b-tta-typical-driver.yml) | parameter | Zgonnikov 2024 go-probability time-to-arrival coefficient, typical driver | 3 | 1v / 2i / 0o | — | 27 |
 | [zgonnikov-2024-left-turn-go-probability-b0-pooled.yml](parameter/zgonnikov-2024-left-turn-go-probability-b0-pooled.yml) | parameter | Zgonnikov 2024 go-probability intercept, pooled over turns | 3 | 2v / 2i / 0o | — | 26 |
 | [zgonnikov-2024-left-turn-go-probability-b0-typical-driver.yml](parameter/zgonnikov-2024-left-turn-go-probability-b0-typical-driver.yml) | parameter | Zgonnikov 2024 go-probability intercept, typical driver | 3 | 1v / 2i / 0o | — | 27 |
-| [control-delay.yml](performance-measure/control-delay.yml) | performance-measure | Control delay | 5 | 5v / 2i / 1o | — | 37 |
+| [control-delay.yml](performance-measure/control-delay.yml) | performance-measure | Control delay | 6 | 5v / 5i / 1o | — | 44 |
 | [cyclist-injury-risk.yml](performance-measure/cyclist-injury-risk.yml) | performance-measure | Cyclist injury risk by route type | 2 | 2v / 1i / 0o | — | 22 |
 | [driver-yielding-rate.yml](performance-measure/driver-yielding-rate.yml) | performance-measure | Driver yielding rate | 3 | 2v / 1i / 0o | 0v / 1i / 0o | 23 |
 | [entry-lane-capacity.yml](performance-measure/entry-lane-capacity.yml) | performance-measure | Entry-lane capacity | 3 | 3v / 1i / 0o | 0v / 1i / 0o | 22 |

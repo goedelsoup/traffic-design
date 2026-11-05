@@ -1,0 +1,21 @@
+class: parameter
+label: "HCM 2000 control delay: the coefficient of the uniform delay"
+description: |
+  The the coefficient of the uniform delay in the [HCM 2000 control
+  delay](../model/hcm-2000-signalized-control-delay.yml). The 0.5 in d1 = 0.5C(1 − g/C)²/[1
+  − min(1, X)g/C], Webster's first term. [verified] Source: [HCM 2000 Chapter
+  16](../../catalog/hcm-2000-chapter-16-signalized-intersections.md) Eq. 16-11.
+properties:
+  symbol: a_1
+  value: 0.5
+  unit: dimensionless
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../model/hcm-2000-signalized-control-delay.yml
+    relationship: parameter-of
+  - target: ../../catalog/hcm-2000-chapter-16-signalized-intersections.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

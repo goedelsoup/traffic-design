@@ -1,0 +1,23 @@
+class: parameter
+label: "HCM 2000 control delay: supplemental platoon adjustment for arrival type 2"
+description: |
+  The supplemental platoon adjustment for arrival type 2 in the [HCM 2000 control
+  delay](../model/hcm-2000-signalized-control-delay.yml). The supplemental adjustment factor
+  f_PA for Arrival Type 2: 0.93. [verified] Source: [HCM 2000 Chapter
+  16](../../catalog/hcm-2000-chapter-16-signalized-intersections.md) Exhibit 16-12. No
+  derivation is given. [verified]
+properties:
+  symbol: f_PA
+  parameter_set: "arrival type 2"
+  value: 0.93
+  unit: dimensionless
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../model/hcm-2000-signalized-control-delay.yml
+    relationship: parameter-of
+  - target: ../../catalog/hcm-2000-chapter-16-signalized-intersections.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
