@@ -1,0 +1,25 @@
+class: parameter
+label: "HCM 2000 pedestrian-bicycle turn adjustment: bicycle occupancy time per bicycle per hour of green"
+description: |
+  The bicycle occupancy time per bicycle per hour of green in the [HCM 2000
+  pedestrian-bicycle turn
+  adjustment](../model/hcm-2000-pedestrian-bicycle-turn-adjustment.yml). Each bicycle per
+  hour of green occupies the conflict zone for 4/3 s of that hour: 3,600/2,700. [inference]
+  The source writes v_bicg/2,700. [verified] Source: [HCM 2000 Chapter
+  16](../../catalog/hcm-2000-chapter-16-signalized-intersections.md) Eq. D16-5.
+properties:
+  symbol: t_bic
+  value: 1.3333
+  unit: s
+  distribution: point
+  basis: derived
+  standing: inference
+links:
+  - target: ../model/hcm-2000-pedestrian-bicycle-turn-adjustment.yml
+    relationship: parameter-of
+  - target: ../../catalog/hcm-2000-chapter-16-signalized-intersections.md
+    relationship: cites
+  - target: ../../catalog/fhwa-rd-98-106.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

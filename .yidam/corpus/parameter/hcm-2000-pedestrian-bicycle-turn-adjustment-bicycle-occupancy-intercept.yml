@@ -1,0 +1,23 @@
+class: parameter
+label: "HCM 2000 pedestrian-bicycle turn adjustment: bicycle occupancy intercept"
+description: |
+  The bicycle occupancy intercept in the [HCM 2000 pedestrian-bicycle turn
+  adjustment](../model/hcm-2000-pedestrian-bicycle-turn-adjustment.yml). The intercept of
+  OCC_bicg = 0.02 + v_bicg/2,700: 0.02. [verified] Source: [HCM 2000 Chapter
+  16](../../catalog/hcm-2000-chapter-16-signalized-intersections.md) Eq. D16-5.
+properties:
+  symbol: OCC_b0
+  value: 0.02
+  unit: dimensionless
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../model/hcm-2000-pedestrian-bicycle-turn-adjustment.yml
+    relationship: parameter-of
+  - target: ../../catalog/hcm-2000-chapter-16-signalized-intersections.md
+    relationship: cites
+  - target: ../../catalog/fhwa-rd-98-106.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

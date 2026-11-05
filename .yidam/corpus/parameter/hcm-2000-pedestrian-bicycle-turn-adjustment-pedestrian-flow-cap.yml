@@ -1,0 +1,25 @@
+class: parameter
+label: "HCM 2000 pedestrian-bicycle turn adjustment: highest pedestrian flow the procedure covers"
+description: |
+  The highest pedestrian flow the procedure covers in the [HCM 2000 pedestrian-bicycle turn
+  adjustment](../model/hcm-2000-pedestrian-bicycle-turn-adjustment.yml). The highest
+  pedestrian flow per second of green the procedure covers: 5,000 per hour, 1.3889 per
+  second, where occupancy reaches 0.9. [inference] The hourly figure is the source's.
+  [verified] Source: [HCM 2000 Chapter
+  16](../../catalog/hcm-2000-chapter-16-signalized-intersections.md) Eq. D16-1.
+properties:
+  symbol: v_pedg_max
+  value: 1.3889
+  unit: s⁻¹
+  distribution: point
+  basis: derived
+  standing: inference
+links:
+  - target: ../model/hcm-2000-pedestrian-bicycle-turn-adjustment.yml
+    relationship: parameter-of
+  - target: ../../catalog/hcm-2000-chapter-16-signalized-intersections.md
+    relationship: cites
+  - target: ../../catalog/fhwa-rd-98-106.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

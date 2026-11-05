@@ -1,0 +1,26 @@
+class: parameter
+label: "HCM 2000 pedestrian-bicycle turn adjustment: share of occupancy charged where turners can go round"
+description: |
+  The share of occupancy charged where turners can go round in the [HCM 2000
+  pedestrian-bicycle turn
+  adjustment](../model/hcm-2000-pedestrian-bicycle-turn-adjustment.yml). Where receiving
+  lanes outnumber turning lanes, A_pbT = 1 − 0.6·OCC_r: 0.6 of the occupied time is lost.
+  [verified] Source: [HCM 2000 Chapter
+  16](../../catalog/hcm-2000-chapter-16-signalized-intersections.md) Eq. D16-10. No
+  derivation is given, so whether it was fitted is [open].
+properties:
+  symbol: k_rec
+  value: 0.6
+  unit: dimensionless
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../model/hcm-2000-pedestrian-bicycle-turn-adjustment.yml
+    relationship: parameter-of
+  - target: ../../catalog/hcm-2000-chapter-16-signalized-intersections.md
+    relationship: cites
+  - target: ../../catalog/fhwa-rd-98-106.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

@@ -1,0 +1,24 @@
+class: parameter
+label: "HCM 2000 pedestrian-bicycle turn adjustment: time an opposing vehicle screens the conflict zone"
+description: |
+  The time an opposing vehicle screens the conflict zone in the [HCM 2000 pedestrian-bicycle
+  turn adjustment](../model/hcm-2000-pedestrian-bicycle-turn-adjustment.yml). The 5 in
+  exp(−(5/3,600)·v_o), the probability that opposing vehicles do not screen the conflict
+  zone from a left turner. [verified] Source: [HCM 2000 Chapter
+  16](../../catalog/hcm-2000-chapter-16-signalized-intersections.md) Eq. D16-8.
+properties:
+  symbol: t_s
+  value: 5
+  unit: s
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../model/hcm-2000-pedestrian-bicycle-turn-adjustment.yml
+    relationship: parameter-of
+  - target: ../../catalog/hcm-2000-chapter-16-signalized-intersections.md
+    relationship: cites
+  - target: ../../catalog/fhwa-rd-98-106.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

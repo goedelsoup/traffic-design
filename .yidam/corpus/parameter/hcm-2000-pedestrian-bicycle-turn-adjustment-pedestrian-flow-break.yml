@@ -1,0 +1,25 @@
+class: parameter
+label: "HCM 2000 pedestrian-bicycle turn adjustment: pedestrian flow at which the occupancy branches meet"
+description: |
+  The pedestrian flow at which the occupancy branches meet in the [HCM 2000
+  pedestrian-bicycle turn
+  adjustment](../model/hcm-2000-pedestrian-bicycle-turn-adjustment.yml). The pedestrian flow
+  per second of green where the two occupancy branches meet at 0.5: 1,000 per hour, 0.2778
+  per second. [inference] The hourly figure is the source's. [verified] Source: [HCM 2000
+  Chapter 16](../../catalog/hcm-2000-chapter-16-signalized-intersections.md) Eq. D16-2.
+properties:
+  symbol: v_pedg1
+  value: 0.2778
+  unit: s⁻¹
+  distribution: point
+  basis: derived
+  standing: inference
+links:
+  - target: ../model/hcm-2000-pedestrian-bicycle-turn-adjustment.yml
+    relationship: parameter-of
+  - target: ../../catalog/hcm-2000-chapter-16-signalized-intersections.md
+    relationship: cites
+  - target: ../../catalog/fhwa-rd-98-106.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
