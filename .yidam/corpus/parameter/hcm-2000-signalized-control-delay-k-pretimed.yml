@@ -1,0 +1,23 @@
+class: parameter
+label: "HCM 2000 control delay: incremental delay factor for a pretimed signal"
+description: |
+  The incremental delay factor for a pretimed signal in the [HCM 2000 control
+  delay](../model/hcm-2000-signalized-control-delay.yml). k = 0.50 for pretimed signals,
+  "based on a queuing process with random arrivals and uniform service time equivalent to
+  the lane group capacity". [verified] Source: [HCM 2000 Chapter
+  16](../../catalog/hcm-2000-chapter-16-signalized-intersections.md) p. 16-21, Exhibit
+  16-13.
+properties:
+  symbol: k
+  value: 0.5
+  unit: dimensionless
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../model/hcm-2000-signalized-control-delay.yml
+    relationship: parameter-of
+  - target: ../../catalog/hcm-2000-chapter-16-signalized-intersections.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

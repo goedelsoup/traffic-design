@@ -1,0 +1,75 @@
+class: model
+label: HCM 2000 control delay at a signalized lane group
+description: |
+  The average control delay per vehicle of a lane group at a signal, as a uniform term from
+  Webster times a progression factor, plus an incremental term for random arrivals and
+  oversaturation, plus a term for a queue left from before. [verified] Source:
+  [HCM 2000 Chapter 16](../../catalog/hcm-2000-chapter-16-signalized-intersections.md)
+  Eqs. 16-9 to 16-12. It needs the cycle, the effective green, the lane group's flow and its
+  saturation flow, which give the capacity c = s·g/C and the degree of saturation X = v/c, the
+  length of the analysis period, and the arrival type. [verified] Source: Eqs. 16-6, 16-7.
+  **A driver with no one queued ahead.** At X = 0 the uniform term is 0.5C(1 − g/C)², which is
+  (C − g)²/2C, r²/2C for an effective red r, and the incremental term is 0. [inference]
+  Computed here from Eqs. 16-11 and 16-12. That is the mean wait of a lone vehicle arriving at
+  a random moment in the cycle, the form the corpus gave for a pedestrian under the
+  [Webster optimum cycle](webster-optimum-cycle-length.yml). [inference] So the lone driver's
+  wait is the HCM's own limit, not an assumption. [inference] The g is effective green, the
+  displayed green and yellow less the lost time. [verified] Source: p. 16-32,
+  g = G + Y − t_L. So r is the displayed red plus the lost time. [inference]
+  With progression, the same limit is d1·PF = (1 − P)·r/2 for f_PA = 1: those arriving on
+  green do not wait, and those arriving on red wait half the red on average. [inference]
+  Computed here from Eqs. 16-10 and 16-11. That is the mean wait if red arrivals are spread
+  evenly over the red. [inference] The f_PA of 0.93 for Arrival Type 2 and 1.15 for 4 move it
+  from that, and the chapter does not derive them. [verified] Whether they were fitted is [open].
+  **Worked.** For a 90 s cycle with 40 s effective green and a saturation flow of 1,900 an
+  hour, capacity is 844 an hour. With random arrivals and T = 0.25 h, the delay is 13.9 s at
+  X = 0, 20.0 s at 0.5 (17.9 uniform, 2.1 incremental), 25.0 s at 0.7, 37.7 s at 0.9 and
+  56.0 s at 1.0. [inference] At X = 0.7 it is 35.7, 28.5, 25.0, 21.8, 14.2 and 8.8 s for
+  Arrival Types 1 to 6 at their default platoon ratios. [inference] Computed here from
+  Eqs. 16-6, 16-7 and 16-9 to 16-12 and Exhibit 16-12.
+  **When progression applies.** PF applies to "all coordinated lane groups, including both
+  pretimed control and nonactuated lane groups in semiactuated control systems". [verified]
+  Arrival Type 3 is to be assumed "for all uncoordinated lane groups", Arrival Type 4 as the
+  base for coordinated ones "(except left turns)", and Arrival Type 3 is "usually assumed for
+  coordinated left turns". [verified] Source: p. 16-20. The arrival type "is best observed in
+  the field" from P, the share arriving on green; "there are no definitive parameters to
+  precisely quantify arrival type". [verified] Source: pp. 16-4–16-5. Where P is measured, as
+  a simulation can, PF follows from Eq. 16-10 without the arrival type. [inference]
+  **Bounds.** Fixed-time or average actuated timing, no initial queue unless d3 is added from
+  Appendix F, not read. [verified] The upstream filtering factor I is 1.0 for an isolated
+  signal and otherwise from Chapter 15, not read, so the incremental term's adjustment for
+  metered arrivals is [open]. The progression factor changes the uniform term only, so
+  platoons do not change how the queue's random part grows. [verified] Webster's full formula
+  and the data behind it, in Webster and Cobbe, were not read. [open] The model gives a delay
+  for the lane group's flow, not a route choice: whether platoons survive an assignment that
+  prices them is not in it. [inference]
+properties:
+  model_family: analytical-procedure
+  formulation: |
+    d = d1·PF + d2 + d3, control delay in s/veh. [verified]
+    d1 = 0.5·C·(1 − g/C)² / [1 − min(1, X)·g/C], uniform arrivals, stable flow, no initial queue. [verified]
+    PF = (1 − P)·f_PA / (1 − g/C), P = R_p·g/C at most 1, PF at most 1 for Arrival Types 3–6. [verified]
+    d2 = 900·T·[(X − 1) + √((X − 1)² + 8·k·I·X/(c·T))], T in h, c in veh/h; valid for all X. [verified]
+    In seconds throughout: d2 = (T/4)·[(X − 1) + √((X − 1)² + 8·k·I·X/(c·T))], T in s, c in veh/s. [inference]
+    c = s·g/C and X = v/c. [verified]
+    C the cycle and g the effective green (s); v the lane group flow and s its saturation flow;
+    k = 0.5 for pretimed signals; I = 1 for an isolated signal; T = 0.25 h typically; R_p and
+    f_PA by arrival type. [verified]
+    All from HCM 2000 Chapter 16, Eqs. 16-6, 16-7, 16-9 to 16-12, Exhibits 16-11 to 16-13. [verified]
+links:
+  - target: ../mechanism/red-time-holds-arrivals.yml
+    relationship: represents
+    claim_tag: verified
+    source: hcm-2000-chapter-16-signalized-intersections
+  - target: ../performance-measure/control-delay.yml
+    relationship: predicts
+    claim_tag: verified
+    source: hcm-2000-chapter-16-signalized-intersections
+  - target: webster-optimum-cycle-length.yml
+    relationship: related-to
+  - target: bpr-volume-delay-function.yml
+    relationship: related-to
+  - target: ../../catalog/hcm-2000-chapter-16-signalized-intersections.md
+    relationship: cites
+  - target: ../model.ont.yml
+    relationship: instance-of
