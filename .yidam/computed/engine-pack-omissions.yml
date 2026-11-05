@@ -1,10 +1,10 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: 5f080e0d498d744ab2823bd732338bf43a25748a
+input_commit: d51c46fb649dba4f437940af64b4c1b0907ee765
 exported:
-  models: 21
-  parameter_sets: 31
-  parameters: 120
+  models: 22
+  parameter_sets: 37
+  parameters: 162
   scenarios: 15
   fixtures: 27
   effects: 1
@@ -25,6 +25,8 @@ models:
     sets: [nchrp-731-first-to-stop]
   - model: model/hcm-2000-pedestrian-bicycle-turn-adjustment.yml
     sets: [hcm-2000]
+  - model: model/hcm-2000-signalized-control-delay.yml
+    sets: [arrival-type-1, arrival-type-2, arrival-type-3, arrival-type-4, arrival-type-5, arrival-type-6]
   - model: model/hcm-pedestrian-critical-gap.yml
     sets: [nchrp-562]
   - model: model/intelligent-driver-model.yml

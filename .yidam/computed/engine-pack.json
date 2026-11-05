@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "traffic-design",
-  "corpus_commit": "5f080e0d498d744ab2823bd732338bf43a25748a",
+  "corpus_commit": "d51c46fb649dba4f437940af64b4c1b0907ee765",
   "produced_by": {
     "kind": "capability",
     "name": "traffic-design/.yidam/capabilities/engine-pack.py",
@@ -618,6 +618,559 @@
                 "node": "parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-screening-time.yml",
                 "span": "value: 5",
                 "tier_span": "zone from a left turner. [verified]"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "model/hcm-2000-signalized-control-delay.yml",
+      "label": "HCM 2000 control delay at a signalized lane group",
+      "fidelity": [
+        "macro"
+      ],
+      "formulation": {
+        "node": "model/hcm-2000-signalized-control-delay.yml",
+        "span": "d = d1·PF + d2 + d3, control delay in s/veh. [verified]"
+      },
+      "parameter_sets": [
+        {
+          "id": "arrival-type-1",
+          "label": "arrival type 1 (hcm-2000-chapter-16-signalized-intersections)",
+          "parameters": [
+            {
+              "name": "f_pa_at_1",
+              "symbol": "f_PA",
+              "value": 1.0,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-signalized-control-delay-f-pa-at-1.yml",
+                "span": "value: 1.00",
+                "tier_span": "f_PA for Arrival Type 1: 1.00. [verified]"
+              }
+            },
+            {
+              "name": "platoon_ratio_at_1",
+              "symbol": "R_p",
+              "value": 0.333,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-signalized-control-delay-platoon-ratio-at-1.yml",
+                "span": "value: 0.333",
+                "tier_span": "Arrival Type 1, progression quality \"Very poor\": 0.333. [verified]"
+              }
+            },
+            {
+              "name": "analysis_period",
+              "symbol": "T",
+              "value": 900,
+              "unit": "s",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/hcm-2000-signalized-control-delay-analysis-period.yml",
+                "span": "value: 900",
+                "tier_span": "[inference]"
+              }
+            },
+            {
+              "name": "base_saturation_headway",
+              "symbol": "h_s",
+              "value": 1.8947,
+              "unit": "s",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/hcm-2000-signalized-control-delay-base-saturation-headway.yml",
+                "span": "value: 1.8947",
+                "tier_span": "3,600/1,900 = 1.8947 s per passenger car. [inference]"
+              }
+            },
+            {
+              "name": "k_pretimed",
+              "symbol": "k",
+              "value": 0.5,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-signalized-control-delay-k-pretimed.yml",
+                "span": "value: 0.5",
+                "tier_span": "the lane group capacity\". [verified]"
+              }
+            },
+            {
+              "name": "uniform_delay_coefficient",
+              "symbol": "a_1",
+              "value": 0.5,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-signalized-control-delay-uniform-delay-coefficient.yml",
+                "span": "value: 0.5",
+                "tier_span": "− min(1, X)g/C], Webster's first term. [verified]"
+              }
+            },
+            {
+              "name": "upstream_filtering_isolated",
+              "symbol": "I",
+              "value": 1.0,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-signalized-control-delay-upstream-filtering-isolated.yml",
+                "span": "value: 1.0",
+                "tier_span": "an isolated intersection\". [verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "arrival-type-2",
+          "label": "arrival type 2 (hcm-2000-chapter-16-signalized-intersections)",
+          "parameters": [
+            {
+              "name": "f_pa_at_2",
+              "symbol": "f_PA",
+              "value": 0.93,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-signalized-control-delay-f-pa-at-2.yml",
+                "span": "value: 0.93",
+                "tier_span": "f_PA for Arrival Type 2: 0.93. [verified]"
+              }
+            },
+            {
+              "name": "platoon_ratio_at_2",
+              "symbol": "R_p",
+              "value": 0.667,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-signalized-control-delay-platoon-ratio-at-2.yml",
+                "span": "value: 0.667",
+                "tier_span": "Arrival Type 2, progression quality \"Unfavorable\": 0.667. [verified]"
+              }
+            },
+            {
+              "name": "analysis_period",
+              "symbol": "T",
+              "value": 900,
+              "unit": "s",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/hcm-2000-signalized-control-delay-analysis-period.yml",
+                "span": "value: 900",
+                "tier_span": "[inference]"
+              }
+            },
+            {
+              "name": "base_saturation_headway",
+              "symbol": "h_s",
+              "value": 1.8947,
+              "unit": "s",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/hcm-2000-signalized-control-delay-base-saturation-headway.yml",
+                "span": "value: 1.8947",
+                "tier_span": "3,600/1,900 = 1.8947 s per passenger car. [inference]"
+              }
+            },
+            {
+              "name": "k_pretimed",
+              "symbol": "k",
+              "value": 0.5,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-signalized-control-delay-k-pretimed.yml",
+                "span": "value: 0.5",
+                "tier_span": "the lane group capacity\". [verified]"
+              }
+            },
+            {
+              "name": "uniform_delay_coefficient",
+              "symbol": "a_1",
+              "value": 0.5,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-signalized-control-delay-uniform-delay-coefficient.yml",
+                "span": "value: 0.5",
+                "tier_span": "− min(1, X)g/C], Webster's first term. [verified]"
+              }
+            },
+            {
+              "name": "upstream_filtering_isolated",
+              "symbol": "I",
+              "value": 1.0,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-signalized-control-delay-upstream-filtering-isolated.yml",
+                "span": "value: 1.0",
+                "tier_span": "an isolated intersection\". [verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "arrival-type-3",
+          "label": "arrival type 3 (hcm-2000-chapter-16-signalized-intersections)",
+          "parameters": [
+            {
+              "name": "f_pa_at_3",
+              "symbol": "f_PA",
+              "value": 1.0,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-signalized-control-delay-f-pa-at-3.yml",
+                "span": "value: 1.00",
+                "tier_span": "f_PA for Arrival Type 3: 1.00. [verified]"
+              }
+            },
+            {
+              "name": "platoon_ratio_at_3",
+              "symbol": "R_p",
+              "value": 1.0,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-signalized-control-delay-platoon-ratio-at-3.yml",
+                "span": "value: 1.000",
+                "tier_span": "Arrival Type 3, progression quality \"Random arrivals\": 1.000. [verified]"
+              }
+            },
+            {
+              "name": "analysis_period",
+              "symbol": "T",
+              "value": 900,
+              "unit": "s",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/hcm-2000-signalized-control-delay-analysis-period.yml",
+                "span": "value: 900",
+                "tier_span": "[inference]"
+              }
+            },
+            {
+              "name": "base_saturation_headway",
+              "symbol": "h_s",
+              "value": 1.8947,
+              "unit": "s",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/hcm-2000-signalized-control-delay-base-saturation-headway.yml",
+                "span": "value: 1.8947",
+                "tier_span": "3,600/1,900 = 1.8947 s per passenger car. [inference]"
+              }
+            },
+            {
+              "name": "k_pretimed",
+              "symbol": "k",
+              "value": 0.5,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-signalized-control-delay-k-pretimed.yml",
+                "span": "value: 0.5",
+                "tier_span": "the lane group capacity\". [verified]"
+              }
+            },
+            {
+              "name": "uniform_delay_coefficient",
+              "symbol": "a_1",
+              "value": 0.5,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-signalized-control-delay-uniform-delay-coefficient.yml",
+                "span": "value: 0.5",
+                "tier_span": "− min(1, X)g/C], Webster's first term. [verified]"
+              }
+            },
+            {
+              "name": "upstream_filtering_isolated",
+              "symbol": "I",
+              "value": 1.0,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-signalized-control-delay-upstream-filtering-isolated.yml",
+                "span": "value: 1.0",
+                "tier_span": "an isolated intersection\". [verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "arrival-type-4",
+          "label": "arrival type 4 (hcm-2000-chapter-16-signalized-intersections)",
+          "parameters": [
+            {
+              "name": "f_pa_at_4",
+              "symbol": "f_PA",
+              "value": 1.15,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-signalized-control-delay-f-pa-at-4.yml",
+                "span": "value: 1.15",
+                "tier_span": "f_PA for Arrival Type 4: 1.15. [verified]"
+              }
+            },
+            {
+              "name": "platoon_ratio_at_4",
+              "symbol": "R_p",
+              "value": 1.333,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-signalized-control-delay-platoon-ratio-at-4.yml",
+                "span": "value: 1.333",
+                "tier_span": "Arrival Type 4, progression quality \"Favorable\": 1.333. [verified]"
+              }
+            },
+            {
+              "name": "analysis_period",
+              "symbol": "T",
+              "value": 900,
+              "unit": "s",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/hcm-2000-signalized-control-delay-analysis-period.yml",
+                "span": "value: 900",
+                "tier_span": "[inference]"
+              }
+            },
+            {
+              "name": "base_saturation_headway",
+              "symbol": "h_s",
+              "value": 1.8947,
+              "unit": "s",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/hcm-2000-signalized-control-delay-base-saturation-headway.yml",
+                "span": "value: 1.8947",
+                "tier_span": "3,600/1,900 = 1.8947 s per passenger car. [inference]"
+              }
+            },
+            {
+              "name": "k_pretimed",
+              "symbol": "k",
+              "value": 0.5,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-signalized-control-delay-k-pretimed.yml",
+                "span": "value: 0.5",
+                "tier_span": "the lane group capacity\". [verified]"
+              }
+            },
+            {
+              "name": "uniform_delay_coefficient",
+              "symbol": "a_1",
+              "value": 0.5,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-signalized-control-delay-uniform-delay-coefficient.yml",
+                "span": "value: 0.5",
+                "tier_span": "− min(1, X)g/C], Webster's first term. [verified]"
+              }
+            },
+            {
+              "name": "upstream_filtering_isolated",
+              "symbol": "I",
+              "value": 1.0,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-signalized-control-delay-upstream-filtering-isolated.yml",
+                "span": "value: 1.0",
+                "tier_span": "an isolated intersection\". [verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "arrival-type-5",
+          "label": "arrival type 5 (hcm-2000-chapter-16-signalized-intersections)",
+          "parameters": [
+            {
+              "name": "f_pa_at_5",
+              "symbol": "f_PA",
+              "value": 1.0,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-signalized-control-delay-f-pa-at-5.yml",
+                "span": "value: 1.00",
+                "tier_span": "f_PA for Arrival Type 5: 1.00. [verified]"
+              }
+            },
+            {
+              "name": "platoon_ratio_at_5",
+              "symbol": "R_p",
+              "value": 1.667,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-signalized-control-delay-platoon-ratio-at-5.yml",
+                "span": "value: 1.667",
+                "tier_span": "Arrival Type 5, progression quality \"Highly favorable\": 1.667. [verified]"
+              }
+            },
+            {
+              "name": "analysis_period",
+              "symbol": "T",
+              "value": 900,
+              "unit": "s",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/hcm-2000-signalized-control-delay-analysis-period.yml",
+                "span": "value: 900",
+                "tier_span": "[inference]"
+              }
+            },
+            {
+              "name": "base_saturation_headway",
+              "symbol": "h_s",
+              "value": 1.8947,
+              "unit": "s",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/hcm-2000-signalized-control-delay-base-saturation-headway.yml",
+                "span": "value: 1.8947",
+                "tier_span": "3,600/1,900 = 1.8947 s per passenger car. [inference]"
+              }
+            },
+            {
+              "name": "k_pretimed",
+              "symbol": "k",
+              "value": 0.5,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-signalized-control-delay-k-pretimed.yml",
+                "span": "value: 0.5",
+                "tier_span": "the lane group capacity\". [verified]"
+              }
+            },
+            {
+              "name": "uniform_delay_coefficient",
+              "symbol": "a_1",
+              "value": 0.5,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-signalized-control-delay-uniform-delay-coefficient.yml",
+                "span": "value: 0.5",
+                "tier_span": "− min(1, X)g/C], Webster's first term. [verified]"
+              }
+            },
+            {
+              "name": "upstream_filtering_isolated",
+              "symbol": "I",
+              "value": 1.0,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-signalized-control-delay-upstream-filtering-isolated.yml",
+                "span": "value: 1.0",
+                "tier_span": "an isolated intersection\". [verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "arrival-type-6",
+          "label": "arrival type 6 (hcm-2000-chapter-16-signalized-intersections)",
+          "parameters": [
+            {
+              "name": "f_pa_at_6",
+              "symbol": "f_PA",
+              "value": 1.0,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-signalized-control-delay-f-pa-at-6.yml",
+                "span": "value: 1.00",
+                "tier_span": "f_PA for Arrival Type 6: 1.00. [verified]"
+              }
+            },
+            {
+              "name": "platoon_ratio_at_6",
+              "symbol": "R_p",
+              "value": 2.0,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-signalized-control-delay-platoon-ratio-at-6.yml",
+                "span": "value: 2.000",
+                "tier_span": "Arrival Type 6, progression quality \"Exceptional\": 2.000. [verified]"
+              }
+            },
+            {
+              "name": "analysis_period",
+              "symbol": "T",
+              "value": 900,
+              "unit": "s",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/hcm-2000-signalized-control-delay-analysis-period.yml",
+                "span": "value: 900",
+                "tier_span": "[inference]"
+              }
+            },
+            {
+              "name": "base_saturation_headway",
+              "symbol": "h_s",
+              "value": 1.8947,
+              "unit": "s",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/hcm-2000-signalized-control-delay-base-saturation-headway.yml",
+                "span": "value: 1.8947",
+                "tier_span": "3,600/1,900 = 1.8947 s per passenger car. [inference]"
+              }
+            },
+            {
+              "name": "k_pretimed",
+              "symbol": "k",
+              "value": 0.5,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-signalized-control-delay-k-pretimed.yml",
+                "span": "value: 0.5",
+                "tier_span": "the lane group capacity\". [verified]"
+              }
+            },
+            {
+              "name": "uniform_delay_coefficient",
+              "symbol": "a_1",
+              "value": 0.5,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-signalized-control-delay-uniform-delay-coefficient.yml",
+                "span": "value: 0.5",
+                "tier_span": "− min(1, X)g/C], Webster's first term. [verified]"
+              }
+            },
+            {
+              "name": "upstream_filtering_isolated",
+              "symbol": "I",
+              "value": 1.0,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-signalized-control-delay-upstream-filtering-isolated.yml",
+                "span": "value: 1.0",
+                "tier_span": "an isolated intersection\". [verified]"
               }
             }
           ]

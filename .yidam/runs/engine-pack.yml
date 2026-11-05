@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 85474eb1f98c0c7e10e96bb0937b9fb26946f5598e677f93a914ad9323fae424
+input_state: 721d48f38a5d1c2ab0b702e0b487c7789baf626447f8b6235121a6a705cafbdd
 input:
-  commit: 5f080e0d498d744ab2823bd732338bf43a25748a
+  commit: d51c46fb649dba4f437940af64b4c1b0907ee765
   manifest_sha256: c59349371e23dd8db16c068f59a3658aff3449e5a4d65fd5caf4d5fea99febe4
   config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
   reads:
@@ -58,7 +58,7 @@ input:
   - path: .yidam/corpus/model/bicycle-free-riding-power-model.yml
     sha256: ae147be06ddc3357006ec8598543a96f8440bed4406996f2874f7cba3419d302
   - path: .yidam/corpus/model/bpr-volume-delay-function.yml
-    sha256: d319f47cd18f1e60c70e6b816462efa9f26c93879e07ad54ce1dd7a5f14e5ff5
+    sha256: 0f35f7c32c9c46e4c48e696d911a405ea601b6ff79de2b5b04c4c4edefbbc6bc
   - path: .yidam/corpus/model/brake-light-cellular-automaton.yml
     sha256: 5ab38424fff18a0b65d15f09ade6c10e05a38a6c9f684464b6f60a3c51782ce0
   - path: .yidam/corpus/model/collision-free-speed-model.yml
@@ -77,6 +77,8 @@ input:
     sha256: daafbc5bb5f43afe1b55e58c0974deea600815771fa555d179d6403ed732bdd6
   - path: .yidam/corpus/model/hcm-2000-pedestrian-bicycle-turn-adjustment.yml
     sha256: 2d24cc62a66e6b1a48b795773b5f7859787c3c2b64bed75bddc69ec4138905e8
+  - path: .yidam/corpus/model/hcm-2000-signalized-control-delay.yml
+    sha256: 3fb11a83eedb793ceba86a973d470e67802d00b9e29669f03f85ab07b31dac2f
   - path: .yidam/corpus/model/hcm-2010-roundabout-entry-capacity.yml
     sha256: 4cdc7b94c482d2fba5188c473f15027282865a20f3c6fb99acecf013d923ecc8
   - path: .yidam/corpus/model/hcm-pedestrian-critical-gap.yml
@@ -102,7 +104,7 @@ input:
   - path: .yidam/corpus/model/time-to-collision-power-law.yml
     sha256: 6cc4243e68ffedcd106502764ae455eb05cd8c494b2a00f112b752845097dc49
   - path: .yidam/corpus/model/webster-optimum-cycle-length.yml
-    sha256: e81d28d021c50cd829deddd17d6fed055088fea1ab5e84d576bf567a77bb4284
+    sha256: e39607cb57073a9c725f4175a5cac42311f522759addaf38417b641ee4a25489
   - path: .yidam/corpus/model/weidmann-speed-density-function.yml
     sha256: 163087e0a4ade40ecfa3c05ebc0a15181846452167800eaa927f08c660cc9438
   - path: .yidam/corpus/model/zgonnikov-2024-left-turn-go-probability.yml
@@ -211,6 +213,40 @@ input:
     sha256: 89b70a7d96afde9f22dd8dc4617cb1cd223643876a7d972c6ed83e35ea661a23
   - path: .yidam/corpus/parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-screening-time.yml
     sha256: 1d85dc03a72cf841ee2c88d661993846fde714e06ec60f5e21a615308d23bc7b
+  - path: .yidam/corpus/parameter/hcm-2000-signalized-control-delay-analysis-period.yml
+    sha256: c44a57b1f9af78a1c81cd225bd6befb8cc6fab178a387e328418938c96a96103
+  - path: .yidam/corpus/parameter/hcm-2000-signalized-control-delay-base-saturation-headway.yml
+    sha256: 5ed55a1e8bbc659e0184f33410f9d5b53a3496eb2bd2ebc722d2abeae4870ace
+  - path: .yidam/corpus/parameter/hcm-2000-signalized-control-delay-f-pa-at-1.yml
+    sha256: 3f46cfe3dbd91e2fdd254e3919a5792fbad22d384fa14d0fb81f94d6d07f44b7
+  - path: .yidam/corpus/parameter/hcm-2000-signalized-control-delay-f-pa-at-2.yml
+    sha256: f963a565c45c9f5b622c97be96650804eb79d892674abb333912e05f609f51b1
+  - path: .yidam/corpus/parameter/hcm-2000-signalized-control-delay-f-pa-at-3.yml
+    sha256: 5438d0adade744e692f553f2e291a81e5498a7423b9b86ef7603ea72ea8116cd
+  - path: .yidam/corpus/parameter/hcm-2000-signalized-control-delay-f-pa-at-4.yml
+    sha256: 3ee7dd95d3e9d3efa067fa6f56dd06c72eec1303be9831a61d8df026215bcdfd
+  - path: .yidam/corpus/parameter/hcm-2000-signalized-control-delay-f-pa-at-5.yml
+    sha256: 97e66a2e1e2d17a4e43c4288f5c87a1c9b2fa59e8faec54a82525cc926a59293
+  - path: .yidam/corpus/parameter/hcm-2000-signalized-control-delay-f-pa-at-6.yml
+    sha256: fbcbd884cfa48809701664318eb6ba812860d9e042aa72767f823d965727515c
+  - path: .yidam/corpus/parameter/hcm-2000-signalized-control-delay-k-pretimed.yml
+    sha256: 983a77946c103bb80f9be2fb577562ab9c41565e17c3e6a9c6e3b0c8d502d998
+  - path: .yidam/corpus/parameter/hcm-2000-signalized-control-delay-platoon-ratio-at-1.yml
+    sha256: a41901382f095e3416b56ecbe5c0a10dd923e4f4968d0ea5e84592fba8e715e8
+  - path: .yidam/corpus/parameter/hcm-2000-signalized-control-delay-platoon-ratio-at-2.yml
+    sha256: 2fa32ee42d6cfcc7365ba6b66476a0aa45ca169748a738dcc8ffff22fb018de7
+  - path: .yidam/corpus/parameter/hcm-2000-signalized-control-delay-platoon-ratio-at-3.yml
+    sha256: 921def014af7ae334dbdbe80502cf46aba78107f744c7515e7b3bdec6efdf87f
+  - path: .yidam/corpus/parameter/hcm-2000-signalized-control-delay-platoon-ratio-at-4.yml
+    sha256: 4992db169ffaf9825af4f9df32dad08fee037bea16094aef1d6b0e97c7e023bb
+  - path: .yidam/corpus/parameter/hcm-2000-signalized-control-delay-platoon-ratio-at-5.yml
+    sha256: 6f5becb5523ade8faa090b4ddeff2388a38e7ed6e72980c59dff5037d919813a
+  - path: .yidam/corpus/parameter/hcm-2000-signalized-control-delay-platoon-ratio-at-6.yml
+    sha256: ff7519a7cb48507a282e6dadb0e89abdf788539ba3d81d28a4bc6146fb895d09
+  - path: .yidam/corpus/parameter/hcm-2000-signalized-control-delay-uniform-delay-coefficient.yml
+    sha256: 624e2f9830161db32125dd1f37fe36c2fce559e5ee5b5a984605f949b1ea1af0
+  - path: .yidam/corpus/parameter/hcm-2000-signalized-control-delay-upstream-filtering-isolated.yml
+    sha256: 609ea3d61ce66855d422b1ca82db62b37d34138f839531385973e844bf5df34c
   - path: .yidam/corpus/parameter/hcm-2010-roundabout-entry-capacity-b-one-lane.yml
     sha256: 938e342e962ffe213252dc0fcc4b34295b20cbf93d3cf55799b567550040c3eb
   - path: .yidam/corpus/parameter/hcm-2010-roundabout-entry-capacity-b-two-lane-left.yml
@@ -411,12 +447,12 @@ input:
     sha256: 298f818fdbad62ecdce8c8306895be40880af015674b8ca54e34e6c5f1dbe877
   - path: .yidam/corpus/performance-measure/pedestrian-density.yml
     sha256: b1f201d63e3e40e701af53c1105a43f182704427dd5cb613731f458d82bc8138
-  resolved_graph_sha256: 3b7c93e1abe07f31e88032be4820968a0cfd350714be90547a1da6414bc441b2
+  resolved_graph_sha256: 5192d0e1a3711716274ba30d6a268f0a1713ad7638798db9ff4d696c5685849f
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 57bdfe69edf84ae26300103ae5535e7c7409a58fbcf0bb58a8ef0e8ee36ad204
+  sha256: 2c7b359642428e256ee3edd24bfa98260eb0d83ca21cb07470e0520adb3e6ed6
 - path: .yidam/computed/engine-pack.json
-  sha256: 824eb3cae6f6f130fbb00379a99a12a088b73d5c935e252cfc62b41881fee73b
+  sha256: edbd62476e0f9225eb58c5d6795b0e74b190a368e14b3f3a6ce68f810ac31751
