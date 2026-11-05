@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: b1253344c05fdafe79b9b4c17feb5a0f60143ac22d825e3b837ce68bc06f2445
+input_state: 85474eb1f98c0c7e10e96bb0937b9fb26946f5598e677f93a914ad9323fae424
 input:
-  commit: b3f596a79646162240b39dd4e53bba835047015e
+  commit: 5f080e0d498d744ab2823bd732338bf43a25748a
   manifest_sha256: c59349371e23dd8db16c068f59a3658aff3449e5a4d65fd5caf4d5fea99febe4
   config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
   reads:
@@ -75,6 +75,8 @@ input:
     sha256: f9ae79cd63ccbea9b38773b23664df33aa891765ad6acea3bb9813c85ba13f66
   - path: .yidam/corpus/model/generalized-centrifugal-force-model.yml
     sha256: daafbc5bb5f43afe1b55e58c0974deea600815771fa555d179d6403ed732bdd6
+  - path: .yidam/corpus/model/hcm-2000-pedestrian-bicycle-turn-adjustment.yml
+    sha256: 2d24cc62a66e6b1a48b795773b5f7859787c3c2b64bed75bddc69ec4138905e8
   - path: .yidam/corpus/model/hcm-2010-roundabout-entry-capacity.yml
     sha256: 4cdc7b94c482d2fba5188c473f15027282865a20f3c6fb99acecf013d923ecc8
   - path: .yidam/corpus/model/hcm-pedestrian-critical-gap.yml
@@ -185,6 +187,30 @@ input:
     sha256: 486aba6e48f07c2bb461f035817a051ea7809d629f30ae527c8fe0aaf631c47f
   - path: .yidam/corpus/parameter/generalized-centrifugal-force-model-v0.yml
     sha256: d328944c63350a8e96aa937e5b5ce17c485999ab73ad2720b07a969274ad6416
+  - path: .yidam/corpus/parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-bicycle-occupancy-intercept.yml
+    sha256: 44353a3ea081a787fd995ed7778fcee1b34d194535de46f541f7a3ec1b768197
+  - path: .yidam/corpus/parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-bicycle-occupancy-time.yml
+    sha256: e6f7b7066b5a5934aebffe19c220460cccb49107fecb619029e3a32f9069d218
+  - path: .yidam/corpus/parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-floor-left.yml
+    sha256: bba9db2d8b87f62011c15c6e36a16af687cd6530d9290e0f26cdd2aff9022655
+  - path: .yidam/corpus/parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-floor-right.yml
+    sha256: 3d1ac18ad0e605ddee0afbbe7ec9b14a1aed97d486f2085832b8d68c09203985
+  - path: .yidam/corpus/parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-occupancy-intercept-high.yml
+    sha256: d5b3066768c192ef66148b5d0e7104bfa24d1f6c454082400c7b0b77f4ef147d
+  - path: .yidam/corpus/parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-occupancy-time-high.yml
+    sha256: 53034c2b3740e7a3cd5b8bdf84960e75632ad318ae8f5554fd0848d63c975a50
+  - path: .yidam/corpus/parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-occupancy-time-low.yml
+    sha256: 025bf7e91845ce1328456029e4c052cfe45d208777ca8619ac29bccfd9e27386
+  - path: .yidam/corpus/parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-pedestrian-flow-break.yml
+    sha256: ef99ff1144272c67048e998a4b3371fde851c45604cbda61ebc35d1eab4d2ea5
+  - path: .yidam/corpus/parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-pedestrian-flow-cap.yml
+    sha256: 9c66aa27504dfea3247b53c7dc2cfad28c022e8294b960b40ed2582e34e0957e
+  - path: .yidam/corpus/parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-queue-weight.yml
+    sha256: 8c7257ae74f5957af99b5ccb6e524d7bed2c329b2f3279f4c26037e1f7f59b77
+  - path: .yidam/corpus/parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-receiving-lane-factor.yml
+    sha256: 89b70a7d96afde9f22dd8dc4617cb1cd223643876a7d972c6ed83e35ea661a23
+  - path: .yidam/corpus/parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-screening-time.yml
+    sha256: 1d85dc03a72cf841ee2c88d661993846fde714e06ec60f5e21a615308d23bc7b
   - path: .yidam/corpus/parameter/hcm-2010-roundabout-entry-capacity-b-one-lane.yml
     sha256: 938e342e962ffe213252dc0fcc4b34295b20cbf93d3cf55799b567550040c3eb
   - path: .yidam/corpus/parameter/hcm-2010-roundabout-entry-capacity-b-two-lane-left.yml
@@ -385,12 +411,12 @@ input:
     sha256: 298f818fdbad62ecdce8c8306895be40880af015674b8ca54e34e6c5f1dbe877
   - path: .yidam/corpus/performance-measure/pedestrian-density.yml
     sha256: b1f201d63e3e40e701af53c1105a43f182704427dd5cb613731f458d82bc8138
-  resolved_graph_sha256: 08f98ba13e92cbd2d5cc2ba6a416f874c3e34acdc9fb45ee422774944e608cb3
+  resolved_graph_sha256: 3b7c93e1abe07f31e88032be4820968a0cfd350714be90547a1da6414bc441b2
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 3304d1f11fefe8f7ef11bbc0d2a5cf35c7ce46072f0ac44eba8766adb9b6b68e
+  sha256: 57bdfe69edf84ae26300103ae5535e7c7409a58fbcf0bb58a8ef0e8ee36ad204
 - path: .yidam/computed/engine-pack.json
-  sha256: 2e522e36b050492bbd54f78421a822a50548af730ad85e4eb6b880fadb11926f
+  sha256: 824eb3cae6f6f130fbb00379a99a12a088b73d5c935e252cfc62b41881fee73b
