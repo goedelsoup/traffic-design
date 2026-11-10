@@ -1,6 +1,6 @@
 ---
 name: "Highway Capacity Manual 2000, Chapter 16 — Signalized Intersections"
-description: "TRB's HCM 2000 signalized-intersection methodology, read for its lane grouping, its lane utilization factor, its control delay with uniform and incremental terms, arrival types and the progression adjustment factor, and Appendix D, which adopts the FHWA conflict-zone occupancy procedure for the pedestrian-bicycle saturation flow factors f_Rpb and f_Lpb as Equations D16-1 to D16-12. Read from a municipal copy of the chapter."
+description: "TRB's HCM 2000 signalized-intersection methodology, read for its lane grouping, its saturation flow and its adjustment factors, lane-group capacity, Appendix B's allocation of green in proportion to critical flow ratios, its sneaker default of two per cycle, its lane utilization factor, its control delay with uniform and incremental terms, arrival types and the progression adjustment factor, and Appendix D, which adopts the FHWA conflict-zone occupancy procedure for the pedestrian-bicycle saturation flow factors f_Rpb and f_Lpb as Equations D16-1 to D16-12. Read from a municipal copy of the chapter."
 type: standard
 obtained: true
 retrieved: 2026-11-05
@@ -70,5 +70,52 @@ its fidelity to the printed manual is taken on trust.
   or metering factor, is 1.0 for an isolated intersection and otherwise from Chapter 15, not
   read. d3, for an initial queue, is in Appendix F, not read. No field data are given for any
   of these equations in the sections read.
+- **Saturation flow adjustment factors** (pp. 16-9–16-11, Exhibit 16-7), re-read 2026-11-10.
+  The base rate is adjusted by f_w = 1 + (W − 12)/30, W the lane width in ft, "In no case"
+  below 8.0 ft and with a two-lane analysis to be considered above 16 ft;
+  f_HV = 100/[100 + %HV(E_T − 1)] with "E_T = 2.0 pc/HV", heavy vehicles being "those with more
+  than four tires touching the pavement"; f_g = 1 − %G/200 for −6 ≤ %G ≤ +10;
+  f_p = (N − 0.1 − 18N_m/3600)/N, each parking maneuver "assumed to block traffic in the lane
+  next to the parking maneuver for an average of 18 s", 0 ≤ N_m ≤ 180 and f_p = 1.000 for no
+  parking; f_bb = (N − 14.4N_B/3600)/N, "an average blockage time of 14.4 s during a green
+  indication" for buses stopping within 250 ft, 0 ≤ N_B ≤ 250; f_a = 0.900 in a CBD and 1.000
+  elsewhere; for left turns under protected phasing, f_LT = 0.95 in an exclusive lane and
+  1/(1.0 + 0.05P_LT) in a shared one; for right turns, f_RT = 0.85 in an exclusive lane,
+  1.0 − 0.15P_RT in a shared one and 1.0 − 0.135P_RT in a single lane, with f_RT ≥ 0.050.
+  "See Chapter 10, Exhibit 10-12, for default values of base saturation flow rates and
+  variables used to derive adjustment factors"; Chapter 10 was not read. "Field-measured
+  values of saturation flow rate will produce more accurate results than the estimation
+  procedure described here" (Appendix H, not read).
+- **Critical v/c and green allocation** (pp. 16-14–16-15, Eq. 16-8; Appendix B,
+  pp. 16-98–16-101, Eqs. B16-1 to B16-7), re-read 2026-11-10. X_c = Σ(v/s)_ci·C/(C − L), L
+  "computed as lost time, t_L, for critical path of movements", assuming "green time has been
+  allocated in proportion to the v/s values". Appendix B presents its strategies "only to
+  assist the analyst in establishing an initial signal design for study and do not represent
+  established standards or guidelines". Of three strategies for pretimed signals, equalizing
+  the critical lane groups' v/c ratios is "the simplest strategy and the only one that may be
+  calculated without excessive iteration": "the green time is allocated among the various
+  signal phases in proportion to the flow ratio of the critical lane group for each phase".
+  C = L·X_c/(X_c − Σ(v/s)_ci) (B16-3), g_i = (v/s)_i(C/X_i) (B16-4, B16-7), X_i "a
+  user-specified input with respect to this procedure; default value suggested is 0.90".
+  The shortest cycle that avoids oversaturation takes X_c = 1.00 (B16-5) and "has no direct
+  value in the design of implementable timing plans". Cycles are rounded "to the nearest 5 s
+  for values between 30 and 90 s and to the nearest 10 s for higher values". The worked
+  two-phase example assumes "lost times equal the change-and-clearance intervals, which are
+  4 s for each phase". Minimizing total delay and balancing LOS are the other two strategies,
+  named and not given as procedures.
+- **Lost time** (p. 16-32, Eq. on the input worksheet). t_L = l1 + Y − e, from the start-up
+  lost time l1, the yellow-plus-all-red Y and the extension of effective green e, entered per
+  movement; "default values may be used. Guidelines on the use of defaults are presented in
+  Chapter 10". The chapter's example problems leave l1 and e blank and state "Movement lost
+  time = 4 s". No default for l1 or e is printed in the sections read.
+- **Sneakers** (p. 16-102 and the quick-estimation worksheet). "The term sneaker describes the
+  number of left turns per cycle that may be discharged at the end of a permitted phase. An
+  implicit default of two per cycle is built into the supplemental permitted left-turn
+  worksheets for purposes of determining the minimum saturation flow rate." A minimum capacity
+  from sneakers "must be imposed as a practical matter for all permitted left-turning
+  movements" (p. 16-32); the worksheet's sneaker capacity is 7200/C. Neither says how much of
+  the yellow the sneakers use. "The pretimed model assumes that the first permitted left turn
+  at the stop line will block a shared lane", and "the lack of a free-queue parameter is a
+  deficiency of the pretimed model".
 - **Worked examples** (Appendix worksheets). The supplemental worksheet computes OCC_pedu and
   OCC_r row by row; one example's right turn gives f_Rpb 0.958, others 0.99 and above.
