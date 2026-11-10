@@ -62,6 +62,8 @@ UNITS = {
     "dB/°C": "dB/degC",
     "g km-1 vehicle-1": "g/(veh*km)",
     "minutes/week": "min/week",
+    # Mapped for the sneakers of HCM 2000 lane-group capacity; see .yidam/decisions/engine-pack-outstanding.yml.
+    "veh": "veh",
 }
 
 # model_family → the levels the model serves.
@@ -163,10 +165,22 @@ def other_start(lo, hi, tag=LANKERSHIM_TAG):
         "The range spans the city start and the Table I start, which reach the same 4.63 m RMS error.")}
 
 
+TK_CITY_SPAN = "v0 54 km/h, T 1.0 s, s0 2 m, δ 4, a 1.5 m/s² and b 2.0 m/s², valid \"for cars, only\". [verified]"
+TK_CITY = src(IDM, "v0 54 km/h, T 1.0 s, s0 2 m, δ 4, a 1.5 m/s² and b 2.0 m/s²", TK_CITY_SPAN)
+FREE_EVENT = src(
+    FREE_START, "8 m/s and a stop from 8 m/s to standstill. One is free when no vehicle is within 60 m ahead",
+    "are 240 free starts and 1,341 led, and 163 free stops and 1,541 led. [verified]", (
+        "The finding's rule for a free event: a start or stop counts as free when no vehicle is within 60 m "
+        "ahead throughout it. A selection threshold chosen for the analysis, not a look-ahead fitted to drivers; "
+        "free_start_max_acceleration was fitted to the starts it selects."))
+
+
 # Sets the parameter class does not hold, by model. The ring refit is stated in the IDM node's
 # prose, from the refit block of .yidam/computed/idm-ring.yml; the Lankershim fit in its finding's,
 # from the pooled block of .yidam/computed/ngsim-arterial.yml; NCHRP 731's means in its finding's.
 # The last is in .yidam/decisions/engine-pack-signal-questions.yml.
+# Treiber and Kesting's city column, from the IDM node's prose, and the 60 m free-event rule are in
+# .yidam/decisions/engine-pack-outstanding.yml.
 CURATED_SETS = {
     IDM: [
         {
@@ -219,6 +233,7 @@ CURATED_SETS = {
                         FREE_START, "with a of 1.90 m/s² at the median (1.32–2.46)",
                         "median. [verified] Source: free_start_fits.",
                         "The 10th to 90th percentile of the 240 single-start fits, a spread between starts.")}),
+                par("free_start_clear_distance", 60, "m", "verified", FREE_EVENT),
                 par("comfortable_deceleration", 1.086, "m/s^2", "verified", dict(LANKERSHIM_ABV, note=UNPINNED_LANKERSHIM),
                     "b", other_start(0.943, 1.086)),
                 par("acceleration_exponent", 4, "1", "verified", LANKERSHIM_HELD, "δ"),
@@ -227,6 +242,29 @@ CURATED_SETS = {
                 par("vehicle_length", 5.0, "m", "verified", dict(TABLE_I_CARRIED, note=(
                     "Carried from Table I for the engine's uniform cars. The fit used each leader's recorded "
                     "length, which enters s0 directly.")), "l"),
+            ],
+        },
+        {
+            "id": "treiber-kesting-2013-city-cars",
+            "label": "Treiber and Kesting's typical IDM values for cars in city traffic, Table 11.2 as corrected in their errata",
+            "context": (
+                "The textbook authors' typical values for cars in city traffic, not a fit: neither the book's errata "
+                "nor their simulator page says what data the values rest on. Valid for cars only; the table's one "
+                "truck column is for freeways, so no truck set for city streets is held. Its T of 1.0 s sits at the "
+                "low end of the 1.0–1.4 s the IDM node reads from published city fits [inference]. Beside "
+                "lankershim-2005-pooled-fit, which is one arterial's morning peak; neither is offered as the city."),
+            "parameters": [
+                par("v0", 54, "km/h", "verified", TK_CITY, "v0"),
+                par("time_headway", 1.0, "s", "verified", TK_CITY, "T"),
+                par("max_acceleration", 1.5, "m/s^2", "verified", dict(TK_CITY, note=(
+                    "The errata's correction: 1.5, not the printed 1.0.")), "a"),
+                par("comfortable_deceleration", 2.0, "m/s^2", "verified", TK_CITY, "b"),
+                par("acceleration_exponent", 4, "1", "verified", TK_CITY, "δ"),
+                par("jam_distance", 2, "m", "verified", TK_CITY, "s0"),
+                par("jam_distance_sqrt_term", 0, "m", "verified", dict(TABLE_I_CARRIED, note=(
+                    "Carried from Table I: Table 11.2 gives no s1.")), "s1"),
+                par("vehicle_length", 5.0, "m", "verified", dict(TABLE_I_CARRIED, note=(
+                    "Carried from Table I for the engine's uniform cars: Table 11.2 gives no vehicle length.")), "l"),
             ],
         },
     ],
