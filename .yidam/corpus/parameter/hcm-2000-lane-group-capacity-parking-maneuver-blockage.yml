@@ -1,0 +1,21 @@
+class: parameter
+label: "HCM 2000 lane-group capacity: blockage per parking maneuver"
+description: |
+  The time each parking maneuver blocks the adjacent lane in the [HCM 2000 lane-group
+  capacity](../model/hcm-2000-lane-group-capacity.yml): "an average of 18 s", in f_p = (N − 0.1
+  − 18N_m/3600)/N for 0 to 180 maneuvers an hour. [verified] Source: [HCM 2000 Chapter
+  16](../../catalog/hcm-2000-chapter-16-signalized-intersections.md) Exhibit 16-7.
+properties:
+  symbol: "18"
+  value: 18
+  unit: s
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../model/hcm-2000-lane-group-capacity.yml
+    relationship: parameter-of
+  - target: ../../catalog/hcm-2000-chapter-16-signalized-intersections.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

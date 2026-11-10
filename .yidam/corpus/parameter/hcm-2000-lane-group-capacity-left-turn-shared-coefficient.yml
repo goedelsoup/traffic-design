@@ -1,0 +1,21 @@
+class: parameter
+label: "HCM 2000 lane-group capacity: left-turn coefficient for a shared lane under protected phasing"
+description: |
+  The coefficient of the left-turn proportion in the [HCM 2000 lane-group
+  capacity](../model/hcm-2000-lane-group-capacity.yml) for a shared lane under protected
+  phasing: 0.05, in f_LT = 1/(1.0 + 0.05P_LT). [verified] Source: [HCM 2000 Chapter
+  16](../../catalog/hcm-2000-chapter-16-signalized-intersections.md) Exhibit 16-7.
+properties:
+  symbol: "0.05"
+  value: 0.05
+  unit: dimensionless
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../model/hcm-2000-lane-group-capacity.yml
+    relationship: parameter-of
+  - target: ../../catalog/hcm-2000-chapter-16-signalized-intersections.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

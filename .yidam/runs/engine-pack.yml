@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 721d48f38a5d1c2ab0b702e0b487c7789baf626447f8b6235121a6a705cafbdd
+input_state: 48c57892129c263e8f28dbcbfd8f39b2bc7550e9c0554f7dd55a1a97a1bc1ad3
 input:
-  commit: d51c46fb649dba4f437940af64b4c1b0907ee765
+  commit: 14f6ff14dd11e498b35151fff8b01f0ad7653b96
   manifest_sha256: c59349371e23dd8db16c068f59a3658aff3449e5a4d65fd5caf4d5fea99febe4
   config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
   reads:
@@ -28,7 +28,7 @@ input:
   - .yidam/corpus/human-factor/walking-speed.yml
   files:
   - path: .yidam/capabilities/engine-pack.py
-    sha256: 10a5ff36461b2a8205883e9907b33e662479d09914e8b589ab099ca612f931c7
+    sha256: 69f75fee49d3650ad7b16abccd12ab0e5863625d6979d323ccbb228d35fb7f97
   - path: .yidam/corpus/finding/bottleneck-specific-flow-experiments.yml
     sha256: 29a25d020730c401be383f45e7492cee8a41a15d4ae6ba133f5aeca8dc9f2062
   - path: .yidam/corpus/finding/idm-red-light-start-stop.yml
@@ -75,6 +75,8 @@ input:
     sha256: f9ae79cd63ccbea9b38773b23664df33aa891765ad6acea3bb9813c85ba13f66
   - path: .yidam/corpus/model/generalized-centrifugal-force-model.yml
     sha256: daafbc5bb5f43afe1b55e58c0974deea600815771fa555d179d6403ed732bdd6
+  - path: .yidam/corpus/model/hcm-2000-lane-group-capacity.yml
+    sha256: 8d29ddb4409345db6970a2c616e0f5e5b711e153157053b12773a9bd2cf246e7
   - path: .yidam/corpus/model/hcm-2000-pedestrian-bicycle-turn-adjustment.yml
     sha256: 2d24cc62a66e6b1a48b795773b5f7859787c3c2b64bed75bddc69ec4138905e8
   - path: .yidam/corpus/model/hcm-2000-signalized-control-delay.yml
@@ -84,11 +86,13 @@ input:
   - path: .yidam/corpus/model/hcm-pedestrian-critical-gap.yml
     sha256: 6483c2e91bdb070b72ff35e5ce33b63c3a971c2ae555e46a74fa93fda0c828e8
   - path: .yidam/corpus/model/intelligent-driver-model.yml
-    sha256: 64fc60431631d2dbc48ce311b0567768b808c3c576d5bd8feac392d6288be795
+    sha256: a7f030a3800405c992f6e9e831b8a458b1e24c828f15bae98e4eec3dc4ad65dd
   - path: .yidam/corpus/model/intend-wait-cross-pedestrian-model.yml
     sha256: 8669e4937b3f7ec47bd09e6f4a9addaa1834c23bfa1aa24dd0142f64de9d2ae4
   - path: .yidam/corpus/model/mobil-lane-changing.yml
     sha256: 86deff11255e4b142d40a080a81f327ead5a154b13b842150fb520a9689e469c
+  - path: .yidam/corpus/model/mutcd-pedestrian-signal-timing.yml
+    sha256: aca5e30f301c3896e68b7af62f150785424332bab8e1c5e79d5fe38a963d35dd
   - path: .yidam/corpus/model/nist-tn-1839-stair-exit-flow-correlation.yml
     sha256: 91199d80f406e3cfef36af949509f53a9e01273137836f0f2d1290844e520da2
   - path: .yidam/corpus/model/optimal-velocity-model.yml
@@ -175,6 +179,10 @@ input:
     sha256: cb2824a6575db59eb396bee926e920aca4b58263bd92ec1b881d967568a20313
   - path: .yidam/corpus/parameter/floor-field-cellular-automaton-time-step.yml
     sha256: 8c0f0b5ba3e4b43895fa9f74f9be6732c3a574f9ff8259a9b4a8d6b5f5de59d4
+  - path: .yidam/corpus/parameter/gap-acceptance-queue-delay-queue-factor-md1.yml
+    sha256: 07971e515e485db36f5c87e54dadad819b1db617606918ed2740909a86fc71a9
+  - path: .yidam/corpus/parameter/gap-acceptance-queue-delay-queue-factor-mm1.yml
+    sha256: 3239b3eb943a54216fbf7a5fff17178a791b25f9feee04ce7a0386e1a466ec56
   - path: .yidam/corpus/parameter/generalized-centrifugal-force-model-a-min.yml
     sha256: 20b970f0ea718a244489866fdb923c8ecb2f87fc32d661da6334430471a35b78
   - path: .yidam/corpus/parameter/generalized-centrifugal-force-model-b-max.yml
@@ -189,6 +197,42 @@ input:
     sha256: 486aba6e48f07c2bb461f035817a051ea7809d629f30ae527c8fe0aaf631c47f
   - path: .yidam/corpus/parameter/generalized-centrifugal-force-model-v0.yml
     sha256: d328944c63350a8e96aa937e5b5ce17c485999ab73ad2720b07a969274ad6416
+  - path: .yidam/corpus/parameter/hcm-2000-lane-group-capacity-area-type-cbd.yml
+    sha256: 4d367e425e7e5d32c8a258fbb46667410f2967a428dd3467943abbe3847fe232
+  - path: .yidam/corpus/parameter/hcm-2000-lane-group-capacity-base-saturation-headway.yml
+    sha256: 30b3e98de94bca65c9279ec3baeb816a2ce5a6d2d4799fb39ee62b3ea93d52e1
+  - path: .yidam/corpus/parameter/hcm-2000-lane-group-capacity-bus-blockage.yml
+    sha256: 3876f934d97d21dc072a2b03d94c49564973420ba8f1c3fcbfc6777c1e7f2706
+  - path: .yidam/corpus/parameter/hcm-2000-lane-group-capacity-grade-divisor.yml
+    sha256: 1cce86a4f522ce114d29f2a967487acab0d6e3a2dfd1247ddbe5ef8e3ff6cf13
+  - path: .yidam/corpus/parameter/hcm-2000-lane-group-capacity-heavy-vehicle-equivalent.yml
+    sha256: 271c253b4172675fce97c7d60cbec259517f1f35c43b27549c304bc70b24a4cf
+  - path: .yidam/corpus/parameter/hcm-2000-lane-group-capacity-lane-width-divisor.yml
+    sha256: f7d1d2a6c536d7d9846e0244a9b6c755a13db6603fed2646c3de3ae975b35be8
+  - path: .yidam/corpus/parameter/hcm-2000-lane-group-capacity-lane-width-reference.yml
+    sha256: 462f2b63397f93abddbb510cf4be5e7f8972c583b791a2975eca5e8ebc91d9d7
+  - path: .yidam/corpus/parameter/hcm-2000-lane-group-capacity-left-turn-exclusive.yml
+    sha256: 1e243ff3af7e2655eb03b5984b218a823633488bfd6d1b93128c6ed70588deb9
+  - path: .yidam/corpus/parameter/hcm-2000-lane-group-capacity-left-turn-shared-coefficient.yml
+    sha256: 9d1b704a3bfd8e0189293adbaf0e4bde3778f3e9804c6ef6492eafe6993a3d81
+  - path: .yidam/corpus/parameter/hcm-2000-lane-group-capacity-movement-lost-time.yml
+    sha256: 90aadb96d3ac40aab040409abb02448478cc997bcf5b3eeba415445a49c35fae
+  - path: .yidam/corpus/parameter/hcm-2000-lane-group-capacity-parking-lane-intercept.yml
+    sha256: 272885480faf9cca0f2bb3c40f8216da96518985d5fe88fed6583b95940bd8e0
+  - path: .yidam/corpus/parameter/hcm-2000-lane-group-capacity-parking-maneuver-blockage.yml
+    sha256: f4b91becbc26bf63422b49ce9f3af740c8b1303cd5052f8d6d64833f5de5faab
+  - path: .yidam/corpus/parameter/hcm-2000-lane-group-capacity-right-turn-exclusive.yml
+    sha256: 1de97d077f7d8e91fbdb8d8770173ed2029f3357d05ab57fb3cb4b39a5c0aa40
+  - path: .yidam/corpus/parameter/hcm-2000-lane-group-capacity-right-turn-floor.yml
+    sha256: bf105fdc8739235ef3c4bea7a968fffe3b2271e56deb9863794f229c2d78f9be
+  - path: .yidam/corpus/parameter/hcm-2000-lane-group-capacity-right-turn-shared-coefficient.yml
+    sha256: 78e96911882c8c5ac4c052fd7eaf8640e875329a23fd73594734444971a6069d
+  - path: .yidam/corpus/parameter/hcm-2000-lane-group-capacity-right-turn-single-coefficient.yml
+    sha256: fad6de1978d1bff89073857046c9c15a86c16315348ef80cecb16ef934e3eb99
+  - path: .yidam/corpus/parameter/hcm-2000-lane-group-capacity-sneakers-per-cycle.yml
+    sha256: 8a53b7012c175c0a4aeb9f11a31db84818eba649f4f18110828e82abae21fae5
+  - path: .yidam/corpus/parameter/hcm-2000-lane-group-capacity-target-degree-of-saturation.yml
+    sha256: c460832fccbfe642094affea2d957832d0978498d9100237dff19ed8b53f194b
   - path: .yidam/corpus/parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-bicycle-occupancy-intercept.yml
     sha256: 44353a3ea081a787fd995ed7778fcee1b34d194535de46f541f7a3ec1b768197
   - path: .yidam/corpus/parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-bicycle-occupancy-time.yml
@@ -301,6 +345,14 @@ input:
     sha256: e92f2f0d81a4267f639d34f60a37b16361cd2d606d05673a2c92d6b3e74f9734
   - path: .yidam/corpus/parameter/mobil-lane-changing-p.yml
     sha256: 376da47ec71b5c4ea3d71e20c46ebfb05d822266c8b642540bce1fcfaa85c936
+  - path: .yidam/corpus/parameter/mutcd-pedestrian-signal-timing-buffer-interval.yml
+    sha256: 0f42de83e116c716462e915e3c6f4621505081412540f2846c34d5b9ace015bb
+  - path: .yidam/corpus/parameter/mutcd-pedestrian-signal-timing-clearance-walking-speed.yml
+    sha256: c26f6077bd90994c68d84c4fee2dc209f229788c919cd5745ab5acab6f6f8015
+  - path: .yidam/corpus/parameter/mutcd-pedestrian-signal-timing-walk-low-volume.yml
+    sha256: 590f3d0febbd43d20177620a6aac42552bd4d06b6c10ab36ea8c6ebb991e55e3
+  - path: .yidam/corpus/parameter/mutcd-pedestrian-signal-timing-walk-minimum.yml
+    sha256: 1f7cb0db4ed82be68c659c4c5a012d515bdcea493ff68d4efcf6ccd4ebfaa39a
   - path: .yidam/corpus/parameter/nist-tn-1839-stair-exit-flow-correlation-exit-time-coefficient.yml
     sha256: 3e5eb76ab22ada00a4b557990f5fe2e7b23272219d27c9e987ba9901265e2a10
   - path: .yidam/corpus/parameter/nist-tn-1839-stair-exit-flow-correlation-flow-coefficient.yml
@@ -427,6 +479,10 @@ input:
     sha256: fa5f8c56f106e84b463e23de34ce0120f0ccb977cffdd325945c0f75dc74a32d
   - path: .yidam/corpus/parameter/webster-optimum-cycle-length-lost-time-coefficient.yml
     sha256: 3d50851e1abe7a78a3a43738028db30ae186ef8024ae8594646212c1b739ec04
+  - path: .yidam/corpus/parameter/webster-optimum-cycle-length-lost-time-per-phase.yml
+    sha256: 74d490ed071bb76c9b9e8b08e7fb10b87b704c8c6073060e82d24a73bd652044
+  - path: .yidam/corpus/parameter/webster-optimum-cycle-length-start-up-lost-time.yml
+    sha256: 0cd0198c4aefc3c5d27abeb2ea2bc63bfb5d1b468625c6992a6ee032dd90c626
   - path: .yidam/corpus/parameter/weidmann-speed-density-function-d-max.yml
     sha256: 177d1a9f4fb27585c5f1e52ec264449254c3abc3fd6ba8c25d50360f5334bddb
   - path: .yidam/corpus/parameter/weidmann-speed-density-function-gamma.yml
@@ -447,12 +503,12 @@ input:
     sha256: 298f818fdbad62ecdce8c8306895be40880af015674b8ca54e34e6c5f1dbe877
   - path: .yidam/corpus/performance-measure/pedestrian-density.yml
     sha256: b1f201d63e3e40e701af53c1105a43f182704427dd5cb613731f458d82bc8138
-  resolved_graph_sha256: 5192d0e1a3711716274ba30d6a268f0a1713ad7638798db9ff4d696c5685849f
+  resolved_graph_sha256: 5aedad8ff40de3d30319d8341ec6c8e718d92f06639921d7e2c64444cc575e01
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 2c7b359642428e256ee3edd24bfa98260eb0d83ca21cb07470e0520adb3e6ed6
+  sha256: a431e842ccd471ca388252bc7b004687381c7f952f7f683505a360aba9b5d895
 - path: .yidam/computed/engine-pack.json
-  sha256: edbd62476e0f9225eb58c5d6795b0e74b190a368e14b3f3a6ce68f810ac31751
+  sha256: 03bc5c6c57d690d0fb733a1ffa8714868894091b299c7d2a0774af81dfcbf407

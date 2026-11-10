@@ -1,0 +1,23 @@
+class: parameter
+label: "Webster lost time per phase"
+description: |
+  The total lost time of one phase in the [Webster optimum cycle
+  length](../model/webster-optimum-cycle-length.yml), so L is this times the critical phases:
+  "The HCM defines a default value of 4 seconds per phase for total lost time". [verified]
+  Source: [FHWA Signal Timing Manual](../../catalog/fhwa-hop-08-024-signal-timing-manual.md)
+  §3.3, p. 3-6. It is start-up plus clearance lost time; the manual gives no value for clearance
+  lost time alone. [verified]
+properties:
+  symbol: "t_L"
+  value: 4
+  unit: s
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../model/webster-optimum-cycle-length.yml
+    relationship: parameter-of
+  - target: ../../catalog/fhwa-hop-08-024-signal-timing-manual.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

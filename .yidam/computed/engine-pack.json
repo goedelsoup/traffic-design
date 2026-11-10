@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "traffic-design",
-  "corpus_commit": "d51c46fb649dba4f437940af64b4c1b0907ee765",
+  "corpus_commit": "14f6ff14dd11e498b35151fff8b01f0ad7653b96",
   "produced_by": {
     "kind": "capability",
     "name": "traffic-design/.yidam/capabilities/engine-pack.py",
@@ -415,6 +415,56 @@
       ]
     },
     {
+      "node": "model/gap-acceptance-queue-delay.yml",
+      "label": "Delay to a stream giving way to random priority traffic, from Adams' delay for a lone driver to the time-dependent queue delay near capacity",
+      "fidelity": [
+        "macro"
+      ],
+      "formulation": {
+        "node": "model/gap-acceptance-queue-delay.yml",
+        "span": "D = 1/q_m + (T/4)[(x − 1) + √((x − 1)² + 8x/(q_m·T))], the time-dependent M/M/1 delay",
+        "tier_span": "with no initial queue (Eq. 8.75). [verified]"
+      },
+      "parameter_sets": [
+        {
+          "id": "m-d-1",
+          "label": "M/D/1 (troutbeck-brilon-1997-unsignalized-intersection-theory)",
+          "parameters": [
+            {
+              "name": "queue_factor_md1",
+              "symbol": "C",
+              "value": 0.5,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/gap-acceptance-queue-delay-queue-factor-md1.yml",
+                "span": "value: 0.5",
+                "tier_span": "delay](../model/gap-acceptance-queue-delay.yml) for an M/D/1 queue: C = 0.5. [verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "m-m-1",
+          "label": "M/M/1 (troutbeck-brilon-1997-unsignalized-intersection-theory)",
+          "parameters": [
+            {
+              "name": "queue_factor_mm1",
+              "symbol": "C",
+              "value": 1,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/gap-acceptance-queue-delay-queue-factor-mm1.yml",
+                "span": "value: 1",
+                "tier_span": "recommend\" as an approximation. [verified]"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
       "node": "model/gazis-herman-maradudin-dilemma-zone.yml",
       "label": "Gazis–Herman–Maradudin dilemma zone model",
       "fidelity": [
@@ -455,6 +505,217 @@
                 "span": "10.08 ft/s² (3.07 m/s²; SD 2.83; 15th to 85th percentile 7.32 to 12.89 ft/s²; n 2,458).",
                 "tier_span": "[verified] Source: [NCHRP Report 731](../../catalog/nchrp-731.md).",
                 "note": "The mean deceleration of drivers who stopped, as the finding states it in m/s². The SD and percentiles are stated in ft/s² only and are not converted here: SD 2.83, 15th to 85th percentile 7.32 to 12.89 ft/s². Drivers who decelerated harder took longer to brake."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "model/hcm-2000-lane-group-capacity.yml",
+      "label": "HCM 2000 lane-group capacity at a signal, from base saturation flow, its adjustment factors and the share of green",
+      "fidelity": [
+        "macro"
+      ],
+      "formulation": {
+        "node": "model/hcm-2000-lane-group-capacity.yml",
+        "span": "c = s·g/C, the capacity of a lane group (veh/h), from its saturation flow s (veh/h), effective green g and cycle C (s). [verified]"
+      },
+      "parameter_sets": [
+        {
+          "id": "hcm-2000",
+          "label": "hcm-2000-chapter-16-signalized-intersections",
+          "parameters": [
+            {
+              "name": "area_type_cbd",
+              "symbol": "f_a",
+              "value": 0.9,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-lane-group-capacity-area-type-cbd.yml",
+                "span": "value: 0.9",
+                "tier_span": "against 1.000 elsewhere. [verified]"
+              }
+            },
+            {
+              "name": "base_saturation_headway",
+              "symbol": "h_s",
+              "value": 1.8947,
+              "unit": "s",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/hcm-2000-lane-group-capacity-base-saturation-headway.yml",
+                "span": "value: 1.8947",
+                "tier_span": "[inference]"
+              }
+            },
+            {
+              "name": "bus_blockage",
+              "symbol": "14.4",
+              "value": 14.4,
+              "unit": "s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-lane-group-capacity-bus-blockage.yml",
+                "span": "value: 14.4",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "grade_divisor",
+              "symbol": "200",
+              "value": 200,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-lane-group-capacity-grade-divisor.yml",
+                "span": "value: 200",
+                "tier_span": "grades from −6 to +10 percent. [verified]"
+              }
+            },
+            {
+              "name": "lane_width_divisor",
+              "symbol": "30",
+              "value": 30,
+              "unit": "ft",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-lane-group-capacity-lane-width-divisor.yml",
+                "span": "value: 30",
+                "tier_span": "foot of width away from 12 ft moves saturation flow by a thirtieth. [verified]"
+              }
+            },
+            {
+              "name": "lane_width_reference",
+              "symbol": "12",
+              "value": 12,
+              "unit": "ft",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-lane-group-capacity-lane-width-reference.yml",
+                "span": "value: 12",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "left_turn_exclusive",
+              "symbol": "f_LT",
+              "value": 0.95,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-lane-group-capacity-left-turn-exclusive.yml",
+                "span": "value: 0.95",
+                "tier_span": "phasing: 0.95. [verified]"
+              }
+            },
+            {
+              "name": "left_turn_shared_coefficient",
+              "symbol": "0.05",
+              "value": 0.05,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-lane-group-capacity-left-turn-shared-coefficient.yml",
+                "span": "value: 0.05",
+                "tier_span": "phasing: 0.05, in f_LT = 1/(1.0 + 0.05P_LT). [verified]"
+              }
+            },
+            {
+              "name": "movement_lost_time",
+              "symbol": "t_L",
+              "value": 4,
+              "unit": "s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-lane-group-capacity-movement-lost-time.yml",
+                "span": "value: 4",
+                "tier_span": "e left blank. [verified]"
+              }
+            },
+            {
+              "name": "parking_maneuver_blockage",
+              "symbol": "18",
+              "value": 18,
+              "unit": "s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-lane-group-capacity-parking-maneuver-blockage.yml",
+                "span": "value: 18",
+                "tier_span": "− 18N_m/3600)/N for 0 to 180 maneuvers an hour. [verified]"
+              }
+            },
+            {
+              "name": "right_turn_exclusive",
+              "symbol": "f_RT",
+              "value": 0.85,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-lane-group-capacity-right-turn-exclusive.yml",
+                "span": "value: 0.85",
+                "tier_span": "capacity](../model/hcm-2000-lane-group-capacity.yml) for an exclusive lane: 0.85. [verified]"
+              }
+            },
+            {
+              "name": "right_turn_floor",
+              "symbol": "0.050",
+              "value": 0.05,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-lane-group-capacity-right-turn-floor.yml",
+                "span": "value: 0.05",
+                "tier_span": "capacity](../model/hcm-2000-lane-group-capacity.yml): f_RT ≥ 0.050. [verified]"
+              }
+            },
+            {
+              "name": "right_turn_shared_coefficient",
+              "symbol": "0.15",
+              "value": 0.15,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-lane-group-capacity-right-turn-shared-coefficient.yml",
+                "span": "value: 0.15",
+                "tier_span": "0.15P_RT. [verified]"
+              }
+            },
+            {
+              "name": "right_turn_single_coefficient",
+              "symbol": "0.135",
+              "value": 0.135,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-lane-group-capacity-right-turn-single-coefficient.yml",
+                "span": "value: 0.135",
+                "tier_span": "f_RT = 1.0 − 0.135P_RT. [verified]"
+              }
+            },
+            {
+              "name": "sneakers_per_cycle",
+              "symbol": "sneakers",
+              "value": 2,
+              "unit": "veh",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-lane-group-capacity-sneakers-per-cycle.yml",
+                "span": "value: 2",
+                "tier_span": "phase: \"An implicit default of two per cycle\". [verified]"
+              }
+            },
+            {
+              "name": "target_degree_of_saturation",
+              "symbol": "X_i",
+              "value": 0.9,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-lane-group-capacity-target-degree-of-saturation.yml",
+                "span": "value: 0.9",
+                "tier_span": "[verified]"
               }
             }
           ]
@@ -1571,6 +1832,18 @@
               }
             },
             {
+              "name": "free_start_clear_distance",
+              "value": 60,
+              "unit": "m",
+              "tier": "verified",
+              "source": {
+                "node": "finding/idm-red-light-start-stop.yml",
+                "span": "8 m/s and a stop from 8 m/s to standstill. One is free when no vehicle is within 60 m ahead",
+                "tier_span": "are 240 free starts and 1,341 led, and 163 free stops and 1,541 led. [verified]",
+                "note": "The finding's rule for a free event: a start or stop counts as free when no vehicle is within 60 m ahead throughout it. A selection threshold chosen for the analysis, not a look-ahead fitted to drivers; free_start_max_acceleration was fitted to the starts it selects."
+              }
+            },
+            {
               "name": "comfortable_deceleration",
               "symbol": "b",
               "value": 1.086,
@@ -1654,6 +1927,112 @@
                 "span": "- δ = 4; s0 = 2 m; s1 = 0; vehicle length 5 m.",
                 "tier_span": "Table I values [verified]:",
                 "note": "Carried from Table I for the engine's uniform cars. The fit used each leader's recorded length, which enters s0 directly."
+              }
+            }
+          ]
+        },
+        {
+          "id": "treiber-kesting-2013-city-cars",
+          "label": "Treiber and Kesting's typical IDM values for cars in city traffic, Table 11.2 as corrected in their errata",
+          "context": "The textbook authors' typical values for cars in city traffic, not a fit: neither the book's errata nor their simulator page says what data the values rest on. Valid for cars only; the table's one truck column is for freeways, so no truck set for city streets is held. Its T of 1.0 s sits at the low end of the 1.0–1.4 s the IDM node reads from published city fits [inference]. Beside lankershim-2005-pooled-fit, which is one arterial's morning peak; neither is offered as the city.",
+          "parameters": [
+            {
+              "name": "v0",
+              "symbol": "v0",
+              "value": 54,
+              "unit": "km/h",
+              "tier": "verified",
+              "source": {
+                "node": "model/intelligent-driver-model.yml",
+                "span": "v0 54 km/h, T 1.0 s, s0 2 m, δ 4, a 1.5 m/s² and b 2.0 m/s²",
+                "tier_span": "v0 54 km/h, T 1.0 s, s0 2 m, δ 4, a 1.5 m/s² and b 2.0 m/s², valid \"for cars, only\". [verified]"
+              }
+            },
+            {
+              "name": "time_headway",
+              "symbol": "T",
+              "value": 1.0,
+              "unit": "s",
+              "tier": "verified",
+              "source": {
+                "node": "model/intelligent-driver-model.yml",
+                "span": "v0 54 km/h, T 1.0 s, s0 2 m, δ 4, a 1.5 m/s² and b 2.0 m/s²",
+                "tier_span": "v0 54 km/h, T 1.0 s, s0 2 m, δ 4, a 1.5 m/s² and b 2.0 m/s², valid \"for cars, only\". [verified]"
+              }
+            },
+            {
+              "name": "max_acceleration",
+              "symbol": "a",
+              "value": 1.5,
+              "unit": "m/s^2",
+              "tier": "verified",
+              "source": {
+                "node": "model/intelligent-driver-model.yml",
+                "span": "v0 54 km/h, T 1.0 s, s0 2 m, δ 4, a 1.5 m/s² and b 2.0 m/s²",
+                "tier_span": "v0 54 km/h, T 1.0 s, s0 2 m, δ 4, a 1.5 m/s² and b 2.0 m/s², valid \"for cars, only\". [verified]",
+                "note": "The errata's correction: 1.5, not the printed 1.0."
+              }
+            },
+            {
+              "name": "comfortable_deceleration",
+              "symbol": "b",
+              "value": 2.0,
+              "unit": "m/s^2",
+              "tier": "verified",
+              "source": {
+                "node": "model/intelligent-driver-model.yml",
+                "span": "v0 54 km/h, T 1.0 s, s0 2 m, δ 4, a 1.5 m/s² and b 2.0 m/s²",
+                "tier_span": "v0 54 km/h, T 1.0 s, s0 2 m, δ 4, a 1.5 m/s² and b 2.0 m/s², valid \"for cars, only\". [verified]"
+              }
+            },
+            {
+              "name": "acceleration_exponent",
+              "symbol": "δ",
+              "value": 4,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "model/intelligent-driver-model.yml",
+                "span": "v0 54 km/h, T 1.0 s, s0 2 m, δ 4, a 1.5 m/s² and b 2.0 m/s²",
+                "tier_span": "v0 54 km/h, T 1.0 s, s0 2 m, δ 4, a 1.5 m/s² and b 2.0 m/s², valid \"for cars, only\". [verified]"
+              }
+            },
+            {
+              "name": "jam_distance",
+              "symbol": "s0",
+              "value": 2,
+              "unit": "m",
+              "tier": "verified",
+              "source": {
+                "node": "model/intelligent-driver-model.yml",
+                "span": "v0 54 km/h, T 1.0 s, s0 2 m, δ 4, a 1.5 m/s² and b 2.0 m/s²",
+                "tier_span": "v0 54 km/h, T 1.0 s, s0 2 m, δ 4, a 1.5 m/s² and b 2.0 m/s², valid \"for cars, only\". [verified]"
+              }
+            },
+            {
+              "name": "jam_distance_sqrt_term",
+              "symbol": "s1",
+              "value": 0,
+              "unit": "m",
+              "tier": "verified",
+              "source": {
+                "node": "model/intelligent-driver-model.yml",
+                "span": "- δ = 4; s0 = 2 m; s1 = 0; vehicle length 5 m.",
+                "tier_span": "Table I values [verified]:",
+                "note": "Carried from Table I: Table 11.2 gives no s1."
+              }
+            },
+            {
+              "name": "vehicle_length",
+              "symbol": "l",
+              "value": 5.0,
+              "unit": "m",
+              "tier": "verified",
+              "source": {
+                "node": "model/intelligent-driver-model.yml",
+                "span": "- δ = 4; s0 = 2 m; s1 = 0; vehicle length 5 m.",
+                "tier_span": "Table I values [verified]:",
+                "note": "Carried from Table I for the engine's uniform cars: Table 11.2 gives no vehicle length."
               }
             }
           ]
@@ -1818,6 +2197,61 @@
                 "node": "parameter/mobil-lane-changing-delta-a-th.yml",
                 "span": "value: 0.1",
                 "tier_span": "model](../model/mobil-lane-changing.yml): 0.1 m/s². [verified]"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "model/mutcd-pedestrian-signal-timing.yml",
+      "label": "MUTCD pedestrian signal timing, walk then change interval then buffer, timed from crossing distance at a walking speed",
+      "fidelity": [
+        "macro"
+      ],
+      "formulation": {
+        "node": "model/mutcd-pedestrian-signal-timing.yml",
+        "span": "PCT = D_c / v_p, the pedestrian clearance time (s) from the crossing distance D_c and the walking speed v_p, 3.5 ft/s. [verified]"
+      },
+      "parameter_sets": [
+        {
+          "id": "mutcd-11th-edition",
+          "label": "MUTCD 11th edition (mutcd-11th-2023)",
+          "parameters": [
+            {
+              "name": "buffer_interval",
+              "symbol": "buffer",
+              "value": 2,
+              "unit": "s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/mutcd-pedestrian-signal-timing-buffer-interval.yml",
+                "span": "value: 2",
+                "tier_span": "released: \"at least 2 seconds\". [verified]"
+              }
+            },
+            {
+              "name": "walk_low_volume",
+              "symbol": "walk_low",
+              "value": 4,
+              "unit": "s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/mutcd-pedestrian-signal-timing-walk-low-volume.yml",
+                "span": "value: 4",
+                "tier_span": "\"as low as 4 seconds\". [verified]"
+              }
+            },
+            {
+              "name": "walk_minimum",
+              "symbol": "walk_min",
+              "value": 7,
+              "unit": "s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/mutcd-pedestrian-signal-timing-walk-minimum.yml",
+                "span": "value: 7",
+                "tier_span": "timing](../model/mutcd-pedestrian-signal-timing.yml): at least 7 s. [verified]"
               }
             }
           ]
@@ -2496,6 +2930,30 @@
                 "node": "parameter/webster-optimum-cycle-length-lost-time-coefficient.yml",
                 "span": "value: 1.5",
                 "tier_span": "length](../model/webster-optimum-cycle-length.yml): 1.5. [verified]"
+              }
+            },
+            {
+              "name": "lost_time_per_phase",
+              "symbol": "t_L",
+              "value": 4,
+              "unit": "s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/webster-optimum-cycle-length-lost-time-per-phase.yml",
+                "span": "value: 4",
+                "tier_span": "\"The HCM defines a default value of 4 seconds per phase for total lost time\". [verified]"
+              }
+            },
+            {
+              "name": "start_up_lost_time",
+              "symbol": "l1",
+              "value": 2,
+              "unit": "s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/webster-optimum-cycle-length-start-up-lost-time.yml",
+                "span": "value: 2",
+                "tier_span": "seconds\". [verified]"
               }
             }
           ]

@@ -1,0 +1,22 @@
+class: parameter
+label: "HCM 2000 lane-group capacity: area-type factor in a central business district"
+description: |
+  The area-type factor of the [HCM 2000 lane-group
+  capacity](../model/hcm-2000-lane-group-capacity.yml) in a central business district: 0.900,
+  against 1.000 elsewhere. [verified] Source: [HCM 2000 Chapter
+  16](../../catalog/hcm-2000-chapter-16-signalized-intersections.md) Exhibit 16-7. The chapter
+  does not say what in a CBD lowers the rate. [inference]
+properties:
+  symbol: "f_a"
+  value: 0.9
+  unit: dimensionless
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../model/hcm-2000-lane-group-capacity.yml
+    relationship: parameter-of
+  - target: ../../catalog/hcm-2000-chapter-16-signalized-intersections.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

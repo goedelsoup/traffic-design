@@ -1,0 +1,45 @@
+class: model
+label: MUTCD pedestrian signal timing, walk then change interval then buffer, timed from crossing distance at a walking speed
+description: |
+  The US standard's timing of a pedestrian phase: a WALK of at least 7 s, a flashing
+  pedestrian change interval timed from the crossing distance at 3.5 ft/s, and a steady
+  don't-walk buffer of at least 2 s before conflicting traffic is released, the change
+  interval and buffer together no shorter than the calculated clearance time. [verified]
+  Source: [MUTCD 11th edition](../../catalog/mutcd-11th-2023.md) §4I.06 ¶07, ¶11. A walk "as
+  low as 4 seconds" may be used where pedestrian volumes are low. [verified] Source:
+  [FHWA Signal Timing Manual](../../catalog/fhwa-hop-08-024-signal-timing-manual.md)
+  pp. 5-14 to 5-15. The prose of these intervals is in the
+  [walk interval](../design-parameter/walk-interval-duration.yml) and the
+  [pedestrian change interval](../design-parameter/pedestrian-change-interval.yml). [verified]
+  **What it says about walkers.** It is a timing rule, not a model of how people cross: it
+  says how long the signal gives, not who starts in which interval or how fast they go.
+  [inference] The 3.5 ft/s, about 1.07 m/s, is above the 0.92 m/s 15th-percentile speed of
+  walkers over 60. [inference] Source: [walking speed](../human-factor/walking-speed.yml). A
+  second check asks that walk plus change carry a 3 ft/s walker from 6 ft behind the curb to
+  the far side. [verified] Source: MUTCD §4I.06 ¶14. Whether the timing changes how many start
+  on the flashing hand is [open].
+properties:
+  model_family: analytical-procedure
+  formulation: |
+    PCT = D_c / v_p, the pedestrian clearance time (s) from the crossing distance D_c and the walking speed v_p, 3.5 ft/s. [verified]
+    walk ≥ 7 s, or as low as 4 s at low pedestrian volume; change interval + buffer ≥ PCT; buffer ≥ 2 s. [verified]
+    From the MUTCD 11th edition §4I.06 ¶07 and ¶11 and the FHWA Signal Timing Manual Table 5-9, PC = PCT. [verified]
+links:
+  - target: ../performance-measure/pedestrian-crossing-time.yml
+    relationship: predicts
+    claim_tag: inference
+  - target: ../design-parameter/walk-interval-duration.yml
+    relationship: related-to
+  - target: ../design-parameter/pedestrian-change-interval.yml
+    relationship: related-to
+  - target: ../control-device/pedestrian-signal-head.yml
+    relationship: related-to
+  - target: ../human-factor/walking-speed.yml
+    relationship: parameterized-by
+    claim_tag: inference
+  - target: ../../catalog/mutcd-11th-2023.md
+    relationship: cites
+  - target: ../../catalog/fhwa-hop-08-024-signal-timing-manual.md
+    relationship: cites
+  - target: ../model.ont.yml
+    relationship: instance-of

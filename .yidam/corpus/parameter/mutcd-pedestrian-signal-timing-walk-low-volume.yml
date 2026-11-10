@@ -1,0 +1,23 @@
+class: parameter
+label: "MUTCD walk interval at low pedestrian volume"
+description: |
+  The walk interval the [MUTCD pedestrian signal
+  timing](../model/mutcd-pedestrian-signal-timing.yml) allows where pedestrian volumes are low:
+  "as low as 4 seconds". [verified] Source: [FHWA Signal Timing
+  Manual](../../catalog/fhwa-hop-08-024-signal-timing-manual.md) pp. 5-14 to 5-15, reporting the
+  MUTCD; its Table 5-8 gives 4 s for negligible volume. [verified]
+properties:
+  symbol: "walk_low"
+  parameter_set: "MUTCD 11th edition"
+  value: 4
+  unit: s
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../model/mutcd-pedestrian-signal-timing.yml
+    relationship: parameter-of
+  - target: ../../catalog/fhwa-hop-08-024-signal-timing-manual.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

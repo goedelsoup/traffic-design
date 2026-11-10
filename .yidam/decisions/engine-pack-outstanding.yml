@@ -1,0 +1,92 @@
+id: engine-pack-outstanding
+summary: The engine pack exports HCM 2000 lane-group capacity with Exhibit 16-7's factors, Appendix B's 0.90 target and two sneakers a cycle; Webster's 2 s start-up and 4 s per-phase lost time; MUTCD pedestrian timing's 7 s and 4 s walks and 2 s buffer; the gap-acceptance delay with its queue factors; Treiber and Kesting's city column as an IDM set; and the 60 m free-start rule beside the Lankershim set. The rest of city-engine's 27 defaults are answered by what the corpus holds, by a unit the schema lacks, or as [open]
+context: |
+  city-engine sent a list of 27 places where it still runs on its own gameplay defaults, read
+  against the pack at d51c46fb, and asked for each whether the corpus holds a value or a model
+  it would export. The engine's own figures are evidence about the engine, not about streets
+  or people, and none is used below as evidence for a claim. Three sources were re-read for
+  it on 2026-11-10: HCM 2000 Chapter 16 for saturation flow, green allocation, lost time and
+  sneakers; the FHWA Signal Timing Manual §3.3 for lost time; and Treiber and Kesting's errata
+  for the whole updated Table 11.2. Chapter 10 of the HCM, where Chapter 16 sends the reader
+  for defaults, and Chapter 18, which holds pedestrian delay, were not read.
+decision: |
+  **Exported now.**
+  - model/hcm-2000-lane-group-capacity, macro, with 18 parameter nodes in its set `hcm-2000`.
+    It covers items 3 and 4: c = s·g/C, the base headway 1.8947 s, Exhibit 16-7's constants,
+    and green by equal degree of saturation at X_i 0.90. It covers item 7 with two sneakers a
+    cycle, unit veh, which the step now maps. E_T (pc/HV) and the parking intercept (lanes)
+    stay out for their units.
+  - Two parameter nodes on model/webster-optimum-cycle-length, start-up lost time l1 = 2 s and
+    total lost time 4 s per phase, both standard and both from the FHWA manual. This is item 2.
+  - model/mutcd-pedestrian-signal-timing, macro, set `mutcd-11th-edition`, for item 11. It has
+    a walk of at least 7 s, a low-volume walk of 4 s and a buffer of at least 2 s. The
+    clearance speed of 3.5 ft/s stays out until the schema carries ft/s.
+  - model/gap-acceptance-queue-delay, for item 5, with queue factor C = 1 (M/M/1) and 0.5
+    (M/D/1) as its two sets. The critical gap and follow-up time are site inputs; the exported
+    Fambro sets carry 4.5 s and 2.5/2.6 s.
+  - An IDM set `treiber-kesting-2013-city-cars`, curated from the IDM node's prose, for item
+    17: v0 54 km/h, T 1.0 s, s0 2 m, δ 4, a 1.5 m/s², b 2.0 m/s². s1 = 0 and the 5 m length
+    are carried from Table I, since Table 11.2 gives neither.
+  - `free_start_clear_distance` of 60 m in the `lankershim-2005-pooled-fit` set, for item 19.
+    It is the finding's rule for a free event, a selection threshold of the analysis and not
+    a look-ahead fitted to drivers.
+
+  **Answered from what is held, with nothing new to export.**
+  - 1 (cell transmission): no CTM node and no source read. The engine's meso layer stays its own.
+  - 2 (extension of green, deceleration lost time): HCM 2000 writes t_L = l1 + Y − e and
+    prints no default for e. The FHWA manual names yellow extension and clearance lost time
+    with no value for either. Deceleration lost time is not a term in either source.
+  - 3 (design-hour flows): the HCM analyses the peak 15-min flow rate, T = 0.25 h, already in
+    the control-delay set. No design-hour factor is held.
+  - 6 (gaps in a just-released opposing queue): the exported Fambro model gives turners
+    nothing until the longest opposing queue has cleared. The gap-acceptance node says its
+    forms are not shown to hold within a permissive green, [open] there.
+  - 7 (yellow use): neither the HCM nor Fambro says how much of the yellow sneakers use.
+    Fambro's floor of 1.6 turns a cycle is already exported.
+  - 8 to 10 (turns across crosswalks): unchanged from the pedestrian-bicycle adjustment.
+    FHWA's occupancy profile was not reported. The corpus reads it as falling linearly from
+    1.5 to 0.5 times the mean [inference], and whether that is the measured shape is [open].
+    Where drivers wait, how long a turner is held, and what happens behind it are [open]. The
+    only yielding rates at signals are Tel Aviv's, 73–89% of cycles before a leading interval
+    and 96–99% after.
+  - 12 (Sp and pedestrian delay): Sp 4 ft/s is held and stays out for its unit. HCM
+    pedestrian delay is in Chapter 18, not read.
+  - 16 (turning speed): the fastest-path speed-radius model is held in mph with R in ft and
+    stays out for its unit.
+  - 18 (heavy vehicles in the city): Table 11.2's only truck column is for freeways, with T
+    "of the order of 2 s" in any scenario. No length is given and no city truck set is
+    exported. The HCM's E_T of 2.0 pc/HV is held for capacity.
+  - 20, 21 (walkers): unchanged. The 1995 social force source gives fluctuations no size, no
+    bound on the push, and walls only as a potential. The power law's k of 1.5 is in
+    arbitrary units and stays out; τ0 = 3 s is exported. No relaxation time or push cap
+    beyond those is held.
+  - 25 (share over the limit): the corpus holds the 85th percentile against the posted limit
+    across 78 US tangent sites, in mph, and the effect of cuts in the limit. It holds no
+    distribution of drivers' speeds about the limit.
+  - 13, 14, 15, 22, 23, 24, 26, 27: not held, or held as [open], and so not exported.
+    - 13: whether drivers' stop-or-go choices follow the GHM model's x_0 and x_c is [open].
+      NCHRP 731's set describes only drivers who stopped.
+    - 14: MOBIL's p is swept, with no value. No v_crit, keep-right rule or lane-change
+      duration is stated.
+    - 15: route lane changes, let-in, fall-in and give-way braking are not held.
+    - 22: pedestrian volumes, compliance rates and route choice are not held as model
+      parameters.
+    - 23: no PET threshold is held.
+    - 24: no bottleneck condition is held beyond Seyfried's flows.
+    - 26: protected-only phasing is not held.
+    - 27: the source states no floor on s*.
+  The engine is asked to add ft/s, mph and passenger-car units to its schema, so that the
+  clearance walking speed, Sp, the fastest-path model and E_T can follow.
+rationale: |
+  Each value exported is one a source states, at the standing the corpus gives it.
+  - HCM and MUTCD values are `standard`: a manual's default. Appendix B says its allocation is
+    no standard, so the 0.90 is exported with that sentence beside it.
+  - Units are the sources'. A per-hour constant stated with a per-second divisor, such as the
+    18 s of a parking maneuver, is exported in seconds as stated. Lanes and pc/HV are not
+    restated as dimensionless, since that would decide a unit the source left to the reader.
+  - The 60 m is exported because the engine runs a matching threshold and asked for it. It is
+    labelled as the analysis's selection rule, so the engine does not read it as a property
+    of drivers.
+  - The city IDM set is the authors' typical values, not a fit. It sits beside the Lankershim
+    fit, which is one street's peak, and neither is offered as the city.
+  - Nothing [open] is exported, and nothing is fitted to the engine's runs.

@@ -1,0 +1,20 @@
+class: parameter
+label: "HCM 2000 lane-group capacity: floor on the right-turn factor"
+description: |
+  The floor on the right-turn factor of the [HCM 2000 lane-group
+  capacity](../model/hcm-2000-lane-group-capacity.yml): f_RT ≥ 0.050. [verified] Source: [HCM
+  2000 Chapter 16](../../catalog/hcm-2000-chapter-16-signalized-intersections.md) Exhibit 16-7.
+properties:
+  symbol: "0.050"
+  value: 0.05
+  unit: dimensionless
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../model/hcm-2000-lane-group-capacity.yml
+    relationship: parameter-of
+  - target: ../../catalog/hcm-2000-chapter-16-signalized-intersections.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

@@ -1,0 +1,23 @@
+class: parameter
+label: "MUTCD walking speed for the pedestrian clearance time"
+description: |
+  The walking speed the [MUTCD pedestrian signal
+  timing](../model/mutcd-pedestrian-signal-timing.yml) times the pedestrian clearance from: 3.5
+  ft/s, from the curb at the end of WALK to the far side. [verified] Source: [MUTCD 11th
+  edition](../../catalog/mutcd-11th-2023.md) §4I.06 ¶07. It is about 1.07 m/s; the source states
+  ft/s. [inference]
+properties:
+  symbol: "v_p"
+  parameter_set: "MUTCD 11th edition"
+  value: 3.5
+  unit: ft/s
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../model/mutcd-pedestrian-signal-timing.yml
+    relationship: parameter-of
+  - target: ../../catalog/mutcd-11th-2023.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

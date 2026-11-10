@@ -1,0 +1,22 @@
+class: parameter
+label: "HCM 2000 lane-group capacity: passenger car equivalent of a heavy vehicle"
+description: |
+  The passenger car equivalent of a heavy vehicle in the [HCM 2000 lane-group
+  capacity](../model/hcm-2000-lane-group-capacity.yml): "E_T = 2.0 pc/HV", in f_HV = 100/[100 +
+  %HV(E_T − 1)]. [verified] Source: [HCM 2000 Chapter
+  16](../../catalog/hcm-2000-chapter-16-signalized-intersections.md) Exhibit 16-7. Heavy
+  vehicles are "those with more than four tires touching the pavement". [verified]
+properties:
+  symbol: "E_T"
+  value: 2.0
+  unit: pc/HV
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../model/hcm-2000-lane-group-capacity.yml
+    relationship: parameter-of
+  - target: ../../catalog/hcm-2000-chapter-16-signalized-intersections.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

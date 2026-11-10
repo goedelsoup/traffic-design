@@ -1,0 +1,23 @@
+class: parameter
+label: "HCM 2000 lane-group capacity: left turns that clear at the end of a permitted phase"
+description: |
+  The left turns per cycle the [HCM 2000 lane-group
+  capacity](../model/hcm-2000-lane-group-capacity.yml) lets discharge at the end of a permitted
+  phase: "An implicit default of two per cycle". [verified] Source: [HCM 2000 Chapter
+  16](../../catalog/hcm-2000-chapter-16-signalized-intersections.md) p. 16-102. Its worksheet's
+  sneaker capacity is 7200/C, two vehicles a cycle. [inference] It does not say how much of the
+  yellow they use. [verified]
+properties:
+  symbol: "sneakers"
+  value: 2
+  unit: veh
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../model/hcm-2000-lane-group-capacity.yml
+    relationship: parameter-of
+  - target: ../../catalog/hcm-2000-chapter-16-signalized-intersections.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

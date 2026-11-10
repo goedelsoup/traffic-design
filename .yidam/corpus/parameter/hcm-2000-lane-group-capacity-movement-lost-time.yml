@@ -1,0 +1,23 @@
+class: parameter
+label: "HCM 2000 lane-group capacity: lost time per movement in the worked examples"
+description: |
+  The lost time per movement in the worked examples of the [HCM 2000 lane-group
+  capacity](../model/hcm-2000-lane-group-capacity.yml): "Movement lost time = 4 s", with l1 and
+  e left blank. [verified] Source: [HCM 2000 Chapter
+  16](../../catalog/hcm-2000-chapter-16-signalized-intersections.md) example problems. The
+  chapter sends the reader to Chapter 10, not read, for defaults, and prints none for l1 or e.
+  [verified]
+properties:
+  symbol: "t_L"
+  value: 4
+  unit: s
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../model/hcm-2000-lane-group-capacity.yml
+    relationship: parameter-of
+  - target: ../../catalog/hcm-2000-chapter-16-signalized-intersections.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

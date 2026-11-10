@@ -1,0 +1,22 @@
+class: parameter
+label: "HCM 2000 lane-group capacity: headway at the base saturation flow"
+description: |
+  The headway at the base saturation flow of the [HCM 2000 lane-group
+  capacity](../model/hcm-2000-lane-group-capacity.yml): 1.8947 s per passenger car, 3,600/1,900.
+  [inference] The base rate is "usually 1,900 passenger cars per hour per lane". [verified]
+  Source: [HCM 2000 Chapter 16](../../catalog/hcm-2000-chapter-16-signalized-intersections.md)
+  p. 16-10. It is adjusted by the chapter's factors before use. [verified]
+properties:
+  symbol: "h_s"
+  value: 1.8947
+  unit: s
+  distribution: point
+  basis: derived
+  standing: inference
+links:
+  - target: ../model/hcm-2000-lane-group-capacity.yml
+    relationship: parameter-of
+  - target: ../../catalog/hcm-2000-chapter-16-signalized-intersections.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

@@ -1,0 +1,23 @@
+class: parameter
+label: "MUTCD buffer interval"
+description: |
+  The steady don't-walk the [MUTCD pedestrian signal
+  timing](../model/mutcd-pedestrian-signal-timing.yml) shows before conflicting traffic is
+  released: "at least 2 seconds". [verified] Source: [MUTCD 11th
+  edition](../../catalog/mutcd-11th-2023.md) §4I.06. The change interval plus the buffer must be
+  no shorter than the calculated clearance time. [verified]
+properties:
+  symbol: "buffer"
+  parameter_set: "MUTCD 11th edition"
+  value: 2
+  unit: s
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../model/mutcd-pedestrian-signal-timing.yml
+    relationship: parameter-of
+  - target: ../../catalog/mutcd-11th-2023.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

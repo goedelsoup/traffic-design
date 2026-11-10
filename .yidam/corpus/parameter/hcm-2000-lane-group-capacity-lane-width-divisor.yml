@@ -1,0 +1,21 @@
+class: parameter
+label: "HCM 2000 lane-group capacity: lane-width divisor"
+description: |
+  The divisor of the lane-width factor of the [HCM 2000 lane-group
+  capacity](../model/hcm-2000-lane-group-capacity.yml): 30 ft, in f_w = 1 + (W − 12)/30, so each
+  foot of width away from 12 ft moves saturation flow by a thirtieth. [verified] Source: [HCM
+  2000 Chapter 16](../../catalog/hcm-2000-chapter-16-signalized-intersections.md) Exhibit 16-7.
+properties:
+  symbol: "30"
+  value: 30
+  unit: ft
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../model/hcm-2000-lane-group-capacity.yml
+    relationship: parameter-of
+  - target: ../../catalog/hcm-2000-chapter-16-signalized-intersections.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
