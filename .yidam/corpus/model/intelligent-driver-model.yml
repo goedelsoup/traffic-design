@@ -63,6 +63,13 @@ description: |
   by 0.73 between two starts at the same error, and a, b or v0 hit a bound in over a quarter of segment fits.
   [verified] The authors' textbook takes a 1.5 and b 2.0 m/s² as typical in cities. [verified]
   Source: [the errata](../../catalog/treiber-kesting-2017-traffic-flow-dynamics-errata.md).
+  The errata's updated Table 11.2 has a column for cars in city traffic:
+  v0 54 km/h, T 1.0 s, s0 2 m, δ 4, a 1.5 m/s² and b 2.0 m/s², valid "for cars, only". [verified]
+  It gives no vehicle length and no s1, and says what data the values rest on nowhere. [verified]
+  Its one truck column is for freeways, v0 80 km/h, T 1.8 s, s0 3 m, a 0.5 and b 1.0 m/s², and
+  "In any scenario, the time-gap parameter of trucks is of the order of 2 s". [verified] Source:
+  the errata, re-read 2026-11-10. So the corpus holds no set for trucks on city streets, and
+  the city column's T of 1.0 s sits at the low end of the 1.0–1.4 s read above. [inference]
   So v0 belongs to the street's speed limit, not to a fit. [inference] Fitted where they show,
   over Lankershim's 827 starts from standstill and 844 stops behind a standing car, the error
   is least at a = 3 and b = 1.5 m/s², and within 1% of it for a of 2.5–4 and b of 1–2. a below
