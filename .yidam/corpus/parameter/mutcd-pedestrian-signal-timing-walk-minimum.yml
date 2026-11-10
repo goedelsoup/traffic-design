@@ -1,0 +1,26 @@
+class: parameter
+label: "MUTCD minimum walk interval"
+description: |
+  The minimum walk interval of the [MUTCD pedestrian signal
+  timing](../model/mutcd-pedestrian-signal-timing.yml): at least 7 s. [verified] Source: [MUTCD
+  11th edition](../../catalog/mutcd-11th-2023.md) §4I.06 ¶11. FHWA's Table 5-8 gives 7 s for
+  typical volume and a shorter cycle, and 10 to 15 s in high pedestrian volume areas. [verified]
+  Source: [FHWA Signal Timing Manual](../../catalog/fhwa-hop-08-024-signal-timing-manual.md) p.
+  5-15.
+properties:
+  symbol: "walk_min"
+  parameter_set: "MUTCD 11th edition"
+  value: 7
+  unit: s
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../model/mutcd-pedestrian-signal-timing.yml
+    relationship: parameter-of
+  - target: ../../catalog/mutcd-11th-2023.md
+    relationship: cites
+  - target: ../../catalog/fhwa-hop-08-024-signal-timing-manual.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
