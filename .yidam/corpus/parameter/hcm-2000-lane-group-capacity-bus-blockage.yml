@@ -1,0 +1,22 @@
+class: parameter
+label: "HCM 2000 lane-group capacity: blockage per stopping bus"
+description: |
+  The time each bus stopping within 250 ft of the stop line blocks the lane in the [HCM 2000
+  lane-group capacity](../model/hcm-2000-lane-group-capacity.yml): "an average blockage time of
+  14.4 s during a green indication", in f_bb = (N − 14.4N_B/3600)/N for 0 to 250 buses an hour.
+  [verified] Source: [HCM 2000 Chapter
+  16](../../catalog/hcm-2000-chapter-16-signalized-intersections.md) Exhibit 16-7.
+properties:
+  symbol: "14.4"
+  value: 14.4
+  unit: s
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../model/hcm-2000-lane-group-capacity.yml
+    relationship: parameter-of
+  - target: ../../catalog/hcm-2000-chapter-16-signalized-intersections.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

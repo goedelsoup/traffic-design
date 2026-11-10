@@ -1,0 +1,66 @@
+class: model
+label: HCM 2000 lane-group capacity at a signal, from base saturation flow, its adjustment factors and the share of green
+description: |
+  The capacity of a lane group at a signal as its saturation flow times the share of the cycle
+  it has green, c = s·g/C, with the saturation flow built from a base rate per lane and a set
+  of multiplicative factors for lane width, heavy vehicles, grade, parking, buses, area type,
+  lane utilization, turns and pedestrians and bicycles. [verified] Source:
+  [HCM 2000 Chapter 16](../../catalog/hcm-2000-chapter-16-signalized-intersections.md)
+  Eqs. 16-4 and 16-6, Exhibit 16-7. Its X = v/c and its c are the inputs of the
+  [HCM 2000 control delay](hcm-2000-signalized-control-delay.yml). [verified] The pedestrian
+  and bicycle factors f_Rpb and f_Lpb are the
+  [HCM 2000 pedestrian-bicycle turn adjustment](hcm-2000-pedestrian-bicycle-turn-adjustment.yml). [verified]
+  **Green split.** Appendix B allocates green "in proportion to the flow ratio of the critical
+  lane group for each phase", giving each critical lane group the same degree of saturation,
+  0.90 by default. [verified] It presents its strategies "only to assist the analyst in
+  establishing an initial signal design for study and do not represent established standards
+  or guidelines". [verified] Source: pp. 16-98–16-101. So the split is a starting design, not
+  how signals are timed in practice. [inference]
+  **Lost time.** Effective green is G + Y − t_L, with t_L = l1 + Y − e per movement. [verified]
+  The chapter prints no default for the start-up lost time l1 or the extension of green e,
+  sending the reader to Chapter 10, not read; its examples take 4 s a movement. [verified]
+  The [Webster optimum cycle length](webster-optimum-cycle-length.yml) carries the FHWA
+  manual's 2 s of start-up lost time and the HCM's 4 s a phase. [verified]
+  **Permitted left turns.** A minimum capacity from sneakers "must be imposed as a practical
+  matter for all permitted left-turning movements", by "An implicit default of two per cycle".
+  [verified] Source: pp. 16-32, 16-102. That floor is the HCM's; the
+  [Fambro permitted left-turn model](fambro-1977-permitted-left-turn-capacity.yml) has its
+  own. [inference] Neither says how much of the yellow the sneakers take. [verified]
+  **Bounds.** "Field-measured values of saturation flow rate will produce more accurate results
+  than the estimation procedure described here." [verified] Source: p. 16-9. The factors are
+  multiplied as if independent; the chapter gives no data for that in the sections read.
+  [inference] Chapter 10's default values were not read, so where a factor's input, such as
+  a lane width or the share of heavy vehicles, takes a default is [open].
+properties:
+  model_family: analytical-procedure
+  formulation: |
+    c = s·g/C, the capacity of a lane group (veh/h), from its saturation flow s (veh/h), effective green g and cycle C (s). [verified]
+    s = s_o·N·f_w·f_HV·f_g·f_p·f_bb·f_a·f_LU·f_LT·f_RT·f_Lpb·f_Rpb, s_o usually 1,900 pc/h/ln, N lanes. [verified]
+    f_w = 1 + (W − 12)/30, W ≥ 8.0 ft; f_HV = 100/[100 + %HV(E_T − 1)], E_T = 2.0; f_g = 1 − %G/200. [verified]
+    f_p = (N − 0.1 − 18·N_m/3600)/N; f_bb = (N − 14.4·N_B/3600)/N; f_a 0.900 in a CBD, 1.000 elsewhere. [verified]
+    f_LT 0.95 exclusive, 1/(1.0 + 0.05·P_LT) shared, under protected phasing; f_RT 0.85 exclusive, 1.0 − 0.15·P_RT shared, 1.0 − 0.135·P_RT single lane, f_RT ≥ 0.050. [verified]
+    X_c = Σ(v/s)_ci·C/(C − L); green by equal degree of saturation, g_i = (v/s)_i·C/X_i, X_i 0.90 by default; C = L·X_c/(X_c − Σ(v/s)_ci). [verified]
+    All from HCM 2000 Chapter 16, Eqs. 16-4, 16-6, 16-8, Exhibit 16-7 and Appendix B. [verified]
+links:
+  - target: ../flow-phenomenon/signal-queue-discharge.yml
+    relationship: related-to
+  - target: ../performance-measure/volume-to-capacity-ratio.yml
+    relationship: predicts
+    claim_tag: verified
+  - target: ../performance-measure/permitted-left-turn-capacity.yml
+    relationship: predicts
+    claim_tag: inference
+  - target: hcm-2000-signalized-control-delay.yml
+    relationship: related-to
+  - target: hcm-2000-pedestrian-bicycle-turn-adjustment.yml
+    relationship: related-to
+  - target: webster-optimum-cycle-length.yml
+    relationship: related-to
+  - target: fambro-1977-permitted-left-turn-capacity.yml
+    relationship: related-to
+  - target: ../control-scheme/fixed-time-signal-control.yml
+    relationship: related-to
+  - target: ../../catalog/hcm-2000-chapter-16-signalized-intersections.md
+    relationship: cites
+  - target: ../model.ont.yml
+    relationship: instance-of

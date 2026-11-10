@@ -1,0 +1,23 @@
+class: parameter
+label: "HCM 2000 lane-group capacity: left-turn factor for an exclusive lane under protected phasing"
+description: |
+  The left-turn factor of the [HCM 2000 lane-group
+  capacity](../model/hcm-2000-lane-group-capacity.yml) for an exclusive lane under protected
+  phasing: 0.95. [verified] Source: [HCM 2000 Chapter
+  16](../../catalog/hcm-2000-chapter-16-signalized-intersections.md) Exhibit 16-7. Permitted
+  left turns take their factor from the chapter's supplemental worksheets, not from this value.
+  [verified]
+properties:
+  symbol: "f_LT"
+  value: 0.95
+  unit: dimensionless
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../model/hcm-2000-lane-group-capacity.yml
+    relationship: parameter-of
+  - target: ../../catalog/hcm-2000-chapter-16-signalized-intersections.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

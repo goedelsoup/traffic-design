@@ -1,0 +1,22 @@
+class: parameter
+label: "HCM 2000 lane-group capacity: reference lane width"
+description: |
+  The lane width at which the lane-width factor of the [HCM 2000 lane-group
+  capacity](../model/hcm-2000-lane-group-capacity.yml) is 1: 12 ft, in f_w = 1 + (W − 12)/30.
+  [verified] Source: [HCM 2000 Chapter
+  16](../../catalog/hcm-2000-chapter-16-signalized-intersections.md) Exhibit 16-7. W is "In no
+  case" taken below 8.0 ft. [verified]
+properties:
+  symbol: "12"
+  value: 12
+  unit: ft
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../model/hcm-2000-lane-group-capacity.yml
+    relationship: parameter-of
+  - target: ../../catalog/hcm-2000-chapter-16-signalized-intersections.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

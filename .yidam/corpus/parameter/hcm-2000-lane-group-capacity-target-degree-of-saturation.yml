@@ -1,0 +1,23 @@
+class: parameter
+label: "HCM 2000 lane-group capacity: target degree of saturation for allocating green"
+description: |
+  The degree of saturation each critical lane group is given when green is allocated in
+  proportion to flow ratios in the [HCM 2000 lane-group
+  capacity](../model/hcm-2000-lane-group-capacity.yml): "default value suggested is 0.90".
+  [verified] Source: [HCM 2000 Chapter
+  16](../../catalog/hcm-2000-chapter-16-signalized-intersections.md) Appendix B, Eq. B16-4. The
+  appendix's strategies "do not represent established standards or guidelines". [verified]
+properties:
+  symbol: "X_i"
+  value: 0.9
+  unit: dimensionless
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../model/hcm-2000-lane-group-capacity.yml
+    relationship: parameter-of
+  - target: ../../catalog/hcm-2000-chapter-16-signalized-intersections.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

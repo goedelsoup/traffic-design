@@ -1,0 +1,23 @@
+class: parameter
+label: "HCM 2000 lane-group capacity: parking lane intercept"
+description: |
+  The constant 0.1 of the parking factor of the [HCM 2000 lane-group
+  capacity](../model/hcm-2000-lane-group-capacity.yml), f_p = (N − 0.1 − 18N_m/3600)/N, N the
+  lanes in the group; it applies when a parking lane adjoins the group, and f_p = 1.000 when
+  there is none. [verified] Source: [HCM 2000 Chapter
+  16](../../catalog/hcm-2000-chapter-16-signalized-intersections.md) Exhibit 16-7. The chapter
+  gives it no unit; with N in lanes it is a tenth of a lane. [inference]
+properties:
+  symbol: "0.1"
+  value: 0.1
+  unit: lanes
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../model/hcm-2000-lane-group-capacity.yml
+    relationship: parameter-of
+  - target: ../../catalog/hcm-2000-chapter-16-signalized-intersections.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
