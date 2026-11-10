@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "traffic-design",
-  "corpus_commit": "522c0fa6f9af2dd35a1139fb9e4a0f19d5063ec7",
+  "corpus_commit": "14f6ff14dd11e498b35151fff8b01f0ad7653b96",
   "produced_by": {
     "kind": "capability",
     "name": "traffic-design/.yidam/capabilities/engine-pack.py",
@@ -692,6 +692,18 @@
                 "node": "parameter/hcm-2000-lane-group-capacity-right-turn-single-coefficient.yml",
                 "span": "value: 0.135",
                 "tier_span": "f_RT = 1.0 − 0.135P_RT. [verified]"
+              }
+            },
+            {
+              "name": "sneakers_per_cycle",
+              "symbol": "sneakers",
+              "value": 2,
+              "unit": "veh",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-2000-lane-group-capacity-sneakers-per-cycle.yml",
+                "span": "value: 2",
+                "tier_span": "phase: \"An implicit default of two per cycle\". [verified]"
               }
             },
             {
@@ -1820,6 +1832,18 @@
               }
             },
             {
+              "name": "free_start_clear_distance",
+              "value": 60,
+              "unit": "m",
+              "tier": "verified",
+              "source": {
+                "node": "finding/idm-red-light-start-stop.yml",
+                "span": "8 m/s and a stop from 8 m/s to standstill. One is free when no vehicle is within 60 m ahead",
+                "tier_span": "are 240 free starts and 1,341 led, and 163 free stops and 1,541 led. [verified]",
+                "note": "The finding's rule for a free event: a start or stop counts as free when no vehicle is within 60 m ahead throughout it. A selection threshold chosen for the analysis, not a look-ahead fitted to drivers; free_start_max_acceleration was fitted to the starts it selects."
+              }
+            },
+            {
               "name": "comfortable_deceleration",
               "symbol": "b",
               "value": 1.086,
@@ -1903,6 +1927,112 @@
                 "span": "- δ = 4; s0 = 2 m; s1 = 0; vehicle length 5 m.",
                 "tier_span": "Table I values [verified]:",
                 "note": "Carried from Table I for the engine's uniform cars. The fit used each leader's recorded length, which enters s0 directly."
+              }
+            }
+          ]
+        },
+        {
+          "id": "treiber-kesting-2013-city-cars",
+          "label": "Treiber and Kesting's typical IDM values for cars in city traffic, Table 11.2 as corrected in their errata",
+          "context": "The textbook authors' typical values for cars in city traffic, not a fit: neither the book's errata nor their simulator page says what data the values rest on. Valid for cars only; the table's one truck column is for freeways, so no truck set for city streets is held. Its T of 1.0 s sits at the low end of the 1.0–1.4 s the IDM node reads from published city fits [inference]. Beside lankershim-2005-pooled-fit, which is one arterial's morning peak; neither is offered as the city.",
+          "parameters": [
+            {
+              "name": "v0",
+              "symbol": "v0",
+              "value": 54,
+              "unit": "km/h",
+              "tier": "verified",
+              "source": {
+                "node": "model/intelligent-driver-model.yml",
+                "span": "v0 54 km/h, T 1.0 s, s0 2 m, δ 4, a 1.5 m/s² and b 2.0 m/s²",
+                "tier_span": "v0 54 km/h, T 1.0 s, s0 2 m, δ 4, a 1.5 m/s² and b 2.0 m/s², valid \"for cars, only\". [verified]"
+              }
+            },
+            {
+              "name": "time_headway",
+              "symbol": "T",
+              "value": 1.0,
+              "unit": "s",
+              "tier": "verified",
+              "source": {
+                "node": "model/intelligent-driver-model.yml",
+                "span": "v0 54 km/h, T 1.0 s, s0 2 m, δ 4, a 1.5 m/s² and b 2.0 m/s²",
+                "tier_span": "v0 54 km/h, T 1.0 s, s0 2 m, δ 4, a 1.5 m/s² and b 2.0 m/s², valid \"for cars, only\". [verified]"
+              }
+            },
+            {
+              "name": "max_acceleration",
+              "symbol": "a",
+              "value": 1.5,
+              "unit": "m/s^2",
+              "tier": "verified",
+              "source": {
+                "node": "model/intelligent-driver-model.yml",
+                "span": "v0 54 km/h, T 1.0 s, s0 2 m, δ 4, a 1.5 m/s² and b 2.0 m/s²",
+                "tier_span": "v0 54 km/h, T 1.0 s, s0 2 m, δ 4, a 1.5 m/s² and b 2.0 m/s², valid \"for cars, only\". [verified]",
+                "note": "The errata's correction: 1.5, not the printed 1.0."
+              }
+            },
+            {
+              "name": "comfortable_deceleration",
+              "symbol": "b",
+              "value": 2.0,
+              "unit": "m/s^2",
+              "tier": "verified",
+              "source": {
+                "node": "model/intelligent-driver-model.yml",
+                "span": "v0 54 km/h, T 1.0 s, s0 2 m, δ 4, a 1.5 m/s² and b 2.0 m/s²",
+                "tier_span": "v0 54 km/h, T 1.0 s, s0 2 m, δ 4, a 1.5 m/s² and b 2.0 m/s², valid \"for cars, only\". [verified]"
+              }
+            },
+            {
+              "name": "acceleration_exponent",
+              "symbol": "δ",
+              "value": 4,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "model/intelligent-driver-model.yml",
+                "span": "v0 54 km/h, T 1.0 s, s0 2 m, δ 4, a 1.5 m/s² and b 2.0 m/s²",
+                "tier_span": "v0 54 km/h, T 1.0 s, s0 2 m, δ 4, a 1.5 m/s² and b 2.0 m/s², valid \"for cars, only\". [verified]"
+              }
+            },
+            {
+              "name": "jam_distance",
+              "symbol": "s0",
+              "value": 2,
+              "unit": "m",
+              "tier": "verified",
+              "source": {
+                "node": "model/intelligent-driver-model.yml",
+                "span": "v0 54 km/h, T 1.0 s, s0 2 m, δ 4, a 1.5 m/s² and b 2.0 m/s²",
+                "tier_span": "v0 54 km/h, T 1.0 s, s0 2 m, δ 4, a 1.5 m/s² and b 2.0 m/s², valid \"for cars, only\". [verified]"
+              }
+            },
+            {
+              "name": "jam_distance_sqrt_term",
+              "symbol": "s1",
+              "value": 0,
+              "unit": "m",
+              "tier": "verified",
+              "source": {
+                "node": "model/intelligent-driver-model.yml",
+                "span": "- δ = 4; s0 = 2 m; s1 = 0; vehicle length 5 m.",
+                "tier_span": "Table I values [verified]:",
+                "note": "Carried from Table I: Table 11.2 gives no s1."
+              }
+            },
+            {
+              "name": "vehicle_length",
+              "symbol": "l",
+              "value": 5.0,
+              "unit": "m",
+              "tier": "verified",
+              "source": {
+                "node": "model/intelligent-driver-model.yml",
+                "span": "- δ = 4; s0 = 2 m; s1 = 0; vehicle length 5 m.",
+                "tier_span": "Table I values [verified]:",
+                "note": "Carried from Table I for the engine's uniform cars: Table 11.2 gives no vehicle length."
               }
             }
           ]

@@ -1,10 +1,10 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: 522c0fa6f9af2dd35a1139fb9e4a0f19d5063ec7
+input_commit: 14f6ff14dd11e498b35151fff8b01f0ad7653b96
 exported:
   models: 25
-  parameter_sets: 41
-  parameters: 184
+  parameter_sets: 42
+  parameters: 194
   scenarios: 15
   fixtures: 27
   effects: 1
@@ -34,7 +34,7 @@ models:
   - model: model/hcm-pedestrian-critical-gap.yml
     sets: [nchrp-562]
   - model: model/intelligent-driver-model.yml
-    sets: [table-i, sugiyama-ring-refit, lankershim-2005-pooled-fit]
+    sets: [table-i, sugiyama-ring-refit, lankershim-2005-pooled-fit, treiber-kesting-2013-city-cars]
   - model: model/intend-wait-cross-pedestrian-model.yml
     sets: [rasouli-kotseruba-2022]
   - model: model/mobil-lane-changing.yml
@@ -89,8 +89,6 @@ omitted_parameters:
     reason: "unit 'pc/HV' has no engine unit"
   - node: parameter/hcm-2000-lane-group-capacity-parking-lane-intercept.yml
     reason: "unit 'lanes' has no engine unit"
-  - node: parameter/hcm-2000-lane-group-capacity-sneakers-per-cycle.yml
-    reason: "unit 'veh' has no engine unit"
   - node: parameter/hcm-2010-roundabout-entry-capacity-b-one-lane.yml
     reason: "unit 'h/pc' has no engine unit"
   - node: parameter/hcm-2010-roundabout-entry-capacity-b-two-lane-left.yml
