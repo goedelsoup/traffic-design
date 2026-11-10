@@ -1,6 +1,6 @@
 ---
 name: "Koonce et al. 2008 — Traffic Signal Timing Manual (FHWA-HOP-08-024)"
-description: "FHWA's 2008 practitioner manual on signal timing; read for its cycle-length section, which gives Webster's optimum cycle formula and the HCM estimate, and for its notes that long cycles raise pedestrian delay and may lower pedestrian compliance."
+description: "FHWA's 2008 practitioner manual on signal timing; read for its cycle-length section, which gives Webster's optimum cycle formula and the HCM estimate, for its lost-time section, which gives a start-up lost time of about 2 s and the HCM's default of 4 s of lost time per phase, and for its notes that long cycles raise pedestrian delay and may lower pedestrian compliance."
 type: report
 obtained: true
 retrieved: 2026-10-01
@@ -42,6 +42,19 @@ Associates, Inc. Bibliographic details are from the technical report documentati
     runs in the change period (PC = PCT − (Y + R)). "The practice of exclusing the change and
     clearance intervals may place pedestrians at risk if a concurrent permissive left turn
     movement is receiving a yellow".
+- **Lost time and capacity** (§3.3, pp.3-5 to 3-7), re-read 2026-11-10 from the same PDF
+  (sha256 675df7af…).
+  - The first vehicles' delay in getting moving "is defined as the start-up lost time or
+    start-up delay and is commonly assumed to be approximately 2 seconds. After approximately
+    the fourth vehicle in the queue, the flow rate tends to stabilize at the maximum flow rate
+    that the conditions will allow".
+  - Vehicles passing during the yellow are "yellow extension"; "The unused portion of the
+    yellow change interval and red clearance interval is called clearance lost time." No value
+    is given for either.
+  - "The HCM defines a default value of 4 seconds per phase for total lost time (the sum of
+    start-up lost time and clearance lost time)." Equation 3-1: g = G + Y + R − (l1 + l2).
+  - Equation 3-2: c = s(g/C). Saturation flow rates "commonly range from 1,500 to 2,000
+    passenger cars per hour per lane", against an ideal "typically assumed to be 1,900".
 - **Skew** (§3, p.3-2): a 61-foot crosswalk "can extend to 76 feet if the intersection is
   skewed to 60 degrees"; "for a pedestrian walking speed of 3.5 ft/s, the clearance interval
   increases from 18 seconds to 22 seconds."
