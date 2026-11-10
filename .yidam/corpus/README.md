@@ -461,13 +461,15 @@ Sorted by: kind, then alphabetically.
 | [gap-acceptance-queue-delay.yml](model/gap-acceptance-queue-delay.yml) | model | Delay to a stream giving way to random priority traffic, from Adams' delay for a lone driver to the time-dependent queue delay near capacity | 6 | 12v / 12i / 1o | 0v / 3i / 0o | 84 |
 | [gazis-herman-maradudin-dilemma-zone.yml](model/gazis-herman-maradudin-dilemma-zone.yml) | model | Gazis–Herman–Maradudin dilemma zone model | 6 | 5v / 5i / 1o | 0v / 1i / 0o | 48 |
 | [generalized-centrifugal-force-model.yml](model/generalized-centrifugal-force-model.yml) | model | Generalized centrifugal force model | 8 | 11v / 3i / 1o | 2v / 3i / 0o | 74 |
+| [hcm-2000-lane-group-capacity.yml](model/hcm-2000-lane-group-capacity.yml) | model | HCM 2000 lane-group capacity at a signal, from base saturation flow, its adjustment factors and the share of green | 10 | 18v / 3i / 1o | 1v / 1i / 0o | 66 |
 | [hcm-2000-pedestrian-bicycle-turn-adjustment.yml](model/hcm-2000-pedestrian-bicycle-turn-adjustment.yml) | model | HCM 2000 pedestrian-bicycle adjustment for permitted turns at a signal | 7 | 17v / 6i / 2o | 3v / 0i / 0o | 79 |
 | [hcm-2000-signalized-control-delay.yml](model/hcm-2000-signalized-control-delay.yml) | model | HCM 2000 control delay at a signalized lane group | 6 | 16v / 11i / 3o | 2v / 0i / 0o | 75 |
 | [hcm-2010-roundabout-entry-capacity.yml](model/hcm-2010-roundabout-entry-capacity.yml) | model | HCM 2010 roundabout entry capacity, delay and queue | 8 | 14v / 8i / 1o | — | 83 |
 | [hcm-pedestrian-critical-gap.yml](model/hcm-pedestrian-critical-gap.yml) | model | HCM pedestrian critical gap at an unsignalized crossing | 5 | 4v / 3i / 0o | 0v / 1i / 0o | 35 |
-| [intelligent-driver-model.yml](model/intelligent-driver-model.yml) | model | Intelligent Driver Model (IDM) | 20 | 38v / 15i / 2o | 0v / 7i / 0o | 197 |
+| [intelligent-driver-model.yml](model/intelligent-driver-model.yml) | model | Intelligent Driver Model (IDM) | 20 | 41v / 16i / 2o | 0v / 7i / 0o | 204 |
 | [intend-wait-cross-pedestrian-model.yml](model/intend-wait-cross-pedestrian-model.yml) | model | Intend-Wait-Cross pedestrian crossing model | 8 | 15v / 5i / 1o | 5v / 1i / 0o | 80 |
 | [mobil-lane-changing.yml](model/mobil-lane-changing.yml) | model | MOBIL lane-changing model | 4 | 15v / 4i / 1o | 1v / 0i / 0o | 62 |
+| [mutcd-pedestrian-signal-timing.yml](model/mutcd-pedestrian-signal-timing.yml) | model | MUTCD pedestrian signal timing, walk then change interval then buffer, timed from crossing distance at a walking speed | 8 | 7v / 2i / 1o | 0v / 2i / 0o | 45 |
 | [nist-tn-1839-stair-exit-flow-correlation.yml](model/nist-tn-1839-stair-exit-flow-correlation.yml) | model | NIST TN 1839 stair exit-flow correlation | 4 | 8v / 2i / 0o | 0v / 1i / 0o | 35 |
 | [optimal-velocity-model.yml](model/optimal-velocity-model.yml) | model | Optimal Velocity Model (OVM) | 8 | 22v / 10i / 1o | — | 80 |
 | [pedestrian-behavioral-heuristics-model.yml](model/pedestrian-behavioral-heuristics-model.yml) | model | Pedestrian behavioural heuristics model | 12 | 21v / 10i / 1o | 5v / 3i / 0o | 110 |
@@ -509,6 +511,8 @@ Sorted by: kind, then alphabetically.
 | [floor-field-cellular-automaton-delta.yml](parameter/floor-field-cellular-automaton-delta.yml) | parameter | Floor-field CA dynamic-field decay δ (Kirchner and Schadschneider 2002) | 3 | 2v / 0i / 0o | — | 25 |
 | [floor-field-cellular-automaton-kd.yml](parameter/floor-field-cellular-automaton-kd.yml) | parameter | Floor-field CA coupling to the dynamic field kD (Kirchner and Schadschneider 2002) | 3 | 1v / 0i / 0o | — | 23 |
 | [floor-field-cellular-automaton-time-step.yml](parameter/floor-field-cellular-automaton-time-step.yml) | parameter | Floor-field CA time step Δt | 3 | 2v / 0i / 0o | — | 21 |
+| [gap-acceptance-queue-delay-queue-factor-md1.yml](parameter/gap-acceptance-queue-delay-queue-factor-md1.yml) | parameter | Gap-acceptance queue delay: queue factor for M/D/1 | 3 | 2v / 0i / 0o | — | 23 |
+| [gap-acceptance-queue-delay-queue-factor-mm1.yml](parameter/gap-acceptance-queue-delay-queue-factor-mm1.yml) | parameter | Gap-acceptance queue delay: queue factor for M/M/1 | 3 | 1v / 0i / 0o | — | 22 |
 | [generalized-centrifugal-force-model-a-min.yml](parameter/generalized-centrifugal-force-model-a-min.yml) | parameter | GCFM length semi-axis at rest a_min | 3 | 1v / 1i / 0o | — | 22 |
 | [generalized-centrifugal-force-model-b-max.yml](parameter/generalized-centrifugal-force-model-b-max.yml) | parameter | GCFM width semi-axis at rest b_max | 3 | 2v / 0i / 0o | — | 21 |
 | [generalized-centrifugal-force-model-b-min.yml](parameter/generalized-centrifugal-force-model-b-min.yml) | parameter | GCFM width semi-axis at free speed b_min | 3 | 2v / 0i / 0o | — | 21 |
@@ -516,6 +520,24 @@ Sorted by: kind, then alphabetically.
 | [generalized-centrifugal-force-model-tau-a.yml](parameter/generalized-centrifugal-force-model-tau-a.yml) | parameter | GCFM length semi-axis growth with speed τ_a | 3 | 1v / 0i / 0o | — | 20 |
 | [generalized-centrifugal-force-model-tau.yml](parameter/generalized-centrifugal-force-model-tau.yml) | parameter | GCFM relaxation time τ | 3 | 1v / 0i / 0o | — | 20 |
 | [generalized-centrifugal-force-model-v0.yml](parameter/generalized-centrifugal-force-model-v0.yml) | parameter | GCFM desired speed v_i0 | 4 | 1v / 0i / 0o | 0v / 1i / 0o | 25 |
+| [hcm-2000-lane-group-capacity-area-type-cbd.yml](parameter/hcm-2000-lane-group-capacity-area-type-cbd.yml) | parameter | HCM 2000 lane-group capacity: area-type factor in a central business district | 3 | 1v / 1i / 0o | — | 22 |
+| [hcm-2000-lane-group-capacity-base-saturation-headway.yml](parameter/hcm-2000-lane-group-capacity-base-saturation-headway.yml) | parameter | HCM 2000 lane-group capacity: headway at the base saturation flow | 3 | 2v / 1i / 0o | — | 22 |
+| [hcm-2000-lane-group-capacity-bus-blockage.yml](parameter/hcm-2000-lane-group-capacity-bus-blockage.yml) | parameter | HCM 2000 lane-group capacity: blockage per stopping bus | 3 | 1v / 0i / 0o | — | 22 |
+| [hcm-2000-lane-group-capacity-grade-divisor.yml](parameter/hcm-2000-lane-group-capacity-grade-divisor.yml) | parameter | HCM 2000 lane-group capacity: grade divisor | 3 | 1v / 0i / 0o | — | 21 |
+| [hcm-2000-lane-group-capacity-heavy-vehicle-equivalent.yml](parameter/hcm-2000-lane-group-capacity-heavy-vehicle-equivalent.yml) | parameter | HCM 2000 lane-group capacity: passenger car equivalent of a heavy vehicle | 3 | 2v / 0i / 0o | — | 22 |
+| [hcm-2000-lane-group-capacity-lane-width-divisor.yml](parameter/hcm-2000-lane-group-capacity-lane-width-divisor.yml) | parameter | HCM 2000 lane-group capacity: lane-width divisor | 3 | 1v / 0i / 0o | — | 21 |
+| [hcm-2000-lane-group-capacity-lane-width-reference.yml](parameter/hcm-2000-lane-group-capacity-lane-width-reference.yml) | parameter | HCM 2000 lane-group capacity: reference lane width | 3 | 2v / 0i / 0o | — | 22 |
+| [hcm-2000-lane-group-capacity-left-turn-exclusive.yml](parameter/hcm-2000-lane-group-capacity-left-turn-exclusive.yml) | parameter | HCM 2000 lane-group capacity: left-turn factor for an exclusive lane under protected phasing | 3 | 2v / 0i / 0o | — | 23 |
+| [hcm-2000-lane-group-capacity-left-turn-shared-coefficient.yml](parameter/hcm-2000-lane-group-capacity-left-turn-shared-coefficient.yml) | parameter | HCM 2000 lane-group capacity: left-turn coefficient for a shared lane under protected phasing | 3 | 1v / 0i / 0o | — | 21 |
+| [hcm-2000-lane-group-capacity-movement-lost-time.yml](parameter/hcm-2000-lane-group-capacity-movement-lost-time.yml) | parameter | HCM 2000 lane-group capacity: lost time per movement in the worked examples | 3 | 2v / 0i / 0o | — | 23 |
+| [hcm-2000-lane-group-capacity-parking-lane-intercept.yml](parameter/hcm-2000-lane-group-capacity-parking-lane-intercept.yml) | parameter | HCM 2000 lane-group capacity: parking lane intercept | 3 | 1v / 1i / 0o | — | 23 |
+| [hcm-2000-lane-group-capacity-parking-maneuver-blockage.yml](parameter/hcm-2000-lane-group-capacity-parking-maneuver-blockage.yml) | parameter | HCM 2000 lane-group capacity: blockage per parking maneuver | 3 | 1v / 0i / 0o | — | 21 |
+| [hcm-2000-lane-group-capacity-right-turn-exclusive.yml](parameter/hcm-2000-lane-group-capacity-right-turn-exclusive.yml) | parameter | HCM 2000 lane-group capacity: right-turn factor for an exclusive lane | 3 | 2v / 0i / 0o | — | 22 |
+| [hcm-2000-lane-group-capacity-right-turn-floor.yml](parameter/hcm-2000-lane-group-capacity-right-turn-floor.yml) | parameter | HCM 2000 lane-group capacity: floor on the right-turn factor | 3 | 1v / 0i / 0o | — | 20 |
+| [hcm-2000-lane-group-capacity-right-turn-shared-coefficient.yml](parameter/hcm-2000-lane-group-capacity-right-turn-shared-coefficient.yml) | parameter | HCM 2000 lane-group capacity: right-turn coefficient for a shared lane | 3 | 1v / 0i / 0o | — | 21 |
+| [hcm-2000-lane-group-capacity-right-turn-single-coefficient.yml](parameter/hcm-2000-lane-group-capacity-right-turn-single-coefficient.yml) | parameter | HCM 2000 lane-group capacity: right-turn coefficient for a single-lane approach | 3 | 1v / 0i / 0o | — | 21 |
+| [hcm-2000-lane-group-capacity-sneakers-per-cycle.yml](parameter/hcm-2000-lane-group-capacity-sneakers-per-cycle.yml) | parameter | HCM 2000 lane-group capacity: left turns that clear at the end of a permitted phase | 3 | 2v / 1i / 0o | — | 23 |
+| [hcm-2000-lane-group-capacity-target-degree-of-saturation.yml](parameter/hcm-2000-lane-group-capacity-target-degree-of-saturation.yml) | parameter | HCM 2000 lane-group capacity: target degree of saturation for allocating green | 3 | 2v / 0i / 0o | — | 23 |
 | [hcm-2000-pedestrian-bicycle-turn-adjustment-bicycle-occupancy-intercept.yml](parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-bicycle-occupancy-intercept.yml) | parameter | HCM 2000 pedestrian-bicycle turn adjustment: bicycle occupancy intercept | 4 | 1v / 0i / 0o | — | 23 |
 | [hcm-2000-pedestrian-bicycle-turn-adjustment-bicycle-occupancy-time.yml](parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-bicycle-occupancy-time.yml) | parameter | HCM 2000 pedestrian-bicycle turn adjustment: bicycle occupancy time per bicycle per hour of green | 4 | 1v / 1i / 0o | — | 25 |
 | [hcm-2000-pedestrian-bicycle-turn-adjustment-floor-left.yml](parameter/hcm-2000-pedestrian-bicycle-turn-adjustment-floor-left.yml) | parameter | HCM 2000 pedestrian-bicycle turn adjustment: lowest left-turn pedestrian-bicycle factor | 4 | 1v / 0i / 0o | — | 23 |
@@ -572,6 +594,10 @@ Sorted by: kind, then alphabetically.
 | [mobil-lane-changing-delta-a-bias.yml](parameter/mobil-lane-changing-delta-a-bias.yml) | parameter | MOBIL keep-right bias Δa_bias | 3 | 2v / 0i / 0o | — | 21 |
 | [mobil-lane-changing-delta-a-th.yml](parameter/mobil-lane-changing-delta-a-th.yml) | parameter | MOBIL changing threshold Δa_th | 3 | 1v / 0i / 0o | — | 20 |
 | [mobil-lane-changing-p.yml](parameter/mobil-lane-changing-p.yml) | parameter | MOBIL politeness factor p | 3 | 2v / 0i / 0o | — | 22 |
+| [mutcd-pedestrian-signal-timing-buffer-interval.yml](parameter/mutcd-pedestrian-signal-timing-buffer-interval.yml) | parameter | MUTCD buffer interval | 3 | 2v / 0i / 0o | — | 23 |
+| [mutcd-pedestrian-signal-timing-clearance-walking-speed.yml](parameter/mutcd-pedestrian-signal-timing-clearance-walking-speed.yml) | parameter | MUTCD walking speed for the pedestrian clearance time | 3 | 1v / 1i / 0o | — | 23 |
+| [mutcd-pedestrian-signal-timing-walk-low-volume.yml](parameter/mutcd-pedestrian-signal-timing-walk-low-volume.yml) | parameter | MUTCD walk interval at low pedestrian volume | 3 | 2v / 0i / 0o | — | 23 |
+| [mutcd-pedestrian-signal-timing-walk-minimum.yml](parameter/mutcd-pedestrian-signal-timing-walk-minimum.yml) | parameter | MUTCD minimum walk interval | 4 | 2v / 0i / 0o | — | 26 |
 | [nist-tn-1839-stair-exit-flow-correlation-exit-time-coefficient.yml](parameter/nist-tn-1839-stair-exit-flow-correlation-exit-time-coefficient.yml) | parameter | NIST TN 1839 exit-time coefficient 2.4 | 3 | 1v / 1i / 0o | — | 22 |
 | [nist-tn-1839-stair-exit-flow-correlation-flow-coefficient.yml](parameter/nist-tn-1839-stair-exit-flow-correlation-flow-coefficient.yml) | parameter | NIST TN 1839 exit-flow coefficient 0.42 | 3 | 2v / 0i / 0o | — | 22 |
 | [optimal-velocity-model-inflection-headway.yml](parameter/optimal-velocity-model-inflection-headway.yml) | parameter | OVM inflection headway x_c | 3 | 2v / 0i / 0o | — | 21 |
@@ -635,6 +661,8 @@ Sorted by: kind, then alphabetically.
 | [time-to-collision-power-law-tau0.yml](parameter/time-to-collision-power-law-tau0.yml) | parameter | TTC power law interaction horizon τ0 | 3 | 2v / 0i / 0o | — | 22 |
 | [webster-optimum-cycle-length-constant.yml](parameter/webster-optimum-cycle-length-constant.yml) | parameter | Webster added constant 5 | 3 | 2v / 0i / 0o | — | 21 |
 | [webster-optimum-cycle-length-lost-time-coefficient.yml](parameter/webster-optimum-cycle-length-lost-time-coefficient.yml) | parameter | Webster lost-time multiplier 1.5 | 3 | 2v / 0i / 0o | — | 21 |
+| [webster-optimum-cycle-length-lost-time-per-phase.yml](parameter/webster-optimum-cycle-length-lost-time-per-phase.yml) | parameter | Webster lost time per phase | 3 | 2v / 0i / 0o | — | 23 |
+| [webster-optimum-cycle-length-start-up-lost-time.yml](parameter/webster-optimum-cycle-length-start-up-lost-time.yml) | parameter | Webster start-up lost time | 3 | 2v / 0i / 0o | — | 22 |
 | [weidmann-speed-density-function-d-max.yml](parameter/weidmann-speed-density-function-d-max.yml) | parameter | Weidmann jam density D_max | 3 | 1v / 0i / 0o | — | 20 |
 | [weidmann-speed-density-function-gamma.yml](parameter/weidmann-speed-density-function-gamma.yml) | parameter | Weidmann shape constant γ | 3 | 1v / 0i / 0o | — | 20 |
 | [weidmann-speed-density-function-v-f.yml](parameter/weidmann-speed-density-function-v-f.yml) | parameter | Weidmann free walking speed v_f | 4 | 1v / 0i / 0o | 0v / 1i / 0o | 23 |
