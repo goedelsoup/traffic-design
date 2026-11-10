@@ -1,0 +1,23 @@
+class: parameter
+label: "Gap-acceptance queue delay: queue factor for M/D/1"
+description: |
+  The queue factor C of the steady-state delay in the [gap-acceptance queue
+  delay](../model/gap-acceptance-queue-delay.yml) for an M/D/1 queue: C = 0.5. [verified]
+  Source: [Troutbeck and Brilon
+  1997](../../catalog/troutbeck-brilon-1997-unsignalized-intersection-theory.md) Eq. 8.48.
+  Neither M/D/1 nor M/M/1 "applies exactly". [verified]
+properties:
+  symbol: "C"
+  parameter_set: "M/D/1"
+  value: 0.5
+  unit: dimensionless
+  distribution: point
+  basis: standard
+  standing: verified
+links:
+  - target: ../model/gap-acceptance-queue-delay.yml
+    relationship: parameter-of
+  - target: ../../catalog/troutbeck-brilon-1997-unsignalized-intersection-theory.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
