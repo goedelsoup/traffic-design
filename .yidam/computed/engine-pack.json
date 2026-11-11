@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "traffic-design",
-  "corpus_commit": "9359308cac36aa4e1f282b3ac993d335edb0cae8",
+  "corpus_commit": "0bd97e7bbd960c2fd257688de43c23005cecd4e8",
   "produced_by": {
     "kind": "capability",
     "name": "traffic-design/.yidam/capabilities/engine-pack.py",
@@ -1479,14 +1479,55 @@
       ],
       "formulation": {
         "node": "model/hcm-pedestrian-critical-gap.yml",
-        "span": "tc = L/Sp + ts, where L is the crossing length (ft), Sp the walking speed (ft/s) and ts",
-        "tier_span": "the start-up and end clearance time (s). [inference]"
+        "span": "tcg = Lx/Sp + tps, the pedestrian critical gap (TCQSM Eq 3-5, from the HCM 2000). [verified]"
       },
       "parameter_sets": [
         {
-          "id": "nchrp-562",
-          "label": "nchrp-562",
+          "id": "elderly-over-20-percent",
+          "label": "elderly over 20 percent (tcrp-100-2003-tcqsm-part-3-quality-of-service)",
           "parameters": [
+            {
+              "name": "walking_speed",
+              "symbol": "Sp",
+              "value": 1.0,
+              "unit": "m/s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-pedestrian-critical-gap-walking-speed-elderly.yml",
+                "span": "value: 1.0",
+                "tier_span": "source states it. [verified]"
+              }
+            },
+            {
+              "name": "start_up_time",
+              "symbol": "ts",
+              "value": 3,
+              "unit": "s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-pedestrian-critical-gap-start-up-time.yml",
+                "span": "value: 3",
+                "tier_span": "crossing](../model/hcm-pedestrian-critical-gap.yml): 3 s. [verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "elderly-20-percent-or-less",
+          "label": "elderly 20 percent or less (tcrp-100-2003-tcqsm-part-3-quality-of-service)",
+          "parameters": [
+            {
+              "name": "walking_speed",
+              "symbol": "Sp",
+              "value": 1.2,
+              "unit": "m/s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hcm-pedestrian-critical-gap-walking-speed-younger.yml",
+                "span": "value: 1.2",
+                "tier_span": "[verified]"
+              }
+            },
             {
               "name": "start_up_time",
               "symbol": "ts",
