@@ -1,0 +1,47 @@
+class: finding
+label: "DfT 2024: share of cars over the limit at free-flow sites, 76% at 20 mph and 43% at 30 mph"
+description: |
+  At DfT's free-flow automatic traffic counter sites in 2024, 76% of cars exceeded the limit on
+  20 mph roads, and 10% exceeded it by more than 10 mph. On 30 mph roads the shares were 43% and
+  4%. [verified] Source:
+  [DfT speed compliance 2024](../../catalog/dft-2025-vehicle-speed-compliance-gb-2024.md),
+  Figures 2 and 13. On 30 mph roads the share fell from 51% in 2018 to 43% in 2024 at the same
+  78 sites. [verified] Source: Table 1.
+  The sites exclude junctions, hills, sharp bends, cameras and traffic calming, so they measure
+  the speed drivers choose when nothing else holds them back. [verified] The 20 mph sites are
+  few, all in England, and on through routes rather than residential streets. DfT warns they
+  "will tend to be unrepresentative of 20 mph roads in general". [verified]
+  So where a 20 mph limit is signed on a through route with nothing built to hold speed, about
+  three cars in four are driven above it. [inference] This is the case of a limit set below the
+  speed drivers would choose, and it is the
+  [signed area-wide limit](../control-scheme/signed-area-wide-low-speed-limit.yml) at its
+  hardest. [inference] On streets that are narrow, calmed or residential, the share will be
+  lower, by an amount these data do not give. [inference]
+  The figures are a cross-section. They say how many drivers keep to the limit, not how far the
+  limit moved them. [inference]
+properties:
+  method: cross-sectional
+  effect_value: 76
+  effect_unit: percent of cars over the posted 20 mph limit in free-flow conditions
+  conditions: |
+    England's free-flow 20 mph ATC sites in DfT's consistent sample of 78, 2024; cars only;
+    percentages of vehicles counted, not weighted to the network. Sites chosen to exclude
+    junctions, hills, sharp bends, speed cameras and traffic calming. The 30 mph figure, 43%,
+    is for Great Britain's 30 mph sites in the same sample. [verified]
+  standing: verified
+links:
+  - target: ../jurisdiction/england.yml
+    relationship: observed-in
+  - target: ../performance-measure/operating-speed.yml
+    relationship: quantifies
+    claim_tag: inference
+  - target: ../control-scheme/signed-area-wide-low-speed-limit.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../behavior/speed-choice.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/dft-2025-vehicle-speed-compliance-gb-2024.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
