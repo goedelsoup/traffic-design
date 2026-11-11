@@ -1,0 +1,84 @@
+id: engine-pack-cell-transmission
+summary: The engine pack exports Daganzo's cell transmission model, macro and meso, with its one stated wave-speed ratio of 0.25, and MOBIL's v_crit of 60 km/h in the kesting-treiber-helbing-2007 set. The authors' traffic-simulation.de code answers whether s* is floored (it is), and gives lane-change timers, a give-way rule and a truck derivation that are held in prose as a demonstrator's settings and not exported. The rest of city-engine's 24 items stand as engine-pack-outstanding answered them
+context: |
+  city-engine sent "what the engine still runs on its own defaults", 24 items read against the
+  pack at 14f6ff14 and main at 35c53464, refreshed at city-engine b1993c83. Most repeat items the
+  engine-pack-outstanding decision answered. Two sources were read for the rest on 2026-11-10:
+  Daganzo's two PATH reports on the cell transmission model (1993, 1994), in full; and the
+  JavaScript of traffic-simulation.de at commit d8966b40, the simulator the MOBIL preprint
+  cites, for its IDM, MOBIL, truck and junction code. HCM 2000 Chapter 18, a speed-compliance
+  source, a PET threshold source and a source on protected-only phasing were not read. The
+  engine's figures are evidence about the engine, and none is used below as evidence for a
+  claim.
+decision: |
+  **Exported now.**
+  - model/cell-transmission-model, model_family macroscopic-flow, so macro and meso, for item 1.
+    Its formulation is the trapezoid q = min{vk, q_max, w(k_j − k)}, the cell recursion, sending
+    and receiving, merges by priority p, FIFO diverges, and a signal as p switching between 0
+    and 1. Its one parameter, in set `daganzo-1993`, is the wave-speed ratio δ = w/v = 0.25,
+    named `wave_speed_ratio`, which the source gives as "a reasonable value" in an
+    illustration. It is basis chosen and not a calibration. The papers give no v, q_max or k_j
+    in real units; those remain the site's or the engine's.
+  - parameter/mobil-lane-changing-v-crit, 60 km/h, in the existing `kesting-treiber-helbing-2007`
+    set, for item 13. The preprint gives it as "e.g.", so it is basis chosen.
+
+  **Answered from what is now held, and not exported.**
+  - 2 (lost time): the CTM charges none of its own. Under Eq. 8 a green approach sends
+    min{R, S} from its first tick [inference], so the engine's start-up and head-lag defaults
+    are not a CTM value and have to come from outside it. Webster's 2 s and 4 s a phase are
+    still the only lost times exported. No source the corpus holds gives extension of
+    effective green, deceleration lost time, the cost of a stop, or how far a queue falls
+    behind a slow head.
+  - 13 (lane changing): the symmetric and keep-right incentive rules are both in MOBIL's
+    exported formulation. p stays swept, with no value. The paper's change is instantaneous.
+    The authors' code carries p 0.1, Δa_th 0.2 m/s², keep-right biases of 0.05 (cars) and
+    0.2 (trucks) m/s², a fixed lane-change time dt_LC of 4 s, and a 4 s wait between changes.
+    These are held in the MOBIL node's prose as a teaching simulator's slider defaults and are
+    not exported.
+  - 14 (give-way braking): the authors' code lets a vehicle without priority go if the
+    priority follower would brake by no more than 0.5 m/s², and revert within a 10 m decision
+    zone above its own b, provided it can stop at better than 4 m/s², anticipating over 60 m.
+    Held in prose, not exported, for the same reason. Route lane changes, let-in and fall-in on
+    city streets remain not held.
+  - 16 (heavy vehicles): the authors' code makes trucks from cars, T ×1.1, a ×0.8 and v0 capped
+    at 80 km/h, with s0 and b the car's, and draws them 10 m long, "a bit oversize for
+    visualisation". Held in the IDM node, not exported. No city truck set is held. The
+    engine's 12 m and desired-speed ratio remain the freeway run's.
+  - 24 (the floor on s*): the authors' code at d8966b40 floors the dynamic part of s* at zero
+    and the gap in the interaction term at s0, as the corpus's own calculators do. It uses a
+    linear free term above v0 and clips braking at 18 m/s². This is today's code, not
+    necessarily the 2006 runs'. How far the floor moves a published run's figures is [open].
+
+  **Standing as engine-pack-outstanding answered them.**
+  - 3 (green split, design-hour flows): the HCM allocation by equal degree of saturation at
+    0.90 is exported with its "no standard" caveat. No source says it is the rule for sharing
+    Webster's cycle, and none names a design hour for a plan run all day.
+  - 4 (Adams' form): Adams' delay and its bounds are held in the gap-acceptance node's
+    formulation. The pack's formulation span is the M/M/1 delay, and the engine reaches
+    Adams' form through the span's node. No set is added for it, because Adams' form carries
+    no constant of its own: its inputs are the site's flow and critical gap. [inference] Whether any of the forms holds within a permissive green is
+    still [open].
+  - 5, 6 (released opposing queues; yellow use by sneakers): unchanged. Nothing new is held.
+  - 7–9 (turns across crosswalks): unchanged. The occupancy profile's shape is an inference.
+    Where and how long a turner waits, and give-way to walkers beyond Tel Aviv's rates, are
+    [open]. The CTM has no conflicting crossing flow and gives none.
+  - 10, 11, 15 (ft/s and mph): still wait on the engine's schema. HCM Chapter 18 is not read.
+  - 12 (GHM stop choice): still [open].
+  - 17–19 (walkers): unchanged.
+  - 20–23 (PET threshold, bottleneck condition, speed-limit share, protected-only phasing):
+    not held.
+rationale: |
+  The CTM is exported because its relations are a source's own and its family fits the meso
+  tier the engine runs.
+  - Its δ is exported at the standing the source gives it: one illustrative value, chosen, not
+    measured. The engine would otherwise run a w/v of its own.
+  - The model is posed for freeways. Whether its free-flow rule holds on city streets is
+    [open], and the node says so beside the formulation.
+  - v_crit is the paper's own number. Its "e.g." makes it chosen, as Δa_bias and Δa_th already
+    are.
+
+  The traffic-simulation.de values are verified as what the code does, but the code states
+  them as slider defaults for a teaching display, and they rest on no data. The code also
+  calls some of them oversize. Exporting them would hand the engine a demonstrator's settings
+  as the corpus's values for drivers. So they are held in prose, where the engine can read
+  them as what the authors chose, and nothing [open] is exported.
