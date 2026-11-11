@@ -1,0 +1,21 @@
+class: parameter
+label: CTM wave-speed ratio δ = w/v
+description: |
+  The ratio δ = w/v of backward wave speed to free-flow speed in the [cell transmission
+  model](../model/cell-transmission-model.yml): 0.25, "a reasonable value". [verified] Source:
+  [Daganzo 1993](../../catalog/daganzo-1993-cell-transmission-model-part-i.md) p. 22, an
+  illustration, not a calibration. [verified]
+properties:
+  symbol: δ
+  value: 0.25
+  unit: dimensionless
+  distribution: point
+  basis: chosen
+  standing: verified
+links:
+  - target: ../model/cell-transmission-model.yml
+    relationship: parameter-of
+  - target: ../../catalog/daganzo-1993-cell-transmission-model-part-i.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

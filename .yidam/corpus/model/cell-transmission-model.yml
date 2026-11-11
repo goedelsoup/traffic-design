@@ -1,0 +1,89 @@
+class: model
+label: Cell transmission model
+description: |
+  Daganzo's cell transmission model (CTM) cuts a road into cells, each as long as a vehicle
+  travels in one clock tick at free flow, and moves vehicles from cell to cell each tick by as
+  many as the cell behind can send and the cell ahead can take. It is the discrete form of the
+  kinematic wave (LWR) theory with a trapezoidal flow–density relation. [verified] Source:
+  [Daganzo 1993](../../catalog/daganzo-1993-cell-transmission-model-part-i.md) pp. 4–9, 19–20.
+  The network form adds merges, diverges and a signal. [verified] Source:
+  [Daganzo 1994](../../catalog/daganzo-1994-cell-transmission-model-network-traffic.md)
+  pp. 7–11. It sits between a volume delay function, which gives each link a speed from its
+  own volume (see the [BPR volume delay function](bpr-volume-delay-function.yml)), and a
+  car-following model: queues spill back from cell to cell, but no vehicle is followed.
+  [inference]
+
+  **A signal in the CTM.** A signal is a merge priority p switching between 0 and 1. On red
+  the approach sends nothing, and on green it sends min{R, S}, the lesser of what it holds (up
+  to capacity) and the room ahead. [verified] Source: Daganzo 1994 p. 10, Eq. 8. So the queue
+  leaves at capacity from the first tick of green, and the model charges no start-up lost time.
+  [inference] From Eq. 8. Measured queues are slow for the first few vehicles; see [queue
+  discharge at a signal](../flow-phenomenon/signal-queue-discharge.yml). A CTM signal that is
+  to match the HCM's or Webster's delay must take its lost time from outside, for instance by
+  shortening the effective green, and the CTM papers give no rule for that. [inference]
+  Permissive turns and right turn on red are named as needing "a variation" on Eq. 8 that is
+  not given. [verified] Source: Daganzo 1994 pp. 10–11.
+
+  **What it assumes.** The free-flow rule, every vehicle in a cell advancing each tick, rests on
+  "the space-mean speed of freeway traffic" staying near constant below capacity. [verified]
+  Source: Daganzo 1993 p. 4. The papers pose the model for freeways and three-legged
+  junctions. [verified] Whether that rule holds on a city street, where speed varies with
+  signals, parking and crossing people, is [open]. The basic model has no
+  [capacity drop](../flow-phenomenon/bottleneck-capacity-drop.yml): a bottleneck discharges at
+  its Q whatever queue stands behind it. [inference] From Eqs. 1b and 6. A two-mode variant, in
+  which drivers follow a more aggressive curve when the cell ahead is denser, makes a
+  disturbance grow into [stop-and-go waves](../flow-phenomenon/stop-and-go-wave.yml), which the
+  author calls "qualitatively consistent with real-life behavior" while asking for
+  "much experimental evidence". [verified] Source: Daganzo 1993 pp. 26–28.
+
+  **Its numbers.** The papers give no free-flow speed, capacity or jam density in real units,
+  and no field calibration. [verified] The one value offered is w = 0.25 with v = 1, "a
+  reasonable value", in an illustration; see [the wave-speed
+  ratio](../parameter/cell-transmission-model-delta.yml). [verified] Source: Daganzo 1993
+  p. 22. Cells "e.g. 1 Km long" on homogeneous freeway and "e.g. 100 m" on ramps are
+  suggested. [verified] Source: Daganzo 1994 p. iii. The network paper's early validation
+  found the theory "weakest near congested exit ramps". [verified] Source: p. ii.
+properties:
+  model_family: macroscopic-flow
+  formulation: |
+    q = min{vk, q_max, w(k_j − k)}, with free-flow speed v, capacity q_max, backward wave speed
+    w ≤ v and jam density k_j. [verified] Source: Daganzo 1993 Eq. 5; Daganzo 1994 pp. 3–4.
+    Cell occupancy n_i(t+1) = n_i(t) + y_i(t) − y_{i+1}(t) (Eq. 1a), with
+    y_i(t) = min{n_{i−1}(t), Q_i(t), (w/v)[N_i(t) − n_i(t)]} (Eq. 6), where Q_i is the most
+    that can flow in one tick and N_i the most the cell can hold. [verified] Source: Daganzo
+    1993 pp. 5, 20. For networks, sending S_I = min{Q_I, n_I} and receiving
+    R_I = min{Q_I, δ_I[N_I − n_I]} with δ = w/v, and y_k = min{S_Bk, R_Ek} (Eqs. 3–4). A merge
+    that cannot take both approaches gives y_k = mid{S_Bk, R_Ek − S_Ck, p_k·R_Ek}, with
+    p_k + p_ck = 1 (Eq. 7b). A diverge with turning shares β sends
+    y_Bk = min{S_Bk, R_Ek/β_Ek, R_Ck/β_Ck}, so a blocked branch holds both (FIFO; Eq. 9b). A
+    signal is p_k alternating between 0 and 1: y_k = 0 if p_k = 0 and min{R_Ek, S_Bk} if
+    p_k = 1 (Eq. 8). [verified] Source: Daganzo 1994 pp. 7–11. Boundaries are a source cell
+    feeding a gate cell whose capacity is the input flow, and an exit cell of infinite size.
+    [verified] Source: Daganzo 1993 p. 6.
+links:
+  - target: ../mechanism/red-time-holds-arrivals.yml
+    relationship: represents
+    claim_tag: verified
+    source: daganzo-1994-cell-transmission-model-network-traffic
+  - target: ../performance-measure/control-delay.yml
+    relationship: predicts
+    claim_tag: inference
+  - target: ../flow-phenomenon/signal-queue-discharge.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../flow-phenomenon/bottleneck-capacity-drop.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../flow-phenomenon/stop-and-go-wave.yml
+    relationship: related-to
+    claim_tag: verified
+    source: daganzo-1993-cell-transmission-model-part-i
+  - target: bpr-volume-delay-function.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/daganzo-1993-cell-transmission-model-part-i.md
+    relationship: cites
+  - target: ../../catalog/daganzo-1994-cell-transmission-model-network-traffic.md
+    relationship: cites
+  - target: ../model.ont.yml
+    relationship: instance-of
