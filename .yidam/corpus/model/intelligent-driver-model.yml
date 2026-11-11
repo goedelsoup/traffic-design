@@ -68,7 +68,12 @@ description: |
   It gives no vehicle length and no s1, and says what data the values rest on nowhere. [verified]
   Its one truck column is for freeways, v0 80 km/h, T 1.8 s, s0 3 m, a 0.5 and b 1.0 m/s², and
   "In any scenario, the time-gap parameter of trucks is of the order of 2 s". [verified] Source:
-  the errata, re-read 2026-11-10. So the corpus holds no set for trucks on city streets, and
+  the errata, re-read 2026-11-10. The authors' simulator makes its trucks from its cars: T
+  1.1 times and a 0.8 times the car's, v0 capped at 80 km/h, s0 and b the car's, and both
+  driven by the ACC model rather than the plain IDM. [verified] Source: traffic-simulation.de,
+  control_gui.js lines 1066–1080. Its city scenario draws trucks 10 m long, "a bit oversize
+  for visualisation". [verified] Source: intersection.js. These are a demonstrator's settings,
+  not a measured truck. [inference] So the corpus holds no set for trucks on city streets, and
   the city column's T of 1.0 s sits at the low end of the 1.0–1.4 s read above. [inference]
   So v0 belongs to the street's speed limit, not to a fit. [inference] Fitted where they show,
   over Lankershim's 827 starts from standstill and 844 stops behind a standing car, the error
@@ -138,8 +143,14 @@ description: |
   never falls below s0. [verified] MOBIL's authors write the run's s* with no floor and no s1
   term. [verified] Source:
   [Kesting, Treiber & Helbing 2007](../../catalog/kesting-treiber-helbing-2007-mobil.md)
-  p. 8, Eq. 9. Whether a source the corpus holds states the floor, and how far it moves a
-  run's figures, is [open].
+  p. 8, Eq. 9. The authors' simulator code floors it as the corpus's calculators do: s* =
+  s0 + max(0, v·T + v·Δv/(2√(a·b))), with the gap in the interaction term floored at s0. Above
+  v0 its free term is linear, a(1 − v/v0), not the power law, and the result is clipped at
+  −18 m/s². [verified] Source: [traffic-simulation.de at
+  d8966b40](../../catalog/treiber-2026-traffic-simulation-de-source.md), models.js
+  lines 176–183. That is the code of 2026, not of the 2006 runs, so it shows how the authors
+  run the model now, not that the papers' figures used the floor. [inference] How far the floor
+  moves a published run's figures is [open].
 properties:
   model_family: microscopic-simulation
   formulation: |
@@ -197,6 +208,8 @@ links:
   - target: ../../catalog/zhu-2018-shanghai-urban-expressway.md
     relationship: cites
   - target: ../../catalog/treiber-kesting-2017-traffic-flow-dynamics-errata.md
+    relationship: cites
+  - target: ../../catalog/treiber-2026-traffic-simulation-de-source.md
     relationship: cites
   - target: ../flow-phenomenon/platoon-oscillation-growth.yml
     relationship: related-to
