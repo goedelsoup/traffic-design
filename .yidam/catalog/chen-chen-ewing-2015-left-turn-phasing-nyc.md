@@ -2,7 +2,7 @@
 name: "Chen, Chen & Ewing 2015 — Left-turn phase: permissive, protected, or both? A quasi-experimental design in New York City"
 description: "Before-after with comparison group at 68 New York City intersections changed from permissive left turns to protected/permissive or protected-only, by negative binomial GEE; no significant fall in intersection crashes, and protected-only cut left-turn and pedestrian crashes but was offset by overtaking crashes; abstract only."
 type: paper
-obtained: false
+obtained: true
 retrieved: 2026-11-11
 location:
   - kind: identifier
