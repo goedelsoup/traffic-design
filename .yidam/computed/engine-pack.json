@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "traffic-design",
-  "corpus_commit": "14f6ff14dd11e498b35151fff8b01f0ad7653b96",
+  "corpus_commit": "9359308cac36aa4e1f282b3ac993d335edb0cae8",
   "produced_by": {
     "kind": "capability",
     "name": "traffic-design/.yidam/capabilities/engine-pack.py",
@@ -139,6 +139,39 @@
                 "node": "parameter/brake-light-cellular-automaton-time-step.yml",
                 "span": "value: 1",
                 "tier_span": "traffic](../model/brake-light-cellular-automaton.yml): 1 s. [verified]"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "model/cell-transmission-model.yml",
+      "label": "Cell transmission model",
+      "fidelity": [
+        "macro",
+        "meso"
+      ],
+      "formulation": {
+        "node": "model/cell-transmission-model.yml",
+        "span": "q = min{vk, q_max, w(k_j − k)}, with free-flow speed v, capacity q_max, backward wave speed",
+        "tier_span": "w ≤ v and jam density k_j. [verified]"
+      },
+      "parameter_sets": [
+        {
+          "id": "daganzo-1993",
+          "label": "daganzo-1993-cell-transmission-model-part-i",
+          "parameters": [
+            {
+              "name": "wave_speed_ratio",
+              "symbol": "δ",
+              "value": 0.25,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/cell-transmission-model-delta.yml",
+                "span": "value: 0.25",
+                "tier_span": "model](../model/cell-transmission-model.yml): 0.25, \"a reasonable value\". [verified]"
               }
             }
           ]
@@ -2197,6 +2230,18 @@
                 "node": "parameter/mobil-lane-changing-delta-a-th.yml",
                 "span": "value: 0.1",
                 "tier_span": "model](../model/mobil-lane-changing.yml): 0.1 m/s². [verified]"
+              }
+            },
+            {
+              "name": "v_crit",
+              "symbol": "v_crit",
+              "value": 60,
+              "unit": "km/h",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/mobil-lane-changing-v-crit.yml",
+                "span": "value: 60",
+                "tier_span": "which passing on the right is allowed under asymmetric rules: 60 km/h. [verified]"
               }
             }
           ]

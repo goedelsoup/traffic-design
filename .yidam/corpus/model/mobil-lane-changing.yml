@@ -23,6 +23,18 @@ description: |
   The change itself is instantaneous: "the transition from the present lane to the target
   lane is neglected". [verified] Source: p. 9. So the model cannot represent how long a
   [freeway lane change](../maneuver/freeway-lane-change.yml) occupies two lanes. [inference]
+  **In the authors' simulator.** The code of traffic-simulation.de defaults to p 0.1,
+  Δa_th 0.2 m/s², a keep-right bias of 0.05 m/s² for cars and 0.2 for trucks, and b_safe
+  4 m/s² rising to 17 m/s² as speed falls to zero. [verified] Source: [traffic-simulation.de at
+  d8966b40](../../catalog/treiber-2026-traffic-simulation-de-source.md), control_gui.js. A
+  vehicle there carries a fixed lane-change time dt_LC of 4 s, and no vehicle changes again,
+  nor changes in front of or behind one that has, until 4 s after its last change. [verified]
+  Source: vehicle.js line 44, road.js lines 118 and 1963–2003. A vehicle without priority at a
+  junction goes if the follower on the priority road would brake by no more than 0.5 m/s², and
+  reverts within a 10 m decision zone if it would brake harder than its own b while the
+  vehicle can still stop at better than 4 m/s². [verified] Source: road.js lines 2251–2685.
+  These are a teaching simulator's slider defaults, not values the paper states or any data
+  fits, and the 4 s does not make the paper's change any less instantaneous. [inference]
   On a section with ramps in Milan, 51.9% of vehicles changed lane and 27.1% more than once.
   [verified] Source:
   [Chaudhari, Treiber & Okhrin 2025](../../catalog/chaudhari-treiber-okhrin-2025-mitra.md)
@@ -57,6 +69,8 @@ links:
   - target: ../../catalog/kesting-treiber-helbing-2007-mobil.md
     relationship: cites
   - target: ../../catalog/chaudhari-treiber-okhrin-2025-mitra.md
+    relationship: cites
+  - target: ../../catalog/treiber-2026-traffic-simulation-de-source.md
     relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of

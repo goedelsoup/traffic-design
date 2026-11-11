@@ -1,0 +1,9 @@
+format_version: 1
+phase: engine-pack-cell-transmission
+type: Investigation
+input:
+  commit: 35c534648fad1ebbb91ecb94f1398022fb8c4efe
+  manifest_sha256: c59349371e23dd8db16c068f59a3658aff3449e5a4d65fd5caf4d5fea99febe4
+  config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
+  kuten: inquiry
+  kuten_revision: 2

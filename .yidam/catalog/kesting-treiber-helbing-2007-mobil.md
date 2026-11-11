@@ -110,7 +110,9 @@ The whole preprint, pp. 1–17.
     "provides an interactive simulation of the Intelligent Driver Model (IDM) in combination
     with the lane-changing model MOBIL". It is cited for the IDM's
     "descriptive parameters". The preprint does not say that the runs of Figures 2–4 used it,
-    and it describes no code of its own. That website was not read.
+    and it describes no code of its own. That website was not read. (Its source at commit
+    d8966b40 was read on 2026-11-10 and has its own entry,
+    [traffic-simulation.de source](treiber-2026-traffic-simulation-de-source.md).)
 - **Validation.** "research into empirical justification and model calibration and
   validation is the next step using highly resolved trajectory data" (p. 15).
 

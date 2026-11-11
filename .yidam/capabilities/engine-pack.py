@@ -90,6 +90,7 @@ NAMES = {
     "parameter/weidmann-speed-density-function-v-f.yml": "free_speed",
     "parameter/weidmann-speed-density-function-gamma.yml": "shape_constant",
     "parameter/weidmann-speed-density-function-d-max.yml": "jam_density",
+    "parameter/cell-transmission-model-delta.yml": "wave_speed_ratio",
 }
 
 # ── curated ───────────────────────────────────────────────────────────────────
