@@ -2,33 +2,74 @@ class: model
 label: HCM pedestrian critical gap at an unsignalized crossing
 description: |
   The HCM's critical gap for a pedestrian crossing at an unsignalized location: the time to
-  walk the crossing plus a start-up time. NCHRP 562 applies HCM Equation 18-17 with 12-ft
-  lanes, 4 ft/s walking and a 3 s start-up, and reports 9.0 s for two lanes and 15.0 s for
-  four. [verified] Source: [NCHRP Report 562](../../catalog/nchrp-562.md) Table 11. The equation itself was not read.
-  The form tc = L/Sp + ts reproduces both values exactly (24/4 + 3 and 48/4 + 3), so it is
-  taken to be the form. [inference]
-  Average pedestrian delay is then computed from the critical gap and the traffic flow, and
-  graded A to F on HCM Exhibit 18-13. That delay formula was not read. [verified]
-  Against observation, the model is conservative. Observed 85th-percentile accepted gaps were
-  below the critical gap even at 3.5 ft/s, a slower walk and a longer gap. [verified] Source:
-  [the finding](../finding/fitzpatrick-2006-pedestrian-accepted-gap.yml).
-  For a design, a short critical gap matters more than an exact one. Splitting a crossing with
-  a refuge cuts the critical gap from 15 s to 9 s for four lanes. [inference]
+  walk the crossing plus a start-up time. Average pedestrian delay is then computed from the
+  critical gap and the traffic flow.
+  **The form.** The TCQSM restates the HCM 2000 procedure as a two-step process. First, the
+  critical gap is tcg = Lx/Sp + tps, "the shortest gap in traffic (in seconds) that pedestrians
+  can safely use to cross the street". [verified] Source:
+  [TCQSM Part 3](../../catalog/tcrp-100-2003-tcqsm-part-3-quality-of-service.md) Eq 3-5.
+  NCHRP 562 applies HCM Equation 18-17 with 12-ft lanes, 4 ft/s walking and a 3 s start-up, and
+  reports 9.0 s for two lanes and 15.0 s for four. [verified] Source:
+  [NCHRP Report 562](../../catalog/nchrp-562.md) Table 11. The form reproduces both values
+  (24/4 + 3 and 48/4 + 3), which was how it was first inferred here. [verified]
+  **The inputs.** The walking speed is 1.2 m/s (4.0 ft/s) where elderly people, 65 or older, are
+  20% or less of the walkers, and 1.0 m/s (3.3 ft/s) where they are more. The default start-up
+  and end clearance time is 3 s. [verified] Source: the TCQSM, p. 3-40. Its margin note warns
+  that the 4.0 ft/s default "is not representative of all pedestrians". [verified]
+  **The delay.** Where pedestrians do not have the right-of-way, or drivers do not give it, the
+  average delay is dp = (1/v)(e^(v·tcg) − v·tcg − 1), with v the vehicle flow in veh/s.
+  [verified] Source: the TCQSM, Eq 3-6. This is Adams' delay for a random priority stream, the
+  t_m = 0 case of Eq. 8.45 in the [gap-acceptance queue delay](gap-acceptance-queue-delay.yml),
+  with the pedestrian as the minor stream. [inference] So it is the delay of a lone pedestrian,
+  and assumes walkers do not queue for one another's gaps. [inference] Where a refuge is used to
+  cross in two stages, the delay is computed for each direction and summed. [verified]
+  At a signalized crossing the delay is dp = 0.5(C − g)²/C, with g the WALK time plus 4 s of
+  flashing DON'T WALK. [verified] Source: the TCQSM, Eq 3-4.
+  **Worked.** At 600 veh/h the TCQSM's Exhibit 3-24 gives 12 s for a two-lane, 24 ft crossing
+  and 52 s for four lanes. [verified] The delay grows with the exponential of the critical gap,
+  so a refuge that splits four lanes into two stages of two cuts the delay far more than the gap. With the
+  flow split evenly by direction, each stage is a 9 s gap at 300 veh/h, 4.4 s, and the two
+  sum to 8.8 s against 52 s. [inference] Computed here from Eq 3-6, assuming each stage sees
+  half the flow.
+  **Impatience.** "Pedestrians start exhibiting risk-taking behavior (e.g., jaywalking or
+  running across the street) when their delay exceeds 30 seconds." [verified] Source: the
+  TCQSM, p. 3-10, citing the HCM 2000. HCM Exhibit 18-13 grades the same delay A to F, with
+  "Likelihood of Risk-Taking Behavior" rising across the grades. [verified] Source: NCHRP 562
+  Table 12. Neither source gives the evidence behind the 30 s. [verified]
+  **Against observation.** The model is conservative. Observed 85th-percentile accepted gaps
+  were below the critical gap even at 3.5 ft/s, a slower walk and a longer gap. [verified]
+  Source: [the finding](../finding/fitzpatrick-2006-pedestrian-accepted-gap.yml). So the delay
+  form, which charges every pedestrian a wait for the full critical gap, likely overstates the
+  wait at busy crossings. [inference]
+  **Bounds.** The HCM 2000 was not read, so this is its procedure as the TCQSM restates it.
+  Whether HCM 2010 or later editions changed it is not known here. [verified]
 properties:
   model_family: analytical-procedure
   formulation: |
-    tc = L/Sp + ts, where L is the crossing length (ft), Sp the walking speed (ft/s) and ts
-    the start-up and end clearance time (s). [inference] The form is inferred from two
-    reported values. With L = 24 ft and 48 ft, Sp = 4 ft/s and ts = 3 s, tc = 9.0 s and
-    15.0 s. [verified]
+    tcg = Lx/Sp + tps, the pedestrian critical gap (TCQSM Eq 3-5, from the HCM 2000). [verified]
+    dp = (1/v)(e^(v·tcg) − v·tcg − 1), the average delay at an unsignalized crossing without
+    pedestrian right-of-way (Eq 3-6). [verified]
+    dp = 0.5(C − g)²/C, the average delay at a signalized crossing (Eq 3-4). [verified]
+    Lx is the crossing distance (m), Sp the average walking speed (m/s), tps the start-up and
+    end clearance time (s), v the vehicle flow (veh/s), C the cycle length (s) and g the WALK
+    time plus 4 s (s). [verified]
 links:
   - target: ../mechanism/refuge-island-two-stage-crossing.yml
     relationship: represents
   - target: ../human-factor/walking-speed.yml
     relationship: parameterized-by
+  - target: ../performance-measure/control-delay.yml
+    relationship: predicts
+    claim_tag: verified
+    source: ../../catalog/tcrp-100-2003-tcqsm-part-3-quality-of-service.md
   - target: ../finding/fitzpatrick-2006-pedestrian-accepted-gap.yml
     relationship: validated-by
     claim_tag: inference
+  - target: gap-acceptance-queue-delay.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/tcrp-100-2003-tcqsm-part-3-quality-of-service.md
+    relationship: cites
   - target: ../../catalog/nchrp-562.md
     relationship: cites
   - target: ../model.ont.yml

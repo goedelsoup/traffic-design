@@ -64,6 +64,13 @@ description: |
   [inference] The two differ in streets, decades and design. [inference] Grundy's comparison was
   London's streets without zones, not signed-only streets. [verified] So which form does more
   on the same streets is narrowed but still [open].
+  **How many keep to it.** Neither Edinburgh's nor Wales's figures count drivers over the limit.
+  DfT's free-flow sites do. In England in 2024, 76% of cars exceeded 20 mph on 20 mph through
+  routes with no calming, and 10% exceeded it by more than 10 mph. On 30 mph roads the share
+  was 43%. [verified] Source: [the DfT finding](../finding/dft-2024-free-flow-speed-limit-exceedance.yml).
+  Those sites are few and unrepresentative of residential 20 mph streets. [verified] So a signed
+  limit on a through route is exceeded by most drivers, and the share on the scheme's side
+  streets is still [open].
 properties:
   control_type: speed-limit
   right_of_way: |
@@ -82,6 +89,9 @@ links:
     relationship: cites
   - target: ../../catalog/tfw-20mph-speed-monitoring-2023-2025.md
     relationship: cites
+  - target: ../finding/dft-2024-free-flow-speed-limit-exceedance.yml
+    relationship: related-to
+    claim_tag: inference
   - target: ../design-standard/wales-20mph-restricted-roads-default.yml
     relationship: related-to
   - target: ../control-scheme.ont.yml

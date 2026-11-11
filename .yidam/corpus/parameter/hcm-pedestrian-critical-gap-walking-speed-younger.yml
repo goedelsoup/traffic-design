@@ -1,0 +1,29 @@
+class: parameter
+label: HCM pedestrian critical gap walking speed Sp, where elderly walkers are 20% or fewer
+description: |
+  The walking speed Sp of the [HCM pedestrian critical gap](../model/hcm-pedestrian-critical-gap.yml)
+  where elderly pedestrians are 20% or less of the walkers: 1.2 m/s, as the source states it.
+  [verified] Source: [TCQSM Part 3](../../catalog/tcrp-100-2003-tcqsm-part-3-quality-of-service.md)
+  p. 3-40.
+properties:
+  symbol: Sp
+  value: 1.2
+  unit: m/s
+  distribution: point
+  basis: standard
+  standing: verified
+  parameter_set: elderly 20 percent or less
+links:
+  - target: ../model/hcm-pedestrian-critical-gap.yml
+    relationship: parameter-of
+  - target: ../human-factor/walking-speed.yml
+    relationship: expresses
+    claim_tag: inference
+  - target: hcm-pedestrian-critical-gap-walking-speed.yml
+    relationship: related-to
+    claim_tag: verified
+    source: ../../catalog/tcrp-100-2003-tcqsm-part-3-quality-of-service.md
+  - target: ../../catalog/tcrp-100-2003-tcqsm-part-3-quality-of-service.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

@@ -105,12 +105,12 @@ Sorted by: kind, then alphabetically.
 | [max-pressure-signal-control.yml](control-scheme/max-pressure-signal-control.yml) | control-scheme | Max-pressure signal control | 9 | 14v / 6i / 2o | 1v / 3i / 0o | 81 |
 | [pedestrian-actuated-red-indication.yml](control-scheme/pedestrian-actuated-red-indication.yml) | control-scheme | Pedestrian-actuated red indication | 5 | 4v / 3i / 0o | — | 34 |
 | [pedestrian-priority-at-uncontrolled-crosswalk.yml](control-scheme/pedestrian-priority-at-uncontrolled-crosswalk.yml) | control-scheme | Pedestrian priority at an uncontrolled crosswalk | 3 | 2v / 2i / 0o | — | 22 |
-| [protected-left-turn-phasing.yml](control-scheme/protected-left-turn-phasing.yml) | control-scheme | Protected left-turn phasing | 14 | 22v / 13i / 2o | 1v / 0i / 0o | 116 |
+| [protected-left-turn-phasing.yml](control-scheme/protected-left-turn-phasing.yml) | control-scheme | Protected left-turn phasing | 15 | 26v / 14i / 2o | 1v / 0i / 0o | 130 |
 | [ramp-metering.yml](control-scheme/ramp-metering.yml) | control-scheme | Ramp metering | 3 | 15v / 9i / 1o | 0v / 1i / 0o | 61 |
 | [red-light-camera-enforcement.yml](control-scheme/red-light-camera-enforcement.yml) | control-scheme | Red light camera enforcement | 11 | 18v / 12i / 2o | 3v / 5i / 0o | 115 |
 | [right-turn-on-red.yml](control-scheme/right-turn-on-red.yml) | control-scheme | Right turn on red | 4 | 25v / 7i / 2o | — | 97 |
 | [school-crossing-patrol.yml](control-scheme/school-crossing-patrol.yml) | control-scheme | School crossing patrol | 7 | 10v / 10i / 1o | — | 63 |
-| [signed-area-wide-low-speed-limit.yml](control-scheme/signed-area-wide-low-speed-limit.yml) | control-scheme | Signed area-wide low speed limit (30 km/h, 20 mph) | 8 | 20v / 14i / 3o | — | 88 |
+| [signed-area-wide-low-speed-limit.yml](control-scheme/signed-area-wide-low-speed-limit.yml) | control-scheme | Signed area-wide low speed limit (30 km/h, 20 mph) | 9 | 22v / 14i / 4o | 0v / 1i / 0o | 98 |
 | [transit-signal-priority.yml](control-scheme/transit-signal-priority.yml) | control-scheme | Transit signal priority (green extension) | 9 | 27v / 8i / 1o | 3v / 4i / 0o | 105 |
 | [variable-mandatory-speed-limit.yml](control-scheme/variable-mandatory-speed-limit.yml) | control-scheme | Variable mandatory speed limit (controlled motorway) | 6 | 10v / 7i / 1o | 0v / 1i / 0o | 68 |
 | [yield-on-entry.yml](control-scheme/yield-on-entry.yml) | control-scheme | Yield on entry | 5 | 5v / 3i / 0o | — | 36 |
@@ -234,6 +234,7 @@ Sorted by: kind, then alphabetically.
 | [bottleneck-flow-motivation.yml](finding/bottleneck-flow-motivation.yml) | finding | A doorway's specific flow rises with how pressed and how densely packed the crowd arrives | 9 | 15v / 5i / 0o | — | 74 |
 | [bottleneck-flow-wide-exits.yml](finding/bottleneck-flow-wide-exits.yml) | finding | Specific flow holds across widths up to 5 m within an experiment, at a level that differs between experiments | 8 | 15v / 6i / 1o | — | 77 |
 | [bottleneck-specific-flow-experiments.yml](finding/bottleneck-specific-flow-experiments.yml) | finding | Seyfried et al. — bottleneck flow grows linearly with width | 7 | 16v / 5i / 0o | — | 64 |
+| [dft-2024-free-flow-speed-limit-exceedance.yml](finding/dft-2024-free-flow-speed-limit-exceedance.yml) | finding | DfT 2024: share of cars over the limit at free-flow sites, 76% at 20 mph and 43% at 30 mph | 6 | 5v / 4i / 0o | 0v / 3i / 0o | 47 |
 | [elvik-bjornskau-2017-sin-meta-analysis.yml](finding/elvik-bjornskau-2017-sin-meta-analysis.yml) | finding | Elvik & Bjørnskau 2017 — accidents rise with about the square root of walking and cycling volume | 4 | 10v / 2i / 0o | 0v / 1i / 1o | 42 |
 | [elvik-goel-2019-sin-meta-analysis.yml](finding/elvik-goel-2019-sin-meta-analysis.yml) | finding | Elvik & Goel 2019 — the safety-in-numbers exponent is near 0.4 but varies widely and unexplained | 4 | 12v / 2i / 0o | 0v / 1i / 1o | 42 |
 | [ewing-1999-hump-spacing-recovery.yml](finding/ewing-1999-hump-spacing-recovery.yml) | finding | Ewing 1999 — speeds between humps rise with spacing but stay below pre-calming levels | 6 | 3v / 3i / 0o | 0v / 1i / 0o | 41 |
@@ -466,7 +467,7 @@ Sorted by: kind, then alphabetically.
 | [hcm-2000-pedestrian-bicycle-turn-adjustment.yml](model/hcm-2000-pedestrian-bicycle-turn-adjustment.yml) | model | HCM 2000 pedestrian-bicycle adjustment for permitted turns at a signal | 7 | 17v / 6i / 2o | 3v / 0i / 0o | 79 |
 | [hcm-2000-signalized-control-delay.yml](model/hcm-2000-signalized-control-delay.yml) | model | HCM 2000 control delay at a signalized lane group | 6 | 16v / 11i / 3o | 2v / 0i / 0o | 75 |
 | [hcm-2010-roundabout-entry-capacity.yml](model/hcm-2010-roundabout-entry-capacity.yml) | model | HCM 2010 roundabout entry capacity, delay and queue | 8 | 14v / 8i / 1o | — | 83 |
-| [hcm-pedestrian-critical-gap.yml](model/hcm-pedestrian-critical-gap.yml) | model | HCM pedestrian critical gap at an unsignalized crossing | 5 | 4v / 3i / 0o | 0v / 1i / 0o | 35 |
+| [hcm-pedestrian-critical-gap.yml](model/hcm-pedestrian-critical-gap.yml) | model | HCM pedestrian critical gap at an unsignalized crossing | 8 | 18v / 4i / 0o | 1v / 2i / 0o | 76 |
 | [intelligent-driver-model.yml](model/intelligent-driver-model.yml) | model | Intelligent Driver Model (IDM) | 21 | 44v / 18i / 2o | 0v / 7i / 0o | 217 |
 | [intend-wait-cross-pedestrian-model.yml](model/intend-wait-cross-pedestrian-model.yml) | model | Intend-Wait-Cross pedestrian crossing model | 8 | 15v / 5i / 1o | 5v / 1i / 0o | 80 |
 | [mobil-lane-changing.yml](model/mobil-lane-changing.yml) | model | MOBIL lane-changing model | 5 | 18v / 5i / 1o | 1v / 0i / 0o | 76 |
@@ -576,6 +577,8 @@ Sorted by: kind, then alphabetically.
 | [hcm-2010-roundabout-entry-capacity-pce-bicycle.yml](parameter/hcm-2010-roundabout-entry-capacity-pce-bicycle.yml) | parameter | HCM 2010 roundabout bicycle passenger car equivalent E_bike | 3 | 1v / 0i / 0o | — | 20 |
 | [hcm-2010-roundabout-entry-capacity-pce-heavy-vehicle.yml](parameter/hcm-2010-roundabout-entry-capacity-pce-heavy-vehicle.yml) | parameter | HCM 2010 roundabout heavy-vehicle passenger car equivalent E_HV | 3 | 1v / 0i / 0o | — | 20 |
 | [hcm-pedestrian-critical-gap-start-up-time.yml](parameter/hcm-pedestrian-critical-gap-start-up-time.yml) | parameter | HCM pedestrian critical gap start-up and end clearance time ts | 3 | 1v / 0i / 0o | — | 20 |
+| [hcm-pedestrian-critical-gap-walking-speed-elderly.yml](parameter/hcm-pedestrian-critical-gap-walking-speed-elderly.yml) | parameter | HCM pedestrian critical gap walking speed Sp, where elderly walkers are more than 20% | 4 | 1v / 0i / 0o | 0v / 1i / 0o | 25 |
+| [hcm-pedestrian-critical-gap-walking-speed-younger.yml](parameter/hcm-pedestrian-critical-gap-walking-speed-younger.yml) | parameter | HCM pedestrian critical gap walking speed Sp, where elderly walkers are 20% or fewer | 5 | 1v / 0i / 0o | 1v / 1i / 0o | 29 |
 | [hcm-pedestrian-critical-gap-walking-speed.yml](parameter/hcm-pedestrian-critical-gap-walking-speed.yml) | parameter | HCM pedestrian critical gap walking speed Sp | 4 | 1v / 0i / 0o | 0v / 1i / 0o | 23 |
 | [intelligent-driver-model-a.yml](parameter/intelligent-driver-model-a.yml) | parameter | IDM maximum acceleration a (Table I) | 4 | 1v / 0i / 0o | — | 24 |
 | [intelligent-driver-model-b.yml](parameter/intelligent-driver-model-b.yml) | parameter | IDM comfortable deceleration b (Table I) | 4 | 1v / 0i / 0o | — | 24 |
