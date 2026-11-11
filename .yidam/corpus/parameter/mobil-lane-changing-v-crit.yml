@@ -1,0 +1,21 @@
+class: parameter
+label: MOBIL critical speed v_crit
+description: |
+  The speed v_crit of the [MOBIL lane-changing model](../model/mobil-lane-changing.yml) below
+  which passing on the right is allowed under asymmetric rules: 60 km/h. [verified] Source:
+  [Kesting, Treiber & Helbing 2007](../../catalog/kesting-treiber-helbing-2007-mobil.md)
+  pp. 7–8, given as "e.g.", not as a measured value. [verified]
+properties:
+  symbol: v_crit
+  value: 60
+  unit: km/h
+  distribution: point
+  basis: chosen
+  standing: verified
+links:
+  - target: ../model/mobil-lane-changing.yml
+    relationship: parameter-of
+  - target: ../../catalog/kesting-treiber-helbing-2007-mobil.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
