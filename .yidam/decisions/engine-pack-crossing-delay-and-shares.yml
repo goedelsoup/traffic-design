@@ -1,0 +1,110 @@
+id: engine-pack-crossing-delay-and-shares
+summary: The engine pack exports the HCM pedestrian critical gap with its walking speed in m/s, as the TCQSM restates the HCM 2000 procedure. There are two sets, 1.2 m/s where elderly walkers are 20% or fewer and 1.0 m/s where they are more, each with the 3 s start-up. The node now holds the HCM's unsignalized and signalized pedestrian delay and the 30 s impatience threshold. DfT's free-flow compliance figures answer the speed-limit share in a finding, which is not exported. Chen, Chen and Ewing's NYC study answers the direction of protected-only phasing's pedestrian effect, with no size. The rest of city-engine's 23 stand as engine-pack-cell-transmission answered them
+context: |
+  city-engine sent "what the engine still runs on its own defaults". It lists 23 items, read
+  against the pack at 9359308c and main at 8b1529df, and refreshed at city-engine 33d6ecd2. All
+  of them repeat items that engine-pack-outstanding and engine-pack-cell-transmission answered.
+  Three had sources within reach, and these were read on 2026-11-11:
+  - TCQSM 2nd edition (TCRP Report 100, 2003) Part 3, pp. 3-10 and 3-38 to 3-41. It restates
+    the HCM 2000's pedestrian crossing procedure, its reference R16. The HCM 2000 itself was not
+    read.
+  - DfT, *Vehicle speed compliance statistics for Great Britain: 2024*, published 25 June 2025.
+    The release was read; the SPE tables were not.
+  - Chen, Chen and Ewing 2015, *Accident Analysis and Prevention* 76. The abstract only.
+
+  The engine's figures are evidence about the engine. None is used below as evidence for a
+  claim.
+decision: |
+  **Exported now.**
+  - model/hcm-pedestrian-critical-gap, for item 11 (`midblock-crossing-speed`).
+    - Its formulation span is tcg = Lx/Sp + tps. It is now [verified] from the TCQSM's Eq 3-5
+      rather than inferred from two of NCHRP 562's values.
+    - It has two parameter sets:
+      - `elderly-20-percent-or-less`: walking_speed 1.2 m/s.
+      - `elderly-over-20-percent`: walking_speed 1.0 m/s.
+    - Each set carries start_up_time 3 s, which comes from the node with no set and so is
+      common to both.
+    - The m/s figures are the source's own, printed beside the ft/s ones. They were not
+      converted here. The 4 ft/s node stays in the omissions for its unit, with its reason.
+    - The node calls the start-up time ts, and the TCQSM calls it tps. The symbols differ and
+      the quantity is the same.
+
+  **Answered from what is now held, and not exported.**
+  - 11 (`midblock-crossing-wait`): the model's formulation also holds the HCM's two delays, as
+    the TCQSM restates them.
+    - Unsignalized, without pedestrian right-of-way: dp = (1/v)(e^(v·tcg) − v·tcg − 1)
+      (Eq 3-6).
+    - Signalized: dp = 0.5(C − g)²/C, with g the WALK plus 4 s (Eq 3-4).
+    - Where a refuge is used in two stages, the delay is computed for each direction and
+      summed.
+    - Over 30 s of delay, pedestrians "start exhibiting risk-taking behavior". Neither source
+      gives the evidence for the 30 s.
+
+    The pack's span is the critical gap, the first line, and the engine reaches the delays
+    through the span's node. The delays carry no constant of their own beyond Sp and tps,
+    which are exported. Their other inputs are the site's flow, crossing length, cycle and
+    WALK time. [inference] The unsignalized delay is Adams' delay for a random priority stream,
+    with the pedestrian as the minor stream. [inference] So it charges a lone pedestrian a wait
+    for the full critical gap. NCHRP 562's observed gaps were shorter than that, so the delay
+    likely overstates the wait at busy crossings. [inference] HCM 2010 and later were not read.
+  - 22 (`speed-limit-share`): finding/dft-2024-free-flow-speed-limit-exceedance holds the
+    share.
+    - At England's free-flow 20 mph sites in 2024, 76% of cars exceeded the limit, and 10%
+      exceeded it by more than 10 mph.
+    - On 30 mph roads the shares were 43% and 4%.
+    - Free-flow sites exclude junctions, hills, sharp bends, cameras and calming. DfT says the
+      20 mph sites are few, on through routes, and "unrepresentative of 20 mph roads in
+      general".
+
+    It is a share of vehicles at sampled sites, not a network estimate, and a cross-section,
+    not a before-and-after. No model takes it as a parameter, so it is not exported. The engine
+    may read it from the finding as the share for an uncalmed through route. The share on
+    residential 20 mph streets is [open].
+  - 23 (protected-only phasing): control-scheme/protected-left-turn-phasing now holds Chen,
+    Chen and Ewing 2015.
+    - The study covers 68 NYC intersections changed from permissive to protected/permissive or
+      protected-only, with a comparison group, by negative binomial GEE.
+    - The change did not significantly reduce intersection crashes.
+    - "the protected-only signal phasing does reduce the left-turn crashes and pedestrian
+      crashes", offset by "a possible increase in over-taking crashes".
+
+    The abstract gives no size, no interval and no split of sites by form. So the direction is
+    answered for New York: protected-only, kept apart, went with fewer pedestrian crashes. Its
+    size, and whether it holds in a city that allows right turn on red, are [open]. Nothing
+    here is a parameter, and nothing is exported.
+
+  **Standing as engine-pack-cell-transmission answered them.**
+  - 1–3 (merges and lane groups, lost times, green split and design flows): unchanged. No
+    source read here bears on them.
+  - 4 (Adams' form): unchanged in the pack. The pedestrian critical gap now states the same
+    form, for pedestrians, as a second node the engine can reach it through. How far any of the
+    forms holds within a permissive green is still [open].
+  - 5–9 (released opposing queues, yellow use, turns across crosswalks): unchanged.
+  - 10 and 15 (MUTCD's 3.5 ft/s, the fastest-path model in mph): still wait on the engine's
+    schema. Neither source read here prints a stated metric value for them.
+  - 12–14 (stop choice, lane-change rules, route lane changes and give-way braking): unchanged.
+  - 16 (heavy vehicles): unchanged.
+  - 17–19 (walkers): unchanged.
+  - 20 (PET threshold): held as [open] in performance-measure/post-encroachment-time, beside
+    SSAM's 5.0 s screen and Zhu's 2–3 s serious-cluster centres, as before. No threshold is
+    exported.
+  - 21 (bottleneck condition): unchanged.
+rationale: |
+  The pedestrian critical gap is exported because the TCQSM states its form and its walking
+  speeds, and states the speeds in m/s itself.
+  - The engine's ft/s block was a block on conversion, which the corpus does not do. A metric
+    figure the source prints is not a conversion, so the block does not reach it.
+  - The two speeds are two sets, not a choice made here, because the source makes the speed
+    turn on the share of elderly walkers. The engine picks the set by its population.
+  - The TCQSM is a restatement. The equations are the HCM 2000's as another TRB manual prints
+    them, and are verified as that. Whether a later HCM changed them is not known, and the node
+    says so.
+
+  The DfT share is held, not exported, because no model in the corpus consumes it. The source
+  restricts it to free-flow through routes, which is the case the engine asks about, a limit
+  set below the speed drivers choose. Making it a parameter would need a compliance model that
+  the corpus does not hold.
+
+  Chen 2015 is read from its abstract alone, so only what the abstract says is claimed. The
+  direction is verified as the authors' statement. The size stays [open] until the paper is
+  read.
