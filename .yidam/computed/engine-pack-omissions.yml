@@ -1,10 +1,10 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: 14f6ff14dd11e498b35151fff8b01f0ad7653b96
+input_commit: 9359308cac36aa4e1f282b3ac993d335edb0cae8
 exported:
-  models: 25
-  parameter_sets: 42
-  parameters: 194
+  models: 26
+  parameter_sets: 43
+  parameters: 196
   scenarios: 15
   fixtures: 27
   effects: 1
@@ -13,6 +13,8 @@ models:
     sets: [barka-2021]
   - model: model/brake-light-cellular-automaton.yml
     sets: [knospe-2000]
+  - model: model/cell-transmission-model.yml
+    sets: [daganzo-1993]
   - model: model/collision-free-speed-model.yml
     sets: [2015]
   - model: model/fambro-1977-permitted-left-turn-capacity.yml
