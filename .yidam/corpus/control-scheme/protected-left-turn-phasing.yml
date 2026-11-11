@@ -73,9 +73,21 @@ description: |
   leading protected phase cut them from 1.00 to 0.55, not marked significant, and pedestrian
   compliance fell from 86% to 62%. [verified] Mead reports both, citing Pratt, Songchitruska
   and Bonneson 2012 (not read). [verified] Source: pp. 79–80, Table 23. So, in New York at
-  least, adding a left-turn phase went with fewer pedestrian crashes. [inference] Whether
-  protected-only phasing, kept apart from protected/permissive, reduces pedestrian crashes is
-  still [open] here.
+  least, adding a left-turn phase went with fewer pedestrian crashes. [inference]
+
+  **Protected-only, kept apart.** Chen, Chen and Ewing studied 68 New York City intersections
+  changed from permissive to protected/permissive or protected-only. They compared crashes
+  before and after against comparison intersections by negative binomial GEE. [verified] The
+  change "does not result in a significant reduction in intersection crashes". "Though the
+  protected-only signal phasing does reduce the left-turn crashes and pedestrian crashes, this
+  reduction was offset by a possible increase in over-taking crashes." [verified] Source:
+  [Chen, Chen and Ewing 2015](../../catalog/chen-chen-ewing-2015-left-turn-phasing-nyc.md),
+  abstract. So the one study held that splits the forms finds the pedestrian benefit under
+  protected-only. [verified] That fits a permissive period keeping the conflict for part of
+  every cycle. [inference] The abstract gives no size for it, no interval, and no split of the
+  68 sites by form. [verified] Whether protected-only reduces pedestrian crashes is answered
+  here in direction, for New York. How much it does so, and whether the result holds outside a
+  city that bans right turn on red, is still [open].
 properties:
   control_type: signal-phasing
   right_of_way: |
@@ -111,6 +123,8 @@ links:
   - target: ../../catalog/tainter-2018-fya-all-red-clearance-thesis.md
     relationship: cites
   - target: ../../catalog/fhwa-hrt-19-036.md
+    relationship: cites
+  - target: ../../catalog/chen-chen-ewing-2015-left-turn-phasing-nyc.md
     relationship: cites
   - target: ../control-scheme.ont.yml
     relationship: instance-of
