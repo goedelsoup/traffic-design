@@ -53,7 +53,15 @@ description: |
   section to 6.4 km beyond it. [verified] Source:
   [De Pauw et al. 2015](../../catalog/de-pauw-2015-flemish-motorway-speed-cameras-section-control.md)
   Figures 1–3. So a spot camera moves speed choice only near itself, and section control
-  along its length and, on that road, beyond it. [inference]
+  along its length and, on that road, beyond it. [inference] On British 30 mph roads, "near"
+  reached further. Fixed cameras there cut mean speed by an average of 4.4 mph, and the cut
+  was comparable over monitored lengths of up to 250 m, 500 m and 1 km. [verified] Source:
+  [Wilson et al. 2010](../../catalog/wilson-2010-cochrane-speed-cameras.md), Table 3, the GB
+  30 mph roads nationwide row, which gives no speed per length. [verified] The same review
+  found effects stronger near camera sites than in the wider area, and stronger on urban
+  roads than rural ones. Its distance-halo studies were rural and "defied comparison".
+  [verified] So on a 30 mph street a fixed camera's fall in speed may hold for up to a
+  kilometre of the route, wider than the Flemish motorway camera's. [inference]
   At a school-zone camera on a city street, part of that has been measured. At seven fixed
   cameras on arterials beside four Seattle elementary schools, with a 20 mph limit in school
   travel hours, mean speed over the camera's loops fell 1.12 mph (0.60–1.64) once citations
@@ -72,8 +80,14 @@ description: |
   [Retting et al. 2008](../../catalog/retting-farmer-mccartt-2008-montgomery-county-speed-cameras.md), abstract. So on city streets some of the
   effect reaches streets with no camera, unlike the Flemish spot cameras. Signed streets
   without a camera kept more than half of the camera sites' fall. [inference] Only the abstract was read, and it does not
-  say how far those streets were from a camera or how mean speed changed. [verified] How
-  speed falls off with distance from a school-zone camera on a city street is still [open].
+  say how far those streets were from a camera or how mean speed changed. [verified] What
+  is still [open] is narrower: the shape of the fall-off within a school zone, in metres,
+  for a camera that enforces only in school hours on a 20–25 mph street. No study read here
+  gives speed in distance bands at one. Studies that may answer it were found but could not
+  be read: Gouda & El-Basyouny 2017 on mobile cameras on Edmonton urban roads
+  (doi:10.3141/2660-05), Hu & McCartt 2016 on Montgomery County's corridor cameras
+  (doi:10.1080/15389588.2016.1189076), and Howard et al. 2025 on Toronto school-zone cameras
+  (doi:10.1136/ip-2024-045561). [open]
   At a corner, speed choice shows up as the speed of the turn across the crosswalk. [inference]
   Speed choice rests partly on perceived speed, and what the eye sees can bias it. In a
   simulator, drivers holding a target speed drove 70.9 km/h in dense [fog](../context/fog.yml)
@@ -140,6 +154,8 @@ links:
   - target: ../../catalog/quistberg-2019-seattle-school-zone-speed-cameras.md
     relationship: cites
   - target: ../../catalog/retting-farmer-mccartt-2008-montgomery-county-speed-cameras.md
+    relationship: cites
+  - target: ../../catalog/wilson-2010-cochrane-speed-cameras.md
     relationship: cites
   - target: ../control-scheme/automated-speed-enforcement.yml
     relationship: related-to
