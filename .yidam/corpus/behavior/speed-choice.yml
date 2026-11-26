@@ -37,10 +37,37 @@ description: |
     how well limits track speeds, not what a sign does to them. [inference] At 30 mph sites,
     on-street parking went with 7.6 mph lower speeds, but with t = −0.99 on 15 sites.
     [verified] Source: Table 18.
+  - *Against each other, on the same roads.* On 19 Minnesota highways entering towns, one
+    regression held each feature against the limit and against the others. The features were
+    a single-lane roundabout within 500 ft (−6.96 mph), a raised median (−3.10), on-street
+    parking (−1.71), a depressed median (−1.33), a marked crosswalk (−1.27), curb and gutter
+    (−0.98) and a two-way left-turn lane (−0.71). A bike lane went with +0.39 mph, and 11 against
+    12 ft lanes made no significant difference. [verified] Against the 60 mph baseline, a 40
+    mph zone ran 18.33 mph slower and a 30 mph zone 28.12 mph slower. [verified] Source:
+    [Savolainen et al. 2024](../../catalog/savolainen-2024-mndot-complete-streets-speed-impacts.md)
+    Table 5. The limit there is entangled with the town it marks. The authors note that features
+    came "in combination with the speed limit reduction", and the town itself is not in the
+    model. [verified] So "limit" in that table means the limit and the unmeasured town together,
+    about 1 mph per 1 mph of limit. That is several times what a sign alone did in Edinburgh or
+    Wales. [inference]
+  - *The same street, limit on and off.* At 15 Nevada school zones with mostly flashing
+    beacons, mean speed in school periods fell by a median 0.76 of the cut in limit (range
+    0.24–1.17). At W. Desert Inn Rd. the limit went from 45 to 15 mph and the mean from 34.41 to
+    15.76 mph. [verified] Source:
+    [Wang et al. 2024](../../catalog/unr-cater-2024-nevada-school-zone-speed-study.md) Tables
+    3.4–3.5; the ratio is computed here. School hours also bring children, crossing guards and
+    other traffic, so this is the limit, the flasher and the school day together. [verified]
   The cues that cost the driver something to ignore, a jolt, rumble or vibration, move speed
   by 4–5 mph, at least as much as a 10 mph cut in the limit does, but only near the device. Paint and
-  colour move it by nothing measurable. [inference] No study read sets the cues against each
-  other on the same streets, so how much each contributes in a given design is still [open].
+  colour move it by nothing measurable. [inference] Set against each other on the same roads,
+  the ranking holds. Deflection at a roundabout moves speed most, then a kerbed median, then
+  parking and the edge of the road, and painted space least or not at all. [inference] A limit
+  moves speed by a seventh to a third of its cut when only the sign changes. It moves it by
+  three quarters or more when the sign comes with a town or a school day that gives it a reason.
+  [inference] What is still [open] is narrower. No study read separates the sign from that
+  reason, nor any cue from the rest on an urban street with narrow lanes, where the Minnesota
+  roads sampled none. How these effects add when combined is also untested; the Minnesota
+  authors name it as future work. [open]
   Enforcement can move speed choice where the street itself does not. After New York City
   switched on a school-zone speed camera, its violations of more than 10 mph over the limit
   fell 26.5% from the first month to the second and were 47.7% below "baseline" by the fifth.
@@ -53,7 +80,15 @@ description: |
   section to 6.4 km beyond it. [verified] Source:
   [De Pauw et al. 2015](../../catalog/de-pauw-2015-flemish-motorway-speed-cameras-section-control.md)
   Figures 1–3. So a spot camera moves speed choice only near itself, and section control
-  along its length and, on that road, beyond it. [inference]
+  along its length and, on that road, beyond it. [inference] On British 30 mph roads, "near"
+  reached further. Fixed cameras there cut mean speed by an average of 4.4 mph, and the cut
+  was comparable over monitored lengths of up to 250 m, 500 m and 1 km. [verified] Source:
+  [Wilson et al. 2010](../../catalog/wilson-2010-cochrane-speed-cameras.md), Table 3, the GB
+  30 mph roads nationwide row, which gives no speed per length. [verified] The same review
+  found effects stronger near camera sites than in the wider area, and stronger on urban
+  roads than rural ones. Its distance-halo studies were rural and "defied comparison".
+  [verified] So on a 30 mph street a fixed camera's fall in speed may hold for up to a
+  kilometre of the route, wider than the Flemish motorway camera's. [inference]
   At a school-zone camera on a city street, part of that has been measured. At seven fixed
   cameras on arterials beside four Seattle elementary schools, with a 20 mph limit in school
   travel hours, mean speed over the camera's loops fell 1.12 mph (0.60–1.64) once citations
@@ -72,8 +107,14 @@ description: |
   [Retting et al. 2008](../../catalog/retting-farmer-mccartt-2008-montgomery-county-speed-cameras.md), abstract. So on city streets some of the
   effect reaches streets with no camera, unlike the Flemish spot cameras. Signed streets
   without a camera kept more than half of the camera sites' fall. [inference] Only the abstract was read, and it does not
-  say how far those streets were from a camera or how mean speed changed. [verified] How
-  speed falls off with distance from a school-zone camera on a city street is still [open].
+  say how far those streets were from a camera or how mean speed changed. [verified] What
+  is still [open] is narrower: the shape of the fall-off within a school zone, in metres,
+  for a camera that enforces only in school hours on a 20–25 mph street. No study read here
+  gives speed in distance bands at one. Studies that may answer it were found but could not
+  be read: Gouda & El-Basyouny 2017 on mobile cameras on Edmonton urban roads
+  (doi:10.3141/2660-05), Hu & McCartt 2016 on Montgomery County's corridor cameras
+  (doi:10.1080/15389588.2016.1189076), and Howard et al. 2025 on Toronto school-zone cameras
+  (doi:10.1136/ip-2024-045561). [open]
   At a corner, speed choice shows up as the speed of the turn across the crosswalk. [inference]
   Speed choice rests partly on perceived speed, and what the eye sees can bias it. In a
   simulator, drivers holding a target speed drove 70.9 km/h in dense [fog](../context/fog.yml)
@@ -140,6 +181,12 @@ links:
   - target: ../../catalog/quistberg-2019-seattle-school-zone-speed-cameras.md
     relationship: cites
   - target: ../../catalog/retting-farmer-mccartt-2008-montgomery-county-speed-cameras.md
+    relationship: cites
+  - target: ../../catalog/wilson-2010-cochrane-speed-cameras.md
+    relationship: cites
+  - target: ../../catalog/savolainen-2024-mndot-complete-streets-speed-impacts.md
+    relationship: cites
+  - target: ../../catalog/unr-cater-2024-nevada-school-zone-speed-study.md
     relationship: cites
   - target: ../control-scheme/automated-speed-enforcement.yml
     relationship: related-to
