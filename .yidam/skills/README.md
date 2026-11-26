@@ -1,8 +1,8 @@
 # skills
 
-Domain-specific skills available to agents in this repository. Generic skills inherited
-from yidam live in [`.yidam/.vendor/prelude/skills/`](../.vendor/prelude/skills/); skills that require
-knowledge of this domain's corpus or toolkit live here.
+Domain-specific skills available to agents in this repository: skills that require
+knowledge of this domain's corpus or toolkit live here. The yidam prelude carries no
+generic skills at the current pin — see *Inherited from prelude* below.
 
 No domain skills exist at genesis; add each when the procedure has been run by hand more than
 once. The three this domain is expected to need:
@@ -36,6 +36,6 @@ _No domain-specific skills yet._
 
 ## Inherited from prelude
 
-| Skill | Purpose |
-|---|---|
-| [`bootstrap`](../.vendor/prelude/skills/bootstrap.md) | Repository initialization |
+None. The prelude's only generic skill, `bootstrap`, was retired upstream at template
+v0.17.0 (pin `d36075cd`); this repository was bootstrapped long before, and its history
+keeps the record of that.
