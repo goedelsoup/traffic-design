@@ -43,7 +43,7 @@ Sorted by: kind, then alphabetically.
 | [pedestrian-gap-acceptance.yml](behavior/pedestrian-gap-acceptance.yml) | behavior | Pedestrian gap acceptance at an uncontrolled crossing | 10 | 10v / 6i / 0o | — | 65 |
 | [pedestrian-red-light-crossing.yml](behavior/pedestrian-red-light-crossing.yml) | behavior | Pedestrian crossing against the signal | 6 | 11v / 5i / 2o | 2v / 0i / 0o | 62 |
 | [pedestrian-scanning-before-crossing.yml](behavior/pedestrian-scanning-before-crossing.yml) | behavior | Pedestrian scanning before crossing (looking left and right) | 7 | 7v / 2i / 1o | — | 43 |
-| [speed-choice.yml](behavior/speed-choice.yml) | behavior | Driver speed choice | 21 | 22v / 16i / 2o | 1v / 2i / 0o | 149 |
+| [speed-choice.yml](behavior/speed-choice.yml) | behavior | Driver speed choice | 22 | 25v / 17i / 3o | 1v / 2i / 0o | 165 |
 | [stop-go-decision-at-yellow.yml](behavior/stop-go-decision-at-yellow.yml) | behavior | Stop-or-go decision at yellow onset | 3 | 0v / 2i / 0o | — | 16 |
 | [walking-direction-along-carriageway.yml](behavior/walking-direction-along-carriageway.yml) | behavior | Which way a pedestrian faces when walking along the carriageway | 13 | 18v / 19i / 1o | 1v / 3i / 0o | 114 |
 | [active-work-zone.yml](context/active-work-zone.yml) | context | Active road work zone | 9 | 17v / 11i / 2o | 2v / 0i / 0o | 97 |
