@@ -1,0 +1,40 @@
+id: engine-pack-corpus-commit
+summary: The engine pack keeps corpus_commit, the input commit of the run that wrote it, because city-engine's pack schema requires it and city-engine holds each pin to it; so engine-pack.json is new bytes at every run and can never reproduce its receipt. The omissions file stops carrying input_commit, which nothing reads. The collision with the prelude's rule is sent upstream as a misfit
+context: |
+  At cli/v0.27.0 `yidam doctor` warns `run-output-stamps-input-commit` for both files
+  engine-pack writes. The vendored prelude (directories.md, *`$YIDAM_GRAPH`*) says
+  `$YIDAM_INPUT_COMMIT` is not to be written into an output: the receipt already records it,
+  and an output that carries it is new at every run, so a re-run can never show the answer held.
+
+  The two files carry it for different reasons. Read in city-engine on 2026-11-26:
+  - engine-pack.json carries it as `corpus_commit`, which city-engine's
+    schema/engine-pack.schema.json lists as required, a 40-hex string described as "the corpus
+    commit every span was read at". city-engine's corpora.toml sets each pack_commit to its
+    pack's corpus_commit, and a test (corpora_toml_pins_each_pack_at_its_corpus_commit in
+    crates/pack/tests/load.rs) holds the two equal.
+  - engine-pack-omissions.yml carries it as a header line, `input_commit:`. city-engine's
+    README and open questions read the omissions file's reasons. Nothing there reads that line.
+decision: |
+  - **The omissions file drops `input_commit`.** The receipt in `.yidam/runs/` already names
+    the commit. With the line gone, a re-run against unchanged inputs can reproduce the file.
+  - **The pack keeps `corpus_commit`, from `$YIDAM_INPUT_COMMIT` as before.** It is part of the
+    consumer's contract, not this repository's to drop. So engine-pack.json is new bytes at
+    every run, and the step stays one whose re-runs always commit. The doctor warning stands
+    for that one file, and it is expected.
+  - **Sent upstream as a misfit, asking to narrow the norm.** The rule is right for an output
+    this corpus reads back. It does not reach an output whose consumer requires the provenance
+    inside the artifact. A step could declare that it does so, and doctor would stop warning.
+    The draft names this case.
+rationale: |
+  - **The consumer's schema decides what the pack carries.** Dropping corpus_commit would make
+    every pack fail city-engine's validation and break its pin test. Faking it with a fixed or
+    older commit would make the field false: the spans are checked at the run's input commit,
+    and the field says so.
+  - **No stable commit is reachable from the step.** [inference] The last commit that touched
+    the step's reads would reproduce, but `yidam run` invokes the step in a scratch tree holding
+    only those reads, with no history to ask.
+  - **The omissions line had no reader.** Keeping it would cost the reproducibility of a file
+    for nothing.
+  - [inference] The sibling corpora that write engine packs for city-engine inherit the same
+    schema, so the misfit is not this repository's alone. That is what the upstream report
+    argues from.

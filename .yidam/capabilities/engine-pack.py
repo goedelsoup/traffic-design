@@ -1101,8 +1101,8 @@ def main():
     n_params = sum(len(s["parameters"]) for m in pack["models"] for s in m["parameter_sets"])
     lines = [
         "# What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by",
-        "# .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.",
-        f"input_commit: {commit}",
+        "# .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml. The input",
+        "# commit is in the run's receipt, not here: .yidam/decisions/engine-pack-corpus-commit.yml.",
         "exported:",
         f"  models: {len(pack['models'])}",
         f"  parameter_sets: {sum(len(m['parameter_sets']) for m in pack['models'])}",
