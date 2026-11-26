@@ -24,7 +24,7 @@ decision: |
   - **Sent upstream as a misfit, asking to narrow the norm.** The rule is right for an output
     this corpus reads back. It does not reach an output whose consumer requires the provenance
     inside the artifact. A step could declare that it does so, and doctor would stop warning.
-    The draft names this case.
+    Filed as `yidam#1600` (https://github.com/goedelsoup/yidam/issues/1600).
 rationale: |
   - **The consumer's schema decides what the pack carries.** Dropping corpus_commit would make
     every pack fail city-engine's validation and break its pin test. Faking it with a fixed or
