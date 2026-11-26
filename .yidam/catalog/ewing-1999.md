@@ -1,6 +1,6 @@
 ---
 name: Ewing 1999 — Traffic Calming State of the Practice
-description: ITE/FHWA (FHWA-RD-99-135) review of traffic calming impacts; Chapter 5a speed impacts and Appendix B midpoint speeds vs. hump spacing on 57 streets read.
+description: ITE/FHWA (FHWA-RD-99-135) review of traffic calming impacts; Chapter 5a speed impacts (including Table 5.1 by measure) and Appendix B midpoint speeds vs. hump spacing on 57 streets read.
 type: report
 obtained: true
 retrieved: 2026-09-30
@@ -26,6 +26,11 @@ read from Wayback copies of ITE's own PDFs.
 - **pp.103–104, Portland:** after calming with 14-ft humps, 85th-percentile speeds "fell to
   about 21 mph at the humps themselves, 26 mph at a point 100 feet upstream, and 25 mph 100
   feet downstream".
+- **Table 5.1, p.104** (85th-percentile speed downstream of each measure): narrowings, 7
+  sites, 32.3 mph after, an average change of −2.6 mph (SD 5.5), against −7.6 for 179 12-ft
+  humps, −6.6 for 58 22-ft tables, −4.8 for 5 one-lane slow points and −3.9 for 45 circles.
+  The narrowings' percentage change is given as −4% (SD 22), which does not match −2.6 on a
+  base near 35 mph; the percentages are probably per-site averages. [inference]
 - **p.104:** before-and-after data on 58 streets indicate "speeds increase approximately 0.5 to
   1.0 mph for every 100 feet of separation for hump spacing up to 1,000 feet". Also: "even
   with wide spacing of slow points, speeds after traffic calming do not rise all the way to
