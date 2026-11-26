@@ -37,10 +37,37 @@ description: |
     how well limits track speeds, not what a sign does to them. [inference] At 30 mph sites,
     on-street parking went with 7.6 mph lower speeds, but with t = −0.99 on 15 sites.
     [verified] Source: Table 18.
+  - *Against each other, on the same roads.* On 19 Minnesota highways entering towns, one
+    regression held each feature against the limit and against the others. The features were
+    a single-lane roundabout within 500 ft (−6.96 mph), a raised median (−3.10), on-street
+    parking (−1.71), a depressed median (−1.33), a marked crosswalk (−1.27), curb and gutter
+    (−0.98) and a two-way left-turn lane (−0.71). A bike lane went with +0.39 mph, and 11 against
+    12 ft lanes made no significant difference. [verified] Against the 60 mph baseline, a 40
+    mph zone ran 18.33 mph slower and a 30 mph zone 28.12 mph slower. [verified] Source:
+    [Savolainen et al. 2024](../../catalog/savolainen-2024-mndot-complete-streets-speed-impacts.md)
+    Table 5. The limit there is entangled with the town it marks. The authors note that features
+    came "in combination with the speed limit reduction", and the town itself is not in the
+    model. [verified] So "limit" in that table means the limit and the unmeasured town together,
+    about 1 mph per 1 mph of limit. That is several times what a sign alone did in Edinburgh or
+    Wales. [inference]
+  - *The same street, limit on and off.* At 15 Nevada school zones with mostly flashing
+    beacons, mean speed in school periods fell by a median 0.76 of the cut in limit (range
+    0.24–1.17). At W. Desert Inn Rd. the limit went from 45 to 15 mph and the mean from 34.41 to
+    15.76 mph. [verified] Source:
+    [Wang et al. 2024](../../catalog/unr-cater-2024-nevada-school-zone-speed-study.md) Tables
+    3.4–3.5; the ratio is computed here. School hours also bring children, crossing guards and
+    other traffic, so this is the limit, the flasher and the school day together. [verified]
   The cues that cost the driver something to ignore, a jolt, rumble or vibration, move speed
   by 4–5 mph, at least as much as a 10 mph cut in the limit does, but only near the device. Paint and
-  colour move it by nothing measurable. [inference] No study read sets the cues against each
-  other on the same streets, so how much each contributes in a given design is still [open].
+  colour move it by nothing measurable. [inference] Set against each other on the same roads,
+  the ranking holds. Deflection at a roundabout moves speed most, then a kerbed median, then
+  parking and the edge of the road, and painted space least or not at all. [inference] A limit
+  moves speed by a seventh to a third of its cut when only the sign changes. It moves it by
+  three quarters or more when the sign comes with a town or a school day that gives it a reason.
+  [inference] What is still [open] is narrower. No study read separates the sign from that
+  reason, nor any cue from the rest on an urban street with narrow lanes, where the Minnesota
+  roads sampled none. How these effects add when combined is also untested; the Minnesota
+  authors name it as future work. [open]
   Enforcement can move speed choice where the street itself does not. After New York City
   switched on a school-zone speed camera, its violations of more than 10 mph over the limit
   fell 26.5% from the first month to the second and were 47.7% below "baseline" by the fifth.
@@ -156,6 +183,10 @@ links:
   - target: ../../catalog/retting-farmer-mccartt-2008-montgomery-county-speed-cameras.md
     relationship: cites
   - target: ../../catalog/wilson-2010-cochrane-speed-cameras.md
+    relationship: cites
+  - target: ../../catalog/savolainen-2024-mndot-complete-streets-speed-impacts.md
+    relationship: cites
+  - target: ../../catalog/unr-cater-2024-nevada-school-zone-speed-study.md
     relationship: cites
   - target: ../control-scheme/automated-speed-enforcement.yml
     relationship: related-to
