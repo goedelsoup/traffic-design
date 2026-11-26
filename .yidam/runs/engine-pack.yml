@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 73978ad96a1536fee2c08bcf50ce233f22e43a466bfa79864fd22324a3b4c449
+input_state: 680136d13a8c4eb8b45728694f7ae1a4c93de36845b7d5ab20880638f1e42152
 input:
-  commit: 0bd97e7bbd960c2fd257688de43c23005cecd4e8
+  commit: ee5badb4f2cb584d173190507a5a613a25092ed5
   manifest_sha256: c59349371e23dd8db16c068f59a3658aff3449e5a4d65fd5caf4d5fea99febe4
   config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
   reads:
@@ -28,7 +28,7 @@ input:
   - .yidam/corpus/human-factor/walking-speed.yml
   files:
   - path: .yidam/capabilities/engine-pack.py
-    sha256: c4adf3cf57c28f8c128a80109a46941c3dd10f0a96a46d0faeb5ce1eef802220
+    sha256: 7bb49f38319a6be7517909fb0bc3f33bc705643c30081d37c24ac4443a53ad94
   - path: .yidam/corpus/finding/bottleneck-specific-flow-experiments.yml
     sha256: 29a25d020730c401be383f45e7492cee8a41a15d4ae6ba133f5aeca8dc9f2062
   - path: .yidam/corpus/finding/idm-red-light-start-stop.yml
@@ -519,6 +519,6 @@ writes:
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 49f7d9230f1038951b038e8687c9d7abbdb7abc052082cd92b6f8e7ace285651
+  sha256: e444a998fd7ef149572af73467e07e52df0bb9c827e9b7203b75ef2a9f9b9132
 - path: .yidam/computed/engine-pack.json
-  sha256: d8c7ccdb0e92e8316d66933a7820f5d2eec6dd455860337b28e7e5663787671d
+  sha256: 6db69e3d7fb86a71009389f437a9e805d74c4f52a9344212e0416290b24006c3
