@@ -50,11 +50,43 @@ description: |
   almost 60 mph). There is no evidence that the presence of curb and gutter results in lower
   speeds for a facility." [verified] Source: [NCHRP 504](../../catalog/nchrp-504.md) Table 13,
   plot 13.10, p.33. The plot does not give the kerbed lanes' widths, and the sites differed in
-  much else. [verified] So a hard edge alone is not shown to slow traffic, and whether a
-  narrower lane bounded by a kerb slows urban traffic is still not tested in the sources read.
-  [open] It is a central point of dispute between the
-  capacity-oriented and the self-explaining-street traditions, and the corpus holds the
-  mechanism open.
+  much else. [verified] So a hard edge alone is not shown to slow traffic. [inference]
+
+  **Kerbed lanes on urban streets.** Three more sources bear on a kerb, and none finds that a
+  kerbed narrow lane slows traffic much.
+  - *Across Atlanta streets.* GPS speeds from over 200 randomly recruited drivers on 29 urban
+    corridors, posted 30–40 mph, with lanes 2.8–4.6 m wide. On tangents a raised kerb went with
+    85th-percentile speeds *higher* by 4.8 km/h (95% CI 3.1–6.6), and by 2.8 km/h with the
+    limit in the model. Lane width was not retained. Sidewalks (−6.8 km/h) and on-street
+    parking (−5.1) went with lower speeds. [verified] Source:
+    [Wang 2006](../../catalog/wang-2006-urban-operating-speed-gps.md) Tables 7-3 and 7-6. On
+    curves, wider lanes went with higher speeds, +1.2 km/h per metre, until the limit entered and
+    lane width lost significance. [verified] Source: Table 7-10, §7.3.1.1. The author reads the
+    kerb as shielding the lane from trees and poles. [verified] That is the opposite of the
+    pathway's step through lateral margin, though narrow lanes there sit on two-lane roads and
+    the design is cross-sectional. [inference]
+  - *Against other cues, on the same roads.* On 48 Minnesota sites where rural highways enter
+    towns, kerb and gutter carried −0.98 mph against −3.10 for a raised median and −1.71 for
+    parking, and 11-ft lanes did not differ from 12-ft. [verified] Source:
+    [Savolainen et al. 2024](../../catalog/savolainen-2024-mndot-complete-streets-speed-impacts.md)
+    Table 5.
+  - *Before and after, kerb build-outs.* Ewing's summary gives "narrowings" an average 85th-
+    percentile fall of 2.6 mph over 7 sites (SD 5.5), the smallest of the horizontal measures
+    after diagonal diverters, against 7.6 for 12-ft humps. [verified] Source:
+    [Ewing 1999](../../catalog/ewing-1999.md) Table 5.1, p.104. FHWA's compilation lists
+    mid-block chokers at 1–4 mph falls in the 85th percentile on urban residential streets,
+    and neckdowns at intersections with no fall or a rise of 1–4 mph. Chicanes, which bend the
+    path as well as narrow it, give 3–9 mph. [verified] Source:
+    [FHWA-SA-14-101](../../catalog/fhwa-sa-14-101-speed-countermeasures-desktop-reference.md)
+    pp. 1–2. These are small samples, mostly without controls. [verified]
+
+  So a kerb bounding a narrower lane is associated with little or no fall in urban speed. A
+  build-out gives a few mph, and deflection gives more than narrowing does. [inference] That
+  fits a pathway carried by the path a driver must steer, not by the width alone.
+  [inference] Still not tested in the sources read: a before–after study that narrows a
+  kerbed urban lane *without* adding deflection, parking or a lower limit. [open] It is a
+  central point of dispute between the capacity-oriented and the self-explaining-street
+  traditions, and the corpus holds the mechanism open.
 properties:
   pathway: |
     A narrower lane reduces the lateral margin between the vehicle and the lane edge or
@@ -79,6 +111,14 @@ links:
   - target: ../../catalog/hadayeghi-2006-coloured-slurry-lane-narrowing.md
     relationship: cites
   - target: ../../catalog/fhwa-hrt-08-063.md
+    relationship: cites
+  - target: ../../catalog/wang-2006-urban-operating-speed-gps.md
+    relationship: cites
+  - target: ../../catalog/savolainen-2024-mndot-complete-streets-speed-impacts.md
+    relationship: cites
+  - target: ../../catalog/ewing-1999.md
+    relationship: cites
+  - target: ../../catalog/fhwa-sa-14-101-speed-countermeasures-desktop-reference.md
     relationship: cites
   - target: ../mechanism.ont.yml
     relationship: instance-of
