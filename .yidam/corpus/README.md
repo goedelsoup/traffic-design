@@ -477,7 +477,7 @@ Sorted by: kind, then alphabetically.
 | [pedestrian-behavioral-heuristics-model.yml](model/pedestrian-behavioral-heuristics-model.yml) | model | Pedestrian behavioural heuristics model | 12 | 21v / 10i / 1o | 5v / 3i / 0o | 110 |
 | [pouw-2024-stair-speed-mixture.yml](model/pouw-2024-stair-speed-mixture.yml) | model | Pouw et al. two-Gaussian stair speed distribution | 6 | 3v / 1i / 1o | 0v / 3i / 0o | 35 |
 | [single-file-required-length.yml](model/single-file-required-length.yml) | model | Single-file required-length relation | 6 | 4v / 2i / 0o | 0v / 2i / 0o | 33 |
-| [social-force-model.yml](model/social-force-model.yml) | model | Social force model | 15 | 18v / 7i / 8o | 0v / 3i / 1o | 132 |
+| [social-force-model.yml](model/social-force-model.yml) | model | Social force model | 18 | 26v / 9i / 9o | 0v / 4i / 0o | 164 |
 | [time-to-collision-power-law.yml](model/time-to-collision-power-law.yml) | model | Anticipatory time-to-collision power law for pedestrian interaction | 12 | 17v / 5i / 1o | 0v / 2i / 0o | 80 |
 | [webster-optimum-cycle-length.yml](model/webster-optimum-cycle-length.yml) | model | Webster optimum cycle length | 9 | 11v / 8i / 1o | 0v / 1i / 0o | 66 |
 | [weidmann-speed-density-function.yml](model/weidmann-speed-density-function.yml) | model | Weidmann's speed–density function | 8 | 12v / 5i / 0o | — | 57 |
