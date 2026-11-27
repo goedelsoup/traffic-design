@@ -50,6 +50,12 @@ description: |
   U-turn more often, or each U-turn is riskier, needs a count of U-turns, which no source here
   gives. Why they turn, to pick up or set down, is not recorded. [open]
   See [taxi or private hire car](../vehicle-type/taxi-or-private-hire-car.yml).
+  **At a street's end.** The turn held here crosses an opposing stream in one sweep. A
+  vehicle turning at a dead end, with no stream to cross and room only to reverse or sweep
+  a turning head, is a different manoeuvre, and no source the corpus holds observes it.
+  [inference] How much room a car or a lorry needs to turn at a street's end, and how drivers
+  do it, are [open]. A separate maneuver kind for it would have no instance to hold, so the
+  schema is left as it is. [inference]
 properties:
   maneuver_kind: left-turn
 links:

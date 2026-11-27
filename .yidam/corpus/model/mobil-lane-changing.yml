@@ -41,6 +41,11 @@ description: |
   Descriptive Aspects. The simulation reports changes per hour-km, not shares of vehicles.
   [verified] So the two cannot be set against each other without the trajectory files.
   [inference]
+  **Scope of the safety criterion.** The paper states b_safe for the follower in the target
+  lane of a lane change and for nothing else. [verified] Source: p. 5. It does not say
+  whether a vehicle entering at a road's upstream end, or placed on the road otherwise, should
+  meet it; that is [open]. See the
+  [Intelligent Driver Model](intelligent-driver-model.yml) on insertion.
 properties:
   model_family: microscopic-simulation
   formulation: |

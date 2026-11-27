@@ -4,9 +4,9 @@
 exported:
   models: 26
   parameter_sets: 44
-  parameters: 199
+  parameters: 202
   scenarios: 15
-  fixtures: 27
+  fixtures: 30
   effects: 1
 models:
   - model: model/bpr-volume-delay-function.yml
@@ -79,10 +79,6 @@ omitted_parameters:
     reason: "unit 'cells' has no engine unit"
   - node: parameter/brake-light-cellular-automaton-vmax.yml
     reason: "unit 'cells/s' has no engine unit"
-  - node: parameter/fastest-path-speed-radius-coefficient-minus.yml
-    reason: "unit 'mph, with R in ft' has no engine unit"
-  - node: parameter/fastest-path-speed-radius-coefficient-plus.yml
-    reason: "unit 'mph, with R in ft' has no engine unit"
   - node: parameter/floor-field-cellular-automaton-alpha.yml
     reason: "distribution swept without the values the schema needs for it"
   - node: parameter/floor-field-cellular-automaton-kd.yml
@@ -103,12 +99,8 @@ omitted_parameters:
     reason: "unit 'pc/bicycle' has no engine unit"
   - node: parameter/hcm-2010-roundabout-entry-capacity-pce-heavy-vehicle.yml
     reason: "unit 'pc/veh' has no engine unit"
-  - node: parameter/hcm-pedestrian-critical-gap-walking-speed.yml
-    reason: "unit 'ft/s' has no engine unit"
   - node: parameter/mobil-lane-changing-p.yml
     reason: "distribution swept without the values the schema needs for it"
-  - node: parameter/mutcd-pedestrian-signal-timing-clearance-walking-speed.yml
-    reason: "unit 'ft/s' has no engine unit"
   - node: parameter/nist-tn-1839-stair-exit-flow-correlation-exit-time-coefficient.yml
     reason: "unit 's, with Pf in persons and Df in m' has no engine unit"
   - node: parameter/nist-tn-1839-stair-exit-flow-correlation-flow-coefficient.yml
@@ -157,6 +149,10 @@ omitted_parameters:
     reason: "no [verified] within 600 bytes of its value"
   - node: parameter/zgonnikov-2024-left-turn-go-probability-b-tta-typical-driver.yml
     reason: "no [verified] within 600 bytes of its value"
+  - node: parameter/hcm-pedestrian-critical-gap-walking-speed.yml
+    reason: "set elderly-over-20-percent already has walking_speed"
+  - node: parameter/hcm-pedestrian-critical-gap-walking-speed.yml
+    reason: "set elderly-20-percent-or-less already has walking_speed"
 omitted_fixtures:
   - fixture: idm-ring-22-min-speed
     reason: "the slowest car takes one figure in each of the ring's two end states (0 and 2.1–2.2 km/h), and a fixture cannot name the state a draw ends in; a band joining them would admit unsettled figures no settled draw gives"

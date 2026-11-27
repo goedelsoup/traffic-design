@@ -68,6 +68,13 @@ description: |
   gap? [inference] No source read here compares collisions at junctions built to the two
   sizings. Whether the UK splay or the US sight line has fewer casualties is [open] in this
   corpus.
+  **Spacing and angle.** The corpus holds no minimum spacing between junctions on a city
+  street, and no angle below which an arm may not meet another. [verified] The AASHTO Green
+  Book of 2018 is registered in the catalog but not obtained, so what it states on either is
+  unread, and the [Manual for Streets](../../catalog/manual-for-streets-2007.md) sections
+  read give neither. [verified] So both are
+  [open]. What a skew does to a crossing's length and clearance time is held, as geometry, in
+  [the pedestrian change interval](pedestrian-change-interval.yml).
 properties:
   symbol: ISD; X and Y distances
   unit: m

@@ -64,6 +64,15 @@ UNITS = {
     "minutes/week": "min/week",
     # Mapped for the sneakers of HCM 2000 lane-group capacity; see .yidam/decisions/engine-pack-outstanding.yml.
     "veh": "veh",
+    # Added with city-engine's schema at dabc23f0 and 6b1e52df; see .yidam/decisions/engine-pack-units-and-positions.yml.
+    "ft/s": "ft/s", "mph": "mph",
+    # The fastest-path coefficient A carries R's unit; the pack's unit is A's, and the set says R's.
+    "mph, with R in ft": "mph",
+}
+
+# A corpus unit that names its argument's unit too, and what a set holding it says of that.
+UNIT_CONTEXT = {
+    "mph, with R in ft": "A is in mph with the radius R in ft, as the source states it; the corpus does not restate it in SI.",
 }
 
 # model_family → the levels the model serves.
@@ -562,6 +571,9 @@ V0_UNTESTED = (
 POSITION_TAG = "1.85–2.07. [verified]"
 POSITION_BAND = src(DISCHARGE, "2.37–3.12, 2.08–2.93, 2.05–2.40\n  and 1.94–2.26 s", "1.94–2.26 s. [verified]",
                     "The interval is over queues, for the street's mean at the position, not a spread of single headways.")
+LATER_TAG = "1.83–2.33 s. [verified]"
+LATER_BAND = src(DISCHARGE, "1.82–2.12, 1.69–2.03 and 1.83–2.33 s", LATER_TAG,
+                 "The interval is over queues, for the street's mean at the position, not a spread of single headways.")
 FIXTURES += [
     {"id": f"lankershim-discharge-headway-position-{n}", "finding": DISCHARGE, "kind": "empirical", "model": IDM,
      "parameter_sets": ["lankershim-2005-pooled-fit"], "scenario": "lankershim-queue-discharge",
@@ -576,6 +588,21 @@ FIXTURES += [
         (3, "third", 2.39, [2.08, 2.93], "the third's 2.39"),
         (4, "fourth", 2.21, [2.05, 2.40], "fourth's 2.21"),
         (5, "fifth", 2.09, [1.94, 2.26], "the fifth's 2.09"),
+    ]
+] + [
+    # Decided in .yidam/decisions/engine-pack-units-and-positions.yml; from the ninth on there is no interval.
+    {"id": f"lankershim-discharge-headway-position-{n}", "finding": DISCHARGE, "kind": "empirical", "model": IDM,
+     "parameter_sets": ["lankershim-2005-pooled-fit"], "scenario": "lankershim-queue-discharge",
+     "measure": f"mean_headway_position_{n}",
+     "target": {"value": value, "stated": f"{value:.2f}", "band": band, "unit": "s", "tier": "verified",
+                "source": src(DISCHARGE, span, LATER_TAG, (
+                    f"The mean rear-to-rear headway of the {word} through car in a queue's leading run, over the "
+                    f"{queues} of 106 runs that reach it.")),
+                "band_source": LATER_BAND}}
+    for n, word, value, band, span, queues in [
+        (6, "sixth", 1.96, [1.82, 2.12], "the sixth's mean is 1.96 s (45 queues)", 45),
+        (7, "seventh", 1.85, [1.69, 2.03], "the seventh's 1.85 (32)", 32),
+        (8, "eighth", 2.07, [1.83, 2.33], "eighth's 2.07 (21)", 21),
     ]
 ] + [{
     "id": "lankershim-discharge-line-speed", "finding": DISCHARGE, "kind": "empirical", "model": IDM,
@@ -1008,10 +1035,16 @@ def models(graph, omitted):
         if form is None:
             omitted["models"].append({"node": model, "reason": reason})
             continue
-        parameter_sets = [
-            {"id": key, "label": s["label"], "parameters": [e for _, e in s["params"].values()]}
-            for key, s in sets.get(model, {}).items()
-        ] + CURATED_SETS.get(model, [])
+        parameter_sets = []
+        for key, s in sets.get(model, {}).items():
+            ps = {"id": key, "label": s["label"]}
+            notes = sorted({UNIT_CONTEXT[u] for u in (graph[p]["props"].get("unit") for p, _ in s["params"].values())
+                            if u in UNIT_CONTEXT})
+            if notes:
+                ps["context"] = " ".join(notes)
+            ps["parameters"] = [e for _, e in s["params"].values()]
+            parameter_sets.append(ps)
+        parameter_sets += CURATED_SETS.get(model, [])
         out.append({"node": model, "label": node["label"], "fidelity": fidelity, "formulation": form,
                     "parameter_sets": parameter_sets})
     return out

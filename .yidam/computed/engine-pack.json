@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "traffic-design",
-  "corpus_commit": "ee5badb4f2cb584d173190507a5a613a25092ed5",
+  "corpus_commit": "7df02bdad0414150cc0df77eea7a03c457bb75dc",
   "produced_by": {
     "kind": "capability",
     "name": "traffic-design/.yidam/capabilities/engine-pack.py",
@@ -346,7 +346,20 @@
         {
           "id": "cross-slope-e-minus-0-02",
           "label": "cross slope e = −0.02 (nchrp-672)",
+          "context": "A is in mph with the radius R in ft, as the source states it; the corpus does not restate it in SI.",
           "parameters": [
+            {
+              "name": "coefficient_minus",
+              "symbol": "A",
+              "value": 3.4614,
+              "unit": "mph",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/fastest-path-speed-radius-coefficient-minus.yml",
+                "span": "value: 3.4614",
+                "tier_span": "mph, with R in ft. [verified]"
+              }
+            },
             {
               "name": "exponent_minus",
               "symbol": "B",
@@ -364,7 +377,20 @@
         {
           "id": "cross-slope-e-plus-0-02",
           "label": "cross slope e = +0.02 (nchrp-672)",
+          "context": "A is in mph with the radius R in ft, as the source states it; the corpus does not restate it in SI.",
           "parameters": [
+            {
+              "name": "coefficient_plus",
+              "symbol": "A",
+              "value": 3.4415,
+              "unit": "mph",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/fastest-path-speed-radius-coefficient-plus.yml",
+                "span": "value: 3.4415",
+                "tier_span": "mph, with R in ft. [verified]"
+              }
+            },
             {
               "name": "exponent_plus",
               "symbol": "B",
@@ -2314,6 +2340,18 @@
                 "node": "parameter/mutcd-pedestrian-signal-timing-buffer-interval.yml",
                 "span": "value: 2",
                 "tier_span": "released: \"at least 2 seconds\". [verified]"
+              }
+            },
+            {
+              "name": "clearance_walking_speed",
+              "symbol": "v_p",
+              "value": 3.5,
+              "unit": "ft/s",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/mutcd-pedestrian-signal-timing-clearance-walking-speed.yml",
+                "span": "value: 3.5",
+                "tier_span": "ft/s, from the curb at the end of WALK to the far side. [verified]"
               }
             },
             {
@@ -5083,6 +5121,105 @@
           "node": "finding/lankershim-queue-discharge.yml",
           "span": "2.37–3.12, 2.08–2.93, 2.05–2.40\n  and 1.94–2.26 s",
           "tier_span": "1.94–2.26 s. [verified]",
+          "note": "The interval is over queues, for the street's mean at the position, not a spread of single headways."
+        }
+      }
+    },
+    {
+      "id": "lankershim-discharge-headway-position-6",
+      "finding": "finding/lankershim-queue-discharge.yml",
+      "kind": "empirical",
+      "model": "model/intelligent-driver-model.yml",
+      "parameter_sets": [
+        "lankershim-2005-pooled-fit"
+      ],
+      "scenario": "lankershim-queue-discharge",
+      "measure": "mean_headway_position_6",
+      "target": {
+        "value": 1.96,
+        "stated": "1.96",
+        "band": [
+          1.82,
+          2.12
+        ],
+        "unit": "s",
+        "tier": "verified",
+        "source": {
+          "node": "finding/lankershim-queue-discharge.yml",
+          "span": "the sixth's mean is 1.96 s (45 queues)",
+          "tier_span": "1.83–2.33 s. [verified]",
+          "note": "The mean rear-to-rear headway of the sixth through car in a queue's leading run, over the 45 of 106 runs that reach it. v0 is untested here: the data state no speed limit for the street, and the set's v0 of 19.99 m/s is a fit value the fit calls loosely pinned. A failure may be the set's v0 or a, not the model."
+        },
+        "band_source": {
+          "node": "finding/lankershim-queue-discharge.yml",
+          "span": "1.82–2.12, 1.69–2.03 and 1.83–2.33 s",
+          "tier_span": "1.83–2.33 s. [verified]",
+          "note": "The interval is over queues, for the street's mean at the position, not a spread of single headways."
+        }
+      }
+    },
+    {
+      "id": "lankershim-discharge-headway-position-7",
+      "finding": "finding/lankershim-queue-discharge.yml",
+      "kind": "empirical",
+      "model": "model/intelligent-driver-model.yml",
+      "parameter_sets": [
+        "lankershim-2005-pooled-fit"
+      ],
+      "scenario": "lankershim-queue-discharge",
+      "measure": "mean_headway_position_7",
+      "target": {
+        "value": 1.85,
+        "stated": "1.85",
+        "band": [
+          1.69,
+          2.03
+        ],
+        "unit": "s",
+        "tier": "verified",
+        "source": {
+          "node": "finding/lankershim-queue-discharge.yml",
+          "span": "the seventh's 1.85 (32)",
+          "tier_span": "1.83–2.33 s. [verified]",
+          "note": "The mean rear-to-rear headway of the seventh through car in a queue's leading run, over the 32 of 106 runs that reach it. v0 is untested here: the data state no speed limit for the street, and the set's v0 of 19.99 m/s is a fit value the fit calls loosely pinned. A failure may be the set's v0 or a, not the model."
+        },
+        "band_source": {
+          "node": "finding/lankershim-queue-discharge.yml",
+          "span": "1.82–2.12, 1.69–2.03 and 1.83–2.33 s",
+          "tier_span": "1.83–2.33 s. [verified]",
+          "note": "The interval is over queues, for the street's mean at the position, not a spread of single headways."
+        }
+      }
+    },
+    {
+      "id": "lankershim-discharge-headway-position-8",
+      "finding": "finding/lankershim-queue-discharge.yml",
+      "kind": "empirical",
+      "model": "model/intelligent-driver-model.yml",
+      "parameter_sets": [
+        "lankershim-2005-pooled-fit"
+      ],
+      "scenario": "lankershim-queue-discharge",
+      "measure": "mean_headway_position_8",
+      "target": {
+        "value": 2.07,
+        "stated": "2.07",
+        "band": [
+          1.83,
+          2.33
+        ],
+        "unit": "s",
+        "tier": "verified",
+        "source": {
+          "node": "finding/lankershim-queue-discharge.yml",
+          "span": "eighth's 2.07 (21)",
+          "tier_span": "1.83–2.33 s. [verified]",
+          "note": "The mean rear-to-rear headway of the eighth through car in a queue's leading run, over the 21 of 106 runs that reach it. v0 is untested here: the data state no speed limit for the street, and the set's v0 of 19.99 m/s is a fit value the fit calls loosely pinned. A failure may be the set's v0 or a, not the model."
+        },
+        "band_source": {
+          "node": "finding/lankershim-queue-discharge.yml",
+          "span": "1.82–2.12, 1.69–2.03 and 1.83–2.33 s",
+          "tier_span": "1.83–2.33 s. [verified]",
           "note": "The interval is over queues, for the street's mean at the position, not a spread of single headways."
         }
       }

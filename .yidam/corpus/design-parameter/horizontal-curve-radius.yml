@@ -51,6 +51,13 @@ description: |
   held does not show that warning a sharp bend pays more than warning a gentle one, and it
   does not rule it out. [inference] Whether it does stays [open]. See the
   [chevron alignment sign](../control-device/chevron-alignment-sign.yml).
+  **City bends.** The fitted relations held rest on radii of 200 m and more on rural or
+  highway curves. [verified] No source the corpus holds measures speed through a city-street
+  bend between a kerb return and 200 m, so the speed a driver takes on one is [open].
+  [inference] A model that carries a fitted relation below its smallest radius extrapolates;
+  the corpus exports the fits as macroscopic relations and not as a rule for single drivers.
+  See [the engine-pack decision](../../decisions/engine-pack-units-and-positions.yml).
+  [inference]
 properties:
   symbol: R
   unit: m

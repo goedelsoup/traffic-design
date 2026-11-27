@@ -1,0 +1,53 @@
+id: engine-pack-units-and-positions
+summary: The engine-pack step maps ft/s and mph, exports A in mph with R's unit said on its set, exports the Lankershim discharge headways at the sixth to eighth positions, and declines the lane-narrowing effects, a truck vehicle type, pc/HV and a giving-way delay fixture, from city-engine's drafts re-read 2026-11-27
+context: |
+  city-engine keeps draft questions for this corpus in its `.yidam/asks/traffic-design/`, re-read
+  on 2026-11-27 against main at 615c32e, whose pack the engine pins byte for byte. The drafts are
+  questions, not instructions, and the engine's probe figures in them are about the engine.
+  Four asks fall to the pack generator rather than to a node:
+  - **fts-export.** The schema lists `ft/s` from city-engine dabc23f0 and `mph` from 6b1e52df.
+    The MUTCD clearance walking speed and the HCM gap's Sp are omitted for "unit 'ft/s' has no
+    engine unit", and the fastest-path coefficients A for "unit 'mph, with R in ft' has no
+    engine unit".
+  - **bend-radius question 1.** A could go as mph with R declared in ft on the set, or restated
+    in SI.
+  - **discharge-composition question 1.** The pack's headway fixtures stop at the fifth car,
+    though `.yidam/computed/ngsim-arterial.yml` counts positions to the thirteenth.
+  - **lane-narrowing, heavy-driver and giving-way-delay** ask for effects, a vehicle type, the
+    pc/HV unit and a delay fixture.
+decision: |
+  - **Units.** The unit map adds `ft/s` and `mph`. The MUTCD set `mutcd-11th-edition` then
+    carries `clearance_walking_speed`, 3.5 ft/s. The span stays the node's own text.
+  - **Sp stays the sets' source.** The HCM gap's 4 ft/s names no parameter set, so it is common
+    to the gap's two TCQSM sets, and each already carries a `walking_speed` in m/s. It is
+    omitted for "set … already has walking_speed", which is where it belongs: NCHRP 562's Sp is
+    the value the TCQSM's speeds stand beside, not a third set.
+  - **A in mph, R in ft.** The unit map reads `mph, with R in ft` as `mph`, and a set holding a
+    parameter in that unit says in its `context` that R is in ft, as the source states it. The
+    corpus does not convert units, so A is not restated in SI.
+  - **Fidelity stays macro.** The pack's fidelity follows the model's `model_family`, which is
+    `analytical-procedure`. Where the relation may not be used is already in the model node:
+    Report 572's overprediction of entry and exit speeds, and TTI's advice against
+    horizontal-curve equations for right turns. The pack does not restate prose as fidelity.
+  - **Positions six to eight.** The finding states the sixth, seventh and eighth means with
+    their intervals over queues, and the pack exports a fixture for each, as for the second to
+    fifth. From the ninth on the computed block gives no interval, and the means rest on 16
+    queues or fewer, so no fixture is made for them.
+  - **No lane-narrowing effects yet.** The mechanism stands at inference with its pathway
+    `[open]`. Its two point falls are a rumble-strip fall on rural high-speed approaches and
+    Ewing's mean over seven sites with a standard deviation twice the mean. Neither is a city
+    street's narrowing, and the chokers' and chicanes' figures are ranges. An effect would
+    state a fall the evidence does not give for the engine's streets.
+  - **No vehicle type, no pc/HV.** The schema has no vehicle-type section and the corpus no
+    measured truck set for city streets. pc/HV is not in the schema's unit list, so E_T stays
+    omitted for its unit, where the engine says it waits.
+  - **No giving-way delay fixture.** The model's worked delays are the corpus's own arithmetic
+    from Troutbeck and Brilon's equations, tagged inference, not figures a source prints or a
+    street measured.
+rationale: |
+  - **The engine names the fields.** Each mapping is one the engine's schema already lists, so
+    nothing here widens the pack beyond what city-engine reads.
+  - **A unit that names two quantities is said, not converted.** Restating A in SI would be the
+    corpus's conversion, and a conversion is a claim the source did not make.
+  - **A fixture is a figure the corpus states.** The later positions are stated with intervals;
+    the delays and the narrowing falls are not stated for the case the engine runs.
