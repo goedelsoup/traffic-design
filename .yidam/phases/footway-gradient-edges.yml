@@ -1,0 +1,9 @@
+format_version: 1
+phase: footway-gradient-edges
+type: Investigation
+input:
+  commit: cfc91a1a161b88e9e0c14c24c7d55009b1e490ab
+  manifest_sha256: c59349371e23dd8db16c068f59a3658aff3449e5a4d65fd5caf4d5fea99febe4
+  config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
+  kuten: inquiry
+  kuten_revision: 2
