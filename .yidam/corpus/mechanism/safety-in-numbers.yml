@@ -35,6 +35,28 @@ description: |
     failures to yield, and the video conflicts dropped a season later. [verified] Source:
     [Fyhri et al. 2017](../finding/fyhri-2017-seasonal-cyclist-overlooks.yml). This is
     self-reported, cyclists only, one city, and is not tested for walkers. [verified]
+  - The yielding step has been looked at for walkers, across sites rather than over time. At 31
+    low-speed midblock crosswalks in Michigan, a trained researcher made 1,245 staged crossings
+    to a fixed protocol, never while others were crossing. With the treatment, lane, queue
+    position and cross-section in a mixed-effects model, drivers yielded more where more people
+    crossed: odds ratio 1.2 per log unit of hourly pedestrian volume (coefficient 0.185, p
+    0.0099), over sites from 5 to 662 pedestrians an hour. [verified] Source:
+    [Stapleton 2017](../../catalog/stapleton-2017-msu-pedestrian-infrastructure-surrogates.md)
+    Tables 12–13. Doubling the hourly volume would multiply the odds of yielding by about 1.14.
+    [inference] The treatments were far stronger: continental markings 3.5, an in-street sign
+    17. [verified] Volume was counted over a few daytime hours per site, so it may stand for
+    whatever else makes a crossing busy. [inference]
+    At 18 Minnesota intersections, busier sites yielded more, and the authors read low yielding
+    at quiet unmarked sites as drivers not anticipating pedestrians. [verified] But the busiest
+    sites were the marked ones, and pedestrian count did not stay in their model. [verified]
+    Source: [Li et al. 2024](../../catalog/li-2024-minnesota-driver-yielding-dataset.md) Tables
+    2–3. Ranked here, site count and yielding correlate at 0.41 over all 18 sites but 0.06 over
+    the 12 unmarked ones. [inference] In Milwaukee, pedestrian group size did not change
+    yielding and volume was not counted. [verified] Source:
+    [Schneider et al. 2018](../../catalog/schneider-2018-milwaukee-driver-yielding.md).
+    So with markings held, drivers appear to yield somewhat more at busier crossings.
+    [inference] One model shows it, and none follows a site as its numbers change, so whether
+    the numbers themselves cause it is [open].
   - The "see them more often" step has a candidate in
     [driver attention to cyclists](../human-factor/driver-attention-to-cyclists.yml). A New
     Zealand cohort found a higher crash rate in Auckland, where cycling is rarest relative to
@@ -104,7 +126,9 @@ description: |
   testing it. [inference] For walkers the support is association only: the within-district
   test was weak and near zero when weighted. [verified] The pathway through motorist
   adaptation is still [open]. One self-reported test in Oslo found fewer overlooks but no
-  change in yielding. [verified]
+  change in yielding. [verified] For walkers, one cross-site model with the treatment held
+  finds more yielding where more people cross. [verified] That makes the yielding step
+  plausible, not shown. [inference]
 properties:
   pathway: |
     More people walking or cycling → motorists expect and see them more often → motorists
@@ -114,7 +138,7 @@ properties:
 links:
   - target: ../behavior/driver-yielding.yml
     relationship: produces
-    claim_tag: open
+    claim_tag: inference
   - target: ../../catalog/jacobsen-2003.md
     relationship: cites
   - target: ../../catalog/teschke-2012.md
@@ -132,6 +156,12 @@ links:
   - target: ../../catalog/tin-tin-2014.md
     relationship: cites
   - target: ../../catalog/dft-stats19-census-2001-2011-safety-in-numbers.md
+    relationship: cites
+  - target: ../../catalog/stapleton-2017-msu-pedestrian-infrastructure-surrogates.md
+    relationship: cites
+  - target: ../../catalog/li-2024-minnesota-driver-yielding-dataset.md
+    relationship: cites
+  - target: ../../catalog/schneider-2018-milwaukee-driver-yielding.md
     relationship: cites
   - target: ../mechanism.ont.yml
     relationship: instance-of

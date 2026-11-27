@@ -12,6 +12,12 @@ description: |
   markings got 17% at 35 mph, and a raised crosswalk with no other device did not change
   yielding at one site. [verified] Source:
   [the raised-crosswalk finding](../finding/huang-cynecki-raised-crosswalk-yielding.yml).
+  Busier crossings may get more yielding. With treatment held, staged pedestrians at 31
+  Michigan midblock crosswalks were yielded to more where more people crossed, odds 1.2 per
+  log unit of hourly volume. [verified] Source:
+  [Stapleton 2017](../../catalog/stapleton-2017-msu-pedestrian-infrastructure-surrogates.md)
+  Table 13. Whether that is the numbers or the kind of place is [open]; see
+  [safety in numbers](../mechanism/safety-in-numbers.yml).
   Partial yielding on a multilane road is not a partial safety gain. A yielding driver in one
   lane hides the pedestrian from the next. [inference] See
   [the multiple-threat conflict](../interaction/multiple-threat-conflict.yml).
@@ -37,6 +43,8 @@ links:
   - target: ../../catalog/nchrp-562.md
     relationship: cites
   - target: ../../catalog/fhwa-rd-98-106.md
+    relationship: cites
+  - target: ../../catalog/stapleton-2017-msu-pedestrian-infrastructure-surrogates.md
     relationship: cites
   - target: ../behavior.ont.yml
     relationship: instance-of
