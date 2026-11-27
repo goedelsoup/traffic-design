@@ -167,7 +167,7 @@ Sorted by: kind, then alphabetically.
 | [cycle-lane-width.yml](design-parameter/cycle-lane-width.yml) | design-parameter | Cycle lane width | 7 | 9v / 9i / 2o | 1v / 1i / 0o | 69 |
 | [entry-path-radius.yml](design-parameter/entry-path-radius.yml) | design-parameter | Roundabout entry path radius (R1) | 3 | 2v / 2i / 0o | — | 23 |
 | [footway-clear-width.yml](design-parameter/footway-clear-width.yml) | design-parameter | Footway clear width | 13 | 29v / 17i / 4o | 0v / 1i / 0o | 139 |
-| [footway-gradient.yml](design-parameter/footway-gradient.yml) | design-parameter | Footway gradient (longitudinal slope and crossfall) | 11 | 18v / 11i / 2o | 1v / 0i / 2o | 96 |
+| [footway-gradient.yml](design-parameter/footway-gradient.yml) | design-parameter | Footway gradient (longitudinal slope and crossfall) | 15 | 29v / 15i / 2o | 2v / 1i / 0o | 139 |
 | [horizontal-curve-radius.yml](design-parameter/horizontal-curve-radius.yml) | design-parameter | Horizontal curve radius | 10 | 10v / 10i / 2o | 0v / 1i / 0o | 79 |
 | [hump-height.yml](design-parameter/hump-height.yml) | design-parameter | Hump height | 2 | 0v / 2i / 0o | — | 18 |
 | [intersection-sight-distance.yml](design-parameter/intersection-sight-distance.yml) | design-parameter | Intersection sight distance (junction visibility splay) | 15 | 14v / 12i / 2o | — | 105 |
@@ -356,7 +356,7 @@ Sorted by: kind, then alphabetically.
 | [short-term-memory-of-scanned-traffic.yml](human-factor/short-term-memory-of-scanned-traffic.yml) | human-factor | Short-term memory of scanned traffic at a junction | 11 | 11v / 7i / 2o | 1v / 1i / 0o | 78 |
 | [time-to-arrival-judgement.yml](human-factor/time-to-arrival-judgement.yml) | human-factor | Time-to-arrival judgement | 5 | 20v / 6i / 1o | — | 63 |
 | [visual-motion-sensitivity.yml](human-factor/visual-motion-sensitivity.yml) | human-factor | Visual motion sensitivity | 9 | 12v / 10i / 3o | 3v / 2i / 0o | 82 |
-| [walking-distance-without-rest.yml](human-factor/walking-distance-without-rest.yml) | human-factor | Walking distance without a rest | 5 | 7v / 7i / 1o | — | 50 |
+| [walking-distance-without-rest.yml](human-factor/walking-distance-without-rest.yml) | human-factor | Walking distance without a rest | 5 | 8v / 8i / 1o | — | 58 |
 | [walking-speed.yml](human-factor/walking-speed.yml) | human-factor | Walking speed | 11 | 12v / 12i / 2o | 1v / 0i / 0o | 100 |
 | [bus-cyclist-leapfrogging-in-bus-lane.yml](interaction/bus-cyclist-leapfrogging-in-bus-lane.yml) | interaction | Bus and cyclist leapfrogging in a shared bus lane | 11 | 11v / 8i / 2o | 4v / 5i / 0o | 74 |
 | [cyclist-bus-passenger-conflict-at-floating-bus-stop.yml](interaction/cyclist-bus-passenger-conflict-at-floating-bus-stop.yml) | interaction | Cyclist–bus passenger conflict at a floating bus stop | 9 | 10v / 4i / 1o | — | 61 |
