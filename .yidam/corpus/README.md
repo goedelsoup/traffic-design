@@ -51,7 +51,7 @@ Sorted by: kind, then alphabetically.
 | [child-protection-zone.yml](context/child-protection-zone.yml) | context | Child protection zone (school zone) | 7 | 7v / 9i / 1o | 0v / 3i / 0o | 63 |
 | [clock-change-transition.yml](context/clock-change-transition.yml) | context | Clock change between standard and daylight saving time | 11 | 19v / 17i / 0o | 0v / 2i / 0o | 126 |
 | [darkness.yml](context/darkness.yml) | context | Darkness | 19 | 14v / 18i / 1o | — | 136 |
-| [defective-road-surface.yml](context/defective-road-surface.yml) | context | Poor or defective carriageway surface | 10 | 8v / 12i / 1o | 0v / 1i / 1o | 58 |
+| [defective-road-surface.yml](context/defective-road-surface.yml) | context | Poor or defective carriageway surface | 11 | 12v / 13i / 2o | 0v / 2i / 0o | 72 |
 | [dust-storm.yml](context/dust-storm.yml) | context | Dust storm | 8 | 7v / 4i / 1o | 1v / 2i / 2o | 55 |
 | [emergency-evacuation.yml](context/emergency-evacuation.yml) | context | Emergency evacuation | 3 | 0v / 2i / 1o | — | 17 |
 | [extreme-heat.yml](context/extreme-heat.yml) | context | Extreme heat | 13 | 33v / 20i / 2o | 0v / 4i / 0o | 155 |
