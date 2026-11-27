@@ -35,8 +35,34 @@ description: |
   is [open]. Two empirical targets are now held. One is the single-file speed–density relation,
   d = 0.36 + 1.06v; Seyfried et al. offer it as a test of whether microscopic models reproduce
   the simplest case. [verified] Source: [Seyfried et al. 2005](../../catalog/seyfried-2005.md).
-  The other is the bottleneck specific flows. Whether the 1995 parameters reproduce either is
-  untested here. [open]
+  The other is the bottleneck specific flows. Whether the 1995 parameters reproduce the
+  bottleneck flows is untested here. [open]
+  **The single-file test.** The same group ran a one-dimensional social force model against
+  their own single-file data, with τ = 0.61 s. [verified] They first had to change it: a
+  symmetric force can push walkers backwards or above their desired speed, so the force points
+  only forwards, only the person in front acts, and the space a walker needs grows with speed,
+  d = a + bv. [verified] With constant size the curve bends the wrong way. With b = 0.56 s it
+  fits, but the measured 1.06 s does not. A remote force with constant size gives density
+  waves and a speed gap that the experiments do not show. [verified] Source:
+  [Seyfried, Steffen & Lippert 2006](../../catalog/seyfried-steffen-lippert-2006-basics-modelling-pedestrian-flow.md)
+  Figs 1–2. Their reading is that a model can get the macroscopic relation right and the
+  microscopic behaviour wrong. [verified]
+  Working backwards from the same data, a repulsion that depends on distance alone is either
+  too strong for walking in file or too weak to stop a head-on approach. If pair forces add up,
+  as in the 1995 model, the implied force points the wrong way below 0.45 m. [verified] Source:
+  [Steffen & Seyfried 2008](../../catalog/steffen-seyfried-2008-repulsive-force-continuous-space.md).
+  Kretz and colleagues solved the model analytically in single file and found "nearest
+  neighbors only" more realistic than "all pedestrians to infinity"; the 1D limit misses the
+  inflection point of the measured relation unless extended. [verified] Source:
+  [Kretz 2019](../../catalog/kretz-2019-analytical-sfm-unidirectional-flow.md) §1.
+  So the model as published, with additive pairwise repulsion, does not reproduce the
+  single-file relation; variants restricted to the nearest neighbour ahead, with a
+  speed-dependent length, can fit it. [inference] The fitted speed term is about half the
+  measured one, so the fit is not evidence that the model's bodies are right. [inference]
+  The [generalized centrifugal-force model](generalized-centrifugal-force-model.yml) passes
+  the same test with velocity-dependent ellipses. [verified] Whether the 2D model fails in
+  ordinary 2D crowds for the same reason is [open]; Kretz argues single-file diagrams do not
+  scale to two dimensions. [verified]
   Two later versions are now held.
   - **2000, with contact forces.** Helbing, Farkas and Vicsek recast the model as a mass times
     an acceleration and added a body force and a sliding friction force that act on contact.
@@ -110,7 +136,7 @@ links:
     relationship: cites
   - target: ../finding/seyfried-2005-single-file-speed-density.yml
     relationship: validated-by
-    claim_tag: open
+    claim_tag: inference
   - target: ../../catalog/seyfried-2005.md
     relationship: cites
   - target: ../finding/johansson-2007-social-force-trajectory-fit.yml
@@ -127,6 +153,12 @@ links:
   - target: pedestrian-behavioral-heuristics-model.yml
     relationship: related-to
   - target: ../../catalog/moussaid-2011-pedestrian-behavioral-heuristics.md
+    relationship: cites
+  - target: ../../catalog/seyfried-steffen-lippert-2006-basics-modelling-pedestrian-flow.md
+    relationship: cites
+  - target: ../../catalog/steffen-seyfried-2008-repulsive-force-continuous-space.md
+    relationship: cites
+  - target: ../../catalog/kretz-2019-analytical-sfm-unidirectional-flow.md
     relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of
