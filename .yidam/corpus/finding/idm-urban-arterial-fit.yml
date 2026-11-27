@@ -27,7 +27,9 @@ description: |
   standing gaps. [inference] They do not pin a or b: following in a queue seldom shows a car
   accelerating freely or closing on a stopped one. [inference] The fitted v0 of 72 km/h is
   above every speed the followers reach, so it is a setting the data never test, not a desired
-  speed. [inference]
+  speed. [inference] The fit reports its gap error pooled and by segment, not by speed or by
+  whether the leader was pulling away. [verified] So where the fitted model misses most is
+  [open].
 properties:
   method: naturalistic
   effect_value: 1.114
