@@ -100,6 +100,18 @@ description: |
   nulls contradict the broad form, not the narrowed one. [inference] The pathway through
   steering workload and perceived risk is still [open]. No source read measured it, and
   deflection or noise could do the work instead.
+  **What a simulation could take from it.** Only the rumble-strip narrowing gives both
+  measures, a 4.5 mph fall at the 85th percentile and 3.5 mph in the mean, and it is on
+  high-speed rural approaches, not city streets. [verified] The kerbed chokers give 1–4 mph
+  at the 85th percentile as a range from a summary, with no mean. [verified] So no
+  measured fall is held for a city lane narrowed by kerbs, cones or parked cars, and the
+  corpus exports none as a model effect; see
+  [the engine-pack decision](../../decisions/engine-pack-units-and-positions.yml).
+  [inference] Whether a lane closed behind cones on a city street narrows speed as a kerbed
+  narrowing does is [open], as is how [urban work zones](../context/active-work-zone.yml)
+  change speed at all. Which of the mean or the 85th percentile a model should move is a
+  choice for the model; the sources state the 85th percentile first and the mean once.
+  [inference]
 properties:
   pathway: |
     A narrower lane reduces the lateral margin between the vehicle and the lane edge or
