@@ -1,0 +1,9 @@
+format_version: 1
+phase: lane-narrowing-findings
+type: Investigation
+input:
+  commit: 263eb0f48d294da92ed283cf9c1c905b9733586d
+  manifest_sha256: c59349371e23dd8db16c068f59a3658aff3449e5a4d65fd5caf4d5fea99febe4
+  config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
+  kuten: inquiry
+  kuten_revision: 2

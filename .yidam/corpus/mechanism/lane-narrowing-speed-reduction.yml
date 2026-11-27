@@ -1,8 +1,10 @@
 class: mechanism
 label: Lane narrowing lowers chosen speed
 description: |
-  The proposed pathway from narrower lanes to lower free-flow speeds. [open] The field
-  evidence read is split.
+  The pathway from narrower lanes to lower free-flow speeds. It is held at inference in a
+  narrowed form, set out under *Standing* below: a narrowing a driver can feel or must steer
+  around lowers speed by a few mph, and a narrower lane on its own is not shown to. [inference]
+  The field evidence read is split.
   - On 36 Texas suburban arterial sections, lane width predicted 85th-percentile speed at about
     15 km/h per metre. That held only when posted speed limit was left out; with it in, posted
     speed was the only significant variable. [verified] Source:
@@ -86,7 +88,18 @@ description: |
   [inference] Still not tested in the sources read: a before–after study that narrows a
   kerbed urban lane *without* adding deflection, parking or a lower limit. [open] It is a
   central point of dispute between the capacity-oriented and the self-explaining-street
-  traditions, and the corpus holds the mechanism open.
+  traditions.
+
+  **Standing.** The mechanism is held at inference, and only in a narrowed form. A narrowing
+  bounded by something a driver feels or must steer around lowers speed by a few mph: 4.5 mph
+  at the 85th percentile with rumble strips, and 1–4 mph at kerbed chokers before and after.
+  [inference] Lane width on its own is not shown to set speed. Across sites it drops out once
+  the limit or the road's class is in the model, and on the same road across a width change
+  it was not significant. Painted or coloured narrowing showed no fall. [inference] So
+  findings that lane width goes with speed across sites support this only weakly, and the
+  nulls contradict the broad form, not the narrowed one. [inference] The pathway through
+  steering workload and perceived risk is still [open]. No source read measured it, and
+  deflection or noise could do the work instead.
 properties:
   pathway: |
     A narrower lane reduces the lateral margin between the vehicle and the lane edge or
@@ -94,7 +107,7 @@ properties:
     speed and perceives higher risk → the driver lowers speed until workload and perceived
     risk return to an acceptable level. [open]
   direction_of_effect: decreases
-  standing: open
+  standing: inference
 links:
   - target: ../design-parameter/lane-width.yml
     relationship: acts-on
