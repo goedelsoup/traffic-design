@@ -140,7 +140,7 @@ Sorted by: kind, then alphabetically.
 | [bicycle-box.yml](design-element/bicycle-box.yml) | design-element | Bicycle box (advanced stop line for cyclists) | 11 | 19v / 7i / 2o | 1v / 0i / 0o | 90 |
 | [bus-lane.yml](design-element/bus-lane.yml) | design-element | Bus lane | 16 | 31v / 13i / 3o | 3v / 1i / 0o | 139 |
 | [central-island.yml](design-element/central-island.yml) | design-element | Roundabout central island | 3 | 7v / 2i / 1o | — | 34 |
-| [choker.yml](design-element/choker.yml) | design-element | Choker | 7 | 11v / 7i / 3o | 2v / 2i / 1o | 66 |
+| [choker.yml](design-element/choker.yml) | design-element | Choker | 10 | 17v / 11i / 3o | 2v / 3i / 0o | 99 |
 | [circulatory-roadway.yml](design-element/circulatory-roadway.yml) | design-element | Roundabout circulatory roadway | 2 | 1v / 2i / 0o | — | 17 |
 | [corner-curb.yml](design-element/corner-curb.yml) | design-element | Corner kerb return | 3 | 0v / 2i / 0o | — | 16 |
 | [cycle-path-chicane.yml](design-element/cycle-path-chicane.yml) | design-element | Cycle-path chicane (kerb extension and serpentine curve) | 8 | 17v / 8i / 3o | — | 82 |
