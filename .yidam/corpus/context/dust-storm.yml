@@ -26,8 +26,18 @@ description: |
   has no traffic counts, so fewer trips during the storm explain the fall just as well.
   [inference] The two studies agree that dust collisions are rare but more often fatal.
   [inference]
-  Whether warnings on the road reduce dust collisions, and how speed and following distance
-  change as a dust wall reaches a moving queue, are [open].
+  **Speed.** On 10 miles of I-10 between Phoenix and Tucson, Arizona lowers the speed limit in
+  steps from 75 mph to 35 mph as dust cuts visibility. In the one storm of 2020 that gave
+  measurable data, visibility fell below 300 ft and the limit to 35 mph, and loop detectors
+  showed traffic averaging about 45 mph. [verified] Source: [Roads & Bridges
+  2020](../../catalog/roads-bridges-2020-adot-dust-warning-first-season.md), relaying ADOT.
+  That is one 20-minute event, set against the posted 75 mph rather than a measured speed
+  before the storm. [verified] Same source, the entry's defects. So drivers in a dense dust
+  storm do slow well below normal freeway speed, as they do in fog. [inference] How much of the
+  slowing is the dust and how much the lowered limit cannot be told apart. Traffic still ran
+  about 10 mph over the 35 mph posted. [inference]
+  Whether warnings on the road reduce dust collisions, how far each sign lowers speed, and how
+  speed and following distance change as a dust wall reaches a moving queue, are [open].
 properties:
   context_kind: weather
 links:
@@ -40,7 +50,7 @@ links:
     claim_tag: inference
   - target: ../behavior/speed-choice.yml
     relationship: conditions
-    claim_tag: open
+    claim_tag: inference
   - target: ../facility/two-lane-rural-road.yml
     relationship: conditions
     claim_tag: inference
@@ -50,6 +60,8 @@ links:
   - target: ../../catalog/bhattachan-2019-california-wind-dust-accidents.md
     relationship: cites
   - target: ../../catalog/henry-2023-phoenix-haboob-collision-trauma.md
+    relationship: cites
+  - target: ../../catalog/roads-bridges-2020-adot-dust-warning-first-season.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
