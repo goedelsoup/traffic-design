@@ -1,0 +1,9 @@
+format_version: 1
+phase: safety-in-numbers-edges
+type: Investigation
+input:
+  commit: dda71cf9f5d90f9c40226568a2b2b08901f02ff4
+  manifest_sha256: c59349371e23dd8db16c068f59a3658aff3449e5a4d65fd5caf4d5fea99febe4
+  config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
+  kuten: inquiry
+  kuten_revision: 2
