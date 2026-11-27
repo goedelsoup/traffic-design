@@ -92,12 +92,25 @@ description: |
   Teschke et al. invoke the effect to argue that preferred, safer routes may set up "a
   positive feedback cycle because increased ridership has been associated with increased
   safety". [verified] Source: [Teschke et al. 2012](../../catalog/teschke-2012.md).
+  **Standing.** The mechanism is held at inference, and only in a narrowed form: risk per
+  walker or cyclist falls as their numbers rise, at about the 0.4–0.5 power, and for cyclists
+  in Britain the fall holds within districts over a decade. [inference] Three things carry
+  it. Two meta-analyses agree on the size, from count models that avoid the rate artefact.
+  [verified] The within-district change removes fixed differences between places, and comes
+  out stronger, not weaker, than the cross-section. [verified] A London case-control study
+  with the road held finds the same direction. [verified] That the numbers themselves cause
+  the fall, rather than safer places drawing more people over time, is the inference this
+  standing makes. Elvik and Goel's untidy infrastructure tables lean the same way without
+  testing it. [inference] For walkers the support is association only: the within-district
+  test was weak and near zero when weighted. [verified] The pathway through motorist
+  adaptation is still [open]. One self-reported test in Oslo found fewer overlooks but no
+  change in yielding. [verified]
 properties:
   pathway: |
     More people walking or cycling → motorists expect and see them more often → motorists
     drive more slowly or yield more → fewer collisions per walker or cyclist. [open]
   direction_of_effect: decreases
-  standing: open
+  standing: inference
 links:
   - target: ../behavior/driver-yielding.yml
     relationship: produces
