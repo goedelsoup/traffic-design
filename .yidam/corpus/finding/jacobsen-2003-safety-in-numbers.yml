@@ -9,6 +9,9 @@ description: |
   jurisdictions and the fitted relationship are in the unread body. [verified] That a
   per-person rate falling with volume is an ecological association, and does not show that
   adding walkers or cyclists causes the fall, is [inference].
+  **The edge to the mechanism.** `supports` is tagged inference. The abstract states the
+  association the mechanism holds. With only the abstract read, it adds direction, not size.
+  [inference]
 properties:
   method: cross-sectional
   conditions: |
@@ -19,7 +22,7 @@ properties:
 links:
   - target: ../mechanism/safety-in-numbers.yml
     relationship: supports
-    claim_tag: open
+    claim_tag: inference
   - target: ../../catalog/jacobsen-2003.md
     relationship: cites
   - target: ../finding.ont.yml
