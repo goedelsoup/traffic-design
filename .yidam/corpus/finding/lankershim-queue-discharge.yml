@@ -17,7 +17,13 @@ description: |
   bar, the second through car's mean headway is 2.68 s (213 queues), the third's 2.39, the
   fourth's 2.21, the fifth's 2.09 and the sixth to eighth's 1.85–2.07. [verified] Over queues,
   the 95% bootstrap intervals of the second to fifth means are 2.37–3.12, 2.08–2.93, 2.05–2.40
-  and 1.94–2.26 s. [verified] Source: the by_position entries of the same block. In Louisville
+  and 1.94–2.26 s. [verified] Source: the by_position entries of the same block.
+  Past the fifth, the sixth's mean is 1.96 s (45 queues), the seventh's 1.85 (32) and the
+  eighth's 2.07 (21), with intervals of 1.82–2.12, 1.69–2.03 and 1.83–2.33 s. [verified] A
+  position's headways are the queues whose leading run reaches it, so 45 of the 106 runs reach
+  a sixth car, 21 an eighth, 11 a tenth and 2 a thirteenth, the longest. [verified] From the
+  ninth on the block gives no interval, and the means there, 1.51–2.46 s, rest on 16 queues or
+  fewer. [verified] Source: the same entries. In Louisville
   and Lexington it was 2.6, 2.4, 2.3, 2.3, then 2.2–2.1 s; see
   [Agent & Crabtree 1982](../../catalog/agent-crabtree-1982-saturation-flow.md) Fig. 8.
   [verified] So the start-up is the same shape and within 0.1 s at each of the first four
@@ -31,6 +37,11 @@ description: |
   line_speed_from_4 entry of the same block. The data state no speed limit for the street; see
   [the IDM fit to its followers](idm-urban-arterial-fit.yml). [verified] So these queues do
   not test the desired speed a model takes for it. [inference]
+  The 318 speeds are one for each car whose headway counts from the fourth on, so 106 come from
+  the fourth position, 74 from the fifth and 138 from the sixth to the thirteenth. [inference]
+  The block holds no speed by position, no gap to the car ahead as each front crossed, and no
+  arrival rate for the street. How the crossing speed varies by position, and whether the
+  street's platoons crossed above or below a model's equilibrium gap, is [open].
   **Against the two bases.** Kentucky's recommended base, 1,650, lies just inside the interval;
   its Louisville figure, 1,731, lies at its centre. [verified] NCHRP 599's 1,894 averaged
   over 124 later US sites, and the HCM's 1,900, lie above it; see
