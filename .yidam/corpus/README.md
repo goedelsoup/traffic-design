@@ -43,7 +43,7 @@ Sorted by: kind, then alphabetically.
 | [pedestrian-gap-acceptance.yml](behavior/pedestrian-gap-acceptance.yml) | behavior | Pedestrian gap acceptance at an uncontrolled crossing | 10 | 10v / 6i / 0o | — | 65 |
 | [pedestrian-red-light-crossing.yml](behavior/pedestrian-red-light-crossing.yml) | behavior | Pedestrian crossing against the signal | 6 | 11v / 5i / 2o | 2v / 0i / 0o | 62 |
 | [pedestrian-scanning-before-crossing.yml](behavior/pedestrian-scanning-before-crossing.yml) | behavior | Pedestrian scanning before crossing (looking left and right) | 7 | 7v / 2i / 1o | — | 43 |
-| [speed-choice.yml](behavior/speed-choice.yml) | behavior | Driver speed choice | 24 | 30v / 20i / 4o | 1v / 2i / 0o | 196 |
+| [speed-choice.yml](behavior/speed-choice.yml) | behavior | Driver speed choice | 24 | 32v / 20i / 6o | 1v / 2i / 0o | 202 |
 | [stop-go-decision-at-yellow.yml](behavior/stop-go-decision-at-yellow.yml) | behavior | Stop-or-go decision at yellow onset | 3 | 0v / 2i / 0o | — | 16 |
 | [walking-direction-along-carriageway.yml](behavior/walking-direction-along-carriageway.yml) | behavior | Which way a pedestrian faces when walking along the carriageway | 13 | 18v / 19i / 1o | 1v / 3i / 0o | 114 |
 | [active-work-zone.yml](context/active-work-zone.yml) | context | Active road work zone | 9 | 17v / 11i / 2o | 2v / 0i / 0o | 97 |
@@ -168,9 +168,9 @@ Sorted by: kind, then alphabetically.
 | [entry-path-radius.yml](design-parameter/entry-path-radius.yml) | design-parameter | Roundabout entry path radius (R1) | 3 | 2v / 2i / 0o | — | 23 |
 | [footway-clear-width.yml](design-parameter/footway-clear-width.yml) | design-parameter | Footway clear width | 13 | 29v / 17i / 4o | 0v / 1i / 0o | 139 |
 | [footway-gradient.yml](design-parameter/footway-gradient.yml) | design-parameter | Footway gradient (longitudinal slope and crossfall) | 15 | 29v / 15i / 2o | 2v / 1i / 0o | 139 |
-| [horizontal-curve-radius.yml](design-parameter/horizontal-curve-radius.yml) | design-parameter | Horizontal curve radius | 10 | 10v / 10i / 2o | 0v / 1i / 0o | 79 |
+| [horizontal-curve-radius.yml](design-parameter/horizontal-curve-radius.yml) | design-parameter | Horizontal curve radius | 10 | 11v / 12i / 3o | 0v / 1i / 0o | 86 |
 | [hump-height.yml](design-parameter/hump-height.yml) | design-parameter | Hump height | 2 | 0v / 2i / 0o | — | 18 |
-| [intersection-sight-distance.yml](design-parameter/intersection-sight-distance.yml) | design-parameter | Intersection sight distance (junction visibility splay) | 15 | 14v / 12i / 2o | — | 105 |
+| [intersection-sight-distance.yml](design-parameter/intersection-sight-distance.yml) | design-parameter | Intersection sight distance (junction visibility splay) | 15 | 16v / 12i / 3o | — | 112 |
 | [kerb-height.yml](design-parameter/kerb-height.yml) | design-parameter | Kerb height | 7 | 10v / 10i / 2o | — | 76 |
 | [lane-width.yml](design-parameter/lane-width.yml) | design-parameter | Lane width | 5 | 4v / 1i / 1o | — | 37 |
 | [leading-pedestrian-interval-duration.yml](design-parameter/leading-pedestrian-interval-duration.yml) | design-parameter | Leading pedestrian interval duration | 6 | 6v / 2i / 1o | — | 39 |
@@ -423,7 +423,7 @@ Sorted by: kind, then alphabetically.
 | [stair-descent.yml](maneuver/stair-descent.yml) | maneuver | Descending a stair | 8 | 9v / 7i / 1o | — | 57 |
 | [stop-at-signal.yml](maneuver/stop-at-signal.yml) | maneuver | Stopping at a signal | 4 | 1v / 1i / 0o | — | 18 |
 | [turn-across-crosswalk.yml](maneuver/turn-across-crosswalk.yml) | maneuver | Turn across a crosswalk | 6 | 3v / 4i / 2o | — | 44 |
-| [u-turn.yml](maneuver/u-turn.yml) | maneuver | U-turn | 8 | 15v / 13i / 2o | 2v / 2i / 0o | 77 |
+| [u-turn.yml](maneuver/u-turn.yml) | maneuver | U-turn | 8 | 15v / 15i / 3o | 2v / 2i / 0o | 83 |
 | [advance-yield-line-clears-sightline.yml](mechanism/advance-yield-line-clears-sightline.yml) | mechanism | An advance yield line moves the yielding car back so it does not hide the pedestrian | 7 | 10v / 7i / 2o | 0v / 2i / 0o | 68 |
 | [car-following-instability.yml](mechanism/car-following-instability.yml) | mechanism | Above a critical density, car following amplifies small speed fluctuations into a jam | 10 | 8v / 7i / 2o | 0v / 1i / 0o | 76 |
 | [conflicting-flow-limits-entry-capacity.yml](mechanism/conflicting-flow-limits-entry-capacity.yml) | mechanism | Circulating flow limits roundabout entry capacity | 8 | 10v / 3i / 0o | — | 59 |
@@ -432,7 +432,7 @@ Sorted by: kind, then alphabetically.
 | [density-limits-walking-speed.yml](mechanism/density-limits-walking-speed.yml) | mechanism | Crowding forces walkers to slow down | 8 | 7v / 6i / 2o | 0v / 1i / 0o | 58 |
 | [driver-indecision-at-yellow.yml](mechanism/driver-indecision-at-yellow.yml) | mechanism | Drivers differ in when they stop at yellow (Type II dilemma zone) | 9 | 9v / 5i / 1o | — | 61 |
 | [egress-width-bottleneck.yml](mechanism/egress-width-bottleneck.yml) | mechanism | Effective width caps egress flow | 15 | 21v / 18i / 4o | 0v / 2i / 0o | 134 |
-| [lane-narrowing-speed-reduction.yml](mechanism/lane-narrowing-speed-reduction.yml) | mechanism | Lane narrowing lowers chosen speed | 13 | 17v / 13i / 3o | — | 137 |
+| [lane-narrowing-speed-reduction.yml](mechanism/lane-narrowing-speed-reduction.yml) | mechanism | Lane narrowing lowers chosen speed | 13 | 19v / 15i / 4o | — | 149 |
 | [marked-crosswalk-multiple-threat.yml](mechanism/marked-crosswalk-multiple-threat.yml) | mechanism | Marking alone on a multilane road sets up multiple-threat crashes | 6 | 4v / 4i / 0o | 0v / 3i / 0o | 44 |
 | [oncoming-traffic-compresses-passing-clearance.yml](mechanism/oncoming-traffic-compresses-passing-clearance.yml) | mechanism | Oncoming traffic and a narrow half-carriageway compress the clearance drivers leave cyclists | 5 | 3v / 4i / 1o | — | 42 |
 | [opposing-flow-limits-permitted-left-turn.yml](mechanism/opposing-flow-limits-permitted-left-turn.yml) | mechanism | Opposing flow limits a permitted left turn at a signal | 6 | 4v / 2i / 0o | 2v / 0i / 0o | 41 |
@@ -468,9 +468,9 @@ Sorted by: kind, then alphabetically.
 | [hcm-2000-signalized-control-delay.yml](model/hcm-2000-signalized-control-delay.yml) | model | HCM 2000 control delay at a signalized lane group | 6 | 16v / 11i / 3o | 2v / 0i / 0o | 75 |
 | [hcm-2010-roundabout-entry-capacity.yml](model/hcm-2010-roundabout-entry-capacity.yml) | model | HCM 2010 roundabout entry capacity, delay and queue | 8 | 14v / 8i / 1o | — | 83 |
 | [hcm-pedestrian-critical-gap.yml](model/hcm-pedestrian-critical-gap.yml) | model | HCM pedestrian critical gap at an unsignalized crossing | 8 | 18v / 4i / 0o | 1v / 2i / 0o | 76 |
-| [intelligent-driver-model.yml](model/intelligent-driver-model.yml) | model | Intelligent Driver Model (IDM) | 21 | 44v / 18i / 2o | 0v / 7i / 0o | 217 |
+| [intelligent-driver-model.yml](model/intelligent-driver-model.yml) | model | Intelligent Driver Model (IDM) | 21 | 48v / 20i / 6o | 0v / 7i / 0o | 235 |
 | [intend-wait-cross-pedestrian-model.yml](model/intend-wait-cross-pedestrian-model.yml) | model | Intend-Wait-Cross pedestrian crossing model | 8 | 15v / 5i / 1o | 5v / 1i / 0o | 80 |
-| [mobil-lane-changing.yml](model/mobil-lane-changing.yml) | model | MOBIL lane-changing model | 5 | 18v / 5i / 1o | 1v / 0i / 0o | 76 |
+| [mobil-lane-changing.yml](model/mobil-lane-changing.yml) | model | MOBIL lane-changing model | 5 | 19v / 5i / 2o | 1v / 0i / 0o | 81 |
 | [mutcd-pedestrian-signal-timing.yml](model/mutcd-pedestrian-signal-timing.yml) | model | MUTCD pedestrian signal timing, walk then change interval then buffer, timed from crossing distance at a walking speed | 8 | 7v / 2i / 1o | 0v / 2i / 0o | 45 |
 | [nist-tn-1839-stair-exit-flow-correlation.yml](model/nist-tn-1839-stair-exit-flow-correlation.yml) | model | NIST TN 1839 stair exit-flow correlation | 4 | 8v / 2i / 0o | 0v / 1i / 0o | 35 |
 | [optimal-velocity-model.yml](model/optimal-velocity-model.yml) | model | Optimal Velocity Model (OVM) | 8 | 22v / 10i / 1o | — | 80 |
@@ -766,7 +766,7 @@ Sorted by: kind, then alphabetically.
 | [speed-pedelec.yml](vehicle-type/speed-pedelec.yml) | vehicle-type | Speed pedelec (pedal assistance to 45 km/h) | 8 | 13v / 4i / 3o | 4v / 2i / 0o | 75 |
 | [sport-utility-vehicle.yml](vehicle-type/sport-utility-vehicle.yml) | vehicle-type | Sport utility vehicle | 8 | 14v / 6i / 2o | 0v / 1i / 0o | 72 |
 | [taxi-or-private-hire-car.yml](vehicle-type/taxi-or-private-hire-car.yml) | vehicle-type | Taxi or private hire car | 8 | 10v / 16i / 2o | — | 71 |
-| [tractor-semitrailer.yml](vehicle-type/tractor-semitrailer.yml) | vehicle-type | Tractor-semitrailer (combination truck) | 10 | 17v / 9i / 1o | 1v / 1i / 0o | 84 |
+| [tractor-semitrailer.yml](vehicle-type/tractor-semitrailer.yml) | vehicle-type | Tractor-semitrailer (combination truck) | 10 | 21v / 10i / 3o | 1v / 1i / 0o | 96 |
 | [tram.yml](vehicle-type/tram.yml) | vehicle-type | Tram | 4 | 13v / 8i / 1o | 0v / 1i / 0o | 55 |
 <!-- /REGEN -->
 
