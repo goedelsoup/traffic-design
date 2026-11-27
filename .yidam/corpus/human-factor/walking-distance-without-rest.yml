@@ -33,6 +33,14 @@ description: |
   say whether a 50 m limit holds for older pedestrians without a diagnosed impairment; it
   treats age only as a reason many disabled people have more than one impairment.
   [inference] How rest distance varies with age needs another source and stays [open].
+  Two Finnish studies of people over 74 tie hills to resting without giving a distance: those
+  who named hills as a barrier had twice the odds of walking 2 km slower, with rests or with
+  an aid, and steeper roads near home went with fewer activity bouts of 10 minutes or more.
+  [verified] Sources:
+  [Skantz et al. 2020](../../catalog/skantz-2020-outdoor-environment-walking-modifications.md)
+  Table 4;
+  [Keskinen et al. 2020](../../catalog/keskinen-2020-environment-outdoor-activity-older-people.md)
+  Table 3. See [footway gradient](../design-parameter/footway-gradient.yml). [inference]
 properties:
   factor_kind: motor
   unit: m

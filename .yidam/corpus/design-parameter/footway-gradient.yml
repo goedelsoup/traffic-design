@@ -53,10 +53,44 @@ description: |
   [Weidmann 1993](../../catalog/weidmann-1993-transporttechnik-der-fussganger.md) pp. 24,
   50–51, Tab. 5 (translated). So at the 1 in 20 maximum, 5%, a walker loses only about 4% of
   speed, but at 1 in 10 about 11%, while the effort rises much faster than the speed falls.
-  [inference] The review gives no ages, so how slope changes walking speed or effort for
-  older pedestrians on a street is still [open]: no source read here measures it. How far a route at 1 in 20 can run before
-  people need the landings is [open]; see
+  [inference] The review gives no ages.
+
+  **What slope does to older walkers.** In a 10 m test on an 8° (14%) ramp, 181 healthy
+  adults aged 20–80 walked at their preferred speed on the level, uphill and downhill. Women
+  aged 70–80 went 1.28 m/s on the level, 1.16 uphill and 1.22 downhill. Women in their 20s
+  went 1.46, 1.50 and 1.55. [verified] Men aged 70–80 went 1.40, 1.37 and 1.44. [verified]
+  Those aged 60–79 were significantly slower than those in their 20s in every condition, and
+  the uphill test at preferred speed was the one that also separated people in their 50s.
+  [verified] Source:
+  [Thomson et al. 2019](../../catalog/thomson-2019-ten-metre-walk-sloped-surfaces.md),
+  Results and Additional file 1. So on that ramp the young were not slowed uphill, while the
+  oldest women lost about 9% of their level speed uphill and 5% downhill. [inference] The
+  paper does not test whether the slope penalty itself grows with age. [verified]
+  Outdoors, 35 adults aged 69–92 walked 1.42 m/s on the level, 1.34 up a 5° (8.7%) asphalt
+  hill and 1.39 down it, with lower cadence and more variable step timing uphill. [verified]
+  Source: [Matikainen-Tervola et al.
+  2025](../../catalog/matikainen-tervola-2025-older-adults-hilly-terrain.md), Results, Tables
+  2–3. That is about 6% slower uphill, at a slope just above the guide's 1 in 12 maximum.
+  [inference] Its speeds were not tested between terrains. [verified]
+  Both slopes are steeper than any the guide permits for a route, and both walks were 20 m
+  or less. [inference] So what a gradient between 1 in 60 and 1 in 20 does to older walkers'
+  speed is still [open].
+
+  **Slope and rest.** Among 167 people aged 75–90 in Jyväskylä, each percentage point of mean
+  road slope within 500 m of home went with about 14% fewer accelerometer bouts of 10 minutes
+  or more, after adjusting for age, sex and difficulty walking 500 m. [verified] Source:
+  [Keskinen et al. 2020](../../catalog/keskinen-2020-environment-outdoor-activity-older-people.md)
+  Table 3. The authors suggest that steep slopes make older people rest mid-walk, which
+  shortens the bouts. [verified] Resting was not observed. [verified] Among 848 people aged
+  74–89 in the same region, those who named hills as a barrier had twice the odds of walking
+  2 km more slowly, with rests or with an aid (OR 2.0, 1.2–3.2, fully adjusted). [verified]
+  Source: [Skantz et al. 2020](../../catalog/skantz-2020-outdoor-environment-walking-modifications.md)
+  Table 4. Resting is not reported apart from slowing and aids. [verified]
+  So slope plausibly shortens the distance older people walk before they rest. [inference]
+  Neither study measures a footway's gradient or a distance walked before a stop, so how far
+  a route at 1 in 20 can run before people need the landings is still [open]; see
   [walking distance without a rest](../human-factor/walking-distance-without-rest.yml).
+
   The footway's slope also feeds its crossings. The same guide caps a dropped kerb's approach
   at 1 in 12; see [kerb height](kerb-height.yml) and the
   [dropped-kerb standard](../design-standard/inclusive-mobility-2021-dropped-kerb.yml).
@@ -80,10 +114,11 @@ links:
     source: rouvier-2022-wheelchair-barrier-biomechanics
   - target: ../road-user-type/older-pedestrian.yml
     relationship: related-to
-    claim_tag: open
+    claim_tag: verified
+    source: thomson-2019-ten-metre-walk-sloped-surfaces
   - target: ../human-factor/walking-distance-without-rest.yml
     relationship: related-to
-    claim_tag: open
+    claim_tag: inference
   - target: ../design-standard/inclusive-mobility-2021-dropped-kerb.yml
     relationship: related-to
   - target: ../../catalog/dft-2021-inclusive-mobility.md
@@ -91,6 +126,14 @@ links:
   - target: ../../catalog/rouvier-2022-wheelchair-barrier-biomechanics.md
     relationship: cites
   - target: ../../catalog/weidmann-1993-transporttechnik-der-fussganger.md
+    relationship: cites
+  - target: ../../catalog/thomson-2019-ten-metre-walk-sloped-surfaces.md
+    relationship: cites
+  - target: ../../catalog/matikainen-tervola-2025-older-adults-hilly-terrain.md
+    relationship: cites
+  - target: ../../catalog/keskinen-2020-environment-outdoor-activity-older-people.md
+    relationship: cites
+  - target: ../../catalog/skantz-2020-outdoor-environment-walking-modifications.md
     relationship: cites
   - target: ../design-parameter.ont.yml
     relationship: instance-of
