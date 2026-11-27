@@ -151,6 +151,24 @@ description: |
   lines 176–183. That is the code of 2026, not of the 2006 runs, so it shows how the authors
   run the model now, not that the papers' figures used the floor. [inference] How far the floor
   moves a published run's figures is [open].
+  **How hard it may brake.** As published, the acceleration has no lower bound: the
+  interaction term −a(s*/s)² grows without limit as the gap closes, and Eq. 6 and 7 and
+  Table I, as the corpus holds them, set no cap on it. [verified] Source:
+  [Treiber, Hennecke & Helbing 2000](../../catalog/treiber-hennecke-helbing-2000.md) Eq. 6
+  and 7. So the −18 m/s² clip above is the simulator's, not the model's. [verified] For a car
+  standing at a gap below s0, the formula as published asks a[1 − (s0/s)²], which is negative
+  and grows without bound as s falls: it asks the standing car to brake. [inference] With
+  the simulator's floor on the gap at s0 the same car is asked 0, so it waits. [inference]
+  Source: models.js lines 176–183, read above. Whether the papers' own runs floored the gap
+  is [open].
+  **Inserting a vehicle.** No source the corpus holds gives a rule for where, at what gap
+  or at what speed a vehicle enters a road at its upstream end; the simulator's inflow code
+  was not read. [verified] So an insertion rule is [open]. MOBIL's safety criterion bounds
+  the braking a lane change forces on the new follower, ã_n ≥ −b_safe; see
+  [MOBIL](mobil-lane-changing.yml). [verified] Whether a model is meant to apply it to a
+  vehicle placed on the road other than by a lane change is [open]. What the IDM asks of a
+  follower behind a vehicle that appears closer than s* is the unbounded formula above, or
+  the simulator's clip; what the authors intend there is [open].
 properties:
   model_family: microscopic-simulation
   formulation: |
