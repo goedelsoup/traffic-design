@@ -25,6 +25,31 @@ description: |
   is consistent with narrowing working, though it is across links, not a before-and-after.
   [inference]
 
+  **Before and after.** The direct evidence is small and uncontrolled. Two chokers in Eagan,
+  Minnesota, narrowed a 34-ft residential street to 22 ft at the entrances to one neighbourhood,
+  posted 30 mph. A year later the mean was 3–4 mph lower at one, both ways, and 1–3 mph lower at
+  the other; the 85th percentile was 2–4 mph lower. Three of the four direction falls were
+  significant. [verified] Source:
+  [Corkle et al. 2001](../../catalog/corkle-2001-minnesota-traffic-calming-driver-behavior.md)
+  Tables 5-2 and 5-4. Signs, a centreline stripe and shrubs came with both, and before and
+  after were measured at different points, with no comparison street. [verified] The highest
+  speed leaving the calmed area rose at both sites, 44 to 54 mph at one. [verified] That hints
+  that a choker slows drivers at the narrowing more than beyond it. [inference]
+  Summaries of other studies agree on the size. Ewing's "narrowings", 7 sites, average a 2.6
+  mph fall in the 85th percentile against 7.6 for 12-ft humps. [verified] Source:
+  [Ewing 1999](../../catalog/ewing-1999.md) Table 5.1, p.104. FHWA's compilation lists mid-block
+  chokers at falls of 1–4 mph on urban residential streets, kerb extensions at intersections
+  with none or a rise, and chicanes, which bend the path too, at 3–9 mph. [verified] Source:
+  [FHWA-SA-14-101](../../catalog/fhwa-sa-14-101-speed-countermeasures-desktop-reference.md)
+  pp. 1–2. In a Minnesota simulator, a choker with a median island lowered the mean 2.5 mph
+  and the island alone about 2.2. [verified] Source: Corkle et al. 2001, chapter 6.
+
+  So a choker slows traffic by a few mph, less than a hump or a chicane, in before–after
+  studies without controls. [inference] That is consistent with the British cross-sectional
+  ratio and with the [lane narrowing](../mechanism/lane-narrowing-speed-reduction.yml)
+  evidence that a kerbed narrowing without deflection does little more. [inference] No
+  controlled before–after study of a choker alone was found. [open]
+
   **A warning about islands.** In the same data, islands, a class that includes pedestrian
   refuge islands, went with more speeding: 1.236 per point and 1.717 per link. [verified] The
   authors note that islands "often predict elevated speeding on lower speed limits of 20 and
@@ -37,8 +62,10 @@ description: |
   cross-sectional design; the authors say it means they "lack true causality". [verified]
   Source: Discussion, via the catalog entry's defects. The outcome is the share of points
   over the limit, not the speed itself, and no crossing or collision outcome was measured.
-  [verified] Whether cars respond to a choker as goods vehicles do is [open]. So is the
-  narrowed width at which the effect appears, which the study does not record. [open]
+  [verified] The narrowed width is not recorded. The Minnesota before–after sites, mostly
+  cars, slowed a few mph at 22 ft narrowed from 34 ft, so cars do respond. [inference] Whether
+  they respond as much as goods vehicles, and the widest narrowing that still has an effect,
+  are [open].
 properties:
   element_kind: horizontal-geometry
   primary_function: lower vehicle speed between junctions by narrowing the carriageway with a kerb build-out
@@ -48,7 +75,7 @@ links:
     claim_tag: inference
   - target: ../mechanism/lane-narrowing-speed-reduction.yml
     relationship: related-to
-    claim_tag: open
+    claim_tag: inference
   - target: speed-hump.yml
     relationship: related-to
     claim_tag: verified
@@ -61,6 +88,12 @@ links:
     relationship: related-to
     claim_tag: inference
   - target: ../../catalog/chen-manley-2026-goods-vehicle-speeding-british-cities.md
+    relationship: cites
+  - target: ../../catalog/corkle-2001-minnesota-traffic-calming-driver-behavior.md
+    relationship: cites
+  - target: ../../catalog/ewing-1999.md
+    relationship: cites
+  - target: ../../catalog/fhwa-sa-14-101-speed-countermeasures-desktop-reference.md
     relationship: cites
   - target: ../design-element.ont.yml
     relationship: instance-of
