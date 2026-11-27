@@ -55,6 +55,18 @@ description: |
   So a pavement warning chosen to spare the roadside may alert least the driver who needs
   the longest distance to stop; see [transverse rumble strip](../control-device/transverse-rumble-strip.yml).
   [inference]
+  **As a driver in a simulation.** The corpus holds no measured set of car-following
+  settings for a truck on a city street. [verified] The Intelligent Driver Model's errata
+  give a truck column for freeways, and the authors' simulator scales a car's T by 1.1 and a
+  by 0.8 and caps speed at 80 km/h; that is a demonstrator's rule, held in
+  [the model](../model/intelligent-driver-model.yml) as prose. [verified] NCHRP 505's
+  acceleration from a stop is by weight-to-power, from data of about 1970. [verified] So a
+  semitrailer's acceleration away from a city signal is [open]. Kentucky's start-up
+  headways are by position for through cars only, not by vehicle type. [verified] So a
+  truck's own discharge headway by position is [open], beyond the mixed-stream figure above.
+  The corpus does not express a heavy vehicle in passenger-car equivalents per vehicle as an
+  exported unit. See [the engine-pack decision](../../decisions/engine-pack-units-and-positions.yml).
+  [inference]
 properties:
   mass: 24700
   length: 19.8
