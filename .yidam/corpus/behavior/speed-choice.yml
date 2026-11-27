@@ -139,6 +139,12 @@ description: |
   add up to a queue; see the
   [rubbernecking slowdown](../flow-phenomenon/opposite-direction-rubbernecking-slowdown.yml).
   [inference]
+  **Who slows when the limit falls.** The limit cuts above are reported as falls in the
+  mean or the weighted mean, not by how far each driver was over the old or new limit.
+  [verified] So whether a cut slows most the drivers furthest above it, and the fall as a
+  share of a driver's excess over the limit, are [open]. The Maine counts tie large excesses
+  to volume, not to a limit change. [verified] How traffic already well above both the old and
+  the new limit responds is [open] too.
 properties:
   behavior_kind: speed-choice
 links:
