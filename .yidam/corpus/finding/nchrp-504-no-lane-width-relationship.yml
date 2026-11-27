@@ -15,6 +15,13 @@ description: |
   Most sites sit in a 3 ft band, and the widest lanes are confounded with the lowest-speed
   class. A modest effect could hide in that, so this is weak evidence of no effect rather than
   strong evidence against one. [inference]
+  **The edge to the mechanism.** `contradicts` is tagged inference, read against the report.
+  The report states the null for its own sites. It is our reading that the null counts against
+  this pathway. [inference] The narrowed lanes the mechanism is about are mostly 9–11 ft, inside
+  the band where the sites cluster, so the null bears on them. [inference] The same-road
+  comparison in NCHRP 783 found the same, with lane width not significant (p = 0.97) across 19
+  arterial transitions, so the contradiction does not rest on this report alone. [verified]
+  Source: [NCHRP Report 783](../../catalog/nchrp-783.md) Table 51, via the mechanism node.
 properties:
   method: cross-sectional
   conditions: |
@@ -25,7 +32,7 @@ properties:
 links:
   - target: ../mechanism/lane-narrowing-speed-reduction.yml
     relationship: contradicts
-    claim_tag: open
+    claim_tag: inference
   - target: ../performance-measure/operating-speed.yml
     relationship: quantifies
   - target: ../jurisdiction/united-states.yml
