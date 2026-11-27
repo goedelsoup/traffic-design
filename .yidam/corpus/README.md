@@ -33,7 +33,7 @@ Sorted by: kind, then alphabetically.
 | [cyclist-red-light-running.yml](behavior/cyclist-red-light-running.yml) | behavior | Cyclist running a red light | 6 | 11v / 6i / 3o | 0v / 1i / 0o | 56 |
 | [driver-phone-use.yml](behavior/driver-phone-use.yml) | behavior | Driver phone use while driving | 3 | 10v / 4i / 2o | 1v / 0i / 0o | 42 |
 | [driver-scanning-at-intersections.yml](behavior/driver-scanning-at-intersections.yml) | behavior | Driver head scanning on the approach to an intersection | 12 | 11v / 9i / 1o | 0v / 3i / 0o | 78 |
-| [driver-yielding.yml](behavior/driver-yielding.yml) | behavior | Driver yielding to pedestrians | 6 | 6v / 3i / 1o | — | 42 |
+| [driver-yielding.yml](behavior/driver-yielding.yml) | behavior | Driver yielding to pedestrians | 7 | 7v / 3i / 2o | — | 50 |
 | [e-bike-red-light-running.yml](behavior/e-bike-red-light-running.yml) | behavior | E-bike rider running a red light | 7 | 17v / 15i / 7o | 1v / 2i / 0o | 97 |
 | [footway-cycling.yml](behavior/footway-cycling.yml) | behavior | Cycling on the footway | 9 | 17v / 8i / 3o | — | 68 |
 | [gap-acceptance.yml](behavior/gap-acceptance.yml) | behavior | Gap acceptance at a yield-controlled entry | 8 | 13v / 7i / 1o | 1v / 0i / 0o | 72 |
@@ -243,7 +243,7 @@ Sorted by: kind, then alphabetically.
 | [fitzpatrick-2006-pedestrian-accepted-gap.yml](finding/fitzpatrick-2006-pedestrian-accepted-gap.yml) | finding | NCHRP 562 — pedestrians' 85th-percentile accepted gap was 8.4 s, below the HCM critical gap | 4 | 4v / 1i / 0o | — | 31 |
 | [fitzpatrick-2006-yielding-by-treatment.yml](finding/fitzpatrick-2006-yielding-by-treatment.yml) | finding | NCHRP 562 — drivers yielded 97–99% at red-indication crossings, and 17–87% at other treatments | 6 | 4v / 0i / 0o | — | 38 |
 | [fitzpatrick-park-2010-hawk-crashes.yml](finding/fitzpatrick-park-2010-hawk-crashes.yml) | finding | Fitzpatrick and Park 2010 — Tucson HAWK beacons went with about a third of the expected pedestrian crashes | 6 | 12v / 5i / 1o | 0v / 2i / 0o | 61 |
-| [fyhri-2017-seasonal-cyclist-overlooks.yml](finding/fyhri-2017-seasonal-cyclist-overlooks.yml) | finding | Fyhri et al. 2017 — Oslo cyclists report fewer overlooks by drivers as the season fills up | 4 | 12v / 2i / 1o | 0v / 0i / 1o | 54 |
+| [fyhri-2017-seasonal-cyclist-overlooks.yml](finding/fyhri-2017-seasonal-cyclist-overlooks.yml) | finding | Fyhri et al. 2017 — Oslo cyclists report fewer overlooks by drivers as the season fills up | 4 | 14v / 3i / 1o | 0v / 1i / 0o | 57 |
 | [gazis-1960-amber-observations.yml](finding/gazis-1960-amber-observations.yml) | finding | Gazis et al. 1960 — almost every observed amber left a dilemma zone | 5 | 4v / 3i / 0o | 0v / 2i / 0o | 45 |
 | [hayat-2025-i24-single-vehicle-wave-damping.yml](finding/hayat-2025-i24-single-vehicle-wave-damping.yml) | finding | Hayat et al. 2025 — one controlled car in one lane of a four-lane freeway halved speed variance behind it | 5 | 5v / 3i / 0o | 0v / 1i / 0o | 38 |
 | [helbing-2000-exit-clogging-simulation.yml](finding/helbing-2000-exit-clogging-simulation.yml) | finding | Helbing et al. 2000 — simulated crowds clog an exit when they rush | 6 | 10v / 4i / 0o | 0v / 1i / 0o | 57 |
@@ -447,7 +447,7 @@ Sorted by: kind, then alphabetically.
 | [refuge-island-two-stage-crossing.yml](mechanism/refuge-island-two-stage-crossing.yml) | mechanism | A refuge island halves the gap a pedestrian needs | 8 | 3v / 6i / 0o | 0v / 1i / 0o | 45 |
 | [roundabout-conflict-point-reduction.yml](mechanism/roundabout-conflict-point-reduction.yml) | mechanism | The central island removes high-speed-difference conflicts | 4 | 5v / 3i / 0o | — | 33 |
 | [roundabout-geometric-speed-control.yml](mechanism/roundabout-geometric-speed-control.yml) | mechanism | Entry geometry holds roundabout speeds down | 5 | 6v / 4i / 0o | — | 46 |
-| [safety-in-numbers.yml](mechanism/safety-in-numbers.yml) | mechanism | Safety in numbers — more walking and cycling, lower risk per walker or cyclist | 11 | 28v / 17i / 6o | 0v / 0i / 1o | 137 |
+| [safety-in-numbers.yml](mechanism/safety-in-numbers.yml) | mechanism | Safety in numbers — more walking and cycling, lower risk per walker or cyclist | 14 | 34v / 22i / 7o | 0v / 1i / 0o | 167 |
 | [separated-network-draws-micromobility-routes.yml](mechanism/separated-network-draws-micromobility-routes.yml) | mechanism | Separated bicycle infrastructure draws micromobility riders onto longer routes | 5 | 4v / 5i / 0o | — | 39 |
 | [single-vehicle-wave-damping.yml](mechanism/single-vehicle-wave-damping.yml) | mechanism | One vehicle holding a steady speed damps stop-and-go waves behind it | 7 | 8v / 2i / 1o | — | 51 |
 | [speed-recovery-between-devices.yml](mechanism/speed-recovery-between-devices.yml) | mechanism | Speed recovery between calming devices | 9 | 5v / 5i / 0o | — | 58 |
