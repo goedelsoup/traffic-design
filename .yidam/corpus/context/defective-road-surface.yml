@@ -31,6 +31,18 @@ description: |
   length or traffic over it. [verified] Source: the catalog entry's defects. So these shares
   are not risks. [inference] How much a given defect, of what depth, raises a rider's chance of
   falling is [open] in this corpus.
+
+  **Speed.** On California freeways in 2000–2011, free-flow speed fell about 0.3 mph for each
+  1 m/km rise in roughness (IRI). [verified] Source: [Wang et al.
+  2013](../../catalog/wang-2013-pavement-roughness-free-flow-speed.md) Table 3.1. Lane,
+  district and weekend each moved speed far more. [verified] The fall was larger where trucks
+  were over 10% of traffic, and one regional subset showed the opposite sign. [verified] Same
+  source, Section 3. Older studies the report reviews found falls of a few km/h on rougher
+  rural highways, and a rise of up to 2.6 km/h after resurfacing a rough UK road. [verified]
+  Same source, Section 1.2, as the authors summarise them. So drivers do slow a little on a
+  rougher surface. [inference] That evidence is for general roughness, mostly at IRI under
+  3 m/km and averaged over an hour. Whether a driver or rider slows for one pothole or broken
+  edge, and by how much, is [open].
 properties:
   context_kind: surface-condition
 links:
@@ -39,7 +51,7 @@ links:
     claim_tag: inference
   - target: ../behavior/speed-choice.yml
     relationship: conditions
-    claim_tag: open
+    claim_tag: inference
   - target: ../road-user-type/cyclist.yml
     relationship: related-to
   - target: ../road-user-type/motorcyclist.yml
@@ -53,6 +65,8 @@ links:
   - target: flooded-carriageway.yml
     relationship: related-to
   - target: ../../catalog/dft-stats19-2021-2025-defective-road-surface.md
+    relationship: cites
+  - target: ../../catalog/wang-2013-pavement-roughness-free-flow-speed.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
