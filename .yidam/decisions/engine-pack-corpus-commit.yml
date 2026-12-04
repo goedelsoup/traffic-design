@@ -25,6 +25,20 @@ decision: |
     this corpus reads back. It does not reach an output whose consumer requires the provenance
     inside the artifact. A step could declare that it does so, and doctor would stop warning.
     Filed as `yidam#1600` (https://github.com/goedelsoup/yidam/issues/1600).
+resolution: |
+  **Settled upstream at cli/v0.28.0 (2026-12-03).** yidam#1600 was closed on 2026-11-27, and
+  RFC-0052 §2.7 now lets a step name an output whose consumer requires the commit, under
+  `stamps_input_commit`. `[capability.engine-pack]` names `.yidam/computed/engine-pack.json`
+  there. [verified] `yidam doctor` then reports the output as declared, and no longer warns.
+  - **The pack still carries `corpus_commit`, as decided above.** What changes is how a re-run
+    is judged: `yidam run` compares the pack with the commit masked, so a re-run whose inputs
+    gave the same answer writes a note and no commit. The committed pack keeps the commit it
+    already names. That commit is still true for city-engine, since the spans read the same.
+  - **The pin city-engine holds now moves only when an answer moves.** [inference] Before,
+    every re-run moved `corpus_commit` and so the pin. Upstream counted 75 of 181 engine-pack
+    commits across six corpora that changed nothing else.
+  - **The omissions file stays without `input_commit`.** It has no consumer that needs it,
+    and it is not declared.
 rationale: |
   - **The consumer's schema decides what the pack carries.** Dropping corpus_commit would make
     every pack fail city-engine's validation and break its pin test. Faking it with a fixed or
