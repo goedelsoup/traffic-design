@@ -157,4 +157,7 @@ reads  = [
   ".yidam/corpus/human-factor/walking-speed.yml",
 ]
 writes = [".yidam/computed/engine-pack.json", ".yidam/computed/engine-pack-omissions.yml"]
+# corpus_commit is city-engine's pin, so the pack carries the input commit by contract; a
+# re-run compares it with the commit masked. .yidam/decisions/engine-pack-corpus-commit.yml.
+stamps_input_commit = [".yidam/computed/engine-pack.json"]
 verb   = "compute"
