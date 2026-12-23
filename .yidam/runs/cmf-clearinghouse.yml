@@ -1,15 +1,15 @@
-format_version: 2
+format_version: 3
 step: cmf-clearinghouse
 kind: calculator
 verb: extract
 run:
 - python3
 - .yidam/capabilities/cmf-clearinghouse.py
-input_state: 06e0511164c90d429dee856779b3e120486b02a67d49f4f4b13d36165665eea9
+input_state: b9cf277141e8605a5c8b29b75215cd5ebbc4b8bff997efbf1c15d2b8b7a8f178
 input:
-  commit: ef4d88d62811c6366e45d639d6c4bf55ba0db5c3
-  manifest_sha256: c59349371e23dd8db16c068f59a3658aff3449e5a4d65fd5caf4d5fea99febe4
-  config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
+  commit: 8150b4711e3729e14e3eb0ddca636b1a4c1a3834
+  manifest_sha256: eebcc7e7e19d2d22935d239afc26fa47c021da933add0513b1a40dc98e6d3d69
+  config_sha256: 82b9412261a2e2e21607b5ae10948732594fe0bdda601f0c303c0a14169d7129
   reads:
   - .yidam/capabilities/cmf-clearinghouse.py
   - .yidam/capabilities/fixtures/cmf-clearinghouse/**
