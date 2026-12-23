@@ -1,15 +1,15 @@
-format_version: 2
+format_version: 3
 step: stopping-sight-distance
 kind: calculator
 verb: compute
 run:
 - python3
 - .yidam/capabilities/stopping-sight-distance.py
-input_state: fecad7f06f663ebafeef86830cb70efa17c3de51f5f00631d60a864689b93e68
+input_state: 68802f7a84063c2ee6ae29644dac5d696bb08c2b9beb7c9765f8fcfc9fc2b3a8
 input:
-  commit: dee66c12084bf060051b1def429687fb8f631efb
-  manifest_sha256: c59349371e23dd8db16c068f59a3658aff3449e5a4d65fd5caf4d5fea99febe4
-  config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
+  commit: 8fa5b90c530638310a25e198c001c951438924af
+  manifest_sha256: eebcc7e7e19d2d22935d239afc26fa47c021da933add0513b1a40dc98e6d3d69
+  config_sha256: 82b9412261a2e2e21607b5ae10948732594fe0bdda601f0c303c0a14169d7129
   reads:
   - .yidam/capabilities/stopping-sight-distance.py
   - .yidam/corpus/design-parameter/stopping-sight-distance.yml
