@@ -65,6 +65,7 @@ edges:
   - relationship: parameter-of
     target: model
     direction: out
+    cardinality: one
     description: The model this value is an input to.
   - relationship: estimated-by
     target: finding

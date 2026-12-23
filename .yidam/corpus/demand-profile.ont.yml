@@ -24,4 +24,5 @@ edges:
   - relationship: composed-of
     target: road-user-type
     direction: out
+    cardinality: one-or-more
     description: The user types that make up the demand.

@@ -18,6 +18,7 @@ edges:
   - relationship: exhibited-by
     target: road-user-type
     direction: out
+    cardinality: one-or-more
     description: The role that shows this tendency.
   - relationship: shaped-by
     target: human-factor

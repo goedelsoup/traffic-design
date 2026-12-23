@@ -35,6 +35,7 @@ edges:
   - relationship: applies-in
     target: jurisdiction
     direction: out
+    cardinality: one-or-more
     description: Where the standard has force.
   - relationship: assumes
     target: human-factor
