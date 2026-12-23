@@ -133,7 +133,7 @@ index = "due-clocks"
 # ── retrieval ─────────────────────────────────────────────────────────────────
 
 [index]
-# The embedding model this corpus is indexed with. Read by `index-build`, which the light
+# The embedding model this corpus is indexed with. Read by `index build`, which the light
 # build does not carry — a binary that cannot act on this still parses it rather than
 # rejecting the file.
 # model = "BAAI/bge-small-en-v1.5"
