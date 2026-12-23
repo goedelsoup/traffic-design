@@ -395,7 +395,7 @@ Sorted by: kind, then alphabetically.
 | [northern-ireland.yml](jurisdiction/northern-ireland.yml) | jurisdiction | Northern Ireland | 9 | 17v / 15i / 2o | 2v / 3i / 0o | 91 |
 | [norway.yml](jurisdiction/norway.yml) | jurisdiction | Norway | 2 | 2v / 1i / 0o | — | 16 |
 | [scotland.yml](jurisdiction/scotland.yml) | jurisdiction | Scotland | 9 | 10v / 5i / 3o | — | 62 |
-| [south-australia.yml](jurisdiction/south-australia.yml) | jurisdiction | South Australia | 3 | 2v / 0i / 0o | — | 20 |
+| [south-australia.yml](jurisdiction/south-australia.yml) | jurisdiction | South Australia | 4 | 2v / 0i / 0o | — | 22 |
 | [south-korea.yml](jurisdiction/south-korea.yml) | jurisdiction | South Korea | 2 | 2v / 2i / 0o | — | 21 |
 | [spain.yml](jurisdiction/spain.yml) | jurisdiction | Spain | 2 | 2v / 1i / 0o | — | 17 |
 | [united-kingdom.yml](jurisdiction/united-kingdom.yml) | jurisdiction | United Kingdom | 8 | 3v / 4i / 0o | 1v / 1i / 0o | 42 |
