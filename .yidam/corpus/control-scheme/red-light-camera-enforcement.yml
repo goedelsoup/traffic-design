@@ -74,7 +74,7 @@ description: |
   [yellow change interval](../design-parameter/yellow-change-interval.yml) first addresses the
   same violations without the enforcement. [inference]
 properties:
-  control_type: signal-phasing
+  control_type: enforcement
   right_of_way: |
     The scheme does not change who may proceed. It enforces the signal's existing assignment:
     drivers facing red must stop at the line, and those entering after red begins are

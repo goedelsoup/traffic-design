@@ -44,12 +44,13 @@ rationale: |
   nothing tells containment from a neighbour, and a finding observed in England cannot be asked
   for as one from the United Kingdom. South Australia links to no other place at all
   [verified]. A sibling corpus, civic-infrastructure, declares `within` for this. Whether to
-  declare it here is [open].
+  declare it here is [open]. Answered the same day in `.yidam/decisions/jurisdiction-within.yml`.
 
   **Enforcement has no kind of its own.** Automated and average speed enforcement are filed as
   `speed-limit` and red-light cameras as `signal-phasing` [verified], which is the rule each
   one enforces and not what it does. A query for speed limits returns the cameras too. Three
   nodes of 23 are few, and the present reading is consistent, so a value for it is [open].
+  Answered the same day in `.yidam/decisions/enforcement-control-type.yml`.
 
   200 is the number civic-infrastructure, city-engine and linear-a use. It counts commits
   because instances strain a class and days do not. This corpus took 1,399 corpus commits in

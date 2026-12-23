@@ -70,7 +70,7 @@ description: |
   motorcycles" where those carry no front plate. [verified] Source: §1. No source held here
   compares section lengths or tolerances. [open]
 properties:
-  control_type: speed-limit
+  control_type: enforcement
   right_of_way: |
     The scheme does not assign right of way. It caps the average speed of every vehicle over
     a defined section and fines averages above the limit plus a tolerance. [inference]

@@ -12,8 +12,11 @@ properties:
   - name: control_type
     type: string
     required: true
-    values: [signal-phasing, priority-rule, stop-control, yield-control, access-restriction, speed-limit, flow-direction]
-    description: The family of rule.
+    values: [signal-phasing, priority-rule, stop-control, yield-control, access-restriction, speed-limit, flow-direction, enforcement]
+    description: |
+      The family of rule. `enforcement` is a scheme that sets no rule of its own and changes
+      how surely breaking an existing one is detected and penalised, such as a speed camera.
+      A limit or signal that happens to be enforced keeps its own family.
   - name: right_of_way
     type: text
     prose: true
