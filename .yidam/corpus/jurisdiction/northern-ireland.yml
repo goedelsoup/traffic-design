@@ -73,7 +73,7 @@ links:
     claim_tag: verified
     source: dft-2020-ltn-1-20-cycle-infrastructure-design
   - target: united-kingdom.yml
-    relationship: related-to
+    relationship: within
   - target: ../facility/two-lane-rural-road.yml
     relationship: related-to
     claim_tag: inference

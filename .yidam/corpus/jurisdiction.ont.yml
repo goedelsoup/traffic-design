@@ -19,6 +19,14 @@ properties:
     description: Which side of the road traffic keeps to, which mirrors turning conflicts.
 edge_policy: characteristic
 edges:
+  - relationship: within
+    target: jurisdiction
+    direction: out
+    cardinality: zero-or-one
+    acyclic: true
+    description: |
+      The smallest place held here that this one sits inside — a city in a state, a nation in
+      the United Kingdom. A place beside this one is `related-to`.
   - relationship: adopts
     target: design-standard
     direction: out
