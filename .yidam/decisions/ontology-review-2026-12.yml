@@ -1,0 +1,60 @@
+id: ontology-review-2026-12
+summary: Every class read against its instances — all 22 stand, no edge or property is unused, two strains are named and left open (places inside places, and enforcement among control schemes), and the next review is asked for after 200 corpus commits
+reviews: ontology
+context: |
+  The first recorded review. 1,665 corpus commits had passed since the first class file
+  (2026-09-30), and a class last changed on 2026-10-18, when `parameter` was added.
+
+  `yidam fit` at a5b38051 read 22 classes, 744 instances and 2,151 links between them
+  [verified].
+  - The one undeclared relationship is `related-to`, on 882 links from all 22 classes. It is
+    deliberate, by `.yidam/decisions/edge-policy.yml`.
+  - No declared edge is unauthored, no declared property is uncarried, and no class leaves
+    `edge_policy` unstated.
+
+  Every class's value sets were then counted against its instances [verified]. Every instance
+  with a value takes one its class lists. These listed values are taken by nothing:
+    control-device     device_kind wayfinding; modality auditory, tactile
+    demand-profile     period peak-15-min
+    design-parameter   quantity_kind speed, angle, ratio, count
+    facility           facility_type plaza, concourse, stair
+    interaction        interaction_type diverging, following; is_conflict no
+    jurisdiction       level supranational
+    maneuver           maneuver_kind queue-join
+    performance-measure  measure_family comfort, accessibility
+    road-user-type     protection partially-protected
+    scenario           basis benchmark
+decision: |
+  No class, property, edge or value is added, removed, split, merged or retired. The bounds
+  taken alongside this review are `.yidam/decisions/edge-bounds.yml`.
+  - **The unused values stay.**
+  - **Two strains are named and not acted on**: places inside places, and enforcement.
+  - `[due] ontology_after = 200` asks for the next review.
+  - `[propose] revise_class_after` is not declared.
+rationale: |
+  **The unused values are gaps in coverage and not in the classes.** Plaza, concourse and stair
+  are in the scope the `ontology` decision set, which covers pedestrian spaces as well as
+  streets. That the facility class holds one corridor, one egress route and none of these three
+  says the corpus has grown toward streets. Comfort and accessibility measures are the same
+  kind of gap.
+
+  **Places inside places is the strongest case for a new edge.** England, Scotland, Wales and
+  Northern Ireland link to the United Kingdom, Victoria to Australia and New York City to the
+  United States, all by `related-to`, which is also how England links to Wales [verified]. So
+  nothing tells containment from a neighbour, and a finding observed in England cannot be asked
+  for as one from the United Kingdom. South Australia links to no other place at all
+  [verified]. A sibling corpus, civic-infrastructure, declares `within` for this. Whether to
+  declare it here is [open].
+
+  **Enforcement has no kind of its own.** Automated and average speed enforcement are filed as
+  `speed-limit` and red-light cameras as `signal-phasing` [verified], which is the rule each
+  one enforces and not what it does. A query for speed limits returns the cameras too. Three
+  nodes of 23 are few, and the present reading is consistent, so a value for it is [open].
+
+  200 is the number civic-infrastructure, city-engine and linear-a use. It counts commits
+  because instances strain a class and days do not. This corpus took 1,399 corpus commits in
+  its first week and between 1 and 113 in any week since that touched it [verified], so at the
+  later pace 200 is weeks to months.
+
+  `revise_class_after` would draft a declaration of `related-to` for class after class, which
+  edge-policy already refused.
