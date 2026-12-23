@@ -165,6 +165,17 @@ yidam estimate 'mechanism -produces-> behavior'       # what an answer would cos
 yidam pack 'mechanism -produces-> behavior' --budget 4000   # that answer as prose, to a budget
 ```
 
+To read a node, use the command line rather than the file. `yidam show <class>/<slug>` prints
+its label, description and links, and `--select` narrows it to the fields you name, such as
+`links`, `properties.<name>` or `body`. `yidam claims --node <class>/<slug>` lists what it
+asserts and at which standing. Open the YAML to edit it.
+
+```sh
+yidam show mechanism/lane-narrowing-speed-reduction --select links,properties.standing
+yidam claims --node mechanism/lane-narrowing-speed-reduction   # each claim, with its tag
+yidam claims --class mechanism --standing open                 # what the hub class leaves open
+```
+
 **When `query` comes back empty it says why**, derived from what the corpus states rather than
 guessed — *the class is not declared*, *it is declared and holds nothing*, *it holds instances
 and none carries that value (and here are the values it does carry)*, *nothing authors that
