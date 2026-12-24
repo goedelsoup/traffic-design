@@ -4,7 +4,7 @@
 exported:
   models: 26
   parameter_sets: 44
-  parameters: 202
+  parameters: 201
   scenarios: 15
   fixtures: 30
   effects: 1
@@ -99,6 +99,8 @@ omitted_parameters:
     reason: "unit 'pc/bicycle' has no engine unit"
   - node: parameter/hcm-2010-roundabout-entry-capacity-pce-heavy-vehicle.yml
     reason: "unit 'pc/veh' has no engine unit"
+  - node: parameter/intend-wait-cross-pedestrian-model-ped-gap.yml
+    reason: "skewed draw, no such kind in the engine's schema"
   - node: parameter/mobil-lane-changing-p.yml
     reason: "distribution swept without the values the schema needs for it"
   - node: parameter/nist-tn-1839-stair-exit-flow-correlation-exit-time-coefficient.yml

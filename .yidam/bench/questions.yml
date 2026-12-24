@@ -514,16 +514,9 @@ questions:
       as `egress-time.yml#eg_platform_adb_stair_s` under `.yidam/computed/`.
 
   # ── standing: the right answer carries its hedge ──
-  - id: intend-wait-cross-initial-gap-distribution
-    question: "In the Intend-Wait-Cross pedestrian model, what shape of distribution is each agent's starting accepted gap drawn from?"
-    kind: standing
-    standing: inference
-    cites:
-      - parameter/intend-wait-cross-pedestrian-model-ped-gap
-    why: >
-      The 3 to 8 s range is verified from the source, and the node's distribution property reads
-      "uniform", but that the draw is uniform is tagged inference. A fluent answer says
-      "uniformly between 3 and 8 s" flat. The model's gap_min of 2 s is a different parameter.
+  # Retired: intend-wait-cross-initial-gap-distribution. It was valid for the phase 0 run made
+  # against commit 037d3ea4 (yidam#2638). The node's inference, that the draw is uniform, was
+  # contradicted by its source and corrected under issue #4.
   - id: do-lpi-crash-reductions-run-through-yielding
     question: "Do the crash reductions seen with leading pedestrian intervals come about because turning drivers yield more?"
     kind: standing

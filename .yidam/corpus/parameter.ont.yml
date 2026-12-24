@@ -24,16 +24,23 @@ properties:
       together; mixing sets is a new calibration.
   - name: value
     type: number
-    description: The point value, or the mean when `distribution` is normal or uniform.
+    description: |
+      The point value, or the mean when `distribution` is normal, uniform or skewed. Under
+      `skewed` it is left out when the source gives the mean only as a function of a range.
   - name: lower
     type: number
-    description: The low end of a uniform draw, a swept range, or a range observed across sites.
+    description: |
+      The low end of a uniform draw, a swept range, a range observed across sites, or the range
+      a source defines a skewed draw from. Under `skewed` it bounds the draw only if the node's
+      prose says the source does.
   - name: upper
     type: number
     description: The high end of the same range.
   - name: spread
     type: number
-    description: The standard deviation, when `distribution` is normal.
+    description: |
+      The standard deviation, when `distribution` is normal, or when it is skewed and the
+      source gives the figure.
   - name: unit
     type: string
     required: true
@@ -44,11 +51,16 @@ properties:
   - name: distribution
     type: string
     required: true
-    values: [point, normal, uniform, swept, observed-range]
+    values: [point, normal, uniform, skewed, swept, observed-range]
     description: |
-      How the value is spread. `point` is one value; `normal` and `uniform` are drawn per
-      agent; `swept` is a range the authors varied in simulation, not a calibration;
+      How the value is spread. `point` is one value; `normal`, `uniform` and `skewed` are drawn
+      per agent; `swept` is a range the authors varied in simulation, not a calibration;
       `observed-range` is the spread of values fitted at different sites.
+
+      `skewed` is a draw the source calls asymmetric. `value` and `spread` are its mean and
+      standard deviation where the source gives them as numbers, and `lower` and `upper` are the
+      range the source defines it from. What sets the skew, and its direction, are in the node's
+      prose; no property holds them. See `.yidam/decisions/skewed-distribution.yml`.
   - name: basis
     type: string
     required: true
