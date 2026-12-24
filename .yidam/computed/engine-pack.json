@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "traffic-design",
-  "corpus_commit": "f3a48572c658cb1e692921bddc1c935ac5e6a8e5",
+  "corpus_commit": "65d8d7aa8a8b888e62e858aff2a743efad411f0e",
   "produced_by": {
     "kind": "capability",
     "name": "traffic-design/.yidam/capabilities/engine-pack.py",
@@ -2165,22 +2165,6 @@
                 "node": "parameter/intend-wait-cross-pedestrian-model-gap-min.yml",
                 "span": "value: 2",
                 "tier_span": "model](../model/intend-wait-cross-pedestrian-model.yml): 2 s. [verified]"
-              }
-            },
-            {
-              "name": "ped_gap",
-              "symbol": "ped_gap",
-              "distribution": {
-                "kind": "uniform",
-                "min": 3,
-                "max": 8
-              },
-              "unit": "s",
-              "tier": "inference",
-              "source": {
-                "node": "parameter/intend-wait-cross-pedestrian-model-ped-gap.yml",
-                "span": "lower: 3\n  upper: 8",
-                "tier_span": "[inference]"
               }
             },
             {
