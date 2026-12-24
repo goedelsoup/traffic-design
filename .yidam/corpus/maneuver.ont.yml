@@ -18,6 +18,7 @@ edges:
   - relationship: performed-by
     target: road-user-type
     direction: out
+    cardinality: one-or-more
     description: The role that performs the movement.
   - relationship: enabled-by
     target: design-element

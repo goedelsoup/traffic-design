@@ -88,7 +88,7 @@ description: |
   Plates that are false, obscured or stolen escape it. A 2024 city audit estimated
   "$108 million in lost revenue" from this in the prior year. [verified] Source: Discussion.
 properties:
-  control_type: speed-limit
+  control_type: enforcement
   right_of_way: |
     The scheme does not assign right of way. It caps the speed at which any driver may use the
     street, and it fines exceedances above a tolerance (10 mph in New York) automatically.

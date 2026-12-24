@@ -1,0 +1,41 @@
+id: edge-bounds
+summary: A parameter belongs to exactly one model, which gates; a standard applies in at least one place, and a maneuver, a behavior and a demand profile each name at least one user type, which warns
+context: |
+  yidam cli/v0.29.0 reads a `cardinality:` on a class's edge. A second node past a `one` bound
+  is an error and gates. A missing node under `one` or `one-or-more` is a warning.
+
+  Before this, an edge declaration said where a link may land and nothing about whether one
+  exists or how many there may be. Counted over the 744 instances at a5b38051 [verified]:
+    parameter parameter-of model               196 of 196 hold exactly one
+    design-standard applies-in jurisdiction     25 of 25 hold one or two
+    maneuver performed-by road-user-type        22 of 22 hold one or two
+    behavior exhibited-by road-user-type        22 of 22 hold one or two
+    demand-profile composed-of road-user-type   22 of 22 hold one to three
+decision: |
+  `cardinality: one` on parameter parameter-of model.
+  `cardinality: one-or-more` on:
+    design-standard applies-in jurisdiction
+    maneuver performed-by road-user-type
+    behavior exhibited-by road-user-type
+    demand-profile composed-of road-user-type
+  No other edge is bounded, and no relationship is declared `acyclic:`.
+rationale: |
+  Each bound is something the class already says. `.yidam/decisions/parameter-class.yml` makes
+  a parameter "one node per published value, linked parameter-of to its model", and engine-pack
+  builds each set from that link, so a value under two models would be exported as two models'
+  value. `.yidam/decisions/ontology.yml` has each standard "tagged with where it applies". A
+  maneuver is one movement "by one user", a behavior is a tendency "in how users act", and a
+  demand profile says how many people arrive, so each is about somebody.
+
+  Tried in a throwaway clone at cli/v0.34.0: a second model on one parameter failed the gate,
+  and a maneuver with its performer removed drew the warning [verified].
+
+  Other edges also hold at most one link in every instance today, such as mechanism
+  mediated-by human-factor and scenario configures facility. That counts what is written and
+  is not a rule: a mechanism can run through two capacities. Bounding them would refuse a true
+  link. human-factor constrains road-user-type also has no gap in 22, but the same class may
+  constrain a behavior instead, so a factor with only that link would be no defect.
+
+  `counteracts` is the only declared edge between two instances of one class. Its five links
+  form no loop [verified], but two mechanisms may each offset the other, so a loop there would
+  not be false. `related-to` is a cross-reference and loops by design.

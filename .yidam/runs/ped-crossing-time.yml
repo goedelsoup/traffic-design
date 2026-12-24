@@ -1,15 +1,15 @@
-format_version: 2
+format_version: 3
 step: ped-crossing-time
 kind: calculator
 verb: compute
 run:
 - python3
 - .yidam/capabilities/ped-crossing-time.py
-input_state: cecdb919fc31dbeaeb9b0e4defbbffd0bd6119eb5f12616bce184114b131bcd3
+input_state: a0deff9e7a357f313eacf65e55e3608459c861071e6dc1b04539b68ac586bd33
 input:
-  commit: d541c6e771138e90a9d1b3e6b0e1d1c63341c3b8
-  manifest_sha256: c59349371e23dd8db16c068f59a3658aff3449e5a4d65fd5caf4d5fea99febe4
-  config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
+  commit: b0ad33284c2cbe75990397dae6762e22a8c9ac61
+  manifest_sha256: eebcc7e7e19d2d22935d239afc26fa47c021da933add0513b1a40dc98e6d3d69
+  config_sha256: 82b9412261a2e2e21607b5ae10948732594fe0bdda601f0c303c0a14169d7129
   reads:
   - .yidam/capabilities/ped-crossing-time.py
   - .yidam/corpus/design-parameter/pedestrian-change-interval.yml

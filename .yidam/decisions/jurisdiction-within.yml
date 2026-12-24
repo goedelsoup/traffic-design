@@ -1,0 +1,34 @@
+id: jurisdiction-within
+summary: A jurisdiction may sit within one other, never itself — seven places held here now say which, so a finding or standard from a part can be asked for as one from the whole
+context: |
+  `.yidam/decisions/ontology-review-2026-12.yml` named this strain and left it open. The
+  elector then asked for the edge.
+
+  Seven of the 22 jurisdictions say in their own prose that they lie inside another held here
+  [verified]: England, Scotland, Wales and Northern Ireland in the United Kingdom, Victoria and
+  South Australia in Australia, and New York City in the United States. Six said it by
+  `related-to`, the same verb England uses for Wales, and South Australia by no link at all.
+decision: |
+  jurisdiction -within-> jurisdiction, out, `cardinality: zero-or-one`, `acyclic: true`.
+  - It names the smallest place held here that contains this one.
+  - The six `related-to` links that meant containment become `within`, and South Australia
+    gains one.
+  - Links between neighbours, England to Wales and Scotland to England, stay `related-to`.
+  - The three links back from a whole to a part stay too: the United Kingdom to Northern
+    Ireland, the United States to New York City and Australia to Victoria.
+rationale: |
+  A finding is tagged with the place it was observed, and a standard with the place it has
+  force. With containment written down, a query can go from the part to the whole:
+  `jurisdiction <-within- jurisdiction <-applies-in- design-standard` returns five standards
+  and the same path from `observed-in` returns one finding [verified].
+
+  The step up is for finding evidence and carries no force of its own. A Welsh speed limit is
+  law in part of the United Kingdom and not across it, so a result reached through `within` is
+  from a part of the whole and does not hold for all of it.
+
+  Containment never loops, and a place has one smallest container, so both bounds are true of
+  places and not only of these. Tried in a throwaway clone at cli/v0.34.0, a loop and a second
+  container each failed the gate [verified]. New York City names the United States because New
+  York State is not held. If it ever is, the city moves to it and the state names the nation.
+
+  The name and both bounds are civic-infrastructure's, so one query reads the same in both.

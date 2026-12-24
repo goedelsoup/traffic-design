@@ -45,7 +45,7 @@ properties:
   drives_on: left
 links:
   - target: australia.yml
-    relationship: related-to
+    relationship: within
   - target: ../maneuver/far-side-turn-across-oncoming.yml
     relationship: related-to
   - target: ../interaction/far-side-turn-opposing-through-conflict.yml

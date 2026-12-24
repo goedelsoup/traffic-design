@@ -1,15 +1,15 @@
-format_version: 2
+format_version: 3
 step: ped-dynamics-archive
 kind: calculator
 verb: extract
 run:
 - python3
 - .yidam/capabilities/ped-dynamics-archive.py
-input_state: 99c8a4c2f22b46f6d3dc7b21f347cec3eba4c28efdce3c778f7502b1fa3330ee
+input_state: 15a0ebc6f8ffb4fc585c0b54ddf3968a412f69395e2b9b35b50ff82d9165188f
 input:
-  commit: 240e54e57e7eda0efbc826df4ffcd1743f61ebd3
-  manifest_sha256: c59349371e23dd8db16c068f59a3658aff3449e5a4d65fd5caf4d5fea99febe4
-  config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
+  commit: bd818f5a287d2969625e1df4f430731ee078bb71
+  manifest_sha256: eebcc7e7e19d2d22935d239afc26fa47c021da933add0513b1a40dc98e6d3d69
+  config_sha256: 82b9412261a2e2e21607b5ae10948732594fe0bdda601f0c303c0a14169d7129
   reads:
   - .yidam/capabilities/ped-dynamics-archive.py
   - .yidam/capabilities/fixtures/ped-dynamics-archive/**

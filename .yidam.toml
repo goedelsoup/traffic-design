@@ -14,8 +14,8 @@
 
 [yidam]
 origin    = "https://github.com/goedelsoup/yidam.git"
-commit    = "1f5c3b72e8a79ed3f9d0816630cb597697f12f4d"
-template  = "v0.18.0"
-committed = "2026-12-03"
-release   = "cli/v0.28.0"
-cli       = "0.27.0 (d36075c)"
+commit    = "e262dad0325dbcd9b395a5c8f553de2f909e3e75"
+template  = "v0.24.0"
+committed = "2026-12-22"
+release   = "cli/v0.34.0"
+cli       = "0.28.0 (1f5c3b7)"

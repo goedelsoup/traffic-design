@@ -1,15 +1,15 @@
-format_version: 2
+format_version: 3
 step: engine-pack
 kind: calculator
 verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 288fea2ce1f5541a2393dcde792b85894b940e4e57eacb704202f7e945697ddf
+input_state: bada75547d9d614d020194dba8c42e32781c8242a09cb2032a2d2523fa9779b4
 input:
-  commit: 7df02bdad0414150cc0df77eea7a03c457bb75dc
-  manifest_sha256: c59349371e23dd8db16c068f59a3658aff3449e5a4d65fd5caf4d5fea99febe4
-  config_sha256: 3d7a7f8b183c0e3b4d395a9b075550e5105a824989fca6a2644ce1115fe73acc
+  commit: f3a48572c658cb1e692921bddc1c935ac5e6a8e5
+  manifest_sha256: eebcc7e7e19d2d22935d239afc26fa47c021da933add0513b1a40dc98e6d3d69
+  config_sha256: 82b9412261a2e2e21607b5ae10948732594fe0bdda601f0c303c0a14169d7129
   reads:
   - .yidam/capabilities/engine-pack.py
   - .yidam/corpus/parameter/**
@@ -521,4 +521,4 @@ outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
   sha256: bfa661209e69e08bfc1fcb3fb191a8a875c7630d5596d5692027224c5fc37833
 - path: .yidam/computed/engine-pack.json
-  sha256: 1b365cedc3c5e70bf5ad3518452329ca7f242b323e78f279c05e9726ff56db7c
+  sha256: 4838c129275181d5f554932a44d27a36fa747b9a85cb62093effe514947cbfe2

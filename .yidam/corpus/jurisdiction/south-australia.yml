@@ -12,6 +12,8 @@ properties:
   level: subnational
   drives_on: left
 links:
+  - target: australia.yml
+    relationship: within
   - target: ../design-standard/sa-dpti-scramble-crossing.yml
     relationship: adopts
   - target: ../../catalog/dpti-2019-scramble.md

@@ -45,6 +45,11 @@ phases_after = 3
 # discharges it.
 superseded_after = 14
 
+# Corpus-touching commits the ontology may go without a recorded review. Only a new decision
+# record marked `reviews: ontology` discharges it; editing a class does not. Argued in
+# .yidam/decisions/ontology-review-2026-12.yml, which is the first.
+ontology_after = 200
+
 # Clocks this corpus examined and does not want, each naming the record that argues it.
 # Unset and declined are different states and only one of them was a choice: without this,
 # a corpus that considered a vector index and chose against it reports identically to one
@@ -133,7 +138,7 @@ index = "due-clocks"
 # ── retrieval ─────────────────────────────────────────────────────────────────
 
 [index]
-# The embedding model this corpus is indexed with. Read by `index-build`, which the light
+# The embedding model this corpus is indexed with. Read by `index build`, which the light
 # build does not carry — a binary that cannot act on this still parses it rather than
 # rejecting the file.
 # model = "BAAI/bge-small-en-v1.5"

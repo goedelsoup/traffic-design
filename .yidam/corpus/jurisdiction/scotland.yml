@@ -43,7 +43,7 @@ properties:
   drives_on: left
 links:
   - target: united-kingdom.yml
-    relationship: related-to
+    relationship: within
   - target: england.yml
     relationship: related-to
   - target: ../design-parameter/footway-clear-width.yml

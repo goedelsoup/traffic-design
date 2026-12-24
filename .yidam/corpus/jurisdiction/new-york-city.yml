@@ -29,7 +29,7 @@ properties:
   drives_on: right
 links:
   - target: united-states.yml
-    relationship: related-to
+    relationship: within
   - target: ../control-scheme/right-turn-on-red.yml
     relationship: related-to
   - target: ../control-scheme/automated-speed-enforcement.yml

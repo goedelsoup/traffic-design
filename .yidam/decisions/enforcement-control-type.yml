@@ -1,0 +1,30 @@
+id: enforcement-control-type
+summary: control_type gains `enforcement`, and the three camera schemes take it, so a query for speed limits or signal phasings no longer returns the cameras that enforce them
+context: |
+  `.yidam/decisions/ontology-review-2026-12.yml` named this strain and left it open. The
+  elector then asked for the type.
+
+  Three of the 23 control schemes were filed under the rule they enforce [verified]:
+  automated speed enforcement and average speed enforcement as `speed-limit`, and red light
+  camera enforcement as `signal-phasing`. Each node says it sets no rule. Of the first, "The
+  rule is the ordinary limit". Of the last, "The scheme changes no signal timing".
+decision: |
+  `control-scheme` `control_type` gains the value `enforcement`: a scheme that sets no rule of
+  its own and changes how surely breaking an existing one is detected and penalised.
+  - The three camera schemes take it.
+  - A rule that is also enforced keeps its own family. The low traffic neighbourhood stays
+    `access-restriction`, though some of its gates are camera-enforced, and the variable
+    mandatory speed limit stays `speed-limit`.
+rationale: |
+  The two kinds act on a driver differently. A limit or a phase changes what is allowed, and
+  enforcement changes the expected cost of doing otherwise. A prediction that treats a camera
+  as a lower limit gets the mechanism wrong.
+
+  The value is named for what the scheme does and not for the camera, so police enforcement
+  would fall under it too. No such scheme is held.
+
+  What each scheme enforces is no longer in `control_type`. It stays in the node's prose and
+  in its `communicated-by` link: the speed limit sign for the two speed schemes and the
+  vehicle signal head for the red light camera [verified]. An `enforces` edge from one scheme
+  to another would say it outright, and is not added: the plain posted limit the cameras
+  enforce is not held as a control scheme, so two of the three would have no target.
