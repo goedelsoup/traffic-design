@@ -36,6 +36,10 @@ the revised text on legislation.gov.uk, "Latest available (Revised)", with exten
 - The 20 mph Order for Wales ([WSI 2022/800](wsi-2022-800-restricted-roads-20mph-wales.md))
   does not change the wording of s.81. legislation.gov.uk records it as an annotation: "S. 81(1)
   modified (W.) (17.9.2023)".
+- Section 81 was read again on 2026-12-23, in the version dated 7 December 2026, for England.
+  The extent is E+W+S and s.81(1) still says "30 miles per hour". Of the annotations to s.81,
+  the Welsh Order's is the only one that records a change to that rate; none names an order for
+  England.
 
 ## What was read
 

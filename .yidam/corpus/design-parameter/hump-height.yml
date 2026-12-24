@@ -4,7 +4,12 @@ description: |
   The rise of a vertical deflection device — speed hump, speed table or raised crosswalk —
   above the carriageway. [inference] Together with ramp gradient it sets the vertical
   acceleration a vehicle experiences at a given speed, which is what drivers slow down to
-  avoid. Heights of roughly 75 to 100 mm are common. [inference]
+  avoid. The usual range depends on the device. A speed hump "is typically 3 inches in height
+  (with applications as high as 4 inches)", about 75 to 100 mm, while a raised crosswalk "is
+  typically between 3 and 6 inches above street level", about 75 to 150 mm. [verified] Source:
+  [FHWA Traffic Calming ePrimer](../../catalog/fhwa-traffic-calming-eprimer.md) §3.10, §3.14.
+  The typical range below covers all of these devices, so its upper end is the raised
+  crosswalk's and not the hump's. [inference]
 properties:
   symbol: h
   unit: m
@@ -14,5 +19,7 @@ properties:
 links:
   - target: ../design-element/raised-crosswalk.yml
     relationship: parameter-of
+  - target: ../../catalog/fhwa-traffic-calming-eprimer.md
+    relationship: cites
   - target: ../design-parameter.ont.yml
     relationship: instance-of
