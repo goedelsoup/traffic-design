@@ -589,7 +589,7 @@ Sorted by: kind, then alphabetically.
 | [intelligent-driver-model-v0.yml](parameter/intelligent-driver-model-v0.yml) | parameter | IDM desired speed v0 (Table I) | 4 | 1v / 0i / 0o | — | 24 |
 | [intelligent-driver-model-vehicle-length.yml](parameter/intelligent-driver-model-vehicle-length.yml) | parameter | IDM vehicle length l (Table I) | 4 | 1v / 0i / 0o | — | 23 |
 | [intend-wait-cross-pedestrian-model-gap-min.yml](parameter/intend-wait-cross-pedestrian-model-gap-min.yml) | parameter | Intend-Wait-Cross minimum accepted gap gap_min | 3 | 1v / 0i / 0o | — | 20 |
-| [intend-wait-cross-pedestrian-model-ped-gap.yml](parameter/intend-wait-cross-pedestrian-model-ped-gap.yml) | parameter | Intend-Wait-Cross initial accepted gap ped_gap | 3 | 1v / 1i / 0o | — | 23 |
+| [intend-wait-cross-pedestrian-model-ped-gap.yml](parameter/intend-wait-cross-pedestrian-model-ped-gap.yml) | parameter | Intend-Wait-Cross initial accepted gap ped_gap | 3 | 4v / 1i / 1o | — | 30 |
 | [intend-wait-cross-pedestrian-model-perceived-ttc-mean-intercept.yml](parameter/intend-wait-cross-pedestrian-model-perceived-ttc-mean-intercept.yml) | parameter | Intend-Wait-Cross perceived TTC mean, intercept 0.7 | 4 | 2v / 0i / 0o | 0v / 1i / 0o | 25 |
 | [intend-wait-cross-pedestrian-model-perceived-ttc-mean-slope.yml](parameter/intend-wait-cross-pedestrian-model-perceived-ttc-mean-slope.yml) | parameter | Intend-Wait-Cross perceived TTC mean, slope 0.56 | 4 | 2v / 0i / 0o | 0v / 1i / 0o | 25 |
 | [intend-wait-cross-pedestrian-model-perceived-ttc-sd-intercept.yml](parameter/intend-wait-cross-pedestrian-model-perceived-ttc-sd-intercept.yml) | parameter | Intend-Wait-Cross perceived TTC spread, intercept 0.49 | 4 | 2v / 0i / 0o | 0v / 1i / 0o | 25 |
