@@ -158,7 +158,7 @@ Sorted by: kind, then alphabetically.
 | [street-lighting.yml](design-element/street-lighting.yml) | design-element | Street lighting | 8 | 30v / 18i / 2o | 0v / 1i / 0o | 117 |
 | [streetcar-track.yml](design-element/streetcar-track.yml) | design-element | Streetcar or train track in the riding surface | 3 | 4v / 2i / 0o | — | 28 |
 | [travel-lane.yml](design-element/travel-lane.yml) | design-element | Travel lane | 3 | 0v / 2i / 0o | — | 16 |
-| [advance-warning-sign-distance.yml](design-parameter/advance-warning-sign-distance.yml) | design-parameter | Advance warning sign placement distance | 5 | 6v / 10i / 1o | 0v / 1i / 0o | 56 |
+| [advance-warning-sign-distance.yml](design-parameter/advance-warning-sign-distance.yml) | design-parameter | Advance warning sign placement distance | 5 | 7v / 11i / 1o | 0v / 1i / 0o | 60 |
 | [advanced-stop-line-depth.yml](design-parameter/advanced-stop-line-depth.yml) | design-parameter | Advanced stop line depth | 8 | 10v / 6i / 2o | 3v / 1i / 0o | 68 |
 | [calming-device-spacing.yml](design-parameter/calming-device-spacing.yml) | design-parameter | Calming device spacing | 7 | 5v / 0i / 0o | — | 38 |
 | [carriageway-width.yml](design-parameter/carriageway-width.yml) | design-parameter | Carriageway width | 5 | 6v / 6i / 1o | 0v / 1i / 0o | 42 |
@@ -169,7 +169,7 @@ Sorted by: kind, then alphabetically.
 | [footway-clear-width.yml](design-parameter/footway-clear-width.yml) | design-parameter | Footway clear width | 13 | 29v / 17i / 4o | 0v / 1i / 0o | 139 |
 | [footway-gradient.yml](design-parameter/footway-gradient.yml) | design-parameter | Footway gradient (longitudinal slope and crossfall) | 15 | 29v / 15i / 2o | 2v / 1i / 0o | 139 |
 | [horizontal-curve-radius.yml](design-parameter/horizontal-curve-radius.yml) | design-parameter | Horizontal curve radius | 10 | 11v / 12i / 3o | 0v / 1i / 0o | 86 |
-| [hump-height.yml](design-parameter/hump-height.yml) | design-parameter | Hump height | 2 | 0v / 2i / 0o | — | 18 |
+| [hump-height.yml](design-parameter/hump-height.yml) | design-parameter | Hump height | 3 | 1v / 2i / 0o | — | 25 |
 | [intersection-sight-distance.yml](design-parameter/intersection-sight-distance.yml) | design-parameter | Intersection sight distance (junction visibility splay) | 15 | 16v / 12i / 3o | — | 112 |
 | [kerb-height.yml](design-parameter/kerb-height.yml) | design-parameter | Kerb height | 7 | 10v / 10i / 2o | — | 76 |
 | [lane-width.yml](design-parameter/lane-width.yml) | design-parameter | Lane width | 5 | 4v / 1i / 1o | — | 37 |
@@ -255,7 +255,7 @@ Sorted by: kind, then alphabetically.
 | [idm-reaction-delay-ring.yml](finding/idm-reaction-delay-ring.yml) | finding | In the IDM on Sugiyama's ring, over-braking alone jams the ring when a is low, but with a fitted to Los Angeles followers no b up to 8 m/s² does, while a reaction delay of 0.35 s does | 7 | 14v / 8i / 0o | 0v / 1i / 0o | 78 |
 | [idm-reaction-time-arterial-fit.yml](finding/idm-reaction-time-arterial-fit.yml) | finding | On a signalized Los Angeles arterial, adding a reaction delay to the IDM only worsens its fit to followers, and reading the leader about 0.4 s ahead fits slightly better than reading it now | 5 | 15v / 5i / 0o | — | 65 |
 | [idm-red-light-start-stop.yml](finding/idm-red-light-start-stop.yml) | finding | On a signalized Los Angeles arterial, cars with no one ahead start and stop slightly harder than cars behind one, and the IDM's free-road start takes a near 1.9 m/s² | 3 | 20v / 9i / 1o | — | 94 |
-| [idm-ring-table-i-simulation.yml](finding/idm-ring-table-i-simulation.yml) | finding | The IDM with Table I freeway parameters on Sugiyama's 230 m ring forms jams moving upstream at 10–14 km/h, but at about 7 km/h, and whether cars stop depends on the starting draw | 5 | 8v / 7i / 0o | 0v / 1i / 0o | 70 |
+| [idm-ring-table-i-simulation.yml](finding/idm-ring-table-i-simulation.yml) | finding | The IDM with Table I freeway parameters on Sugiyama's 230 m ring forms jams moving upstream at 9.6–13.6 km/h, but at about 7 km/h, and whether cars stop depends on the starting draw | 5 | 8v / 7i / 0o | 0v / 1i / 0o | 70 |
 | [idm-urban-acceleration-braking.yml](finding/idm-urban-acceleration-braking.yml) | finding | On a signalized Los Angeles arterial, the IDM fits starts best with a near 3 m/s² and stops behind a queue with b near 1.5 m/s², while drivers' mean starts and stops run near 1.5 | 3 | 9v / 6i / 0o | — | 54 |
 | [idm-urban-arterial-fit.yml](finding/idm-urban-arterial-fit.yml) | finding | Fitted to car following on a signalized Los Angeles arterial, the IDM takes T near 1.1 s and s0 near 3 m, and leaves a, b and v0 loosely pinned | 3 | 11v / 4i / 1o | — | 53 |
 | [islam-2023-pet-at-yellow-end.yml](finding/islam-2023-pet-at-yellow-end.yml) | finding | Islam et al. 2023 — post-encroachment time drops to 0.8 s as yellow turns red | 4 | 3v / 3i / 0o | 0v / 1i / 0o | 33 |
@@ -384,9 +384,9 @@ Sorted by: kind, then alphabetically.
 | [austria.yml](jurisdiction/austria.yml) | jurisdiction | Austria | 4 | 4v / 2i / 1o | 1v / 0i / 0o | 29 |
 | [canada.yml](jurisdiction/canada.yml) | jurisdiction | Canada | 2 | 2v / 1i / 0o | — | 16 |
 | [china.yml](jurisdiction/china.yml) | jurisdiction | China | 12 | 10v / 2i / 0o | 6v / 0i / 0o | 75 |
-| [england.yml](jurisdiction/england.yml) | jurisdiction | England | 9 | 4v / 4i / 0o | 3v / 0i / 0o | 49 |
-| [france.yml](jurisdiction/france.yml) | jurisdiction | France | 4 | 8v / 4i / 0o | 0v / 2i / 0o | 41 |
-| [germany.yml](jurisdiction/germany.yml) | jurisdiction | Germany | 4 | 4v / 2i / 0o | — | 28 |
+| [england.yml](jurisdiction/england.yml) | jurisdiction | England | 10 | 5v / 3i / 0o | 3v / 0i / 0o | 52 |
+| [france.yml](jurisdiction/france.yml) | jurisdiction | France | 4 | 8v / 4i / 0o | 0v / 2i / 0o | 42 |
+| [germany.yml](jurisdiction/germany.yml) | jurisdiction | Germany | 4 | 4v / 2i / 0o | — | 29 |
 | [hungary.yml](jurisdiction/hungary.yml) | jurisdiction | Hungary | 2 | 1v / 1i / 0o | — | 15 |
 | [india.yml](jurisdiction/india.yml) | jurisdiction | India | 2 | 2v / 4i / 0o | — | 22 |
 | [japan.yml](jurisdiction/japan.yml) | jurisdiction | Japan | 2 | 1v / 1i / 0o | — | 15 |
@@ -401,7 +401,7 @@ Sorted by: kind, then alphabetically.
 | [united-kingdom.yml](jurisdiction/united-kingdom.yml) | jurisdiction | United Kingdom | 8 | 3v / 4i / 0o | 1v / 1i / 0o | 42 |
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 9 | 4v / 4i / 0o | 3v / 0i / 0o | 49 |
 | [victoria.yml](jurisdiction/victoria.yml) | jurisdiction | Victoria | 9 | 8v / 6i / 2o | 0v / 1i / 0o | 65 |
-| [wales.yml](jurisdiction/wales.yml) | jurisdiction | Wales | 7 | 16v / 14i / 2o | 1v / 0i / 0o | 84 |
+| [wales.yml](jurisdiction/wales.yml) | jurisdiction | Wales | 8 | 16v / 14i / 2o | 1v / 0i / 0o | 87 |
 | [crossing-away-from-crosswalk.yml](maneuver/crossing-away-from-crosswalk.yml) | maneuver | Crossing away from a crosswalk | 12 | 8v / 11i / 1o | 1v / 0i / 0o | 71 |
 | [crosswalk-crossing.yml](maneuver/crosswalk-crossing.yml) | maneuver | Crossing at a crosswalk | 5 | 0v / 3i / 0o | — | 22 |
 | [escalator-boarding.yml](maneuver/escalator-boarding.yml) | maneuver | Boarding an escalator | 4 | 12v / 9i / 3o | — | 60 |
@@ -708,7 +708,7 @@ Sorted by: kind, then alphabetically.
 | [child-pedestrian.yml](road-user-type/child-pedestrian.yml) | road-user-type | Child pedestrian | 15 | 18v / 9i / 2o | 0v / 1i / 0o | 108 |
 | [cyclist.yml](road-user-type/cyclist.yml) | road-user-type | Cyclist | 14 | 11v / 11i / 1o | — | 104 |
 | [driver.yml](road-user-type/driver.yml) | road-user-type | Driver | 10 | 5v / 4i / 0o | 1v / 0i / 0o | 53 |
-| [e-bike-rider.yml](road-user-type/e-bike-rider.yml) | road-user-type | E-bike rider | 5 | 12v / 9i / 6o | — | 70 |
+| [e-bike-rider.yml](road-user-type/e-bike-rider.yml) | road-user-type | E-bike rider | 6 | 12v / 11i / 6o | — | 78 |
 | [e-scooter-rider.yml](road-user-type/e-scooter-rider.yml) | road-user-type | E-scooter rider | 7 | 7v / 5i / 2o | 1v / 0i / 0o | 57 |
 | [heavy-truck-driver.yml](road-user-type/heavy-truck-driver.yml) | road-user-type | Heavy truck driver | 8 | 11v / 7i / 1o | 2v / 3i / 0o | 79 |
 | [horse-rider.yml](road-user-type/horse-rider.yml) | road-user-type | Horse rider or handler | 3 | 13v / 7i / 2o | — | 52 |
