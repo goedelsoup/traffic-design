@@ -20,7 +20,6 @@ properties:
     shallow angle and similar speeds → a crash, when one happens, involves a lower relative
     velocity → fewer injuries. [inference] The conflict-point counts are [verified]. That
     they drive the crash reduction, separately from lower speed, is [inference].
-  direction_of_effect: decreases
   standing: inference
 links:
   - target: ../design-element/central-island.yml

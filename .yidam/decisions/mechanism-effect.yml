@@ -38,6 +38,7 @@ decision: |
     stair-bottleneck-flow              no scale: the queue grows while the outflow is capped
 
   `direction_of_effect` stays on the nodes unchanged. Whether to retire it is [open].
+  Answered the same day in `.yidam/decisions/direction-of-effect-retired.yml`.
 rationale: |
   The question this corpus asks is which way a design moves a behavior, so the sign belongs to
   the pair. `mechanism -produces[effect=increases]-> behavior` can now be asked.

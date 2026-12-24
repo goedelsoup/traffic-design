@@ -50,7 +50,6 @@ properties:
     reaches the follower, who brakes later and harder → the disturbance grows down the
     platoon → vehicles stop → the stopped cluster travels upstream as vehicles leave its
     front and join its back. [inference]
-  direction_of_effect: increases
   standing: inference
 links:
   - target: ../behavior/car-following.yml

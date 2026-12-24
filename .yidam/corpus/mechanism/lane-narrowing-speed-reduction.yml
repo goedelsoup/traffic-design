@@ -118,7 +118,6 @@ properties:
     adjacent traffic → the driver needs more steering corrections to stay in lane at a given
     speed and perceives higher risk → the driver lowers speed until workload and perceived
     risk return to an acceptable level. [open]
-  direction_of_effect: decreases
   standing: inference
 links:
   - target: ../design-parameter/lane-width.yml

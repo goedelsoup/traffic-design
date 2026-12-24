@@ -32,7 +32,6 @@ properties:
     One vehicle holds a speed near the flow's average → it lets the gap ahead open and close
     instead of braking and accelerating with the leader → the followers behind it see a
     steady leader → the disturbance stops growing and the wave dissipates. [inference]
-  direction_of_effect: decreases
   standing: inference
 links:
   - target: ../mechanism/car-following-instability.yml

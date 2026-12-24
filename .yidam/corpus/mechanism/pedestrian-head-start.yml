@@ -38,7 +38,6 @@ properties:
     least one lane) before the turn begins → the turning driver meets a pedestrian already in
     the path and in view, not one stepping off the kerb → the driver yields; the two streams
     are also partly separated in time. [inference]
-  direction_of_effect: increases
   standing: inference
 links:
   - target: ../control-scheme/leading-pedestrian-interval.yml

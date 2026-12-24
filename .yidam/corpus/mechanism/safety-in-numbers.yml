@@ -133,7 +133,6 @@ properties:
   pathway: |
     More people walking or cycling → motorists expect and see them more often → motorists
     drive more slowly or yield more → fewer collisions per walker or cyclist. [open]
-  direction_of_effect: decreases
   standing: inference
 links:
   - target: ../behavior/driver-yielding.yml

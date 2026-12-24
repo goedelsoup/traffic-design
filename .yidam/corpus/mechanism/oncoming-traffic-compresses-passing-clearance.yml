@@ -27,7 +27,6 @@ properties:
     oncoming traffic, or unwillingness to slow and wait, closes that option → driver passes
     within own half-carriageway at reduced clearance. Slowing first (accelerative strategy)
     reopens the option and restores clearance. [inference]
-  direction_of_effect: decreases
   standing: inference
 links:
   - target: ../design-element/travel-lane.yml

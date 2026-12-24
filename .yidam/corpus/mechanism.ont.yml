@@ -13,10 +13,6 @@ properties:
     type: text
     prose: true
     description: The causal chain, step by step, from what is acted on to the behavior produced.
-  - name: direction_of_effect
-    type: string
-    values: [increases, decreases, ambiguous]
-    description: The sign of the effect on the produced behavior's intensity.
   - name: standing
     type: claim
     description: The evidence standing of the mechanism as a whole.

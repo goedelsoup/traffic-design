@@ -37,7 +37,6 @@ properties:
     driver's remaining distance, stopping needs more than comfortable deceleration and going
     needs more time than the yellow provides → an inconsistent stop-or-go decision.
     [inference]
-  direction_of_effect: ambiguous
   standing: inference
 links:
   - target: ../design-parameter/yellow-change-interval.yml

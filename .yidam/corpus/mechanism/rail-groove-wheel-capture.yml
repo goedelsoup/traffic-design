@@ -29,7 +29,6 @@ properties:
     Rail with an open flangeway in the riding surface → cyclist crosses at a shallow angle or
     rides alongside, often swerving around an obstacle → a wheel enters the groove → loss of
     steering and a fall. [inference]
-  direction_of_effect: increases
   standing: inference
 links:
   - target: ../design-element/streetcar-track.yml

@@ -26,7 +26,6 @@ properties:
     upstream signal to the green wait less, arrivals timed to the red wait more. [verified]
     The steps are the HCM 2000 delay model; its own sections read give no field data.
     [verified]
-  direction_of_effect: increases
   standing: verified
 links:
   - target: ../control-scheme/fixed-time-signal-control.yml

@@ -51,7 +51,6 @@ properties:
     signalled the same way as at any traffic signal, not a judgement about whether a pedestrian
     is waiting → drivers in every lane stop. [inference] The high yielding across 2 to 6
     lanes is stated. [verified]
-  direction_of_effect: increases
   standing: inference
 links:
   - target: ../control-scheme/pedestrian-actuated-red-indication.yml

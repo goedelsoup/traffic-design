@@ -24,7 +24,6 @@ properties:
     Cycle lane or cycle track on a link → each metre on it is felt as shorter, or as a gain →
     riders choose routes that use it even when they are longer → micromobility volume
     concentrates on the separated network. [inference]
-  direction_of_effect: increases
   standing: inference
 links:
   - target: ../design-element/cycle-track.yml

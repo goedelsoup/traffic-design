@@ -19,7 +19,6 @@ properties:
     slows before the crossing → at lower speed the stopping distance is shorter and the
     pedestrian is in view for longer → yielding becomes easier. [inference] Whether it becomes
     more likely, without other cues, is [open].
-  direction_of_effect: decreases
   standing: inference
 links:
   - target: ../design-element/raised-crosswalk.yml

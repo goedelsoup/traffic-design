@@ -47,7 +47,6 @@ properties:
     The first step, drivers yielding further back, and the end, fewer conflicts, are
     measured at six Halifax crosswalks. [verified] Source: Huybers et al. 2004. The sightline
     step between them is not measured. [open]
-  direction_of_effect: decreases
   standing: inference
 links:
   - target: ../design-element/advance-yield-line.yml

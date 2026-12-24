@@ -38,7 +38,6 @@ properties:
     and reading of the signal, whether to stop → identical positions yield different choices →
     within the band, a stopping driver may be followed closely by a driver who goes.
     [inference]
-  direction_of_effect: ambiguous
   standing: inference
 links:
   - target: ../control-scheme/fixed-time-signal-control.yml
