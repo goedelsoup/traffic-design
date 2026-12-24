@@ -1,0 +1,36 @@
+id: skewed-distribution
+summary: A parameter's distribution gains `skewed`, for a draw its source calls asymmetric, so the Intend-Wait-Cross starting gap no longer has to be filed as uniform
+context: |
+  `.yidam/decisions/parameter-class.yml` closed `distribution` at five values: point, normal,
+  uniform, swept and observed-range. It said they "cover every case the 24 models present". One
+  case was missed.
+
+  Rasouli and Kotseruba 2022, §IV-4, sample a pedestrian's initial gap "from a skewed
+  distribution with a mean and standard deviation of the defined gaprange" [verified]. The node
+  parameter/intend-wait-cross-pedestrian-model-ped-gap.yml recorded that draw as uniform, tagged
+  as an inference. Its source contradicts it, and none of the five values could say so. Issue
+  #4 asked how the class should.
+decision: |
+  `distribution` gains the value `skewed`: a draw per agent that the source calls asymmetric.
+  - `value` and `spread` are the mean and standard deviation, only where the source gives them
+    as numbers.
+  - `lower` and `upper` are the range the source defines the draw from. They bound the draw only
+    if the node's prose says the source does.
+  - What sets the skew, and its direction, stay in the node's prose. No property is added.
+
+  The starting gap takes the value. It is the only parameter that does.
+rationale: |
+  Leaving the property as it was with corrected prose would let the prose say one thing and the
+  property a simulator reads say another. `distribution` is required, so it could not be left
+  out either.
+
+  The value names no family. The paper writes a skew-normal for walking speed (§III-4) and says
+  the gap is drawn "similar to walking speed", but does not name the gap's family [verified]. A
+  value called `skew-normal` would state more than the source does.
+
+  A skew property is not added because one parameter would use it, and its source gives the skew
+  factor as plus or minus the mean gap, by the pedestrian's trait, and not as a number
+  [verified].
+
+  `.yidam/capabilities/engine-pack.py` has no branch for `skewed`, and city-engine's schema has
+  no kind for it. This record does not change either.
