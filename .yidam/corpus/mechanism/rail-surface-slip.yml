@@ -22,7 +22,6 @@ properties:
     Cyclist crosses or rides onto the rail → the tyre meets smooth steel, often wet → grip falls
     below what the lean or steering input needs → the wheel slides out and the rider falls.
     [inference]
-  direction_of_effect: increases
   standing: inference
 links:
   - target: ../design-element/streetcar-track.yml

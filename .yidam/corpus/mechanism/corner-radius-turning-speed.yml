@@ -25,7 +25,6 @@ properties:
     speed rises with radius is [verified]. The square-root form of constant lateral
     acceleration is not established for right turns; the field data were fitted linearly.
     [inference]
-  direction_of_effect: decreases
   standing: inference
 links:
   - target: ../design-parameter/corner-radius.yml

@@ -1,0 +1,20 @@
+id: direction-of-effect-retired
+summary: direction_of_effect leaves the mechanism class and all 28 mechanisms, because the sign now sits on each link and the node's one value contradicted 10 of them
+context: |
+  `.yidam/decisions/mechanism-effect.yml` put the sign of an effect on each link from a
+  mechanism to a behavior or a flow phenomenon, and left open whether the older node property
+  should go. The elector then asked for it to be retired.
+
+  Until now both stood, and on 10 of the 32 links they disagreed [verified]. Nothing in this
+  repository reads the property: no capability, and no question in the bench set [verified].
+decision: |
+  Remove `direction_of_effect` from the mechanism class and from every instance. The sign of an
+  effect is the link's `effect`. The values removed are kept in the migration record under
+  `.yidam/migrations/`.
+rationale: |
+  Two places for one fact is how they came to disagree, and the link is the one that says what
+  the sign is about.
+
+  Four mechanisms link to no behavior or phenomenon, so no link carries their sign: physical
+  separation, the two rail mechanisms and conflict-point removal at a roundabout. Their signs
+  were about injuries and falls, and each node's own text says which way it goes [verified].

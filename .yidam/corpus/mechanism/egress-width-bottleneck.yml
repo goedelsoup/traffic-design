@@ -95,7 +95,6 @@ properties:
     [inference] In the experiments, the queue in front reached 4–6 persons/m² while density
     inside the bottleneck settled near 1.8. [verified] That a jam can start below nominal
     capacity is [verified]. The mechanism of that onset is [open].
-  direction_of_effect: decreases
   standing: inference
 links:
   - target: ../design-parameter/stair-effective-width.yml

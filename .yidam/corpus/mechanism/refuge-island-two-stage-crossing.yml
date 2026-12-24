@@ -23,7 +23,6 @@ properties:
     Refuge island → the crossing splits into one stage per direction → each stage is shorter,
     so the critical gap is smaller → acceptable gaps come more often and a pedestrian faces one
     traffic stream at a time → less waiting and fewer short-gap acceptances. [inference]
-  direction_of_effect: decreases
   standing: inference
 links:
   - target: ../design-element/median-refuge-island.yml

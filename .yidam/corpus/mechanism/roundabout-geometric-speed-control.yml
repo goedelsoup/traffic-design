@@ -31,7 +31,6 @@ properties:
     [the fastest-path model](../model/fastest-path-speed-radius.yml). [verified] It
     predicts the 85th-percentile circulating speed closely and overpredicts the entry speed.
     [verified] Source: NCHRP 572 Tables 51 and 58.
-  direction_of_effect: decreases
   standing: inference
 links:
   - target: ../design-parameter/entry-path-radius.yml

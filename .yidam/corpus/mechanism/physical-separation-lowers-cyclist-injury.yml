@@ -51,7 +51,6 @@ properties:
     Physical barrier along the street → cyclists and motor vehicles no longer share link
     space → fewer overtaking, door and lane-entry conflicts along the link → lower injury
     risk per site passed. [inference]
-  direction_of_effect: decreases
   standing: inference
 links:
   - target: ../design-element/cycle-track.yml

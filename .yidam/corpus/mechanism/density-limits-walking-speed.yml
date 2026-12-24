@@ -36,7 +36,6 @@ properties:
     linear step is measured for single file. [verified] At high density, lock-step marching and
     overlapping foot placement were observed. [verified] That they let people keep moving at
     very short spacing is the authors' proposed explanation. [inference]
-  direction_of_effect: decreases
   standing: inference
 links:
   - target: ../design-parameter/stair-effective-width.yml

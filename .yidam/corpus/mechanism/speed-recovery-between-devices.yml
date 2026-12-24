@@ -35,7 +35,6 @@ properties:
     braking for the next device begins after about 55–64% of the gap, so the peak between devices
     is set by the crossing speed, the acceleration rate and the spacing → the speed reduction
     persists only near each device. [inference]
-  direction_of_effect: increases
   standing: inference
 links:
   - target: ../design-element/raised-crosswalk.yml

@@ -39,7 +39,6 @@ properties:
     0.6 of it → the lane group's saturation flow falls by that loss times the share of turners
     and the share of them not protected. [verified] The steps and the rates are the FHWA
     procedure as HCM 2000 adopted it. [verified]
-  direction_of_effect: decreases
   standing: verified
 links:
   - target: ../control-scheme/fixed-time-signal-control.yml

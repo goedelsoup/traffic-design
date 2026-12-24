@@ -33,7 +33,6 @@ properties:
     Low luminance and contrast → the pedestrian is detected later → less of the stopping sight
     distance remains after detection → yielding is less often possible, and less often
     chosen. [inference]
-  direction_of_effect: decreases
   standing: inference
 links:
   - target: ../context/darkness.yml

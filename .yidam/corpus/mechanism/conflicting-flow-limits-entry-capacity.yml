@@ -38,7 +38,6 @@ properties:
     vehicles per hour → the entry queue grows, and with it control delay, once demand nears
     the reduced capacity. [verified] The links are stated in the sources read. Their exact
     rate is the HCM's empirical regression, fitted at US sites in 2003. [verified]
-  direction_of_effect: decreases
   standing: verified
 links:
   - target: ../control-scheme/yield-on-entry.yml

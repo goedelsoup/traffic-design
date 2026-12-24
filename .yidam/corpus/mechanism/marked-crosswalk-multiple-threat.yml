@@ -24,7 +24,6 @@ properties:
     stop → one lane's driver yields, the adjacent lane's does not → the stopped vehicle hides
     the pedestrian and the driver from each other → multiple-threat crash. [inference] Each
     step is the authors' hypothesis. The crash-type split supports the last step. [verified]
-  direction_of_effect: increases
   standing: inference
 links:
   - target: ../design-element/marked-crosswalk.yml

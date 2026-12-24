@@ -20,7 +20,6 @@ properties:
     follow at the turn headway → more opposing flow means a longer clearance and fewer
     acceptable gaps → fewer turns per hour. [verified] The steps are the paper's model. Their
     rates are its Texas measurements of 1974–75. [verified]
-  direction_of_effect: decreases
   standing: verified
 links:
   - target: ../control-scheme/fixed-time-signal-control.yml
