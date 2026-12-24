@@ -38,6 +38,7 @@ links:
     relationship: acts-on
   - target: ../behavior/speed-choice.yml
     relationship: produces
+    effect: decreases
   - target: ../../catalog/nchrp-1043.md
     relationship: cites
   - target: ../../catalog/nchrp-572.md

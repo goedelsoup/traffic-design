@@ -48,10 +48,12 @@ links:
     source: fhwa-rd-98-106
   - target: ../behavior/driver-yielding.yml
     relationship: produces
+    effect: increases
     claim_tag: verified
     source: fhwa-rd-98-106
   - target: ../flow-phenomenon/signal-queue-discharge.yml
     relationship: drives
+    effect: decreases
     claim_tag: verified
     source: fhwa-rd-98-106
   - target: opposing-flow-limits-permitted-left-turn.yml

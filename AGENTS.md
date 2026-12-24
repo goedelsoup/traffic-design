@@ -161,6 +161,7 @@ yidam query 'mechanism -produces-> behavior'          # which behaviors a design
 yidam query 'finding -supports-> mechanism'           # which mechanisms have evidence at all
 yidam query 'design-standard -assumes-> human-factor' # where standards disagree about people
 yidam neighbors scenario/signalized-intersection-evening-peak.yml   # one configuration, whole
+yidam neighbors mechanism/lane-narrowing-speed-reduction --in --rel supports   # only what rests on it
 yidam estimate 'mechanism -produces-> behavior'       # what an answer would cost, before paying it
 yidam pack 'mechanism -produces-> behavior' --budget 4000   # that answer as prose, to a budget
 ```
@@ -218,6 +219,10 @@ declaration there no longer matches anything on disk.
 the closed vocabulary in `GRAPH.md`. It reports and never gates — history cannot be
 rewritten to fix a verb, which is why learning it from CI is learning it too late. `yidam
 vocabulary --check "<subject>"` asks it before the commit exists.
+
+**A merge conflict inside a REGEN block** is right on neither side. Resolve and `git add` any
+conflicted node first, then run `yidam regen --resolve`: it regenerates those blocks and lists
+every conflict it left for you. It stages nothing.
 
 `mise run graph-lint-explain` prints each check's rationale. Read it before deciding a
 check is wrong.

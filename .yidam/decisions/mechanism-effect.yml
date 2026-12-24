@@ -1,0 +1,51 @@
+id: mechanism-effect
+summary: A mechanism's produces and drives links each say whether they raise or lower that one target, because the single direction_of_effect on the node was wrong or unsupported for 10 of the 32
+context: |
+  yidam cli/v0.35.0 lets a class declare a qualifier on an edge, a closed list of values a link
+  may carry, which `yidam query` can filter a hop on. The elector asked for this one.
+
+  `direction_of_effect` holds one sign for a whole mechanism. Of the 28 mechanisms, 24 link to
+  a behavior or a flow phenomenon, by 32 links, and eight of them have two such links
+  [verified]. Read against each target, the node's one sign fails on 10 links [verified]:
+  - It described something else. An advance yield line and safety in numbers "decrease"
+    crashes or risk. The first moves where drivers stop and little changes whether they do; the
+    second leaves its yielding step [open]. Pedestrians in the conflict zone "decrease" the
+    turn's capacity, by making drivers wait more.
+  - Two targets move differently. Circulating flow lets fewer drivers in, and the entry queue
+    grows. A raised crosswalk lowers speed, and whether it raises yielding is [open].
+decision: |
+  mechanism -produces-> behavior and mechanism -drives-> flow-phenomenon declare the qualifier
+  `effect`, one of `increases`, `decreases` or `ambiguous`. All 32 links carry it.
+  - The sign is the change in that target when the mechanism acts.
+  - `ambiguous` means the node leaves the sign open, the change is not a rise or
+    fall on the scale below, or the target has no one scale.
+  - A link with no `effect` is one nobody has judged yet.
+
+  What a sign is read against:
+    driver-yielding                    how often, or for how much of the green, drivers give way
+    speed-choice                       the speed chosen
+    crowd-spacing                      the gap kept from the person ahead
+    passing-clearance-choice           the gap left beside the cyclist
+    gap-acceptance                     how often a waiting driver finds a gap to take
+    pedestrian-gap-acceptance          the length of gap a pedestrian needs
+    micromobility-route-choice         how often riders take the route in question
+    car-following                      the speed swings each driver passes back
+    stop-and-go-wave                   the size of the wave
+    roundabout-entry-queue             the length of the queue
+    signal-queue-discharge             the rate at which the queue leaves
+    stop-go-decision-at-yellow         no scale: drivers split between two choices
+    pedestrian-speed-density-relation  no scale: flow rises with density and then does not
+    stair-bottleneck-flow              no scale: the queue grows while the outflow is capped
+
+  `direction_of_effect` stays on the nodes unchanged. Whether to retire it is [open].
+rationale: |
+  The question this corpus asks is which way a design moves a behavior, so the sign belongs to
+  the pair. `mechanism -produces[effect=increases]-> behavior` can now be asked.
+
+  The signs are read from each node's own text and add no evidence. [inference] A sign says
+  nothing about how well the mechanism is supported: that is `standing`, and lane narrowing
+  `decreases` speed only in the narrowed form its node sets out.
+
+  Marking alone on a multilane road is `ambiguous` on both its behaviors, because the study
+  behind it observed neither how many drivers yielded nor how pedestrians searched. Red time is
+  `ambiguous` on discharge: it lengthens the queue and does not change the rate it leaves at.

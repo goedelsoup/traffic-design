@@ -41,7 +41,12 @@ edges:
   - relationship: produces
     target: behavior
     direction: out
-    description: The behavior the mechanism produces or shifts.
+    description: |
+      The behavior the mechanism produces or shifts. `effect` is the sign of the change in this one target;
+      what each sign is read against is in `.yidam/decisions/mechanism-effect.yml`.
+    qualifiers:
+      - name: effect
+        values: [increases, decreases, ambiguous]
   - relationship: mediated-by
     target: human-factor
     direction: out
@@ -53,4 +58,9 @@ edges:
   - relationship: drives
     target: flow-phenomenon
     direction: out
-    description: An aggregate pattern the mechanism acts on directly.
+    description: |
+      An aggregate pattern the mechanism acts on directly. `effect` is the sign of the change in this one target;
+      what each sign is read against is in `.yidam/decisions/mechanism-effect.yml`.
+    qualifiers:
+      - name: effect
+        values: [increases, decreases, ambiguous]

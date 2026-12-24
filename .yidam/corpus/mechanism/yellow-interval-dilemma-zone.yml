@@ -46,6 +46,7 @@ links:
     relationship: acts-on
   - target: ../behavior/stop-go-decision-at-yellow.yml
     relationship: produces
+    effect: ambiguous
   - target: ../human-factor/perception-reaction-time.yml
     relationship: mediated-by
   - target: ../../catalog/gazis-herman-maradudin-1960.md

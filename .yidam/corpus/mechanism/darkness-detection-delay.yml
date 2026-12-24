@@ -40,6 +40,7 @@ links:
     relationship: acts-on
   - target: ../behavior/driver-yielding.yml
     relationship: produces
+    effect: decreases
   - target: ../human-factor/perception-reaction-time.yml
     relationship: mediated-by
   - target: ../../catalog/tyrrell-2009.md

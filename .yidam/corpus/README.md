@@ -424,34 +424,34 @@ Sorted by: kind, then alphabetically.
 | [stop-at-signal.yml](maneuver/stop-at-signal.yml) | maneuver | Stopping at a signal | 4 | 1v / 1i / 0o | — | 18 |
 | [turn-across-crosswalk.yml](maneuver/turn-across-crosswalk.yml) | maneuver | Turn across a crosswalk | 6 | 3v / 4i / 2o | — | 44 |
 | [u-turn.yml](maneuver/u-turn.yml) | maneuver | U-turn | 8 | 15v / 15i / 3o | 2v / 2i / 0o | 83 |
-| [advance-yield-line-clears-sightline.yml](mechanism/advance-yield-line-clears-sightline.yml) | mechanism | An advance yield line moves the yielding car back so it does not hide the pedestrian | 7 | 10v / 7i / 2o | 0v / 2i / 0o | 68 |
-| [car-following-instability.yml](mechanism/car-following-instability.yml) | mechanism | Above a critical density, car following amplifies small speed fluctuations into a jam | 10 | 8v / 7i / 2o | 0v / 1i / 0o | 76 |
-| [conflicting-flow-limits-entry-capacity.yml](mechanism/conflicting-flow-limits-entry-capacity.yml) | mechanism | Circulating flow limits roundabout entry capacity | 8 | 10v / 3i / 0o | — | 59 |
-| [corner-radius-turning-speed.yml](mechanism/corner-radius-turning-speed.yml) | mechanism | Corner radius bounds turning speed | 6 | 3v / 3i / 2o | — | 42 |
-| [darkness-detection-delay.yml](mechanism/darkness-detection-delay.yml) | mechanism | Darkness delays detection of pedestrians | 7 | 6v / 6i / 1o | — | 52 |
-| [density-limits-walking-speed.yml](mechanism/density-limits-walking-speed.yml) | mechanism | Crowding forces walkers to slow down | 8 | 7v / 6i / 2o | 0v / 1i / 0o | 58 |
-| [driver-indecision-at-yellow.yml](mechanism/driver-indecision-at-yellow.yml) | mechanism | Drivers differ in when they stop at yellow (Type II dilemma zone) | 9 | 9v / 5i / 1o | — | 61 |
-| [egress-width-bottleneck.yml](mechanism/egress-width-bottleneck.yml) | mechanism | Effective width caps egress flow | 15 | 21v / 18i / 4o | 0v / 2i / 0o | 134 |
-| [lane-narrowing-speed-reduction.yml](mechanism/lane-narrowing-speed-reduction.yml) | mechanism | Lane narrowing lowers chosen speed | 13 | 19v / 15i / 4o | — | 149 |
-| [marked-crosswalk-multiple-threat.yml](mechanism/marked-crosswalk-multiple-threat.yml) | mechanism | Marking alone on a multilane road sets up multiple-threat crashes | 6 | 4v / 4i / 0o | 0v / 3i / 0o | 44 |
-| [oncoming-traffic-compresses-passing-clearance.yml](mechanism/oncoming-traffic-compresses-passing-clearance.yml) | mechanism | Oncoming traffic and a narrow half-carriageway compress the clearance drivers leave cyclists | 5 | 3v / 4i / 1o | — | 42 |
-| [opposing-flow-limits-permitted-left-turn.yml](mechanism/opposing-flow-limits-permitted-left-turn.yml) | mechanism | Opposing flow limits a permitted left turn at a signal | 6 | 4v / 2i / 0o | 2v / 0i / 0o | 41 |
-| [pedestrian-head-start.yml](mechanism/pedestrian-head-start.yml) | mechanism | A pedestrian head start establishes priority over turning vehicles | 7 | 9v / 4i / 1o | — | 57 |
-| [pedestrian-occupancy-limits-permitted-turn.yml](mechanism/pedestrian-occupancy-limits-permitted-turn.yml) | mechanism | Pedestrians in the conflict zone limit a permitted turn at a signal | 9 | 10v / 2i / 1o | 3v / 0i / 0o | 68 |
+| [advance-yield-line-clears-sightline.yml](mechanism/advance-yield-line-clears-sightline.yml) | mechanism | An advance yield line moves the yielding car back so it does not hide the pedestrian | 7 | 10v / 7i / 2o | 0v / 2i / 0o | 69 |
+| [car-following-instability.yml](mechanism/car-following-instability.yml) | mechanism | Above a critical density, car following amplifies small speed fluctuations into a jam | 10 | 8v / 7i / 2o | 0v / 1i / 0o | 78 |
+| [conflicting-flow-limits-entry-capacity.yml](mechanism/conflicting-flow-limits-entry-capacity.yml) | mechanism | Circulating flow limits roundabout entry capacity | 8 | 10v / 3i / 0o | — | 61 |
+| [corner-radius-turning-speed.yml](mechanism/corner-radius-turning-speed.yml) | mechanism | Corner radius bounds turning speed | 6 | 3v / 3i / 2o | — | 43 |
+| [darkness-detection-delay.yml](mechanism/darkness-detection-delay.yml) | mechanism | Darkness delays detection of pedestrians | 7 | 6v / 6i / 1o | — | 53 |
+| [density-limits-walking-speed.yml](mechanism/density-limits-walking-speed.yml) | mechanism | Crowding forces walkers to slow down | 8 | 7v / 6i / 2o | 0v / 1i / 0o | 60 |
+| [driver-indecision-at-yellow.yml](mechanism/driver-indecision-at-yellow.yml) | mechanism | Drivers differ in when they stop at yellow (Type II dilemma zone) | 9 | 9v / 5i / 1o | — | 62 |
+| [egress-width-bottleneck.yml](mechanism/egress-width-bottleneck.yml) | mechanism | Effective width caps egress flow | 15 | 21v / 18i / 4o | 0v / 2i / 0o | 136 |
+| [lane-narrowing-speed-reduction.yml](mechanism/lane-narrowing-speed-reduction.yml) | mechanism | Lane narrowing lowers chosen speed | 13 | 19v / 15i / 4o | — | 150 |
+| [marked-crosswalk-multiple-threat.yml](mechanism/marked-crosswalk-multiple-threat.yml) | mechanism | Marking alone on a multilane road sets up multiple-threat crashes | 6 | 4v / 4i / 0o | 0v / 3i / 0o | 46 |
+| [oncoming-traffic-compresses-passing-clearance.yml](mechanism/oncoming-traffic-compresses-passing-clearance.yml) | mechanism | Oncoming traffic and a narrow half-carriageway compress the clearance drivers leave cyclists | 5 | 3v / 4i / 1o | — | 43 |
+| [opposing-flow-limits-permitted-left-turn.yml](mechanism/opposing-flow-limits-permitted-left-turn.yml) | mechanism | Opposing flow limits a permitted left turn at a signal | 6 | 4v / 2i / 0o | 2v / 0i / 0o | 42 |
+| [pedestrian-head-start.yml](mechanism/pedestrian-head-start.yml) | mechanism | A pedestrian head start establishes priority over turning vehicles | 7 | 9v / 4i / 1o | — | 58 |
+| [pedestrian-occupancy-limits-permitted-turn.yml](mechanism/pedestrian-occupancy-limits-permitted-turn.yml) | mechanism | Pedestrians in the conflict zone limit a permitted turn at a signal | 9 | 10v / 2i / 1o | 3v / 0i / 0o | 70 |
 | [physical-separation-lowers-cyclist-injury.yml](mechanism/physical-separation-lowers-cyclist-injury.yml) | mechanism | A physical barrier between cyclists and motor traffic lowers cyclist injury risk | 6 | 9v / 8i / 2o | 0v / 1i / 0o | 69 |
 | [rail-groove-wheel-capture.yml](mechanism/rail-groove-wheel-capture.yml) | mechanism | Rail grooves in the riding surface catch bicycle wheels | 5 | 6v / 4i / 3o | — | 44 |
 | [rail-surface-slip.yml](mechanism/rail-surface-slip.yml) | mechanism | A bicycle tyre slips on the smooth steel of a rail head, especially when wet | 5 | 4v / 3i / 1o | — | 37 |
-| [raised-crosswalk-deflection.yml](mechanism/raised-crosswalk-deflection.yml) | mechanism | Raised crosswalk deflection slows and yields | 8 | 2v / 1i / 3o | — | 40 |
-| [red-indication-compels-yielding.yml](mechanism/red-indication-compels-yielding.yml) | mechanism | A red indication compels drivers to stop where a yield rule does not | 6 | 9v / 8i / 1o | — | 68 |
-| [red-time-holds-arrivals.yml](mechanism/red-time-holds-arrivals.yml) | mechanism | Red time holds arriving vehicles at a fixed-time signal | 5 | 5v / 2i / 0o | 2v / 0i / 0o | 45 |
-| [refuge-island-two-stage-crossing.yml](mechanism/refuge-island-two-stage-crossing.yml) | mechanism | A refuge island halves the gap a pedestrian needs | 8 | 3v / 6i / 0o | 0v / 1i / 0o | 45 |
+| [raised-crosswalk-deflection.yml](mechanism/raised-crosswalk-deflection.yml) | mechanism | Raised crosswalk deflection slows and yields | 8 | 2v / 1i / 3o | — | 42 |
+| [red-indication-compels-yielding.yml](mechanism/red-indication-compels-yielding.yml) | mechanism | A red indication compels drivers to stop where a yield rule does not | 6 | 9v / 8i / 1o | — | 69 |
+| [red-time-holds-arrivals.yml](mechanism/red-time-holds-arrivals.yml) | mechanism | Red time holds arriving vehicles at a fixed-time signal | 5 | 5v / 2i / 0o | 2v / 0i / 0o | 46 |
+| [refuge-island-two-stage-crossing.yml](mechanism/refuge-island-two-stage-crossing.yml) | mechanism | A refuge island halves the gap a pedestrian needs | 8 | 3v / 6i / 0o | 0v / 1i / 0o | 46 |
 | [roundabout-conflict-point-reduction.yml](mechanism/roundabout-conflict-point-reduction.yml) | mechanism | The central island removes high-speed-difference conflicts | 4 | 5v / 3i / 0o | — | 33 |
-| [roundabout-geometric-speed-control.yml](mechanism/roundabout-geometric-speed-control.yml) | mechanism | Entry geometry holds roundabout speeds down | 5 | 6v / 4i / 0o | — | 46 |
-| [safety-in-numbers.yml](mechanism/safety-in-numbers.yml) | mechanism | Safety in numbers — more walking and cycling, lower risk per walker or cyclist | 14 | 34v / 22i / 7o | 0v / 1i / 0o | 167 |
-| [separated-network-draws-micromobility-routes.yml](mechanism/separated-network-draws-micromobility-routes.yml) | mechanism | Separated bicycle infrastructure draws micromobility riders onto longer routes | 5 | 4v / 5i / 0o | — | 39 |
-| [single-vehicle-wave-damping.yml](mechanism/single-vehicle-wave-damping.yml) | mechanism | One vehicle holding a steady speed damps stop-and-go waves behind it | 7 | 8v / 2i / 1o | — | 51 |
-| [speed-recovery-between-devices.yml](mechanism/speed-recovery-between-devices.yml) | mechanism | Speed recovery between calming devices | 9 | 5v / 5i / 0o | — | 58 |
-| [yellow-interval-dilemma-zone.yml](mechanism/yellow-interval-dilemma-zone.yml) | mechanism | Yellow interval creates a dilemma zone | 10 | 8v / 3i / 2o | — | 62 |
+| [roundabout-geometric-speed-control.yml](mechanism/roundabout-geometric-speed-control.yml) | mechanism | Entry geometry holds roundabout speeds down | 5 | 6v / 4i / 0o | — | 47 |
+| [safety-in-numbers.yml](mechanism/safety-in-numbers.yml) | mechanism | Safety in numbers — more walking and cycling, lower risk per walker or cyclist | 14 | 34v / 22i / 7o | 0v / 1i / 0o | 168 |
+| [separated-network-draws-micromobility-routes.yml](mechanism/separated-network-draws-micromobility-routes.yml) | mechanism | Separated bicycle infrastructure draws micromobility riders onto longer routes | 5 | 4v / 5i / 0o | — | 40 |
+| [single-vehicle-wave-damping.yml](mechanism/single-vehicle-wave-damping.yml) | mechanism | One vehicle holding a steady speed damps stop-and-go waves behind it | 7 | 8v / 2i / 1o | — | 53 |
+| [speed-recovery-between-devices.yml](mechanism/speed-recovery-between-devices.yml) | mechanism | Speed recovery between calming devices | 9 | 5v / 5i / 0o | — | 59 |
+| [yellow-interval-dilemma-zone.yml](mechanism/yellow-interval-dilemma-zone.yml) | mechanism | Yellow interval creates a dilemma zone | 10 | 8v / 3i / 2o | — | 63 |
 | [bicycle-free-riding-power-model.yml](model/bicycle-free-riding-power-model.yml) | model | Power-based bicycle free-riding speed model | 5 | 8v / 4i / 1o | 0v / 1i / 0o | 54 |
 | [bpr-volume-delay-function.yml](model/bpr-volume-delay-function.yml) | model | BPR volume delay function | 6 | 11v / 8i / 1o | 1v / 2i / 0o | 65 |
 | [brake-light-cellular-automaton.yml](model/brake-light-cellular-automaton.yml) | model | Brake-light cellular automaton for highway traffic | 4 | 12v / 4i / 0o | 1v / 1i / 0o | 54 |

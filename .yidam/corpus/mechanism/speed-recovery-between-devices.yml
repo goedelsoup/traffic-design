@@ -44,6 +44,7 @@ links:
     relationship: acts-on
   - target: ../behavior/speed-choice.yml
     relationship: produces
+    effect: increases
   - target: ../mechanism/raised-crosswalk-deflection.yml
     relationship: counteracts
   - target: ../design-parameter/calming-device-spacing.yml

@@ -30,6 +30,7 @@ links:
     relationship: acts-on
   - target: ../behavior/pedestrian-gap-acceptance.yml
     relationship: produces
+    effect: decreases
   - target: ../human-factor/walking-speed.yml
     relationship: mediated-by
   - target: ../mechanism/marked-crosswalk-multiple-threat.yml

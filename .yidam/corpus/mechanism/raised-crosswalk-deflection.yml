@@ -28,8 +28,10 @@ links:
     relationship: acts-on
   - target: ../behavior/speed-choice.yml
     relationship: produces
+    effect: decreases
   - target: ../behavior/driver-yielding.yml
     relationship: produces
+    effect: ambiguous
   - target: ../../catalog/fhwa-rd-00-104.md
     relationship: cites
   - target: ../../catalog/fhwa-step-guide-2018.md

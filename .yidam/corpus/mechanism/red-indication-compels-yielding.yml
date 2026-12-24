@@ -58,6 +58,7 @@ links:
     relationship: acts-on
   - target: ../behavior/driver-yielding.yml
     relationship: produces
+    effect: increases
   - target: ../../catalog/nchrp-562.md
     relationship: cites
   - target: ../../catalog/nchrp-841.md

@@ -108,10 +108,12 @@ links:
     relationship: cites
   - target: ../behavior/crowd-spacing.yml
     relationship: produces
+    effect: decreases
   - target: ../human-factor/walking-speed.yml
     relationship: mediated-by
   - target: ../flow-phenomenon/stair-bottleneck-flow.yml
     relationship: drives
+    effect: ambiguous
   - target: ../../catalog/seyfried-2009.md
     relationship: cites
   - target: ../../catalog/helbing-farkas-vicsek-2000.md
