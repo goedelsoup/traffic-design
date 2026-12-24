@@ -29,6 +29,7 @@ links:
     source: fambro-1977-unprotected-left-turn-capacity
   - target: ../behavior/gap-acceptance.yml
     relationship: produces
+    effect: decreases
     claim_tag: verified
     source: fambro-1977-unprotected-left-turn-capacity
   - target: conflicting-flow-limits-entry-capacity.yml

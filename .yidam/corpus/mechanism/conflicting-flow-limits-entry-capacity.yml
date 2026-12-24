@@ -47,8 +47,10 @@ links:
     relationship: acts-on
   - target: ../behavior/gap-acceptance.yml
     relationship: produces
+    effect: decreases
   - target: ../flow-phenomenon/roundabout-entry-queue.yml
     relationship: drives
+    effect: increases
   - target: ../../catalog/nchrp-672.md
     relationship: cites
   - target: ../../catalog/nchrp-1043.md

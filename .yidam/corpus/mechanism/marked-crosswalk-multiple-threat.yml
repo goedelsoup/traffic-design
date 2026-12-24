@@ -31,9 +31,11 @@ links:
     relationship: acts-on
   - target: ../behavior/driver-yielding.yml
     relationship: produces
+    effect: ambiguous
     claim_tag: inference
   - target: ../behavior/pedestrian-gap-acceptance.yml
     relationship: produces
+    effect: ambiguous
     claim_tag: inference
   - target: ../mechanism/red-indication-compels-yielding.yml
     relationship: counteracts

@@ -35,6 +35,7 @@ links:
     source: hcm-2000-chapter-16-signalized-intersections
   - target: ../flow-phenomenon/signal-queue-discharge.yml
     relationship: drives
+    effect: ambiguous
     claim_tag: verified
     source: hcm-2000-chapter-16-signalized-intersections
   - target: ../flow-phenomenon/platoon-dispersion.yml

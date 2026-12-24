@@ -39,8 +39,10 @@ links:
     relationship: counteracts
   - target: ../flow-phenomenon/stop-and-go-wave.yml
     relationship: drives
+    effect: decreases
   - target: ../behavior/car-following.yml
     relationship: produces
+    effect: decreases
   - target: ../../catalog/stern-2018.md
     relationship: cites
   - target: ../../catalog/hayat-2025.md

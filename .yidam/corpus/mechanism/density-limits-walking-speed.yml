@@ -44,10 +44,12 @@ links:
     claim_tag: inference
   - target: ../behavior/crowd-spacing.yml
     relationship: produces
+    effect: decreases
   - target: ../human-factor/walking-speed.yml
     relationship: mediated-by
   - target: ../flow-phenomenon/pedestrian-speed-density-relation.yml
     relationship: drives
+    effect: ambiguous
   - target: ../../catalog/seyfried-2005.md
     relationship: cites
   - target: ../../catalog/pouw-2024-stairways.md

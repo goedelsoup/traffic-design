@@ -36,6 +36,7 @@ links:
     relationship: acts-on
   - target: ../behavior/passing-clearance-choice.yml
     relationship: produces
+    effect: decreases
   - target: ../../catalog/perez-zuriaga-2021.md
     relationship: cites
   - target: ../mechanism.ont.yml

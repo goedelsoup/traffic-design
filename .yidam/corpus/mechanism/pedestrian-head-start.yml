@@ -47,6 +47,7 @@ links:
     relationship: acts-on
   - target: ../behavior/driver-yielding.yml
     relationship: produces
+    effect: increases
   - target: ../human-factor/walking-speed.yml
     relationship: mediated-by
   - target: ../../catalog/gitelman-2020-leading-pedestrian-signal-tel-aviv.md

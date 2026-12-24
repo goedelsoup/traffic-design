@@ -125,6 +125,7 @@ links:
     relationship: acts-on
   - target: ../behavior/speed-choice.yml
     relationship: produces
+    effect: decreases
   - target: ../../catalog/tti-1769-3.md
     relationship: cites
   - target: ../../catalog/nchrp-504.md

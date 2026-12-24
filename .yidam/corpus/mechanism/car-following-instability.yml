@@ -55,8 +55,10 @@ properties:
 links:
   - target: ../behavior/car-following.yml
     relationship: produces
+    effect: increases
   - target: ../flow-phenomenon/stop-and-go-wave.yml
     relationship: drives
+    effect: increases
   - target: ../human-factor/perception-reaction-time.yml
     relationship: mediated-by
     claim_tag: inference

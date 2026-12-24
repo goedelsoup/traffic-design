@@ -138,6 +138,7 @@ properties:
 links:
   - target: ../behavior/driver-yielding.yml
     relationship: produces
+    effect: ambiguous
     claim_tag: inference
   - target: ../../catalog/jacobsen-2003.md
     relationship: cites

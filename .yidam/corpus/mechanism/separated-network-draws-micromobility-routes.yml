@@ -31,6 +31,7 @@ links:
     relationship: acts-on
   - target: ../behavior/micromobility-route-choice.yml
     relationship: produces
+    effect: increases
   - target: ../../catalog/schumann-2025.md
     relationship: cites
   - target: ../../catalog/lusk-2011.md

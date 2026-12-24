@@ -45,6 +45,7 @@ links:
     relationship: acts-on
   - target: ../behavior/stop-go-decision-at-yellow.yml
     relationship: produces
+    effect: ambiguous
   - target: ../human-factor/perception-reaction-time.yml
     relationship: mediated-by
   - target: ../../catalog/olson-rothery-hrb330.md
