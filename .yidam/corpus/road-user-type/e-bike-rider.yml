@@ -5,6 +5,12 @@ description: |
   assisted up to 25 km/h. [inference] Like a [cyclist](cyclist.yml) the rider is unprotected,
   but the motor lets them hold a higher speed for the same effort. [inference] Among the seriously
   injured, pedelec riders are older than cyclists. [verified] Source: see Injury below.
+  The [speed pedelec](../vehicle-type/speed-pedelec.yml), assisted to 45 km/h, also names this
+  role as the one it carries. Its source calls speed pedelecs "electric bicycles", and no
+  separate role is held for their riders. [inference] Source:
+  [Stelling et al. 2021](../../catalog/stelling-vlakveld-twisk-2021-speed-pedelec-naturalistic.md)
+  Abstract. This node links back only to the pedelec, because its speed and injury figures are
+  for pedelec riders and should not be read across to the faster vehicle. [inference]
 
   **Speed.** 19 Norwegian commuters, each riding one ordinary commute home on their own
   pedelec, averaged 21.5 km/h (SD 3.1): women 22.5 and men 20.4. The mean ride was about
@@ -65,6 +71,8 @@ links:
   - target: ../../catalog/ozman-2026.md
     relationship: cites
   - target: ../../catalog/xu-2024-hangzhou-ebike-riding-practices.md
+    relationship: cites
+  - target: ../../catalog/stelling-vlakveld-twisk-2021-speed-pedelec-naturalistic.md
     relationship: cites
   - target: ../road-user-type.ont.yml
     relationship: instance-of

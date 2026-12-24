@@ -14,7 +14,11 @@ description: |
   335 m at 97 km/h. [inference]
   Both cases are a sight distance minus the distance at which the sign can be read. The
   lane-change case allows a perception-response time of 14.0 to 14.5 s, the stop case 2.5 s,
-  and each subtracts 180 ft of legibility. [verified] Source: Table 2C-4 notes 2 and 3. At
+  and each subtracts 180 ft of legibility. [verified] Source: Table 2C-4 notes 2 and 3. For the
+  stop case the table contradicts itself: note 1 says all its deceleration distances, the stop
+  case included, allow 250 ft. [verified] Source: note 1. The 180 ft is used here because it
+  comes near the listed stop values, as worked next, and 250 ft does not. [inference] See
+  [the standard](../design-standard/mutcd-2009-advance-warning-sign-placement.yml). At
   60 mph, 2.5 s of travel and braking at 11.2 ft/s² take about 566 ft; less 180 ft that is
   386 ft, close to the 400 ft listed. [inference] At 75 mph the same arithmetic gives 635 ft
   against 650 ft listed, and at 35 mph 66 ft against the 100 ft listed for every speed up to

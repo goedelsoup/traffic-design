@@ -5,8 +5,9 @@ description: |
   their cycle networks, which let one study test whether a new lane raised cycling on its
   street. [verified] Source:
   [Xiao et al. 2022](../../catalog/xiao-2022-paris-lyon-cycle-infrastructure-its.md) Methods.
-  No French design standard or traffic rule is held. Tagging a result with France records
-  where it was observed, not a rule that applies there. [inference]
+  The only French design standard or traffic rule held is for the
+  [signal yellow](../design-standard/iisr-yellow-three-or-five-seconds.yml). Tagging a result
+  with France records where it was observed, not a rule that applies there. [inference]
 
   **The two cities.** Both had "low cycling mode shares of approximately 3% before
   interventions were introduced". [verified] Paris planned to grow its cycle lanes "from 730

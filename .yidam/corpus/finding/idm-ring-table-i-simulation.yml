@@ -1,5 +1,5 @@
 class: finding
-label: The IDM with Table I freeway parameters on Sugiyama's 230 m ring forms jams moving upstream at 10–14 km/h, but at about 7 km/h, and whether cars stop depends on the starting draw
+label: The IDM with Table I freeway parameters on Sugiyama's 230 m ring forms jams moving upstream at 9.6–13.6 km/h, but at about 7 km/h, and whether cars stop depends on the starting draw
 description: |
   This repository's idm-ring calculator ran the Intelligent Driver Model on Sugiyama et al.'s
   ring: 22 and 23 cars on a single-lane 230 m ring. It used Treiber, Hennecke and Helbing's

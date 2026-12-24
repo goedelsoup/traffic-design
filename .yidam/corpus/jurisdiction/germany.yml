@@ -2,9 +2,10 @@ class: jurisdiction
 label: Germany
 description: |
   Germany, where the Jülich and Wuppertal laboratory experiments on pedestrian flow were run.
-  [verified] Source: [Seyfried et al. 2009](../../catalog/seyfried-2009.md). No German design
-  standard is held. Tagging a laboratory result with Germany records where the subjects came
-  from, not a rule that applies there. [inference]
+  [verified] Source: [Seyfried et al. 2009](../../catalog/seyfried-2009.md). The only German
+  design standard held is for the
+  [signal yellow](../design-standard/vwv-stvo-yellow-by-speed-limit.yml). Tagging a
+  laboratory result with Germany records where the subjects came from, not a rule that applies there. [inference]
   Shared e-scooter trips in Mannheim/Ludwigshafen were filtered at 6 m/s, which the authors
   call the legal speed limit, and riding e-scooters in pedestrian areas was illegal in that
   region in 2021. [verified] Source: [Schumann et al. 2025](../../catalog/schumann-2025.md),

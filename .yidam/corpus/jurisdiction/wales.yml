@@ -5,8 +5,9 @@ description: |
   general speed limit on its restricted roads. [verified] Source:
   [WSI 2022/800](../../catalog/wsi-2022-800-restricted-roads-20mph-wales.md), preamble. Since
   17 September 2023 that limit has been 20 mph, against 30 mph in England. [verified]
-  Source: articles 1–2. That makes Wales and England a natural pair for comparing the two
-  limits, with shared law otherwise and a shared crash-recording system. [inference]
+  Source: articles 1–2 and, for England,
+  [RTRA 1984 ss.81–85](../../catalog/rtra-1984-ss81-85-restricted-roads.md) s.81(1).
+  That makes Wales and England a natural pair for comparing the two limits, with shared law otherwise and a shared crash-recording system. [inference]
   The raw comparison favours Wales. Welsh pedestrian casualties were 570 in 2022, and 470 and
   453 in 2024 and 2025. English ones were 17,846, then 17,809 and 18,657. [verified] Source:
   [STATS19, Wales and England](../../catalog/dft-stats19-2021-2025-wales-england-casualties.md).
@@ -75,6 +76,8 @@ links:
   - target: ../control-scheme/signed-area-wide-low-speed-limit.yml
     relationship: related-to
   - target: ../../catalog/wsi-2022-800-restricted-roads-20mph-wales.md
+    relationship: cites
+  - target: ../../catalog/rtra-1984-ss81-85-restricted-roads.md
     relationship: cites
   - target: ../../catalog/dft-stats19-2021-2025-wales-england-casualties.md
     relationship: cites
