@@ -923,6 +923,9 @@ def parameter(path, node):
     elif dist == "observed-range":
         # A range seen is not a uniform draw; city-engine decides whether to add a range kind.
         return None, "observed range, no distribution stated"
+    elif dist == "skewed":
+        # The pack schema has no skewed kind, and a range passed as uniform would misstate the draw.
+        return None, "skewed draw, no such kind in the engine's schema"
     else:
         return None, f"distribution {dist} without the values the schema needs for it"
     if span is None:
