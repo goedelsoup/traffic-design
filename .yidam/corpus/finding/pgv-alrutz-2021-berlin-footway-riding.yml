@@ -1,0 +1,39 @@
+class: finding
+label: PGV-Alrutz 2021 — footway riding fell when two Berlin advisory lanes became protected lanes, and as much where lanes were only coated green
+description: |
+  Video at one spot on each street, before and after. On Bernauer Straße 37% of 54 lone riders
+  used the footway before and 30% of 56 after; on Wendenschlossstraße 18% of 95 before and 8% of
+  100 after. [verified] Source:
+  [PGV-Alrutz 2021](../../catalog/pgv-alrutz-2021-berlin-protected-green-lanes.md) §5.1.1. That is
+  about 10 fewer riders on one street and none to speak of on the other. [inference] Across 13
+  streets whose existing lanes were coated green, 164 riders (13%) used the footway before and 71
+  (5%) after. [verified] Source: §6.1.1 and Tab. 6-13. Most of that fall was riders going
+  against the traffic. [verified]
+  Both protected streets already had an advisory lane, so this is not the step from nothing to a
+  track. [inference]
+properties:
+  method: before-after
+  effect_value: -10
+  effect_unit: percentage points of lone riders on the footway (Wendenschlossstraße, 18% to 8%)
+  conditions: |
+    Berlin, usually four hours of video per street, 7–11 or 13–17, and no comparison street.
+    [verified] The report calls the protected-lane data base very small. [verified] Its pooled
+    figure for the two streets, 19% to 12%, does not follow from its own table. [verified] See the
+    catalog entry's defects.
+  standing: verified
+links:
+  - target: ../behavior/footway-cycling.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../design-element/cycle-track.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../design-element/painted-cycle-lane.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../jurisdiction/germany.yml
+    relationship: observed-in
+  - target: ../../catalog/pgv-alrutz-2021-berlin-protected-green-lanes.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
