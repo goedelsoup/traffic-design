@@ -1,0 +1,31 @@
+class: finding
+label: "Cicchino 2020: heavily separated bike lanes a tenth of a major road's odds of injury, lightly separated one-way lanes no lower"
+description: |
+  Among 604 injured cyclists in three US cities, lanes behind tall continuous barriers or on another
+  level had an adjusted odds ratio of 0.10 (0.01–0.95) against a major road with no bicycle facility.
+  Lanes behind parked cars, posts or a low curb had 1.19 (0.46–3.10) one-way and 11.38 (1.40–92.57)
+  two-way, the last driven mainly by one Washington street. [verified] that the abstract says so; the
+  paper was not read. Source:
+  [Cicchino et al. 2020](../../catalog/cicchino-2020-protected-bike-lanes-three-cities.md).
+  So a light barrier on a street with many crossings did not show the benefit that separation is
+  supposed to bring. [inference] The interval for one-way lanes is wide enough to hide a halving or a
+  threefold rise. [inference]
+properties:
+  method: cross-sectional
+  effect_value: 1.19
+  effect_unit: adjusted odds ratio of a crash or fall, lightly separated one-way lane against a major road with no bicycle facility
+  conditions: |
+    Case-crossover study of emergency patients in Washington, New York and Portland, 2015–2017; falls
+    without a vehicle included. Read from the abstract only. [inference]
+  standing: inference
+links:
+  - target: ../mechanism/physical-separation-lowers-cyclist-injury.yml
+    relationship: contradicts
+    claim_tag: inference
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+    claim_tag: inference
+  - target: ../../catalog/cicchino-2020-protected-bike-lanes-three-cities.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
