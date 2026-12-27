@@ -1,0 +1,40 @@
+class: finding
+label: "Schleinitz 2016: pedelec riders averaged 17.4 km/h and bicycle riders 15.3 km/h, in Germany"
+description: |
+  Riders of [pedelecs](../vehicle-type/pedelec.yml) went about 2 km/h faster than riders of
+  [conventional bicycles](../vehicle-type/conventional-bicycle.yml) on everyday trips. [verified]
+  Source: [Schleinitz 2016](../../catalog/schleinitz-2016-cyclists-road-safety-thesis.md) Table 4.
+  Age moved speed more than the motor did: pedelec riders of 65 and over averaged 14.8 km/h, slower
+  than bicycle riders under 65. [verified] Source: Table 4 and p. 67.
+  The gain was larger uphill, 3.5 km/h, and near nothing on the pavement, 0.6 km/h. [inference]
+  Source: Tables 4 and 6. On cycle lanes and paths the means were 18.4 and 16.7 km/h. [verified]
+  Source: Table 6. So pedelecs add little to the mix of speeds a cycle path already carries.
+  [inference]
+properties:
+  method: naturalistic
+  effect_value: 2.1
+  effect_unit: km/h, mean trip speed on pedelecs less that on conventional bicycles
+  conditions: |
+    48 pedelec and 28 bicycle riders in and around Chemnitz, on their own bikes for four weeks in
+    2012; standstill removed. [verified] Different people rode each type. [verified]
+  standing: verified
+links:
+  - target: ../jurisdiction/germany.yml
+    relationship: observed-in
+    claim_tag: verified
+    source: schleinitz-2016-cyclists-road-safety-thesis
+  - target: ../performance-measure/operating-speed.yml
+    relationship: quantifies
+    claim_tag: inference
+  - target: ../vehicle-type/pedelec.yml
+    relationship: related-to
+    claim_tag: verified
+    source: schleinitz-2016-cyclists-road-safety-thesis
+  - target: ../vehicle-type/conventional-bicycle.yml
+    relationship: related-to
+    claim_tag: verified
+    source: schleinitz-2016-cyclists-road-safety-thesis
+  - target: ../../catalog/schleinitz-2016-cyclists-road-safety-thesis.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

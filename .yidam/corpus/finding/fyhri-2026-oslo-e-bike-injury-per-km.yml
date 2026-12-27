@@ -1,0 +1,36 @@
+class: finding
+label: "Fyhri 2026: 29% fewer treated injuries per kilometre on e-bikes than on bicycles, in Oslo"
+description: |
+  In Oslo in 2023, e-bike riders had 5.14 injuries treated at the emergency ward per million
+  kilometres, and riders of conventional bicycles 7.26. [verified] Source:
+  [Fyhri et al. 2026](../../catalog/fyhri-2026-oslo-e-bike-injury-risk.md) Table 1 and text.
+  The ratio is 0.71, with a 95% interval of about 0.59 to 0.85 once the travel survey's sampling is
+  roughly allowed for. [inference]
+  In January to March the order reversed: 2.4 times the bicycle rate, on 59 e-bike injuries.
+  [inference] Source: Table 1. Whether ice, trip purpose or thin data explains that is [open].
+  The rates are not adjusted for age, gender or route, so a safer mix of riders or streets could
+  account for part of the gap. [inference]
+properties:
+  method: cross-sectional
+  effect_value: 0.71
+  effect_unit: ratio of treated injuries per km, e-bike to conventional bicycle
+  conditions: |
+    1,585 riders of 13 and over treated in 2023; distances scaled up from 1,696 trips in the
+    2022–2023 travel survey. [verified]
+  standing: verified
+links:
+  - target: ../jurisdiction/norway.yml
+    relationship: observed-in
+    claim_tag: verified
+    source: fyhri-2026-oslo-e-bike-injury-risk
+  - target: ../road-user-type/e-bike-rider.yml
+    relationship: related-to
+    claim_tag: verified
+    source: fyhri-2026-oslo-e-bike-injury-risk
+  - target: schepers-2020-e-bike-crash-odds-older-women.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/fyhri-2026-oslo-e-bike-injury-risk.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

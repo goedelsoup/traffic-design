@@ -1,0 +1,41 @@
+class: finding
+label: "Schepers 2020: e-bikes raised the odds of a treated crash only for women over 60, in the Netherlands"
+description: |
+  For the same amount of riding, women over 60 on e-bikes had 1.80 times the odds of a crash needing
+  emergency treatment, against women over 60 on conventional bicycles (95% interval 1.25–2.58).
+  [verified] Source:
+  [Schepers et al. 2020](../../catalog/schepers-2020-e-bike-safety-health-condition.md) Table 2.
+  No such difference was found for men or for younger women. [verified] Source: §3.2.
+  Health did not explain the exception. [verified] Source: §3.2. Falls while getting on or off may be
+  part of it, since older women were more prone to them. [inference] Source: Abstract.
+  Once treated, women over 60 also had higher odds of a severe injury on an e-bike, 1.96
+  (1.17–3.31). [verified] Source: Table 3.
+properties:
+  method: cross-sectional
+  effect_value: 1.80
+  effect_unit: odds ratio of a treated crash, e-bike against conventional bicycle, women over 60
+  conditions: |
+    Case-control study: casualties at 13 Dutch emergency departments in 2016 against a panel with no
+    crash in the past year; adjusted for self-reported riding and health. [verified]
+  standing: verified
+links:
+  - target: ../jurisdiction/netherlands.yml
+    relationship: observed-in
+    claim_tag: verified
+    source: schepers-2020-e-bike-safety-health-condition
+  - target: ../road-user-type/e-bike-rider.yml
+    relationship: related-to
+    claim_tag: verified
+    source: schepers-2020-e-bike-safety-health-condition
+  - target: ../road-user-type/older-cyclist.yml
+    relationship: related-to
+    claim_tag: verified
+    source: schepers-2020-e-bike-safety-health-condition
+  - target: ../vehicle-type/pedelec.yml
+    relationship: related-to
+    claim_tag: verified
+    source: schepers-2020-e-bike-safety-health-condition
+  - target: ../../catalog/schepers-2020-e-bike-safety-health-condition.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

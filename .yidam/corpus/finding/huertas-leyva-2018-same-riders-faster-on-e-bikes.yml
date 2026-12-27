@@ -1,0 +1,35 @@
+class: finding
+label: "Huertas-Leyva 2018: the same six cyclists rode 3.7 km/h faster on e-bikes, in Gothenburg"
+description: |
+  Every one of six cyclists rode faster on a [pedelec](../vehicle-type/pedelec.yml) than on a
+  bicycle, by 1.5 to 5.0 km/h; the averages were 20.4 and 16.7 km/h. [verified] Source:
+  [Huertas-Leyva et al. 2018](../../catalog/huertas-leyva-2018-e-bike-kinematics-braking.md)
+  Table 3. The 95% interval for the mean gain is about 2.3 to 5.0 km/h. [inference]
+  Because the riders are the same people, the gain is not a difference between owners, as it could
+  be in the [German comparison](schleinitz-2016-pedelec-speed-gain.yml). [inference]
+  Of the hardest brakes, 37.3% were unplanned on the e-bike and 25.7% on the bicycle, an odds ratio
+  of 1.72 (1.04–2.85). [verified] Source: braking results table. That is a share of hard brakes, not
+  a rate per kilometre, and whether it means more crashes was not measured. [open]
+properties:
+  method: naturalistic
+  effect_value: 3.7
+  effect_unit: km/h, average speed on an e-bike less that on a bicycle, same riders
+  conditions: |
+    Six regular cyclists aged 28 to 50 in Gothenburg, two weeks on each bike, a year apart; the
+    volunteer list included traffic-safety researchers. [verified]
+  standing: verified
+links:
+  - target: ../performance-measure/operating-speed.yml
+    relationship: quantifies
+    claim_tag: inference
+  - target: ../vehicle-type/pedelec.yml
+    relationship: related-to
+    claim_tag: verified
+    source: huertas-leyva-2018-e-bike-kinematics-braking
+  - target: schleinitz-2016-pedelec-speed-gain.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/huertas-leyva-2018-e-bike-kinematics-braking.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

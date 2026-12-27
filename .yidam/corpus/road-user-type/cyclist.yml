@@ -23,9 +23,11 @@ description: |
   (standardised β −0.575; older riders slower). [verified] Source:
   [Schleinitz et al. 2017](../../catalog/schleinitz-2017-icsc.md) p. 2. That sample mixed 48
   pedelec riders with 28 conventional cyclists and had a mean age of about 53, and the paper
-  does not say whether stops count in the average. [verified] So the gap between 17 and about
-  11 km/h may reflect stops, age or the street network, and the two sources cannot say which.
-  [open]
+  does not say whether stops count in the average. [verified] The lead author's thesis
+  appears to cover the same riders. [inference] With standstill removed, it gives 15.3 km/h on
+  bicycles and 17.4 km/h on pedelecs. [verified] Source:
+  [Schleinitz 2016](../../catalog/schleinitz-2016-cyclists-road-safety-thesis.md) Table 4 and p. 57.
+  So much of the gap between 17 and about 11 km/h is probably time stopped. [inference]
   Commuters ride faster than either figure when nothing slows them. 57 commuters in Linköping
   and Wuppertal, about 75% men and all on non-electric bicycles, had a modelled baseline speed
   of about 6.1 m/s on flat, straight sections in low wind. The spread between riders was
@@ -39,7 +41,8 @@ description: |
   [e-bike rider](e-bike-rider.yml). 19 Norwegian e-bike commuters averaged 21.5 km/h on one
   ordinary ride. [verified] Source: [Riiser et al. 2026](../../catalog/riiser-2026.md)
   Table 1. That is a trip average on another network, so it does not measure how much the
-  motor adds. [inference]
+  motor adds. [inference] Studies that compare the two put it at about 2 to 4 km/h. [inference]
+  Source: [e-bike rider](e-bike-rider.yml).
 
   **Exposure moves with policy.** Under London's congestion charge, cyclist casualty crashes
   rose 13.3% in the first year. [verified] One study found more bicycle crashes but a lower
@@ -100,5 +103,7 @@ links:
     relationship: cites
   - target: ../context/defective-road-surface.yml
     relationship: related-to
+  - target: ../../catalog/schleinitz-2016-cyclists-road-safety-thesis.md
+    relationship: cites
   - target: ../road-user-type.ont.yml
     relationship: instance-of
