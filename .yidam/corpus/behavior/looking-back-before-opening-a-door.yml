@@ -7,6 +7,19 @@ description: |
   [door opening into a cyclist](../interaction/door-opening-into-cyclist.yml). [inference]
   No source read observes how often occupants look back, so the rate is [open].
 
+  **What drivers say.** In a 2019 survey for the German Road Safety Council, about 16% of
+  drivers said they rarely or never look over the shoulder for cyclists when getting out, and
+  7% that they rarely or never use the mirrors. [verified] Source:
+  [DVR / Forsa 2019](../../catalog/dvr-forsa-2019-door-opening-survey.md), as two press reports
+  give it. Neither report prints the sample or the questions. [verified] People tend to
+  over-report doing what they know the law asks, and 88% knew it did, so the share who do not
+  look is probably higher. [inference]
+
+  **What was looked for.** A search on 2026-12-27 found one study that films drivers before they
+  open the door, 17 of them in Taiwan. Its abstract gives no count of who looked. [verified]
+  Source: [Huang 2015](../../catalog/huang-2015-drivers-opening-car-doors.md), abstract only.
+  The publisher refused the full text, which is where a rate may be.
+
   **Which doors.** In Taipei in 2010–2015, national crash records were linked with emergency
   medical service records for 8,237 motorcyclists hurt in door crashes with four-door
   vehicles. 6,993 involved the driver's door, 1,038 the left back passenger door and 206 the
@@ -30,7 +43,13 @@ description: |
   "view the traffic behind". [verified] Source: Discussion. The authors report that Taiwan's
   driving test has assessed it since 2013, and fails candidates who do not use it since 2016.
   [verified] Source: Discussion. Whether the technique, or testing it, changes how often
-  people look back, or how many door crashes there are, is [open]. No evaluation is held.
+  people look back, or how many door crashes there are, is [open].
+  Two studies bear on it and neither settles it. One measured head rotation in a parked car, and
+  it could not be read: see
+  [Large et al. 2018](../../catalog/large-2018-validating-dutch-reach.md). The other is a German
+  trial of 180 drivers, registered in June 2026 with no results yet. It asks whether the reach
+  becomes a habit, by questionnaire alone, so it will not show whether people look. [verified]
+  Source: [OSF 8unsb](../../catalog/osf-8unsb-far-hand-door-opening-trial.md).
 
   **Reading the model.** The study's regression asks which door was involved, among door
   crashes. [verified] Source: Methods. So its associations, for example of illegal
@@ -56,6 +75,14 @@ links:
     relationship: related-to
     claim_tag: inference
   - target: ../../catalog/chen-2018-taipei-motorcycle-door-crashes.md
+    relationship: cites
+  - target: ../../catalog/dvr-forsa-2019-door-opening-survey.md
+    relationship: cites
+  - target: ../../catalog/huang-2015-drivers-opening-car-doors.md
+    relationship: cites
+  - target: ../../catalog/osf-8unsb-far-hand-door-opening-trial.md
+    relationship: cites
+  - target: ../../catalog/large-2018-validating-dutch-reach.md
     relationship: cites
   - target: ../behavior.ont.yml
     relationship: instance-of
