@@ -17,6 +17,11 @@ description: |
   §1.1. On Dutch bicycle paths its riders averaged 29.0 km/h, against 20.6 km/h for urban
   pedelec commuters in a study the authors cite. [verified] Source: Table 2, §4.3. So the two
   classes share a path but not a speed. [inference]
+  A pedelec is much closer to a bicycle. On German cycle lanes and paths pedelecs averaged
+  18.4 km/h, bicycles 16.7 and speed pedelecs 23.6. [verified] Source:
+  [Schleinitz 2016](../../catalog/schleinitz-2016-cyclists-road-safety-thesis.md) Table 6. From a
+  standstill, pedelecs gained speed no faster than bicycles. [verified] Source: p. 65. So a signal
+  timed for bicycles starting off should also serve pedelecs. [inference]
 properties: {}
 links:
   - target: ../road-user-type/e-bike-rider.yml
@@ -28,6 +33,20 @@ links:
     claim_tag: verified
     source: stelling-vlakveld-twisk-2021-speed-pedelec-naturalistic
   - target: ../../catalog/stelling-vlakveld-twisk-2021-speed-pedelec-naturalistic.md
+    relationship: cites
+  - target: ../finding/schleinitz-2016-pedelec-speed-gain.yml
+    relationship: related-to
+    claim_tag: verified
+    source: schleinitz-2016-cyclists-road-safety-thesis
+  - target: ../finding/huertas-leyva-2018-same-riders-faster-on-e-bikes.yml
+    relationship: related-to
+    claim_tag: verified
+    source: huertas-leyva-2018-e-bike-kinematics-braking
+  - target: ../finding/schepers-2020-e-bike-crash-odds-older-women.yml
+    relationship: related-to
+    claim_tag: verified
+    source: schepers-2020-e-bike-safety-health-condition
+  - target: ../../catalog/schleinitz-2016-cyclists-road-safety-thesis.md
     relationship: cites
   - target: ../vehicle-type.ont.yml
     relationship: instance-of

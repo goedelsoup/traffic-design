@@ -26,8 +26,12 @@ description: |
   The cyclist node's 17 km/h is a spot speed on level US paths, a different measure, so the
   gap between the two is not an effect of the motor. [inference] A German sample of 48
   pedelec and 28 conventional riders, mean age about 53, averaged 12.6 km/h or less over
-  whole trips. [verified] Source: see [cyclist](cyclist.yml). How much faster a pedelec is
-  than a bicycle for the same rider and route is [open] in the sources read.
+  whole trips. [verified] Source: see [cyclist](cyclist.yml). The motor adds about
+  2 to 4 km/h. [inference] Six Swedish cyclists who rode both averaged 20.4 km/h on the e-bike and
+  16.7 km/h on the bicycle. [verified] Source:
+  [the same-rider finding](../finding/huertas-leyva-2018-same-riders-faster-on-e-bikes.yml).
+  Among 76 Germans on their own bikes, pedelec riders averaged 17.4 km/h and bicycle riders 15.3.
+  [verified] Source: [the German finding](../finding/schleinitz-2016-pedelec-speed-gain.yml).
 
   **Injury.** In the German-speaking trauma registry, 2020–2023, 1,160 pedelec riders and
   8,010 conventional cyclists aged 16 and over were admitted with an injury of AIS 3 or more.
@@ -42,7 +46,21 @@ description: |
   The head-injury difference is not adjusted for age, and helmet use was not recorded.
   [verified] Source: Discussion. So whether the pedelec or the older rider explains it is
   [open]. A registry of admitted patients gives severity given a serious crash, not risk per
-  trip; the crash rate of pedelec riders is [open].
+  trip.
+
+  **Crash risk for the same riding.** For most riders an e-bike does not raise it. [inference] In a
+  Dutch case-control study the odds of a crash needing treatment differed only for women over 60, at
+  1.80 times those on a bicycle. [verified] Source:
+  [the Dutch finding](../finding/schepers-2020-e-bike-crash-odds-older-women.yml). In Oslo, treated
+  injuries per kilometre were 29% lower on e-bikes, without adjustment for who rode where.
+  [inference] Source: [the Oslo finding](../finding/fyhri-2026-oslo-e-bike-injury-per-km.yml).
+  Minor crashes may differ. Belgian and Dutch cyclists of 40 and over reported more of them on
+  electric cycles, with an odds ratio of 1.41 (1.01–1.97), but the study adjusted for days cycled and
+  not for distance. [verified] Source:
+  [de Geus et al. 2023](../../catalog/de-geus-2023-minor-cycle-crashes-electric.md) §3.5, §4.
+  Getting on or off accounted for 14.7% of the electric-cycle crashes and 6.3% of the others.
+  [verified] Source: §3.4. So for older riders, places to stop and remount matter as well as speed.
+  [inference]
   For design, the role combines a cyclist's exposure with a higher speed and, among the
   injured, an older rider. [inference] No source read measures pedelec crashes by speed.
   [open]
@@ -73,6 +91,24 @@ links:
   - target: ../../catalog/xu-2024-hangzhou-ebike-riding-practices.md
     relationship: cites
   - target: ../../catalog/stelling-vlakveld-twisk-2021-speed-pedelec-naturalistic.md
+    relationship: cites
+  - target: ../finding/schepers-2020-e-bike-crash-odds-older-women.yml
+    relationship: related-to
+    claim_tag: verified
+    source: schepers-2020-e-bike-safety-health-condition
+  - target: ../finding/fyhri-2026-oslo-e-bike-injury-per-km.yml
+    relationship: related-to
+    claim_tag: verified
+    source: fyhri-2026-oslo-e-bike-injury-risk
+  - target: ../finding/huertas-leyva-2018-same-riders-faster-on-e-bikes.yml
+    relationship: related-to
+    claim_tag: verified
+    source: huertas-leyva-2018-e-bike-kinematics-braking
+  - target: ../finding/schleinitz-2016-pedelec-speed-gain.yml
+    relationship: related-to
+    claim_tag: verified
+    source: schleinitz-2016-cyclists-road-safety-thesis
+  - target: ../../catalog/de-geus-2023-minor-cycle-crashes-electric.md
     relationship: cites
   - target: ../road-user-type.ont.yml
     relationship: instance-of
