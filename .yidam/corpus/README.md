@@ -43,7 +43,7 @@ Sorted by: kind, then alphabetically.
 | [pedestrian-gap-acceptance.yml](behavior/pedestrian-gap-acceptance.yml) | behavior | Pedestrian gap acceptance at an uncontrolled crossing | 10 | 10v / 6i / 0o | — | 65 |
 | [pedestrian-red-light-crossing.yml](behavior/pedestrian-red-light-crossing.yml) | behavior | Pedestrian crossing against the signal | 6 | 11v / 5i / 2o | 2v / 0i / 0o | 62 |
 | [pedestrian-scanning-before-crossing.yml](behavior/pedestrian-scanning-before-crossing.yml) | behavior | Pedestrian scanning before crossing (looking left and right) | 7 | 7v / 2i / 1o | — | 43 |
-| [speed-choice.yml](behavior/speed-choice.yml) | behavior | Driver speed choice | 24 | 32v / 20i / 6o | 1v / 2i / 0o | 202 |
+| [speed-choice.yml](behavior/speed-choice.yml) | behavior | Driver speed choice | 28 | 34v / 23i / 5o | 1v / 2i / 0o | 229 |
 | [stop-go-decision-at-yellow.yml](behavior/stop-go-decision-at-yellow.yml) | behavior | Stop-or-go decision at yellow onset | 3 | 0v / 2i / 0o | — | 16 |
 | [walking-direction-along-carriageway.yml](behavior/walking-direction-along-carriageway.yml) | behavior | Which way a pedestrian faces when walking along the carriageway | 13 | 18v / 19i / 1o | 1v / 3i / 0o | 114 |
 | [active-work-zone.yml](context/active-work-zone.yml) | context | Active road work zone | 9 | 17v / 11i / 2o | 2v / 0i / 0o | 97 |
@@ -227,6 +227,7 @@ Sorted by: kind, then alphabetically.
 | [two-lane-rural-road.yml](facility/two-lane-rural-road.yml) | facility | Two-lane rural road | 6 | 3v / 3i / 0o | 0v / 1i / 0o | 39 |
 | [uncontrolled-pedestrian-crossing.yml](facility/uncontrolled-pedestrian-crossing.yml) | facility | Uncontrolled pedestrian crossing | 12 | 5v / 5i / 0o | — | 59 |
 | [urban-footway.yml](facility/urban-footway.yml) | facility | Urban footway (sidewalk) | 10 | 12v / 9i / 2o | 1v / 0i / 0o | 79 |
+| [atkins-2018-20mph-fall-by-before-speed.yml](finding/atkins-2018-20mph-fall-by-before-speed.yml) | finding | Atkins 2018: 30 to 20 mph with signs only, 85th percentile −1.1 mph and median −0.7 mph on English residential roads | 6 | 4v / 2i / 0o | 3v / 1i / 0o | 42 |
 | [barbosa-1995-speed-between-measures.yml](finding/barbosa-1995-speed-between-measures.yml) | finding | Barbosa 1995 — speed between calming measures follows the crossing speed of the one before | 5 | 5v / 1i / 0o | 0v / 1i / 0o | 35 |
 | [basch-2023-bike-lane-obstruction.yml](finding/basch-2023-bike-lane-obstruction.yml) | finding | Basch et al. 2023 — when a parked vehicle or garbage blocked a Manhattan protected bike lane, 88% of riders went round it through the traffic lane | 3 | 6v / 3i / 0o | — | 34 |
 | [bhagavathula-2021-crosswalk-lighting-plateau.yml](finding/bhagavathula-2021-crosswalk-lighting-plateau.yml) | finding | Bhagavathula et al. 2021 — night detection of a crossing mannequin stops improving above about 10 lux vertical at midblock and 14 lux horizontal at intersections, and older drivers detect about 60 m closer | 4 | 8v / 10i / 0o | 0v / 1i / 0o | 59 |
