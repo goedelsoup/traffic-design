@@ -18,8 +18,7 @@ description: |
     cannot run through motor-vehicle conflicts alone. The track's surface and the absence of
     parked cars presumably share in it. [inference]
   The other cycle-track estimates Teschke et al. cite range from 0.72 in Montreal to 1.10
-  against expected injury rates in Copenhagen. [verified] Whether those differences come from
-  design, comparison or method is [open].
+  against expected injury rates in Copenhagen. [verified]
   The Montreal estimate, read directly, pools six two-way tracks against parallel streets with
   no facility: RR 0.72 (0.60–0.85) per cyclist counted. [verified] Source:
   [Lusk et al. 2011](../../catalog/lusk-2011.md); see the
@@ -33,8 +32,35 @@ description: |
   busy mixed-traffic links, and less by separating them on a street that stays busy. [inference]
   The Montreal tracks are two-way and lack parking setbacks at intersections, and the authors
   cite Dutch guidance that one-way tracks "are even safer". [verified] So they may test a weaker
-  form of separation than a one-way, curb-protected track. [inference] Whether that explains the
-  smaller effect is [open].
+  form of separation than a one-way, curb-protected track. [inference]
+  **Why the estimates differ.** Four things move the number, and each has been seen to do so.
+  [inference]
+  - *The barrier and what crosses it.* In three US cities, by the abstract, lanes behind tall barriers
+    or on another level had an OR of 0.10 against a major road. Lanes behind posts, parked cars or a
+    low curb had 1.19 one-way and 11.38 two-way, the last mainly one Washington street. [verified] that
+    the abstract says so. Source:
+    [Cicchino et al. 2020](../../catalog/cicchino-2020-protected-bike-lanes-three-cities.md); see
+    [the finding](../finding/cicchino-2020-protected-lane-odds-by-barrier.yml).
+  - *Whether new riders are counted.* On Toronto's tracks collisions doubled in number and fell 38%
+    per cyclist. [verified] that the abstract says so. Source:
+    [Ling et al. 2020](../../catalog/ling-2020-toronto-cycle-tracks-before-after.md); see
+    [the finding](../finding/ling-2020-toronto-cycle-track-collisions.yml).
+  - *What the track is compared with.* Flexible posts went with half the crashes of a painted lane,
+    a factor of 0.498. [verified] Source: [FHWA-HRT-23-025](../../catalog/fhwa-hrt-23-025.md) Table 2.
+    Teschke's 0.11 is against a street with parked cars and nothing for cyclists, and Montreal's 0.72
+    against a parallel street. [verified] Those are three different questions. [inference]
+  - *What counts as an injury.* The hospital studies take in falls with no vehicle, about half of
+    the total in the US one. [verified] Source: the institute's summary in the same catalog entry.
+    Ling counts only collisions with motor vehicles that police recorded. [verified] that the abstract
+    says so.
+  Whether two-way tracks are worse is not agreed. A review's abstract says that one-way tracks are
+  generally safer at intersections. [verified] that the abstract says so. Source:
+  [Thomas & DeRobertis 2013](../../catalog/thomas-derobertis-2013-urban-cycle-tracks-review.md). In
+  Barcelona one-way lanes had the slightly higher rate per kilometre ridden, 0.35 against 0.29, with
+  nothing adjusted for traffic. [verified] Source:
+  [Nello-Deakin 2025](../../catalog/nello-deakin-2025-barcelona-two-way-bike-lanes.md) Table 3. Which
+  is right is [open]. So is how much of the gap between 0.11 and 1.19 each of the four accounts for:
+  no study read changes one and holds the others. [open]
   A Manhattan study adds nothing either way. Among 839 cyclists struck by motor vehicles and
   treated at one trauma centre, the change in monthly injuries after physically protected
   paths opened had an IDR of 0.22 with a 95% CI of 0.01–492. [verified] Among those injured,
@@ -44,7 +70,9 @@ description: |
   Table 3. An interval that wide cannot confirm or refute the Toronto–Vancouver estimate.
   [inference] The painted lanes in the same study fared no better; see the
   [painted cycle lane](../design-element/painted-cycle-lane.yml).
-  Separation at intersections, where the track meets turning traffic, is not covered here.
+  Separation at intersections, where the track meets turning traffic, is mostly not covered here,
+  though three quarters of the collisions on Toronto's tracks were there. [verified] that Ling's
+  abstract says so.
   Teschke et al. found no significant effect of being at an intersection (OR 0.96). [verified]
 properties:
   pathway: |
@@ -60,6 +88,16 @@ links:
   - target: ../../catalog/lusk-2011.md
     relationship: cites
   - target: ../../catalog/wall-2016-bellevue-bicycle-route-injury-severity.md
+    relationship: cites
+  - target: ../../catalog/cicchino-2020-protected-bike-lanes-three-cities.md
+    relationship: cites
+  - target: ../../catalog/ling-2020-toronto-cycle-tracks-before-after.md
+    relationship: cites
+  - target: ../../catalog/fhwa-hrt-23-025.md
+    relationship: cites
+  - target: ../../catalog/thomas-derobertis-2013-urban-cycle-tracks-review.md
+    relationship: cites
+  - target: ../../catalog/nello-deakin-2025-barcelona-two-way-bike-lanes.md
     relationship: cites
   - target: ../design-element/painted-cycle-lane.yml
     relationship: related-to
