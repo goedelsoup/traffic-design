@@ -37,7 +37,7 @@ Sorted by: kind, then alphabetically.
 | [e-bike-red-light-running.yml](behavior/e-bike-red-light-running.yml) | behavior | E-bike rider running a red light | 7 | 17v / 15i / 7o | 1v / 2i / 0o | 97 |
 | [footway-cycling.yml](behavior/footway-cycling.yml) | behavior | Cycling on the footway | 9 | 17v / 8i / 3o | — | 68 |
 | [gap-acceptance.yml](behavior/gap-acceptance.yml) | behavior | Gap acceptance at a yield-controlled entry | 8 | 13v / 7i / 1o | 1v / 0i / 0o | 72 |
-| [looking-back-before-opening-a-door.yml](behavior/looking-back-before-opening-a-door.yml) | behavior | Looking back before opening a vehicle door | 7 | 8v / 7i / 2o | 1v / 4i / 0o | 61 |
+| [looking-back-before-opening-a-door.yml](behavior/looking-back-before-opening-a-door.yml) | behavior | Looking back before opening a vehicle door | 11 | 12v / 8i / 2o | 1v / 4i / 0o | 88 |
 | [micromobility-route-choice.yml](behavior/micromobility-route-choice.yml) | behavior | Micromobility route choice | 4 | 6v / 3i / 1o | 0v / 1i / 0o | 34 |
 | [passing-clearance-choice.yml](behavior/passing-clearance-choice.yml) | behavior | Passing-clearance choice | 5 | 4v / 2i / 1o | — | 30 |
 | [pedestrian-gap-acceptance.yml](behavior/pedestrian-gap-acceptance.yml) | behavior | Pedestrian gap acceptance at an uncontrolled crossing | 10 | 10v / 6i / 0o | — | 65 |

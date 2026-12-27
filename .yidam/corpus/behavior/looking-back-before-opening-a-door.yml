@@ -45,9 +45,8 @@ description: |
   [verified] Source: Discussion. Whether the technique, or testing it, changes how often
   people look back, or how many door crashes there are, is [open].
   Two studies bear on it and neither settles it. One measured head rotation in a parked car, and
-  it could not be read: see
-  [Large et al. 2018](../../catalog/large-2018-validating-dutch-reach.md). The other is a German
-  trial of 180 drivers, registered in June 2026 with no results yet. It asks whether the reach
+  it could not be read, so nothing here rests on it: Large and others 2018, "Validating 'Dutch
+  Reach'", registered in the catalog as not obtained. The other is a German trial of 180 drivers, registered in June 2026 with no results yet. It asks whether the reach
   becomes a habit, by questionnaire alone, so it will not show whether people look. [verified]
   Source: [OSF 8unsb](../../catalog/osf-8unsb-far-hand-door-opening-trial.md).
 
@@ -81,8 +80,6 @@ links:
   - target: ../../catalog/huang-2015-drivers-opening-car-doors.md
     relationship: cites
   - target: ../../catalog/osf-8unsb-far-hand-door-opening-trial.md
-    relationship: cites
-  - target: ../../catalog/large-2018-validating-dutch-reach.md
     relationship: cites
   - target: ../behavior.ont.yml
     relationship: instance-of
