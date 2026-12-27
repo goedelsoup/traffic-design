@@ -1,0 +1,18 @@
+id: unattended-2026-12-27-ended
+summary: The mandate for unattended rounds has ended, and phases need the elector's word to land again.
+supersedes: unattended-2026-12-27
+context: |
+  The mandate of 27 December 2026 allowed 12 rounds, until 3 January 2027. All 12 landed the same day,
+  from 3d9e9fda to c195376c, and the cap stopped the run. It left no phase open and proposed no decision.
+  The run took up all 12 claims it was given by name. It narrowed most of them and fully settled few, and
+  the corpus still lists 375 open questions. The other open claims in mechanism and behavior nodes were
+  not started.
+decision: |
+  The mandate ends now and not on 3 January 2027. No round may land on its authority.
+  What landed under it stands as any other phase does, and can be revised in the same way.
+  The limits it set on rounds end with it, so models, the engine pack and raw data may be worked on again.
+rationale: |
+  The rounds it allowed are used up. The pilot next needs phases worked in the usual way, and a mandate
+  still in force would blur which phases were which.
+  The evidence of the 12 rounds has not been audited yet. A blind sample is to be checked after the
+  next ten phases, and this record does not vouch for it.
