@@ -1,0 +1,28 @@
+class: finding
+label: "Ling 2020: after Toronto's cycle tracks opened, collisions doubled in number and fell 38% per cyclist"
+description: |
+  On Toronto streets given cycle tracks, police-reported collisions between cyclists and motor
+  vehicles rose to 2.06 times the earlier rate (1.51–2.81). Per cyclist-month they fell to 0.62 of it
+  (0.44–0.89). [verified] that the abstract says so; the paper was not read. Source:
+  [Ling et al. 2020](../../catalog/ling-2020-toronto-cycle-tracks-before-after.md).
+  The same tracks therefore look twice as dangerous or a third safer, depending on whether the riders
+  they drew are counted. [inference]
+properties:
+  method: before-after
+  effect_value: 0.62
+  effect_unit: ratio of police-reported cyclist-motor vehicle collisions per cyclist-month, after against before
+  conditions: |
+    Toronto, two years before and two years after each track opened, collisions mapped from 2000 to
+    2016. Read from the abstract only. [inference]
+  standing: inference
+links:
+  - target: ../mechanism/physical-separation-lowers-cyclist-injury.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../jurisdiction/canada.yml
+    relationship: observed-in
+    claim_tag: inference
+  - target: ../../catalog/ling-2020-toronto-cycle-tracks-before-after.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
