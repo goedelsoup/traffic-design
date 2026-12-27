@@ -38,7 +38,7 @@ Sorted by: kind, then alphabetically.
 | [footway-cycling.yml](behavior/footway-cycling.yml) | behavior | Cycling on the footway | 16 | 25v / 11i / 3o | — | 113 |
 | [gap-acceptance.yml](behavior/gap-acceptance.yml) | behavior | Gap acceptance at a yield-controlled entry | 8 | 13v / 7i / 1o | 1v / 0i / 0o | 72 |
 | [looking-back-before-opening-a-door.yml](behavior/looking-back-before-opening-a-door.yml) | behavior | Looking back before opening a vehicle door | 10 | 12v / 8i / 2o | 1v / 4i / 0o | 85 |
-| [micromobility-route-choice.yml](behavior/micromobility-route-choice.yml) | behavior | Micromobility route choice | 4 | 6v / 3i / 1o | 0v / 1i / 0o | 34 |
+| [micromobility-route-choice.yml](behavior/micromobility-route-choice.yml) | behavior | Micromobility route choice | 7 | 13v / 4i / 3o | 0v / 1i / 0o | 59 |
 | [passing-clearance-choice.yml](behavior/passing-clearance-choice.yml) | behavior | Passing-clearance choice | 5 | 4v / 2i / 1o | — | 30 |
 | [pedestrian-gap-acceptance.yml](behavior/pedestrian-gap-acceptance.yml) | behavior | Pedestrian gap acceptance at an uncontrolled crossing | 10 | 10v / 6i / 0o | — | 65 |
 | [pedestrian-red-light-crossing.yml](behavior/pedestrian-red-light-crossing.yml) | behavior | Pedestrian crossing against the signal | 11 | 16v / 11i / 3o | 2v / 0i / 0o | 100 |
@@ -237,6 +237,7 @@ Sorted by: kind, then alphabetically.
 | [bottleneck-flow-motivation.yml](finding/bottleneck-flow-motivation.yml) | finding | A doorway's specific flow rises with how pressed and how densely packed the crowd arrives | 9 | 15v / 5i / 0o | — | 74 |
 | [bottleneck-flow-wide-exits.yml](finding/bottleneck-flow-wide-exits.yml) | finding | Specific flow holds across widths up to 5 m within an experiment, at a level that differs between experiments | 8 | 15v / 6i / 1o | — | 77 |
 | [bottleneck-specific-flow-experiments.yml](finding/bottleneck-specific-flow-experiments.yml) | finding | Seyfried et al. — bottleneck flow grows linearly with width | 7 | 16v / 5i / 0o | — | 64 |
+| [broach-2011-portland-value-of-avoiding-traffic.yml](finding/broach-2011-portland-value-of-avoiding-traffic.yml) | finding | Broach 2011: Portland cyclists would more than double a trip to avoid a street of 20,000–30,000 vehicles a day with no bike lane | 5 | 4v / 1i / 0o | 0v / 1i / 0o | 30 |
 | [cicchino-2020-protected-lane-odds-by-barrier.yml](finding/cicchino-2020-protected-lane-odds-by-barrier.yml) | finding | Cicchino 2020: heavily separated bike lanes a tenth of a major road's odds of injury, lightly separated one-way lanes no lower | 4 | 1v / 3i / 0o | 0v / 2i / 0o | 31 |
 | [dft-2024-free-flow-speed-limit-exceedance.yml](finding/dft-2024-free-flow-speed-limit-exceedance.yml) | finding | DfT 2024: share of cars over the limit at free-flow sites, 76% at 20 mph and 43% at 30 mph | 6 | 5v / 4i / 0o | 0v / 3i / 0o | 47 |
 | [elvik-bjornskau-2017-sin-meta-analysis.yml](finding/elvik-bjornskau-2017-sin-meta-analysis.yml) | finding | Elvik & Bjørnskau 2017 — accidents rise with about the square root of walking and cycling volume | 4 | 10v / 3i / 0o | 0v / 2i / 0o | 45 |
@@ -299,6 +300,7 @@ Sorted by: kind, then alphabetically.
 | [pgv-alrutz-2021-berlin-footway-riding.yml](finding/pgv-alrutz-2021-berlin-footway-riding.yml) | finding | PGV-Alrutz 2021 — footway riding fell when two Berlin advisory lanes became protected lanes, and as much where lanes were only coated green | 6 | 6v / 2i / 0o | 0v / 3i / 0o | 39 |
 | [pouw-2024-stair-free-stream-speed.yml](finding/pouw-2024-stair-free-stream-speed.yml) | finding | Pouw et al. — free-stream stair descent at 0.73 m/s mean, 0.58 mode | 5 | 5v / 3i / 0o | 0v / 1i / 0o | 36 |
 | [pouw-2024-stair-speed-density.yml](finding/pouw-2024-stair-speed-density.yml) | finding | Pouw et al. — on a stair, the walker ahead slows people and the walker beside does not | 6 | 7v / 2i / 0o | — | 39 |
+| [prato-2018-copenhagen-value-of-separation.yml](finding/prato-2018-copenhagen-value-of-separation.yml) | finding | Prato 2018: in Copenhagen a cycle lane or path beside the road makes a route feel 20–25% shorter to cyclists | 4 | 5v / 2i / 0o | 0v / 1i / 0o | 29 |
 | [retting-2002-change-interval-retiming.yml](finding/retting-2002-change-interval-retiming.yml) | finding | Retting, Chapline and Williams 2002 — re-timing yellow and all-red to ITE cut injury crashes 12% and pedestrian/bicyclist crashes 37% | 5 | 3v / 4i / 1o | 0v / 1i / 0o | 47 |
 | [retting-2008-longer-yellow-red-light-running.yml](finding/retting-2008-longer-yellow-red-light-running.yml) | finding | Retting, Ferguson and Farmer 2008 — a yellow about 1 s longer cut the odds of red light running by 36% | 4 | 3v / 1i / 0o | — | 30 |
 | [roudsari-2004-ltv-pedestrian-mortality.yml](finding/roudsari-2004-ltv-pedestrian-mortality.yml) | finding | Roudsari et al. 2004 — light trucks kill struck pedestrians at about 3.4 times the rate of cars | 4 | 3v / 1i / 0o | — | 30 |
@@ -462,7 +464,7 @@ Sorted by: kind, then alphabetically.
 | [roundabout-conflict-point-reduction.yml](mechanism/roundabout-conflict-point-reduction.yml) | mechanism | The central island removes high-speed-difference conflicts | 4 | 5v / 3i / 0o | — | 32 |
 | [roundabout-geometric-speed-control.yml](mechanism/roundabout-geometric-speed-control.yml) | mechanism | Entry geometry holds roundabout speeds down | 5 | 6v / 4i / 0o | — | 46 |
 | [safety-in-numbers.yml](mechanism/safety-in-numbers.yml) | mechanism | Safety in numbers — more walking and cycling, lower risk per walker or cyclist | 14 | 34v / 22i / 7o | 0v / 1i / 0o | 167 |
-| [separated-network-draws-micromobility-routes.yml](mechanism/separated-network-draws-micromobility-routes.yml) | mechanism | Separated bicycle infrastructure draws micromobility riders onto longer routes | 5 | 4v / 5i / 0o | — | 39 |
+| [separated-network-draws-micromobility-routes.yml](mechanism/separated-network-draws-micromobility-routes.yml) | mechanism | Separated bicycle infrastructure draws micromobility riders onto longer routes | 7 | 6v / 6i / 0o | — | 50 |
 | [single-vehicle-wave-damping.yml](mechanism/single-vehicle-wave-damping.yml) | mechanism | One vehicle holding a steady speed damps stop-and-go waves behind it | 7 | 8v / 2i / 1o | — | 52 |
 | [speed-recovery-between-devices.yml](mechanism/speed-recovery-between-devices.yml) | mechanism | Speed recovery between calming devices | 9 | 5v / 5i / 0o | — | 58 |
 | [yellow-interval-dilemma-zone.yml](mechanism/yellow-interval-dilemma-zone.yml) | mechanism | Yellow interval creates a dilemma zone | 10 | 8v / 3i / 2o | — | 62 |

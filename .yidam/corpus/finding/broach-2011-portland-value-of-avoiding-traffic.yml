@@ -1,0 +1,30 @@
+class: finding
+label: "Broach 2011: Portland cyclists would more than double a trip to avoid a street of 20,000–30,000 vehicles a day with no bike lane"
+description: |
+  Riding wholly on streets with 20,000 to 30,000 vehicles a day and no bike lane was worth 137% more
+  distance on non-commute trips and 140% more on commutes. At 10,000 to 20,000 it was worth 22% and
+  37%. An off-street path was worth 26% and 16% less distance. [verified] Source:
+  [Broach et al. 2011](../../catalog/broach-2011-portland-bicycle-route-choice.md) Table 3.
+  A bike lane cancelled the effect of the traffic beside it and added nothing more. [verified] So
+  what riders paid for was mostly being clear of heavy traffic, and little for the facility itself.
+  [inference]
+properties:
+  method: cross-sectional
+  effect_value: 137.3
+  effect_unit: per cent of trip distance equal in value to avoiding streets of 20,000–30,000 vehicles a day without a bike lane, non-commute trips
+  conditions: |
+    1,449 trips by 154 mostly regular cyclists in Portland, Oregon, 2007. [verified] No on-street
+    cycle tracks in the model. [verified]
+  standing: verified
+links:
+  - target: ../mechanism/separated-network-draws-micromobility-routes.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../behavior/micromobility-route-choice.yml
+    relationship: related-to
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/broach-2011-portland-bicycle-route-choice.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

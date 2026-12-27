@@ -18,8 +18,27 @@ description: |
   The authors read the preference as riders avoiding "potentially dangerous interactions with
   motorised traffic". [verified] The models contain no motor-traffic volume, so that reading
   is not tested in this study. [inference] The authors say the results are "consistent with
-  cycling-focused studies", which were not read here. [verified] Whether cyclists weight
-  separation as heavily is [open].
+  cycling-focused studies". [verified]
+  **Cyclists** put a smaller figure on the facility itself. In Copenhagen a lane or path beside the
+  road made a route feel 20 to 25% shorter. [verified] Source:
+  [Prato et al. 2018](../../catalog/prato-2018-copenhagen-cyclist-route-choice.md) Table 3; see
+  [the finding](../finding/prato-2018-copenhagen-value-of-separation.yml). In Tel Aviv a kilometre
+  of bike path was worth 0.26 to 0.28 km. [verified] Source:
+  [Ghanayim & Bekhor 2018](../../catalog/ghanayim-bekhor-2018-tel-aviv-bicycle-route-choice.md)
+  Table 5. In Portland an off-street path was worth 16% of the distance on commutes and 26% on
+  other trips. [verified] Source:
+  [Broach et al. 2011](../../catalog/broach-2011-portland-bicycle-route-choice.md) Table 3. All are
+  below the lowest e-scooter figure of 51%. [inference] The cities and models differ, and no study
+  read fits both kinds of rider on one network, so whether the riders themselves differ is [open].
+  **Traffic** can weigh far more than the facility. Portland cyclists valued avoiding a street of
+  20,000 to 30,000 vehicles a day with no bike lane at 137 to 140% of trip distance, and a bike lane
+  there cancelled the penalty. [verified] Source: the same Table 3 and p. 10; see
+  [the finding](../finding/broach-2011-portland-value-of-avoiding-traffic.yml). In Copenhagen traffic
+  volume had no significant effect, though roads with more lanes felt longer. [verified] The authors
+  suggest that lanes and paths are mainly where volumes are high. [verified] Which holds elsewhere
+  is [open].
+  Whether a kerb or barrier is worth more to cyclists than paint is also [open]: Copenhagen found no
+  significant difference, and Portland had no on-street cycle track to test. [verified]
 properties:
   behavior_kind: route-choice
 links:
@@ -29,6 +48,12 @@ links:
     relationship: exhibited-by
     claim_tag: inference
   - target: ../../catalog/schumann-2025.md
+    relationship: cites
+  - target: ../../catalog/prato-2018-copenhagen-cyclist-route-choice.md
+    relationship: cites
+  - target: ../../catalog/ghanayim-bekhor-2018-tel-aviv-bicycle-route-choice.md
+    relationship: cites
+  - target: ../../catalog/broach-2011-portland-bicycle-route-choice.md
     relationship: cites
   - target: ../behavior.ont.yml
     relationship: instance-of
