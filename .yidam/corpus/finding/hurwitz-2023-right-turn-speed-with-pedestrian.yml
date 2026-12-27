@@ -1,0 +1,33 @@
+class: finding
+label: "Hurwitz 2023: a pedestrian on the crosswalk took 5.4 mph off right-turn speed in a simulator, more than any change of corner radius"
+description: |
+  In a driving simulator, a crossing pedestrian lowered average right-turn speed by 5.398 mph. A
+  45 ft corner was 1.492 mph faster than a 15 ft one, and a 30 ft corner no different from it. The
+  effect of radius did not change significantly when the pedestrian was there. [verified] Source:
+  [Oregon SPR 840](../../catalog/odot-spr-840-crosswalk-placement.md) Table 4.11.
+  At one real corner mean speed at the stop line was about 15 mph with no pedestrian and 7 mph with
+  one. [verified] In near-conflicts at eight real crosswalks turning vehicles averaged 5.5 to
+  11.0 mph, with no visible trend by radius and too few cases to look for one. [verified] Source:
+  the same report, p. 69 and Table 3.5.
+properties:
+  method: controlled-experiment
+  effect_value: -5.4
+  effect_unit: mph change in average right-turn speed with a pedestrian crossing, against none
+  conditions: |
+    Simulator at Oregon State University, radii of 15, 30 and 45 ft, green signal; speed tables rest on
+    39 drivers. [verified] Drivers who stopped or waited are part of the average with a pedestrian.
+    [inference] Without a pedestrian the simulator ran 3.60 mph faster than the matched street.
+    [verified]
+  standing: verified
+links:
+  - target: ../mechanism/corner-radius-turning-speed.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../performance-measure/operating-speed.yml
+    relationship: quantifies
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/odot-spr-840-crosswalk-placement.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

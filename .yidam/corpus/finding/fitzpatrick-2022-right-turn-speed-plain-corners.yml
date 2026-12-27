@@ -1,0 +1,33 @@
+class: finding
+label: "Fitzpatrick 2022: at signal corners without islands, median right-turn speed rises from 13.1 mph at 15 ft radius to 16.8 mph at 70 ft"
+description: |
+  Across 4,349 right turns on green or yellow at 32 Texas corners, corner radius was the only site
+  feature left in the speed model. The predicted median rises from 13.1 mph at a 15 ft radius to
+  16.8 mph at 70 ft, and the 85th percentile from 16.0 to 20.4 mph. [verified] Source:
+  [FHWA-HRT-21-105](../../catalog/fhwa-hrt-21-105.md) and its TechBrief.
+  Drivers going straight ahead of the turner, the signal colour, the gap ahead and the vehicle type
+  also mattered. [verified]
+  The rise is shallow: 28% more speed for 4.7 times the radius (16.8/13.1 = 1.28; 70/15 = 4.67). If
+  drivers held one lateral acceleration on a path as tight as the kerb, speed would rise with the
+  square root of radius, by 116% (√4.67 = 2.16). [inference]
+properties:
+  method: cross-sectional
+  effect_value: 3.7
+  effect_unit: mph rise in predicted median right-turn speed from a 15 ft to a 70 ft corner radius
+  conditions: |
+    Signalized corners in Dallas and Bryan/College Station without corner islands; 12 with a shared
+    lane and 20 with an exclusive one; vehicles not in the starting queue. [verified] Pedestrians are not
+    mentioned in the speed data. [verified]
+  standing: verified
+links:
+  - target: ../mechanism/corner-radius-turning-speed.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../performance-measure/operating-speed.yml
+    relationship: quantifies
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/fhwa-hrt-21-105.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

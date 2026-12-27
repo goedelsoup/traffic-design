@@ -9,9 +9,22 @@ description: |
   speeds at the sites checked. The TTI authors nonetheless advise against curve formulas for
   right turns, so how far the turn is governed by lateral acceleration, rather than by the
   driver's reading of the corner, is [open].
-  The evidence read covers exclusive right-turn lanes, almost always with no pedestrian
-  present. Turning speed at simple kerb returns, and in the presence of a pedestrian, is
-  [open].
+  **At plain corners** the rise is there and is smaller. Across 32 Texas signal corners without
+  islands, 12 of them on shared lanes, the predicted median went from 13.1 mph at a 15 ft radius to
+  16.8 mph at 70 ft. [verified] Source: [FHWA-HRT-21-105](../../catalog/fhwa-hrt-21-105.md); see
+  [the finding](../finding/fitzpatrick-2022-right-turn-speed-plain-corners.yml). That is about
+  0.07 mph per ft (3.7/55). [inference] Drivers beat the curve formula on corners up to 45 ft and
+  fell slightly short of it beyond. [verified] So speed climbs more slowly than the formula says.
+  A path wider than the kerb would explain that as well as a driver's reading of the corner
+  would, so it does not settle which governs. [inference]
+  **With a pedestrian crossing,** the pedestrian matters more than the corner. In a driving
+  simulator a pedestrian took 5.4 mph off average right-turn speed, and going from a 45 to a 15 ft
+  radius took off 1.5. [verified] Source:
+  [Oregon SPR 840](../../catalog/odot-spr-840-crosswalk-placement.md) Table 4.11; see
+  [the finding](../finding/hurwitz-2023-right-turn-speed-with-pedestrian.yml). At one real corner
+  mean stop-line speed fell from about 15 to 7 mph. [verified] Source: the same report, p. 69. Those
+  are averages that take in drivers who stopped. [inference] How fast drivers who do not yield take
+  the corner, and whether a tighter radius slows them on a real street, is [open].
   Fatality risk for a struck pedestrian rises steeply with impact speed. [verified] Source:
   [Tefft 2011](../../catalog/tefft-2011.md). A few mph of turning speed sits low on that
   curve, where absolute risk is small. The corner radius therefore matters more for how often
@@ -37,6 +50,10 @@ links:
   - target: ../../catalog/nchrp-672.md
     relationship: cites
   - target: ../../catalog/tefft-2011.md
+    relationship: cites
+  - target: ../../catalog/fhwa-hrt-21-105.md
+    relationship: cites
+  - target: ../../catalog/odot-spr-840-crosswalk-placement.md
     relationship: cites
   - target: ../mechanism.ont.yml
     relationship: instance-of
