@@ -1,0 +1,32 @@
+class: finding
+label: Kaya 2019 — in 26% of 442 turns at Toronto intersections the driver never looked at a place a cyclist or pedestrian could come from
+description: |
+  26 drivers wearing an eye tracker made 18 turns each. In 186 of 442 turns (42%) they looked too
+  seldom, too late or not at all at a place that mattered, and in 117 not at all. [verified]
+  Source: [Kaya 2019](../../catalog/kaya-2019-visual-attention-failures-toronto.md) Table 12. 117 of
+  442 is 26%. [inference] Most failures were about cyclists: no look in the right mirror or over
+  the shoulder. [verified] A right turn from a stop sign past parked cars had the most, 15 of 25.
+  [verified] Left turns from a turn lane at two signals had one each. [verified]
+  The drivers who also cycle had 44 of the 117 and the others 73, with 13 drivers in each group.
+  [verified]
+properties:
+  method: naturalistic
+  effect_value: 26
+  effect_unit: percent of turns in which the driver never looked at an area that mattered
+  conditions: |
+    Downtown Toronto, two set routes in an instrumented car, drivers aged 35–54. Half the turns
+    were chosen as higher risk. [verified] The drivers knew they were being recorded. [inference]
+  standing: verified
+links:
+  - target: ../behavior/driver-scanning-at-intersections.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../interaction/turning-vehicle-pedestrian-conflict.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../jurisdiction/canada.yml
+    relationship: observed-in
+  - target: ../../catalog/kaya-2019-visual-attention-failures-toronto.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
