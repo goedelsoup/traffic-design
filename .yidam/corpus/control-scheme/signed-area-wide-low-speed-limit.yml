@@ -19,11 +19,8 @@ description: |
   [inference] After the change the mean was 22.29 mph on streets limited to 20 mph.
   [verified] So the sign shifts speed choice without bringing the typical street to the
   limit. [inference]
-  There were no comparison streets, and the authors say they cannot rule out a secular trend.
-  [verified] Source: §4. The speed-bin table counts street quarter-hour averages rather than
-  vehicles, so how many drivers exceed the limit is not shown. [inference] Whether the effect
-  grows past one year there, and how it compares with a physical zone on the same streets, is
-  [open].
+  That paper had no comparison streets, and its authors say they cannot rule out a secular trend.
+  [verified] Source: §4. How the limit compares with a physical zone on the same streets is [open].
   The scheme can also be set nationally rather than city by city. From 17 September 2023,
   Wales cut the general limit on lit restricted roads from 30 to 20 mph.
   [verified] Source: [WSI 2022/800](../../catalog/wsi-2022-800-restricted-roads-20mph-wales.md),
@@ -32,9 +29,8 @@ description: |
   pedestrian casualties on 30 mph roads went from 440 in 2022 to 62 in 2024. All Welsh
   pedestrian casualties went from 570 to 470. [verified] Source:
   [STATS19, Wales and England](../../catalog/dft-stats19-2021-2025-wales-england-casualties.md).
-  Against England over the same years, that is a fall of about a fifth. [inference] Unlike
-  Edinburgh, there is a comparison region, but no speed or exposure data have been read for
-  it. [inference]
+  Against England over the same years, that is a fall of about a fifth. [inference] No
+  speed or exposure data have been read for England. [inference]
   Welsh speeds were measured on the Welsh side only. On 38 monitored main through roads, the
   weighted mean fell from 28.5 mph in summer 2023 to 25.1 mph in summer 2024 and 25.2 mph in
   summer 2025. [verified] Source:
@@ -48,8 +44,16 @@ description: |
   October against English roads and both countries' faster roads, Welsh casualties on 20 and
   30 mph roads were 0.78 of the before level in the first year and 0.76 in the second.
   [verified] Source: STATS19 Wales–England entry, "By speed limit, years from October". The two
-  years' intervals overlap almost entirely. [inference] For Edinburgh the question is still
-  [open].
+  years' intervals overlap almost entirely. [inference]
+  In Edinburgh speeds kept falling, but on streets whose limit had not changed as well. [verified]
+  Streets cut to 20 mph had slowed 1.08 mph by 2019 and 1.85 by 2021; streets kept at 30 mph had
+  slowed 0.49 and then 2.32. [inference] Source:
+  [the council's speeds](../finding/edinburgh-2022-30mph-streets-slowed-as-much.yml). Whether the
+  limit slowed the whole city, or something else did, is [open].
+  **Casualties in Edinburgh.** They fell faster than elsewhere, by 8% against the rest of Scotland
+  and 23% against hand-matched zones. [inference] The fall was no larger on streets that changed
+  than on streets already at 20 mph, and larger than the drop in speed predicts. [verified]
+  Source: [the casualty finding](../finding/kokka-2024-edinburgh-casualties-after-20mph.yml).
   **Against a zone.** The nearest comparison held is London's 20 mph zones. [inference] Mead reports
   Grundy et al. 2009 (not read), who modelled 1986–2006 police records street by street. [verified]
   Pedestrian injuries fell 32.4% (95% CI 27.1–37.7%) on roads that became zones, and those
@@ -64,13 +68,16 @@ description: |
   [inference] The two differ in streets, decades and design. [inference] Grundy's comparison was
   London's streets without zones, not signed-only streets. [verified] So which form does more
   on the same streets is narrowed but still [open].
-  **How many keep to it.** Neither Edinburgh's nor Wales's figures count drivers over the limit.
-  DfT's free-flow sites do. In England in 2024, 76% of cars exceeded 20 mph on 20 mph through
+  **How many keep to it.** Most drivers do not. [inference] On Edinburgh's 66 streets, vehicles over
+  20 mph went from 74.9% to 67.2% a year after, and those over 30 mph from 17.6% to 10.5%.
+  [verified] Source:
+  [the 2019 evaluation](../../catalog/edinburgh-council-2019-20mph-evaluation.md) Table 5. So
+  driving over 30 mph fell by two fifths and driving over the limit by a tenth. [verified] In England in 2024, 76% of cars exceeded 20 mph on 20 mph through
   routes with no calming, and 10% exceeded it by more than 10 mph. On 30 mph roads the share
   was 43%. [verified] Source: [the DfT finding](../finding/dft-2024-free-flow-speed-limit-exceedance.yml).
-  Those sites are few and unrepresentative of residential 20 mph streets. [verified] So a signed
-  limit on a through route is exceeded by most drivers, and the share on the scheme's side
-  streets is still [open].
+  Those sites are few and unrepresentative of residential 20 mph streets. [verified] The Edinburgh
+  streets include residential ones, but the share is not given for them alone, so for side
+  streets it is still [open].
 properties:
   control_type: speed-limit
   right_of_way: |
@@ -92,6 +99,16 @@ links:
   - target: ../finding/dft-2024-free-flow-speed-limit-exceedance.yml
     relationship: related-to
     claim_tag: inference
+  - target: ../finding/edinburgh-2022-30mph-streets-slowed-as-much.yml
+    relationship: related-to
+    claim_tag: verified
+    source: edinburgh-council-2022-20mph-three-year-evaluation
+  - target: ../finding/kokka-2024-edinburgh-casualties-after-20mph.yml
+    relationship: related-to
+    claim_tag: verified
+    source: kokka-2024-edinburgh-20mph-casualties
+  - target: ../../catalog/edinburgh-council-2019-20mph-evaluation.md
+    relationship: cites
   - target: ../design-standard/wales-20mph-restricted-roads-default.yml
     relationship: related-to
   - target: ../control-scheme.ont.yml
