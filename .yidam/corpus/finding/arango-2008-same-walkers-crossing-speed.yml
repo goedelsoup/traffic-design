@@ -1,0 +1,37 @@
+class: finding
+label: "Arango 2008: the same Winnipeg walkers were 18–19% faster in a signalized crosswalk than on the sidewalk"
+description: |
+  Each of 1,792 people was timed on a stretch of sidewalk back from the corner and again from curb to
+  curb. Those who looked 65 or over averaged 1.14 m/s on the sidewalk and 1.36 m/s crossing. Those who
+  looked 20 to 64 averaged 1.36 and 1.61 m/s. [verified] The 15th percentiles rose too, from 0.88 to
+  1.08 m/s and from 1.10 to 1.33 m/s. [verified] Source:
+  [Arango 2008](../../catalog/arango-2008-winnipeg-normal-and-crossing-walking-speed.md) Tables 5.2, 5.3.
+  The gain was 19% for the older group and 18% for the younger. [inference]
+  It held for 72 users of walkers and canes, from 0.78 to 0.95 m/s. [verified] Source: Table 5.7.
+  In winter people walked slower on the sidewalk but no slower across the street, so the gain was
+  larger: 26% against 14% in summer for the older group. [inference] Source: Table 5.2.
+properties:
+  method: naturalistic
+  effect_value: 0.22
+  effect_unit: m/s, mean crossing speed minus mean sidewalk speed of the same walkers, those who looked 65 or over
+  conditions: |
+    Lone walkers who started at the beginning of WALK at eight signalized intersections in Winnipeg, with
+    no countdown displays. [verified] Seven of the eight have four legs. [verified] Runners and people in conversation were left out. [verified] The
+    sidewalk stretch was 4 to 12 m long and timed by stopwatch. [verified] Unsignalized crossings were
+    not timed. [verified]
+  standing: verified
+links:
+  - target: ../human-factor/walking-speed.yml
+    relationship: related-to
+    claim_tag: verified
+    source: arango-2008-winnipeg-normal-and-crossing-walking-speed
+  - target: ../facility/four-leg-signalized-intersection.yml
+    relationship: observed-at
+    claim_tag: verified
+    source: arango-2008-winnipeg-normal-and-crossing-walking-speed
+  - target: ../jurisdiction/canada.yml
+    relationship: observed-in
+  - target: ../../catalog/arango-2008-winnipeg-normal-and-crossing-walking-speed.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

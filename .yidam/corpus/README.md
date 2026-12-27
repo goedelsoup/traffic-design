@@ -73,7 +73,7 @@ Sorted by: kind, then alphabetically.
 | [belisha-beacon.yml](control-device/belisha-beacon.yml) | control-device | Belisha beacon (flashing yellow globe at a Zebra crossing) | 7 | 8v / 8i / 1o | 0v / 1i / 0o | 58 |
 | [blister-tactile-paving.yml](control-device/blister-tactile-paving.yml) | control-device | Blister tactile paving | 4 | 9v / 5i / 2o | 0v / 1i / 0o | 55 |
 | [chevron-alignment-sign.yml](control-device/chevron-alignment-sign.yml) | control-device | Chevron alignment sign | 10 | 15v / 7i / 2o | 1v / 0i / 0o | 83 |
-| [countdown-pedestrian-signal.yml](control-device/countdown-pedestrian-signal.yml) | control-device | Countdown pedestrian signal | 9 | 18v / 17i / 2o | — | 113 |
+| [countdown-pedestrian-signal.yml](control-device/countdown-pedestrian-signal.yml) | control-device | Countdown pedestrian signal | 11 | 20v / 18i / 3o | 0v / 1i / 0o | 127 |
 | [dynamic-speed-feedback-sign.yml](control-device/dynamic-speed-feedback-sign.yml) | control-device | Dynamic speed feedback sign | 6 | 7v / 5i / 1o | 0v / 2i / 0o | 55 |
 | [flashing-yellow-arrow.yml](control-device/flashing-yellow-arrow.yml) | control-device | Flashing yellow arrow (permissive left-turn display) | 10 | 20v / 7i / 1o | 5v / 1i / 0o | 105 |
 | [in-street-pedestrian-crossing-sign.yml](control-device/in-street-pedestrian-crossing-sign.yml) | control-device | In-street pedestrian crossing sign (R1-6) | 13 | 46v / 23i / 3o | 4v / 3i / 0o | 183 |
@@ -227,6 +227,7 @@ Sorted by: kind, then alphabetically.
 | [two-lane-rural-road.yml](facility/two-lane-rural-road.yml) | facility | Two-lane rural road | 6 | 3v / 3i / 0o | 0v / 1i / 0o | 39 |
 | [uncontrolled-pedestrian-crossing.yml](facility/uncontrolled-pedestrian-crossing.yml) | facility | Uncontrolled pedestrian crossing | 12 | 5v / 5i / 0o | — | 59 |
 | [urban-footway.yml](facility/urban-footway.yml) | facility | Urban footway (sidewalk) | 10 | 12v / 9i / 2o | 1v / 0i / 0o | 79 |
+| [arango-2008-same-walkers-crossing-speed.yml](finding/arango-2008-same-walkers-crossing-speed.yml) | finding | Arango 2008: the same Winnipeg walkers were 18–19% faster in a signalized crosswalk than on the sidewalk | 5 | 8v / 2i / 0o | 2v / 0i / 0o | 37 |
 | [atkins-2018-20mph-fall-by-before-speed.yml](finding/atkins-2018-20mph-fall-by-before-speed.yml) | finding | Atkins 2018: 30 to 20 mph with signs only, 85th percentile −1.1 mph and median −0.7 mph on English residential roads | 6 | 4v / 2i / 0o | 3v / 1i / 0o | 42 |
 | [barbosa-1995-speed-between-measures.yml](finding/barbosa-1995-speed-between-measures.yml) | finding | Barbosa 1995 — speed between calming measures follows the crossing speed of the one before | 5 | 5v / 1i / 0o | 0v / 1i / 0o | 35 |
 | [basch-2023-bike-lane-obstruction.yml](finding/basch-2023-bike-lane-obstruction.yml) | finding | Basch et al. 2023 — when a parked vehicle or garbage blocked a Manhattan protected bike lane, 88% of riders went round it through the traffic lane | 3 | 6v / 3i / 0o | — | 34 |
@@ -373,7 +374,7 @@ Sorted by: kind, then alphabetically.
 | [time-to-arrival-judgement.yml](human-factor/time-to-arrival-judgement.yml) | human-factor | Time-to-arrival judgement | 5 | 20v / 6i / 1o | — | 63 |
 | [visual-motion-sensitivity.yml](human-factor/visual-motion-sensitivity.yml) | human-factor | Visual motion sensitivity | 9 | 12v / 10i / 3o | 3v / 2i / 0o | 82 |
 | [walking-distance-without-rest.yml](human-factor/walking-distance-without-rest.yml) | human-factor | Walking distance without a rest | 5 | 8v / 8i / 1o | — | 58 |
-| [walking-speed.yml](human-factor/walking-speed.yml) | human-factor | Walking speed | 11 | 12v / 12i / 2o | 1v / 0i / 0o | 100 |
+| [walking-speed.yml](human-factor/walking-speed.yml) | human-factor | Walking speed | 16 | 18v / 16i / 1o | 2v / 0i / 0o | 134 |
 | [bus-cyclist-leapfrogging-in-bus-lane.yml](interaction/bus-cyclist-leapfrogging-in-bus-lane.yml) | interaction | Bus and cyclist leapfrogging in a shared bus lane | 11 | 11v / 8i / 2o | 4v / 5i / 0o | 74 |
 | [cyclist-bus-passenger-conflict-at-floating-bus-stop.yml](interaction/cyclist-bus-passenger-conflict-at-floating-bus-stop.yml) | interaction | Cyclist–bus passenger conflict at a floating bus stop | 9 | 10v / 4i / 1o | — | 61 |
 | [cyclist-overtaking-pedestrian-in-shared-space.yml](interaction/cyclist-overtaking-pedestrian-in-shared-space.yml) | interaction | Cyclist coming up behind a pedestrian in a shared space | 7 | 13v / 8i / 2o | 2v / 3i / 0o | 70 |

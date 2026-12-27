@@ -16,6 +16,9 @@ description: |
   Users of assistive devices are slower again. Mean speeds reproduced in the same report run
   from 0.60 m/s (above-knee amputee) and 0.63 m/s (walker) to 1.08 m/s (wheelchair). [verified]
   Source: NCHRP 562 Table 4, p.8, quoting Dewar; the underlying study was not read.
+  In Winnipeg 72 older users of walkers and canes averaged 0.78 m/s on the sidewalk and 0.95 m/s
+  crossing, and about 55% crossed below 0.91 m/s. [verified] Source:
+  [Arango 2008](../../catalog/arango-2008-winnipeg-normal-and-crossing-walking-speed.md) Table 5.7, p. 88.
   Earlier work gave 15th-percentile values from 0.7 to 1.3 m/s, and a 1993 US sample found
   young walkers faster (1.23 m/s) than in 2003. On that basis the report recommended
   1.1 m/s (3.5 ft/s) for the general population and 0.9 m/s (3.0 ft/s) where older or less
@@ -28,16 +31,35 @@ description: |
   over-60s still in the crosswalk when it ends. [inference] Free-walking means used in
   pedestrian models are close to the field medians: the social force model draws desired speed
   from a Gaussian of mean 1.34 m/s and SD 0.26 m/s. [verified] Source:
-  [Helbing and Molnár 1995](../../catalog/helbing-molnar-1995.md). Whether crossing speed at a
-  signal, which the field data measure, equals free walking speed on a footway is [open].
-  A 1993 review pooled both. Its 17 values for crossing the street averaged 1.28 m/s,
-  against 1.34 m/s for 52 values of walking in general; split by sex, 1.35 and 1.21 m/s
-  crossing against 1.41 and 1.27 m/s. [verified] Source:
-  [Weidmann 1993](../../catalog/weidmann-1993-transporttechnik-der-fussganger.md) pp. 43–44.
-  So pooled crossing speeds run about 4–5% below general walking speeds, not above them.
-  [inference] The two sets come from different studies, sites and years, so no paired
-  comparison of the same walkers on a footway and at a crossing is held, and the question
-  stays [open].
+  [Helbing and Molnár 1995](../../catalog/helbing-molnar-1995.md). People cross
+  a signalized street faster than they walk on the footway beside it. In Winnipeg the same 1,792
+  walkers were timed in both places. Those who looked 65 or over averaged 1.14 m/s on the sidewalk and
+  1.36 m/s crossing, and those who looked 20 to 64 averaged 1.36 and 1.61 m/s. [verified] Source:
+  [Arango 2008](../../catalog/arango-2008-winnipeg-normal-and-crossing-walking-speed.md) Tables 5.2,
+  5.3; see [the finding](../finding/arango-2008-same-walkers-crossing-speed.yml). That is a gain of
+  18–19%. [inference] In Hong Kong free-flow speed was 17% lower on outdoor walkways than on signalized
+  crosswalks. [verified] that Zhang et al. report it, citing Lam and Cheung 2000 (not read). Source:
+  [Zhang et al. 2013](../../catalog/zhang-2013-nagoya-crosswalk-walking-speed.md) §2.
+  Comparisons of different people disagree. A 1993 review's 17 values for crossing the street
+  averaged 1.28 m/s, against 1.34 m/s for 52 values of walking in general; split by sex, 1.35 and
+  1.21 m/s crossing against 1.41 and 1.27 m/s. [verified] Source:
+  [Weidmann 1993](../../catalog/weidmann-1993-transporttechnik-der-fussganger.md) pp. 43–44. In two
+  Indian cities the mean was 1.25 m/s on crossings against 1.17 on sidewalks and 1.07 on wide ones, but
+  fitted free-flow speeds put the sidewalks ahead. [verified] Source:
+  [Chandra et al. 2014](../../catalog/chandra-2014-india-sidewalk-and-crossing-speed.md) §4, Table 7.
+  Those sets mix people, sites and years, so the paired Winnipeg result is the better guide to one
+  walker. [inference]
+  For design, a crossing speed already includes some hurry. In Winnipeg the slowest 15% of older
+  walkers were below 1.08 m/s crossing and below 0.88 m/s on the sidewalk. [verified] Source: Arango
+  Table 5.2. So a clearance timed at 1.07 m/s serves about 85% of them only if they walk faster than
+  they usually do. [inference] A model that sends walkers across a street at a footway speed will hold
+  them in the road too long. [inference] How much people speed up at a crossing with no signal, or
+  when they start late, and why they do it are [open].
+  The hurry may depend on the display. After countdown signals went in, crossing speeds in Winnipeg
+  averaged 1.19 and 1.43 m/s, close to the sidewalk speeds. [verified] Source:
+  [Campbell 2014](../../catalog/campbell-2014-winnipeg-countdown-walking-speed.md) Table 4. The sites
+  before and after differ, so the countdown's share is not shown. [inference] See
+  [the countdown signal](../control-device/countdown-pedestrian-signal.yml).
   Crossing time shows the same age gradient. At 20 Seattle intersections in 2012, crossers who
   looked 65 or older took 0.87 s more per lane than those who looked 18–24, and 45–64-year-olds
   0.27 s more. [verified] Distraction also slows crossers: texting added 0.55 s per lane.
@@ -95,6 +117,18 @@ links:
   - target: ../../catalog/asaithambi-2016-mangalore-signal-before-after.md
     relationship: cites
   - target: ../../catalog/weidmann-1993-transporttechnik-der-fussganger.md
+    relationship: cites
+  - target: ../finding/arango-2008-same-walkers-crossing-speed.yml
+    relationship: related-to
+    claim_tag: verified
+    source: arango-2008-winnipeg-normal-and-crossing-walking-speed
+  - target: ../../catalog/arango-2008-winnipeg-normal-and-crossing-walking-speed.md
+    relationship: cites
+  - target: ../../catalog/campbell-2014-winnipeg-countdown-walking-speed.md
+    relationship: cites
+  - target: ../../catalog/chandra-2014-india-sidewalk-and-crossing-speed.md
+    relationship: cites
+  - target: ../../catalog/zhang-2013-nagoya-crosswalk-walking-speed.md
     relationship: cites
   - target: ../human-factor.ont.yml
     relationship: instance-of
