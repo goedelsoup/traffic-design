@@ -41,8 +41,31 @@ description: |
   [inference] A design that takes surveyed willingness to divert at face value should expect
   more crossing elsewhere than it predicts. [inference] The survey's
   distances stop at 240 ft and the field sites start at 300 ft. The curve between them is a
-  fitted intercept, not an observation. [inference] How the share at the crossing falls with
-  distance in what pedestrians do, site by site, is still [open].
+  fitted intercept, not an observation. [inference]
+
+  **What field counts add.** On 20 Washington-area blocks, 390 ft long on average with a marked
+  crosswalk at each end, 13.89% of crossings were made between them, from 3% to 37% by site. The
+  distance between crosswalks was one of eight features that predicted where people crossed.
+  [verified] Source: [FHWA-HRT-13-099](../../catalog/fhwa-hrt-13-099.md). On one boulevard in East
+  Lansing, of the people crossing nearer to one crosswalk than to the next, 83% used it where it was
+  signalized and 71% where it was marked midblock. [verified] Source:
+  [Akin 2000](../../catalog/akin-2000-crosswalks-urban-environment.md) §3.5. Each tells how many
+  people used a crossing, and neither how far away the others were. [verified]
+
+  **What is known as time instead.** Older British counts at about thirty footbridges and subways
+  were plotted against the ratio of the time over the facility to the time straight across. As a
+  US report retells them, about four in five used it when the times were equal, and almost no one
+  when it took a third longer. [verified] Source:
+  [Scott & Kagan 1973](../../catalog/scott-kagan-1973-fhwa-rd-75-7-facilities-for-pedestrians.md)
+  Figure 43, read by eye. Two footbridges in İzmir do not fit that curve: 80% used one that took
+  1.71 times as long, and 65% one that took 2.41 times. [verified] Source:
+  [Önelçin & Alver 2018](../../catalog/onelcin-alver-2018-izmir-overpass-use.md) §4.3. The authors
+  point to fast traffic and a high median at the first. [verified] So the penalty people accept
+  depends on how hard the road is to cross, and one curve will not carry from street to street.
+  [inference]
+  How the share at a level crossing falls with each metre of distance, in what pedestrians do,
+  is still [open]. The full federal report, FHWA-HRT-13-098, tables its sites and is where to
+  look first; its pages returned a server error when tried.
   Those who cross elsewhere perform
   [crossing away from a crosswalk](../maneuver/crossing-away-from-crosswalk.yml), which has
   its own gap and severity evidence. [inference]
@@ -82,6 +105,14 @@ links:
   - target: ../facility/pedestrian-footbridge.yml
     relationship: related-to
   - target: ../../catalog/dft-stats19-2021-2025-pedestrians-near-footbridge-or-subway.md
+    relationship: cites
+  - target: ../../catalog/fhwa-hrt-13-099.md
+    relationship: cites
+  - target: ../../catalog/akin-2000-crosswalks-urban-environment.md
+    relationship: cites
+  - target: ../../catalog/scott-kagan-1973-fhwa-rd-75-7-facilities-for-pedestrians.md
+    relationship: cites
+  - target: ../../catalog/onelcin-alver-2018-izmir-overpass-use.md
     relationship: cites
   - target: ../behavior.ont.yml
     relationship: instance-of
