@@ -1,0 +1,37 @@
+class: finding
+label: "Miami-Dade 2008: pressers who waited for WALK fell from 98% to 64% as minimum green went from 30 to 120 s"
+description: |
+  At a midblock signal on Alton Road, 98% of the people who pressed the button waited for WALK when
+  cars had a minimum green of 30 s, 85% at 60 s and 64% at 120 s. On one-way SW 8th Street the
+  shares were 82%, 65% and 61%. [verified] Source:
+  [University of Florida 2008](../../catalog/university-of-florida-2008-miami-dade-pedestrian-safety-phase-ii.md)
+  Table 4.2. So each further second of minimum green lost 0.43 to 0.57 of a percentage point
+  between 30 and 60 s, and 0.07 to 0.35 between 60 and 120 s. [inference] (98 − 85 and 82 − 65
+  over 30 s; 85 − 64 and 65 − 61 over 60 s.)
+  Someone who pressed and did not wait crossed on don't-walk or gave up; the table does not say
+  which. [inference]
+properties:
+  method: controlled-experiment
+  effect_value: 64
+  effect_unit: percent of button pressers waiting for WALK at 120 s minimum green, from 98 at 30 s
+  conditions: |
+    One actuated midblock crossing of a two-way arterial, Miami-Dade County, Florida; 150, 600 and
+    840 cycles with a pedestrian present at 30, 60 and 120 s. A second, one-way site fell from 82%
+    to 61%. [verified]
+  standing: verified
+links:
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+    claim_tag: verified
+    source: university-of-florida-2008-miami-dade-pedestrian-safety-phase-ii
+  - target: ../facility/signal-controlled-midblock-crossing.yml
+    relationship: observed-at
+    claim_tag: verified
+    source: university-of-florida-2008-miami-dade-pedestrian-safety-phase-ii
+  - target: ../behavior/pedestrian-red-light-crossing.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/university-of-florida-2008-miami-dade-pedestrian-safety-phase-ii.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

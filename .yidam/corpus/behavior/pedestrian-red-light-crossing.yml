@@ -34,11 +34,39 @@ description: |
   [Mead et al. 2014](../../catalog/mead-2014-pedestrian-roadway-measures-review.md) p. 71. On
   a countdown, a Maryland before-and-after study found significantly fewer pedestrians
   entering on WALK at 2 of 20 crosswalks and significantly more at 6. [verified] that Mead
-  reports it, citing Eccles, Tao and Mangum 2004 (not read). Source: p. 66. So the direction
-  for waiting is known, longer waits meaning more crossing on red, and a countdown's effect
-  varies by crosswalk. [inference] The review gives no rates, so how much the rate rises
-  per second of wait, and what cycle length does to it at a junction rather than a midblock
-  crossing, is [open] here. See
+  reports it, citing Eccles, Tao and Mangum 2004 (not read). Source: p. 66. So a
+  countdown's effect varies by crosswalk. [inference]
+
+  **How much a second of wait adds.** It depends on what is counted as the wait. [inference]
+  - *The green cars are given, changed at one crossing.* The Miami-Dade report gives the trial's
+    rates. Of the people who pressed the button, 98% waited for WALK with a 30 s minimum green, 85%
+    with 60 s and 64% with 120 s; at the second site 82%, 65% and 61%. [verified] Source:
+    [University of Florida 2008](../../catalog/university-of-florida-2008-miami-dade-pedestrian-safety-phase-ii.md)
+    Table 4.2; see [the finding](../finding/miami-dade-2008-minimum-green-waiting.yml). That is about
+    half a percentage point lost per second up to a minute, and a third of a point or less after it.
+    [inference]
+  - *The length of red, compared between junctions.* On 14 Montréal crossings with reds of 42 to
+    80 s, each second added 0.102 to the log-odds of a violation. [verified] Source:
+    [Saunier et al. 2014](../../catalog/saunier-2014-montreal-pedestrian-violations-slides.md)
+    slides 7 and 12. That multiplies the odds by 1.11 per second. [inference]
+  - *The wait still to come.* At 11 Maryland crosswalks with countdowns it was the strongest factor,
+    adding 0.065 to the log-odds where violations were common and 0.027 where they were rare.
+    [verified] Source:
+    [Lin et al. 2022](../../catalog/lin-2022-maryland-countdown-signal-violations.md). If the unit is
+    the second, which the poster does not state, the odds rise 7% and 3% per second. [inference]
+  - *The time already waited.* This one does not show rising impatience. In Costa Rica people who
+    crossed on red had waited 17.4 s on average, and those who kept to the signal 40.6 s. [verified]
+    Source:
+    [Araya-Porras et al. 2022](../../catalog/araya-porras-2022-costa-rica-midblock-red-crossing.md)
+    §4.4. In Strasbourg and Nagoya, the times waited by first crossers who left on red fit a constant
+    chance of leaving at each moment. [verified] Source:
+    [Pelé et al. 2018](../../catalog/pele-2018-first-to-step-off-the-kerb.md) p. 10.
+  So a longer red may bring more violations by giving people more seconds in which to leave, and by
+  putting them off at the start, without anyone growing less patient. [inference] Whether patience
+  itself wears out is [open]: other studies are cited for it, and these two do not show it.
+  The Montréal and Maryland slopes compare crossings that differ in more than timing. [inference] What
+  a change of cycle length does at one junction is still [open]; the only trial read that changed the
+  timing was midblock. See
   [the pedestrian countdown signal](../control-device/countdown-pedestrian-signal.yml) and
   [the exclusive pedestrian phase](../control-scheme/exclusive-pedestrian-phase.yml).
 properties:
@@ -57,6 +85,16 @@ links:
   - target: ../../catalog/mead-2014-pedestrian-roadway-measures-review.md
     relationship: cites
   - target: ../../catalog/dpti-2019-scramble.md
+    relationship: cites
+  - target: ../../catalog/university-of-florida-2008-miami-dade-pedestrian-safety-phase-ii.md
+    relationship: cites
+  - target: ../../catalog/saunier-2014-montreal-pedestrian-violations-slides.md
+    relationship: cites
+  - target: ../../catalog/lin-2022-maryland-countdown-signal-violations.md
+    relationship: cites
+  - target: ../../catalog/pele-2018-first-to-step-off-the-kerb.md
+    relationship: cites
+  - target: ../../catalog/araya-porras-2022-costa-rica-midblock-red-crossing.md
     relationship: cites
   - target: ../behavior.ont.yml
     relationship: instance-of
