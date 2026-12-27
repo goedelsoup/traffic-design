@@ -5,8 +5,8 @@ type: paper
 obtained: true
 retrieved: 2026-12-27
 location:
-  - kind: doi
-    value: 10.1136/injuryprev-2018-043025
+  - kind: identifier
+    value: doi:10.1136/injuryprev-2018-043025
     description: "Injury Prevention 26(2), 99–102; the abstract was read on PubMed (30636698), not the paper"
   - kind: url
     value: https://www.iihs.org/news/detail/city-drivers-slow-down-for-lower-speed-limit-in-boston
