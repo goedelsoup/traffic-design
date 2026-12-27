@@ -17,11 +17,33 @@ description: |
   user, which forces a crossing at a shallow angle. [verified] Left turns across track were
   heavily over-represented, OR 43.4 (7.54, 838) against other crash types. [verified] Space to
   manoeuvre matters: streets without parked cars had less than half the odds. [verified]
-  The angle below which a wheel is caught has not been measured in any source read here; bike
-  shops advise "at least 45°, 90° optimally". [open] Most commonly sold tyres in Toronto were
-  narrower than the 34.5 mm flangeway, but injured riders' tyres were not measured, so how
-  much a tyre of 50 mm or more protects is [open]. Rubber groove inserts are untested.
-  [open] Riders also fall by slipping on the rail head, a separate pathway that a groove
+  **The angle.** On video of one railway crossing in Knoxville, nearly 90% of 32 crashes were at
+  under 30° to the rail, against 26% of successful crossings, and almost none were above 60°.
+  [verified] Source:
+  [UTC Spotlight 2019](../../catalog/utc-spotlight-2019-knoxville-rail-crossing-angle.md); see
+  [the finding](../finding/ling-2017-knoxville-crashes-by-crossing-angle.yml). After the path was bent
+  to cross at about 60°, 53 crashes became one, over periods the source does not give. [verified]
+  Source: [FRA toolkit](../../catalog/fra-crossing-alignment-for-bicycles.md), citing a study not
+  read. Advice sits at or above those angles. The FRA asks for 60° and advises against less than 45°.
+  The Swiss standard asks for 45° and forbids less than 30°. [verified] Source: the same sheet;
+  [BFU, KFV and UDV 2025](../../catalog/bfu-kfv-udv-2025-single-bicycle-accidents.md). Toronto bike
+  shops say "at least 45°, 90° optimally". [verified] Source:
+  [Teschke et al. 2016](../../catalog/teschke-2016.md). So the danger is below about 30° and is mostly
+  gone by 60°. [inference] The angle at a tram groove, which may be narrower than the gap at a railway
+  crossing, is still [open].
+  **Wide tyres.** Most commonly sold tyres in Toronto were narrower than the 34.5 mm flangeway, but
+  injured riders' tyres were not measured. [verified] Source: the same paper. The Knoxville model
+  names road bikes with narrow tyres among the things that raise crash rates, without a width.
+  [verified] Source: UTC Spotlight 2019. So width appears to help, and how much a tyre of 50 mm or
+  more protects is still [open].
+  **Groove inserts.** They have been tried and have not lasted. In Basel the rubber was dented and
+  cracked within weeks, replaced twice in 2022 and paused for the winter; Zürich dropped its 2013
+  trial for the same wear. [verified] Source:
+  [Velojournal 2022](../../catalog/velojournal-2022-basel-rubber-groove-trial.md). The Swiss, Austrian
+  and German safety bodies say such Swiss trials had no effect on accidents, or only a small good
+  one. [verified] Source: BFU, KFV and UDV 2025. They print no figures, so what a filler does to falls
+  while it is intact is [open].
+  Riders also fall by slipping on the rail head, a separate pathway that a groove
   fix would not reach; see
   [rail-surface slip](rail-surface-slip.yml). [inference]
 properties:
@@ -38,6 +60,14 @@ links:
   - target: ../../catalog/teschke-2016.md
     relationship: cites
   - target: ../../catalog/bhuiyan-2023-atrf.md
+    relationship: cites
+  - target: ../../catalog/utc-spotlight-2019-knoxville-rail-crossing-angle.md
+    relationship: cites
+  - target: ../../catalog/fra-crossing-alignment-for-bicycles.md
+    relationship: cites
+  - target: ../../catalog/bfu-kfv-udv-2025-single-bicycle-accidents.md
+    relationship: cites
+  - target: ../../catalog/velojournal-2022-basel-rubber-groove-trial.md
     relationship: cites
   - target: ../mechanism.ont.yml
     relationship: instance-of
