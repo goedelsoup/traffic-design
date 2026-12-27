@@ -252,6 +252,7 @@ Sorted by: kind, then alphabetically.
 | [fitzpatrick-2022-right-turn-speed-plain-corners.yml](finding/fitzpatrick-2022-right-turn-speed-plain-corners.yml) | finding | Fitzpatrick 2022: at signal corners without islands, median right-turn speed rises from 13.1 mph at 15 ft radius to 16.8 mph at 70 ft | 5 | 4v / 1i / 0o | 0v / 1i / 0o | 33 |
 | [fitzpatrick-park-2010-hawk-crashes.yml](finding/fitzpatrick-park-2010-hawk-crashes.yml) | finding | Fitzpatrick and Park 2010 — Tucson HAWK beacons went with about a third of the expected pedestrian crashes | 6 | 12v / 5i / 1o | 0v / 2i / 0o | 61 |
 | [fyhri-2017-seasonal-cyclist-overlooks.yml](finding/fyhri-2017-seasonal-cyclist-overlooks.yml) | finding | Fyhri et al. 2017 — Oslo cyclists report fewer overlooks by drivers as the season fills up | 4 | 14v / 3i / 1o | 0v / 1i / 0o | 57 |
+| [fyhri-2026-oslo-e-bike-injury-per-km.yml](finding/fyhri-2026-oslo-e-bike-injury-per-km.yml) | finding | Fyhri 2026: 29% fewer treated injuries per kilometre on e-bikes than on bicycles, in Oslo | 5 | 2v / 3i / 1o | 2v / 1i / 0o | 36 |
 | [gazis-1960-amber-observations.yml](finding/gazis-1960-amber-observations.yml) | finding | Gazis et al. 1960 — almost every observed amber left a dilemma zone | 5 | 4v / 3i / 0o | 0v / 2i / 0o | 45 |
 | [gitelman-2015-raised-crossing-yielding.yml](finding/gitelman-2015-raised-crossing-yielding.yml) | finding | Gitelman et al. 2015 — raised crossings with a hump ahead of them halved speeds on Israeli arterials, and yielding rose wherever it had been low | 5 | 5v / 2i / 0o | 0v / 1i / 0o | 35 |
 | [hayat-2025-i24-single-vehicle-wave-damping.yml](finding/hayat-2025-i24-single-vehicle-wave-damping.yml) | finding | Hayat et al. 2025 — one controlled car in one lane of a four-lane freeway halved speed variance behind it | 5 | 5v / 3i / 0o | 0v / 1i / 0o | 38 |
@@ -261,6 +262,7 @@ Sorted by: kind, then alphabetically.
 | [hu-2023-front-end-height-fatality.yml](finding/hu-2023-front-end-height-fatality.yml) | finding | Hu, Monfort and Cicchino — tall front ends raise pedestrian fatality risk by about 45% | 4 | 3v / 2i / 0o | — | 35 |
 | [huang-cynecki-raised-crosswalk-speed.yml](finding/huang-cynecki-raised-crosswalk-speed.yml) | finding | Huang and Cynecki — vehicles are slower at raised crosswalks than at matched control sites | 5 | 3v / 1i / 0o | 0v / 1i / 0o | 35 |
 | [huang-cynecki-raised-crosswalk-yielding.yml](finding/huang-cynecki-raised-crosswalk-yielding.yml) | finding | Huang and Cynecki — a raised crosswalk alone did not raise yielding | 4 | 4v / 2i / 0o | 0v / 1i / 0o | 33 |
+| [huertas-leyva-2018-same-riders-faster-on-e-bikes.yml](finding/huertas-leyva-2018-same-riders-faster-on-e-bikes.yml) | finding | Huertas-Leyva 2018: the same six cyclists rode 3.7 km/h faster on e-bikes, in Gothenburg | 5 | 3v / 2i / 1o | 1v / 2i / 0o | 35 |
 | [hurwitz-2023-right-turn-speed-with-pedestrian.yml](finding/hurwitz-2023-right-turn-speed-with-pedestrian.yml) | finding | Hurwitz 2023: a pedestrian on the crosswalk took 5.4 mph off right-turn speed in a simulator, more than any change of corner radius | 5 | 5v / 1i / 0o | 0v / 1i / 0o | 33 |
 | [idm-reaction-delay-ring.yml](finding/idm-reaction-delay-ring.yml) | finding | In the IDM on Sugiyama's ring, over-braking alone jams the ring when a is low, but with a fitted to Los Angeles followers no b up to 8 m/s² does, while a reaction delay of 0.35 s does | 7 | 14v / 8i / 0o | 0v / 1i / 0o | 78 |
 | [idm-reaction-time-arterial-fit.yml](finding/idm-reaction-time-arterial-fit.yml) | finding | On a signalized Los Angeles arterial, adding a reaction delay to the IDM only worsens its fit to followers, and reading the leader about 0.4 s ahead fits slightly better than reading it now | 5 | 15v / 5i / 0o | — | 65 |
@@ -309,6 +311,8 @@ Sorted by: kind, then alphabetically.
 | [roudsari-2004-ltv-pedestrian-mortality.yml](finding/roudsari-2004-ltv-pedestrian-mortality.yml) | finding | Roudsari et al. 2004 — light trucks kill struck pedestrians at about 3.4 times the rate of cars | 4 | 3v / 1i / 0o | — | 30 |
 | [ryu-2025-korea-child-pedestrian-severity.yml](finding/ryu-2025-korea-child-pedestrian-severity.yml) | finding | Ryu et al. 2025 — after Korea's 2020 child-protection-zone amendment, child pedestrians reaching emergency departments were less often severely injured | 4 | 5v / 6i / 0o | 0v / 1i / 0o | 40 |
 | [saint-paul-2019-sidewalk-riding-by-facility.yml](finding/saint-paul-2019-sidewalk-riding-by-facility.yml) | finding | Saint Paul 2019 — 22% of bicyclists rode on the sidewalk where the street had no bicycle facility, 9% where it had a lane | 5 | 4v / 1i / 0o | 0v / 2i / 0o | 32 |
+| [schepers-2020-e-bike-crash-odds-older-women.yml](finding/schepers-2020-e-bike-crash-odds-older-women.yml) | finding | Schepers 2020: e-bikes raised the odds of a treated crash only for women over 60, in the Netherlands | 6 | 5v / 1i / 0o | 4v / 0i / 0o | 41 |
+| [schleinitz-2016-pedelec-speed-gain.yml](finding/schleinitz-2016-pedelec-speed-gain.yml) | finding | Schleinitz 2016: pedelec riders averaged 17.4 km/h and bicycle riders 15.3 km/h, in Germany | 6 | 5v / 2i / 0o | 3v / 1i / 0o | 40 |
 | [schumann-2025-e-scooter-route-choice.yml](finding/schumann-2025-e-scooter-route-choice.yml) | finding | Schumann et al. 2025 — shared e-scooter riders in Mannheim/Ludwigshafen valued a metre of cycle lane or track at 51–134% of a metre of route length, and most trips broke a one-way or pedestrian-area rule | 4 | 7v / 3i / 0o | — | 40 |
 | [seyfried-2005-single-file-speed-density.yml](finding/seyfried-2005-single-file-speed-density.yml) | finding | Seyfried et al. 2005 — single-file walkers need 0.36 m plus 1.06 s of speed | 5 | 5v / 1i / 0o | — | 34 |
 | [shurbutt-2010-rrfb-yielding.yml](finding/shurbutt-2010-rrfb-yielding.yml) | finding | Shurbutt and Van Houten 2010 — RRFBs raised driver yielding at multilane uncontrolled crosswalks from near zero to about 80–90%, held it for two years, and at the one night site from 5% to 85–100% | 6 | 14v / 4i / 1o | 0v / 1i / 0o | 60 |
@@ -727,9 +731,9 @@ Sorted by: kind, then alphabetically.
 | [bus-or-coach-passenger.yml](road-user-type/bus-or-coach-passenger.yml) | road-user-type | Bus or coach passenger | 7 | 12v / 16i / 3o | 0v / 1i / 0o | 80 |
 | [child-cyclist.yml](road-user-type/child-cyclist.yml) | road-user-type | Child cyclist | 7 | 8v / 6i / 1o | 0v / 2i / 0o | 61 |
 | [child-pedestrian.yml](road-user-type/child-pedestrian.yml) | road-user-type | Child pedestrian | 15 | 18v / 9i / 2o | 0v / 1i / 0o | 108 |
-| [cyclist.yml](road-user-type/cyclist.yml) | road-user-type | Cyclist | 14 | 11v / 11i / 1o | — | 104 |
+| [cyclist.yml](road-user-type/cyclist.yml) | road-user-type | Cyclist | 15 | 12v / 14i / 0o | — | 109 |
 | [driver.yml](road-user-type/driver.yml) | road-user-type | Driver | 10 | 5v / 4i / 0o | 1v / 0i / 0o | 53 |
-| [e-bike-rider.yml](road-user-type/e-bike-rider.yml) | road-user-type | E-bike rider | 6 | 12v / 11i / 6o | — | 78 |
+| [e-bike-rider.yml](road-user-type/e-bike-rider.yml) | road-user-type | E-bike rider | 11 | 17v / 15i / 4o | 4v / 0i / 0o | 114 |
 | [e-scooter-rider.yml](road-user-type/e-scooter-rider.yml) | road-user-type | E-scooter rider | 7 | 7v / 5i / 2o | 1v / 0i / 0o | 57 |
 | [heavy-truck-driver.yml](road-user-type/heavy-truck-driver.yml) | road-user-type | Heavy truck driver | 8 | 11v / 7i / 1o | 2v / 3i / 0o | 79 |
 | [horse-rider.yml](road-user-type/horse-rider.yml) | road-user-type | Horse rider or handler | 3 | 13v / 7i / 2o | — | 52 |
@@ -781,7 +785,7 @@ Sorted by: kind, then alphabetically.
 | [motorized-three-wheeler.yml](vehicle-type/motorized-three-wheeler.yml) | vehicle-type | Motorized three-wheeler (auto-rickshaw, tuk-tuk) | 10 | 10v / 4i / 2o | 4v / 3i / 0o | 69 |
 | [motorized-two-wheeler.yml](vehicle-type/motorized-two-wheeler.yml) | vehicle-type | Motorized two-wheeler (motorcycle, scooter, moped) | 5 | 6v / 5i / 3o | 1v / 0i / 0o | 42 |
 | [passenger-car.yml](vehicle-type/passenger-car.yml) | vehicle-type | Passenger car | 6 | 3v / 4i / 0o | 0v / 1i / 0o | 40 |
-| [pedelec.yml](vehicle-type/pedelec.yml) | vehicle-type | Pedelec (pedal-assist e-bike) | 5 | 3v / 5i / 1o | 1v / 0i / 0o | 33 |
+| [pedelec.yml](vehicle-type/pedelec.yml) | vehicle-type | Pedelec (pedal-assist e-bike) | 9 | 5v / 6i / 1o | 4v / 0i / 0o | 52 |
 | [school-bus.yml](vehicle-type/school-bus.yml) | vehicle-type | School bus | 6 | 13v / 10i / 2o | — | 59 |
 | [sidewalk-service-robot.yml](vehicle-type/sidewalk-service-robot.yml) | vehicle-type | Sidewalk service robot | 8 | 12v / 6i / 1o | — | 61 |
 | [speed-pedelec.yml](vehicle-type/speed-pedelec.yml) | vehicle-type | Speed pedelec (pedal assistance to 45 km/h) | 8 | 13v / 4i / 3o | 4v / 2i / 0o | 75 |
