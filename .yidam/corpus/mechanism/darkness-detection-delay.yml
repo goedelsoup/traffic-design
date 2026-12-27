@@ -16,16 +16,34 @@ description: |
   midblock crosswalk and from 8 to 14 lux horizontal at an intersection, and not significantly
   beyond. Older drivers detected the mannequin about 60 m closer than younger ones. [verified] Source:
   [Bhagavathula et al. 2021](../../catalog/bhagavathula-2021-ict.md) pp. 29, 40–42.
-  That study tested no unlit condition, and the Tyrrell studies tested no lit one. So the size
-  of the step from an unlit road to a lit one is still [open]. That the step is larger than
-  any gain above 10 lux is [inference].
+  **From unlit to lit.** Virginia Tech later reported the unlit case at what looks like the same
+  midblock crossing. With no lighting, 36.7% of drivers saw the mannequin farther off than their
+  stopping distance at 35 mph, against 65.4% at 2 lux and 91.5% at 10 lux and above. [verified]
+  Source: [Bhagavathula and Gibbons 2023](../../catalog/bhagavathula-gibbons-2023-detection-distance-distributions.md)
+  pp. 14–15. Mean distances read off its Figure 9 are about 72, 92 and 160 m. [inference] So a
+  well-lit crossing roughly doubles the distance, and most of that comes between 2 and 10 lux, not
+  with the first light. [inference]
+  Dark clothing gains most. In an earlier test there, charts put a pedestrian in black at about
+  61 m with no overhead lighting and 102 m with it, and one in gray at 98 and 114 m. [inference]
+  Source: [FHWA-HRT-15-047](../../catalog/gibbons-2015-hrt-15-047-spectral-lighting.md) pp. 56, 66.
+  Its headlamps were dimmed by half or more, which would exaggerate the gap. [inference]
+  Where the light falls matters too. For a small target at an intersection, lighting the box added
+  137% to 219% to the distance under headlamps alone, and lighting only the approach −14% to 21%.
+  [verified] Source:
+  [Bhagavathula and Gibbons 2022](../../catalog/bhagavathula-gibbons-2022-intersection-lighting.md) p. 22.
+  All three are closed-road tests with drivers told to look for the target. Tyrrell's 2.6 m for a
+  pedestrian in black, also unlit, shows how far method moves the figure. [inference] How much
+  sooner an unwarned driver sees a real pedestrian on a lit street is still [open]. A Swedish
+  field study with an unlit condition (VTI rapport 751, 2012) was found, but its repository refused
+  the request.
   Crash studies point the same way. At 100 rural Virginia intersections, each extra lux of
   average illuminance went with 21% fewer night crashes where the intersection was unlit,
   against 9% where it was lit; at 63 in Minnesota the figures were 94% and 20%. [verified]
   Source: [Bhagavathula et al. 2021](../../catalog/bhagavathula-2021-ict.md) p. 2, reporting
   studies not read here. These are all night crashes, not pedestrians, and the Virginia models hold
-  only over 0.28 to 31.6 lux. [verified] So the first lux counts most, which fits a large
-  step from unlit to lit. [inference] The detection distance at that step is still unmeasured.
+  only over 0.28 to 31.6 lux. [verified] So in crashes the first lux seems to count most, which the
+  detection test above does not show: there the first 2 lux added least. [inference] Why they
+  differ is [open].
   78% of US pedestrian deaths in 2022 occurred in the dark, but that share carries no exposure
   measure. [inference]
 properties:
@@ -48,5 +66,14 @@ links:
     relationship: cites
   - target: ../../catalog/bhagavathula-2021-ict.md
     relationship: cites
+  - target: ../../catalog/bhagavathula-gibbons-2023-detection-distance-distributions.md
+    relationship: cites
+  - target: ../../catalog/bhagavathula-gibbons-2022-intersection-lighting.md
+    relationship: cites
+  - target: ../../catalog/gibbons-2015-hrt-15-047-spectral-lighting.md
+    relationship: cites
+  - target: ../design-element/street-lighting.yml
+    relationship: related-to
+    claim_tag: inference
   - target: ../mechanism.ont.yml
     relationship: instance-of

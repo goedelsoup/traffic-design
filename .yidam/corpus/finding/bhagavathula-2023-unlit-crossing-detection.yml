@@ -1,0 +1,35 @@
+class: finding
+label: Bhagavathula and Gibbons 2023 — with no lighting 37% of drivers saw a crossing mannequin beyond their stopping distance, against 65% at 2 lux and 92% at 10 lux
+description: |
+  At a midblock crosswalk on a test road at 35 mph, 36.7% of drivers detected a child-sized
+  mannequin farther off than the stopping sight distance when the crossing was unlit. At 2 lux it
+  was 65.4%, and at 10 and 20 lux 91.5%. The slowest tenth had detected it only by 51 m unlit,
+  against 82 m at 20 lux. [verified] Source:
+  [Bhagavathula and Gibbons 2023](../../catalog/bhagavathula-gibbons-2023-detection-distance-distributions.md)
+  pp. 13–15.
+  Mean distances, read off Figure 9, were about 72 m unlit, 92 m at 2 lux, 160 m at 10 lux and
+  162 m at 20 lux. [inference] So good lighting roughly doubled how far off the mannequin was
+  seen, but the first 2 lux gave only about 20 m of the 88. Most of the gain came between 2 and
+  10 lux. [inference]
+properties:
+  method: controlled-experiment
+  effect_value: 54.8
+  effect_unit: percentage points of drivers detecting the mannequin beyond stopping sight distance, 10 lux against no lighting (91.5 − 36.7)
+  conditions: |
+    Virginia Smart Roads, clear nights, 24 drivers aged 18–35 or 65+, a still 1.2 m mannequin in
+    gray, drivers told to look for it. [verified] The shares come from fitted curves, not counts.
+    [verified] The unlit level was 0.4 lux of vertical illuminance. [verified]
+  standing: verified
+links:
+  - target: ../mechanism/darkness-detection-delay.yml
+    relationship: supports
+    claim_tag: inference
+  - target: bhagavathula-2021-crosswalk-lighting-plateau.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/bhagavathula-gibbons-2023-detection-distance-distributions.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

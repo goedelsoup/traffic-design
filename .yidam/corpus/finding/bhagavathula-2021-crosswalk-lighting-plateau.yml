@@ -30,7 +30,8 @@ properties:
     the authors expect to be detected later than an adult. No other traffic; signals off.
     Lit levels only: 8–24 lux horizontal at the intersection, 2–20 lux vertical at midblock.
     [verified] There is no unlit baseline, so the study does not measure lit against dark,
-    only more light against less. [verified]
+    only more light against less. [verified] A later report gives the unlit case; see
+    [the 2023 finding](bhagavathula-2023-unlit-crossing-detection.yml).
     The per-condition means are given only as bar charts. Read by eye to about ±5 m, they are
     as follows. [inference] Source: Figures 16–21, pp. 29–34.
     Intersection, no glare, low/medium/high: approach 162/162/183 m, exit 148/173/179, IDOT

@@ -1,0 +1,33 @@
+class: finding
+label: Bhagavathula and Gibbons 2022 — lighting the intersection box more than doubled detection distance over headlamps alone, and lighting only the approach did almost nothing
+description: |
+  Drivers approached a test intersection at 56 km/h and called out a small gray target at the
+  crosswalks. Against headlamps alone, lighting the intersection box added 137% to 219% to mean
+  detection distance. Lighting both box and approach added 26% to 101%, and lighting only the
+  approach changed it by −14% to 21%. [verified] Source:
+  [Bhagavathula and Gibbons 2022](../../catalog/bhagavathula-gibbons-2022-intersection-lighting.md)
+  p. 22.
+  So where the light falls matters as much as whether there is any. [inference] The authors'
+  account is contrast: box lighting shows a near target dark against a bright background, and
+  approach lighting shows it bright against a dark one. [verified] Source: p. 9.
+properties:
+  method: controlled-experiment
+  effect_value: 137
+  effect_unit: percent added to mean detection distance over headlamps alone, box lighting, lowest of four light levels
+  conditions: |
+    Virginia Smart Road, low beams, no other traffic, five light levels from none to 21 lux.
+    [verified] The target was an 18 cm square on the road, not a pedestrian, so the distances do
+    not carry over to people. [inference]
+  standing: verified
+links:
+  - target: ../mechanism/darkness-detection-delay.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../facility/four-leg-signalized-intersection.yml
+    relationship: observed-at
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/bhagavathula-gibbons-2022-intersection-lighting.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
