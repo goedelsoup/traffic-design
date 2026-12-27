@@ -1,0 +1,32 @@
+class: finding
+label: Saint Paul 2019 — 22% of bicyclists rode on the sidewalk where the street had no bicycle facility, 9% where it had a lane
+description: |
+  Hand counts of where bicyclists crossed a line over the street and its sidewalks. The share on
+  the sidewalk was 22% over 184 counts with no bicycle facility, 17% over 32 with a rideable
+  shoulder, 9% over 162 with a bicycle lane, 8% over 41 on bicycle boulevards and 1% over 88 with
+  an off-street path. [verified] Source:
+  [Saint Paul 2019](../../catalog/saint-paul-2019-bicyclist-pedestrian-count-report.md) Table 1.
+  The 1% for protected lanes rests on three counts. [verified]
+  The streets differ in more than the facility, and nothing adjusts for traffic or speed, so the
+  table does not show what adding a lane would do. [inference]
+properties:
+  method: cross-sectional
+  effect_value: 22
+  effect_unit: percent of bicyclists on the sidewalk, streets with no bicycle facility
+  conditions: |
+    Saint Paul, Minnesota, 4–6 pm, midweek in September, 2013–2019. [verified] The report does
+    not say how counts were averaged. [verified]
+  standing: verified
+links:
+  - target: ../behavior/footway-cycling.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../design-element/painted-cycle-lane.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/saint-paul-2019-bicyclist-pedestrian-count-report.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

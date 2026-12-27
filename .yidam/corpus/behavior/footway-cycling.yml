@@ -3,8 +3,22 @@ label: Cycling on the footway
 description: |
   A rider choosing the footway over the carriageway, on a footway not marked for shared use.
   [inference] It is a choice of where to ride within the street, made where the carriageway
-  feels unsafe or the footway is quicker. [inference] No source read here measures how much
-  riding happens on footways or why. [open]
+  feels unsafe or the footway is quicker. [inference]
+
+  **How much of the riding.** It depends on the street. In Saint Paul, Minnesota, 22% of
+  bicyclists were on the sidewalk where the street had no bicycle facility, 9% where it had a
+  bicycle lane and 1% beside an off-street path, over 518 two-hour counts in 2013–2019. [verified]
+  Source: [Saint Paul 2019](../../catalog/saint-paul-2019-bicyclist-pedestrian-count-report.md)
+  Table 1. In Philadelphia it was 19.8% with no lane, 8.6% with a lane and 2.4% with a buffered
+  one, and single places ran from 1% to 43%. [verified] Source:
+  [Mode Shift 2011](../../catalog/bicycle-coalition-philadelphia-2011-mode-shift.md) Figure 14
+  and Table 3. In Toowoomba, Queensland, where the law allows it, 27% rode on the footpath at 15
+  counted sites. [verified] Source:
+  [Bicycle Network 2018](../../catalog/bicycle-network-2018-toowoomba-footpath-share.md). So
+  about one rider in five used the footway on American city streets with nothing else for them.
+  [inference] These are counted places, not a sample of a country, and no such count was found
+  for Great Britain. [verified] Why riders do it is still [open]: the counts show where they
+  rode and not what they thought.
 
   **Who rides there.** British police records for 2021–2025 place 3,040 injury-collision pedal
   cycles on the footway, against 59,509 on the main carriageway. [verified] Source:
@@ -41,8 +55,25 @@ description: |
   so none of this is a risk rate. [verified] Location is unknown for 15% of cycles, more than
   four times the footway count. [verified] Source: catalog defects. A footway ride that ends in
   no injury, or in a fall with no one reporting it, is absent. [verified]
-  Whether a separated [cycle track](../design-element/cycle-track.yml) draws riders off the
-  footway is [open]. After a [shared lane marking](../control-device/shared-lane-marking.yml)
+
+  **Whether a track or lane draws riders off it.** Every count read points that way, and none has
+  a comparison street. [inference] On two Berlin streets where an advisory lane became a
+  protected lane, footway riding went from 37% to 30% and from 18% to 8%. [verified] Source: the
+  [finding](../finding/pgv-alrutz-2021-berlin-footway-riding.yml). The change is about as large for
+  much less: on 13 Berlin streets whose lanes were only coated green it went from 13% to 5%.
+  [verified] In Honolulu, sidewalk bicycles fell 65% after a protected lane opened, by the city's
+  own account as a news item gives it. [verified] Source:
+  [Streetsblog 2015](../../catalog/streetsblog-2015-honolulu-sidewalk-riding.md).
+  A track does not empty the footway. On 113 German street sides with a cycle path, 6% to 9% of
+  riders still used the footway or other roadside space, about as many as beside cycle lanes. It
+  reached 34% to 46% on some with a path that was winding, or 1 m wide with obstacles. [verified]
+  Source: [Alrutz et al. 2009](../../catalog/alrutz-2009-bast-v184-cyclist-rule-acceptance.md)
+  §5.4. So what draws riders off the footway may be having any clear place to ride, and the
+  separation may add little. [inference] How much of the fall a track itself causes is [open]: a
+  count with comparison streets would settle it. New York's evaluation of Prospect Park West
+  could not be opened.
+
+  After a [shared lane marking](../control-device/shared-lane-marking.yml)
   went in on one Californian street, sidewalk riding rose at one of two count sites. [verified]
   Source: [Sami et al. 2026](../../catalog/sami-2026-sharrows-santa-ana.md) Tables 1–2.
 properties:
@@ -63,6 +94,20 @@ links:
   - target: ../../catalog/dft-stats19-2021-2025-pedal-cycles-on-footway.md
     relationship: cites
   - target: ../../catalog/sami-2026-sharrows-santa-ana.md
+    relationship: cites
+  - target: ../finding/pgv-alrutz-2021-berlin-footway-riding.yml
+    relationship: related-to
+  - target: ../finding/saint-paul-2019-sidewalk-riding-by-facility.yml
+    relationship: related-to
+  - target: ../../catalog/saint-paul-2019-bicyclist-pedestrian-count-report.md
+    relationship: cites
+  - target: ../../catalog/bicycle-coalition-philadelphia-2011-mode-shift.md
+    relationship: cites
+  - target: ../../catalog/bicycle-network-2018-toowoomba-footpath-share.md
+    relationship: cites
+  - target: ../../catalog/streetsblog-2015-honolulu-sidewalk-riding.md
+    relationship: cites
+  - target: ../../catalog/alrutz-2009-bast-v184-cyclist-rule-acceptance.md
     relationship: cites
   - target: ../behavior.ont.yml
     relationship: instance-of
