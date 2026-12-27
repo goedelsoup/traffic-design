@@ -43,7 +43,7 @@ Sorted by: kind, then alphabetically.
 | [pedestrian-gap-acceptance.yml](behavior/pedestrian-gap-acceptance.yml) | behavior | Pedestrian gap acceptance at an uncontrolled crossing | 10 | 10v / 6i / 0o | — | 65 |
 | [pedestrian-red-light-crossing.yml](behavior/pedestrian-red-light-crossing.yml) | behavior | Pedestrian crossing against the signal | 11 | 16v / 11i / 3o | 2v / 0i / 0o | 100 |
 | [pedestrian-scanning-before-crossing.yml](behavior/pedestrian-scanning-before-crossing.yml) | behavior | Pedestrian scanning before crossing (looking left and right) | 7 | 7v / 2i / 1o | — | 43 |
-| [speed-choice.yml](behavior/speed-choice.yml) | behavior | Driver speed choice | 28 | 34v / 23i / 5o | 1v / 2i / 0o | 229 |
+| [speed-choice.yml](behavior/speed-choice.yml) | behavior | Driver speed choice | 28 | 34v / 24i / 5o | 1v / 2i / 0o | 231 |
 | [stop-go-decision-at-yellow.yml](behavior/stop-go-decision-at-yellow.yml) | behavior | Stop-or-go decision at yellow onset | 3 | 0v / 2i / 0o | — | 16 |
 | [walking-direction-along-carriageway.yml](behavior/walking-direction-along-carriageway.yml) | behavior | Which way a pedestrian faces when walking along the carriageway | 13 | 18v / 19i / 1o | 1v / 3i / 0o | 114 |
 | [active-work-zone.yml](context/active-work-zone.yml) | context | Active road work zone | 9 | 17v / 11i / 2o | 2v / 0i / 0o | 97 |
@@ -110,7 +110,7 @@ Sorted by: kind, then alphabetically.
 | [red-light-camera-enforcement.yml](control-scheme/red-light-camera-enforcement.yml) | control-scheme | Red light camera enforcement | 11 | 18v / 12i / 2o | 3v / 5i / 0o | 115 |
 | [right-turn-on-red.yml](control-scheme/right-turn-on-red.yml) | control-scheme | Right turn on red | 4 | 25v / 7i / 2o | — | 97 |
 | [school-crossing-patrol.yml](control-scheme/school-crossing-patrol.yml) | control-scheme | School crossing patrol | 7 | 10v / 10i / 1o | — | 63 |
-| [signed-area-wide-low-speed-limit.yml](control-scheme/signed-area-wide-low-speed-limit.yml) | control-scheme | Signed area-wide low speed limit (30 km/h, 20 mph) | 9 | 22v / 14i / 4o | 0v / 1i / 0o | 98 |
+| [signed-area-wide-low-speed-limit.yml](control-scheme/signed-area-wide-low-speed-limit.yml) | control-scheme | Signed area-wide low speed limit (30 km/h, 20 mph) | 12 | 26v / 16i / 4o | 2v / 1i / 0o | 115 |
 | [transit-signal-priority.yml](control-scheme/transit-signal-priority.yml) | control-scheme | Transit signal priority (green extension) | 9 | 27v / 8i / 1o | 3v / 4i / 0o | 105 |
 | [variable-mandatory-speed-limit.yml](control-scheme/variable-mandatory-speed-limit.yml) | control-scheme | Variable mandatory speed limit (controlled motorway) | 6 | 10v / 7i / 1o | 0v / 1i / 0o | 68 |
 | [yield-on-entry.yml](control-scheme/yield-on-entry.yml) | control-scheme | Yield on entry | 5 | 5v / 3i / 0o | — | 36 |
@@ -241,6 +241,7 @@ Sorted by: kind, then alphabetically.
 | [broach-2011-portland-value-of-avoiding-traffic.yml](finding/broach-2011-portland-value-of-avoiding-traffic.yml) | finding | Broach 2011: Portland cyclists would more than double a trip to avoid a street of 20,000–30,000 vehicles a day with no bike lane | 5 | 4v / 1i / 0o | 0v / 1i / 0o | 30 |
 | [cicchino-2020-protected-lane-odds-by-barrier.yml](finding/cicchino-2020-protected-lane-odds-by-barrier.yml) | finding | Cicchino 2020: heavily separated bike lanes a tenth of a major road's odds of injury, lightly separated one-way lanes no lower | 4 | 1v / 3i / 0o | 0v / 2i / 0o | 31 |
 | [dft-2024-free-flow-speed-limit-exceedance.yml](finding/dft-2024-free-flow-speed-limit-exceedance.yml) | finding | DfT 2024: share of cars over the limit at free-flow sites, 76% at 20 mph and 43% at 30 mph | 6 | 5v / 4i / 0o | 0v / 3i / 0o | 47 |
+| [edinburgh-2022-30mph-streets-slowed-as-much.yml](finding/edinburgh-2022-30mph-streets-slowed-as-much.yml) | finding | Edinburgh 2016–2021: streets cut to 20 mph slowed 1.85 mph, streets kept at 30 mph slowed 2.32 mph | 6 | 5v / 4i / 1o | 2v / 2i / 0o | 44 |
 | [elvik-bjornskau-2017-sin-meta-analysis.yml](finding/elvik-bjornskau-2017-sin-meta-analysis.yml) | finding | Elvik & Bjørnskau 2017 — accidents rise with about the square root of walking and cycling volume | 4 | 10v / 3i / 0o | 0v / 2i / 0o | 45 |
 | [elvik-goel-2019-sin-meta-analysis.yml](finding/elvik-goel-2019-sin-meta-analysis.yml) | finding | Elvik & Goel 2019 — the safety-in-numbers exponent is near 0.4 but varies widely and unexplained | 4 | 12v / 3i / 0o | 0v / 2i / 0o | 45 |
 | [ewing-1999-hump-spacing-recovery.yml](finding/ewing-1999-hump-spacing-recovery.yml) | finding | Ewing 1999 — speeds between humps rise with spacing but stay below pre-calming levels | 6 | 3v / 3i / 0o | 0v / 1i / 0o | 41 |
@@ -271,6 +272,7 @@ Sorted by: kind, then alphabetically.
 | [jacobsen-2003-safety-in-numbers.yml](finding/jacobsen-2003-safety-in-numbers.yml) | finding | Jacobsen 2003 — risk per walker or cyclist falls as walking and cycling increase | 3 | 3v / 2i / 0o | 0v / 1i / 0o | 29 |
 | [johansson-2007-social-force-trajectory-fit.yml](finding/johansson-2007-social-force-trajectory-fit.yml) | finding | Johansson et al. 2007 — social force parameters fitted to video trajectories are poorly identified | 5 | 9v / 3i / 0o | 0v / 1i / 0o | 48 |
 | [kaya-2019-toronto-turns-without-a-look.yml](finding/kaya-2019-toronto-turns-without-a-look.yml) | finding | Kaya 2019 — in 26% of 442 turns at Toronto intersections the driver never looked at a place a cyclist or pedestrian could come from | 5 | 6v / 2i / 0o | 0v / 2i / 0o | 32 |
+| [kokka-2024-edinburgh-casualties-after-20mph.yml](finding/kokka-2024-edinburgh-casualties-after-20mph.yml) | finding | Edinburgh casualties after the 20 mph limits: 0.77 of the change in matched zones, 0.92 of the change in the rest of Scotland | 5 | 9v / 3i / 1o | 2v / 0i / 0o | 44 |
 | [kraemer-benton-2015-wheelchair-pedestrian-mortality.yml](finding/kraemer-benton-2015-wheelchair-pedestrian-mortality.yml) | finding | US wheelchair users died in pedestrian crashes at about a third above the population rate, 2006–2012 | 4 | 10v / 4i / 0o | — | 44 |
 | [lankershim-queue-discharge.yml](finding/lankershim-queue-discharge.yml) | finding | On a signalized Los Angeles arterial in 2005, queued through cars left the stop line at Kentucky's pace, about 1,720 an hour of green, not at the 1,900 later US sites averaged | 7 | 19v / 12i / 1o | 0v / 1i / 0o | 104 |
 | [lankershim-queue-start-wave.yml](finding/lankershim-queue-start-wave.yml) | finding | On a signalized Los Angeles arterial in 2005, the start of motion ran back through queues at a median 24 km/h, varying from queue to queue, and the IDM fitted to the same drivers' following ran it at 30 km/h and discharged too fast | 7 | 13v / 13i / 1o | — | 116 |

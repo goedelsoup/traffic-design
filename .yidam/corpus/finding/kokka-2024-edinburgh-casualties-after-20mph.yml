@@ -1,0 +1,44 @@
+class: finding
+label: "Edinburgh casualties after the 20 mph limits: 0.77 of the change in matched zones, 0.92 of the change in the rest of Scotland"
+description: |
+  Casualties fell faster in Edinburgh than elsewhere after its 20 mph limits, but how much faster
+  depends on the comparison. [inference]
+  Against zones matched by hand elsewhere in Scotland, casualties fell 33% and 13%, a ratio of 0.77.
+  [inference] The authors report the difference, 20%. [verified] Against the city's own earlier
+  trend they fell 17% further than predicted (95% CI 13–22%). [verified] Source:
+  [Kokka et al. 2024](../../catalog/kokka-2024-edinburgh-20mph-casualties.md) Tables 2 and 3.
+  Against all of Scotland outside Glasgow, 2018–19 over 2013–15, the ratio is 0.92 (0.85–0.98).
+  Against Glasgow it is 0.87 (0.80–0.96). By 2023–25 they were 0.81 and 0.82. [verified] Source:
+  [STATS19, Scotland by council](../../catalog/dft-stats19-2010-2025-scotland-casualties-by-council.md).
+  **Why the limit is not shown to be the cause.** Casualties fell 43% on streets cut to 20 mph and
+  42% on streets already there, against 33% on streets kept at 30. [verified] Source: Kokka, Table 1.
+  The measured fall in speed and volume predicted 10% fewer casualties, and 31% fewer were seen.
+  [verified] Source: Table 4. The same sum for the ten largest
+  councils ran from 0.68 to 1.16, and two fell further than Edinburgh. [verified] Source: the
+  STATS19 entry. So councils drift apart this much for other reasons. [inference] The paper's own data
+  stop in December 2018, under ten months after the last zone changed. [verified]
+  So a fall of about a tenth is what the speeds would explain, and the rest is [open].
+properties:
+  method: before-after
+  effect_value: 0.77
+  effect_unit: ratio of the change in casualties, 20 mph zones over matched control zones
+  conditions: |
+    Seven zones of Edinburgh changed between 31 July 2016 and 5 March 2018; signs, publicity and
+    enforcement, no humps; police-recorded casualties. [verified] Walking and cycling volumes were
+    not measured. [verified]
+  standing: verified
+links:
+  - target: ../jurisdiction/scotland.yml
+    relationship: observed-in
+    claim_tag: verified
+    source: kokka-2024-edinburgh-20mph-casualties
+  - target: ../control-scheme/signed-area-wide-low-speed-limit.yml
+    relationship: related-to
+    claim_tag: verified
+    source: kokka-2024-edinburgh-20mph-casualties
+  - target: ../../catalog/kokka-2024-edinburgh-20mph-casualties.md
+    relationship: cites
+  - target: ../../catalog/dft-stats19-2010-2025-scotland-casualties-by-council.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

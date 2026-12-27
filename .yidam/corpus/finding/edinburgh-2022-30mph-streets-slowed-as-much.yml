@@ -1,0 +1,44 @@
+class: finding
+label: "Edinburgh 2016–2021: streets cut to 20 mph slowed 1.85 mph, streets kept at 30 mph slowed 2.32 mph"
+description: |
+  Five years after the before survey, speeds had fallen as far on Edinburgh streets whose limit did
+  not change as on those cut to 20 mph. [inference] On 65 streets cut from 30 to 20 mph, the mean
+  went from 23.77 mph in 2016 to 22.69 in 2019 and 21.92 in 2021. [verified] Streets kept at
+  30 mph were 2.32 mph slower in 2021 than in 2016, and 1.83 mph of that came after 2019.
+  [verified] Source:
+  [City of Edinburgh Council 2022](../../catalog/edinburgh-council-2022-20mph-three-year-evaluation.md)
+  4.2, 4.5.
+  So by 2019 the changed streets had slowed 1.08 mph and the unchanged ones 0.49. By 2021 the falls
+  were 1.85 and 2.32 mph. [inference] The extra fall after the first year therefore cannot be
+  credited to the new limit on the street itself. [inference]
+  Two readings are left. Slower driving on 20 mph streets may have spread to the rest of the city,
+  which the council suggests. [verified] Or something else slowed the whole city; the 2021 survey
+  fell in the COVID-19 period. [inference] Which it was is [open].
+properties:
+  method: before-after
+  effect_value: 0.47
+  effect_unit: mph by which streets kept at 30 mph slowed more than streets cut to 20 mph, 2016 to 2021
+  conditions: |
+    Signed 20 mph limits in Edinburgh; mean speeds surveyed in 2016, 2019 and 2021. The number of
+    30 mph streets is not given and there are no intervals. [verified] One street that slowed by
+    10.41 mph also had its layout changed. [verified]
+  standing: verified
+links:
+  - target: ../jurisdiction/scotland.yml
+    relationship: observed-in
+    claim_tag: verified
+    source: edinburgh-council-2022-20mph-three-year-evaluation
+  - target: ../performance-measure/operating-speed.yml
+    relationship: quantifies
+    claim_tag: inference
+  - target: ../control-scheme/signed-area-wide-low-speed-limit.yml
+    relationship: related-to
+    claim_tag: verified
+    source: edinburgh-council-2022-20mph-three-year-evaluation
+  - target: ../behavior/speed-choice.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/edinburgh-council-2022-20mph-three-year-evaluation.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
