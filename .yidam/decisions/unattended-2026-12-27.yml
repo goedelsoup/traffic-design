@@ -1,0 +1,80 @@
+id: unattended-2026-12-27
+summary: Unattended research rounds on the open claims about how road users behave, until 3 January 2027.
+context: |
+  The corpus has 375 open questions, and 301 of them have stood for more than 500 commits. Almost all are
+  sentences tagged [open] inside a node. Only two links still carry that tag. The mechanism
+  and behavior nodes hold about 80 such sentences. They matter most here, because a prediction of how a
+  design behaves runs through them. Many say what no source read so far has measured, so some phases will
+  find nothing.
+decision: |
+  Phases of the types listed below may land on the baseline without asking, inside these limits.
+  A run may add new sources that anyone can read without signing in or paying.
+rationale: |
+  A pilot of standing authority. It ends on its date, and a sample of what lands is audited.
+  New sources are allowed because they are the usual kind of work here. Seven of the ten phases of 26 and
+  27 November added some, 18 in all. All ten were Investigations, so that is the only type listed.
+  The nodes the calculators read are left out, because city-engine takes its numbers from them. That
+  leaves out a kind of work the November phases did: two of the ten were about a model or the engine pack.
+mandate:
+  scope: >-
+    Settle or narrow the open claims in mechanism and behavior nodes, from published sources that anyone
+    can read. Models, parameters, calculators, the engine pack and new analysis of raw data are out.
+  order:
+    - >-
+      These claims, one node in a phase. Skip one if the node already says the search was made and nothing
+      has changed.
+      raised-crosswalk-deflection: whether a raised crossing alone raises yielding, and where the 45%
+      crash reduction comes from.
+      darkness-detection-delay: how much sooner a driver sees a pedestrian on a lit road than an unlit one.
+      looking-back-before-opening-a-door: how often people look, and whether the Dutch Reach changes it.
+      footway-cycling: how much riding is on footways, and whether a cycle track draws riders off them.
+      driver-scanning-at-intersections: how often drivers skip a side on real roads.
+      crossing-location-choice: how use of a crossing falls with distance from it.
+      speed-choice: who slows when a limit is cut, by how far each was over it.
+      pedestrian-red-light-crossing: how much running the red rises per second of wait.
+      rail-groove-wheel-capture: the crossing angle that catches a wheel, and whether wide tyres or
+      groove inserts help.
+      physical-separation-lowers-cyclist-injury: why the published estimates differ.
+      corner-radius-turning-speed: turning speed at plain kerb corners and with a pedestrian present.
+      micromobility-route-choice: how much cyclists weigh separation from traffic.
+    - >-
+      Other open claims in mechanism nodes, then in behavior nodes, in the order `yidam open-questions`
+      prints them. Prefer one that says no source read measures it over one that says a cause is unproven.
+    - >-
+      Nothing after these. When they are done, stop and say so.
+  phases: [Investigation]
+  until: 2027-01-03
+  stop_at:
+    rounds: 12
+    proposed: 10
+  never:
+    - >-
+      Change a model or parameter node, a file under `.yidam/capabilities/` or `.yidam/computed/`, or any
+      node that `.yidam/capabilities.toml` lists under `reads` or that `engine-pack.json` quotes. Propose
+      the change instead. Three mechanism nodes are among them: density-limits-walking-speed,
+      egress-width-bottleneck and yellow-interval-dilemma-zone.
+    - >-
+      Run `yidam run`, even when `yidam cycle` names it as the next act.
+    - >-
+      Download raw records, such as STATS19 or traffic counts, or compute a new result from them. Simple
+      arithmetic on figures a source prints is allowed, tagged [inference], with the working shown.
+    - >-
+      Tag a claim [verified] from an abstract, a search result or another paper's account, unless the
+      claim says that is where it comes from.
+    - >-
+      Get round a paywall, a sign-in or a refused request, or use a copy the publisher or author did not
+      post. Record that the source could not be read, and go on.
+    - >-
+      Try again to obtain the three studies that speed-choice names as found and not readable: Gouda and
+      El-Basyouny 2017, Hu and McCartt 2016, and Howard et al. 2025.
+    - >-
+      Commit the text or file of a source. Give its address and the page or table in the catalog entry, so
+      that someone else can check the claim.
+    - >-
+      Call an association a cause, or move a mechanism's `standing` to verified. Propose the second, with
+      the text that calls for it.
+    - >-
+      Open, change or commit anything in the phase0-run and phase0-rerun directories or their backups.
+      They hold a labelling exercise and its answer key.
+    - >-
+      Read or change anything in the city-engine repository.
