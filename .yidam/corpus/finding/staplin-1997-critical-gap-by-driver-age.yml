@@ -1,0 +1,40 @@
+class: finding
+label: "Staplin 1997: critical gap for a turn across traffic, 5.9 s at 25–45 and 65–74, 6.6 s at 75 and over"
+description: |
+  Drivers of 75 and over wanted about 0.7 s more gap before turning left across oncoming traffic
+  than drivers of 25–45. [inference] Drivers of 65–74 wanted no more than the younger group.
+  [verified] The means were 5.90 and 5.91 s for women and men of 25–45, 6.01 and 5.84 s at 65–74, and
+  6.71 and 6.55 s at 75 and over. Only the oldest group differed significantly. [verified] that
+  [Staplin et al. 2001](../../catalog/staplin-2001-older-driver-highway-design-handbook.md) p. 91
+  reports it, citing Staplin, Harkey, Lococo and Tarawneh 1997 (not read).
+  A longer critical gap costs capacity. In the standard gap formula, with follow-up time unchanged,
+  0.7 s more cuts the turning capacity by about 14% against 800 oncoming vehicles an hour, were
+  every turner 75 or over. [inference]
+properties:
+  method: cross-sectional
+  effect_value: 0.7
+  effect_unit: seconds added to the critical gap at age 75 and over, against ages 25 to 45
+  conditions: |
+    Four US locations with a 35 mph main road; drivers waiting inside the intersection only. [verified]
+    Sample sizes and spreads are not given in the source read. [verified]
+  standing: verified
+links:
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+    claim_tag: inference
+  - target: ../behavior/gap-acceptance.yml
+    relationship: related-to
+    claim_tag: verified
+    source: staplin-2001-older-driver-highway-design-handbook
+  - target: ../road-user-type/older-driver.yml
+    relationship: related-to
+    claim_tag: verified
+    source: staplin-2001-older-driver-highway-design-handbook
+  - target: ../maneuver/far-side-turn-across-oncoming.yml
+    relationship: related-to
+    claim_tag: verified
+    source: staplin-2001-older-driver-highway-design-handbook
+  - target: ../../catalog/staplin-2001-older-driver-highway-design-handbook.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
