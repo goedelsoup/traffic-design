@@ -46,9 +46,14 @@ description: |
   it still predicted that condition, though less well. [verified] Source: Equations 1–4,
   Modeling Results.
   The study tested young drivers at a standing start, each facing one car that appeared
-  suddenly. [verified] Source: Method. It cannot say how older drivers, rolling turns or
-  a stream of oncoming vehicles would change the share of gaps accepted. [open]
-  Crash records give an indirect answer for older drivers. In British two-vehicle opposing
+  suddenly. [verified] Source: Method. It cannot say how rolling turns or a stream of
+  oncoming vehicles would change the share of gaps accepted. [open]
+  **Driver age.** Drivers of 75 and over wait for a longer gap; drivers of 65–74 do not. [inference]
+  The critical gap was about 5.9 s at 25–45 and at 65–74, and 6.6 s at 75 and over. [verified] Source:
+  [the age finding](../finding/staplin-1997-critical-gap-by-driver-age.yml), secondhand. In Connecticut
+  drivers over 65, taken as one group, matched younger drivers. [verified] Source:
+  [Zhou 2017](../finding/zhou-2017-age-no-effect-left-turn-gap.yml).
+  Crash records show the same threshold, in the opposite direction. In British two-vehicle opposing
   collisions of 2021–2025, using the going-ahead driver as a sample of drivers at those
   junctions, drivers over 75 were about twice as likely as those aged 26–55 to be the one
   turning: odds ratio 2.10 (1.77–2.48), holding junction control and speed limit. Drivers
@@ -60,7 +65,13 @@ description: |
   and from about 66 after dark, than for middle-aged drivers. [inference] That rests on
   induced exposure and on the turner being the driver at fault, which the data do not
   record, and it cannot separate accepting shorter gaps from not seeing the vehicle at all.
-  So how age changes the share of gaps accepted is still [open].
+  The gaps can: the drivers who crash more in this turn ask for more time, not less. So a taste
+  for short gaps is not the likely cause. [inference] Misjudging a fast car is one candidate.
+  In a 1993 study, older drivers as a group left no larger gap for a car at 60 mph than at 30 mph,
+  while younger drivers did. [verified] that
+  [Staplin et al. 2001](../../catalog/staplin-2001-older-driver-highway-design-handbook.md) p. 110
+  reports it, citing Staplin, Lococo and Sim 1993 (not read). Not seeing the car is another. Which
+  one matters more, and whether age changes gaps after dark, is [open].
   When the choice goes wrong on the road, the oncoming vehicle is often a two-wheeler. In Great
   Britain, 2021–2025, police recorded 13,297 two-vehicle junction injury collisions between a
   vehicle turning right and an opposing vehicle going ahead. In 3,184 of them the vehicle
@@ -84,6 +95,16 @@ links:
   - target: ../interaction/far-side-turn-opposing-through-conflict.yml
     relationship: related-to
   - target: ../../catalog/dft-stats19-2021-2025-far-side-turn-opposing.md
+    relationship: cites
+  - target: ../finding/staplin-1997-critical-gap-by-driver-age.yml
+    relationship: related-to
+    claim_tag: verified
+    source: staplin-2001-older-driver-highway-design-handbook
+  - target: ../finding/zhou-2017-age-no-effect-left-turn-gap.yml
+    relationship: related-to
+    claim_tag: verified
+    source: zhou-2017-left-turn-gap-acceptance-connecticut
+  - target: ../../catalog/staplin-2001-older-driver-highway-design-handbook.md
     relationship: cites
   - target: ../maneuver.ont.yml
     relationship: instance-of

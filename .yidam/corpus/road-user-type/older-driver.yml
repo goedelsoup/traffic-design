@@ -74,6 +74,13 @@ description: |
   [STATS19, far-side turn against opposing traffic](../../catalog/dft-stats19-2021-2025-far-side-turn-opposing.md).
   The comparison uses the going-ahead driver as exposure, which is an assumption.
   [inference] See [turning across oncoming traffic](../maneuver/far-side-turn-across-oncoming.yml).
+  Those over 75 do not take shorter gaps. They wait for about 0.7 s more than drivers of 25–45, and
+  drivers of 65–74 wait for no more. [inference] Source:
+  [the age finding](../finding/staplin-1997-critical-gap-by-driver-age.yml). They also turn more
+  slowly: at one US junction, drivers over 70 had the lowest average speed through a left turn
+  (p = 0.010), in a very small sample. [verified] Source:
+  [Angell et al. 2015](../../catalog/angell-2015-driver-behavior-turns-by-age.md) p. 56. A slower
+  turn uses up some of the extra gap. [inference]
 properties:
   protection: enclosed
 links:
@@ -110,6 +117,12 @@ links:
   - target: ../maneuver/far-side-turn-across-oncoming.yml
     relationship: related-to
   - target: ../../catalog/dft-stats19-2021-2025-crossing-type-darkness.md
+    relationship: cites
+  - target: ../finding/staplin-1997-critical-gap-by-driver-age.yml
+    relationship: related-to
+    claim_tag: verified
+    source: staplin-2001-older-driver-highway-design-handbook
+  - target: ../../catalog/angell-2015-driver-behavior-turns-by-age.md
     relationship: cites
   - target: ../road-user-type.ont.yml
     relationship: instance-of

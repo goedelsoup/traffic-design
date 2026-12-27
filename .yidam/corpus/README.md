@@ -36,7 +36,7 @@ Sorted by: kind, then alphabetically.
 | [driver-yielding.yml](behavior/driver-yielding.yml) | behavior | Driver yielding to pedestrians | 7 | 7v / 4i / 2o | — | 52 |
 | [e-bike-red-light-running.yml](behavior/e-bike-red-light-running.yml) | behavior | E-bike rider running a red light | 7 | 17v / 15i / 7o | 1v / 2i / 0o | 97 |
 | [footway-cycling.yml](behavior/footway-cycling.yml) | behavior | Cycling on the footway | 16 | 25v / 11i / 3o | — | 113 |
-| [gap-acceptance.yml](behavior/gap-acceptance.yml) | behavior | Gap acceptance at a yield-controlled entry | 8 | 13v / 7i / 1o | 1v / 0i / 0o | 72 |
+| [gap-acceptance.yml](behavior/gap-acceptance.yml) | behavior | Gap acceptance at a yield-controlled entry | 12 | 16v / 8i / 1o | 3v / 0i / 0o | 94 |
 | [looking-back-before-opening-a-door.yml](behavior/looking-back-before-opening-a-door.yml) | behavior | Looking back before opening a vehicle door | 10 | 12v / 8i / 2o | 1v / 4i / 0o | 85 |
 | [micromobility-route-choice.yml](behavior/micromobility-route-choice.yml) | behavior | Micromobility route choice | 7 | 13v / 4i / 3o | 0v / 1i / 0o | 59 |
 | [passing-clearance-choice.yml](behavior/passing-clearance-choice.yml) | behavior | Passing-clearance choice | 5 | 4v / 2i / 1o | — | 30 |
@@ -315,6 +315,7 @@ Sorted by: kind, then alphabetically.
 | [smith-2002-single-hump-speed-decay.yml](finding/smith-2002-single-hump-speed-decay.yml) | finding | Smith et al. 2002 — a single temporary hump's speed reduction was gone 300–400 ft downstream | 5 | 5v / 1i / 0o | 0v / 1i / 0o | 36 |
 | [ssam-2008-conflict-crash-correlation.yml](finding/ssam-2008-conflict-crash-correlation.yml) | finding | FHWA SSAM 2008 — simulated conflicts rank intersections by crashes less well than traffic volume does | 4 | 3v / 1i / 0o | — | 35 |
 | [stagoff-belfort-2025-nyc-speed-camera-collisions.yml](finding/stagoff-belfort-2025-nyc-speed-camera-collisions.yml) | finding | New York City speed cameras and reported collisions (Stagoff-Belfort et al. 2025) | 3 | 14v / 7i / 1o | — | 60 |
+| [staplin-1997-critical-gap-by-driver-age.yml](finding/staplin-1997-critical-gap-by-driver-age.yml) | finding | Staplin 1997: critical gap for a turn across traffic, 5.9 s at 25–45 and 65–74, 6.6 s at 75 and over | 6 | 4v / 2i / 0o | 3v / 1i / 0o | 40 |
 | [stern-2018-single-vehicle-wave-damping.yml](finding/stern-2018-single-vehicle-wave-damping.yml) | finding | Stern et al. 2018 — controlling one car of 21–22 on a ring cut velocity variability by 50–81% | 6 | 4v / 2i / 0o | 0v / 2i / 0o | 38 |
 | [sugiyama-2008-jam-without-bottleneck.yml](finding/sugiyama-2008-jam-without-bottleneck.yml) | finding | Sugiyama et al. 2008 — 22 cars on a 230 m ring formed a jam with no bottleneck, travelling backward at about 20 km/h | 5 | 5v / 1i / 0o | 0v / 2i / 0o | 34 |
 | [suman-2026-patna-safety-margin.yml](finding/suman-2026-patna-safety-margin.yml) | finding | Suman et al. 2026 — in Patna, pedestrians kept about a second less margin from two-wheelers than from trucks and buses at the same gap | 5 | 10v / 5i / 1o | 0v / 2i / 0o | 52 |
@@ -333,6 +334,7 @@ Sorted by: kind, then alphabetically.
 | [zegeer-2005-marked-crosswalk-multilane-crashes.yml](finding/zegeer-2005-marked-crosswalk-multilane-crashes.yml) | finding | Zegeer et al. — on busy multilane roads, marked crosswalks alone had more pedestrian crashes than unmarked ones | 6 | 3v / 3i / 0o | 0v / 2i / 0o | 38 |
 | [zegeer-2005-multiple-threat-share.yml](finding/zegeer-2005-multiple-threat-share.yml) | finding | Zegeer et al. — multiple-threat crashes were 17.6% of crashes at marked crosswalks and none at unmarked ones | 5 | 3v / 1i / 0o | — | 28 |
 | [zegeer-2005-raised-median-crash-rate.yml](finding/zegeer-2005-raised-median-crash-rate.yml) | finding | Zegeer et al. — a raised median went with lower pedestrian crash rates at marked crosswalks | 5 | 4v / 1i / 0o | 0v / 2i / 0o | 31 |
+| [zhou-2017-age-no-effect-left-turn-gap.yml](finding/zhou-2017-age-no-effect-left-turn-gap.yml) | finding | Zhou 2017: drivers of 65 and over took the same gaps as younger drivers when turning across traffic | 6 | 2v / 3i / 0o | 3v / 1i / 0o | 39 |
 | [bottleneck-capacity-drop.yml](flow-phenomenon/bottleneck-capacity-drop.yml) | flow-phenomenon | Bottleneck capacity drop | 7 | 7v / 6i / 1o | 0v / 2i / 0o | 58 |
 | [bottleneck-lane-formation.yml](flow-phenomenon/bottleneck-lane-formation.yml) | flow-phenomenon | Lane formation in a bottleneck (the zipper effect) | 9 | 14v / 8i / 2o | — | 74 |
 | [bus-bunching.yml](flow-phenomenon/bus-bunching.yml) | flow-phenomenon | Bus bunching | 4 | 8v / 5i / 1o | 0v / 1i / 0o | 44 |
@@ -424,7 +426,7 @@ Sorted by: kind, then alphabetically.
 | [crossing-away-from-crosswalk.yml](maneuver/crossing-away-from-crosswalk.yml) | maneuver | Crossing away from a crosswalk | 12 | 8v / 11i / 1o | 1v / 0i / 0o | 71 |
 | [crosswalk-crossing.yml](maneuver/crosswalk-crossing.yml) | maneuver | Crossing at a crosswalk | 5 | 0v / 3i / 0o | — | 22 |
 | [escalator-boarding.yml](maneuver/escalator-boarding.yml) | maneuver | Boarding an escalator | 4 | 12v / 9i / 3o | — | 60 |
-| [far-side-turn-across-oncoming.yml](maneuver/far-side-turn-across-oncoming.yml) | maneuver | Far-side turn across oncoming traffic | 6 | 12v / 14i / 2o | 1v / 1i / 0o | 89 |
+| [far-side-turn-across-oncoming.yml](maneuver/far-side-turn-across-oncoming.yml) | maneuver | Far-side turn across oncoming traffic | 9 | 15v / 16i / 2o | 3v / 1i / 0o | 110 |
 | [filtering-past-stationary-traffic.yml](maneuver/filtering-past-stationary-traffic.yml) | maneuver | Filtering past stationary traffic | 12 | 16v / 9i / 2o | 2v / 3i / 0o | 93 |
 | [freeway-lane-change.yml](maneuver/freeway-lane-change.yml) | maneuver | Freeway lane change | 9 | 11v / 6i / 2o | 2v / 1i / 0o | 70 |
 | [going-ahead-on-a-bend.yml](maneuver/going-ahead-on-a-bend.yml) | maneuver | Going ahead on a bend | 10 | 18v / 21i / 3o | 0v / 2i / 0o | 101 |
@@ -735,7 +737,7 @@ Sorted by: kind, then alphabetically.
 | [motorcycle-delivery-rider.yml](road-user-type/motorcycle-delivery-rider.yml) | road-user-type | Motorcycle delivery rider | 5 | 12v / 8i / 3o | 1v / 0i / 0o | 64 |
 | [motorcyclist.yml](road-user-type/motorcyclist.yml) | road-user-type | Motorcyclist (rider of a motorized two-wheeler) | 17 | 15v / 14i / 4o | 0v / 1i / 0o | 118 |
 | [older-cyclist.yml](road-user-type/older-cyclist.yml) | road-user-type | Older cyclist | 9 | 14v / 8i / 2o | 0v / 3i / 0o | 68 |
-| [older-driver.yml](road-user-type/older-driver.yml) | road-user-type | Older driver | 17 | 17v / 13i / 1o | 0v / 2i / 0o | 115 |
+| [older-driver.yml](road-user-type/older-driver.yml) | road-user-type | Older driver | 19 | 18v / 15i / 1o | 1v / 2i / 0o | 128 |
 | [older-pedestrian.yml](road-user-type/older-pedestrian.yml) | road-user-type | Older pedestrian | 11 | 14v / 9i / 2o | 0v / 1i / 0o | 81 |
 | [pedestrian-with-low-vision.yml](road-user-type/pedestrian-with-low-vision.yml) | road-user-type | Pedestrian with low vision | 4 | 12v / 4i / 3o | 1v / 1i / 0o | 48 |
 | [pedestrian-with-luggage.yml](road-user-type/pedestrian-with-luggage.yml) | road-user-type | Pedestrian with luggage | 7 | 10v / 7i / 1o | 1v / 3i / 0o | 63 |

@@ -1,0 +1,39 @@
+class: finding
+label: "Zhou 2017: drivers of 65 and over took the same gaps as younger drivers when turning across traffic"
+description: |
+  At six Connecticut junctions without signals, a driver's age did not significantly change the
+  chance of accepting a gap when turning left from the main road. [verified] Source:
+  [Zhou et al. 2017](../../catalog/zhou-2017-left-turn-gap-acceptance-connecticut.md) Table 5.
+  In seconds, the critical gap at 65 and over was 0.08 s shorter than at 25–44, with a 95% interval
+  from 0.41 s shorter to 0.26 s longer. [inference]
+  So a shift of 0.7 s across everyone over 65 is ruled out here. [inference] That does not
+  contradict the [finding at four other US locations](staplin-1997-critical-gap-by-driver-age.yml),
+  where the shift began only at 75: this study put everyone over 65 in one group. [inference]
+properties:
+  method: cross-sectional
+  effect_value: -0.08
+  effect_unit: seconds difference in critical gap, age 65 and over less age 25 to 44
+  conditions: |
+    967 drivers and 4,652 gaps, 879 of them faced by drivers judged 65 or over; daylight, limits of
+    30 to 45 mph; age judged by eye. [verified]
+  standing: verified
+links:
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+    claim_tag: verified
+    source: zhou-2017-left-turn-gap-acceptance-connecticut
+  - target: ../behavior/gap-acceptance.yml
+    relationship: related-to
+    claim_tag: verified
+    source: zhou-2017-left-turn-gap-acceptance-connecticut
+  - target: ../maneuver/far-side-turn-across-oncoming.yml
+    relationship: related-to
+    claim_tag: verified
+    source: zhou-2017-left-turn-gap-acceptance-connecticut
+  - target: staplin-1997-critical-gap-by-driver-age.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/zhou-2017-left-turn-gap-acceptance-connecticut.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
