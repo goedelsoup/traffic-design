@@ -32,7 +32,7 @@ Sorted by: kind, then alphabetically.
 | [cyclist-lateral-position.yml](behavior/cyclist-lateral-position.yml) | behavior | Cyclist lateral position on a cycle track | 8 | 19v / 5i / 2o | 2v / 2i / 0o | 77 |
 | [cyclist-red-light-running.yml](behavior/cyclist-red-light-running.yml) | behavior | Cyclist running a red light | 6 | 11v / 6i / 3o | 0v / 1i / 0o | 56 |
 | [driver-phone-use.yml](behavior/driver-phone-use.yml) | behavior | Driver phone use while driving | 3 | 10v / 4i / 2o | 1v / 0i / 0o | 42 |
-| [driver-scanning-at-intersections.yml](behavior/driver-scanning-at-intersections.yml) | behavior | Driver head scanning on the approach to an intersection | 12 | 11v / 9i / 1o | 0v / 3i / 0o | 78 |
+| [driver-scanning-at-intersections.yml](behavior/driver-scanning-at-intersections.yml) | behavior | Driver head scanning on the approach to an intersection | 17 | 16v / 13i / 1o | 0v / 3i / 0o | 113 |
 | [driver-yielding.yml](behavior/driver-yielding.yml) | behavior | Driver yielding to pedestrians | 7 | 7v / 4i / 2o | — | 52 |
 | [e-bike-red-light-running.yml](behavior/e-bike-red-light-running.yml) | behavior | E-bike rider running a red light | 7 | 17v / 15i / 7o | 1v / 2i / 0o | 97 |
 | [footway-cycling.yml](behavior/footway-cycling.yml) | behavior | Cycling on the footway | 16 | 25v / 11i / 3o | — | 113 |
@@ -264,6 +264,7 @@ Sorted by: kind, then alphabetically.
 | [islam-2023-pet-at-yellow-end.yml](finding/islam-2023-pet-at-yellow-end.yml) | finding | Islam et al. 2023 — post-encroachment time drops to 0.8 s as yellow turns red | 4 | 3v / 3i / 0o | 0v / 1i / 0o | 33 |
 | [jacobsen-2003-safety-in-numbers.yml](finding/jacobsen-2003-safety-in-numbers.yml) | finding | Jacobsen 2003 — risk per walker or cyclist falls as walking and cycling increase | 3 | 3v / 2i / 0o | 0v / 1i / 0o | 29 |
 | [johansson-2007-social-force-trajectory-fit.yml](finding/johansson-2007-social-force-trajectory-fit.yml) | finding | Johansson et al. 2007 — social force parameters fitted to video trajectories are poorly identified | 5 | 9v / 3i / 0o | 0v / 1i / 0o | 48 |
+| [kaya-2019-toronto-turns-without-a-look.yml](finding/kaya-2019-toronto-turns-without-a-look.yml) | finding | Kaya 2019 — in 26% of 442 turns at Toronto intersections the driver never looked at a place a cyclist or pedestrian could come from | 5 | 6v / 2i / 0o | 0v / 2i / 0o | 32 |
 | [kraemer-benton-2015-wheelchair-pedestrian-mortality.yml](finding/kraemer-benton-2015-wheelchair-pedestrian-mortality.yml) | finding | US wheelchair users died in pedestrian crashes at about a third above the population rate, 2006–2012 | 4 | 10v / 4i / 0o | — | 44 |
 | [lankershim-queue-discharge.yml](finding/lankershim-queue-discharge.yml) | finding | On a signalized Los Angeles arterial in 2005, queued through cars left the stop line at Kentucky's pace, about 1,720 an hour of green, not at the 1,900 later US sites averaged | 7 | 19v / 12i / 1o | 0v / 1i / 0o | 104 |
 | [lankershim-queue-start-wave.yml](finding/lankershim-queue-start-wave.yml) | finding | On a signalized Los Angeles arterial in 2005, the start of motion ran back through queues at a median 24 km/h, varying from queue to queue, and the IDM fitted to the same drivers' following ran it at 30 km/h and discharged too fast | 7 | 13v / 13i / 1o | — | 116 |

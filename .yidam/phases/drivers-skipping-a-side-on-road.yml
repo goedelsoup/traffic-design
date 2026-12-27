@@ -1,0 +1,9 @@
+format_version: 1
+phase: drivers-skipping-a-side-on-road
+type: Investigation
+input:
+  commit: 201efe25812d6d6ea7749db04f3f4c590a0878dd
+  manifest_sha256: eebcc7e7e19d2d22935d239afc26fa47c021da933add0513b1a40dc98e6d3d69
+  config_sha256: 82b9412261a2e2e21607b5ae10948732594fe0bdda601f0c303c0a14169d7129
+  kuten: inquiry
+  kuten_revision: 2

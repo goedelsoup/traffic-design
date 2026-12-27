@@ -44,8 +44,33 @@ description: |
   **Limits.** It was a simulator, with small groups of 14 to 15 normal-vision drivers, and no
   eye tracker, so a small head turn with a large eye movement counts as a small scan.
   [verified] Source: the catalog entry's defects. The target was a standing figure, not a
-  moving vehicle. [verified] How often drivers skip a side on real roads, at signals or at
-  uncontrolled junctions, is [open] in this corpus.
+  moving vehicle. [verified]
+
+  **On real roads.** Drivers often skip the near side when they turn right. In Toronto, 26 drivers
+  wearing an eye tracker made 442 turns, and in 117 of them, 26%, they never looked at a place a
+  cyclist or pedestrian could come from. Most of what was missed was the right mirror or the look
+  over the shoulder. [verified] Source: the
+  [finding](../finding/kaya-2019-toronto-turns-without-a-look.yml). In a second city, Guelph, the
+  same laboratory found it in 31 of 228 turns, about 14%. [verified] Source:
+  [Powell 2024](../../catalog/powell-2024-scanning-failures-guelph.md) Table 9. The two shares
+  differ and the sites were picked differently, so neither is a rate for turns in general.
+  [inference]
+  It varies widely from turn to turn. [inference] In Toronto it was 15 of 25 at one stop
+  sign, 14 of 26 at one turn with no control and between 0 and 11 of about 25 at signals.
+  [verified] Source: [Kaya 2019](../../catalog/kaya-2019-visual-attention-failures-toronto.md)
+  Tables 6 and 12.
+  Along a whole route in Connecticut, gaze came near 80.1% of the people walking or riding on the
+  right and 70.4% of those on the left. [verified] Source:
+  [Shirani et al. 2026](../../catalog/shirani-2026-vulnerable-road-user-detection.md). That is the
+  other way round from the simulator, where the right was skipped more. [inference] The two do not
+  measure the same thing: one asks whether the head turned to a side road, the other whether the
+  eyes came near a person. [inference]
+
+  **Still open.** How often drivers on real roads enter a junction without looking along the cross
+  road to one side for traffic is [open]. The Toronto and Guelph codes are about people walking and
+  cycling. A federal study of rural stop signs gives the time spent scanning, 5.1 s in the last
+  30 m, and no count of skipped sides. [verified] Source:
+  [FHWA 2017](../../catalog/fhwa-2017-shrp2-rural-stop-controlled-approach.md).
 properties:
   behavior_kind: attention
 links:
@@ -73,6 +98,16 @@ links:
   - target: ../../catalog/robbins-2019-saw-but-forgot.md
     relationship: cites
   - target: ../../catalog/bowers-2019-head-scanning-at-intersections.md
+    relationship: cites
+  - target: ../finding/kaya-2019-toronto-turns-without-a-look.yml
+    relationship: related-to
+  - target: ../../catalog/kaya-2019-visual-attention-failures-toronto.md
+    relationship: cites
+  - target: ../../catalog/powell-2024-scanning-failures-guelph.md
+    relationship: cites
+  - target: ../../catalog/shirani-2026-vulnerable-road-user-detection.md
+    relationship: cites
+  - target: ../../catalog/fhwa-2017-shrp2-rural-stop-controlled-approach.md
     relationship: cites
   - target: ../behavior.ont.yml
     relationship: instance-of
