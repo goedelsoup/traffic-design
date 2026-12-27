@@ -83,6 +83,15 @@ description: |
   of pedestrians to finish crossing the intersection in time." [verified] So the evidence on
   starting is small and mixed: no clear change in one city, more late starts in another, and
   no loss in finishing in time in either. [inference]
+
+  **How fast they cross.** In Winnipeg, mean crossing speed at five intersections in the 22 weeks after
+  countdowns went in was 1.43 m/s for those who looked 20 to 64 and 1.19 m/s for those who looked 65 or
+  over. An earlier sample without countdowns had 1.61 and 1.36 m/s. [verified] Source:
+  [Campbell 2014](../../catalog/campbell-2014-winnipeg-countdown-walking-speed.md) Table 4. Knowing the
+  time left may let people drop back towards their [footway speed](../human-factor/walking-speed.yml).
+  [inference] The earlier sample pooled eight intersections, not the same five, and there was no
+  comparison group. [verified] So whether the countdown caused the fall is [open].
+
   A countdown also fixes the clearance. UK guidance says "on-crossing detection cannot be used
   with pedestrian countdown as this requires a fixed blackout period". [verified] Source:
   [Traffic Signs Manual ch. 6](../../catalog/dft-2019-traffic-signs-manual-chapter-6.md)
@@ -108,6 +117,11 @@ links:
   - target: ../../catalog/markowitz-2006-sf-countdown-pilot.md
     relationship: cites
   - target: ../../catalog/mead-2014-pedestrian-roadway-measures-review.md
+    relationship: cites
+  - target: ../human-factor/walking-speed.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/campbell-2014-winnipeg-countdown-walking-speed.md
     relationship: cites
   - target: ../control-device.ont.yml
     relationship: instance-of
