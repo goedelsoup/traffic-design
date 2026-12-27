@@ -10,7 +10,14 @@ description: |
   An attribute the paper calls "shared lane", which its methods do not define, ranged from 27%
   to 208%, and pedestrian space from a 22% cut to a 28% penalty. [verified] The cycle-lane and cycle-track effects held in every time period, while the
   pedestrian-space effect changed sign between periods. [verified]
-  Why separation is valued is not shown by these data. The authors' reading is that riders
+  Cyclists show the same pull, more weakly: a lane or path beside the road felt 20 to 25% shorter in
+  Copenhagen. [verified] Source:
+  [Prato et al. 2018](../../catalog/prato-2018-copenhagen-cyclist-route-choice.md) Table 3. In
+  Portland, in a model that includes traffic volume, a bike lane only cancelled the penalty of the
+  traffic beside it. [verified] Source:
+  [Broach et al. 2011](../../catalog/broach-2011-portland-bicycle-route-choice.md) p. 10. That fits
+  riders avoiding motor traffic, for cyclists in one city. [inference]
+  Why separation is valued is not shown by the e-scooter data. The authors' reading is that riders
   avoid motor traffic. [verified] The models omit motor-traffic volume, slope and surface, so
   separated links may also be quieter, flatter or smoother. [inference] The mechanism is
   therefore recorded as an inference.
@@ -34,6 +41,10 @@ links:
   - target: ../../catalog/schumann-2025.md
     relationship: cites
   - target: ../../catalog/lusk-2011.md
+    relationship: cites
+  - target: ../../catalog/prato-2018-copenhagen-cyclist-route-choice.md
+    relationship: cites
+  - target: ../../catalog/broach-2011-portland-bicycle-route-choice.md
     relationship: cites
   - target: ../mechanism.ont.yml
     relationship: instance-of
