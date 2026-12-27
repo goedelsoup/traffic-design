@@ -5,20 +5,42 @@ description: |
   raised crosswalks were 4 to 6.5 km/h lower than at matched control sites without other
   devices; one of the two comparisons was significant. [verified] Source:
   [FHWA-RD-00-104](../../catalog/fhwa-rd-00-104.md).
-  That it also raises yielding is not supported by the evidence read. The only raised
-  crosswalk tested alone showed 1.2% yielding against 1.0% at control. The large gain, 79% from
-  31%, was at a site that also had an overhead flasher, and its authors could not apportion
-  it. [verified] The yielding step is [open].
-  FHWA's STEP guidance gives a 45% pedestrian-crash reduction (CMF 0.55) for raised
-  crosswalks, cited to Elvik et al. 2004. That report does not contain the figure, so its basis
-  is [open]. Sources: [FHWA STEP Guide](../../catalog/fhwa-step-guide-2018.md),
+  **Yielding.** Raised crossings built with other changes have been followed by large gains. On
+  Israeli arterials, with a hump 15–20 m ahead and added signs, mean speeds fell to 22–37 km/h.
+  Yielding in the far lane rose from between 31% and 63% to between 73% and 100% at the four
+  crosswalks where it had been low. [verified] Source:
+  [Gitelman et al. 2015](../../catalog/gitelman-2015-raised-crossings-slides.md). In Minneapolis it
+  rose from 7% to 86%, where the crossing was also newly marked, signed and narrowed. [verified]
+  Source: [City of Minneapolis 2019](../../catalog/minneapolis-2019-hennepin-midblock-crossing.md).
+  Neither had a flasher. [verified] So deflection that brings traffic down to about 30 km/h
+  probably does raise yielding where it was low. [inference]
+  The raised crossing by itself is another matter. The only one tested alone showed 1.2% yielding
+  against 1.0% at control, and there median speed was 34.6 against 38.6 km/h, not a significant
+  difference. A site with 79% against 31% also had an overhead flasher, and its authors could not
+  apportion the gain. [verified] Source: [FHWA-RD-00-104](../../catalog/fhwa-rd-00-104.md).
+  That site barely slowed its traffic, so it may show a weak ramp rather than a failed mechanism.
+  [inference] Whether a raised crossing alone raises yielding is still [open]: no study read adds
+  one to a marked crossing and changes nothing else. A study of ramps among other features at 20
+  English courtesy crossings (Anciaes et al. 2020) was found, but the repository refused the
+  request.
+  **The 45% crash reduction.** FHWA's STEP guidance gives raised crosswalks a CMF of 0.55 for
+  pedestrian crashes and cites Elvik et al. 2004, a report that does not contain it. [verified]
+  The CMF Clearinghouse holds the same 0.55, for vehicle–pedestrian injury crashes on two-lane
+  local streets, and credits it to another 2004 work, Elvik and Vaa's *Handbook of Road Safety
+  Measures*. [verified] So the guidance most likely cites the wrong one of the two. [inference]
+  Sources: [Clearinghouse records 135–137](../../catalog/cmf-clearinghouse-raised-crosswalks.md),
+  [FHWA STEP Guide](../../catalog/fhwa-step-guide-2018.md),
   [Elvik et al. 2004](../../catalog/elvik-2004-power-model.md).
+  The figure is weaker than it looks. The record gives no standard error. Gitelman's slides report
+  the Handbook's 2009 edition as 42% fewer pedestrian accidents, with an interval from 70% fewer
+  to 11% more. [verified] So a pedestrian effect of nil is not ruled out. [inference] Which studies lie
+  behind either figure is [open], since the Handbook was not obtained.
 properties:
   pathway: |
     A raised crossing means vertical acceleration that is uncomfortable at speed → the driver
     slows before the crossing → at lower speed the stopping distance is shorter and the
-    pedestrian is in view for longer → yielding becomes easier. [inference] Whether it becomes
-    more likely, without other cues, is [open].
+    pedestrian is in view for longer → yielding becomes easier, and more likely where the slowing
+    is large. [inference] Whether it becomes more likely without other cues is [open].
   standing: inference
 links:
   - target: ../design-element/raised-crosswalk.yml
@@ -32,6 +54,12 @@ links:
     relationship: produces
     effect: ambiguous
   - target: ../../catalog/fhwa-rd-00-104.md
+    relationship: cites
+  - target: ../../catalog/gitelman-2015-raised-crossings-slides.md
+    relationship: cites
+  - target: ../../catalog/minneapolis-2019-hennepin-midblock-crossing.md
+    relationship: cites
+  - target: ../../catalog/cmf-clearinghouse-raised-crosswalks.md
     relationship: cites
   - target: ../../catalog/fhwa-step-guide-2018.md
     relationship: cites

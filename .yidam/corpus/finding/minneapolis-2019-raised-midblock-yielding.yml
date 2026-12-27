@@ -1,0 +1,32 @@
+class: finding
+label: Minneapolis 2019 — yielding rose from 7% to 86% when an unmarked midblock crossing was raised, marked, signed and narrowed
+description: |
+  On Hennepin Avenue South, drivers yielded in 7% of crossings with a driver present before
+  reconstruction and in 86% after. A crossing raised to footway level had been built there, with
+  no active warning device. The 85th-percentile speed fell from 27.5 to 25 mph. [verified] Source:
+  [City of Minneapolis 2019](../../catalog/minneapolis-2019-hennepin-midblock-crossing.md).
+  Before, there was no marked crossing at all. The marking, the signs, a crossing cut from 44 to
+  32 ft and the removal of parking all came with the raising. [verified] So the gain is the
+  package's, and most of it may be the marking. [inference]
+properties:
+  method: before-after
+  effect_value: 79
+  effect_unit: percentage points of crossings, with a driver present, where the driver yielded
+  conditions: |
+    One site and one 16-hour day each side, in February 2017 and July 2019, with no comparison
+    site and no significance test. [verified]
+  standing: verified
+links:
+  - target: ../mechanism/raised-crosswalk-deflection.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../performance-measure/driver-yielding-rate.yml
+    relationship: quantifies
+  - target: ../facility/uncontrolled-pedestrian-crossing.yml
+    relationship: observed-at
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/minneapolis-2019-hennepin-midblock-crossing.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

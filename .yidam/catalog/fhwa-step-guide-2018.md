@@ -27,4 +27,5 @@ Countermeasure Tech Sheet.
 
 **Provenance of the 0.55.** The cited Elvik et al. 2004 report (TØI 740/2004) was obtained and
 searched in full. It does not mention raised crosswalks or speed tables, and no 0.55 in it
-relates to them. The derivation of the figure is unknown.
+relates to them. The CMF Clearinghouse credits the same 0.55 to Elvik and Vaa's *Handbook of Road
+Safety Measures*, also 2004; see [its records 135–137](cmf-clearinghouse-raised-crosswalks.md).
