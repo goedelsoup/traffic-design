@@ -9,7 +9,9 @@ description: |
   improvement was attributable to the raised crosswalk and what part was attributable to the
   flasher". [verified] Source: [FHWA-RD-00-104](../../catalog/fhwa-rd-00-104.md).
   The only test of a raised crosswalk on its own found no yielding effect. This counts against
-  the mechanism's yielding step, though it is one site. [inference]
+  the mechanism's yielding step, though it is one site. [inference] It is also a site where speeds
+  hardly differed from control. Where a raised crossing and a hump ahead halved speeds,
+  [yielding rose](gitelman-2015-raised-crossing-yielding.yml). [inference]
 properties:
   method: cross-sectional
   effect_value: 0.2
