@@ -139,12 +139,31 @@ description: |
   add up to a queue; see the
   [rubbernecking slowdown](../flow-phenomenon/opposite-direction-rubbernecking-slowdown.yml).
   [inference]
-  **Who slows when the limit falls.** The limit cuts above are reported as falls in the
-  mean or the weighted mean, not by how far each driver was over the old or new limit.
-  [verified] So whether a cut slows most the drivers furthest above it, and the fall as a
-  share of a driver's excess over the limit, are [open]. The Maine counts tie large excesses
-  to volume, not to a limit change. [verified] How traffic already well above both the old and
-  the new limit responds is [open] too.
+  **Who slows when the limit falls.** The fastest traffic slows most, in three of the four places
+  read, but by little. [inference]
+  - *England, 30 to 20 mph, signs only.* The 85th percentile fell 0.72 mph and the median 0.38 mph
+    more than on comparison roads. Before any comparison, roads with a median under 20 mph fell
+    0.2 mph, those at 20–24 mph 0.9 and those over 24 mph 1.3. [verified] Source:
+    [Atkins et al. 2018](../../catalog/atkins-2018-20mph-research-study.md) Table 25 and Figure 20;
+    see [the finding](../finding/atkins-2018-20mph-fall-by-before-speed.yml).
+  - *Boston, 30 to 25 mph.* Against Providence, the odds of a car going over 25, 30 and 35 mph
+    fell 2.9%, 8.5% and 29.3%, while the mean fell 0.3%. [verified] that the abstract says so; the
+    paper was not read. Source:
+    [Hu & Cicchino 2020](../../catalog/hu-cicchino-2020-boston-25mph-limit.md).
+  - *Portland, 25 to 20 mph.* The same odds fell 15.9%, 33.6% and 49.6% and the mean stayed at
+    about 22 mph, with no comparison group. [verified] Source:
+    [PBOT 2020](../../catalog/pbot-2020-portland-20mph-speed-analysis.md) Tables 1–2.
+  - *St. Louis Park, Minnesota.* Speeds fell 1–2 mph on streets whose limit was cut and on streets
+    whose limit was not, and the spread of speeds rose slightly. [verified] Source:
+    [MnDOT 2023-22TS](../../catalog/mndot-2023-22ts-urban-speed-limit-changes.md).
+  So a cut can thin out large excesses while the mean hardly moves, and a study that reports only
+  the mean will miss it. [inference] Measured against the new limit the pattern turns round: roads
+  with a median of 26.5 mph gave up 1.3 of their 6.5 mph excess, a fifth, and roads at 21.8 mph
+  gave up 0.9 of 1.8, half. [inference]
+  Three things are still [open]. These counts compare roads and percentiles, so no one knows
+  whether the same drivers slowed. The fastest roads were picked by their speed beforehand, so part
+  of their fall may be chance highs settling back. And the places disagree on whether the spread
+  of speeds narrows at all: it did in England and rose in St. Louis Park.
 properties:
   behavior_kind: speed-choice
 links:
@@ -198,5 +217,13 @@ links:
     relationship: related-to
     claim_tag: verified
     source: de-pauw-2015-flemish-motorway-speed-cameras-section-control
+  - target: ../../catalog/atkins-2018-20mph-research-study.md
+    relationship: cites
+  - target: ../../catalog/hu-cicchino-2020-boston-25mph-limit.md
+    relationship: cites
+  - target: ../../catalog/pbot-2020-portland-20mph-speed-analysis.md
+    relationship: cites
+  - target: ../../catalog/mndot-2023-22ts-urban-speed-limit-changes.md
+    relationship: cites
   - target: ../behavior.ont.yml
     relationship: instance-of
