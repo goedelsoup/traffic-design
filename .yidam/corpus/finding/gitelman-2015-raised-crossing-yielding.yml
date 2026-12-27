@@ -1,0 +1,35 @@
+class: finding
+label: Gitelman et al. 2015 — raised crossings with a hump ahead of them halved speeds on Israeli arterials, and yielding rose wherever it had been low
+description: |
+  Raised crossings, each with a circular hump 15–20 m ahead and added signs, were built at eight
+  sites on two-lane-each-way arterials in Israel. Mean speeds of 41–58 km/h fell to 22–37 km/h.
+  [verified] The far lane showed the largest gains in yielding by the first vehicle: from 63% to
+  98%, 62% to 100%, 51% to 96% and 31% to 73% at the four crosswalks with room to improve. At
+  three more it was already 100%. In the near lane it rose at three of eight, two of them
+  from 80%, and one crosswalk at 72% did not change significantly. [verified] Source:
+  [Gitelman et al. 2015](../../catalog/gitelman-2015-raised-crossings-slides.md), PDF p. 3.
+  No flasher or signal was added, so this gain cannot be put down to one. [inference] The hump
+  ahead and the signs came with the raised crossing, so it does not show what the crossing would
+  do by itself. [inference]
+properties:
+  method: before-after
+  effect_value: 45
+  effect_unit: percentage points of first vehicles giving way in the far lane, at the largest gain (site 2 north, 51% to 96%)
+  conditions: |
+    Dual carriageways with a median, two lanes each way, a 50 km/h limit and a crosswalk already
+    marked. Observed before and about two months after. [verified] Yielding is tabled for four of
+    the eight sites, with no reason given, and no comparison site is tabled. [verified] Only the
+    slides were read, not the 2017 journal paper. [verified]
+  standing: verified
+links:
+  - target: ../mechanism/raised-crosswalk-deflection.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../performance-measure/driver-yielding-rate.yml
+    relationship: quantifies
+  - target: ../facility/uncontrolled-pedestrian-crossing.yml
+    relationship: observed-at
+  - target: ../../catalog/gitelman-2015-raised-crossings-slides.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
