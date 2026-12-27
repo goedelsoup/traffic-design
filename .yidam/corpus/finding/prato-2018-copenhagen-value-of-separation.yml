@@ -1,0 +1,29 @@
+class: finding
+label: "Prato 2018: in Copenhagen a cycle lane or path beside the road makes a route feel 20–25% shorter to cyclists"
+description: |
+  Among 3,384 GPS-traced bicycle trips, riding on a lane or segregated path beside the road made a
+  route feel 24.9% shorter in peak hours and 19.5% shorter off-peak, against a motor road without
+  bicycle facilities. [verified] Lanes and paths did not differ significantly and were combined.
+  [verified] Paths away from any road made it feel longer. [verified] Source:
+  [Prato et al. 2018](../../catalog/prato-2018-copenhagen-cyclist-route-choice.md) Table 3.
+  So here a kerb or barrier was worth no more to riders than a painted lane, as far as the model
+  could tell. [inference]
+properties:
+  method: cross-sectional
+  effect_value: -0.249
+  effect_unit: change in felt distance per unit ridden on a cycle lane or segregated path in peak hours, against a road without facilities
+  conditions: |
+    291 cyclists in the Copenhagen Region, 2012–2013. [verified] Traffic volume and speed limit were
+    tested and not significant. [verified] Routes were chosen by the riders, and the comparison is
+    with alternatives the model generated. [inference]
+  standing: verified
+links:
+  - target: ../mechanism/separated-network-draws-micromobility-routes.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../behavior/micromobility-route-choice.yml
+    relationship: related-to
+  - target: ../../catalog/prato-2018-copenhagen-cyclist-route-choice.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
