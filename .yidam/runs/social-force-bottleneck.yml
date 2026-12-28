@@ -1,0 +1,50 @@
+format_version: 3
+step: social-force-bottleneck
+kind: calculator
+verb: compute
+run:
+- python3
+- .yidam/capabilities/social-force-bottleneck.py
+input_state: 9c514f7f0da34dcdf7e94d9ba60329e1554d25ebaaeaf9ef81c0e9711a924c08
+input:
+  commit: 45a4bb44aab4f47e5d974b0afad49422b09e028d
+  manifest_sha256: dc1546dad1e8b96ab220b1957fdbe58fcaa674f825b00f8a385f438960bb225d
+  config_sha256: 82b9412261a2e2e21607b5ae10948732594fe0bdda601f0c303c0a14169d7129
+  reads:
+  - .yidam/capabilities/social-force-bottleneck.py
+  - .yidam/corpus/parameter/social-force-model-*-1995.yml
+  - .yidam/corpus/finding/bottleneck-specific-flow-experiments.yml
+  - .yidam/corpus/finding/bottleneck-flow-wide-exits.yml
+  files:
+  - path: .yidam/capabilities/social-force-bottleneck.py
+    sha256: 587b26582829b03374276822adc982cf67661f95052f4956e05d02722e5500aa
+  - path: .yidam/corpus/finding/bottleneck-flow-wide-exits.yml
+    sha256: 4e08183d15a4433ae491d98d83b8ff710d61194aa4a5867cae27bf04255395ff
+  - path: .yidam/corpus/finding/bottleneck-specific-flow-experiments.yml
+    sha256: 29a25d020730c401be383f45e7492cee8a41a15d4ae6ba133f5aeca8dc9f2062
+  - path: .yidam/corpus/parameter/social-force-model-c-1995.yml
+    sha256: dd980093a82a335ffa1aa5919cb7d81afbd4875e888326a1440ce58d0cc8b532
+  - path: .yidam/corpus/parameter/social-force-model-ellipse-step-1995.yml
+    sha256: 1d81ce6cf2548edb80877d2be95fe72291f9a4416e99c1ac1b719212162816b3
+  - path: .yidam/corpus/parameter/social-force-model-r-1995.yml
+    sha256: 03c14b229583e3b322dffd7356d891a5e1472bb6f4e5ea11425116bb6704c52e
+  - path: .yidam/corpus/parameter/social-force-model-sight-angle-1995.yml
+    sha256: 9cd6d96e5328004bd54c6ab3376ac3f0cf9c88b7831db3c39f0caf5724b8fd65
+  - path: .yidam/corpus/parameter/social-force-model-sigma-1995.yml
+    sha256: 62474fa04eac1235aae72574ef8ff1c7d65d95cbcfee1495b807148c21294b10
+  - path: .yidam/corpus/parameter/social-force-model-tau-1995.yml
+    sha256: c9f27511957cfe39b211331e72b9440c06140f35b8d28245e8fc5223c56560a7
+  - path: .yidam/corpus/parameter/social-force-model-u0-1995.yml
+    sha256: 10995ef7016145794a8af3461a0be1de55718c28195bcf9233c228018e4399d9
+  - path: .yidam/corpus/parameter/social-force-model-v0-1995.yml
+    sha256: 3bff084c2e7ac6212d0aa16e72c1560a44549fc2bca5dab916447211a4d57027
+  - path: .yidam/corpus/parameter/social-force-model-v0-repulsion-1995.yml
+    sha256: 93fef32c7ceca15a890549269c9f2e41edf0dba29185e4cede6677ab7dff5436
+  - path: .yidam/corpus/parameter/social-force-model-vmax-ratio-1995.yml
+    sha256: 9079486095f6d2f9e0a33ca0904b3fa0e8078f2dae4060bfdff85fbcbace4dd1
+  resolved_graph_sha256: bc12597cfa9729c437d26bce9b21b161139360dde5fb61c99bb8a6fbd3d061dd
+writes:
+- .yidam/computed/social-force-bottleneck.yml
+outputs:
+- path: .yidam/computed/social-force-bottleneck.yml
+  sha256: f4fe99e214bc2ccb05c188f37edce4cb5507af2f27419a080dc80e8dc9fe7d1e

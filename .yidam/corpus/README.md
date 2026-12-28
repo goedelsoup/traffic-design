@@ -325,6 +325,7 @@ Sorted by: kind, then alphabetically.
 | [seyfried-2005-single-file-speed-density.yml](finding/seyfried-2005-single-file-speed-density.yml) | finding | Seyfried et al. 2005 — single-file walkers need 0.36 m plus 1.06 s of speed | 5 | 5v / 1i / 0o | — | 34 |
 | [shurbutt-2010-rrfb-yielding.yml](finding/shurbutt-2010-rrfb-yielding.yml) | finding | Shurbutt and Van Houten 2010 — RRFBs raised driver yielding at multilane uncontrolled crosswalks from near zero to about 80–90%, held it for two years, and at the one night site from 5% to 85–100% | 6 | 14v / 4i / 1o | 0v / 1i / 0o | 60 |
 | [smith-2002-single-hump-speed-decay.yml](finding/smith-2002-single-hump-speed-decay.yml) | finding | Smith et al. 2002 — a single temporary hump's speed reduction was gone 300–400 ft downstream | 5 | 5v / 1i / 0o | 0v / 1i / 0o | 36 |
+| [social-force-1995-bottleneck-simulation.yml](finding/social-force-1995-bottleneck-simulation.yml) | finding | The 1995 social force model lets too few people through narrow bottlenecks, and as printed almost none | 7 | 19v / 8i / 1o | — | 76 |
 | [ssam-2008-conflict-crash-correlation.yml](finding/ssam-2008-conflict-crash-correlation.yml) | finding | FHWA SSAM 2008 — simulated conflicts rank intersections by crashes less well than traffic volume does | 4 | 3v / 1i / 0o | — | 35 |
 | [stagoff-belfort-2025-nyc-speed-camera-collisions.yml](finding/stagoff-belfort-2025-nyc-speed-camera-collisions.yml) | finding | New York City speed cameras and reported collisions (Stagoff-Belfort et al. 2025) | 3 | 14v / 7i / 1o | — | 60 |
 | [staplin-1997-critical-gap-by-driver-age.yml](finding/staplin-1997-critical-gap-by-driver-age.yml) | finding | Staplin 1997: critical gap for a turn across traffic, 5.9 s at 25–45 and 65–74, 6.6 s at 75 and over | 6 | 4v / 2i / 0o | 3v / 1i / 0o | 40 |
@@ -513,7 +514,7 @@ Sorted by: kind, then alphabetically.
 | [pedestrian-behavioral-heuristics-model.yml](model/pedestrian-behavioral-heuristics-model.yml) | model | Pedestrian behavioural heuristics model | 12 | 21v / 10i / 1o | 5v / 3i / 0o | 110 |
 | [pouw-2024-stair-speed-mixture.yml](model/pouw-2024-stair-speed-mixture.yml) | model | Pouw et al. two-Gaussian stair speed distribution | 6 | 3v / 1i / 1o | 0v / 3i / 0o | 35 |
 | [single-file-required-length.yml](model/single-file-required-length.yml) | model | Single-file required-length relation | 6 | 4v / 2i / 0o | 0v / 2i / 0o | 33 |
-| [social-force-model.yml](model/social-force-model.yml) | model | Social force model | 18 | 26v / 9i / 9o | 0v / 4i / 0o | 164 |
+| [social-force-model.yml](model/social-force-model.yml) | model | Social force model | 21 | 30v / 15i / 7o | 0v / 5i / 0o | 188 |
 | [time-to-collision-power-law.yml](model/time-to-collision-power-law.yml) | model | Anticipatory time-to-collision power law for pedestrian interaction | 12 | 17v / 5i / 1o | 0v / 2i / 0o | 80 |
 | [webster-optimum-cycle-length.yml](model/webster-optimum-cycle-length.yml) | model | Webster optimum cycle length | 9 | 11v / 8i / 1o | 0v / 1i / 0o | 66 |
 | [weidmann-speed-density-function.yml](model/weidmann-speed-density-function.yml) | model | Weidmann's speed–density function | 8 | 12v / 5i / 0o | — | 57 |
@@ -683,7 +684,7 @@ Sorted by: kind, then alphabetically.
 | [social-force-model-b-2007.yml](parameter/social-force-model-b-2007.yml) | parameter | Social force model repulsion range B (2007 trajectory fit) | 3 | 1v / 0i / 0o | — | 21 |
 | [social-force-model-c-1995.yml](parameter/social-force-model-c-1995.yml) | parameter | Social force model weight outside the angle of sight c (1995 simulation) | 3 | 1v / 0i / 0o | — | 21 |
 | [social-force-model-diameter-2000.yml](parameter/social-force-model-diameter-2000.yml) | parameter | Social force model body diameter 2r (2000 body-force) | 3 | 1v / 0i / 0o | — | 22 |
-| [social-force-model-ellipse-step-1995.yml](parameter/social-force-model-ellipse-step-1995.yml) | parameter | Social force model ellipse step Δt (1995 simulation) | 3 | 1v / 0i / 0o | — | 21 |
+| [social-force-model-ellipse-step-1995.yml](parameter/social-force-model-ellipse-step-1995.yml) | parameter | Social force model ellipse step Δt (1995 simulation) | 4 | 3v / 2i / 1o | — | 31 |
 | [social-force-model-k-2000.yml](parameter/social-force-model-k-2000.yml) | parameter | Social force model body compression coefficient k (2000 body-force) | 3 | 1v / 0i / 0o | — | 21 |
 | [social-force-model-kappa-2000.yml](parameter/social-force-model-kappa-2000.yml) | parameter | Social force model sliding friction coefficient κ (2000 body-force) | 3 | 1v / 0i / 0o | — | 22 |
 | [social-force-model-lambda-2007.yml](parameter/social-force-model-lambda-2007.yml) | parameter | Social force model weight of interactions behind λ (2007 trajectory fit) | 3 | 1v / 0i / 0o | — | 22 |
