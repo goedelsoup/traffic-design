@@ -1,0 +1,52 @@
+class: mechanism
+label: A two-way cycle track sends riders to junctions from the side turning drivers do not check
+description: |
+  On a two-way [cycle track](../design-element/cycle-track.yml), about half the riders move against
+  the nearest traffic. [inference] A driver turning out of a side road looks for cars, which come
+  from the other side. [inference] In crashes with a rider from the right, 11% of right-turning
+  drivers had noticed the rider, while 68% of the riders had noticed the car. [verified] that the
+  [Espoo thesis](../../catalog/espoo-2020-unidirectional-cycling-safety-thesis.md) p. 12 reports it,
+  citing Räsänen and Summala 1998 (not read). So the rider cannot rely on having been seen.
+  [inference]
+
+  **How big it is.** Two routes give the same order of size. [inference]
+  - Dutch priority intersections with a two-way track had 1.75 times the crashes, interval about 1.0
+    to 3.1. [inference] Source: [the Dutch finding](../finding/schepers-2011-two-way-track-priority-intersections.yml).
+  - If half the riders go each way and only those going against the traffic carry extra risk, 1.75
+    overall means 2.5 times the risk for them. [inference]
+  - Measured directly, riding against the traffic went with 4.5 times the crashes in Palo Alto, interval 2.3 to
+    8.7. [inference] Source: [the direction finding](../finding/wachtel-1994-riding-against-traffic-at-intersections.yml).
+  In Brussels the odds at yield and stop intersections were also higher for two-way lanes, 11.36
+  against 7.75, but the two cannot be told apart. [inference] Source:
+  [Vandenbulcke 2011](../../catalog/vandenbulcke-2011-brussels-cycling-accident-risk.md) Appendix D.4.
+
+  **Where it does not carry over.** Whole routes in Barcelona ran the other way: two-way lanes had
+  0.29 injured riders per 100,000 km and one-way lanes 0.35, with no control for traffic or
+  junctions. [verified] Source:
+  [Nello-Deakin 2025](../../catalog/nello-deakin-2025-barcelona-two-way-bike-lanes.md) Table 3. The
+  two results need not conflict. The mechanism acts only at crossings that drivers enter without a
+  signal, so its share of a route's risk grows with the number of such crossings. [inference] How
+  many side roads per kilometre make a two-way track the worse choice is [open]. So is the effect at
+  signals. [open]
+properties:
+  pathway: |
+    Two-way track on one side of the street → some riders reach each side road against the nearest
+    traffic → drivers search the side cars come from → the rider is seen late or not at all → the
+    driver pulls out or turns without yielding. [inference]
+  standing: inference
+links:
+  - target: ../design-element/cycle-track.yml
+    relationship: acts-on
+  - target: ../behavior/driver-yielding.yml
+    relationship: produces
+    effect: decreases
+  - target: ../human-factor/driver-attention-to-cyclists.yml
+    relationship: mediated-by
+  - target: ../../catalog/espoo-2020-unidirectional-cycling-safety-thesis.md
+    relationship: cites
+  - target: ../../catalog/vandenbulcke-2011-brussels-cycling-accident-risk.md
+    relationship: cites
+  - target: ../../catalog/nello-deakin-2025-barcelona-two-way-bike-lanes.md
+    relationship: cites
+  - target: ../mechanism.ont.yml
+    relationship: instance-of

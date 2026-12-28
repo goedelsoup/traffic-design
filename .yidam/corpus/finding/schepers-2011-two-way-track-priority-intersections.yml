@@ -1,0 +1,42 @@
+class: finding
+label: "Schepers 2011: 75% more crashes on two-way tracks at Dutch priority intersections, but only just distinguishable from none"
+description: |
+  Where a cyclist on the priority road crossed a side road without signals, intersections with a
+  two-way [cycle track](../design-element/cycle-track.yml) had 1.75 times the crashes with motor
+  vehicles, for the same flows. [verified] that the crash-factor database gives it. Source:
+  [Schepers et al. 2011](../../catalog/schepers-2011-priority-intersections-bicycle-crashes.md),
+  record 4032. The paper was not read.
+  The figure is loose. Its standard error is 0.498, [verified] which gives a 95% interval of about
+  1.0 to 3.1. [inference]
+  The comparison was with a "One-way cycle path or other provision", so not with one-way tracks
+  alone. [verified] Source: record 4032. SWOV's fact sheet gives the same 75% as two-way against
+  one-way tracks; it could be seen only as a search excerpt, and is probably this study. [inference]
+  It covers one kind of crash at one kind of place. Falls, crashes between riders, signals and the
+  stretches between junctions are outside it. [inference] So it is not a figure for a whole
+  route. [inference]
+  Raising the crossing or slowing the side road went with half the crashes, a factor of 0.49.
+  [verified] Source: record 4039. That is large enough to offset the 1.75. [inference]
+properties:
+  method: cross-sectional
+  effect_value: 1.75
+  effect_unit: ratio of crashes with motor vehicles, two-way track against one-way track or other provision
+  conditions: |
+    Unsignalised priority intersections in Dutch built-up areas, 2005 to 2008, cyclist on the
+    priority road; police-recorded failure-to-yield crashes. [verified]
+  standing: verified
+links:
+  - target: ../mechanism/two-way-track-puts-riders-where-drivers-do-not-look.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../jurisdiction/netherlands.yml
+    relationship: observed-in
+    claim_tag: verified
+    source: schepers-2011-priority-intersections-bicycle-crashes
+  - target: ../design-element/cycle-track.yml
+    relationship: related-to
+    claim_tag: verified
+    source: schepers-2011-priority-intersections-bicycle-crashes
+  - target: ../../catalog/schepers-2011-priority-intersections-bicycle-crashes.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
