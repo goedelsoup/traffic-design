@@ -2,14 +2,16 @@ class: mechanism
 label: A pedestrian head start establishes priority over turning vehicles
 description: |
   When pedestrians enter the crosswalk before turning vehicles are released, they are already
-  in the road and in the turning driver's view when the turn begins. That makes the driver
-  more likely to yield and lowers the crash rate. [inference] The MUTCD gives conflict
+  in the road and in the turning driver's view when the turn begins. That lowers conflicts and
+  crashes. [inference] Whether drivers also yield more often is less clear; see below. [inference] The MUTCD gives conflict
   reduction as the purpose of the leading interval. [verified] Source:
   [MUTCD 11th edition](../../catalog/mutcd-11th-2023.md).
   The crash evidence agrees on direction and differs on size, from a 13% reduction across 105
   sites to 59% at 10. [verified] Sources:
   [FHWA-HRT-18-044](../../catalog/fhwa-hrt-18-044.md),
-  [Fayish and Gross](../../catalog/fayish-gross-2010.md).
+  [Fayish and Gross](../../catalog/fayish-gross-2010.md). In New York City the odds of a pedestrian
+  injury were 19.4% lower (11.8% to 26.4%) across 2,883 treated intersections. [verified] Source:
+  [Zadey et al. 2024](../../catalog/zadey-2024-new-york-leading-pedestrian-intervals.md), preprint.
 
   **Yielding observed.** In Tel Aviv a 3 s leading pedestrian green was added at two crossings
   where right-turning traffic shared the green. [verified] Source: [Gitelman et al. 2020](../../catalog/gitelman-2020-leading-pedestrian-signal-tel-aviv.md) p. 3. Video was coded
@@ -30,14 +32,46 @@ description: |
   at the beginning of green, from 2.1–3.3 to 0.1–0.2 per 100 pedestrians. [verified] Source:
   pp. 3, 8; secondary, that paper was not read.
   So the yielding step of the pathway is observed, at low-volume two-lane right turns in one
-  city. [inference] That the crash reductions above run through it, rather than through the
-  separation in time, is still [open]: no source read measures both on the same sites.
+  city. [inference]
+
+  **Yielding or separation in time?** Probably neither alone. [inference] The best reading is that the
+  head start changes who is where when cars are released, and that this lowers conflicts even where
+  drivers yield no more often than before. [inference]
+  - *Against more yielding as the main route.* Pooled over 11 Florida approaches, conflicts per
+    pedestrian fell to 0.44 of their level (0.26 to 0.69), while about 10% of drivers failed to yield
+    both before and after. [inference] See
+    [the finding](../finding/lin-2017-florida-head-start-conflicts-and-yielding.yml). A North Carolina
+    review reports no significant change in yielding in San Francisco or Miami, and more pedestrians held
+    at the curb in Anaheim. [verified] that the review says so. Source:
+    [Cunningham et al. 2020](../../catalog/cunningham-2020-north-carolina-rtfya-lpi.md) §2.2.1. Tel Aviv is
+    the one place read here where yielding clearly rose. [inference]
+  - *Against separation only while cars are held.* In Florida 31 of the 40 conflicts that disappeared were
+    after the head start had ended. [inference] In Phoenix close encounters halved, while encounters in the
+    first 5 s stayed about the same. [verified] See
+    [the finding](../finding/raha-2024-phoenix-head-start-close-encounters.yml). In Oregon conflicts
+    came a mean of 15 s after WALK began. [verified] Source:
+    [Hurwitz et al.](../../catalog/hurwitz-oregon-spr-877-leading-pedestrian-intervals.md) §3.4.5.3.
+  - *For a benefit beyond the head start's own users.* In St. Petersburg conflicts nearly vanished for
+    walkers who left at once and fell less for later ones. [verified] that the case study says so. See
+    [the finding](../finding/van-houten-2000-conflicts-by-start-time.yml).
+  - *Against drivers simply seeing walkers better.* In Oregon's simulator the head start reduced the time
+    drivers looked at the pedestrian, and they turned no slower. [verified] Source: Hurwitz et al. §4.3.1,
+    Table 4.6.
+  Early walkers may clear the conflict point before cars arrive, which is separation carried forward, or
+  occupy it so that drivers must wait, which is yielding by position. [inference] Counts of conflicts
+  cannot tell those apart, so the split between them is [open]. That needs video recording where each
+  pedestrian was when each car was released. No source read links either one to crashes. [open]
+
+  **The leak.** Drivers turning right on red do not wait for the head start to end. [inference] Florida
+  drivers did so where it was allowed. [verified] Source:
+  [Lin et al. 2017](../../catalog/lin-2017-florida-leading-pedestrian-intervals.md) §5.1. Two large cities
+  with opposite rules still had similar crash reductions. [verified] Source: FHWA-HRT-18-044.
 properties:
   pathway: |
     WALK shown while turning traffic is held → pedestrians cover part of the crossing (at
     least one lane) before the turn begins → the turning driver meets a pedestrian already in
-    the path and in view, not one stepping off the kerb → the driver yields; the two streams
-    are also partly separated in time. [inference]
+    the path and in view, not one stepping off the kerb → the driver waits, or the
+    pedestrian has already cleared the conflict point. [inference]
   standing: inference
 links:
   - target: ../control-scheme/leading-pedestrian-interval.yml
@@ -47,11 +81,27 @@ links:
   - target: ../behavior/driver-yielding.yml
     relationship: produces
     effect: increases
+    claim_tag: inference
   - target: ../human-factor/walking-speed.yml
     relationship: mediated-by
   - target: ../../catalog/gitelman-2020-leading-pedestrian-signal-tel-aviv.md
     relationship: cites
   - target: ../../catalog/mutcd-11th-2023.md
     relationship: cites
+  - target: ../../catalog/lin-2017-florida-leading-pedestrian-intervals.md
+    relationship: cites
+  - target: ../../catalog/raha-2024-phoenix-leading-pedestrian-interval-conflicts.md
+    relationship: cites
+  - target: ../../catalog/hurwitz-oregon-spr-877-leading-pedestrian-intervals.md
+    relationship: cites
+  - target: ../../catalog/van-houten-2000-pedsafe-leading-interval-case-study.md
+    relationship: cites
+  - target: ../../catalog/cunningham-2020-north-carolina-rtfya-lpi.md
+    relationship: cites
+  - target: ../../catalog/zadey-2024-new-york-leading-pedestrian-intervals.md
+    relationship: cites
+  - target: ../control-scheme/right-turn-on-red.yml
+    relationship: related-to
+    claim_tag: inference
   - target: ../mechanism.ont.yml
     relationship: instance-of

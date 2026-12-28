@@ -79,6 +79,12 @@ description: |
   A leading pedestrian interval had similar effects on pedestrian crashes where the rule is
   mostly banned (New York City) and mostly allowed (Chicago); see
   [the finding](../finding/hrt-18-044-lpi-crash-reduction.yml). [verified]
+  It does let cars into the interval. In Florida, drivers "tended to turn quickly at the onset of
+  pedestrian walk phase if pedestrians hadn't started to walk". [verified] Source:
+  [Lin et al. 2017](../../catalog/lin-2017-florida-leading-pedestrian-intervals.md) §5.1. A sign may not
+  stop it: at one Phoenix crosswalk more than half of the crossing right-turners broke a no-turn-on-red
+  rule. [verified] Source:
+  [Raha et al. 2024](../../catalog/raha-2024-phoenix-leading-pedestrian-interval-conflicts.md) summary.
 properties:
   control_type: priority-rule
   right_of_way: |
@@ -92,6 +98,10 @@ links:
   - target: ../../catalog/lin-1985-rtor-characteristics-right-turn-lanes.md
     relationship: cites
   - target: ../../catalog/mutcd-2009.md
+    relationship: cites
+  - target: ../../catalog/lin-2017-florida-leading-pedestrian-intervals.md
+    relationship: cites
+  - target: ../../catalog/raha-2024-phoenix-leading-pedestrian-interval-conflicts.md
     relationship: cites
   - target: ../control-scheme.ont.yml
     relationship: instance-of

@@ -7,6 +7,12 @@ description: |
   [MUTCD 11th edition](../../catalog/mutcd-11th-2023.md) §4I.06 ¶19.
   Its purpose is to reduce conflicts between pedestrians and turning vehicles, which ordinary
   concurrent phasing puts in the crosswalk together. [verified]
+  It lowers conflicts mostly after the interval itself has ended, and not clearly by making drivers
+  yield more often. [inference] See [how it works](../mechanism/pedestrian-head-start.yml),
+  [Florida](../finding/lin-2017-florida-head-start-conflicts-and-yielding.yml),
+  [Phoenix](../finding/raha-2024-phoenix-head-start-close-encounters.yml) and
+  [St. Petersburg](../finding/van-houten-2000-conflicts-by-start-time.yml). Where right turns on red stay
+  legal, drivers can still turn during it. [inference]
 properties:
   control_type: signal-phasing
   right_of_way: |
@@ -21,6 +27,15 @@ links:
     relationship: communicated-by
   - target: ../design-parameter/leading-pedestrian-interval-duration.yml
     relationship: has-parameter
+  - target: ../finding/lin-2017-florida-head-start-conflicts-and-yielding.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../finding/raha-2024-phoenix-head-start-close-encounters.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../finding/van-houten-2000-conflicts-by-start-time.yml
+    relationship: related-to
+    claim_tag: inference
   - target: ../../catalog/mutcd-11th-2023.md
     relationship: cites
   - target: ../control-scheme.ont.yml
