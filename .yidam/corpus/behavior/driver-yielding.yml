@@ -24,10 +24,12 @@ description: |
   lane hides the pedestrian from the next. [inference] See
   [the multiple-threat conflict](../interaction/multiple-threat-conflict.yml).
   Yielding is observed in the turn across a crosswalk, where the turning driver meets a pedestrian with a concurrent walk indication. [inference]
-  At signals with concurrent phasing, the only yielding rates held are Tel Aviv's: the first
+  At signals with concurrent phasing, yielding rates are held for two places. In Tel Aviv the first
   right turner yielded to all pedestrians starting out in 73–89% of cycles before a leading
   interval and 96–99% after. [verified] Source:
-  [the pedestrian head start](../mechanism/pedestrian-head-start.yml). The FHWA procedure
+  [the pedestrian head start](../mechanism/pedestrian-head-start.yml). In Florida about 90% of drivers
+  who met a pedestrian yielded, both before and after. [inference] Source:
+  [the finding](../finding/lin-2017-florida-head-start-conflicts-and-yielding.yml). The FHWA procedure
   instead assumes a turner does not enter an occupied conflict zone, "except under low speeds
   and at least one aggressive user". [verified] Source:
   [FHWA-RD-98-106](../../catalog/fhwa-rd-98-106.md) chapter 3. Where drivers wait, at the
@@ -48,5 +50,8 @@ links:
     relationship: cites
   - target: ../../catalog/stapleton-2017-msu-pedestrian-infrastructure-surrogates.md
     relationship: cites
+  - target: ../finding/lin-2017-florida-head-start-conflicts-and-yielding.yml
+    relationship: related-to
+    claim_tag: inference
   - target: ../behavior.ont.yml
     relationship: instance-of

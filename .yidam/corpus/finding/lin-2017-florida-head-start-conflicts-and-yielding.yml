@@ -1,0 +1,41 @@
+class: finding
+label: "Lin 2017: conflicts about halved with a head start in Florida, but drivers were no more likely to yield"
+description: |
+  At 11 approaches given a 3 to 5 s head start, conflicts per pedestrian fell to 0.44 of their earlier
+  level over the whole WALK. [inference] Resampling the approaches gives a range of 0.26 to 0.69.
+  [inference] Source: pooled by the reader from Appendix F of
+  [Lin et al. 2017](../../catalog/lin-2017-florida-leading-pedestrian-intervals.md).
+  Among drivers who met a pedestrian, the share not yielding was 39 of 392 before and 35 of 344 after,
+  about 10% both times. [inference] Source: the same counts. The report calls the yielding result
+  "mixed". [verified] Source: executive summary.
+  **When the conflicts went.** Of the 40 that disappeared, 31 were in the rest of WALK, after the head
+  start had ended. [inference] So holding the cars for those seconds does not explain most of the fall
+  directly. [inference] An early start may still have carried walkers past the conflict point before cars
+  arrived. [inference]
+  **In the head start itself,** 24 of 67 drivers did not yield before and 26 of 54 after. [inference]
+  Fifteen of the 26 were at one approach. [inference] Drivers kept turning on red where it was
+  allowed. [verified] Source: section 5.1.
+properties:
+  method: before-after
+  effect_value: 0.44
+  effect_unit: ratio of conflicts per pedestrian over the whole WALK, after against before
+  conditions: |
+    Nine Florida intersections, one day before and one after, no comparison sites; mostly right turns.
+    [verified] One crossing in Sunny Isles Beach supplied 36 of the 77 earlier conflicts. [inference]
+  standing: inference
+links:
+  - target: ../mechanism/pedestrian-head-start.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../performance-measure/driver-yielding-rate.yml
+    relationship: quantifies
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+    claim_tag: inference
+  - target: ../control-scheme/right-turn-on-red.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/lin-2017-florida-leading-pedestrian-intervals.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

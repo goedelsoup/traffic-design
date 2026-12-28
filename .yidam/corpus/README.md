@@ -33,7 +33,7 @@ Sorted by: kind, then alphabetically.
 | [cyclist-red-light-running.yml](behavior/cyclist-red-light-running.yml) | behavior | Cyclist running a red light | 6 | 11v / 6i / 3o | 0v / 1i / 0o | 56 |
 | [driver-phone-use.yml](behavior/driver-phone-use.yml) | behavior | Driver phone use while driving | 3 | 10v / 4i / 2o | 1v / 0i / 0o | 42 |
 | [driver-scanning-at-intersections.yml](behavior/driver-scanning-at-intersections.yml) | behavior | Driver head scanning on the approach to an intersection | 20 | 17v / 15i / 1o | 0v / 5i / 0o | 130 |
-| [driver-yielding.yml](behavior/driver-yielding.yml) | behavior | Driver yielding to pedestrians | 7 | 7v / 4i / 2o | — | 52 |
+| [driver-yielding.yml](behavior/driver-yielding.yml) | behavior | Driver yielding to pedestrians | 8 | 7v / 5i / 2o | 0v / 1i / 0o | 57 |
 | [e-bike-red-light-running.yml](behavior/e-bike-red-light-running.yml) | behavior | E-bike rider running a red light | 7 | 17v / 15i / 7o | 1v / 2i / 0o | 97 |
 | [footway-cycling.yml](behavior/footway-cycling.yml) | behavior | Cycling on the footway | 16 | 25v / 11i / 3o | — | 113 |
 | [gap-acceptance.yml](behavior/gap-acceptance.yml) | behavior | Gap acceptance at a yield-controlled entry | 12 | 16v / 8i / 1o | 3v / 0i / 0o | 94 |
@@ -100,7 +100,7 @@ Sorted by: kind, then alphabetically.
 | [detector-extended-pedestrian-clearance.yml](control-scheme/detector-extended-pedestrian-clearance.yml) | control-scheme | Detector-extended pedestrian clearance | 5 | 16v / 9i / 1o | 0v / 1i / 0o | 75 |
 | [exclusive-pedestrian-phase.yml](control-scheme/exclusive-pedestrian-phase.yml) | control-scheme | Exclusive pedestrian phase (scramble) | 7 | 27v / 10i / 2o | — | 106 |
 | [fixed-time-signal-control.yml](control-scheme/fixed-time-signal-control.yml) | control-scheme | Fixed-time signal control | 8 | 3v / 8i / 0o | — | 49 |
-| [leading-pedestrian-interval.yml](control-scheme/leading-pedestrian-interval.yml) | control-scheme | Leading pedestrian interval | 5 | 4v / 0i / 0o | — | 27 |
+| [leading-pedestrian-interval.yml](control-scheme/leading-pedestrian-interval.yml) | control-scheme | Leading pedestrian interval | 8 | 4v / 2i / 0o | 0v / 3i / 0o | 42 |
 | [low-traffic-neighbourhood.yml](control-scheme/low-traffic-neighbourhood.yml) | control-scheme | Low traffic neighbourhood | 7 | 12v / 8i / 1o | 0v / 2i / 0o | 69 |
 | [max-pressure-signal-control.yml](control-scheme/max-pressure-signal-control.yml) | control-scheme | Max-pressure signal control | 9 | 14v / 6i / 2o | 1v / 3i / 0o | 81 |
 | [pedestrian-actuated-red-indication.yml](control-scheme/pedestrian-actuated-red-indication.yml) | control-scheme | Pedestrian-actuated red indication | 5 | 4v / 3i / 0o | — | 34 |
@@ -108,7 +108,7 @@ Sorted by: kind, then alphabetically.
 | [protected-left-turn-phasing.yml](control-scheme/protected-left-turn-phasing.yml) | control-scheme | Protected left-turn phasing | 15 | 26v / 14i / 2o | 1v / 0i / 0o | 130 |
 | [ramp-metering.yml](control-scheme/ramp-metering.yml) | control-scheme | Ramp metering | 3 | 15v / 9i / 1o | 0v / 1i / 0o | 61 |
 | [red-light-camera-enforcement.yml](control-scheme/red-light-camera-enforcement.yml) | control-scheme | Red light camera enforcement | 11 | 18v / 12i / 2o | 3v / 5i / 0o | 115 |
-| [right-turn-on-red.yml](control-scheme/right-turn-on-red.yml) | control-scheme | Right turn on red | 4 | 25v / 7i / 2o | — | 97 |
+| [right-turn-on-red.yml](control-scheme/right-turn-on-red.yml) | control-scheme | Right turn on red | 6 | 27v / 7i / 2o | — | 107 |
 | [school-crossing-patrol.yml](control-scheme/school-crossing-patrol.yml) | control-scheme | School crossing patrol | 7 | 10v / 10i / 1o | — | 63 |
 | [signed-area-wide-low-speed-limit.yml](control-scheme/signed-area-wide-low-speed-limit.yml) | control-scheme | Signed area-wide low speed limit (30 km/h, 20 mph) | 12 | 26v / 16i / 4o | 2v / 1i / 0o | 115 |
 | [transit-signal-priority.yml](control-scheme/transit-signal-priority.yml) | control-scheme | Transit signal priority (green extension) | 9 | 27v / 8i / 1o | 3v / 4i / 0o | 105 |
@@ -281,6 +281,7 @@ Sorted by: kind, then alphabetically.
 | [lankershim-queue-discharge.yml](finding/lankershim-queue-discharge.yml) | finding | On a signalized Los Angeles arterial in 2005, queued through cars left the stop line at Kentucky's pace, about 1,720 an hour of green, not at the 1,900 later US sites averaged | 7 | 19v / 12i / 1o | 0v / 1i / 0o | 104 |
 | [lankershim-queue-start-wave.yml](finding/lankershim-queue-start-wave.yml) | finding | On a signalized Los Angeles arterial in 2005, the start of motion ran back through queues at a median 24 km/h, varying from queue to queue, and the IDM fitted to the same drivers' following ran it at 30 km/h and discharged too fast | 7 | 13v / 13i / 1o | — | 116 |
 | [lankershim-signal-cycle.yml](finding/lankershim-signal-cycle.yml) | finding | On a signalized Los Angeles arterial in 2005, the queues' heads moved off on one cycle of about 100 s at every intersection, so a stop can be read against its line's green without the signal timing | 3 | 8v / 7i / 2o | — | 59 |
+| [lin-2017-florida-head-start-conflicts-and-yielding.yml](finding/lin-2017-florida-head-start-conflicts-and-yielding.yml) | finding | Lin 2017: conflicts about halved with a head start in Florida, but drivers were no more likely to yield | 6 | 3v / 9i / 0o | 0v / 3i / 0o | 41 |
 | [ling-2017-knoxville-crashes-by-crossing-angle.yml](finding/ling-2017-knoxville-crashes-by-crossing-angle.yml) | finding | Knoxville 2014: nearly 90% of bicycle crashes on a skewed rail crossing were at under 30°, against 26% of safe crossings | 5 | 3v / 3i / 0o | 2v / 1i / 0o | 37 |
 | [ling-2020-toronto-cycle-track-collisions.yml](finding/ling-2020-toronto-cycle-track-collisions.yml) | finding | Ling 2020: after Toronto's cycle tracks opened, collisions doubled in number and fell 38% per cyclist | 4 | 1v / 2i / 0o | 0v / 2i / 0o | 28 |
 | [lusk-2011-montreal-cycle-track-injury.yml](finding/lusk-2011-montreal-cycle-track-injury.yml) | finding | Lusk et al. 2011 — six two-way Montreal cycle tracks had 28% fewer injuries per cyclist than parallel streets, but the gain sat on the two tracks whose streets were safer anyway | 5 | 6v / 3i / 0o | 0v / 1i / 0o | 48 |
@@ -308,6 +309,7 @@ Sorted by: kind, then alphabetically.
 | [pouw-2024-stair-free-stream-speed.yml](finding/pouw-2024-stair-free-stream-speed.yml) | finding | Pouw et al. — free-stream stair descent at 0.73 m/s mean, 0.58 mode | 5 | 5v / 3i / 0o | 0v / 1i / 0o | 36 |
 | [pouw-2024-stair-speed-density.yml](finding/pouw-2024-stair-speed-density.yml) | finding | Pouw et al. — on a stair, the walker ahead slows people and the walker beside does not | 6 | 7v / 2i / 0o | — | 39 |
 | [prato-2018-copenhagen-value-of-separation.yml](finding/prato-2018-copenhagen-value-of-separation.yml) | finding | Prato 2018: in Copenhagen a cycle lane or path beside the road makes a route feel 20–25% shorter to cyclists | 4 | 5v / 2i / 0o | 0v / 1i / 0o | 29 |
+| [raha-2024-phoenix-head-start-close-encounters.yml](finding/raha-2024-phoenix-head-start-close-encounters.yml) | finding | Raha 2024: a 5 s head start in Phoenix halved close encounters, but not those in its own first seconds | 6 | 5v / 5i / 0o | 1v / 2i / 0o | 39 |
 | [retting-2002-change-interval-retiming.yml](finding/retting-2002-change-interval-retiming.yml) | finding | Retting, Chapline and Williams 2002 — re-timing yellow and all-red to ITE cut injury crashes 12% and pedestrian/bicyclist crashes 37% | 5 | 3v / 4i / 1o | 0v / 1i / 0o | 47 |
 | [retting-2008-longer-yellow-red-light-running.yml](finding/retting-2008-longer-yellow-red-light-running.yml) | finding | Retting, Ferguson and Farmer 2008 — a yellow about 1 s longer cut the odds of red light running by 36% | 4 | 3v / 1i / 0o | — | 30 |
 | [roudsari-2004-ltv-pedestrian-mortality.yml](finding/roudsari-2004-ltv-pedestrian-mortality.yml) | finding | Roudsari et al. 2004 — light trucks kill struck pedestrians at about 3.4 times the rate of cars | 4 | 3v / 1i / 0o | — | 30 |
@@ -335,6 +337,7 @@ Sorted by: kind, then alphabetically.
 | [tti-1769-3-lane-width-speed.yml](finding/tti-1769-3-lane-width-speed.yml) | finding | Fitzpatrick et al. 2000 — lane width predicts arterial speed only when posted speed is left out | 5 | 4v / 2i / 0o | 0v / 1i / 0o | 43 |
 | [tyrrell-2004-pedestrians-overestimate-visibility.yml](finding/tyrrell-2004-pedestrians-overestimate-visibility.yml) | finding | Tyrrell et al. 2004 — pedestrians overestimate how visible they are at night | 3 | 2v / 1i / 1o | 0v / 1i / 0o | 24 |
 | [tyrrell-2009-retroreflective-placement.yml](finding/tyrrell-2009-retroreflective-placement.yml) | finding | Tyrrell et al. 2009 — reflective markings on the limbs, not a vest, extend night detection | 3 | 4v / 2i / 0o | 0v / 1i / 0o | 38 |
+| [van-houten-2000-conflicts-by-start-time.yml](finding/van-houten-2000-conflicts-by-start-time.yml) | finding | Van Houten 2000: a head start nearly ended conflicts for people who left at once, and helped later walkers less | 4 | 6v / 1i / 0o | 1v / 1i / 0o | 33 |
 | [wachtel-1994-riding-against-traffic-at-intersections.yml](finding/wachtel-1994-riding-against-traffic-at-intersections.yml) | finding | Wachtel & Lewiston 1994, reworked: riding against the nearest traffic went with 4.5 times the crashes at Palo Alto intersections | 6 | 4v / 5i / 0o | 0v / 3i / 0o | 39 |
 | [wadud-2025-ev-pedestrian-casualty-rate.yml](finding/wadud-2025-ev-pedestrian-casualty-rate.yml) | finding | Battery electric cars injured pedestrians at the same rate per mile as combustion cars in Great Britain, 2019–2023 | 4 | 11v / 2i / 0o | — | 39 |
 | [wood-2005-night-recognition.yml](finding/wood-2005-night-recognition.yml) | finding | Wood et al. 2005 — drivers recognize few pedestrians in black at night | 3 | 2v / 1i / 1o | 0v / 1i / 0o | 28 |
@@ -465,7 +468,7 @@ Sorted by: kind, then alphabetically.
 | [marked-crosswalk-multiple-threat.yml](mechanism/marked-crosswalk-multiple-threat.yml) | mechanism | Marking alone on a multilane road sets up multiple-threat crashes | 6 | 4v / 4i / 0o | 0v / 3i / 0o | 45 |
 | [oncoming-traffic-compresses-passing-clearance.yml](mechanism/oncoming-traffic-compresses-passing-clearance.yml) | mechanism | Oncoming traffic and a narrow half-carriageway compress the clearance drivers leave cyclists | 5 | 3v / 4i / 1o | — | 42 |
 | [opposing-flow-limits-permitted-left-turn.yml](mechanism/opposing-flow-limits-permitted-left-turn.yml) | mechanism | Opposing flow limits a permitted left turn at a signal | 6 | 4v / 2i / 0o | 2v / 0i / 0o | 41 |
-| [pedestrian-head-start.yml](mechanism/pedestrian-head-start.yml) | mechanism | A pedestrian head start establishes priority over turning vehicles | 7 | 9v / 4i / 1o | — | 57 |
+| [pedestrian-head-start.yml](mechanism/pedestrian-head-start.yml) | mechanism | A pedestrian head start establishes priority over turning vehicles | 14 | 17v / 12i / 2o | 0v / 2i / 0o | 107 |
 | [pedestrian-occupancy-limits-permitted-turn.yml](mechanism/pedestrian-occupancy-limits-permitted-turn.yml) | mechanism | Pedestrians in the conflict zone limit a permitted turn at a signal | 9 | 10v / 2i / 1o | 3v / 0i / 0o | 69 |
 | [physical-separation-lowers-cyclist-injury.yml](mechanism/physical-separation-lowers-cyclist-injury.yml) | mechanism | A physical barrier between cyclists and motor traffic lowers cyclist injury risk | 11 | 18v / 11i / 2o | 0v / 1i / 0o | 109 |
 | [rail-groove-wheel-capture.yml](mechanism/rail-groove-wheel-capture.yml) | mechanism | Rail grooves in the riding surface catch bicycle wheels | 9 | 14v / 5i / 3o | — | 73 |
