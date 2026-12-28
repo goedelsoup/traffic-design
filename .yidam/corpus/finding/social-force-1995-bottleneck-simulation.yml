@@ -18,7 +18,8 @@ description: |
   walkers/m², 2 s gives a lane order of 0.20, where 1 is fully sorted and the same walkers dealt
   directions at random score 0.14. With 0.2 and 0.4 s the order is 0.62 and 0.45, so lanes form.
   [verified] So 2 s is unlikely to be what the paper's figures were made with. [inference]
-  Whether it is a misprint is [open].
+  Whether it is a misprint is [open]. One open re-implementation sets 0.4 s, without saying why.
+  [verified] Source: [Kreiss 2021](../../catalog/kreiss-2021-deep-social-force.md).
   **With a step of about a stride, 0.4 s.** People pass, but slowly. At 0.8 to 1.2 m the
   specific flow is 0.62 to 1.11, on average about half the measured value. At 0.8 m
   fewer than half of the 60 had passed after 100 s; at 1.2 m about 58 had. [verified] The two
@@ -68,6 +69,8 @@ links:
   - target: ../../catalog/garcia-2023-limited-visual-range-social-force-model.md
     relationship: cites
   - target: ../../catalog/kretz-2008-vissim-social-force-bottleneck.md
+    relationship: cites
+  - target: ../../catalog/kreiss-2021-deep-social-force.md
     relationship: cites
   - target: ../../catalog/juelich-2005-rotunde-bottleneck-trajectories.md
     relationship: cites
