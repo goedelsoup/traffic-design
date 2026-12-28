@@ -1,0 +1,32 @@
+class: finding
+label: "Melman 2018: at their own pace in a simulator, drivers slowed by 13 km/h from 3.6 to 2.8 m lanes and by 57 km/h at 2.0 m"
+description: |
+  Twenty-four people drove four lane widths and "drove faster on wider lanes". [verified] Source:
+  [Melman et al. 2018](../../catalog/melman-2018-lane-width-speed-replication.md), abstract. From
+  the published data for each person, mean speeds were 148.4, 135.3, 123.5 and 91.7 km/h on 3.6,
+  2.8, 2.4 and 2.0 m. [inference] The first 0.8 m took off 13.0 km/h (95% interval 7.8 to 18.4) and
+  the last 0.4 m took off 31.8, so the effect steepens as the lane nears the width of the car.
+  [inference]
+  **What drivers held steady.** Steering reversals stayed at 0.61 to 0.63 per second from 3.6 to
+  2.4 m, while effort rose and the time margin to the line fell. [inference] The authors conclude
+  that steering activity explains speed better than felt risk, effort or margin. [verified]
+  Source: the same abstract.
+properties:
+  method: controlled-experiment
+  effect_value: -13.0
+  effect_unit: km/h change in self-chosen mean speed, 2.8 m lanes against 3.6 m
+  conditions: |
+    Driving simulator, 24 participants, one self-paced run. [verified] Speeds of 90 to 150 km/h, so
+    not a street setting. [inference] The article was not read, so any limit, traffic or
+    instruction is unknown here. [open]
+  standing: inference
+links:
+  - target: ../mechanism/lane-narrowing-speed-reduction.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../performance-measure/operating-speed.yml
+    relationship: quantifies
+  - target: ../../catalog/melman-2018-lane-width-speed-replication.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

@@ -36,6 +36,6 @@ Traffic-Calming Treatments for Major Routes in Small Rural Communities", 2007.
 - Controls are on open 55 mph road outside the town, not on a similar street.
 - The narrowing never came alone: paint on the road, chevrons or bars at the entrance, and in Union speed
   feedback signs came with it.
-- In Tables 5.8 and 5.9 the three-month means and the shares over the limit move in opposite directions in one
-  direction of travel, so those two columns look exchanged. Union's three-month values are not used here.
+- In Table 5.8, Union northbound, the three-month mean falls while the share 5 mph over the limit doubles, so that
+  column looks wrong. Union's three-month values are not used here.
 - No data were collected at six months, because of the weather.

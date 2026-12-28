@@ -1,0 +1,34 @@
+class: finding
+label: "Hallmark 2007: painting a kerbed 36 ft Iowa street down to 10 ft lanes left speeds unchanged for a year"
+description: |
+  In Roland, Iowa, painted shoulders narrowed a kerbed main street with a 25 mph limit to lanes of
+  10 to 10.5 ft. Midway along, the eastbound mean was 29.2 mph before and 28.9 to 30.0 mph over the
+  next year; westbound it was 27.3 and then 27.0 to 27.9. [verified] Source:
+  [Hallmark et al. 2007](../../catalog/hallmark-2007-iowa-gateway-traffic-calming.md) Tables 5.19
+  and 5.20. Averaging the four later surveys gives rises of about 0.4 and 0.1 mph, against 0.4 mph
+  at the control point on the same side of town. [inference] The authors say the treatments inside the town "did
+  not appear to affect speeds in any meaningful manner". [verified]
+  Speed limits painted on the road came with the narrowing and would, if anything, slow drivers,
+  so they do not explain the null. [inference] In Union, Iowa, a painted median on a kerbed 40 ft
+  street also "had no impact on speeds", as the authors assume. [verified] Source: section 5.6.5.
+properties:
+  method: before-after
+  effect_value: 0.4
+  effect_unit: mph change in eastbound mean speed, average of four later surveys against before
+  conditions: |
+    One street in a town of 1,324 people; more than 2,300 vehicles per direction per survey;
+    surveys at 1, 3, 9 and 12 months; control points half a mile outside town on 55 mph road.
+    [verified] The kerbs did not move. [inference]
+  standing: verified
+links:
+  - target: ../mechanism/lane-narrowing-speed-reduction.yml
+    relationship: contradicts
+    claim_tag: inference
+  - target: ../performance-measure/operating-speed.yml
+    relationship: quantifies
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/hallmark-2007-iowa-gateway-traffic-calming.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

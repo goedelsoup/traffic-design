@@ -1,0 +1,38 @@
+class: finding
+label: "Pyne 1995: in a simulator, 3 m lanes took 2.5 to 6.8 mph off mean speed, whether made by paint or by a narrower road"
+description: |
+  On a simulated rural road with a control mean of 58.79 mph, every treatment that narrowed the
+  lane lowered speed. With the double centre line, those treatments cut the mean by 2.48 to
+  6.83 mph. [verified] A hatched centre, a painted shoulder and a narrower carriageway, all
+  leaving 3 m lanes, did not differ significantly from one another in the comparisons with the
+  narrower carriageway. [verified] Source:
+  [Leeds Working Paper 434](../../catalog/pyne-1995-leeds-simulator-speed-reduction-rural-roads.md)
+  section 7.5. A carriageway narrowed only to 3.65 m lanes did not differ from the control, and a
+  3 m one was slower than it (p = 0.0010). [verified] Source: section 7.6.
+  This is the closest the sources read come to changing width and nothing else. [inference] The
+  road-narrows sign still came with it. [verified] Drivers were faster in the simulator than on a
+  matched real road wherever bends did not hold them back, so the size of the fall may not carry
+  over. [inference]
+properties:
+  method: controlled-experiment
+  effect_value: -6.83
+  effect_unit: mph change in mean speed, the largest of the lane-narrowing treatments, against a 58.79 mph control
+  conditions: |
+    Leeds static-base simulator; 19 drivers in phase one and 18 in phase two; gently curving rural
+    single carriageway; no oncoming vehicles on the treated parts. [verified] The control lanes
+    were about 5 m wide. [inference]
+  standing: verified
+links:
+  - target: ../mechanism/lane-narrowing-speed-reduction.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../performance-measure/operating-speed.yml
+    relationship: quantifies
+  - target: ../facility/two-lane-rural-road.yml
+    relationship: observed-at
+  - target: ../jurisdiction/england.yml
+    relationship: observed-in
+  - target: ../../catalog/pyne-1995-leeds-simulator-speed-reduction-rural-roads.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
