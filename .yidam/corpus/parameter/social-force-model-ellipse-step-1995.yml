@@ -6,7 +6,7 @@ description: |
   The 1995 paper prints it as Δt = 2 s. [verified] Source:
   [Helbing & Molnár 1995](../../catalog/helbing-molnar-1995.md), §IV.
   The paper also calls the stretch about a step's width, which 2 s exceeds some four times.
-  [inference] Steps of 0.2 to 0.5 s form its lanes here and 2 s does not; see
+  [inference] Steps of 0.2 and 0.4 s form its lanes here and 2 s does not; see
   [the simulation](../finding/social-force-1995-bottleneck-simulation.yml). Whether 2 s is a
   misprint is [open].
 properties:
