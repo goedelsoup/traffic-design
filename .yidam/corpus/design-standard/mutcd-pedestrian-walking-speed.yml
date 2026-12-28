@@ -12,6 +12,12 @@ description: |
   edition (2023) carries them over unchanged from the 2009 edition's Section 4E.06.
   [verified] Sources: [MUTCD 11th edition](../../catalog/mutcd-11th-2023.md),
   [MUTCD 2009](../../catalog/mutcd-2009.md).
+  The guidance names wheelchair users beside slower walkers. In 36 Utah crossings powered wheelchairs were
+  faster than walkers, so for them the lower speed is not what helps; a longer WALK would cover their
+  slower starts. [inference] Source:
+  [the Utah finding](../finding/schultz-2019-utah-wheelchair-crossing-speed.yml). For manual users the
+  lower speed may well be needed. [inference] No study read times enough of them crossing to say.
+  [verified] Source: [wheelchair user](../road-user-type/wheelchair-user.yml).
   Two checks at different speeds and start points mean that on a long crossing the 3 ft/s
   check, not the 3.5 ft/s one, can set the walk interval. [inference]
   The 3.5 ft/s value is lower than the edition in force in 2006. A field report of that year

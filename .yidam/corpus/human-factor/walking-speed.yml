@@ -16,6 +16,8 @@ description: |
   Users of assistive devices are slower again. Mean speeds reproduced in the same report run
   from 0.60 m/s (above-knee amputee) and 0.63 m/s (walker) to 1.08 m/s (wheelchair). [verified]
   Source: NCHRP 562 Table 4, p.8, quoting Dewar; the underlying study was not read.
+  Powered wheelchairs are an exception: at Utah signals they crossed at a mean of 1.86 m/s, faster than
+  walkers. [verified] Source: [that finding](../finding/schultz-2019-utah-wheelchair-crossing-speed.yml).
   In Winnipeg 72 older users of walkers and canes averaged 0.78 m/s on the sidewalk and 0.95 m/s
   crossing, and about 55% crossed below 0.91 m/s. [verified] Source:
   [Arango 2008](../../catalog/arango-2008-winnipeg-normal-and-crossing-walking-speed.md) Table 5.7, p. 88.
