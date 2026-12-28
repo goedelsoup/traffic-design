@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: f8c70fde12b0b199f183b9e59abdbeecd1a9e6b4192d47fa7213b9a4cad988c0
+input_state: 72fe1d0d15ea87083efad8c37ceece0652bbce7e53645e369a8f136fdb95a1a1
 input:
-  commit: d143a4aab94ac1ee21b68c7c91ab6e2e7af2dd46
+  commit: 151d752e2b149991af782e9a91a3c40438879de0
   manifest_sha256: dc1546dad1e8b96ab220b1957fdbe58fcaa674f825b00f8a385f438960bb225d
   config_sha256: 82b9412261a2e2e21607b5ae10948732594fe0bdda601f0c303c0a14169d7129
   reads:
@@ -450,7 +450,7 @@ input:
   - path: .yidam/corpus/parameter/social-force-model-diameter-2000.yml
     sha256: 470332f11b50a569237d72a22b1f537e22c4a144efff92b02320c012f7cbbfc9
   - path: .yidam/corpus/parameter/social-force-model-ellipse-step-1995.yml
-    sha256: 1d81ce6cf2548edb80877d2be95fe72291f9a4416e99c1ac1b719212162816b3
+    sha256: 906155c9be88548830f4dc4ffc99aa3da87b1384125f48cdaa31c24c00350bf9
   - path: .yidam/corpus/parameter/social-force-model-k-2000.yml
     sha256: c6d5dab74331424264b85c0988e1b991f02bbb21cb90d1f0c192d035f76dd5f8
   - path: .yidam/corpus/parameter/social-force-model-kappa-2000.yml
@@ -513,7 +513,7 @@ input:
     sha256: 298f818fdbad62ecdce8c8306895be40880af015674b8ca54e34e6c5f1dbe877
   - path: .yidam/corpus/performance-measure/pedestrian-density.yml
     sha256: b1f201d63e3e40e701af53c1105a43f182704427dd5cb613731f458d82bc8138
-  resolved_graph_sha256: 9734a059c3c97d4e2c6d983ab15cd7a5c37de75f16793a4402028faf75df0cf6
+  resolved_graph_sha256: acab3aa52f6daa3e6a0de198228873bf2ee72272c5805f4049c822df77217072
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
@@ -521,4 +521,4 @@ outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
   sha256: 22fd26fbefd3537c04bbcdad9d10a3e518c100283b8f91d0011427f036812448
 - path: .yidam/computed/engine-pack.json
-  sha256: 825542574a6c2ac832655474a46172a268aaa7e23d2e2b56a437ddcd1995de5d
+  sha256: e912db8c5103e137dcd957f9a42c3e72ac1cea0d87f72376242dcf21616b29f2

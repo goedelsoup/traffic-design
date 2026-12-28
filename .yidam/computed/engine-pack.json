@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "traffic-design",
-  "corpus_commit": "d143a4aab94ac1ee21b68c7c91ab6e2e7af2dd46",
+  "corpus_commit": "151d752e2b149991af782e9a91a3c40438879de0",
   "produced_by": {
     "kind": "capability",
     "name": "traffic-design/.yidam/capabilities/engine-pack.py",
@@ -2815,7 +2815,7 @@
               "source": {
                 "node": "parameter/social-force-model-ellipse-step-1995.yml",
                 "span": "value: 2",
-                "tier_span": "implementation sets 0.4 s. [verified]"
+                "tier_span": "The 1995 paper prints it as Δt = 2 s. [verified]"
               }
             },
             {
