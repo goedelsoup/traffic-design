@@ -1,0 +1,37 @@
+class: finding
+label: "Ferenchak & Marshall: Chicago areas given only sharrows did worse on cyclist injuries than areas given nothing"
+description: |
+  Injuries per year per 100 bicycle commuters fell by 6.7 in block groups given only
+  [sharrows](../control-device/shared-lane-marking.yml), 13.5 in those given nothing and 27.5 in those
+  given bike lanes. [verified] that the 2016 abstract says so. The 2019 abstract, which adds dooring,
+  says the sharrow areas had "the largest increase" in injury rate. [verified] Source:
+  [Ferenchak & Marshall 2019](../../catalog/ferenchak-marshall-2019-chicago-shared-lane-markings.md).
+  Only the abstracts were read. [verified]
+  The order is the same in both: sharrows last. [inference] That does not show the marking caused it. The
+  rate divides by residents who commute by bicycle, so riders passing through a newly marked street
+  would raise it. [inference] Streets given only sharrows may also be those judged too narrow or busy
+  for a lane. [inference]
+properties:
+  method: before-after
+  effect_value: -6.7
+  effect_unit: change in injuries per year per 100 resident bicycle commuters, sharrow-only block groups
+  conditions: |
+    Chicago census block groups, treatments installed 2011 to 2014. [verified] The change with nothing
+    installed was -13.5. [verified]
+  standing: verified
+links:
+  - target: ../mechanism/physical-separation-lowers-cyclist-injury.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+    claim_tag: verified
+    source: ferenchak-marshall-2019-chicago-shared-lane-markings
+  - target: ../control-device/shared-lane-marking.yml
+    relationship: related-to
+    claim_tag: verified
+    source: ferenchak-marshall-2019-chicago-shared-lane-markings
+  - target: ../../catalog/ferenchak-marshall-2019-chicago-shared-lane-markings.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

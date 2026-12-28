@@ -82,7 +82,7 @@ Sorted by: kind, then alphabetically.
 | [pedestrian-hybrid-beacon.yml](control-device/pedestrian-hybrid-beacon.yml) | control-device | Pedestrian hybrid beacon (HAWK) | 7 | 9v / 3i / 0o | — | 49 |
 | [pedestrian-signal-head.yml](control-device/pedestrian-signal-head.yml) | control-device | Pedestrian signal head | 6 | 5v / 1i / 0o | — | 34 |
 | [rectangular-rapid-flashing-beacon.yml](control-device/rectangular-rapid-flashing-beacon.yml) | control-device | Rectangular rapid flashing beacon (RRFB) | 8 | 10v / 7i / 1o | 0v / 1i / 0o | 70 |
-| [shared-lane-marking.yml](control-device/shared-lane-marking.yml) | control-device | Shared lane marking (sharrow) | 11 | 36v / 16i / 4o | — | 134 |
+| [shared-lane-marking.yml](control-device/shared-lane-marking.yml) | control-device | Shared lane marking (sharrow) | 19 | 43v / 20i / 4o | 0v / 2i / 0o | 175 |
 | [speed-limit-sign.yml](control-device/speed-limit-sign.yml) | control-device | Speed limit sign | 9 | 3v / 8i / 1o | 0v / 1i / 0o | 54 |
 | [stop-sign.yml](control-device/stop-sign.yml) | control-device | STOP sign | 4 | 8v / 4i / 1o | — | 47 |
 | [transverse-rumble-strip.yml](control-device/transverse-rumble-strip.yml) | control-device | Transverse rumble strip | 4 | 21v / 8i / 2o | — | 96 |
@@ -150,7 +150,7 @@ Sorted by: kind, then alphabetically.
 | [marked-crosswalk.yml](design-element/marked-crosswalk.yml) | design-element | Marked crosswalk | 6 | 9v / 5i / 0o | — | 50 |
 | [median-refuge-island.yml](design-element/median-refuge-island.yml) | design-element | Median refuge island | 8 | 5v / 5i / 0o | — | 51 |
 | [on-street-parking-lane.yml](design-element/on-street-parking-lane.yml) | design-element | On-street parking lane | 5 | 9v / 6i / 1o | 1v / 0i / 0o | 50 |
-| [painted-cycle-lane.yml](design-element/painted-cycle-lane.yml) | design-element | Painted cycle lane | 14 | 10v / 8i / 2o | 6v / 2i / 0o | 100 |
+| [painted-cycle-lane.yml](design-element/painted-cycle-lane.yml) | design-element | Painted cycle lane | 15 | 11v / 9i / 2o | 6v / 2i / 0o | 108 |
 | [raised-crosswalk.yml](design-element/raised-crosswalk.yml) | design-element | Raised crosswalk | 2 | 0v / 2i / 0o | — | 14 |
 | [roadside-clear-zone.yml](design-element/roadside-clear-zone.yml) | design-element | Roadside clear zone | 7 | 14v / 10i / 2o | 2v / 2i / 0o | 74 |
 | [roundabout-entry.yml](design-element/roundabout-entry.yml) | design-element | Roundabout entry | 3 | 2v / 1i / 0o | — | 21 |
@@ -246,6 +246,7 @@ Sorted by: kind, then alphabetically.
 | [elvik-goel-2019-sin-meta-analysis.yml](finding/elvik-goel-2019-sin-meta-analysis.yml) | finding | Elvik & Goel 2019 — the safety-in-numbers exponent is near 0.4 but varies widely and unexplained | 4 | 12v / 3i / 0o | 0v / 2i / 0o | 45 |
 | [ewing-1999-hump-spacing-recovery.yml](finding/ewing-1999-hump-spacing-recovery.yml) | finding | Ewing 1999 — speeds between humps rise with spacing but stay below pre-calming levels | 6 | 3v / 3i / 0o | 0v / 1i / 0o | 41 |
 | [fayish-gross-2010-lpi-crash-reduction.yml](finding/fayish-gross-2010-lpi-crash-reduction.yml) | finding | Fayish and Gross 2010 — LPIs cut pedestrian crashes by about 59% in State College | 7 | 7v / 3i / 0o | 0v / 2i / 0o | 46 |
+| [ferenchak-2019-chicago-sharrow-areas-did-worst.yml](finding/ferenchak-2019-chicago-sharrow-areas-did-worst.yml) | finding | Ferenchak & Marshall: Chicago areas given only sharrows did worse on cyclist injuries than areas given nothing | 5 | 5v / 3i / 0o | 2v / 1i / 0o | 37 |
 | [fhwa-2006-weather-freeway-parameters.yml](finding/fhwa-2006-weather-freeway-parameters.yml) | finding | FHWA 2006 — on three US metropolitan freeway networks, rain cut capacity by 10–11% at any intensity and snow by 12–20%, while jam density did not change | 4 | 5v / 3i / 0o | — | 42 |
 | [fitzpatrick-2006-pedestrian-accepted-gap.yml](finding/fitzpatrick-2006-pedestrian-accepted-gap.yml) | finding | NCHRP 562 — pedestrians' 85th-percentile accepted gap was 8.4 s, below the HCM critical gap | 4 | 4v / 1i / 0o | — | 31 |
 | [fitzpatrick-2006-yielding-by-treatment.yml](finding/fitzpatrick-2006-yielding-by-treatment.yml) | finding | NCHRP 562 — drivers yielded 97–99% at red-indication crossings, and 17–87% at other treatments | 6 | 4v / 0i / 0o | — | 38 |
@@ -253,6 +254,7 @@ Sorted by: kind, then alphabetically.
 | [fitzpatrick-park-2010-hawk-crashes.yml](finding/fitzpatrick-park-2010-hawk-crashes.yml) | finding | Fitzpatrick and Park 2010 — Tucson HAWK beacons went with about a third of the expected pedestrian crashes | 6 | 12v / 5i / 1o | 0v / 2i / 0o | 61 |
 | [fyhri-2017-seasonal-cyclist-overlooks.yml](finding/fyhri-2017-seasonal-cyclist-overlooks.yml) | finding | Fyhri et al. 2017 — Oslo cyclists report fewer overlooks by drivers as the season fills up | 4 | 14v / 3i / 1o | 0v / 1i / 0o | 57 |
 | [fyhri-2026-oslo-e-bike-injury-per-km.yml](finding/fyhri-2026-oslo-e-bike-injury-per-km.yml) | finding | Fyhri 2026: 29% fewer treated injuries per kilometre on e-bikes than on bicycles, in Oslo | 5 | 2v / 3i / 1o | 2v / 1i / 0o | 36 |
+| [garber-2023-atlanta-sharrows-no-clear-effect.yml](finding/garber-2023-atlanta-sharrows-no-clear-effect.yml) | finding | Garber 2023: crashes with cars on Atlanta sharrows were about what the same streets would have had without them, on nine crashes | 5 | 3v / 3i / 0o | 2v / 1i / 0o | 37 |
 | [gazis-1960-amber-observations.yml](finding/gazis-1960-amber-observations.yml) | finding | Gazis et al. 1960 — almost every observed amber left a dilemma zone | 5 | 4v / 3i / 0o | 0v / 2i / 0o | 45 |
 | [gitelman-2015-raised-crossing-yielding.yml](finding/gitelman-2015-raised-crossing-yielding.yml) | finding | Gitelman et al. 2015 — raised crossings with a hump ahead of them halved speeds on Israeli arterials, and yielding rose wherever it had been low | 5 | 5v / 2i / 0o | 0v / 1i / 0o | 35 |
 | [hayat-2025-i24-single-vehicle-wave-damping.yml](finding/hayat-2025-i24-single-vehicle-wave-damping.yml) | finding | Hayat et al. 2025 — one controlled car in one lane of a four-lane freeway halved speed variance behind it | 5 | 5v / 3i / 0o | 0v / 1i / 0o | 38 |

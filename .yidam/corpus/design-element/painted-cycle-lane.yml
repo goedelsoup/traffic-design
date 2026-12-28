@@ -14,8 +14,8 @@ description: |
   constraints, for all cycle flows, noting "cyclists able to use carriageway to overtake".
   [verified] Source: Table 5-2, p. 43; see [cycle lane width](../design-parameter/cycle-lane-width.yml).
 
-  **Injury risk.** The two studies read here point the same weak way and none shows a
-  significant reduction from the paint itself. [inference]
+  **Injury risk.** None of the three studies read here shows a significant reduction from the
+  paint itself, and one shows an increase. [inference]
   - In Toronto and Vancouver, against a major street with parked cars and no infrastructure, a
     bike lane on a street with parked cars gave an adjusted OR of 0.69 (0.32, 1.48), and one
     on a street without parked cars 0.54 (0.29, 1.01). A cycle track gave 0.11 (0.02, 0.54).
@@ -36,6 +36,12 @@ description: |
     no route, adjusted OR 1.52 (0.85–2.71, p 0.159). [verified] Source: Wall et al. Table 3.
     That is not significant, and in one hospital's patients it cannot separate a more severe
     crash from a rider who was not in the lane. [inference]
+  - In Atlanta, streets with painted lanes had 2.8 times the crashes with cars per km ridden that
+    they would have had without them (1.2 to 6.0), and 3.2 times per intersection entered (1.8 to
+    6.0). [verified] that the study estimates it. Source:
+    [Garber et al. 2023](../../catalog/garber-2023-atlanta-bicycle-infrastructure-case-control.md)
+    Tables 3 and 4. It adjusted for road type but not for traffic volume or speed, so busier
+    streets being the ones painted could explain part of it. [inference]
 
   **Passing clearance.** In Austria, drivers passing cyclists in town left a mean of 1.430 m
   on the roadway (n 6,888), 1.069 m beside a multi-purpose (advisory) lane (n 35) and 1.206 m
@@ -48,7 +54,7 @@ description: |
   [lateral passing clearance](../performance-measure/lateral-passing-clearance.yml).
 
   **What a designer can take from this.** Paint marks where cyclists are expected and gives
-  them width, but the studies read show no measured injury reduction from paint alone, and
+  them width, but the studies read show no significant injury reduction from paint alone, and
   some evidence that drivers pass closer. [inference] England's guidance treats paint as
   insufficient for most people on busier and faster roads. [verified] Source: LTN 1/20 §4.4.4.
   Whether a painted buffer beside the lane changes either result is [open].
@@ -95,6 +101,8 @@ links:
   - target: ../../catalog/wall-2016-bellevue-bicycle-route-injury-severity.md
     relationship: cites
   - target: ../../catalog/fian-2025-passing-distance-austria.md
+    relationship: cites
+  - target: ../../catalog/garber-2023-atlanta-bicycle-infrastructure-case-control.md
     relationship: cites
   - target: ../design-element.ont.yml
     relationship: instance-of
