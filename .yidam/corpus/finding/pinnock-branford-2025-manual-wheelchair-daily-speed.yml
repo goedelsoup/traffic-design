@@ -1,0 +1,35 @@
+class: finding
+label: "Pinnock Branford 2025: in daily life manual wheelchair users averaged 0.75 m/s even on their longest trips"
+description: |
+  Sensors on the chairs of 12 manual wheelchair users logged a week each. Mean speed in motion was
+  0.43 m/s over all movement. In the 15 trips longer than 700 s it was 0.75 m/s. [verified] Source:
+  [Pinnock Branford et al. 2025](../../catalog/pinnock-branford-2025-manual-wheelchair-daily-mobility.md)
+  Fig. 9, Table 4.
+  Most movement was a few metres long, with a median of 9 m, so the overall mean mostly describes moving
+  about indoors. [inference] The long trips are the nearer guide to street travel. [inference]
+  They are still well under half the 1.67 m/s (6 km/h) that recruited manual users held on a flat trail.
+  [inference] Source: [FHWA-HRT-04-103](../../catalog/fhwa-hrt-04-103.md) Table 12.
+  Neither study timed a street crossing. [verified] People walking cross faster than they walk on the
+  footway, and wheelchair users may too, so 0.75 m/s is not a crossing speed. [inference]
+properties:
+  method: naturalistic
+  effect_value: 0.75
+  effect_unit: m/s, mean speed in motion on trips longer than 700 s
+  conditions: |
+    Adults with spinal cord injury, mean age 47, in one US study recruited 2015–2020. [verified] Fifteen
+    long trips by six people, one of whom made 10.6 of the 17.0 km. [verified] Indoor and outdoor movement
+    were not separated. [verified]
+  standing: verified
+links:
+  - target: ../road-user-type/wheelchair-user.yml
+    relationship: related-to
+    claim_tag: verified
+    source: pinnock-branford-2025-manual-wheelchair-daily-mobility
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/pinnock-branford-2025-manual-wheelchair-daily-mobility.md
+    relationship: cites
+  - target: ../../catalog/fhwa-hrt-04-103.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

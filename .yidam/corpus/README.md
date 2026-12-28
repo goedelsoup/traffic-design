@@ -196,7 +196,7 @@ Sorted by: kind, then alphabetically.
 | [mutcd-2009-pedestrian-volume-signal-warrant.yml](design-standard/mutcd-2009-pedestrian-volume-signal-warrant.yml) | design-standard | MUTCD 2009 pedestrian volume signal warrant (Warrant 4) | 7 | 22v / 6i / 0o | 1v / 0i / 0o | 81 |
 | [mutcd-2009-yellow-change-interval.yml](design-standard/mutcd-2009-yellow-change-interval.yml) | design-standard | MUTCD 2009 — yellow change and red clearance intervals | 4 | 11v / 2i / 1o | 1v / 0i / 0o | 45 |
 | [mutcd-leading-pedestrian-interval.yml](design-standard/mutcd-leading-pedestrian-interval.yml) | design-standard | MUTCD leading pedestrian interval | 6 | 1v / 1i / 0o | 0v / 1i / 0o | 33 |
-| [mutcd-pedestrian-walking-speed.yml](design-standard/mutcd-pedestrian-walking-speed.yml) | design-standard | MUTCD pedestrian clearance walking speed | 9 | 5v / 2i / 0o | 1v / 1i / 0o | 50 |
+| [mutcd-pedestrian-walking-speed.yml](design-standard/mutcd-pedestrian-walking-speed.yml) | design-standard | MUTCD pedestrian clearance walking speed | 9 | 6v / 4i / 0o | 1v / 1i / 0o | 56 |
 | [mutcd-speed-zone-85th-percentile-rule.yml](design-standard/mutcd-speed-zone-85th-percentile-rule.yml) | design-standard | MUTCD speed zones and the 85th-percentile rule, 2009 and 11th editions | 7 | 15v / 6i / 1o | — | 62 |
 | [mutcd-temporary-pedestrian-route.yml](design-standard/mutcd-temporary-pedestrian-route.yml) | design-standard | MUTCD temporary pedestrian route past a work zone | 8 | 14v / 5i / 2o | 0v / 3i / 0o | 66 |
 | [nchrp-1043-maximum-entering-design-speed.yml](design-standard/nchrp-1043-maximum-entering-design-speed.yml) | design-standard | NCHRP 1043 maximum entering design speed | 4 | 2v / 1i / 0o | 0v / 1i / 0o | 26 |
@@ -308,6 +308,7 @@ Sorted by: kind, then alphabetically.
 | [olson-rothery-amber-response.yml](finding/olson-rothery-amber-response.yml) | finding | Olson and Rothery — stopping probability rises with distance and ignores amber length | 6 | 4v / 1i / 0o | 0v / 3i / 0o | 40 |
 | [perez-zuriaga-2021-overtaking-clearance.yml](finding/perez-zuriaga-2021-overtaking-clearance.yml) | finding | Pérez-Zuriaga et al. 2021 — drivers left cyclists a mean 1.84 m on Spanish rural roads and a quarter passed closer than the 1.5 m law, least room where opposing traffic was heaviest | 6 | 5v / 4i / 0o | 0v / 1i / 0o | 47 |
 | [pgv-alrutz-2021-berlin-footway-riding.yml](finding/pgv-alrutz-2021-berlin-footway-riding.yml) | finding | PGV-Alrutz 2021 — footway riding fell when two Berlin advisory lanes became protected lanes, and as much where lanes were only coated green | 6 | 6v / 2i / 0o | 0v / 3i / 0o | 39 |
+| [pinnock-branford-2025-manual-wheelchair-daily-speed.yml](finding/pinnock-branford-2025-manual-wheelchair-daily-speed.yml) | finding | Pinnock Branford 2025: in daily life manual wheelchair users averaged 0.75 m/s even on their longest trips | 5 | 5v / 4i / 0o | 1v / 0i / 0o | 35 |
 | [pouw-2024-stair-free-stream-speed.yml](finding/pouw-2024-stair-free-stream-speed.yml) | finding | Pouw et al. — free-stream stair descent at 0.73 m/s mean, 0.58 mode | 5 | 5v / 3i / 0o | 0v / 1i / 0o | 36 |
 | [pouw-2024-stair-speed-density.yml](finding/pouw-2024-stair-speed-density.yml) | finding | Pouw et al. — on a stair, the walker ahead slows people and the walker beside does not | 6 | 7v / 2i / 0o | — | 39 |
 | [prato-2018-copenhagen-value-of-separation.yml](finding/prato-2018-copenhagen-value-of-separation.yml) | finding | Prato 2018: in Copenhagen a cycle lane or path beside the road makes a route feel 20–25% shorter to cyclists | 4 | 5v / 2i / 0o | 0v / 1i / 0o | 29 |
@@ -321,6 +322,7 @@ Sorted by: kind, then alphabetically.
 | [schepers-2011-two-way-track-priority-intersections.yml](finding/schepers-2011-two-way-track-priority-intersections.yml) | finding | Schepers 2011: 75% more crashes on two-way tracks at Dutch priority intersections, but only just distinguishable from none | 5 | 5v / 5i / 0o | 2v / 1i / 0o | 42 |
 | [schepers-2020-e-bike-crash-odds-older-women.yml](finding/schepers-2020-e-bike-crash-odds-older-women.yml) | finding | Schepers 2020: e-bikes raised the odds of a treated crash only for women over 60, in the Netherlands | 6 | 5v / 1i / 0o | 4v / 0i / 0o | 41 |
 | [schleinitz-2016-pedelec-speed-gain.yml](finding/schleinitz-2016-pedelec-speed-gain.yml) | finding | Schleinitz 2016: pedelec riders averaged 17.4 km/h and bicycle riders 15.3 km/h, in Germany | 6 | 5v / 2i / 0o | 3v / 1i / 0o | 40 |
+| [schultz-2019-utah-wheelchair-crossing-speed.yml](finding/schultz-2019-utah-wheelchair-crossing-speed.yml) | finding | Schultz 2019: powered wheelchairs crossed Utah signals faster than people on foot | 5 | 7v / 5i / 0o | 2v / 0i / 0o | 42 |
 | [schumann-2025-e-scooter-route-choice.yml](finding/schumann-2025-e-scooter-route-choice.yml) | finding | Schumann et al. 2025 — shared e-scooter riders in Mannheim/Ludwigshafen valued a metre of cycle lane or track at 51–134% of a metre of route length, and most trips broke a one-way or pedestrian-area rule | 4 | 7v / 3i / 0o | — | 40 |
 | [seyfried-2005-single-file-speed-density.yml](finding/seyfried-2005-single-file-speed-density.yml) | finding | Seyfried et al. 2005 — single-file walkers need 0.36 m plus 1.06 s of speed | 5 | 5v / 1i / 0o | — | 34 |
 | [shurbutt-2010-rrfb-yielding.yml](finding/shurbutt-2010-rrfb-yielding.yml) | finding | Shurbutt and Van Houten 2010 — RRFBs raised driver yielding at multilane uncontrolled crosswalks from near zero to about 80–90%, held it for two years, and at the one night site from 5% to 85–100% | 6 | 14v / 4i / 1o | 0v / 1i / 0o | 60 |
@@ -393,7 +395,7 @@ Sorted by: kind, then alphabetically.
 | [time-to-arrival-judgement.yml](human-factor/time-to-arrival-judgement.yml) | human-factor | Time-to-arrival judgement | 5 | 20v / 6i / 1o | — | 63 |
 | [visual-motion-sensitivity.yml](human-factor/visual-motion-sensitivity.yml) | human-factor | Visual motion sensitivity | 9 | 12v / 10i / 3o | 3v / 2i / 0o | 82 |
 | [walking-distance-without-rest.yml](human-factor/walking-distance-without-rest.yml) | human-factor | Walking distance without a rest | 5 | 8v / 8i / 1o | — | 58 |
-| [walking-speed.yml](human-factor/walking-speed.yml) | human-factor | Walking speed | 16 | 18v / 16i / 1o | 2v / 0i / 0o | 134 |
+| [walking-speed.yml](human-factor/walking-speed.yml) | human-factor | Walking speed | 16 | 19v / 16i / 1o | 2v / 0i / 0o | 136 |
 | [bus-cyclist-leapfrogging-in-bus-lane.yml](interaction/bus-cyclist-leapfrogging-in-bus-lane.yml) | interaction | Bus and cyclist leapfrogging in a shared bus lane | 11 | 11v / 8i / 2o | 4v / 5i / 0o | 74 |
 | [cyclist-bus-passenger-conflict-at-floating-bus-stop.yml](interaction/cyclist-bus-passenger-conflict-at-floating-bus-stop.yml) | interaction | Cyclist–bus passenger conflict at a floating bus stop | 9 | 10v / 4i / 1o | — | 61 |
 | [cyclist-overtaking-pedestrian-in-shared-space.yml](interaction/cyclist-overtaking-pedestrian-in-shared-space.yml) | interaction | Cyclist coming up behind a pedestrian in a shared space | 7 | 13v / 8i / 2o | 2v / 3i / 0o | 70 |
@@ -759,7 +761,7 @@ Sorted by: kind, then alphabetically.
 | [pedestrian-with-luggage.yml](road-user-type/pedestrian-with-luggage.yml) | road-user-type | Pedestrian with luggage | 7 | 10v / 7i / 1o | 1v / 3i / 0o | 63 |
 | [pedestrian.yml](road-user-type/pedestrian.yml) | road-user-type | Pedestrian | 6 | 2v / 5i / 1o | — | 36 |
 | [runner.yml](road-user-type/runner.yml) | road-user-type | Runner | 8 | 12v / 11i / 1o | 0v / 5i / 0o | 74 |
-| [wheelchair-user.yml](road-user-type/wheelchair-user.yml) | road-user-type | Wheelchair user | 11 | 19v / 10i / 4o | 1v / 2i / 0o | 97 |
+| [wheelchair-user.yml](road-user-type/wheelchair-user.yml) | road-user-type | Wheelchair user | 14 | 26v / 14i / 3o | 1v / 2i / 0o | 120 |
 | [younger-driver.yml](road-user-type/younger-driver.yml) | road-user-type | Younger driver | 5 | 10v / 10i / 1o | — | 52 |
 | [cyclist-riding-a-kerbside-bus-lane-past-stops.yml](scenario/cyclist-riding-a-kerbside-bus-lane-past-stops.yml) | scenario | Cyclist riding a kerbside bus lane past stops | 13 | 6v / 10i / 2o | 1v / 4i / 0o | 85 |
 | [cyclists-at-german-zebra-crossing.yml](scenario/cyclists-at-german-zebra-crossing.yml) | scenario | Cyclists meeting pedestrians at a zebra crossing on a two-lane German street | 6 | 5v / 6i / 5o | — | 51 |

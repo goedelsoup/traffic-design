@@ -29,8 +29,8 @@ description: |
   S3 workbook, Slope sheet. A 6.8° slope is a grade of about 12%. [inference] Those level
   speeds bracket the 1.07 m/s design walking speed of
   [walking speed](../human-factor/walking-speed.yml), and the slowest uphill speeds fall
-  below it. [inference] They were measured over short laboratory runs, not across a street,
-  so how fast a wheelchair user crosses a road is still [open]. A 1993 Swiss planning
+  below it. [inference] They were measured over short laboratory runs, not across a street.
+  [verified] A 1993 Swiss planning
   review used far less, "about 0.5 m/s" on the level, after a 1992 Lausanne guide, and does
   not say it was measured. [verified] Source:
   [Weidmann 1993](../../catalog/weidmann-1993-transporttechnik-der-fussganger.md) p. 40. That
@@ -47,8 +47,25 @@ description: |
   sit with the laboratory ones, not with the planning value. [inference] The samples were 6
   to 9 manual users, mostly men with a mean age of 46. Recruited riders went at 6 km/h,
   slower than the 11 km/h of users observed in passing. [verified] Source: Tables 6, 13. The
-  path had no kerbs, ramps or crossfall. [verified] So the speed across a real street, and
-  for older or weaker users, stays [open].
+  path had no kerbs, ramps or crossfall. [verified]
+
+  **Across a street.** Powered and manual chairs need separate answers. [inference]
+  In 36 crossings at Utah signals, motorized wheelchairs averaged 1.86 m/s and the slowest 15% of
+  crossings were below 1.43 m/s, faster than people walking there. [verified] Source:
+  [Schultz et al. 2019](../../catalog/schultz-2019-utah-pedestrian-walking-speeds.md) Table 4.7; see
+  [that finding](../finding/schultz-2019-utah-wheelchair-crossing-speed.yml). So a powered user who
+  starts on time clears a crossing timed at 1.07 m/s. [inference] Some start late: 15% took more than
+  6 s to leave the kerb, against 4 s for walkers. [verified] Source: Table 4.2.
+  For manual users the same study timed three crossings, averaging 1.46 m/s. [verified] In daily life
+  12 manual users averaged 0.75 m/s on their longest trips. [verified] Source:
+  [Pinnock Branford et al. 2025](../../catalog/pinnock-branford-2025-manual-wheelchair-daily-mobility.md);
+  see [that finding](../finding/pinnock-branford-2025-manual-wheelchair-daily-speed.yml). Students who do
+  not use a wheelchair regularly managed 0.67 m/s alone on a level outdoor path and 1.03 m/s when pushed.
+  [verified] Source: [Huang et al. 2025](../../catalog/huang-2025-campus-wheelchair-speed.md) Table 2.
+  At 0.75 m/s a 15 m crossing takes 20 s, about 6 s more than a clearance timed at 1.07 m/s. [inference]
+  Whether everyday manual users go that slowly across a street, or hurry as walkers do, is [open].
+  The ramp can matter more than the road. [inference] The same students could not climb a kerb ramp of
+  about 1:5 alone, and went up a 1:12 ramp at 0.22 m/s. [verified] Source: Table 2.
   A raised kerb without a ramp
   is a separate barrier; see [kerb height](../design-parameter/kerb-height.yml). [inference]
 
@@ -88,6 +105,12 @@ links:
   - target: ../../catalog/weidmann-1993-transporttechnik-der-fussganger.md
     relationship: cites
   - target: ../../catalog/fhwa-hrt-04-103.md
+    relationship: cites
+  - target: ../../catalog/schultz-2019-utah-pedestrian-walking-speeds.md
+    relationship: cites
+  - target: ../../catalog/pinnock-branford-2025-manual-wheelchair-daily-mobility.md
+    relationship: cites
+  - target: ../../catalog/huang-2025-campus-wheelchair-speed.md
     relationship: cites
   - target: ../../catalog/dft-2021-inclusive-mobility.md
     relationship: cites

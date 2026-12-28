@@ -1,0 +1,42 @@
+class: finding
+label: "Schultz 2019: powered wheelchairs crossed Utah signals faster than people on foot"
+description: |
+  In 36 crossings at Utah signals, people in motorized wheelchairs averaged 6.1 ft/s (1.86 m/s). The
+  slowest 15% of those crossings were below 4.7 ft/s (1.43 m/s). People walking without aids averaged
+  5.0 ft/s (1.52 m/s) in 1,768 crossings, with a 15th percentile of 4.2 ft/s (1.28 m/s). [verified]
+  Source: [Schultz et al. 2019](../../catalog/schultz-2019-utah-pedestrian-walking-speeds.md) Table 4.7.
+  The gap of 1.1 ft/s is significant after adjustment (p < 0.0001). [verified] Source: Table 4.19. That
+  test treats each crossing as a separate person, which the report does not show. [inference]
+  Only three crossings in manual wheelchairs were timed. They averaged 4.8 ft/s (1.46 m/s). [verified]
+  Source: Table 4.7. Three crossings cannot give a design speed. [inference]
+  So the powered users were slower to start, not slower to cross. [inference] Their mean delay was
+  3.3 s against 2.7 s for regular walkers, and their 85th percentile 6.0 s against 4.0 s. The report puts
+  the long delays down to getting down the ramp and into the crosswalk. [verified] Source: Table 4.2,
+  p. 31. Those delays rest on 24 starts and were not tested. [verified] Source: p. 43.
+  On a 15 m crossing timed at 3.5 ft/s the clearance lasts 14.1 s. A powered chair at the 15th
+  percentile needs 10.5 s. [inference]
+properties:
+  method: naturalistic
+  effect_value: 0.34
+  effect_unit: m/s, mean crossing speed in motorized wheelchairs minus that of regular walkers (1.1 ft/s)
+  conditions: |
+    Legal crossings in dry daylight, May to August 2018, at 15 signals in three Utah counties. Speed is
+    crosswalk length over whole-second video timestamps. [verified] Some of the wheelchair crossings come
+    from a site beside an assisted living complex, picked to find them. [inference] How many people made
+    the 36 crossings is not stated. [verified]
+  standing: verified
+links:
+  - target: ../road-user-type/wheelchair-user.yml
+    relationship: related-to
+    claim_tag: verified
+    source: schultz-2019-utah-pedestrian-walking-speeds
+  - target: ../human-factor/walking-speed.yml
+    relationship: related-to
+    claim_tag: verified
+    source: schultz-2019-utah-pedestrian-walking-speeds
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/schultz-2019-utah-pedestrian-walking-speeds.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
