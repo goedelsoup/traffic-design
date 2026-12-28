@@ -35,6 +35,9 @@ Author list from the full text; Crossref lists 14 authors.
 - Results: the traffic-circle association "was strengthened and became significant after
   adjustment for other variables". Riding against motor traffic: adjusted OR 7.8 (2.02–30.3);
   downhill grade 2.22 (1.21–4.08); over 75 cyclists/h 3.04 (1.17–7.93).
+- Results, non-intersections: "a suggestion of increased risk with shared lanes or sharrows (adjusted
+  OR 1.99, 95% CI 0.76 to 5.20)", not significant. Table 1 defines the category as markings for a shared
+  bike and high-occupancy-vehicle lane, a shared bike and bus lane, or sharrows. (Added 2026-12-27.)
 - Table 1: a traffic circle is "A small version (usually 6–8 m in diameter) of a roundabout
   implemented at intersections of two local streets ... all traffic is required to travel
   around the central circular island to the right". Local streets at control sites: median
