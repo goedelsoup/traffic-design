@@ -4,6 +4,14 @@ description: |
   The step Δt by which another walker's speed stretches the elliptical potential of the
   [Social force model](../model/social-force-model.yml), in the 1995 simulation set: 2 s.
   [verified] Source: [Helbing & Molnár 1995](../../catalog/helbing-molnar-1995.md), eq. 4.
+  **The printed value does not fit the page.** The paper calls the stretch, v_β Δt, "of the order
+  of the step width". [verified] At the mean desired speed 2 s makes it about 2.7 m, some four
+  steps. [inference] Simulated here, 2 s gives neither the paper's lanes nor its walkers'
+  "enough distance", and steps of about 0.2 to 0.5 s give the lanes. [inference] Source:
+  [the bottleneck simulation](../finding/social-force-1995-bottleneck-simulation.yml). One open
+  implementation sets 0.4 s. [verified] Source:
+  [Kreiss 2021](../../catalog/kreiss-2021-deep-social-force.md). Whether 2 s is a misprint is
+  [open]. It is kept here because it is what the source states.
 properties:
   symbol: Δt
   parameter_set: 1995 simulation
@@ -16,6 +24,8 @@ links:
   - target: ../model/social-force-model.yml
     relationship: parameter-of
   - target: ../../catalog/helbing-molnar-1995.md
+    relationship: cites
+  - target: ../../catalog/kreiss-2021-deep-social-force.md
     relationship: cites
   - target: ../parameter.ont.yml
     relationship: instance-of
