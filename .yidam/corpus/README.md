@@ -43,7 +43,7 @@ Sorted by: kind, then alphabetically.
 | [pedestrian-gap-acceptance.yml](behavior/pedestrian-gap-acceptance.yml) | behavior | Pedestrian gap acceptance at an uncontrolled crossing | 10 | 10v / 6i / 0o | — | 65 |
 | [pedestrian-red-light-crossing.yml](behavior/pedestrian-red-light-crossing.yml) | behavior | Pedestrian crossing against the signal | 11 | 16v / 11i / 3o | 2v / 0i / 0o | 100 |
 | [pedestrian-scanning-before-crossing.yml](behavior/pedestrian-scanning-before-crossing.yml) | behavior | Pedestrian scanning before crossing (looking left and right) | 7 | 7v / 2i / 1o | — | 43 |
-| [speed-choice.yml](behavior/speed-choice.yml) | behavior | Driver speed choice | 28 | 34v / 24i / 5o | 1v / 2i / 0o | 231 |
+| [speed-choice.yml](behavior/speed-choice.yml) | behavior | Driver speed choice | 29 | 35v / 25i / 5o | 1v / 2i / 0o | 238 |
 | [stop-go-decision-at-yellow.yml](behavior/stop-go-decision-at-yellow.yml) | behavior | Stop-or-go decision at yellow onset | 3 | 0v / 2i / 0o | — | 16 |
 | [walking-direction-along-carriageway.yml](behavior/walking-direction-along-carriageway.yml) | behavior | Which way a pedestrian faces when walking along the carriageway | 13 | 18v / 19i / 1o | 1v / 3i / 0o | 114 |
 | [active-work-zone.yml](context/active-work-zone.yml) | context | Active road work zone | 9 | 17v / 11i / 2o | 2v / 0i / 0o | 97 |
@@ -172,7 +172,7 @@ Sorted by: kind, then alphabetically.
 | [hump-height.yml](design-parameter/hump-height.yml) | design-parameter | Hump height | 3 | 1v / 2i / 0o | — | 25 |
 | [intersection-sight-distance.yml](design-parameter/intersection-sight-distance.yml) | design-parameter | Intersection sight distance (junction visibility splay) | 15 | 16v / 12i / 3o | — | 112 |
 | [kerb-height.yml](design-parameter/kerb-height.yml) | design-parameter | Kerb height | 7 | 10v / 10i / 2o | — | 76 |
-| [lane-width.yml](design-parameter/lane-width.yml) | design-parameter | Lane width | 5 | 4v / 1i / 1o | — | 37 |
+| [lane-width.yml](design-parameter/lane-width.yml) | design-parameter | Lane width | 8 | 6v / 1i / 1o | 0v / 3i / 0o | 51 |
 | [leading-pedestrian-interval-duration.yml](design-parameter/leading-pedestrian-interval-duration.yml) | design-parameter | Leading pedestrian interval duration | 6 | 6v / 2i / 1o | — | 39 |
 | [pedestrian-change-interval.yml](design-parameter/pedestrian-change-interval.yml) | design-parameter | Pedestrian change interval | 10 | 7v / 7i / 1o | 3v / 3i / 0o | 73 |
 | [refuge-island-depth.yml](design-parameter/refuge-island-depth.yml) | design-parameter | Refuge island depth (along the line of crossing) | 9 | 6v / 7i / 1o | 0v / 1i / 0o | 60 |
@@ -257,6 +257,7 @@ Sorted by: kind, then alphabetically.
 | [garber-2023-atlanta-sharrows-no-clear-effect.yml](finding/garber-2023-atlanta-sharrows-no-clear-effect.yml) | finding | Garber 2023: crashes with cars on Atlanta sharrows were about what the same streets would have had without them, on nine crashes | 5 | 3v / 3i / 0o | 2v / 1i / 0o | 37 |
 | [gazis-1960-amber-observations.yml](finding/gazis-1960-amber-observations.yml) | finding | Gazis et al. 1960 — almost every observed amber left a dilemma zone | 5 | 4v / 3i / 0o | 0v / 2i / 0o | 45 |
 | [gitelman-2015-raised-crossing-yielding.yml](finding/gitelman-2015-raised-crossing-yielding.yml) | finding | Gitelman et al. 2015 — raised crossings with a hump ahead of them halved speeds on Israeli arterials, and yielding rose wherever it had been low | 5 | 5v / 2i / 0o | 0v / 1i / 0o | 35 |
+| [hallmark-2007-roland-painted-narrowing-no-change.yml](finding/hallmark-2007-roland-painted-narrowing-no-change.yml) | finding | Hallmark 2007: painting a kerbed 36 ft Iowa street down to 10 ft lanes left speeds unchanged for a year | 5 | 4v / 3i / 0o | 0v / 1i / 0o | 34 |
 | [hayat-2025-i24-single-vehicle-wave-damping.yml](finding/hayat-2025-i24-single-vehicle-wave-damping.yml) | finding | Hayat et al. 2025 — one controlled car in one lane of a four-lane freeway halved speed variance behind it | 5 | 5v / 3i / 0o | 0v / 1i / 0o | 38 |
 | [helbing-2000-exit-clogging-simulation.yml](finding/helbing-2000-exit-clogging-simulation.yml) | finding | Helbing et al. 2000 — simulated crowds clog an exit when they rush | 6 | 10v / 4i / 0o | 0v / 1i / 0o | 57 |
 | [hrt-18-044-lpi-crash-reduction.yml](finding/hrt-18-044-lpi-crash-reduction.yml) | finding | FHWA-HRT-18-044 — LPIs cut pedestrian crashes by about 13% across three cities | 7 | 5v / 1i / 0o | 0v / 2i / 0o | 42 |
@@ -285,6 +286,7 @@ Sorted by: kind, then alphabetically.
 | [ling-2017-knoxville-crashes-by-crossing-angle.yml](finding/ling-2017-knoxville-crashes-by-crossing-angle.yml) | finding | Knoxville 2014: nearly 90% of bicycle crashes on a skewed rail crossing were at under 30°, against 26% of safe crossings | 5 | 3v / 3i / 0o | 2v / 1i / 0o | 37 |
 | [ling-2020-toronto-cycle-track-collisions.yml](finding/ling-2020-toronto-cycle-track-collisions.yml) | finding | Ling 2020: after Toronto's cycle tracks opened, collisions doubled in number and fell 38% per cyclist | 4 | 1v / 2i / 0o | 0v / 2i / 0o | 28 |
 | [lusk-2011-montreal-cycle-track-injury.yml](finding/lusk-2011-montreal-cycle-track-injury.yml) | finding | Lusk et al. 2011 — six two-way Montreal cycle tracks had 28% fewer injuries per cyclist than parallel streets, but the gain sat on the two tracks whose streets were safer anyway | 5 | 6v / 3i / 0o | 0v / 1i / 0o | 48 |
+| [melman-2018-simulator-speed-by-lane-width.yml](finding/melman-2018-simulator-speed-by-lane-width.yml) | finding | Melman 2018: at their own pace in a simulator, drivers slowed by 13 km/h from 3.6 to 2.8 m lanes and by 57 km/h at 2.0 m | 4 | 3v / 4i / 1o | 0v / 1i / 0o | 32 |
 | [mfs-visibility-width-speed-correlation.yml](finding/mfs-visibility-width-speed-correlation.yml) | finding | Manual for Streets — visibility and carriageway width correlate with speed | 6 | 12v / 9i / 0o | 0v / 1i / 0o | 76 |
 | [miami-dade-2008-minimum-green-waiting.yml](finding/miami-dade-2008-minimum-green-waiting.yml) | finding | Miami-Dade 2008: pressers who waited for WALK fell from 98% to 64% as minimum green went from 30 to 120 s | 5 | 2v / 2i / 0o | 2v / 1i / 0o | 37 |
 | [minneapolis-2019-raised-midblock-yielding.yml](finding/minneapolis-2019-raised-midblock-yielding.yml) | finding | Minneapolis 2019 — yielding rose from 7% to 86% when an unmarked midblock crossing was raised, marked, signed and narrowed | 6 | 3v / 1i / 0o | 0v / 1i / 0o | 32 |
@@ -309,6 +311,7 @@ Sorted by: kind, then alphabetically.
 | [pouw-2024-stair-free-stream-speed.yml](finding/pouw-2024-stair-free-stream-speed.yml) | finding | Pouw et al. — free-stream stair descent at 0.73 m/s mean, 0.58 mode | 5 | 5v / 3i / 0o | 0v / 1i / 0o | 36 |
 | [pouw-2024-stair-speed-density.yml](finding/pouw-2024-stair-speed-density.yml) | finding | Pouw et al. — on a stair, the walker ahead slows people and the walker beside does not | 6 | 7v / 2i / 0o | — | 39 |
 | [prato-2018-copenhagen-value-of-separation.yml](finding/prato-2018-copenhagen-value-of-separation.yml) | finding | Prato 2018: in Copenhagen a cycle lane or path beside the road makes a route feel 20–25% shorter to cyclists | 4 | 5v / 2i / 0o | 0v / 1i / 0o | 29 |
+| [pyne-1995-simulator-narrowing-by-paint-or-road.yml](finding/pyne-1995-simulator-narrowing-by-paint-or-road.yml) | finding | Pyne 1995: in a simulator, 3 m lanes took 2.5 to 6.8 mph off mean speed, whether made by paint or by a narrower road | 6 | 5v / 3i / 0o | 0v / 1i / 0o | 38 |
 | [raha-2024-phoenix-head-start-close-encounters.yml](finding/raha-2024-phoenix-head-start-close-encounters.yml) | finding | Raha 2024: a 5 s head start in Phoenix halved close encounters, but not those in its own first seconds | 6 | 5v / 5i / 0o | 1v / 2i / 0o | 39 |
 | [retting-2002-change-interval-retiming.yml](finding/retting-2002-change-interval-retiming.yml) | finding | Retting, Chapline and Williams 2002 — re-timing yellow and all-red to ITE cut injury crashes 12% and pedestrian/bicyclist crashes 37% | 5 | 3v / 4i / 1o | 0v / 1i / 0o | 47 |
 | [retting-2008-longer-yellow-red-light-running.yml](finding/retting-2008-longer-yellow-red-light-running.yml) | finding | Retting, Ferguson and Farmer 2008 — a yellow about 1 s longer cut the odds of red light running by 36% | 4 | 3v / 1i / 0o | — | 30 |
@@ -464,7 +467,7 @@ Sorted by: kind, then alphabetically.
 | [density-limits-walking-speed.yml](mechanism/density-limits-walking-speed.yml) | mechanism | Crowding forces walkers to slow down | 8 | 7v / 6i / 2o | 0v / 1i / 0o | 59 |
 | [driver-indecision-at-yellow.yml](mechanism/driver-indecision-at-yellow.yml) | mechanism | Drivers differ in when they stop at yellow (Type II dilemma zone) | 9 | 9v / 5i / 1o | — | 61 |
 | [egress-width-bottleneck.yml](mechanism/egress-width-bottleneck.yml) | mechanism | Effective width caps egress flow | 15 | 21v / 18i / 4o | 0v / 2i / 0o | 135 |
-| [lane-narrowing-speed-reduction.yml](mechanism/lane-narrowing-speed-reduction.yml) | mechanism | Lane narrowing lowers chosen speed | 13 | 19v / 15i / 4o | — | 149 |
+| [lane-narrowing-speed-reduction.yml](mechanism/lane-narrowing-speed-reduction.yml) | mechanism | Lane narrowing lowers chosen speed | 21 | 30v / 25i / 6o | — | 221 |
 | [marked-crosswalk-multiple-threat.yml](mechanism/marked-crosswalk-multiple-threat.yml) | mechanism | Marking alone on a multilane road sets up multiple-threat crashes | 6 | 4v / 4i / 0o | 0v / 3i / 0o | 45 |
 | [oncoming-traffic-compresses-passing-clearance.yml](mechanism/oncoming-traffic-compresses-passing-clearance.yml) | mechanism | Oncoming traffic and a narrow half-carriageway compress the clearance drivers leave cyclists | 5 | 3v / 4i / 1o | — | 42 |
 | [opposing-flow-limits-permitted-left-turn.yml](mechanism/opposing-flow-limits-permitted-left-turn.yml) | mechanism | Opposing flow limits a permitted left turn at a signal | 6 | 4v / 2i / 0o | 2v / 0i / 0o | 41 |
