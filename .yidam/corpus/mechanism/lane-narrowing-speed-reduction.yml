@@ -2,8 +2,10 @@ class: mechanism
 label: Lane narrowing lowers chosen speed
 description: |
   The pathway from narrower lanes to lower free-flow speeds. It is held at inference in a
-  narrowed form, set out under *Standing* below: a narrowing a driver can feel or must steer
-  around lowers speed by a few mph, and a narrower lane on its own is not shown to. [inference]
+  narrowed form, set out under *Standing* below. On real streets, a narrowing a driver can feel or
+  must steer around lowers speed by a few mph, and a narrower lane on its own is not shown to.
+  [inference] In driving simulators a narrower lane on its own does lower speed. [verified] Source:
+  the four studies under *Width alone, in simulators*. Why the two disagree is [open].
   The field evidence read is split.
   - On 36 Texas suburban arterial sections, lane width predicted 85th-percentile speed at about
     15 km/h per metre. That held only when posted speed limit was left out; with it in, posted
@@ -54,6 +56,57 @@ description: |
   plot 13.10, p.33. The plot does not give the kerbed lanes' widths, and the sites differed in
   much else. [verified] So a hard edge alone is not shown to slow traffic. [inference]
 
+  **Width alone, in simulators.** A simulator can change the lane and nothing else, and all four
+  such studies read find that narrower lanes slow drivers.
+  - *By paint or by road.* On a simulated rural road, 3 m lanes cut a mean of 58.79 mph by up to
+    6.83 mph. A hatched centre did no worse than a narrower carriageway (p = 0.4939). A carriageway
+    with 3.65 m lanes did not differ from the control. [verified] Source:
+    [Pyne et al. 1995](../../catalog/pyne-1995-leeds-simulator-speed-reduction-rural-roads.md)
+    sections 7.5 and 7.6.
+  - *Steepening.* At their own pace, 24 drivers averaged 148, 135, 123 and 92 km/h on lanes of 3.6,
+    2.8, 2.4 and 2.0 m. [inference] Source: computed from the data of
+    [Melman et al. 2018](../../catalog/melman-2018-lane-width-speed-replication.md).
+  - *Only the narrowest.* On rural roads with 3.6, 3.0 and 2.5 m lanes, speeds "were reduced on the
+    narrowest lane width road". [verified] Source:
+    [Godley et al. 2004](../../catalog/godley-2004-perceptual-lane-width.md), abstract.
+  - *In a tunnel.* Means rose from 60.0 km/h at 2.85 m to 88.1 at 3.75 m. [verified] Source:
+    [Liu et al. 2016](../../catalog/liu-2016-tunnel-lane-width-simulator.md) Table 2. Walls stood
+    beside those lanes, so this is the least like a street. [inference]
+
+  **Width alone, on real streets, still shows nothing that lasts.**
+  - *Iowa.* Painted shoulders took a kerbed 36 ft street down to 10–10.5 ft lanes, and mean
+    speeds of 27–29 mph stayed within 1 mph for a year. [verified] Source:
+    [Hallmark et al. 2007](../../catalog/hallmark-2007-iowa-gateway-traffic-calming.md) Tables 5.19
+    and 5.20. That is close to the change that worked in Leeds, about 5 m lanes to 3 m.
+    [inference]
+  - *Residential streets.* A review quotes a 1983 study in which markings that narrowed the street
+    had "no effect on the mean speeds". [verified] that the review says so. Source:
+    [Parsons 2003](../../catalog/parsons-2003-lane-width-speed-review.md); the study itself was not
+    read.
+  - *A fall that was not the lane.* In Szczecin, taking 0.5–0.6 m off 3.5 m lanes before a crossing,
+    with warning signs and separators, was followed by means 9–13 km/h lower there. Speeds ahead of
+    the narrowing fell by 12–14 km/h too, and drivers sped up again after two weeks. [verified]
+    Source: [Sołowczuk and Kacprzak 2022](../../catalog/solowczuk-kacprzak-2022-szczecin-lane-narrowing.md)
+    Table 1 and section 4. So the signs or the novelty probably did much of it. [inference]
+  - *Across Utah arterials.* Each extra foot went with 1.0 mph on the 85th percentile (p = 0.020)
+    and no significant change in the median, with the posted limit left out. [verified] Source:
+    [Azin et al. 2025](../../catalog/azin-2025-utah-arterial-lane-width-speed.md) Table 5. That is
+    the pattern the Texas sections showed before their limit went in. [inference]
+
+  **Why the two disagree** is [open], and two readings fit. The simulated drivers chose about 58 to
+  92 mph in the open-road studies with speeds reported, where a narrow lane is hard to hold, while the
+  streets ran at 27 to 42 mph, where it may cost little. [inference] Or simulators overstate the
+  effect: in Leeds they ran significantly faster than the real road where bends did not hold drivers back.
+  [verified] Source: Pyne et al. 1995 section 10. The first reading would make narrowing a tool for
+  fast roads and weak on slow streets, but the US arterials at 42 mph showed nothing, and no
+  source read tests narrowing alone on a fast real road. [inference]
+
+  **What drivers hold steady.** In Melman's self-paced run, steering reversals stayed at 0.61–0.63 per
+  second from 3.6 to 2.4 m while effort rose, and at a fixed 130 km/h skin response did not rise as the lane
+  narrowed. [inference] The authors conclude that it is not experienced risk, effort or safety
+  margins that govern speed, and point to steering activity. [verified] Source: the same abstract.
+  Godley's authors also credit steering workload. [verified]
+
   **Kerbed lanes on urban streets.** Three more sources bear on a kerb, and none finds that a
   kerbed narrow lane slows traffic much.
   - *Across Atlanta streets.* GPS speeds from over 200 randomly recruited drivers on 29 urban
@@ -95,11 +148,13 @@ description: |
   at the 85th percentile with rumble strips, and 1–4 mph at kerbed chokers before and after.
   [inference] Lane width on its own is not shown to set speed. Across sites it drops out once
   the limit or the road's class is in the model, and on the same road across a width change
-  it was not significant. Painted or coloured narrowing showed no fall. [inference] So
+  it was not significant. Painted or coloured narrowing showed no lasting fall on the streets
+  read, though it did in a simulator. [inference] So
   findings that lane width goes with speed across sites support this only weakly, and the
-  nulls contradict the broad form, not the narrowed one. [inference] The pathway through
-  steering workload and perceived risk is still [open]. No source read measured it, and
-  deflection or noise could do the work instead.
+  nulls contradict the broad form, not the narrowed one. [inference] The steering half of the
+  pathway now has simulator support, and the risk half has evidence against it. [inference]
+  Whether either operates on a real street is [open], and deflection or noise could do the work
+  there instead.
   **What a simulation could take from it.** Only the rumble-strip narrowing gives both
   measures, a 4.5 mph fall at the 85th percentile and 3.5 mph in the mean, and it is on
   high-speed rural approaches, not city streets. [verified] The kerbed chokers give 1–4 mph
@@ -116,8 +171,9 @@ properties:
   pathway: |
     A narrower lane reduces the lateral margin between the vehicle and the lane edge or
     adjacent traffic → the driver needs more steering corrections to stay in lane at a given
-    speed and perceives higher risk → the driver lowers speed until workload and perceived
-    risk return to an acceptable level. [open]
+    speed → the driver lowers speed until the steering activity returns to an acceptable level.
+    [inference] It has been seen only in simulators; whether it operates at street speeds, and
+    whether felt risk adds anything, are [open].
   standing: inference
 links:
   - target: ../design-parameter/lane-width.yml
@@ -144,6 +200,22 @@ links:
   - target: ../../catalog/ewing-1999.md
     relationship: cites
   - target: ../../catalog/fhwa-sa-14-101-speed-countermeasures-desktop-reference.md
+    relationship: cites
+  - target: ../../catalog/pyne-1995-leeds-simulator-speed-reduction-rural-roads.md
+    relationship: cites
+  - target: ../../catalog/melman-2018-lane-width-speed-replication.md
+    relationship: cites
+  - target: ../../catalog/godley-2004-perceptual-lane-width.md
+    relationship: cites
+  - target: ../../catalog/liu-2016-tunnel-lane-width-simulator.md
+    relationship: cites
+  - target: ../../catalog/hallmark-2007-iowa-gateway-traffic-calming.md
+    relationship: cites
+  - target: ../../catalog/parsons-2003-lane-width-speed-review.md
+    relationship: cites
+  - target: ../../catalog/solowczuk-kacprzak-2022-szczecin-lane-narrowing.md
+    relationship: cites
+  - target: ../../catalog/azin-2025-utah-arterial-lane-width-speed.md
     relationship: cites
   - target: ../mechanism.ont.yml
     relationship: instance-of

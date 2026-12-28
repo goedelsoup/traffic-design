@@ -22,6 +22,11 @@ description: |
     [Hadayeghi et al. 2006](../../catalog/hadayeghi-2006-coloured-slurry-lane-narrowing.md).
     On 19 US arterials, lanes of 9.5 ft and 11.8 ft on the same road carried 41.8 and
     41.7 mph. [verified] Source: [NCHRP 783](../../catalog/nchrp-783.md) Table 51.
+    In an Iowa town, lanes painted down to 10–10.5 ft left speeds of 27–29 mph where they were for a
+    year. [verified] Source:
+    [Hallmark et al. 2007](../../catalog/hallmark-2007-iowa-gateway-traffic-calming.md) Tables 5.19
+    and 5.20. In simulators, at much higher speeds, painted narrowing does slow drivers; see
+    [lane narrowing](../mechanism/lane-narrowing-speed-reduction.yml). [inference]
   - *Width felt.* Narrowing bounded by rumble strips cut the 85th percentile by 4.5 mph
     (95% CI 3.9–5.1) on rural stop approaches. [verified] Source:
     [FHWA-HRT-08-063](../../catalog/fhwa-hrt-08-063.md) Table 3.
@@ -61,7 +66,7 @@ description: |
     other traffic, so this is the limit, the flasher and the school day together. [verified]
   The cues that cost the driver something to ignore, a jolt, rumble or vibration, move speed
   by 4–5 mph, at least as much as a 10 mph cut in the limit does, but only near the device. Paint and
-  colour move it by nothing measurable. [inference] Set against each other on the same roads,
+  colour that only narrow the lane move it by nothing measurable on the streets read. [inference] Set against each other on the same roads,
   the ranking holds. Deflection at a roundabout moves speed most, then a kerbed median, then
   parking and the edge of the road, and painted space least or not at all. [inference] A limit
   moves speed by a seventh to a third of its cut when only the sign changes. It moves it by
@@ -188,6 +193,8 @@ links:
   - target: ../../catalog/tfw-20mph-speed-monitoring-2023-2025.md
     relationship: cites
   - target: ../../catalog/hadayeghi-2006-coloured-slurry-lane-narrowing.md
+    relationship: cites
+  - target: ../../catalog/hallmark-2007-iowa-gateway-traffic-calming.md
     relationship: cites
   - target: ../../catalog/nchrp-783.md
     relationship: cites

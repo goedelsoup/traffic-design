@@ -5,6 +5,11 @@ description: |
   3.7 m. [inference] Wider lanes add lateral margin for error and room for large vehicles; the
   claim that they also raise chosen speeds is contested and is held as an [open] mechanism;
   see [lane narrowing lowers chosen speed](../mechanism/lane-narrowing-speed-reduction.yml).
+  In simulators, lanes cut to about 3 m or less slowed drivers. [verified] Source:
+  [paint or road, 3 m lanes](../finding/pyne-1995-simulator-narrowing-by-paint-or-road.yml) and
+  [four widths, 3.6 to 2.0 m](../finding/melman-2018-simulator-speed-by-lane-width.yml). On a
+  kerbed Iowa street, lanes painted down to 10–10.5 ft did not. [verified] Source:
+  [Roland](../finding/hallmark-2007-roland-painted-narrowing-no-change.yml).
   On US urban and suburban arterials, NCHRP 783 finds "no indication that the use of 10- or
   11-ft lanes, rather than 12-ft lanes, for arterial midblock segments leads to increases in
   crash frequency", and takes a CMF of 1.0 for lanes of 10 ft or more. [verified] It advises
@@ -27,6 +32,15 @@ properties:
 links:
   - target: ../design-element/travel-lane.yml
     relationship: parameter-of
+  - target: ../finding/pyne-1995-simulator-narrowing-by-paint-or-road.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../finding/melman-2018-simulator-speed-by-lane-width.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../finding/hallmark-2007-roland-painted-narrowing-no-change.yml
+    relationship: related-to
+    claim_tag: inference
   - target: ../../catalog/nchrp-783.md
     relationship: cites
   - target: ../../catalog/fhwa-hrt-10-047.md
