@@ -1,0 +1,39 @@
+class: finding
+label: "Wachtel & Lewiston 1994, reworked: riding against the nearest traffic went with 4.5 times the crashes at Palo Alto intersections"
+description: |
+  On sidewalk bikeways in Palo Alto, 28 of 315 riders counted going against the nearest traffic
+  crashed with a motor vehicle at an intersection, against 13 of 656 going with it. [inference]
+  Source: counts in [Lusk et al. 2011](../../catalog/lusk-2011.md) Table 4, by subtraction. The
+  1994 paper was not read. The ratio is 4.5, with a 95% interval of about 2.3 to 8.7. [inference]
+  Riders going with the traffic were at no more risk than those in the road, 0.87 (0.47–1.63).
+  [verified] Source: the same table. So the extra risk of these paths sat with direction, not with
+  the path. [inference]
+  A Canadian case-crossover study found the same direction of effect at intersections, an odds ratio
+  of 7.8 (2.02–30.3). [verified] Source: [Harris et al. 2013](../../catalog/harris-2013.md).
+  Neither setting is a built two-way track. Palo Alto's riders used sidewalks, and the Canadian ones
+  came from sidewalks or rode on the wrong side of local streets. [verified] So drivers may expect
+  riders on a marked two-way track more than they did these. [inference]
+properties:
+  method: cross-sectional
+  effect_value: 4.5
+  effect_unit: ratio of intersection crashes per rider counted, against the nearest traffic over with it
+  conditions: |
+    Palo Alto, California; riders on sidewalk bikeways; crashes with motor vehicles at
+    intersections. [verified] The split by direction is by subtraction. [inference]
+  standing: inference
+links:
+  - target: ../mechanism/two-way-track-puts-riders-where-drivers-do-not-look.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+    claim_tag: inference
+  - target: ../behavior/footway-cycling.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/lusk-2011.md
+    relationship: cites
+  - target: ../../catalog/harris-2013.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

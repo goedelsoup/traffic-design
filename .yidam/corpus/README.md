@@ -32,7 +32,7 @@ Sorted by: kind, then alphabetically.
 | [cyclist-lateral-position.yml](behavior/cyclist-lateral-position.yml) | behavior | Cyclist lateral position on a cycle track | 8 | 19v / 5i / 2o | 2v / 2i / 0o | 77 |
 | [cyclist-red-light-running.yml](behavior/cyclist-red-light-running.yml) | behavior | Cyclist running a red light | 6 | 11v / 6i / 3o | 0v / 1i / 0o | 56 |
 | [driver-phone-use.yml](behavior/driver-phone-use.yml) | behavior | Driver phone use while driving | 3 | 10v / 4i / 2o | 1v / 0i / 0o | 42 |
-| [driver-scanning-at-intersections.yml](behavior/driver-scanning-at-intersections.yml) | behavior | Driver head scanning on the approach to an intersection | 17 | 16v / 13i / 1o | 0v / 3i / 0o | 113 |
+| [driver-scanning-at-intersections.yml](behavior/driver-scanning-at-intersections.yml) | behavior | Driver head scanning on the approach to an intersection | 20 | 17v / 15i / 1o | 0v / 5i / 0o | 130 |
 | [driver-yielding.yml](behavior/driver-yielding.yml) | behavior | Driver yielding to pedestrians | 7 | 7v / 4i / 2o | — | 52 |
 | [e-bike-red-light-running.yml](behavior/e-bike-red-light-running.yml) | behavior | E-bike rider running a red light | 7 | 17v / 15i / 7o | 1v / 2i / 0o | 97 |
 | [footway-cycling.yml](behavior/footway-cycling.yml) | behavior | Cycling on the footway | 16 | 25v / 11i / 3o | — | 113 |
@@ -144,7 +144,7 @@ Sorted by: kind, then alphabetically.
 | [circulatory-roadway.yml](design-element/circulatory-roadway.yml) | design-element | Roundabout circulatory roadway | 2 | 1v / 2i / 0o | — | 17 |
 | [corner-curb.yml](design-element/corner-curb.yml) | design-element | Corner kerb return | 3 | 0v / 2i / 0o | — | 16 |
 | [cycle-path-chicane.yml](design-element/cycle-path-chicane.yml) | design-element | Cycle-path chicane (kerb extension and serpentine curve) | 8 | 17v / 8i / 3o | — | 82 |
-| [cycle-track.yml](design-element/cycle-track.yml) | design-element | Cycle track | 11 | 13v / 7i / 2o | 2v / 0i / 0o | 82 |
+| [cycle-track.yml](design-element/cycle-track.yml) | design-element | Cycle track | 12 | 13v / 11i / 1o | 3v / 0i / 0o | 93 |
 | [egress-stair.yml](design-element/egress-stair.yml) | design-element | Egress stair | 5 | 6v / 6i / 1o | — | 41 |
 | [footway.yml](design-element/footway.yml) | design-element | Footway (sidewalk) | 10 | 8v / 6i / 0o | — | 63 |
 | [marked-crosswalk.yml](design-element/marked-crosswalk.yml) | design-element | Marked crosswalk | 6 | 9v / 5i / 0o | — | 50 |
@@ -311,6 +311,7 @@ Sorted by: kind, then alphabetically.
 | [roudsari-2004-ltv-pedestrian-mortality.yml](finding/roudsari-2004-ltv-pedestrian-mortality.yml) | finding | Roudsari et al. 2004 — light trucks kill struck pedestrians at about 3.4 times the rate of cars | 4 | 3v / 1i / 0o | — | 30 |
 | [ryu-2025-korea-child-pedestrian-severity.yml](finding/ryu-2025-korea-child-pedestrian-severity.yml) | finding | Ryu et al. 2025 — after Korea's 2020 child-protection-zone amendment, child pedestrians reaching emergency departments were less often severely injured | 4 | 5v / 6i / 0o | 0v / 1i / 0o | 40 |
 | [saint-paul-2019-sidewalk-riding-by-facility.yml](finding/saint-paul-2019-sidewalk-riding-by-facility.yml) | finding | Saint Paul 2019 — 22% of bicyclists rode on the sidewalk where the street had no bicycle facility, 9% where it had a lane | 5 | 4v / 1i / 0o | 0v / 2i / 0o | 32 |
+| [schepers-2011-two-way-track-priority-intersections.yml](finding/schepers-2011-two-way-track-priority-intersections.yml) | finding | Schepers 2011: 75% more crashes on two-way tracks at Dutch priority intersections, but only just distinguishable from none | 5 | 5v / 5i / 0o | 2v / 1i / 0o | 42 |
 | [schepers-2020-e-bike-crash-odds-older-women.yml](finding/schepers-2020-e-bike-crash-odds-older-women.yml) | finding | Schepers 2020: e-bikes raised the odds of a treated crash only for women over 60, in the Netherlands | 6 | 5v / 1i / 0o | 4v / 0i / 0o | 41 |
 | [schleinitz-2016-pedelec-speed-gain.yml](finding/schleinitz-2016-pedelec-speed-gain.yml) | finding | Schleinitz 2016: pedelec riders averaged 17.4 km/h and bicycle riders 15.3 km/h, in Germany | 6 | 5v / 2i / 0o | 3v / 1i / 0o | 40 |
 | [schumann-2025-e-scooter-route-choice.yml](finding/schumann-2025-e-scooter-route-choice.yml) | finding | Schumann et al. 2025 — shared e-scooter riders in Mannheim/Ludwigshafen valued a metre of cycle lane or track at 51–134% of a metre of route length, and most trips broke a one-way or pedestrian-area rule | 4 | 7v / 3i / 0o | — | 40 |
@@ -332,6 +333,7 @@ Sorted by: kind, then alphabetically.
 | [tti-1769-3-lane-width-speed.yml](finding/tti-1769-3-lane-width-speed.yml) | finding | Fitzpatrick et al. 2000 — lane width predicts arterial speed only when posted speed is left out | 5 | 4v / 2i / 0o | 0v / 1i / 0o | 43 |
 | [tyrrell-2004-pedestrians-overestimate-visibility.yml](finding/tyrrell-2004-pedestrians-overestimate-visibility.yml) | finding | Tyrrell et al. 2004 — pedestrians overestimate how visible they are at night | 3 | 2v / 1i / 1o | 0v / 1i / 0o | 24 |
 | [tyrrell-2009-retroreflective-placement.yml](finding/tyrrell-2009-retroreflective-placement.yml) | finding | Tyrrell et al. 2009 — reflective markings on the limbs, not a vest, extend night detection | 3 | 4v / 2i / 0o | 0v / 1i / 0o | 38 |
+| [wachtel-1994-riding-against-traffic-at-intersections.yml](finding/wachtel-1994-riding-against-traffic-at-intersections.yml) | finding | Wachtel & Lewiston 1994, reworked: riding against the nearest traffic went with 4.5 times the crashes at Palo Alto intersections | 6 | 4v / 5i / 0o | 0v / 3i / 0o | 39 |
 | [wadud-2025-ev-pedestrian-casualty-rate.yml](finding/wadud-2025-ev-pedestrian-casualty-rate.yml) | finding | Battery electric cars injured pedestrians at the same rate per mile as combustion cars in Great Britain, 2019–2023 | 4 | 11v / 2i / 0o | — | 39 |
 | [wood-2005-night-recognition.yml](finding/wood-2005-night-recognition.yml) | finding | Wood et al. 2005 — drivers recognize few pedestrians in black at night | 3 | 2v / 1i / 1o | 0v / 1i / 0o | 28 |
 | [yuan-2017-wave-versus-standing-queue.yml](finding/yuan-2017-wave-versus-standing-queue.yml) | finding | Yuan et al. 2017 — at a Dutch four-to-three lane drop, a stop-and-go wave discharged 5,220–5,400 veh/h and a standing queue 5,700–6,040 veh/h | 5 | 6v / 5i / 0o | — | 44 |
@@ -463,7 +465,7 @@ Sorted by: kind, then alphabetically.
 | [opposing-flow-limits-permitted-left-turn.yml](mechanism/opposing-flow-limits-permitted-left-turn.yml) | mechanism | Opposing flow limits a permitted left turn at a signal | 6 | 4v / 2i / 0o | 2v / 0i / 0o | 41 |
 | [pedestrian-head-start.yml](mechanism/pedestrian-head-start.yml) | mechanism | A pedestrian head start establishes priority over turning vehicles | 7 | 9v / 4i / 1o | — | 57 |
 | [pedestrian-occupancy-limits-permitted-turn.yml](mechanism/pedestrian-occupancy-limits-permitted-turn.yml) | mechanism | Pedestrians in the conflict zone limit a permitted turn at a signal | 9 | 10v / 2i / 1o | 3v / 0i / 0o | 69 |
-| [physical-separation-lowers-cyclist-injury.yml](mechanism/physical-separation-lowers-cyclist-injury.yml) | mechanism | A physical barrier between cyclists and motor traffic lowers cyclist injury risk | 11 | 18v / 10i / 2o | 0v / 1i / 0o | 106 |
+| [physical-separation-lowers-cyclist-injury.yml](mechanism/physical-separation-lowers-cyclist-injury.yml) | mechanism | A physical barrier between cyclists and motor traffic lowers cyclist injury risk | 11 | 18v / 11i / 2o | 0v / 1i / 0o | 109 |
 | [rail-groove-wheel-capture.yml](mechanism/rail-groove-wheel-capture.yml) | mechanism | Rail grooves in the riding surface catch bicycle wheels | 9 | 14v / 5i / 3o | — | 73 |
 | [rail-surface-slip.yml](mechanism/rail-surface-slip.yml) | mechanism | A bicycle tyre slips on the smooth steel of a rail head, especially when wet | 5 | 4v / 3i / 1o | — | 36 |
 | [raised-crosswalk-deflection.yml](mechanism/raised-crosswalk-deflection.yml) | mechanism | Raised crosswalk deflection slows and yields | 11 | 8v / 5i / 3o | — | 69 |
@@ -476,6 +478,7 @@ Sorted by: kind, then alphabetically.
 | [separated-network-draws-micromobility-routes.yml](mechanism/separated-network-draws-micromobility-routes.yml) | mechanism | Separated bicycle infrastructure draws micromobility riders onto longer routes | 7 | 6v / 6i / 0o | — | 50 |
 | [single-vehicle-wave-damping.yml](mechanism/single-vehicle-wave-damping.yml) | mechanism | One vehicle holding a steady speed damps stop-and-go waves behind it | 7 | 8v / 2i / 1o | — | 52 |
 | [speed-recovery-between-devices.yml](mechanism/speed-recovery-between-devices.yml) | mechanism | Speed recovery between calming devices | 9 | 5v / 5i / 0o | — | 58 |
+| [two-way-track-puts-riders-where-drivers-do-not-look.yml](mechanism/two-way-track-puts-riders-where-drivers-do-not-look.yml) | mechanism | A two-way cycle track sends riders to junctions from the side turning drivers do not check | 7 | 2v / 10i / 2o | — | 52 |
 | [yellow-interval-dilemma-zone.yml](mechanism/yellow-interval-dilemma-zone.yml) | mechanism | Yellow interval creates a dilemma zone | 10 | 8v / 3i / 2o | — | 62 |
 | [bicycle-free-riding-power-model.yml](model/bicycle-free-riding-power-model.yml) | model | Power-based bicycle free-riding speed model | 5 | 8v / 4i / 1o | 0v / 1i / 0o | 54 |
 | [bpr-volume-delay-function.yml](model/bpr-volume-delay-function.yml) | model | BPR volume delay function | 6 | 11v / 8i / 1o | 1v / 2i / 0o | 65 |

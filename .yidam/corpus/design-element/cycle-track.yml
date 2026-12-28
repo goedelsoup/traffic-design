@@ -7,7 +7,14 @@ description: |
   The barrier is what distinguishes it from a painted bike lane on the same street, and the
   alongside-the-street position is what distinguishes it from an off-street bike path.
   [inference] Teschke et al. did not separate one-way from two-way cycle tracks, and they name
-  that as a limitation. [verified] Whether the two behave alike is [open].
+  that as a limitation. [verified] At side roads without signals they probably do not behave alike.
+  [inference] Dutch intersections with a two-way track had 1.75 times the crashes with motor vehicles,
+  with an interval of about 1.0 to 3.1. [inference] Source:
+  [the Dutch finding](../finding/schepers-2011-two-way-track-priority-intersections.yml). That is
+  not a figure for a whole route, where the evidence is mixed. [inference] See
+  [riders where drivers do not look](../mechanism/two-way-track-puts-riders-where-drivers-do-not-look.yml).
+  So a two-way track suits a street with few side roads, and each one it crosses needs a raised or
+  slowed crossing. [inference]
   A two-way track adds a head-on meeting that a one-way track does not have. [inference] On
   2 m two-way tracks in Valencia, riders met with a mean clearance of 0.76–0.84 m where a kerb
   or vegetated edge bounded the track, against 1.01–1.10 m with no edge element, where some
@@ -78,5 +85,9 @@ links:
     source: stelling-vlakveld-twisk-2021-speed-pedelec-naturalistic
   - target: ../../catalog/stelling-vlakveld-twisk-2021-speed-pedelec-naturalistic.md
     relationship: cites
+  - target: ../finding/schepers-2011-two-way-track-priority-intersections.yml
+    relationship: related-to
+    claim_tag: verified
+    source: schepers-2011-priority-intersections-bicycle-crashes
   - target: ../design-element.ont.yml
     relationship: instance-of

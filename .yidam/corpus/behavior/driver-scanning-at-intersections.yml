@@ -17,6 +17,15 @@ description: |
   skipped more is not explained, and it may depend on which side of the road traffic keeps to,
   so it may not transfer. [inference]
 
+  **Which side they favour.** Drivers about to turn right look right less than left, the side other cars
+  come from. [verified] that the
+  [Espoo thesis](../../catalog/espoo-2020-unidirectional-cycling-safety-thesis.md) p. 12 reports it,
+  citing Summala et al. 1996 (not read). A rider coming from the right, as on a two-way cycle track,
+  is then easily missed. [inference] Riding against the nearest traffic went with 4.5 times the
+  intersection crashes in Palo Alto. [inference] Source:
+  [the direction finding](../finding/wachtel-1994-riding-against-traffic-at-intersections.yml). See
+  [riders where drivers do not look](../mechanism/two-way-track-puts-riders-where-drivers-do-not-look.yml).
+
   **How far they look.** Scans averaged 21.5° more than 15 m from the junction and 37.1°
   within 15 m. [verified] The authors write that "a large scanning movement (e.g., 60°)" is
   needed to see the extremes of the clear-sight triangle. [verified] Source: Introduction,
@@ -108,6 +117,14 @@ links:
   - target: ../../catalog/shirani-2026-vulnerable-road-user-detection.md
     relationship: cites
   - target: ../../catalog/fhwa-2017-shrp2-rural-stop-controlled-approach.md
+    relationship: cites
+  - target: ../mechanism/two-way-track-puts-riders-where-drivers-do-not-look.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../finding/wachtel-1994-riding-against-traffic-at-intersections.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/espoo-2020-unidirectional-cycling-safety-thesis.md
     relationship: cites
   - target: ../behavior.ont.yml
     relationship: instance-of
