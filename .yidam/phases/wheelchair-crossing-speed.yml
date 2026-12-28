@@ -1,0 +1,9 @@
+format_version: 1
+phase: wheelchair-crossing-speed
+type: Investigation
+input:
+  commit: 267b5478f3f7d174571770161ed9989b52639068
+  manifest_sha256: dc1546dad1e8b96ab220b1957fdbe58fcaa674f825b00f8a385f438960bb225d
+  config_sha256: 82b9412261a2e2e21607b5ae10948732594fe0bdda601f0c303c0a14169d7129
+  kuten: inquiry
+  kuten_revision: 2
