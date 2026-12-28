@@ -1,0 +1,76 @@
+class: finding
+label: The 1995 social force model lets too few people through narrow bottlenecks, and as printed almost none
+description: |
+  Helbing and Molnár's 1995 model was run here with its printed parameters through two
+  bottlenecks that Jülich measured. [verified] Source:
+  [the social-force-bottleneck calculator](../../computed/social-force-bottleneck.yml). The
+  answer depends on one printed number, the step Δt that stretches each walker's ellipse.
+  **With the printed 2 s.** None of 60 walkers passed any width from 0.8 to 1.2 m in 100 s, in
+  any of four runs a width. [verified] The real 60 were through in 25 to 47 s. [inference] That
+  is with the ellipse pointing along the desired direction, as eq. 4's symbols say. Pointed along
+  the direction of motion, as the sentence before eq. 4 says, 6 to 56 of 60 passed, at 0.11 to
+  0.60 persons per metre per second. The measured flows are 1.61 to 1.97. [verified]
+  Two things make the crowd scatter. [inference] The ellipse reaches about 2.7 m ahead of each
+  walker and pushes anyone in it sideways, so nobody can follow closely. A walker pushed back
+  moves fast, so their ellipse grows and pushes others in turn.
+  **The printed step also fails the paper's own test.** On its 10 m two-way walkway at 0.3
+  walkers/m², 2 s gives a lane order of 0.20, where 1 is fully sorted and the same walkers dealt
+  directions at random score 0.14. With 0.2 and 0.4 s the order is 0.62 and 0.45, so lanes form.
+  [verified] So 2 s is unlikely to be what the paper's figures were made with. [inference]
+  Whether it is a misprint is [open].
+  **With a step of about a stride, 0.4 s.** People pass, but slowly. At 0.8 to 1.2 m the
+  specific flow is 0.62 to 1.11, on average about half the measured value. At 0.8 m
+  fewer than half of the 60 had passed after 100 s; at 1.2 m about 58 had. [verified] The two
+  directions for the ellipse give much the same flows. [verified]
+  **The walls do it.** Two borders at the printed strength push back at up to 5.0 m/s² on the
+  centre line of a 0.8 m opening. A walker who wants 1.34 m/s drives forward at 2.7 m/s².
+  [verified] So one average walker, alone, cannot enter an opening narrower than about 1.0 m.
+  [verified] In a crowd, others push some of them through. [inference] People pass a 0.7 m door
+  at about 1.4 to 3.3 per metre per second. [verified] Source:
+  [motivation at the door](bottleneck-flow-motivation.yml).
+  Weakening the walls raises the flow. At 3 instead of 10 m²/s² the middle of the run gives 1.41
+  to 2.01, near the measured flows, and at 1 it gives 2.85 to 2.89, well above them. [verified]
+  **Wider openings match by accident.** In the wider Caserne set-up at 0.4 s, flow in the middle
+  of the run is about 3.3 persons per second for each metre beyond the first 0.5 m.
+  [verified] Measured flow is about 1.8 per metre with nothing taken off. [verified] Source:
+  [the wide-exit experiments](bottleneck-flow-wide-exits.yml). So specific flow runs from 1.33 at
+  0.9 m to 2.55 at 2.5 m, where the real one stays at 1.71 to 1.98. The model is right only where
+  the two lines cross, near 1.1 to 1.2 m. [inference] Too strong a wall and walkers who pack too
+  freely, because they have no bodies, cancel there. [inference]
+  So the 1995 parameters should not be used to size a doorway or time a crowd leaving by one.
+  [inference] Later versions with contact forces do better. García et al. match bottleneck flows
+  at 0.8 to 2.4 m after refitting the model. [verified] Source:
+  [García et al. 2023](../../catalog/garcia-2023-limited-visual-range-social-force-model.md) §4.1, §6.
+  Kretz et al. fit an adapted version within the experiments' range at 0.4 to 1.0 m. [verified]
+  Source: [Kretz et al. 2008](../../catalog/kretz-2008-vissim-social-force-bottleneck.md). Neither
+  ran the 1995 form.
+properties:
+  method: simulation
+  effect_value: 0.51
+  effect_unit: ratio of simulated to measured specific flow, mean over 0.8–1.2 m and both ellipse directions, with a 0.4 s ellipse step (0.38–0.57 by width); with the printed 2 s, 0 along the desired direction
+  conditions: |
+    Helbing and Molnár 1995, eqs. 1–13 and §IV's parameters, without attraction or fluctuations.
+    [verified] Rotunde 2005: a 2.8 m long opening, 60 walkers starting at 3.3 per m² 3 m back,
+    four seeds a width. Caserne 2006: 4 m long, 175 walkers at 2.6 per m² 4 m back, one seed a
+    width. [verified] The paper leaves these unsaid, and they were chosen here: a time step of
+    0.02 s, a rule stopping walkers at walls, each of two borders acting from its nearest piece,
+    and walkers heading for the nearest point of the opening. [verified] The wall rule was used
+    only with the 2 s step along the desired direction. [verified] A separate program in C gave
+    the same flows within the scatter between seeds, and time steps down to 0.0025 s changed
+    none of the conclusions. [inference] Those runs are not committed. [verified]
+  standing: inference
+links:
+  - target: ../performance-measure/specific-flow.yml
+    relationship: quantifies
+  - target: ../../catalog/helbing-molnar-1995.md
+    relationship: cites
+  - target: ../../catalog/garcia-2023-limited-visual-range-social-force-model.md
+    relationship: cites
+  - target: ../../catalog/kretz-2008-vissim-social-force-bottleneck.md
+    relationship: cites
+  - target: ../../catalog/juelich-2005-rotunde-bottleneck-trajectories.md
+    relationship: cites
+  - target: ../../catalog/juelich-2006-caserne-bottleneck-trajectories.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
