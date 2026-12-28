@@ -58,8 +58,11 @@ description: |
   [Thomas & DeRobertis 2013](../../catalog/thomas-derobertis-2013-urban-cycle-tracks-review.md). In
   Barcelona one-way lanes had the slightly higher rate per kilometre ridden, 0.35 against 0.29, with
   nothing adjusted for traffic. [verified] Source:
-  [Nello-Deakin 2025](../../catalog/nello-deakin-2025-barcelona-two-way-bike-lanes.md) Table 3. Which
-  is right is [open]. So is how much of the gap between 0.11 and 1.19 each of the four accounts for:
+  [Nello-Deakin 2025](../../catalog/nello-deakin-2025-barcelona-two-way-bike-lanes.md) Table 3. The two
+  may both hold, because the first is about intersections and the second about whole routes.
+  [inference] See
+  [riders where drivers do not look](two-way-track-puts-riders-where-drivers-do-not-look.yml). Which
+  effect wins on a given street is [open]. So is how much of the gap between 0.11 and 1.19 each of the four accounts for:
   no study read changes one and holds the others. [open]
   A Manhattan study adds nothing either way. Among 839 cyclists struck by motor vehicles and
   treated at one trauma centre, the change in monthly injuries after physically protected
