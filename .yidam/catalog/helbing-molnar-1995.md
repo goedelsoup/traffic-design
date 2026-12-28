@@ -59,3 +59,15 @@ city-engine's questions on the 1995 set (PDF sha256 9eee6fd4…6746a9).
     oscillates.
 
   Unidirectional clogging at an exit is not among the results.
+
+## Defects
+
+Found by simulating the paper on 2026-12-28; see
+[the bottleneck simulation](../corpus/finding/social-force-1995-bottleneck-simulation.yml).
+
+- **Δt = 2 s does not fit the text around it.** s_β = v_β Δt "is of the order of the step width",
+  but 2 s at 1.34 m/s is 2.7 m, about four steps. Whether 2 s is a misprint is not known.
+- **The ellipse's direction is stated two ways.** The sentence before eq. 4 says it "is directed
+  into the direction of motion". The equation uses e_β, which eq. 1 defines as the desired
+  direction. The two part when a walker is pushed off course.
+- **The narrow door's width is not given** for Figs. 4 and 5.
