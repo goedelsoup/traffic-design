@@ -1,0 +1,41 @@
+id: social-force-bottleneck
+summary: A new calculator, social-force-bottleneck, runs the 1995 social force model through two of the bottlenecks Jülich measured, with the ellipse step the paper prints and with one of about a step's width, as a seeded Python script writing a signal table
+context: |
+  The social force model node held it [open] whether the 1995 parameters reproduce the measured
+  bottleneck flows. Every input is already held: the 1995 set in ten parameter nodes, and the
+  Rotunde 2005 and Caserne 2006 flows in ped-dynamics-archive. No source found runs the 1995
+  specification, with its printed numbers, against such flows. The user chose the question as
+  round 9 of ten.
+
+  A C version written first, outside the repository, showed that the answer turns on one
+  printed number. With Δt = 2 s in eq. 4 the crowd scatters in front of the opening, and the same
+  code forms no lanes on the paper's own two-way walkway. With a step of 0.5 s or less it forms them. The paper says the stretch is "of the order of the step width"; 2 s is about four steps.
+decision: |
+  Declare and build one calculator, social-force-bottleneck, in .yidam/capabilities.toml:
+  - run: `python3 .yidam/capabilities/social-force-bottleneck.py`, standard library only.
+  - reads: the script, the 1995 parameter nodes, and the two findings
+    that hold the measured flows.
+  - writes: .yidam/computed/social-force-bottleneck.yml only. verb: compute.
+
+  It reports both ellipse steps, 2 s and 0.4 s, and both directions the paper gives the ellipse.
+  The 0.4 s step is this calculator's choice. It is not a parameter of the 1995 set, so
+  parameter/social-force-model-ellipse-step-1995 keeps its value of 2 s, as printed, and the
+  engine pack exports what it did.
+
+  What the paper leaves unsaid, the script chooses and its output names: a time step of 0.02 s,
+  a rule that stops walkers at walls, two borders each acting from its nearest piece, and
+  walkers heading for the nearest point of the opening.
+rationale: |
+  - **A script rather than a table.** The result is a simulation nobody else has published, so
+    the only way to check it is to run it again.
+  - **Both steps, because the printed one contradicts the page.** Reporting 2 s alone would
+    call a possible misprint the model's behaviour. Reporting 0.4 s alone would replace a printed
+    value with a guess.
+  - **Python, though C is about sixty times faster.** The other calculators need only a python3
+    on PATH. The cost is two to three minutes a run, on every core but one.
+  - **The choices were varied before being fixed**, in the C version, with two to eight seeds:
+    time steps of 0.02, 0.01 and 0.0025 s; aiming at the centre of the opening; the nearest border
+    only; no wall rule; a cap on the preferred velocity. With the 2 s step and the
+    ellipse along the desired direction almost nobody passed under any of them but one. Without
+    the wall rule about 40 of 60 walkers went through the walls, which let up to 23 of the rest
+    out by the opening. With 0.4 s the wall rule was never needed.
