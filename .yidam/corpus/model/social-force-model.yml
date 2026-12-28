@@ -18,14 +18,19 @@ description: |
   The 1995 parameters are only said to be "compatible with empirical data". [verified]
   The 1995 set leaves four things unbounded or unstated. [verified]
   - **The push.** The ellipse is stretched by v_β Δt, with Δt = 2 s, which the authors call
-    "of the order of the step width". At the mean desired speed that is about 2.7 m, several
-    strides. [inference]
+    "of the order of the step width". At the mean desired speed that is about 2.7 m, some four
+    steps, so the value and the words disagree. [inference] Run here with 2 s, the model does not
+    form the paper's own lanes; with 0.2 or 0.4 s it does. [verified] Source:
+    [the bottleneck simulation](../finding/social-force-1995-bottleneck-simulation.yml).
   - **The singularity.** From eq. 4, b falls to zero for a walker on the segment the other
-    covers in Δt, and the gradient of b, and with it the exponential push, grows without bound
-    there. [inference] The authors set no bound and no hard core, saying a hard core "will
+    covers in Δt. Along the segment the push stays finite, at least V⁰/σ = 7 m/s², but points
+    sideways and flips from one side to the other. It grows without bound only at the segment's
+    two ends. [inference] This node said before 2026-12-28 that it did so all along the
+    segment; the gradient, checked numerically, does not. [inference] The authors set no bound and no hard core, saying a hard core "will
     not yield other results since the simulated pedestrians always keep enough distance". That
-    was shown on 10 m walkways at about 0.3 walkers/m² (Fig. 3). Whether it holds in denser
-    crowds or narrower passages is [open].
+    was shown on 10 m walkways at about 0.3 walkers/m² (Fig. 3). In the run here at that
+    density, walkers' centres came within 0.25 m of each other with a 0.4 s step and 0.11 m with 2 s,
+    so bodies would overlap. [inference]
   - **Borders.** They act through their potential alone. Nothing else stops a walker crossing
     one.
   - **Fluctuations.** They appear in the equation of motion, but no amplitude or distribution
@@ -35,8 +40,20 @@ description: |
   is [open]. Two empirical targets are now held. One is the single-file speed–density relation,
   d = 0.36 + 1.06v; Seyfried et al. offer it as a test of whether microscopic models reproduce
   the simplest case. [verified] Source: [Seyfried et al. 2005](../../catalog/seyfried-2005.md).
-  The other is the bottleneck specific flows. Whether the 1995 parameters reproduce the
-  bottleneck flows is untested here. [open]
+  The other is the bottleneck specific flows.
+  **The bottleneck test.** The 1995 parameters do not reproduce the measured flows. [inference]
+  At 0.8 to 1.2 m, with the printed 2 s step, none of 60 walkers passes if the ellipse points
+  where they want to go, and the flow is at most a third of the measured one if it points where
+  they are moving. With a 0.4 s step it is about half. [verified] Source:
+  [the bottleneck simulation](../finding/social-force-1995-bottleneck-simulation.yml). The
+  printed wall force is the main cause: it stops a lone average walker at any opening under
+  about 1.0 m. [inference] So the 1995 set should not be used to size doors or time egress.
+  [inference] Later versions can be made to fit. García et al. match 0.8 to 2.4 m with contact
+  forces and weaker reactions to people behind. [verified] Source:
+  [García et al. 2023](../../catalog/garcia-2023-limited-visual-range-social-force-model.md).
+  Kretz et al. do so at 0.4 to 1.0 m with an adapted force. [verified] Source:
+  [Kretz et al. 2008](../../catalog/kretz-2008-vissim-social-force-bottleneck.md). Each was
+  adjusted to such data, so a fit there is not a prediction. [inference]
   **The single-file test.** The same group ran a one-dimensional social force model against
   their own single-file data, with τ = 0.61 s. [verified] They first had to change it: a
   symmetric force can push walkers backwards or above their desired speed, so the force points
@@ -138,6 +155,13 @@ links:
     relationship: validated-by
     claim_tag: inference
   - target: ../../catalog/seyfried-2005.md
+    relationship: cites
+  - target: ../finding/social-force-1995-bottleneck-simulation.yml
+    relationship: validated-by
+    claim_tag: inference
+  - target: ../../catalog/garcia-2023-limited-visual-range-social-force-model.md
+    relationship: cites
+  - target: ../../catalog/kretz-2008-vissim-social-force-bottleneck.md
     relationship: cites
   - target: ../finding/johansson-2007-social-force-trajectory-fit.yml
     relationship: validated-by

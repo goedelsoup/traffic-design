@@ -1,0 +1,117 @@
+format_version: 1
+method:
+  calculator: .yidam/capabilities/social-force-bottleneck.py
+  rule: |
+    Helbing and Molnár 1995, eqs. 1-13 with the parameters of §IV: no attraction and no
+    fluctuations, as in the paper. Walkers stand at rest at the experiment's starting density
+    and distance, on a jittered lattice, then head for the nearest point of the opening. The
+    approach's side walls are extended back without end. The two borders are the walls left and
+    right of the opening; each acts from its nearest piece. Reading desired points the ellipse
+    of eq. 4 along the desired direction, as its symbols say; reading motion points it along the
+    velocity, as the sentence before it says. Step 2 s is printed in the paper; 0.4 s is not.
+    Semi-implicit Euler, step 0.02 s, to 100 s (rotunde) or 150 s (caserne).
+    A walker about to cross a border is stopped at it, which the paper has no rule for;
+    border_stops counts it over all seeds. specific_flow is N / Δt over the first to last
+    crossing of the measuring line, over the width; the middle is (n - 1) / Δt over the middle
+    80% of crossings, null when a seed passed fewer than ten. Both count only those who passed.
+    Measured flows are the archive's (.yidam/computed/ped-dynamics-archive.yml), N / Δt.
+    Lane order is the mean over walkers of ((same - other) / (same + other))² among those
+    within 0.5 m to either side on a 10 m two-way walkway at 0.3 per m²; 1 is fully sorted and
+    shuffled is the same positions with directions dealt at random. The caserne's flow per
+    added metre and the width taken by borders are the slope and offset of the middle flow,
+    J = slope (b - offset), least squares over its five widths.
+signals:
+  - node: finding/social-force-1995-bottleneck-simulation
+    sfb_printed_step_desired_passed_max: 0
+    sfb_printed_step_motion_specific_flow_min: 0.11
+    sfb_printed_step_motion_specific_flow_max: 0.6
+    sfb_step_width_specific_flow_min: 0.62
+    sfb_step_width_specific_flow_max: 1.11
+    sfb_step_width_ratio_to_measured_min: 0.38
+    sfb_step_width_ratio_to_measured_max: 0.57
+    sfb_step_width_ratio_to_measured_mean: 0.51
+    sfb_lone_walker_static_threshold_m: 1.01
+    sfb_lone_walker_first_width_passed_m: 1
+    sfb_lane_order_printed_step: 0.2
+    sfb_lane_order_step_width: 0.45
+    sfb_lane_order_mixed: 0.12
+    sfb_caserne_flow_per_added_metre: 3.27
+    sfb_caserne_width_taken_by_borders_m: 0.5
+runs:
+  - setup: rotunde
+    people: 60
+    ellipse_step_s: 2
+    ellipse_points: desired
+    seeds: 4
+    widths:
+      - {width_m: 0.8, measured: 1.607, passed: 0, specific_flow: 0, seeds_min: 0, seeds_max: 0, middle_80: null, border_stops: 799}
+      - {width_m: 0.9, measured: 1.859, passed: 0, specific_flow: 0, seeds_min: 0, seeds_max: 0, middle_80: null, border_stops: 797}
+      - {width_m: 1.0, measured: 1.897, passed: 0, specific_flow: 0, seeds_min: 0, seeds_max: 0, middle_80: null, border_stops: 766}
+      - {width_m: 1.1, measured: 1.923, passed: 0, specific_flow: 0, seeds_min: 0, seeds_max: 0, middle_80: null, border_stops: 776}
+      - {width_m: 1.2, measured: 1.97, passed: 0, specific_flow: 0, seeds_min: 0, seeds_max: 0, middle_80: null, border_stops: 911}
+  - setup: rotunde
+    people: 60
+    ellipse_step_s: 2
+    ellipse_points: motion
+    seeds: 4
+    widths:
+      - {width_m: 0.8, measured: 1.607, passed: 5.8, specific_flow: 0.11, seeds_min: 0.09, seeds_max: 0.15, middle_80: null, border_stops: 0}
+      - {width_m: 0.9, measured: 1.859, passed: 20.5, specific_flow: 0.29, seeds_min: 0.24, seeds_max: 0.34, middle_80: 0.27, border_stops: 0}
+      - {width_m: 1.0, measured: 1.897, passed: 35, specific_flow: 0.37, seeds_min: 0.35, seeds_max: 0.42, middle_80: 0.37, border_stops: 0}
+      - {width_m: 1.1, measured: 1.923, passed: 52, specific_flow: 0.53, seeds_min: 0.48, seeds_max: 0.61, middle_80: 0.52, border_stops: 0}
+      - {width_m: 1.2, measured: 1.97, passed: 56.2, specific_flow: 0.6, seeds_min: 0.47, seeds_max: 0.66, middle_80: 0.61, border_stops: 0}
+  - setup: rotunde
+    people: 60
+    ellipse_step_s: 0.4
+    ellipse_points: desired
+    seeds: 4
+    widths:
+      - {width_m: 0.8, measured: 1.607, passed: 27, specific_flow: 0.88, seeds_min: 0.74, seeds_max: 1.13, middle_80: 0.87, border_stops: 0}
+      - {width_m: 0.9, measured: 1.859, passed: 45.2, specific_flow: 0.9, seeds_min: 0.78, seeds_max: 1.02, middle_80: 1.06, border_stops: 0}
+      - {width_m: 1.0, measured: 1.897, passed: 52.5, specific_flow: 1, seeds_min: 0.9, seeds_max: 1.07, middle_80: 1.2, border_stops: 0}
+      - {width_m: 1.1, measured: 1.923, passed: 55.8, specific_flow: 1.07, seeds_min: 0.9, seeds_max: 1.16, middle_80: 1.37, border_stops: 0}
+      - {width_m: 1.2, measured: 1.97, passed: 57.8, specific_flow: 1.11, seeds_min: 0.93, seeds_max: 1.24, middle_80: 1.44, border_stops: 0}
+  - setup: rotunde
+    people: 60
+    ellipse_step_s: 0.4
+    ellipse_points: motion
+    seeds: 4
+    widths:
+      - {width_m: 0.8, measured: 1.607, passed: 28.2, specific_flow: 0.62, seeds_min: 0.4, seeds_max: 0.79, middle_80: 0.71, border_stops: 0}
+      - {width_m: 0.9, measured: 1.859, passed: 44.2, specific_flow: 0.94, seeds_min: 0.79, seeds_max: 1.13, middle_80: 1.08, border_stops: 0}
+      - {width_m: 1.0, measured: 1.897, passed: 52.5, specific_flow: 0.92, seeds_min: 0.8, seeds_max: 0.97, middle_80: 1.15, border_stops: 0}
+      - {width_m: 1.1, measured: 1.923, passed: 56.2, specific_flow: 0.99, seeds_min: 0.84, seeds_max: 1.14, middle_80: 1.23, border_stops: 0}
+      - {width_m: 1.2, measured: 1.97, passed: 57.8, specific_flow: 1.1, seeds_min: 1.04, seeds_max: 1.17, middle_80: 1.42, border_stops: 0}
+  - setup: caserne
+    people: 175
+    ellipse_step_s: 0.4
+    ellipse_points: desired
+    seeds: 1
+    widths:
+      - {width_m: 0.9, measured: 1.729, passed: 149, specific_flow: 1.15, seeds_min: 1.15, seeds_max: 1.15, middle_80: 1.33, border_stops: 0}
+      - {width_m: 1.2, measured: 1.895, passed: 171, specific_flow: 1.46, seeds_min: 1.46, seeds_max: 1.46, middle_80: 1.9, border_stops: 0}
+      - {width_m: 1.6, measured: 1.694, passed: 173, specific_flow: 1.77, seeds_min: 1.77, seeds_max: 1.77, middle_80: 2.35, border_stops: 0}
+      - {width_m: 2.0, measured: 1.703, passed: 173, specific_flow: 1.91, seeds_min: 1.91, seeds_max: 1.91, middle_80: 2.55, border_stops: 0}
+      - {width_m: 2.5, measured: 1.937, passed: 175, specific_flow: 1.68, seeds_min: 1.68, seeds_max: 1.68, middle_80: 2.55, border_stops: 0}
+border_strength:  # U⁰ in place of 10 m²/s², rotunde, step 0.4 s, desired, two seeds
+  - {u0: 5, width_m: 0.8, measured: 1.607, passed: 52.5, specific_flow: 0.94, middle_80: 1.14}
+  - {u0: 5, width_m: 1.0, measured: 1.897, passed: 57.5, specific_flow: 1.23, middle_80: 1.52}
+  - {u0: 5, width_m: 1.2, measured: 1.97, passed: 58, specific_flow: 1.2, middle_80: 1.76}
+  - {u0: 3, width_m: 0.8, measured: 1.607, passed: 54.5, specific_flow: 1.26, middle_80: 1.41}
+  - {u0: 3, width_m: 1.0, measured: 1.897, passed: 58, specific_flow: 1.4, middle_80: 1.87}
+  - {u0: 3, width_m: 1.2, measured: 1.97, passed: 58, specific_flow: 1.57, middle_80: 2.01}
+  - {u0: 1, width_m: 0.8, measured: 1.607, passed: 57, specific_flow: 1.88, middle_80: 2.89}
+  - {u0: 1, width_m: 1.0, measured: 1.897, passed: 58, specific_flow: 2.21, middle_80: 2.85}
+  - {u0: 1, width_m: 1.2, measured: 1.97, passed: 59.5, specific_flow: 1.92, middle_80: 2.85}
+lone_walker:  # one walker at 1.34 m/s, starting on the centre line 3 m back
+  drive_m_s2: 2.68
+  peak_border_push_at_0_8_m: 5.02
+  static_threshold_m: 1.01
+  widths_passed: [1.0, 1.05, 1.1, 1.15, 1.2]
+  widths_tried: [0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 1.0, 1.05, 1.1, 1.15, 1.2]
+lane_formation:  # the paper's own result, three seeds, the second 30 s of 60
+  - {ellipse_step_s: 0, lane_order: 0.51, shuffled: 0.12, closest_approach_m: 0.07}
+  - {ellipse_step_s: 0.2, lane_order: 0.62, shuffled: 0.12, closest_approach_m: 0.12}
+  - {ellipse_step_s: 0.4, lane_order: 0.45, shuffled: 0.12, closest_approach_m: 0.25}
+  - {ellipse_step_s: 1, lane_order: 0.39, shuffled: 0.12, closest_approach_m: 0.28}
+  - {ellipse_step_s: 2, lane_order: 0.2, shuffled: 0.14, closest_approach_m: 0.11}

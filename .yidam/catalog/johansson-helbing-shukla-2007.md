@@ -40,6 +40,10 @@ version is not known. Page numbers below are the preprint's.
 - **Table 1** (p.10): fitness −0.60 for the circular specification, −0.59 for elliptical I and
   −0.39 for elliptical II, with λ fitted; with λ fixed at 1 (isotropic), −0.65, −0.67 and
   −0.47. The best set is elliptical II with "A = 0.04, B = 3.22, λ = 0.06".
+- **Elliptical I is the 1995 specification** (pp.6–9, re-read 2026-12-28): eq. (9) is eq. 4 of the
+  1995 paper, "in order to take into account the length v_β Δt of the stride (step size) of
+  pedestrian β". Its force is written out in eq. (11). The authors set it aside: "we will not
+  consider the elliptical specification I anymore". No value of Δt is given for either ellipse.
 - **Identifiability** (p.10): "for each video, there was actually a broad range of parameter
   combinations of A and B which performed almost equally well, while the optimal value of the
   anisotropy parameter was λ = 0.11 ± 0.07." The best set, run with periodic boundaries, gives a
