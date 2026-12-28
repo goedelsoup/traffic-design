@@ -1,0 +1,37 @@
+class: finding
+label: "Garber 2023: crashes with cars on Atlanta sharrows were about what the same streets would have had without them, on nine crashes"
+description: |
+  Per kilometre ridden, streets with [sharrows](../control-device/shared-lane-marking.yml) had 1.1 times
+  the crashes expected without them, with a 95% interval of 0.2 to 2.9. Per intersection entered from
+  one, the ratio was 0.9 (0.2 to 2.1). [verified] Source:
+  [Garber et al. 2023](../../catalog/garber-2023-atlanta-bicycle-infrastructure-case-control.md)
+  Tables 3 and 4.
+  The estimates rest on 4 crashes along segments and 5 at intersections. [verified] Source: Tables 1
+  and 2. So the study could miss a halving or a doubling. [inference] It finds no effect; it does not
+  show that there is none. [inference]
+  It is the only study read here that sets crashes on marked streets against distance ridden on them.
+  [inference]
+properties:
+  method: cross-sectional
+  effect_value: 1.1
+  effect_unit: ratio of crashes with motor vehicles per km ridden, sharrow streets against the same streets without
+  conditions: |
+    Atlanta, October 2016 to August 2018, away from intersections; police-reported crashes; riding
+    estimated from Strava and counters; adjusted for road type, density and income. [verified]
+  standing: verified
+links:
+  - target: ../performance-measure/cyclist-injury-risk.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+    claim_tag: verified
+    source: garber-2023-atlanta-bicycle-infrastructure-case-control
+  - target: ../control-device/shared-lane-marking.yml
+    relationship: related-to
+    claim_tag: verified
+    source: garber-2023-atlanta-bicycle-infrastructure-case-control
+  - target: ../../catalog/garber-2023-atlanta-bicycle-infrastructure-case-control.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
