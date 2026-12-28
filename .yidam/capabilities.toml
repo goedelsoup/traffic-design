@@ -131,6 +131,18 @@ reads  = [".yidam/capabilities/idm-ring.py", ".yidam/corpus/model/intelligent-dr
 writes = [".yidam/computed/idm-ring.yml"]
 verb   = "compute"
 
+# Helbing and Molnár's 1995 social force model, with the parameters they printed, through the
+# Rotunde 2005 and Caserne 2006 bottlenecks: how many pass and at what specific flow, with the
+# ellipse step the paper prints (2 s) and one of about a step's width (0.4 s), and whether the
+# paper's own lanes form at each. Seeded; two to three minutes on every core but one. Decided in
+# .yidam/decisions/social-force-bottleneck.yml.
+[capability.social-force-bottleneck]
+kind   = "calculator"
+run    = ["python3", ".yidam/capabilities/social-force-bottleneck.py"]
+reads  = [".yidam/capabilities/social-force-bottleneck.py", ".yidam/corpus/parameter/social-force-model-*-1995.yml", ".yidam/corpus/finding/bottleneck-specific-flow-experiments.yml", ".yidam/corpus/finding/bottleneck-flow-wide-exits.yml"]
+writes = [".yidam/computed/social-force-bottleneck.yml"]
+verb   = "compute"
+
 # The corpus's models and parameter sets, generated from the parameter class, with the
 # scenarios, conformance fixtures and effects city-engine runs them against, as the engine's
 # pack format (city-engine schema/engine-pack.schema.json). Every quoted span is checked against
