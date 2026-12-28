@@ -11,7 +11,7 @@ description: |
   [the bottleneck simulation](../finding/social-force-1995-bottleneck-simulation.yml). One open
   implementation sets 0.4 s. [verified] Source:
   [Kreiss 2021](../../catalog/kreiss-2021-deep-social-force.md). Whether 2 s is a misprint is
-  [open]. It is kept here because it is what the source states.
+  [open]. The value kept is the one the paper prints: "we took ∆t = 2s." [verified]
 properties:
   symbol: Δt
   parameter_set: 1995 simulation

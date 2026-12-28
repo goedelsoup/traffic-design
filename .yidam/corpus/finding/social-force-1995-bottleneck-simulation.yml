@@ -6,7 +6,8 @@ description: |
   [the social-force-bottleneck calculator](../../computed/social-force-bottleneck.yml). The
   answer depends on one printed number, the step Δt that stretches each walker's ellipse.
   **With the printed 2 s.** None of 60 walkers passed any width from 0.8 to 1.2 m in 100 s, in
-  any of four runs a width. [verified] The real 60 were through in 25 to 47 s. [inference] That
+  any of four runs a width. [verified] The real 60 crossed
+  within 25 to 47 s, first to last. [inference] That
   is with the ellipse pointing along the desired direction, as eq. 4's symbols say. Pointed along
   the direction of motion, as the sentence before eq. 4 says, 6 to 56 of 60 passed, at 0.11 to
   0.60 persons per metre per second. The measured flows are 1.61 to 1.97. [verified]
