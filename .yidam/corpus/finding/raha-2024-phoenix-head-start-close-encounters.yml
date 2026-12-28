@@ -1,0 +1,39 @@
+class: finding
+label: "Raha 2024: a 5 s head start in Phoenix halved close encounters, but not those in its own first seconds"
+description: |
+  Encounters where a turning vehicle and a pedestrian used the same spot within 1.5 s fell from 158 to 80
+  at eight crosswalks. [verified] Adjusted for volume, the fall was 44% to 50%. [verified] Source:
+  [Raha et al. 2024](../../catalog/raha-2024-phoenix-leading-pedestrian-interval-conflicts.md)
+  Tables 16 and 23.
+  In the first 5 s of WALK, encounters within 5 s hardly changed, 108 to 101. [verified] Source: Table 16.
+  Those were the seconds when cars were now held. [inference] What was left was probably right turns on
+  red. [inference]
+  Vehicles reached the shared spot first in 24.6% of encounters before and 28.7% after. [inference]
+  Source: Table 20, cars and heavy vehicles added. So among the encounters that remained, pedestrians did
+  not go first more often. [inference] That gives no sign of drivers deferring more, though an encounter
+  that a yielding driver avoided altogether would not be counted. [inference]
+properties:
+  method: before-after
+  effect_value: 0.51
+  effect_unit: ratio of encounters within 1.5 s, after against before, adjusted for volume
+  conditions: |
+    Eight crosswalks at four Phoenix intersections, 10 hours each before and after, 5 s head start, no
+    comparison sites. [verified] The value is from the model with all turning vehicles. [verified]
+  standing: verified
+links:
+  - target: ../mechanism/pedestrian-head-start.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../performance-measure/post-encroachment-time.yml
+    relationship: quantifies
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+    claim_tag: verified
+    source: raha-2024-phoenix-leading-pedestrian-interval-conflicts
+  - target: ../control-scheme/right-turn-on-red.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/raha-2024-phoenix-leading-pedestrian-interval-conflicts.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

@@ -1,0 +1,33 @@
+class: finding
+label: "Van Houten 2000: a head start nearly ended conflicts for people who left at once, and helped later walkers less"
+description: |
+  With a 3 s head start at three St. Petersburg, Florida, intersections, conflicts "were virtually
+  eliminated" for pedestrians starting in the first 5 s of WALK. Two to three per 100 pedestrians became
+  none in 34 of 41 sessions. [verified] that the case study says so. Source:
+  [the PEDSAFE case study](../../catalog/van-houten-2000-pedsafe-leading-interval-case-study.md).
+  Pedestrians who started later saw "a smaller reduction", with no figure given. [verified] that the case
+  study says so. They got no head start of their own, so a real fall for them would point to
+  more than separation in time. [inference] The case study's reading is that earlier walkers had
+  already claimed the right of way. [verified]
+  Fewer pedestrians gave way to turning vehicles. [verified] that the abstract and the case study say so.
+  The paper was not read. [verified]
+properties:
+  method: before-after
+  effect_value: 34
+  effect_unit: sessions of 41 with no conflict among pedestrians starting in the first 5 s, after the head start
+  conditions: |
+    Three downtown intersections with about 60 pedestrians an hour, no publicity before the trial.
+    [verified] that the case study says so.
+  standing: verified
+links:
+  - target: ../mechanism/pedestrian-head-start.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+    claim_tag: verified
+    source: van-houten-2000-pedsafe-leading-interval-case-study
+  - target: ../../catalog/van-houten-2000-pedsafe-leading-interval-case-study.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
