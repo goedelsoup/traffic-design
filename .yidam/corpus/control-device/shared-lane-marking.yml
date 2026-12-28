@@ -103,8 +103,31 @@ description: |
   winter. [inference] A fall is the likelier description of a new installation, but with no
   controlled study the size of any effect is [open].
 
-  No study read here counts crashes on marked streets, so the crash effect is [open]. The
-  Cambridge marking was 10 ft from the curb, not the manual's 11 ft. [verified] Source:
+  **Crashes.** No study read here shows that the marking lowers crashes or injuries. [inference]
+  - **Atlanta, per km ridden.** 1.1 times the crashes with cars expected without it (0.2 to 2.9), and 0.9
+    (0.2 to 2.1) per intersection entered, on nine crashes in all. [verified] Source:
+    [Garber et al. 2023](../../catalog/garber-2023-atlanta-bicycle-infrastructure-case-control.md)
+    Tables 1–4; see [the finding](../finding/garber-2023-atlanta-sharrows-no-clear-effect.yml).
+  - **Toronto and Vancouver, injured riders.** An odds ratio of 1.99 (0.76 to 5.20) away from
+    intersections. [verified] Source: [Harris et al. 2013](../../catalog/harris-2013.md) Results. An
+    earlier model of the same riders gave 0.71 (0.21 to 2.45) on major streets with parked cars, against
+    the same kind of street with nothing for cyclists. [verified] Source: [Teschke et al. 2012](../../catalog/teschke-2012.md)
+    Table 4. Both count shared bus and high-occupancy lanes as well as sharrows. [inference]
+  - **Chicago, by area.** Block groups given only sharrows did worse than those given nothing. [verified]
+    that the abstracts say so. The rate is per resident commuter, not per rider on the street. [verified]
+    See [the finding](../finding/ferenchak-2019-chicago-sharrow-areas-did-worst.yml).
+  - **Manhattan, severity once struck.** 1.94 times the odds of a moderate or worse injury against no route
+    (0.91 to 4.15). [verified] Source:
+    [Wall et al. 2016](../../catalog/wall-2016-bellevue-bicycle-route-injury-severity.md) Table 3.
+  - **New York City** cannot answer it. Shared lanes and signed routes had 1.32 crashes per km a year and
+    painted lanes 1.39, with no rider counts and no rate for unmarked streets. [verified] Source:
+    [Alomari & Al-Alawneh 2026](../../catalog/alomari-2026-nyc-bike-facility-crash-rates.md) Table 2.
+  Every one of the street-level intervals includes no effect, and most also include a halving and a
+  doubling. [inference] So a design should not claim a safety gain from sharrows alone, and the evidence
+  does not show that they do harm either. [inference] The size and direction of any effect stay [open]:
+  that needs a before-after study of marked streets with comparison streets and rider counts.
+
+  The Cambridge marking was 10 ft from the curb, not the manual's 11 ft. [verified] Source:
   [FHWA-HRT-10-041](../../catalog/fhwa-hrt-10-041.md) p. 22 and the catalog entry's defects.
 properties:
   device_kind: marking
@@ -130,5 +153,23 @@ links:
     relationship: cites
   - target: ../../catalog/sami-2026-sharrows-santa-ana.md
     relationship: cites
+  - target: ../../catalog/garber-2023-atlanta-bicycle-infrastructure-case-control.md
+    relationship: cites
+  - target: ../../catalog/harris-2013.md
+    relationship: cites
+  - target: ../../catalog/teschke-2012.md
+    relationship: cites
+  - target: ../../catalog/ferenchak-marshall-2019-chicago-shared-lane-markings.md
+    relationship: cites
+  - target: ../../catalog/wall-2016-bellevue-bicycle-route-injury-severity.md
+    relationship: cites
+  - target: ../../catalog/alomari-2026-nyc-bike-facility-crash-rates.md
+    relationship: cites
+  - target: ../finding/garber-2023-atlanta-sharrows-no-clear-effect.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../finding/ferenchak-2019-chicago-sharrow-areas-did-worst.yml
+    relationship: related-to
+    claim_tag: inference
   - target: ../control-device.ont.yml
     relationship: instance-of
