@@ -279,13 +279,20 @@ def mean(values):
     return sum(values) / len(values)
 
 
-def main():
-    graph = os.environ["YIDAM_GRAPH"]
+def require_nodes():
+    graph = os.environ.get("YIDAM_GRAPH")
+    if not graph:
+        raise SystemExit("social-force-bottleneck: $YIDAM_GRAPH not set; the step's reads must admit the corpus nodes")
+    with open(graph, encoding="utf-8") as fh:
+        text = fh.read()
     for node in ("parameter/social-force-model-ellipse-step-1995",
                  "finding/bottleneck-specific-flow-experiments", "finding/bottleneck-flow-wide-exits"):
-        if not os.path.exists(os.path.join(graph, ".yidam", "corpus", node + ".yml")):
-            raise SystemExit(f"{node} is not in the graph")
+        if node not in text:
+            raise SystemExit(f"social-force-bottleneck: {node} is not in the resolved corpus")
 
+
+def main():
+    require_nodes()
     specs = [("run", ("caserne", b, STEP_WIDTH_STEP, "desired", s))
              for b in SETUPS["caserne"]["measured"] for s in CASERNE_SEEDS]
     specs += [("run", ("rotunde", b, step, reading, s)) for step in (STEP_WIDTH_STEP, PRINTED_STEP)
