@@ -1,0 +1,19 @@
+Who may read this corpus: anyone.
+
+It is published to be read at https://tonpa.rigp.ai/goedelsoup/traffic-design, and as a bundle that other corpora can install.
+The bundle is attached to a release here when a `v*` tag is pushed.
+
+Why that is acceptable:
+
+- This repository is already public, so publishing shows nothing that was not already readable.
+- It is about how street and walkway designs shape what people do. The people it names are the authors of work it cites.
+- The papers, standards and reports it studies are not included. What is published is notes on them: figures, page
+  references and short quotations.
+- The repository, though not the bundle, carries data taken from three public sources: vehicle movements on Lankershim
+  Boulevard, pedestrian movements from laboratory experiments, and crash modification factors from a US federal
+  clearinghouse. The movements are positions over time, with no names.
+
+The repository's MIT licence covers what was written here. It does not cover the sources studied or the data taken from
+them. The vehicle data is under CC BY-SA 3.0 and the pedestrian data under CC BY 4.0, as the notices beside them say.
+
+Published copies cannot be recalled.
