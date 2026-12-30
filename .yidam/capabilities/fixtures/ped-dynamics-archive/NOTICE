@@ -1,0 +1,42 @@
+The files in this directory come from the Pedestrian Dynamics Data Archive of
+Forschungszentrum Jülich, Institute for Advanced Simulation 7:
+
+    https://ped.fz-juelich.de/da/
+
+The archive's site states that, except where otherwise noted, its content is
+licensed under Creative Commons Attribution 4.0 International:
+
+    https://creativecommons.org/licenses/by/4.0/
+
+That licence covers these files, including the derived ones. The rest of this
+repository is under its own licence.
+
+2005bottleneck1/
+    "Bottleneck, Rotunde", collected 7 December 2005.
+    doi:10.34735/ped.2005.2
+    The trajectory zip and run metadata, unchanged.
+    Described in: Seyfried, Rupprecht, Passon, Steffen, Klingsch and Boltes,
+    "New insights into pedestrian flow through bottlenecks",
+    Transportation Science 43, 395-406 (2009). doi:10.1287/trsc.1090.0263
+
+eg2006/
+    "Bottleneck, Caserne", Düsseldorf, collected 27 November 2006.
+    doi:10.34735/ped.2006.2
+    The archive asks users to name the DFG grants KL 1873/1-1 and SE 1789/1-1.
+
+ao2009/
+    "Pedestrian flow through a bottleneck", Düsseldorf, May 2009, part of the
+    BMBF-funded HERMES project.
+    doi:10.34735/ped.2009.6
+
+rotation2018/
+    "Studies on rotation of the upper body in bottlenecks using a hybrid
+    tracking system", Jülich, 17 December 2018, by J. Schumann, M. Boltes,
+    J. Adrian, A. Graf and colleagues.
+    doi:10.34735/ped.2018.4
+
+Changes made: eg2006/, ao2009/ and rotation2018/ each hold a crossings.json
+derived from the archive's files. It keeps only the time each walker first
+crosses each of a few lines, moving in the experiment's direction and inside the
+opening's lateral bounds plus 0.2 m. The trajectories themselves are not kept.
+../../ped-dynamics-archive.py is the script that does this.
